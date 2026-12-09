@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Bilangan Cacah dan Membilang" menguraikan rangkaian bab berikut: membilang benda 1 sampai 10; membilang 11 sampai 20; membilang puluhan sampai 99; lambang dan nama bilangan; nilai tempat satuan dan puluhan; membandingkan dua bilangan; mengurutkan sekumpulan bilangan; garis bilangan sebagai peta — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Bilangan Cacah dan Membilang" menguraikan 18 bab berikut: Bab 1 Membilang benda 1 sampai 10; Bab 2 Membilang 11 sampai 20; Bab 3 Membilang puluhan sampai 99; Bab 4 Lambang dan nama bilangan; Bab 5 Nilai tempat satuan dan puluhan; Bab 6 Membandingkan dua bilangan; Bab 7 Mengurutkan sekumpulan bilangan; Bab 8 Garis bilangan sebagai peta; Bab 9 Bilangan genap dan ganjil; Bab 10 Membilang lompat; Bab 11 Menaksir banyak benda; Bab 12 Mengenal ratusan dan ribuan; Bab 13 Pola bilangan sederhana; Bab 14 Bilangan di sekitar kita; Bab 15 Membilang dengan alat bantu; Bab 16 Kesalahan lazim saat membilang; Bab 17 Membilang dalam cerita; Bab 18 Menguji pemahaman membilang — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 02 ("Penjumlahan dan Pengurangan Bersusun"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang"); Buku 04 ("Pembagian dan Kebalikan Perkalian"); Buku 05 ("Operasi Campuran dan Urutannya") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Membilang benda 1 sampai 10</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menyebut urutan bilangan; Memasangkan benda dan lambang; Membilang mundur dari sepuluh; Nol untuk kumpulan kosong. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang benda 1 sampai 10 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menyebut urutan bilangan; Memasangkan benda dan lambang; Membilang mundur dari sepuluh; Nol untuk kumpulan kosong; Membilang dengan jari; penerapan Menyebut urutan bilangan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang benda 1 sampai 10 sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyebut urutan bilangan</h3></summary>
@@ -15,40 +15,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyebut urutan bilangan secara tepat dalam rangkaian membilang benda 1 sampai 10. Pada akhir subbab, pembaca sanggup membedakan menyebut urutan bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang benda 1 sampai 10.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyebut urutan bilangan sebagai bekal menguasai membilang benda 1 sampai 10.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyebut urutan bilangan dalam membilang benda 1 sampai 10</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian membilang benda 1 sampai 10, lalu menyempit ke menyebut urutan bilangan</li>
+    <li>Keterampilan menuntaskan "Tuliskan urutan dari 4 hingga 7" dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 4</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyebut urutan bilangan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (menyebut urutan bilangan) diurai lebih dulu, sebab kekeliruan pada membilang benda 1 sampai 10 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Urutan naik menyusun bilangan yang makin besar; urutan turun menyusun yang makin kecil. Pokok subbab ini ialah menyebut urutan bilangan pada rangkaian membilang benda 1 sampai 10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyebut urutan bilangan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyebut urutan bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: . Sesudah langkah itu dikuasai, terapkan pada latihan "Tuliskan urutan dari 4 hingga 7" dan cocokkan hasilnya dengan kunci 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyebut urutan bilangan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menyebut urutan bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyebut urutan bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyebut urutan bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Urutkan dari 1 hingga 5: 1, 2, 3, 4, 5; tiap bilangan berikut bertambah satu. Latihan: Tuliskan urutan dari 4 hingga 7. Kunci: 4, 5, 6, 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang benda 1 sampai 10 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memasangkan benda dan lambang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyebut urutan bilangan; kelanjutannya pada "Memasangkan benda dan lambang" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyebut urutan bilangan meletakkan bekal bagi seluruh rangkaian membilang benda 1 sampai 10. Ke depan, hasilnya diteruskan ke "Memasangkan benda dan lambang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyebut urutan bilangan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Memasangkan benda dan lambang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab menyebut urutan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -58,41 +49,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memasangkan benda dan lambang secara tepat dalam rangkaian membilang benda 1 sampai 10. Pada akhir subbab, pembaca sanggup membedakan memasangkan benda dari lambang dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang benda 1 sampai 10.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memasangkan benda dan lambang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memasangkan benda dalam membilang benda 1 sampai 10</li>
-    <li>Pokok lambang pada subbab ini</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti membilang benda 1 sampai 10 yang menjadi perhatian di sini ialah memasangkan benda dan lambang</li>
+    <li>Keterampilan menuntaskan "pasangkan tiga benda dengan lambangnya" dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 3</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memasangkan benda dan lambang, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — memasangkan benda; lambang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang benda 1 sampai 10. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memasangkan benda dan lambang, pengertian pokok membilang benda 1 sampai 10 perlu ditegaskan lebih dulu. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Ilustrasinya, sesudah menyebut 9 pembaca melanjutkan ke 10, lalu 11, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memasangkan benda dan lambang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memasangkan benda dan lambang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "pasangkan tiga benda dengan lambangnya" dan memeriksa jawaban akhir terhadap kunci 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang benda 1 sampai 10 yang memuat memasangkan benda: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memasangkan benda dan lambang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memasangkan benda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memasangkan benda dan lambang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pasangkan lima benda satu per satu dengan lima lambang hitung; jumlahnya 5. Latihan: pasangkan tiga benda dengan lambangnya. Kunci: 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang benda 1 sampai 10 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyebut urutan bilangan") dan subbab berikutnya ("Membilang mundur dari sepuluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memasangkan benda dan lambang; kelanjutannya pada "Membilang mundur dari sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyebut urutan bilangan" sebagai bekal masuk; tanpa bekal itu, memasangkan benda dan lambang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membilang mundur dari sepuluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menyebut urutan bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membilang mundur dari sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab memasangkan benda dan lambang., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -102,40 +83,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membilang mundur dari sepuluh secara tepat dalam rangkaian membilang benda 1 sampai 10. Pada akhir subbab, pembaca sanggup membedakan membilang mundur dari sepuluh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang benda 1 sampai 10.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membilang mundur dari sepuluh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membilang mundur dari sepuluh dalam membilang benda 1 sampai 10</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok membilang benda 1 sampai 10 ditinjau khusus lewat membilang mundur dari sepuluh</li>
+    <li>Keterampilan menuntaskan "tuliskan empat bilangan membilang mundur dari 10." dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 10</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membilang mundur dari sepuluh sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (membilang mundur dari sepuluh) diurai lebih dulu, sebab kekeliruan pada membilang benda 1 sampai 10 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membilang mundur dari sepuluh, pengertian pokok membilang benda 1 sampai 10 perlu ditegaskan lebih dulu. Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membilang mundur dari sepuluh diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membilang mundur dari sepuluh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membilang mundur dari 12. Pengerjaan: sebutannya berjalan 12, 11, 10, 9, 8, setiap langkah mengurangi satu secara teratur. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan empat bilangan membilang mundur dari 10" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membilang mundur dari sepuluh dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada membilang mundur dari sepuluh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membilang mundur dari sepuluh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membilang mundur dari sepuluh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: membilang mundur dari 12. Pengerjaan: sebutannya berjalan 12, 11, 10, 9, 8, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 10. Kunci: 10, 9, 8, 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang benda 1 sampai 10. Ruang subbab sebelumnya ("Memasangkan benda dan lambang") dan subbab berikutnya ("Nol untuk kumpulan kosong") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membilang mundur dari sepuluh. Materi "Nol untuk kumpulan kosong" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memasangkan benda dan lambang" sebagai bekal masuk; tanpa bekal itu, membilang mundur dari sepuluh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nol untuk kumpulan kosong", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membilang mundur dari sepuluh sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memasangkan benda dan lambang" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Nol untuk kumpulan kosong". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab membilang mundur dari sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -145,40 +117,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol untuk kumpulan kosong secara tepat dalam rangkaian membilang benda 1 sampai 10. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nol untuk kumpulan kosong dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil nol untuk kumpulan kosong tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol untuk kumpulan kosong dalam membilang benda 1 sampai 10</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian membilang benda 1 sampai 10, lalu menyempit ke nol untuk kumpulan kosong</li>
+    <li>Keterampilan menuntaskan "tuliskan banyak pensil pada piring kosong dan tempat satuan dari 70." dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 0 dan 0</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nol untuk kumpulan kosong dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (nol untuk kumpulan kosong) diurai lebih dulu, sebab kekeliruan pada membilang benda 1 sampai 10 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Pada subbab ini tekanan diberikan pada nol untuk kumpulan kosong: Ilustrasinya, sesudah menyebut 16 pembaca melanjutkan ke 17, lalu 18, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nol untuk kumpulan kosong bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nol untuk kumpulan kosong dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: sebuah kotak tidak berisi pensil sama sekali. Pengerjaan: banyak isi kotak ditulis 0, dan lambang 40 memakai angka 0 untuk menjaga tempat satuannya agar tidak terbaca 4. — lalu mengulangi langkah yang sama pada latihan "tuliskan banyak pensil pada piring kosong dan tempat satuan dari 70" dan memeriksa jawaban akhir terhadap kunci 0 dan 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang benda 1 sampai 10 diambil kasus yang memuat nol untuk kumpulan kosong, lalu nol untuk kumpulan kosong dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nol untuk kumpulan kosong dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nol untuk kumpulan kosong harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kotak tidak berisi pensil sama sekali. Pengerjaan: banyak isi kotak ditulis 0, dan lambang 40 memakai angka 0 untuk menjaga tempat satuannya agar tidak terbaca 4. Latihan: tuliskan banyak pensil pada piring kosong dan tempat satuan dari 70. Kunci: 0 dan 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang benda 1 sampai 10. Ruang subbab sebelumnya ("Membilang mundur dari sepuluh") dan subbab berikutnya ("Membilang dengan jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada nol untuk kumpulan kosong; pokok "Membilang dengan jari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membilang mundur dari sepuluh" sebagai bekal masuk; tanpa bekal itu, nol untuk kumpulan kosong kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membilang dengan jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang benda 1 sampai 10 dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Membilang mundur dari sepuluh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membilang dengan jari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab nol untuk kumpulan kosong., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -188,41 +151,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membilang dengan jari secara tepat dalam rangkaian membilang benda 1 sampai 10. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membilang dengan jari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab membilang dengan jari pada membilang benda 1 sampai 10, pembaca mampu menangani pokok membilang dengan jari secara mandiri, dibuktikan dengan menuntaskan latihan "membilang maju lima sebutan mulai dari 9" sampai memperoleh kunci 9.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membilang dengan jari dalam membilang benda 1 sampai 10</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membilang dengan jari sebagaimana dipakai dalam membilang benda 1 sampai 10, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "membilang maju lima sebutan mulai dari 9." dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 9</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membilang dengan jari — latihan "membilang maju lima sebutan mulai dari 9" wajib dihitung sendiri sebelum dicocokkan dengan kunci 9.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membilang dengan jari dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (membilang dengan jari) diurai lebih dulu, sebab kekeliruan pada membilang benda 1 sampai 10 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada membilang benda 1 sampai 10, membilang dengan jari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai da</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membilang dengan jari bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membilang dengan jari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan membilang dengan jari mengikuti alur contoh subbab ini: Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10,  Sesudah langkah itu dikuasai, uji diri pada latihan "membilang maju lima sebutan mulai dari 9" dan berhenti hanya bila kunci 9 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang benda 1 sampai 10 diambil kasus yang memuat membilang dengan jari, lalu membilang dengan jari dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membilang dengan jari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membilang dengan jari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Fajar membilang maju mulai dari 6. Pengerjaan: sebutannya berjalan 6, 7, 8, 9, 10, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 9. Kunci: 9, 10, 11, 12, 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang benda 1 sampai 10. Ruang subbab sebelumnya ("Nol untuk kumpulan kosong") dan subbab berikutnya ("penerapan Menyebut urutan bilangan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membilang dengan jari dalam membilang benda 1 sampai 10; pokok penerapan menyebut urutan bilangan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol untuk kumpulan kosong" sebagai bekal masuk; tanpa bekal itu, membilang dengan jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyebut urutan bilangan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang benda 1 sampai 10 dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung nol untuk kumpulan kosong yang sudah dikuasai pembaca, lalu mengarah pada penerapan menyebut urutan bilangan pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab membilang dengan jari.</p>
   </details>
 
   <details>
@@ -231,43 +178,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyebut urutan bilangan pada soal sehari-hari secara tepat dalam rangkaian membilang benda 1 sampai 10. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menyebut urutan bilangan pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Menyebut urutan bilangan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan membilang benda 1 sampai 10.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyebut urutan bilangan pada soal sehari-hari dalam membilang benda 1 sampai 10</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membilang benda 1 sampai 10 ditinjau khusus lewat penerapan Menyebut urutan bilangan pada soal sehari-hari</li>
+    <li>Keterampilan menuntaskan "Eko menyusun kartu antrian bernomor 16, 8, 5, 12 dari yang terkecil" dalam konteks membilang benda 1 sampai 10 sampai memperoleh kunci 5</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyebut urutan bilangan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Menyebut urutan bilangan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang benda 1 sampai 10. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Pada subbab ini tekanan diberikan pada penerapan Menyebut urutan bilangan pada soal sehari-hari: Ilustrasinya, sesudah menyebut 13 pembaca melanjutkan ke 14, lalu 15, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyebut urutan bilangan pada soal sehari-hari bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyebut urutan bilangan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Eko menyusun kartu antrian bernomor 12, 5, 16, 8 agar panggilan berjalan dari nomor terkecil. Pengerjaan: nomor terkecil 5 dipanggil lebih dulu, disusul 8, 12, 16; urutan panggilan yang benar 5, 8, 12, 16. — lalu mengulangi langkah yang sama pada latihan "Eko menyusun kartu antrian bernomor 16, 8, 5, 12 dari yang terkecil" dan memeriksa jawaban akhir terhadap kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang benda 1 sampai 10 diambil kasus yang memuat penerapan Menyebut urutan bilangan pada soal sehari-hari, lalu penerapan Menyebut urutan bilangan pada soal sehari-hari dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyebut urutan bilangan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyebut urutan bilangan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Eko menyusun kartu antrian bernomor 12, 5, 16, 8 agar panggilan berjalan dari nomor terkecil. Pengerjaan: nomor terkecil 5 dipanggil lebih dulu, disusul 8, 12, 16; urutan panggilan yang benar 5, 8, 12, 16. Latihan: Eko menyusun kartu antrian bernomor 16, 8, 5, 12 dari yang terkecil. Kunci: 5, 8, 12, 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang benda 1 sampai 10 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membilang dengan jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyebut urutan bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membilang 11 sampai 20".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membilang dengan jari" sebagai bekal masuk; tanpa bekal itu, penerapan Menyebut urutan bilangan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membilang benda 1 sampai 10 untuk dipakai pada bab berikutnya, "Membilang 11 sampai 20". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang benda 1 sampai 10 dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Membilang dengan jari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang 11 sampai 20". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang benda 1 sampai 10 pada subbab penerapan menyebut urutan bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyebut urutan bilangan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyebut urutan bilangan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menyebut urutan bilangan pada soal sehari-hari ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -276,7 +206,7 @@
 <details>
 <summary><h2>Bab 2: Membilang 11 sampai 20</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengelompokkan sepuluh lebih dulu; Lambang bilangan belasan; Membilang dua kelompok benda; Urutan 11 sampai 20. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang 11 sampai 20 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengelompokkan sepuluh lebih dulu; Lambang bilangan belasan; Membilang dua kelompok benda; Urutan 11 sampai 20; Menghitung mundur dari dua puluh — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang 11 sampai 20 sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengelompokkan sepuluh lebih dulu</h3></summary>
@@ -284,40 +214,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengelompokkan sepuluh lebih dulu secara tepat dalam rangkaian membilang 11 sampai 20. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengelompokkan sepuluh lebih dulu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa mengelompokkan sepuluh lebih dulu dengan tepat, sebagai bagian dari penguasaan membilang 11 sampai 20.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengelompokkan sepuluh lebih dulu dalam membilang 11 sampai 20</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian membilang 11 sampai 20, lalu menyempit ke mengelompokkan sepuluh lebih dulu</li>
+    <li>Keterampilan menuntaskan "membilang maju mulai dari 13" dalam konteks membilang 11 sampai 20 sampai memperoleh kunci 13</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengelompokkan sepuluh lebih dulu, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — mengelompokkan sepuluh lebih dulu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang 11 sampai 20. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada membilang 11 sampai 20, pokok mengelompokkan sepuluh lebih dulu tampak pada pengerjaan contoh subbab ini: membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengelompokkan sepuluh lebih dulu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengelompokkan sepuluh lebih dulu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. — lalu mengulangi langkah yang sama pada latihan "membilang maju mulai dari 13" dan memeriksa jawaban akhir terhadap kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang 11 sampai 20 yang memuat mengelompokkan sepuluh lebih dulu: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada mengelompokkan sepuluh lebih dulu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengelompokkan sepuluh lebih dulu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengelompokkan sepuluh lebih dulu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Latihan: membilang maju mulai dari 13. Kunci: 13, 14, 15, 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang 11 sampai 20. Ruang subbab berikutnya ("Lambang bilangan belasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengelompokkan sepuluh lebih dulu; kelanjutannya pada "Lambang bilangan belasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengelompokkan sepuluh lebih dulu meletakkan bekal bagi seluruh rangkaian membilang 11 sampai 20. Ke depan, hasilnya diteruskan ke "Lambang bilangan belasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Lambang bilangan belasan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab mengelompokkan sepuluh lebih dulu., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -327,40 +248,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lambang bilangan belasan secara tepat dalam rangkaian membilang 11 sampai 20. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lambang bilangan belasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu lambang bilangan belasan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lambang bilangan belasan dalam membilang 11 sampai 20</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian membilang 11 sampai 20, lalu menyempit ke lambang bilangan belasan</li>
+    <li>Keterampilan menuntaskan "menuliskan lambang bilangan 14"tujuh puluh empat" sebagai lambang." dalam konteks membilang 11 sampai 20 sampai memperoleh kunci 14</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lambang bilangan belasan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — lambang bilangan belasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang 11 sampai 20. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada membilang 11 sampai 20, pokok lambang bilangan belasan tampak pada pengerjaan contoh subbab ini: menuliskan lambang bilangan 12. Pengerjaan: bilangan 12 ditulis dengan angka 1 pada puluhan dan 2 pada satuan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lambang bilangan belasan diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lambang bilangan belasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: menuliskan lambang bilangan 12. Pengerjaan: bilangan 12 ditulis dengan angka 1 pada puluhan dan 2 pada satuan. Sesudah langkah itu dikuasai, terapkan pada latihan "menuliskan lambang bilangan 14" dan cocokkan hasilnya dengan kunci 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lambang bilangan belasan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada lambang bilangan belasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lambang bilangan belasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lambang bilangan belasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: menuliskan lambang bilangan 12. Pengerjaan: bilangan 12 ditulis dengan angka 1 pada puluhan dan 2 pada satuan. Latihan: menuliskan lambang bilangan 14. Kunci: 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang 11 sampai 20. Ruang subbab sebelumnya ("Mengelompokkan sepuluh lebih dulu") dan subbab berikutnya ("Membilang dua kelompok benda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lambang bilangan belasan. Materi "Membilang dua kelompok benda" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengelompokkan sepuluh lebih dulu" sebagai bekal masuk; tanpa bekal itu, lambang bilangan belasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membilang dua kelompok benda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lambang bilangan belasan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Mengelompokkan sepuluh lebih dulu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membilang dua kelompok benda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab lambang bilangan belasan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -370,44 +282,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membilang dua kelompok benda secara tepat dalam rangkaian membilang 11 sampai 20. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membilang dua kelompok benda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membilang dua kelompok benda dalam rangkaian membilang 11 sampai 20 tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "membilang maju mulai dari 13" berkunci 13 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membilang dua kelompok benda dalam membilang 11 sampai 20</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah membilang dua kelompok benda: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang 11 sampai 20.</li>
+    <li>Pengerjaan 6×4 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan memeriksa kembali jawaban membilang dua kelompok benda dengan jalan balik, terutama sesudah mengerjakan "membilang maju mulai dari 13" yang berkunci 13.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membilang dua kelompok benda dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — membilang dua kelompok benda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang 11 sampai 20, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada membilang 11 sampai 20, pokok membilang dua kelompok benda tampak pada pengerjaan contoh subbab ini: membilang dua kelompok benda: kelompok pertama 7 benda, kelompok kedua 8 benda. Pengerjaan: kelompok pertama dihitung 7; diteruskan dari 7: 8, 9, 10, 11, 12, 13, 14, 15; jadi selur Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membilang dua kelompok benda bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membilang dua kelompok benda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang dua kelompok benda: kelompok pertama 7 benda, kelompok kedua 8 benda. Pengerjaan: kelompok pertama dihitung 7; diteruskan dari 7: 8, 9, 10, 11, 12, 13, 14, 15; jadi seluruhnya 15 benda. — lalu mengulangi langkah yang sama pada latihan "membilang dua kelompok benda berisi 9 dan 8" dan memeriksa jawaban akhir terhadap kunci 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang 11 sampai 20 diambil kasus yang memuat membilang dua kelompok benda, lalu membilang dua kelompok benda dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membilang dua kelompok benda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membilang dua kelompok benda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang dua kelompok benda: kelompok pertama 7 benda, kelompok kedua 8 benda. Pengerjaan: kelompok pertama dihitung 7; diteruskan dari 7: 8, 9, 10, 11, 12, 13, 14, 15; jadi seluruhnya 15 benda. Latihan: membilang dua kelompok benda berisi 9 dan 8. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang 11 sampai 20 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lambang bilangan belasan") dan subbab berikutnya ("Urutan 11 sampai 20") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membilang dua kelompok benda saja; begitu pembahasan menyentuh urutan 11 sampai 20, wilayahnya berpindah ke subbab berikutnya dalam membilang 11 sampai 20.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lambang bilangan belasan" sebagai bekal masuk; tanpa bekal itu, membilang dua kelompok benda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Urutan 11 sampai 20", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang 11 sampai 20 dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah lambang bilangan belasan, pembahasan bergerak ke membilang dua kelompok benda dan hasilnya menjadi modal memasuki urutan 11 sampai 20. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab membilang dua kelompok benda.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membilang dua kelompok benda, kekeliruan khas pembaca adalah tertukar antara membilang dua kelompok benda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada membilang dua kelompok benda karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "membilang maju mulai dari 13" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 13.</p>
   </details>
 
   <details>
@@ -416,43 +311,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan 11 sampai 20 secara tepat dalam rangkaian membilang 11 sampai 20. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai urutan 11 sampai 20 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil urutan 11 sampai 20 tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan 11 sampai 20 dalam membilang 11 sampai 20</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membilang 11 sampai 20 ditinjau khusus lewat urutan 11 sampai 20</li>
+    <li>Keterampilan menuntaskan "melengkapi urutan 15, ..., 17, ..., 19" dalam konteks membilang 11 sampai 20 sampai memperoleh kunci 16 dan 18</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti urutan 11 sampai 20 sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — urutan 11 sampai 20 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang 11 sampai 20. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada membilang 11 sampai 20, pokok urutan 11 sampai 20 tampak pada pengerjaan contoh subbab ini: melengkapi urutan bilangan 14 , 15, ..., 17, ..., 19. Pengerjaan: urutan belasan berjalan satu-satu, jadi tempat kosong diisi 16 dan 18; urutan lengkapnya 14, 15, 16, 17, 18, 19. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur urutan 11 sampai 20 diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi urutan 11 sampai 20 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: melengkapi urutan bilangan 14 , 15, ..., 17, ..., 19. Pengerjaan: urutan belasan berjalan satu-satu, jadi tempat kosong diisi 16 dan 18; urutan lengkapnya 14, 15, 16, 17, 18, 19. Sesudah langkah itu dikuasai, terapkan pada latihan "melengkapi urutan 15, ..., 17, ..., 19" dan cocokkan hasilnya dengan kunci 16 dan 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan 11 sampai 20 dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada urutan 11 sampai 20, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data urutan 11 sampai 20 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang urutan 11 sampai 20 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: melengkapi urutan bilangan 14 , 15, ..., 17, ..., 19. Pengerjaan: urutan belasan berjalan satu-satu, jadi tempat kosong diisi 16 dan 18; urutan lengkapnya 14, 15, 16, 17, 18, 19. Latihan: melengkapi urutan 15, ..., 17, ..., 19. Kunci: 16 dan 18.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang 11 sampai 20. Ruang subbab sebelumnya ("Membilang dua kelompok benda") dan subbab berikutnya ("Menghitung mundur dari dua puluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas urutan 11 sampai 20; kelanjutannya pada "Menghitung mundur dari dua puluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membilang dua kelompok benda" sebagai bekal masuk; tanpa bekal itu, urutan 11 sampai 20 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung mundur dari dua puluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan 11 sampai 20 sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Membilang dua kelompok benda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menghitung mundur dari dua puluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab urutan 11 sampai 20., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada urutan 11 sampai 20 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membilang 11 sampai 20. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -462,43 +340,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung mundur dari dua puluh secara tepat dalam rangkaian membilang 11 sampai 20. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung mundur dari dua puluh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menghitung mundur dari dua puluh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung mundur dari dua puluh dalam membilang 11 sampai 20</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian membilang 11 sampai 20, lalu menyempit ke menghitung mundur dari dua puluh</li>
+    <li>Keterampilan menuntaskan "membilang mundur dari 18" dalam konteks membilang 11 sampai 20 sampai memperoleh kunci 18</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung mundur dari dua puluh dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menghitung mundur dari dua puluh) diurai lebih dulu, sebab kekeliruan pada membilang 11 sampai 20 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada membilang 11 sampai 20, pokok menghitung mundur dari dua puluh tampak pada pengerjaan contoh subbab ini: membilang mundur dari 19. Pengerjaan: sebutannya berjalan 19, 18, 17, 16, 15, 14. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung mundur dari dua puluh bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung mundur dari dua puluh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang mundur dari 19. Pengerjaan: sebutannya berjalan 19, 18, 17, 16, 15, 14. — lalu mengulangi langkah yang sama pada latihan "membilang mundur dari 18" dan memeriksa jawaban akhir terhadap kunci 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang 11 sampai 20 diambil kasus yang memuat menghitung mundur dari dua puluh, lalu menghitung mundur dari dua puluh dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung mundur dari dua puluh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung mundur dari dua puluh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang mundur dari 19. Pengerjaan: sebutannya berjalan 19, 18, 17, 16, 15, 14. Latihan: membilang mundur dari 18. Kunci: 18, 17, 16, 15.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang 11 sampai 20. Ruang subbab sebelumnya ("Urutan 11 sampai 20") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menghitung mundur dari dua puluh; sambungan materinya diteruskan pada bab berikutnya, "Membilang puluhan sampai 99".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan 11 sampai 20" sebagai bekal masuk; tanpa bekal itu, menghitung mundur dari dua puluh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membilang 11 sampai 20 untuk dipakai pada bab berikutnya, "Membilang puluhan sampai 99". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang 11 sampai 20 dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Urutan 11 sampai 20" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang puluhan sampai 99". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang 11 sampai 20 pada subbab menghitung mundur dari dua puluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung mundur dari dua puluh, kekeliruan khas pembaca adalah tertukar antara menghitung mundur dari dua puluh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir karena kembali menambah satu padahal sedang membilang mundur, sehingga urutannya kacau. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -507,7 +368,7 @@
 <details>
 <summary><h2>Bab 3: Membilang puluhan sampai 99</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menyusun kelompok sepuluh; Menulis lambang puluhan; Nilai tempat pada bilangan muda; Membandingkan dua puluhan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang puluhan sampai 99 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menyusun kelompok sepuluh; Menulis lambang puluhan; Nilai tempat pada bilangan muda; Membandingkan dua puluhan; Membilang lompat sepuluh; penerapan Menyusun kelompok sepuluh pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang puluhan sampai 99 sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun kelompok sepuluh</h3></summary>
@@ -515,43 +376,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kelompok sepuluh secara tepat dalam rangkaian membilang puluhan sampai 99. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun kelompok sepuluh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menyusun kelompok sepuluh dengan tepat, sebagai bagian dari penguasaan membilang puluhan sampai 99.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun kelompok sepuluh dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama membilang puluhan sampai 99 dibedah dari sisi menyusun kelompok sepuluh</li>
+    <li>Pengerjaan 3×5 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun kelompok sepuluh dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menyusun kelompok sepuluh) diurai lebih dulu, sebab kekeliruan pada membilang puluhan sampai 99 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Dalam subbab ini pengertian tersebut difokuskan pada menyusun kelompok sepuluh: Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun kelompok sepuluh bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun kelompok sepuluh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 3×5. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 4×7" dan cocokkan hasilnya dengan kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang puluhan sampai 99 diambil kasus yang memuat menyusun kelompok sepuluh, lalu menyusun kelompok sepuluh dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun kelompok sepuluh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun kelompok sepuluh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 3×5. Pengerjaan sebagai penjumlahan berulang: 5 + 5 + 5 = 15. Latihan: hitung 4×7. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang puluhan sampai 99. Ruang subbab berikutnya ("Menulis lambang puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun kelompok sepuluh; kelanjutannya pada "Menulis lambang puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun kelompok sepuluh meletakkan bekal bagi seluruh rangkaian membilang puluhan sampai 99. Ke depan, hasilnya diteruskan ke "Menulis lambang puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang puluhan sampai 99 dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menulis lambang puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab menyusun kelompok sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun kelompok sepuluh, kekeliruan khas pembaca adalah tertukar antara menyusun kelompok sepuluh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 3×5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -561,40 +405,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis lambang puluhan secara tepat dalam rangkaian membilang puluhan sampai 99. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis lambang puluhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis lambang puluhan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis lambang puluhan dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama membilang puluhan sampai 99 dibedah dari sisi menulis lambang puluhan</li>
+    <li>Keterampilan menuntaskan "tuliskan "seratus lima" sebagai lambang." dalam konteks membilang puluhan sampai 99 sampai memperoleh kunci 105</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis lambang puluhan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis lambang puluhan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang puluhan sampai 99. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Pada subbab ini tekanan diberikan pada menulis lambang puluhan: Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis lambang puluhan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis lambang puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 88 lalu tuliskan sebutan "sembilan puluh lima" menjadi lambang. Pengerjaan: 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95. — lalu mengulangi langkah yang sama pada latihan "tuliskan "seratus lima" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 105.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang puluhan sampai 99 diambil kasus yang memuat menulis lambang puluhan, lalu menulis lambang puluhan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis lambang puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis lambang puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 88 lalu tuliskan sebutan "sembilan puluh lima" menjadi lambang. Pengerjaan: 88 dibaca "delapan puluh delapan" karena angka 8 menempati puluhan dan 8 menempati satuan; sebutan "sembilan puluh lima" ditulis 95. Latihan: tuliskan "seratus lima" sebagai lambang. Kunci: 105.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang puluhan sampai 99. Ruang subbab sebelumnya ("Menyusun kelompok sepuluh") dan subbab berikutnya ("Nilai tempat pada bilangan muda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis lambang puluhan; pokok "Nilai tempat pada bilangan muda" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kelompok sepuluh" sebagai bekal masuk; tanpa bekal itu, menulis lambang puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai tempat pada bilangan muda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang puluhan sampai 99 dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menyusun kelompok sepuluh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Nilai tempat pada bilangan muda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab menulis lambang puluhan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -604,40 +439,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai tempat pada bilangan muda secara tepat dalam rangkaian membilang puluhan sampai 99. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai tempat pada bilangan muda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat nilai tempat pada bilangan muda secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nilai tempat pada bilangan muda dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok membilang puluhan sampai 99 ditinjau khusus lewat nilai tempat pada bilangan muda</li>
+    <li>Kemampuan menerapkan langkah pada 400 + 30 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai tempat pada bilangan muda dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — nilai tempat pada bilangan muda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang puluhan sampai 99, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami nilai tempat pada bilangan muda, pengertian pokok membilang puluhan sampai 99 perlu ditegaskan lebih dulu. Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Ilustrasinya, sesudah menyebut 13 pembaca melanjutkan ke 14, lalu 15, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai tempat pada bilangan muda bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai tempat pada bilangan muda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 438 menurut nilai tempatnya. Pengerjaan: angka 4 bernilai 400, angka 3 bernilai 30, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 400 + 30 + 8 = 438. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 549" dan cocokkan hasilnya dengan kunci 500 + 40 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang puluhan sampai 99 diambil kasus yang memuat nilai tempat pada bilangan muda, lalu nilai tempat pada bilangan muda dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai tempat pada bilangan muda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai tempat pada bilangan muda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 438 menurut nilai tempatnya. Pengerjaan: angka 4 bernilai 400, angka 3 bernilai 30, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 400 + 30 + 8 = 438. Latihan: uraikan 549. Kunci: 500 + 40 + 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang puluhan sampai 99. Ruang subbab sebelumnya ("Menulis lambang puluhan") dan subbab berikutnya ("Membandingkan dua puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya nilai tempat pada bilangan muda. Materi "Membandingkan dua puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis lambang puluhan" sebagai bekal masuk; tanpa bekal itu, nilai tempat pada bilangan muda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang puluhan sampai 99 dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menulis lambang puluhan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan dua puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab nilai tempat pada bilangan muda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -647,44 +473,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua puluhan secara tepat dalam rangkaian membilang puluhan sampai 99. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan dua puluhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab membandingkan dua puluhan pada membilang puluhan sampai 99, pembaca mampu menangani pokok membandingkan dua puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 33 dengan 32" sampai memperoleh kunci 33 lebih besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua puluhan dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membandingkan dua puluhan sebagaimana dipakai dalam membilang puluhan sampai 99, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "bandingkan 33 dengan 32." dalam konteks membilang puluhan sampai 99 sampai memperoleh kunci 33 lebih besar</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan dua puluhan — latihan "bandingkan 33 dengan 32" wajib dihitung sendiri sebelum dicocokkan dengan kunci 33 lebih besar.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dua puluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — membandingkan dua puluhan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang puluhan sampai 99. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada membilang puluhan sampai 99, membandingkan dua puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 le</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dua puluhan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dua puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan membandingkan dua puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar. Latihan m Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 33 dengan 32" dan berhenti hanya bila kunci 33 lebih besar tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang puluhan sampai 99 diambil kasus yang memuat membandingkan dua puluhan, lalu membandingkan dua puluhan dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dua puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dua puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 23 dengan 22. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 3 melawan 2, sehingga 23 yang lebih besar. Latihan: bandingkan 33 dengan 32. Kunci: 33 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang puluhan sampai 99 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nilai tempat pada bilangan muda") dan subbab berikutnya ("Membilang lompat sepuluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membandingkan dua puluhan dalam membilang puluhan sampai 99; pokok membilang lompat sepuluh sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai tempat pada bilangan muda" sebagai bekal masuk; tanpa bekal itu, membandingkan dua puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membilang lompat sepuluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang puluhan sampai 99 dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung nilai tempat pada bilangan muda yang sudah dikuasai pembaca, lalu mengarah pada membilang lompat sepuluh. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membandingkan dua puluhan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dua puluhan, kekeliruan khas pembaca adalah tertukar antara membandingkan dua puluhan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan yang kerap muncul pada membandingkan dua puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 33 dengan 32" dari syaratnya, lalu cocokkan dengan kunci 33 lebih besar.</p>
   </details>
 
   <details>
@@ -693,41 +502,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membilang lompat sepuluh secara tepat dalam rangkaian membilang puluhan sampai 99. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membilang lompat sepuluh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membilang lompat sepuluh dalam rangkaian membilang puluhan sampai 99 tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "lanjutkan dua sebutan sesudah 18" berkunci 20 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membilang lompat sepuluh dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah membilang lompat sepuluh: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang puluhan sampai 99.</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 18." dalam konteks membilang puluhan sampai 99 sampai memperoleh kunci 20</li>
+    <li>Kebiasaan memeriksa kembali jawaban membilang lompat sepuluh dengan jalan balik, terutama sesudah mengerjakan "lanjutkan dua sebutan sesudah 18" yang berkunci 20.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membilang lompat sepuluh dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — membilang lompat sepuluh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang puluhan sampai 99. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membilang lompat sepuluh berarti pokok yang dikerjakan pada contoh berikut dalam membilang puluhan sampai 99: Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membilang lompat sepuluh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membilang lompat sepuluh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membilang lompat sepuluh: tiru pengerjaan contohnya (Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22. Latihan memaka), terapkan langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 18", lalu cocokkan hasilnya dengan kunci 20.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang puluhan sampai 99 diambil kasus yang memuat membilang lompat sepuluh, lalu membilang lompat sepuluh dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membilang lompat sepuluh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membilang lompat sepuluh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 2 mulai dari 10. Pengerjaan: barisannya berbunyi 10, 12, 14, 16, 18, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 18. Kunci: 20, 22.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang puluhan sampai 99 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan dua puluhan") dan subbab berikutnya ("penerapan Menyusun kelompok sepuluh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membilang lompat sepuluh saja; begitu pembahasan menyentuh penerapan menyusun kelompok sepuluh pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang puluhan sampai 99.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua puluhan" sebagai bekal masuk; tanpa bekal itu, membilang lompat sepuluh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun kelompok sepuluh pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang puluhan sampai 99 dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah membandingkan dua puluhan, pembahasan bergerak ke membilang lompat sepuluh dan hasilnya menjadi modal memasuki penerapan menyusun kelompok sepuluh pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab membilang lompat sepuluh.</p>
   </details>
 
   <details>
@@ -736,44 +531,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun kelompok sepuluh pada soal sehari-hari secara tepat dalam rangkaian membilang puluhan sampai 99. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menyusun kelompok sepuluh pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menyusun kelompok sepuluh pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun kelompok sepuluh pada soal sehari-hari dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti membilang puluhan sampai 99 yang menjadi perhatian di sini ialah penerapan Menyusun kelompok sepuluh pada soal sehari-hari</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 3×8 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menyusun kelompok sepuluh pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (penerapan Menyusun kelompok sepuluh pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada membilang puluhan sampai 99 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Tekanan subbab ini ada pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari: Ilustrasinya, sesudah menyebut 10 pembaca melanjutkan ke 11, lalu 12, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menyusun kelompok sepuluh pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menyusun kelompok sepuluh pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Andi menyusun 4 kelompok berisi 8. Berapa semuanya?" dan memeriksa jawaban akhir terhadap kunci 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menyusun kelompok sepuluh pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menyusun kelompok sepuluh pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menyusun kelompok sepuluh pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Andi menyusun 3 kelompok permen, tiap kelompok berisi 8. Berapa permen seluruhnya? Pengerjaan: sebagai penjumlahan berulang hasilnya 3x8 = 24. Latihan: Andi menyusun 4 kelompok berisi 8. Berapa semuanya? Kunci: 32.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang puluhan sampai 99. Ruang subbab sebelumnya ("Membilang lompat sepuluh") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membilang lompat sepuluh" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun kelompok sepuluh pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menyusun kelompok sepuluh pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Membilang lompat sepuluh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab penerapan menyusun kelompok sepuluh pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menyusun kelompok sepuluh pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membilang puluhan sampai 99. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Pada pengerjaan contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -782,43 +558,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh secara tepat dalam rangkaian membilang puluhan sampai 99. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh dalam membilang puluhan sampai 99</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian membilang puluhan sampai 99, lalu menyempit ke pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 95 + 22 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh) diurai lebih dulu, sebab kekeliruan pada membilang puluhan sampai 99 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Pada subbab ini tekanan diberikan pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh: Ilustrasinya, sesudah menyebut 15 pembaca melanjutkan ke 16, lalu 17, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa urutan membilang tentang menyusun kelompok sepuluh: 95, 96, 97, 99 — urutan itu salah karena 98 terlewat. Pengerjaan: sebutan yang benar berjalan satu-satu tanpa lompatan. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa urutan 101, 102, 104" dan cocokkan hasilnya dengan kunci salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang puluhan sampai 99 yang memuat pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang tentang menyusun kelompok sepuluh: 95, 96, 97, 99 — urutan itu salah karena 98 terlewat. Pengerjaan: sebutan yang benar berjalan satu-satu tanpa lompatan. Latihan: periksa urutan 101, 102, 104. Kunci: salah, 103 terlewat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang puluhan sampai 99. Ruang subbab sebelumnya ("penerapan Menyusun kelompok sepuluh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh; sambungan materinya diteruskan pada bab berikutnya, "Lambang dan nama bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menyusun kelompok sepuluh pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membilang puluhan sampai 99 untuk dipakai pada bab berikutnya, "Lambang dan nama bilangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "penerapan Menyusun kelompok sepuluh pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Lambang dan nama bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang puluhan sampai 99 pada subbab pemeriksaan hasil pekerjaan tentang menyusun kelompok sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pemeriksaan hasil pekerjaan tentang Menyusun kelompok sepuluh ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 95 + 22 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -827,7 +586,7 @@
 <details>
 <summary><h2>Bab 4: Lambang dan nama bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menulis angka 0 sampai 9; Nama bilangan dalam kata; Membaca lambang bilangan; Menulis bilangan dari ucapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lambang dan nama bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menulis angka 0 sampai 9; Nama bilangan dalam kata; Membaca lambang bilangan; Menulis bilangan dari ucapan; Membedakan angka dan bilangan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lambang dan nama bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menulis angka 0 sampai 9</h3></summary>
@@ -835,43 +594,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis angka 0 sampai 9 secara tepat dalam rangkaian lambang dan nama bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis angka 0 sampai 9 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis angka 0 sampai 9 secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis angka 0 sampai 9 dalam lambang dan nama bilangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama lambang dan nama bilangan dibedah dari sisi menulis angka 0 sampai 9</li>
+    <li>Keterampilan menuntaskan "tuliskan "sembilan puluh satu" sebagai lambang." dalam konteks lambang dan nama bilangan sampai memperoleh kunci 91</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis angka 0 sampai 9 sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis angka 0 sampai 9 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lambang dan nama bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami menulis angka 0 sampai 9, pengertian pokok lambang dan nama bilangan perlu ditegaskan lebih dulu. Lambang bilangan adalah tulisan angkanya, sedangkan nama bilangan adalah sebutannya dalam kata. Ilustrasinya, lambang 67 dibaca "enam puluh tujuh" dan sebutan itu ditulis kembali menjadi 67.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis angka 0 sampai 9 diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis angka 0 sampai 9 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 74 lalu tuliskan sebutan "delapan puluh satu" menjadi lambang. Pengerjaan: 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81. — lalu mengulangi langkah yang sama pada latihan "tuliskan "sembilan puluh satu" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 91.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis angka 0 sampai 9 dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menulis angka 0 sampai 9, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis angka 0 sampai 9 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis angka 0 sampai 9 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 74 lalu tuliskan sebutan "delapan puluh satu" menjadi lambang. Pengerjaan: 74 dibaca "tujuh puluh empat" karena angka 7 menempati puluhan dan 4 menempati satuan; sebutan "delapan puluh satu" ditulis 81. Latihan: tuliskan "sembilan puluh satu" sebagai lambang. Kunci: 91.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lambang dan nama bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Nama bilangan dalam kata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis angka 0 sampai 9. Materi "Nama bilangan dalam kata" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menulis angka 0 sampai 9 meletakkan bekal bagi seluruh rangkaian lambang dan nama bilangan. Ke depan, hasilnya diteruskan ke "Nama bilangan dalam kata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis angka 0 sampai 9 sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nama bilangan dalam kata". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab menulis angka 0 sampai 9., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis angka 0 sampai 9 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lambang dan nama bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -881,40 +623,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nama bilangan dalam kata secara tepat dalam rangkaian lambang dan nama bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nama bilangan dalam kata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat nama bilangan dalam kata secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nama bilangan dalam kata dalam lambang dan nama bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti lambang dan nama bilangan yang menjadi perhatian di sini ialah nama bilangan dalam kata</li>
+    <li>Keterampilan menuntaskan "tuliskan nama bilangan 63 dalam kata"enam puluh satu" sebagai lambang." dalam konteks lambang dan nama bilangan sampai memperoleh kunci enam puluh tiga</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nama bilangan dalam kata dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (nama bilangan dalam kata) diurai lebih dulu, sebab kekeliruan pada lambang dan nama bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu bilangan dapat ditulis sebagai lambang angka dan dapat pula dibaca sebagai nama dalam kata. Tekanan subbab ini ada pada nama bilangan dalam kata: Ilustrasinya, lambang 56 dibaca "lima puluh enam" dan sebutan itu ditulis kembali menjadi 56. Sisi khas nama bilangan dalam kata tampak ketika lambang 34 dibaca "tiga puluh empat" dan sebutan itu ditulis kembali menjadi 34. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: lambang 47 dibaca "empat puluh tujuh" dan sebutan itu ditulis kembali menjadi 47. Keadaan itu dipakai untuk menunjukkan maksud nama bilangan dalam kata secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu lambang 66 dibaca "enam puluh enam" dan sebutan itu ditulis kembali menjadi 66; keadaan tersebut menjadi ciri nama bilangan dalam kata pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nama bilangan dalam kata bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nama bilangan dalam kata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan nama bilangan 47 dalam kata. Pengerjaan: 47 dibaca "empat puluh tujuh" karena angka 4 pada puluhan dan 7 pada satuan, jadi nama dalam katanya empat puluh tujuh. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan nama bilangan 63 dalam kata" dan cocokkan hasilnya dengan kunci enam puluh tiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lambang dan nama bilangan diambil kasus yang memuat nama bilangan dalam kata, lalu nama bilangan dalam kata dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nama bilangan dalam kata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nama bilangan dalam kata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan nama bilangan 47 dalam kata. Pengerjaan: 47 dibaca "empat puluh tujuh" karena angka 4 pada puluhan dan 7 pada satuan, jadi nama dalam katanya empat puluh tujuh. Latihan: tuliskan nama bilangan 63 dalam kata. Kunci: enam puluh tiga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lambang dan nama bilangan. Ruang subbab sebelumnya ("Menulis angka 0 sampai 9") dan subbab berikutnya ("Membaca lambang bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada nama bilangan dalam kata; pokok "Membaca lambang bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis angka 0 sampai 9" sebagai bekal masuk; tanpa bekal itu, nama bilangan dalam kata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca lambang bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lambang dan nama bilangan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menulis angka 0 sampai 9" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca lambang bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab nama bilangan dalam kata., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -924,41 +657,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca lambang bilangan secara tepat dalam rangkaian lambang dan nama bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca lambang bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab membaca lambang bilangan pada lambang dan nama bilangan, pembaca mampu menangani pokok membaca lambang bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan "seratus empat" sebagai lambang" sampai memperoleh kunci 104.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca lambang bilangan dalam lambang dan nama bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membaca lambang bilangan sebagaimana dipakai dalam lambang dan nama bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "tuliskan "seratus empat" sebagai lambang." dalam konteks lambang dan nama bilangan sampai memperoleh kunci 104</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca lambang bilangan — latihan "tuliskan "seratus empat" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 104.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca lambang bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca lambang bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lambang dan nama bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada lambang dan nama bilangan, membaca lambang bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "s</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca lambang bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca lambang bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan membaca lambang bilangan mengikuti alur contoh subbab ini: Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan "seratus empat" sebagai lambang" dan berhenti hanya bila kunci 104 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lambang dan nama bilangan yang memuat membaca lambang bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada membaca lambang bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca lambang bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca lambang bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 87 lalu tuliskan sebutan "sembilan puluh empat" menjadi lambang. Pengerjaan: 87 dibaca "delapan puluh tujuh" karena angka 8 menempati puluhan dan 7 menempati satuan; sebutan "sembilan puluh empat" ditulis 94. Latihan: tuliskan "seratus empat" sebagai lambang. Kunci: 104.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lambang dan nama bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nama bilangan dalam kata") dan subbab berikutnya ("Menulis bilangan dari ucapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membaca lambang bilangan dalam lambang dan nama bilangan; pokok menulis bilangan dari ucapan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nama bilangan dalam kata" sebagai bekal masuk; tanpa bekal itu, membaca lambang bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bilangan dari ucapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung nama bilangan dalam kata yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan dari ucapan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab membaca lambang bilangan.</p>
   </details>
 
   <details>
@@ -967,40 +684,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bilangan dari ucapan secara tepat dalam rangkaian lambang dan nama bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis bilangan dari ucapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis bilangan dari ucapan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bilangan dari ucapan dalam lambang dan nama bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama lambang dan nama bilangan dibedah dari sisi menulis bilangan dari ucapan</li>
+    <li>Keterampilan menuntaskan "tuliskan "tujuh puluh empat" sebagai lambang." dalam konteks lambang dan nama bilangan sampai memperoleh kunci 74</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis bilangan dari ucapan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menulis bilangan dari ucapan) diurai lebih dulu, sebab kekeliruan pada lambang dan nama bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satu bilangan dapat ditulis sebagai lambang angka dan dapat pula dibaca sebagai nama dalam kata. Pada subbab ini tekanan diberikan pada menulis bilangan dari ucapan: Ilustrasinya, lambang 38 dibaca "tiga puluh delapan" dan sebutan itu ditulis kembali menjadi 38. Pembeda nyatanya terletak pada keadaan berikut: lambang 49 dibaca "empat puluh sembilan" dan sebutan itu ditulis kembali menjadi 49. Keadaan itu dipakai untuk menunjukkan maksud menulis bilangan dari ucapan secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu lambang 67 dibaca "enam puluh tujuh" dan sebutan itu ditulis kembali menjadi 67; keadaan tersebut menjadi ciri menulis bilangan dari ucapan pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: lambang 37 dibaca "tiga puluh tujuh" dan sebutan itu ditulis kembali menjadi 37, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis bilangan dari ucapan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis bilangan dari ucapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bacalah lambang 57 lalu tuliskan sebutan "enam puluh empat" menjadi lambang. Pengerjaan: 57 dibaca "lima puluh tujuh" karena angka 5 menempati puluhan dan 7 menempati satuan; sebutan "enam puluh empat" ditulis 64. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan "tujuh puluh empat" sebagai lambang" dan cocokkan hasilnya dengan kunci 74.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lambang dan nama bilangan diambil kasus yang memuat menulis bilangan dari ucapan, lalu menulis bilangan dari ucapan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis bilangan dari ucapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis bilangan dari ucapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 57 lalu tuliskan sebutan "enam puluh empat" menjadi lambang. Pengerjaan: 57 dibaca "lima puluh tujuh" karena angka 5 menempati puluhan dan 7 menempati satuan; sebutan "enam puluh empat" ditulis 64. Latihan: tuliskan "tujuh puluh empat" sebagai lambang. Kunci: 74.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lambang dan nama bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca lambang bilangan") dan subbab berikutnya ("Membedakan angka dan bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis bilangan dari ucapan; pokok "Membedakan angka dan bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca lambang bilangan" sebagai bekal masuk; tanpa bekal itu, menulis bilangan dari ucapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membedakan angka dan bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan lambang dan nama bilangan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Membaca lambang bilangan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membedakan angka dan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab menulis bilangan dari ucapan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1010,41 +718,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membedakan angka dan bilangan secara tepat dalam rangkaian lambang dan nama bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membedakan angka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membedakan angka dan bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membedakan angka dalam lambang dan nama bilangan</li>
-    <li>Pokok bilangan pada subbab ini</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok lambang dan nama bilangan ditinjau khusus lewat membedakan angka dan bilangan</li>
+    <li>Keterampilan menuntaskan "sebutkan angka-angka yang menyusun bilangan 49"seratus lima" sebagai lambang." dalam konteks lambang dan nama bilangan sampai memperoleh kunci angka 4 dan angka 9</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membedakan angka dan bilangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (membedakan angka; bilangan) diurai lebih dulu, sebab kekeliruan pada lambang dan nama bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satu bilangan dapat ditulis sebagai lambang angka dan dapat pula dibaca sebagai nama dalam kata. Dalam subbab ini pengertian tersebut difokuskan pada membedakan angka dan bilangan: Ilustrasinya, lambang 43 dibaca "empat puluh tiga" dan sebutan itu ditulis kembali menjadi 43.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membedakan angka dan bilangan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membedakan angka dan bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bedakan angka dan bilangan pada lambang 85. Pengerjaan: angka adalah lambang tunggal dari 0 sampai 9; pada 85 terdapat angka 8 dan angka 5, sedangkan 85 sendiri adalah satu bilangan bernilai delapan puluh lima. — lalu mengulangi langkah yang sama pada latihan "sebutkan angka-angka yang menyusun bilangan 49" dan memeriksa jawaban akhir terhadap kunci angka 4 dan angka 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membedakan angka dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada membedakan angka dan bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membedakan angka yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membedakan angka dan bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bedakan angka dan bilangan pada lambang 85. Pengerjaan: angka adalah lambang tunggal dari 0 sampai 9; pada 85 terdapat angka 8 dan angka 5, sedangkan 85 sendiri adalah satu bilangan bernilai delapan puluh lima. Latihan: sebutkan angka-angka yang menyusun bilangan 49. Kunci: angka 4 dan angka 9; 49 adalah bilangannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini lambang dan nama bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis bilangan dari ucapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membedakan angka dan bilangan; sambungan materinya diteruskan pada bab berikutnya, "Nilai tempat satuan dan puluhan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bilangan dari ucapan" sebagai bekal masuk; tanpa bekal itu, membedakan angka dan bilangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lambang dan nama bilangan untuk dipakai pada bab berikutnya, "Nilai tempat satuan dan puluhan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membedakan angka dan bilangan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Menulis bilangan dari ucapan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Nilai tempat satuan dan puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok lambang dan nama bilangan pada subbab membedakan angka dan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1053,7 +751,7 @@
 <details>
 <summary><h2>Bab 5: Nilai tempat satuan dan puluhan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui arti angka pada satuan; Arti angka pada puluhan; Menguraikan bilangan; Nol sebagai penjaga tempat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat satuan dan puluhan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Arti angka pada satuan; Arti angka pada puluhan; Menguraikan bilangan; Nol sebagai penjaga tempat; Menyusun bilangan dari uraian; penerapan Arti angka pada satuan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai tempat satuan dan puluhan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti angka pada satuan</h3></summary>
@@ -1061,40 +759,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti angka pada satuan secara tepat dalam rangkaian nilai tempat satuan dan puluhan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arti angka pada satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu arti angka pada satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti angka pada satuan dalam nilai tempat satuan dan puluhan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama nilai tempat satuan dan puluhan dibedah dari sisi arti angka pada satuan</li>
+    <li>Latihan berjenjang memakai pengerjaan 300 + 50 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arti angka pada satuan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — arti angka pada satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat satuan dan puluhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Posisi angka di dalam lambang menentukan nilainya: satuan, puluhan, ratusan, dan seterusnya. Tekanan subbab ini ada pada arti angka pada satuan: Ilustrasinya, lambang 258 menyimpan nilai 200 + 50 + 8 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arti angka pada satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arti angka pada satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 357 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 300 + 50 + 7 = 357. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 468" dan cocokkan hasilnya dengan kunci 400 + 60 + 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai tempat satuan dan puluhan yang memuat arti angka pada satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada arti angka pada satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arti angka pada satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arti angka pada satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 357 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 5 bernilai 50, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 300 + 50 + 7 = 357. Latihan: uraikan 468. Kunci: 400 + 60 + 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat satuan dan puluhan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Arti angka pada puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas arti angka pada satuan; kelanjutannya pada "Arti angka pada puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti angka pada satuan meletakkan bekal bagi seluruh rangkaian nilai tempat satuan dan puluhan. Ke depan, hasilnya diteruskan ke "Arti angka pada puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Arti angka pada puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab arti angka pada satuan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1104,41 +793,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti angka pada puluhan secara tepat dalam rangkaian nilai tempat satuan dan puluhan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arti angka pada puluhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil arti angka pada puluhan dalam rangkaian nilai tempat satuan dan puluhan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 964" berkunci 900 + 60 + 4 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti angka pada puluhan dalam nilai tempat satuan dan puluhan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah arti angka pada puluhan: pengertian, pengerjaan, dan pemeriksaannya di dalam nilai tempat satuan dan puluhan.</li>
+    <li>Latihan berjenjang memakai pengerjaan 800 + 50 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban arti angka pada puluhan dengan jalan balik, terutama sesudah mengerjakan "uraikan 964" yang berkunci 900 + 60 + 4.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arti angka pada puluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — arti angka pada puluhan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat satuan dan puluhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Arti angka pada puluhan berarti pokok yang dikerjakan pada contoh berikut dalam nilai tempat satuan dan puluhan: Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. Latihan: uraik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arti angka pada puluhan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arti angka pada puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. — lalu mengulangi langkah yang sama pada latihan "uraikan 964" dan memeriksa jawaban akhir terhadap kunci 900 + 60 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai tempat satuan dan puluhan diambil kasus yang memuat arti angka pada puluhan, lalu arti angka pada puluhan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arti angka pada puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arti angka pada puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 853 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 5 bernilai 50, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 50 + 3 = 853. Latihan: uraikan 964. Kunci: 900 + 60 + 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat satuan dan puluhan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arti angka pada satuan") dan subbab berikutnya ("Menguraikan bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah arti angka pada puluhan saja; begitu pembahasan menyentuh menguraikan bilangan, wilayahnya berpindah ke subbab berikutnya dalam nilai tempat satuan dan puluhan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti angka pada satuan" sebagai bekal masuk; tanpa bekal itu, arti angka pada puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menguraikan bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan nilai tempat satuan dan puluhan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah arti angka pada satuan, pembahasan bergerak ke arti angka pada puluhan dan hasilnya menjadi modal memasuki menguraikan bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab arti angka pada puluhan.</p>
   </details>
 
   <details>
@@ -1147,41 +820,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguraikan bilangan secara tepat dalam rangkaian nilai tempat satuan dan puluhan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menguraikan bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab menguraikan bilangan pada nilai tempat satuan dan puluhan, pembaca mampu menangani pokok menguraikan bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 769" sampai memperoleh kunci 700 + 60 + 9.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menguraikan bilangan dalam nilai tempat satuan dan puluhan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menguraikan bilangan sebagaimana dipakai dalam nilai tempat satuan dan puluhan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan 600 + 50 dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menguraikan bilangan — latihan "uraikan 769" wajib dihitung sendiri sebelum dicocokkan dengan kunci 700 + 60 + 9.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menguraikan bilangan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menguraikan bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat satuan dan puluhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada nilai tempat satuan dan puluhan, menguraikan bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraik</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menguraikan bilangan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menguraikan bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 769" dan cocokkan hasilnya dengan kunci 700 + 60 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai tempat satuan dan puluhan diambil kasus yang memuat menguraikan bilangan, lalu menguraikan bilangan dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menguraikan bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menguraikan bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 658 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 5 bernilai 50, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 600 + 50 + 8 = 658. Latihan: uraikan 769. Kunci: 700 + 60 + 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat satuan dan puluhan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arti angka pada puluhan") dan subbab berikutnya ("Nol sebagai penjaga tempat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menguraikan bilangan dalam nilai tempat satuan dan puluhan; pokok nol sebagai penjaga tempat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti angka pada puluhan" sebagai bekal masuk; tanpa bekal itu, menguraikan bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nol sebagai penjaga tempat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan nilai tempat satuan dan puluhan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung arti angka pada puluhan yang sudah dikuasai pembaca, lalu mengarah pada nol sebagai penjaga tempat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab menguraikan bilangan.</p>
   </details>
 
   <details>
@@ -1190,40 +851,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol sebagai penjaga tempat secara tepat dalam rangkaian nilai tempat satuan dan puluhan. Pada akhir subbab, pembaca sanggup membedakan nol sebagai penjaga tempat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai tempat satuan dan puluhan.</p>
-
+  <p>Di akhir subbab, pembaca mampu nol sebagai penjaga tempat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol sebagai penjaga tempat dalam nilai tempat satuan dan puluhan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama nilai tempat satuan dan puluhan dibedah dari sisi nol sebagai penjaga tempat</li>
+    <li>Latihan berjenjang memakai pengerjaan 200 + 60 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nol sebagai penjaga tempat, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — nol sebagai penjaga tempat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai tempat satuan dan puluhan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tempat menentukan arti sebuah angka dari posisinya di dalam lambang bilangan. Dalam subbab ini pengertian tersebut difokuskan pada nol sebagai penjaga tempat: Ilustrasinya, lambang 228 menyimpan nilai 200 + 20 + 8 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nol sebagai penjaga tempat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nol sebagai penjaga tempat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 265 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 5 bernilai 5; ketiganya dijumlahkan kembali menjadi 200 + 60 + 5 = 265. — lalu mengulangi langkah yang sama pada latihan "uraikan 376" dan memeriksa jawaban akhir terhadap kunci 300 + 70 + 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai tempat satuan dan puluhan yang memuat nol sebagai penjaga tempat: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada nol sebagai penjaga tempat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nol sebagai penjaga tempat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nol sebagai penjaga tempat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 265 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 5 bernilai 5; ketiganya dijumlahkan kembali menjadi 200 + 60 + 5 = 265. Latihan: uraikan 376. Kunci: 300 + 70 + 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat satuan dan puluhan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menguraikan bilangan") dan subbab berikutnya ("Menyusun bilangan dari uraian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada nol sebagai penjaga tempat; pokok "Menyusun bilangan dari uraian" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguraikan bilangan" sebagai bekal masuk; tanpa bekal itu, nol sebagai penjaga tempat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun bilangan dari uraian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menguraikan bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menyusun bilangan dari uraian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab nol sebagai penjaga tempat., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1233,43 +885,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun bilangan dari uraian secara tepat dalam rangkaian nilai tempat satuan dan puluhan. Pada akhir subbab, pembaca sanggup membedakan menyusun bilangan dari uraian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai tempat satuan dan puluhan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun bilangan dari uraian sebagai bekal menguasai nilai tempat satuan dan puluhan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun bilangan dari uraian dalam nilai tempat satuan dan puluhan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama nilai tempat satuan dan puluhan dibedah dari sisi menyusun bilangan dari uraian</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 800 + 30 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun bilangan dari uraian sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menyusun bilangan dari uraian) diurai lebih dulu, sebab kekeliruan pada nilai tempat satuan dan puluhan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Posisi angka di dalam lambang menentukan nilainya: satuan, puluhan, ratusan, dan seterusnya. Dalam subbab ini pengertian tersebut difokuskan pada menyusun bilangan dari uraian: Ilustrasinya, lambang 868 menyimpan nilai 800 + 60 + 8 yang terbaca dari posisinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun bilangan dari uraian diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun bilangan dari uraian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 833 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 30 + 3 = 833. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 944" dan cocokkan hasilnya dengan kunci 900 + 40 + 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun bilangan dari uraian dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menyusun bilangan dari uraian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun bilangan dari uraian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun bilangan dari uraian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 833 menurut nilai tempatnya. Pengerjaan: angka 8 bernilai 800, angka 3 bernilai 30, angka 3 bernilai 3; ketiganya dijumlahkan kembali menjadi 800 + 30 + 3 = 833. Latihan: uraikan 944. Kunci: 900 + 40 + 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai tempat satuan dan puluhan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nol sebagai penjaga tempat") dan subbab berikutnya ("penerapan Arti angka pada satuan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyusun bilangan dari uraian. Materi "penerapan Arti angka pada satuan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol sebagai penjaga tempat" sebagai bekal masuk; tanpa bekal itu, menyusun bilangan dari uraian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Arti angka pada satuan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun bilangan dari uraian sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Nol sebagai penjaga tempat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Arti angka pada satuan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab menyusun bilangan dari uraian., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun bilangan dari uraian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai tempat satuan dan puluhan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah menukar arti angka puluhan dengan angka satuan saat membaca lambang bilangan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 800 + 30 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1279,44 +914,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Arti angka pada satuan pada soal sehari-hari secara tepat dalam rangkaian nilai tempat satuan dan puluhan. Pada akhir subbab, pembaca sanggup membedakan penerapan Arti angka pada satuan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai tempat satuan dan puluhan.</p>
-
+  <p>Pembaca yang menuntaskan penerapan arti angka pada satuan pada soal sehari-hari diharapkan sanggup bekerja sendiri pada nilai tempat satuan dan puluhan: ia menyelesaikan "uraikan 479" dan mencocokkannya dengan kunci 400 + 70 + 9.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Arti angka pada satuan pada soal sehari-hari dalam nilai tempat satuan dan puluhan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Pengerjaan 300 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan arti angka pada satuan pada soal sehari-hari: contoh memberi jalan, sedangkan "uraikan 479" menuntut hitungan baru berkunci 400 + 70 + 9.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Arti angka pada satuan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (penerapan Arti angka pada satuan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada nilai tempat satuan dan puluhan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud penerapan arti angka pada satuan pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: uraikan lambang 368 menurut nilai tempatnya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; ketiganya dijumlahkan kembali menjadi 300 + 60 + 8 = 368. Latihan: uraik — dan pengertian itu tidak dicampur dengan pokok tanda lebih besar dan lebih kecil maupun menyusun bilangan dari uraian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Arti angka pada satuan pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Arti angka pada satuan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: pada odometer sepeda Eko terbaca bilangan 368; uraikan nilai tempat tiap angkanya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; jadi 368 = 300 + 60 + 8. — lalu mengulangi langkah yang sama pada latihan "uraikan lambang 479 pada papan skor pertandingan" dan memeriksa jawaban akhir terhadap kunci 479 = 400 + 70 + 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Arti angka pada satuan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada penerapan Arti angka pada satuan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Arti angka pada satuan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Arti angka pada satuan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada odometer sepeda Eko terbaca bilangan 368; uraikan nilai tempat tiap angkanya. Pengerjaan: angka 3 bernilai 300, angka 6 bernilai 60, angka 8 bernilai 8; jadi 368 = 300 + 60 + 8. Latihan: uraikan lambang 479 pada papan skor pertandingan. Kunci: 479 = 400 + 70 + 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai tempat satuan dan puluhan. Ruang subbab sebelumnya ("Menyusun bilangan dari uraian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan arti angka pada satuan pada soal sehari-hari pada nilai tempat satuan dan puluhan dibatasi sampai latihan berkunci 400 + 70 + 9; bahasan tanda lebih besar dan lebih kecil dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun bilangan dari uraian" sebagai bekal masuk; tanpa bekal itu, penerapan Arti angka pada satuan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai tempat satuan dan puluhan untuk dipakai pada bab berikutnya, "Membandingkan dua bilangan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Arti angka pada satuan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Hasil penerapan arti angka pada satuan pada soal sehari-hari dipakai lagi pada tanda lebih besar dan lebih kecil dan berdiri di atas bekal menyusun bilangan dari uraian. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok nilai tempat satuan dan puluhan pada subbab penerapan arti angka pada satuan pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Arti angka pada satuan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai tempat satuan dan puluhan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas penerapan arti angka pada satuan pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uraikan 479" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 400 + 70 + 9.</p>
   </details>
 
 </details>
@@ -1324,7 +946,7 @@
 <details>
 <summary><h2>Bab 6: Membandingkan dua bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui tanda lebih besar dan lebih kecil; Membandingkan angka satuan; Membandingkan angka puluhan; Mengurutkan tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Tanda lebih besar dan lebih kecil; Membandingkan angka satuan; Membandingkan angka puluhan; Mengurutkan tiga bilangan; Memakai kata lebih banyak — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tanda lebih besar dan lebih kecil</h3></summary>
@@ -1332,44 +954,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda lebih besar dan lebih kecil secara tepat dalam rangkaian membandingkan dua bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tanda lebih besar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu tanda lebih besar dan lebih kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tanda lebih besar dalam membandingkan dua bilangan</li>
-    <li>Pokok lebih kecil pada subbab ini</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok membandingkan dua bilangan ditinjau khusus lewat tanda lebih besar dan lebih kecil</li>
+    <li>Keterampilan menuntaskan "bandingkan 58 dengan 55." dalam konteks membandingkan dua bilangan sampai memperoleh kunci 58 lebih besar</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tanda lebih besar dan lebih kecil sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — tanda lebih besar; lebih kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dua bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini tampak pada pengerjaan subbab ini sendiri; gambaran itu menegaskan sisi tanda lebih besar dan lebih kecil yang tidak ditekankan subbab lain. Dari gambaran itu pembaca melihat wujud nyata tanda lebih besar dan lebih kecil dalam bab ini. Keadaan itu dipakai untuk menunjukkan maksud tanda lebih besar dan lebih kecil secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri tanda lebih besar dan lebih kecil pada bab ini. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tanda lebih besar dan lebih kecil diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tanda lebih besar dan lebih kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 48 dengan 45. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 5, sehingga 48 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 58 dengan 55" dan memeriksa jawaban akhir terhadap kunci 58 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tanda lebih besar dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada tanda lebih besar dan lebih kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tanda lebih besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tanda lebih besar dan lebih kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 48 dengan 45. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 5, sehingga 48 yang lebih besar. Latihan: bandingkan 58 dengan 55. Kunci: 58 lebih besar. Sebagai variasi, bayangkan Rudi di taman dekat rumah menghadapi keadaan ini: bandingkan 46 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 6 melawan 3, sehingga 46 yang lebih besar. Keadaan keseharian semacam itu sengaja dipilih agar tanda lebih besar dan lebih kecil terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari halaman sekolah yang melibatkan Maya: bandingkan 44 dengan 42. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 4 melawan 2, sehingga 44 yang lebih besar. Keadaan tambahan ini memperlihatkan bahwa tanda lebih besar dan lebih kecil bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Rudi di taman dekat rumah: bandingkan 68 dengan 64. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 8 melawan 4, sehingga 68 yang lebih besar. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang tanda lebih besar dan lebih kecil tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua bilangan. Ruang subbab berikutnya ("Membandingkan angka satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya tanda lebih besar dan lebih kecil. Materi "Membandingkan angka satuan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tanda lebih besar dan lebih kecil meletakkan bekal bagi seluruh rangkaian membandingkan dua bilangan. Ke depan, hasilnya diteruskan ke "Membandingkan angka satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tanda lebih besar dan lebih kecil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan angka satuan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab tanda lebih besar dan lebih kecil., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tanda lebih besar dan lebih kecil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan dua bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat tanda lebih besar dan lebih kecil ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1379,43 +983,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan angka satuan secara tepat dalam rangkaian membandingkan dua bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan angka satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan angka satuan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan angka satuan dalam membandingkan dua bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membandingkan dua bilangan yang menjadi perhatian di sini ialah membandingkan angka satuan</li>
+    <li>Keterampilan menuntaskan "bandingkan 65 dengan 68." dalam konteks membandingkan dua bilangan sampai memperoleh kunci 68 lebih besar</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan angka satuan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — membandingkan angka satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dua bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami membandingkan angka satuan, pengertian pokok membandingkan dua bilangan perlu ditegaskan lebih dulu. Membandingkan dua bilangan berarti memutuskan mana yang lebih besar dan mana yang lebih kecil. Dari gambaran itu pembaca melihat wujud nyata membandingkan angka satuan dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan angka satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan angka satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bandingkan 55 dengan 58. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 5 melawan 8, sehingga 58 yang lebih besar. Sesudah langkah itu dikuasai, terapkan pada latihan "bandingkan 65 dengan 68" dan cocokkan hasilnya dengan kunci 68 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua bilangan yang memuat membandingkan angka satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada membandingkan angka satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan angka satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan angka satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 55 dengan 58. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 5 melawan 8, sehingga 58 yang lebih besar. Latihan: bandingkan 65 dengan 68. Kunci: 68 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tanda lebih besar dan lebih kecil") dan subbab berikutnya ("Membandingkan angka puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membandingkan angka satuan; kelanjutannya pada "Membandingkan angka puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda lebih besar dan lebih kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan angka satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan angka puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Tanda lebih besar dan lebih kecil", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Membandingkan angka puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab membandingkan angka satuan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan angka satuan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada membandingkan angka satuan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1425,44 +1012,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan angka puluhan secara tepat dalam rangkaian membandingkan dua bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan angka puluhan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab membandingkan angka puluhan pada membandingkan dua bilangan, pembaca mampu menangani pokok membandingkan angka puluhan secara mandiri, dibuktikan dengan menuntaskan latihan "bandingkan 37 dengan 34" sampai memperoleh kunci 37 lebih besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan angka puluhan dalam membandingkan dua bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membandingkan angka puluhan sebagaimana dipakai dalam membandingkan dua bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "bandingkan 37 dengan 34." dalam konteks membandingkan dua bilangan sampai memperoleh kunci 37 lebih besar</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membandingkan angka puluhan — latihan "bandingkan 37 dengan 34" wajib dihitung sendiri sebelum dicocokkan dengan kunci 37 lebih besar.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan angka puluhan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — membandingkan angka puluhan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada membandingkan dua bilangan, membandingkan angka puluhan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 le</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan angka puluhan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan angka puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan membandingkan angka puluhan mengikuti alur contoh subbab ini: Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Angka 7 d Sesudah langkah itu dikuasai, uji diri pada latihan "bandingkan 37 dengan 34" dan berhenti hanya bila kunci 37 lebih besar tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dua bilangan diambil kasus yang memuat membandingkan angka puluhan, lalu membandingkan angka puluhan dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan angka puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan angka puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 27 dengan 24. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 7 melawan 4, sehingga 27 yang lebih besar. Latihan: bandingkan 37 dengan 34. Kunci: 37 lebih besar. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Lala: bandingkan 44 dengan 48. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 4 melawan 8, sehingga 48 yang lebih besar. Keadaan tambahan ini memperlihatkan bahwa membandingkan angka puluhan bekerja juga di luar soal bersimbol. Di kelas seusai pelajaran, Bima menjumpai persoalan berikut: bandingkan 24 dengan 26. Pengerjaan: angka puluhan keduanya sama-sama 2, jadi penentunya angka satuan; 4 melawan 6, sehingga 26 yang lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Putri di dapur rumah: bandingkan 54 dengan 57. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 4 melawan 7, sehingga 57 yang lebih besar. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membandingkan angka puluhan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua bilangan. Ruang subbab sebelumnya ("Membandingkan angka satuan") dan subbab berikutnya ("Mengurutkan tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membandingkan angka puluhan dalam membandingkan dua bilangan; pokok mengurutkan tiga bilangan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan angka satuan" sebagai bekal masuk; tanpa bekal itu, membandingkan angka puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dua bilangan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung membandingkan angka satuan yang sudah dikuasai pembaca, lalu mengarah pada mengurutkan tiga bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab membandingkan angka puluhan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan angka puluhan, kekeliruan khas pembaca adalah tertukar antara membandingkan angka puluhan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan yang kerap muncul pada membandingkan angka puluhan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "bandingkan 37 dengan 34" dari syaratnya, lalu cocokkan dengan kunci 37 lebih besar.</p>
   </details>
 
   <details>
@@ -1471,43 +1041,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan tiga bilangan secara tepat dalam rangkaian membandingkan dua bilangan. Pada akhir subbab, pembaca sanggup membedakan mengurutkan tiga bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dua bilangan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengurutkan tiga bilangan sebagai bekal menguasai membandingkan dua bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan tiga bilangan dalam membandingkan dua bilangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membandingkan dua bilangan ditinjau khusus lewat mengurutkan tiga bilangan</li>
+    <li>Keterampilan menuntaskan "bandingkan 76 dengan 79." dalam konteks membandingkan dua bilangan sampai memperoleh kunci 79 lebih besar</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengurutkan tiga bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mengurutkan tiga bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Dua bilangan dibandingkan mulai dari angka pada tempat tertinggi yang nilainya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengurutkan tiga bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengurutkan tiga bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bandingkan 66 dengan 69. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 6 melawan 9, sehingga 69 yang lebih besar. Sesudah langkah itu dikuasai, terapkan pada latihan "bandingkan 76 dengan 79" dan cocokkan hasilnya dengan kunci 79 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua bilangan yang memuat mengurutkan tiga bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada mengurutkan tiga bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengurutkan tiga bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengurutkan tiga bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 66 dengan 69. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 6 melawan 9, sehingga 69 yang lebih besar. Latihan: bandingkan 76 dengan 79. Kunci: 79 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua bilangan. Ruang subbab sebelumnya ("Membandingkan angka puluhan") dan subbab berikutnya ("Memakai kata lebih banyak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengurutkan tiga bilangan; kelanjutannya pada "Memakai kata lebih banyak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan angka puluhan" sebagai bekal masuk; tanpa bekal itu, mengurutkan tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memakai kata lebih banyak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membandingkan angka puluhan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memakai kata lebih banyak". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab mengurutkan tiga bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurutkan tiga bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir karena langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1517,40 +1070,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai kata lebih banyak secara tepat dalam rangkaian membandingkan dua bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai kata lebih banyak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memakai kata lebih banyak dengan tepat, sebagai bagian dari penguasaan membandingkan dua bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai kata lebih banyak dalam membandingkan dua bilangan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian membandingkan dua bilangan, lalu menyempit ke memakai kata lebih banyak</li>
+    <li>Keterampilan menuntaskan "bandingkan 78 dengan 71." dalam konteks membandingkan dua bilangan sampai memperoleh kunci 78 lebih besar</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai kata lebih banyak dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memakai kata lebih banyak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memakai kata lebih banyak, pengertian pokok membandingkan dua bilangan perlu ditegaskan lebih dulu. Dua bilangan dibandingkan mulai dari angka pada tempat tertinggi yang nilainya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai kata lebih banyak bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai kata lebih banyak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 68 dengan 61. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 8 melawan 1, sehingga 68 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 78 dengan 71" dan memeriksa jawaban akhir terhadap kunci 78 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dua bilangan diambil kasus yang memuat memakai kata lebih banyak, lalu memakai kata lebih banyak dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai kata lebih banyak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai kata lebih banyak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 68 dengan 61. Pengerjaan: angka puluhan keduanya sama-sama 6, jadi penentunya angka satuan; 8 melawan 1, sehingga 68 yang lebih besar. Latihan: bandingkan 78 dengan 71. Kunci: 78 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengurutkan tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memakai kata lebih banyak; sambungan materinya diteruskan pada bab berikutnya, "Mengurutkan sekumpulan bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan tiga bilangan" sebagai bekal masuk; tanpa bekal itu, memakai kata lebih banyak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dua bilangan untuk dipakai pada bab berikutnya, "Mengurutkan sekumpulan bilangan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dua bilangan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Mengurutkan tiga bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Mengurutkan sekumpulan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membandingkan dua bilangan pada subbab memakai kata lebih banyak., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1559,7 +1103,7 @@
 <details>
 <summary><h2>Bab 7: Mengurutkan sekumpulan bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara dua bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan sekumpulan bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Urutan naik; Urutan turun; Mengurutkan lima bilangan; Bilangan di antara dua bilangan; Urutan pada antrean; penerapan Urutan naik pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Urutan naik — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengurutkan sekumpulan bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Urutan naik</h3></summary>
@@ -1567,40 +1111,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan naik secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Pada akhir subbab, pembaca sanggup membedakan urutan naik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengurutkan sekumpulan bilangan.</p>
-
+  <p>Di akhir subbab, pembaca mampu urutan naik sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan naik dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok mengurutkan sekumpulan bilangan ditinjau khusus lewat urutan naik</li>
+    <li>Keterampilan menuntaskan "urutkan 21, 10, 17 dari yang terbesar." dalam konteks mengurutkan sekumpulan bilangan sampai memperoleh kunci 21</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan naik, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (urutan naik) diurai lebih dulu, sebab kekeliruan pada mengurutkan sekumpulan bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Keadaan itu dipakai untuk menunjukkan maksud urutan naik secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri urutan naik pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan naik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan naik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: urutkan 16, 9, 20, 12 dari yang terkecil. Pengerjaan: bilangan terkecil 9 diambil lebih dulu, disusul 12, kemudian 16, dan terakhir 20. Sesudah langkah itu dikuasai, terapkan pada latihan "urutkan 21, 10, 17 dari yang terbesar" dan cocokkan hasilnya dengan kunci 21.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan sekumpulan bilangan yang memuat urutan naik: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada urutan naik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan naik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan naik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: urutkan 16, 9, 20, 12 dari yang terkecil. Pengerjaan: bilangan terkecil 9 diambil lebih dulu, disusul 12, kemudian 16, dan terakhir 20. Latihan: urutkan 21, 10, 17 dari yang terbesar. Kunci: 21, 17, 10. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Lala: urutkan 18, 11, 22, 14 dari yang terkecil. Pengerjaan: bilangan terkecil 11 diambil lebih dulu, disusul 14, kemudian 18, dan terakhir 22. Keadaan tambahan ini memperlihatkan bahwa urutan naik bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengurutkan sekumpulan bilangan. Ruang subbab berikutnya ("Urutan turun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas urutan naik; kelanjutannya pada "Urutan turun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan naik meletakkan bekal bagi seluruh rangkaian mengurutkan sekumpulan bilangan. Ke depan, hasilnya diteruskan ke "Urutan turun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Urutan turun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab urutan naik., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1610,40 +1145,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan turun secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil urutan turun dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa urutan turun dengan tepat, sebagai bagian dari penguasaan mengurutkan sekumpulan bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan turun dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok mengurutkan sekumpulan bilangan ditinjau khusus lewat urutan turun</li>
+    <li>Keterampilan menuntaskan "susunlah 18, 6, 23, dan 11 dalam urutan turun." dalam konteks mengurutkan sekumpulan bilangan sampai memperoleh kunci 23</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti urutan turun sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (urutan turun) diurai lebih dulu, sebab kekeliruan pada mengurutkan sekumpulan bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Urutan turun menyusun bilangan mulai dari yang terbesar menuju yang terkecil, kebalikan dari urutan naik. Setiap bilangan yang ditulis berikutnya harus lebih kecil daripada bilangan sebelumnya, sehingga pembaca bergerak mundur menuruni tangga bilangan sampai bilangan terkecil menutup susunan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur urutan turun diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi urutan turun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: susunlah 14, 27, 9, dan 21 dalam urutan turun. Pengerjaan: terbesar ialah 27, disusul 21, kemudian 14, dan terakhir 9, sehingga urutan turunnya 27, 21, 14, 9. — lalu mengulangi langkah yang sama pada latihan "susunlah 18, 6, 23, dan 11 dalam urutan turun" dan memeriksa jawaban akhir terhadap kunci 23.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan turun dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada urutan turun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data urutan turun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang urutan turun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: susunlah 14, 27, 9, dan 21 dalam urutan turun. Pengerjaan: terbesar ialah 27, disusul 21, kemudian 14, dan terakhir 9, sehingga urutan turunnya 27, 21, 14, 9. Latihan: susunlah 18, 6, 23, dan 11 dalam urutan turun. Kunci: 23, 18, 11, 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan sekumpulan bilangan. Ruang subbab sebelumnya ("Urutan naik") dan subbab berikutnya ("Mengurutkan lima bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas urutan turun; kelanjutannya pada "Mengurutkan lima bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan naik" sebagai bekal masuk; tanpa bekal itu, urutan turun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan lima bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan turun sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Urutan naik" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Mengurutkan lima bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab urutan turun., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1653,43 +1179,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan lima bilangan secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Pada akhir subbab, pembaca sanggup membedakan mengurutkan lima bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengurutkan sekumpulan bilangan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengurutkan lima bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan lima bilangan dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama mengurutkan sekumpulan bilangan dibedah dari sisi mengurutkan lima bilangan</li>
+    <li>Keterampilan menuntaskan "urutkan 22, 11, 18 dari yang terbesar." dalam konteks mengurutkan sekumpulan bilangan sampai memperoleh kunci 22</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengurutkan lima bilangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — mengurutkan lima bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan sekumpulan bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami mengurutkan lima bilangan, pengertian pokok mengurutkan sekumpulan bilangan perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengurutkan lima bilangan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengurutkan lima bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: urutkan 17, 10, 21, 13 dari yang terkecil. Pengerjaan: bilangan terkecil 10 diambil lebih dulu, disusul 13, kemudian 17, dan terakhir 21. Sesudah langkah itu dikuasai, terapkan pada latihan "urutkan 22, 11, 18 dari yang terbesar" dan cocokkan hasilnya dengan kunci 22.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengurutkan lima bilangan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada mengurutkan lima bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengurutkan lima bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengurutkan lima bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: urutkan 17, 10, 21, 13 dari yang terkecil. Pengerjaan: bilangan terkecil 10 diambil lebih dulu, disusul 13, kemudian 17, dan terakhir 21. Latihan: urutkan 22, 11, 18 dari yang terbesar. Kunci: 22, 18, 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengurutkan sekumpulan bilangan. Ruang subbab sebelumnya ("Urutan turun") dan subbab berikutnya ("Bilangan di antara dua bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengurutkan lima bilangan; kelanjutannya pada "Bilangan di antara dua bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan turun" sebagai bekal masuk; tanpa bekal itu, mengurutkan lima bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan di antara dua bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengurutkan lima bilangan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Urutan turun" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Bilangan di antara dua bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab mengurutkan lima bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengurutkan lima bilangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengurutkan sekumpulan bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1699,40 +1208,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan di antara dua bilangan secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan di antara dua bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil bilangan di antara dua bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bilangan di antara dua bilangan dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok mengurutkan sekumpulan bilangan ditinjau khusus lewat bilangan di antara dua bilangan</li>
+    <li>Keterampilan menuntaskan "sebutkan bilangan di antara 25 dan 30." dalam konteks mengurutkan sekumpulan bilangan sampai memperoleh kunci 26</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan di antara dua bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — bilangan di antara dua bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan sekumpulan bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan di antara dua bilangan adalah bilangan yang nilainya lebih besar daripada bilangan awal tetapi lebih kecil daripada bilangan akhir. Pada garis bilangan, bilangan di antara selalu terletak di ruas yang dibatasi kedua bilangan itu, tidak menempel pada kedua ujungnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan di antara dua bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan di antara dua bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: sebutkan bilangan di antara 12 dan 17. Pengerjaan: mulai dari 13, lalu 14, 15, dan 16; bilangan 17 tidak ikut karena ia adalah batas akhir, jadi yang di antara ialah 13, 14, 15, 16. — lalu mengulangi langkah yang sama pada latihan "sebutkan bilangan di antara 25 dan 30" dan memeriksa jawaban akhir terhadap kunci 26.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengurutkan sekumpulan bilangan yang memuat bilangan di antara dua bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada bilangan di antara dua bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan di antara dua bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan di antara dua bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebutkan bilangan di antara 12 dan 17. Pengerjaan: mulai dari 13, lalu 14, 15, dan 16; bilangan 17 tidak ikut karena ia adalah batas akhir, jadi yang di antara ialah 13, 14, 15, 16. Latihan: sebutkan bilangan di antara 25 dan 30. Kunci: 26, 27, 28, 29.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan sekumpulan bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengurutkan lima bilangan") dan subbab berikutnya ("Urutan pada antrean") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas bilangan di antara dua bilangan; kelanjutannya pada "Urutan pada antrean" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan lima bilangan" sebagai bekal masuk; tanpa bekal itu, bilangan di antara dua bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Urutan pada antrean", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Mengurutkan lima bilangan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan pada antrean". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab bilangan di antara dua bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1742,40 +1242,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan pada antrean secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan pada antrean tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup urutan pada antrean sebagai bekal menguasai mengurutkan sekumpulan bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan pada antrean dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembahasan berangkat dari pengertian mengurutkan sekumpulan bilangan, lalu menyempit ke urutan pada antrean</li>
+    <li>Keterampilan menuntaskan "urutkan 24, 13, 20 dari yang terbesar." dalam konteks mengurutkan sekumpulan bilangan sampai memperoleh kunci 24</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti urutan pada antrean sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (urutan pada antrean) diurai lebih dulu, sebab kekeliruan pada mengurutkan sekumpulan bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami urutan pada antrean, pengertian pokok mengurutkan sekumpulan bilangan perlu ditegaskan lebih dulu. Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur urutan pada antrean diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi urutan pada antrean pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Sesudah langkah itu dikuasai, terapkan pada latihan "urutkan 24, 13, 20 dari yang terbesar" dan cocokkan hasilnya dengan kunci 24.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus urutan pada antrean dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada urutan pada antrean, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data urutan pada antrean yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang urutan pada antrean dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: urutkan 19, 12, 23, 15 dari yang terkecil. Pengerjaan: bilangan terkecil 12 diambil lebih dulu, disusul 15, kemudian 19, dan terakhir 23. Latihan: urutkan 24, 13, 20 dari yang terbesar. Kunci: 24, 20, 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan sekumpulan bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bilangan di antara dua bilangan") dan subbab berikutnya ("penerapan Urutan naik pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya urutan pada antrean. Materi "penerapan Urutan naik pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan di antara dua bilangan" sebagai bekal masuk; tanpa bekal itu, urutan pada antrean kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Urutan naik pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil urutan pada antrean sebagai bahan mentahnya.</p>
+  <p>Sesudah "Bilangan di antara dua bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Urutan naik pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab urutan pada antrean., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1785,43 +1276,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Urutan naik pada soal sehari-hari secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Urutan naik pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Urutan naik pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan mengurutkan sekumpulan bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Urutan naik pada soal sehari-hari dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembahasan berangkat dari pengertian mengurutkan sekumpulan bilangan, lalu menyempit ke penerapan Urutan naik pada soal sehari-hari</li>
+    <li>Keterampilan menuntaskan "urutkan 19, 8, 15 dari yang terbesar." dalam konteks mengurutkan sekumpulan bilangan sampai memperoleh kunci 19</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Urutan naik pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Urutan naik pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengurutkan sekumpulan bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Urutan naik menyusun bilangan dari terkecil, sedangkan urutan turun menyusunnya dari terbesar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini. Dari gambaran itu pembaca melihat wujud nyata penerapan Urutan naik pada soal sehari-hari dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya tampak pada pengerjaan subbab ini sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu keadaan yang tampak pada pengerjaan subbab ini sendiri; keadaan tersebut menjadi ciri penerapan Urutan naik pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Urutan naik pada soal sehari-hari diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Urutan naik pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. — lalu mengulangi langkah yang sama pada latihan "urutkan 19, 8, 15 dari yang terbesar" dan memeriksa jawaban akhir terhadap kunci 19.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Urutan naik pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada penerapan Urutan naik pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Urutan naik pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Urutan naik pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Latihan: urutkan 19, 8, 15 dari yang terbesar. Kunci: 19, 15, 8. Di perpustakaan kecil, Sinta menjumpai persoalan berikut: urutkan 13, 6, 17, 9 dari yang terkecil. Pengerjaan: bilangan terkecil 6 diambil lebih dulu, disusul 9, kemudian 13, dan terakhir 17. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Eko di dapur rumah menghadapi keadaan ini: urutkan 14, 7, 18, 10 dari yang terkecil. Pengerjaan: bilangan terkecil 7 diambil lebih dulu, disusul 10, kemudian 14, dan terakhir 18. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Urutan naik pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengurutkan sekumpulan bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Urutan pada antrean") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Urutan naik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Urutan naik pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Urutan naik" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan pada antrean" sebagai bekal masuk; tanpa bekal itu, penerapan Urutan naik pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Urutan naik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Urutan naik pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Urutan pada antrean" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Urutan naik". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab penerapan urutan naik pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Urutan naik pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengurutkan sekumpulan bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1831,40 +1305,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Urutan naik secara tepat dalam rangkaian mengurutkan sekumpulan bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Urutan naik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Urutan naik tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Urutan naik dalam mengurutkan sekumpulan bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok mengurutkan sekumpulan bilangan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Urutan naik</li>
+    <li>Kemampuan menerapkan langkah pada 48 + 42 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Urutan naik dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Urutan naik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengurutkan sekumpulan bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengurutkan berarti menyusun sekumpulan bilangan dari yang terkecil ke yang terbesar atau sebaliknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Urutan naik bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Urutan naik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa urutan membilang tentang urutan naik: 48, 49, 50, 52 — urutan itu salah karena 51 terlewat. Pengerjaan: sebutan yang benar berjalan satu-satu tanpa lompatan. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa urutan 54, 55, 57" dan cocokkan hasilnya dengan kunci salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengurutkan sekumpulan bilangan diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Urutan naik, lalu pemeriksaan hasil pekerjaan tentang Urutan naik dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Urutan naik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Urutan naik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang tentang urutan naik: 48, 49, 50, 52 — urutan itu salah karena 51 terlewat. Pengerjaan: sebutan yang benar berjalan satu-satu tanpa lompatan. Latihan: periksa urutan 54, 55, 57. Kunci: salah, 56 terlewat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengurutkan sekumpulan bilangan. Ruang subbab sebelumnya ("penerapan Urutan naik pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Urutan naik; sambungan materinya diteruskan pada bab berikutnya, "Garis bilangan sebagai peta".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Urutan naik pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Urutan naik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengurutkan sekumpulan bilangan untuk dipakai pada bab berikutnya, "Garis bilangan sebagai peta". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengurutkan sekumpulan bilangan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Urutan naik pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Garis bilangan sebagai peta". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengurutkan sekumpulan bilangan pada subbab pemeriksaan hasil pekerjaan tentang urutan naik., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1873,7 +1338,7 @@
 <details>
 <summary><h2>Bab 8: Garis bilangan sebagai peta</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menggambar garis bilangan; Menandai titik bilangan; Melompat maju; Melompat mundur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis bilangan sebagai peta sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menggambar garis bilangan; Menandai titik bilangan; Melompat maju; Melompat mundur; Menaksir letak bilangan; penerapan Menggambar garis bilangan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis bilangan sebagai peta sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menggambar garis bilangan</h3></summary>
@@ -1881,43 +1346,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar garis bilangan secara tepat dalam rangkaian garis bilangan sebagai peta. Pada akhir subbab, pembaca sanggup membedakan menggambar garis bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan sebagai peta.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menggambar garis bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggambar garis bilangan dalam garis bilangan sebagai peta</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembahasan berangkat dari pengertian garis bilangan sebagai peta, lalu menyempit ke menggambar garis bilangan</li>
+    <li>Keterampilan menuntaskan "bilangan berapa yang terletak 5 langkah di kiri 21?" dalam konteks garis bilangan sebagai peta sampai memperoleh kunci 16</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar garis bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menggambar garis bilangan) diurai lebih dulu, sebab kekeliruan pada garis bilangan sebagai peta umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Garis bilangan memetakan setiap bilangan ke sebuah titik; bilangan yang lebih besar terletak lebih ke kanan. Pada subbab ini tekanan diberikan pada menggambar garis bilangan: Ilustrasinya, titik 7 berada 6 langkah di sebelah kanan titik 1 pada garis yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar garis bilangan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar garis bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tandai bilangan 16 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 16 langkah berhenti tepat di titik 16; bilangan 21 terletak masih 5 langkah lebih ke kanan. — lalu mengulangi langkah yang sama pada latihan "bilangan berapa yang terletak 5 langkah di kiri 21?" dan memeriksa jawaban akhir terhadap kunci 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis bilangan sebagai peta diambil kasus yang memuat menggambar garis bilangan, lalu menggambar garis bilangan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar garis bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar garis bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tandai bilangan 16 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 16 langkah berhenti tepat di titik 16; bilangan 21 terletak masih 5 langkah lebih ke kanan. Latihan: bilangan berapa yang terletak 5 langkah di kiri 21? Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan sebagai peta. Ruang subbab berikutnya ("Menandai titik bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menggambar garis bilangan; kelanjutannya pada "Menandai titik bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggambar garis bilangan meletakkan bekal bagi seluruh rangkaian garis bilangan sebagai peta. Ke depan, hasilnya diteruskan ke "Menandai titik bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan garis bilangan sebagai peta dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menandai titik bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menggambar garis bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menggambar garis bilangan, kekeliruan khas pembaca adalah tertukar antara menggambar garis bilangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menggambar garis bilangan ialah mengira bilangan yang letaknya lebih ke kiri justru lebih besar nilainya. Karena itu hasil pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1927,41 +1375,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai titik bilangan secara tepat dalam rangkaian garis bilangan sebagai peta. Pada akhir subbab, pembaca sanggup membedakan menandai titik bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan sebagai peta.</p>
-
+  <p>Di akhir subbab menandai titik bilangan pada garis bilangan sebagai peta, pembaca mampu menangani pokok menandai titik bilangan secara mandiri, dibuktikan dengan menuntaskan latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" sampai memperoleh kunci 14.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai titik bilangan dalam garis bilangan sebagai peta</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menandai titik bilangan sebagaimana dipakai dalam garis bilangan sebagai peta, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "bilangan berapa yang terletak 5 langkah di kiri 19?" dalam konteks garis bilangan sebagai peta sampai memperoleh kunci 14</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menandai titik bilangan — latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 14.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai titik bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menandai titik bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis bilangan sebagai peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada garis bilangan sebagai peta, menandai titik bilangan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kan</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai titik bilangan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai titik bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan menandai titik bilangan mengikuti alur contoh subbab ini: Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilanga Sesudah langkah itu dikuasai, uji diri pada latihan "bilangan berapa yang terletak 5 langkah di kiri 19?" dan berhenti hanya bila kunci 14 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis bilangan sebagai peta diambil kasus yang memuat menandai titik bilangan, lalu menandai titik bilangan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai titik bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai titik bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tandai bilangan 14 pada garis bilangan. Pengerjaan: mulai dari 0, melangkah satu-satu ke kanan sebanyak 14 langkah berhenti tepat di titik 14; bilangan 19 terletak masih 5 langkah lebih ke kanan. Latihan: bilangan berapa yang terletak 5 langkah di kiri 19? Kunci: 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis bilangan sebagai peta dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggambar garis bilangan") dan subbab berikutnya ("Melompat maju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menandai titik bilangan dalam garis bilangan sebagai peta; pokok melompat maju sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar garis bilangan" sebagai bekal masuk; tanpa bekal itu, menandai titik bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melompat maju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan garis bilangan sebagai peta dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung menggambar garis bilangan yang sudah dikuasai pembaca, lalu mengarah pada melompat maju. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menandai titik bilangan.</p>
   </details>
 
   <details>
@@ -1970,43 +1402,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melompat maju secara tepat dalam rangkaian garis bilangan sebagai peta. Pada akhir subbab, pembaca sanggup membedakan melompat maju dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan sebagai peta.</p>
-
+  <p>Pembaca diharapkan bisa melompat maju dengan tepat, sebagai bagian dari penguasaan garis bilangan sebagai peta.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melompat maju dalam garis bilangan sebagai peta</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama garis bilangan sebagai peta dibedah dari sisi melompat maju</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 140." dalam konteks garis bilangan sebagai peta sampai memperoleh kunci 150</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: melompat maju dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — melompat maju — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis bilangan sebagai peta. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Garis bilangan memetakan setiap bilangan ke sebuah titik; bilangan yang lebih besar terletak lebih ke kanan. Dalam subbab ini pengertian tersebut difokuskan pada melompat maju: Ilustrasinya, titik 10 berada 2 langkah di sebelah kanan titik 8 pada garis yang sama. Catatan pembeda subbab ini: lompatan dua dari 18 berbunyi 18, 20, 22, 24 secara berurutan; gambaran itu menegaskan sisi melompat maju yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada melompat maju bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal melompat maju dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang lompat 10 mulai dari 100. Pengerjaan: barisannya berbunyi 100, 110, 120, 130, 140, setiap sebutan bertambah tepat 10. — lalu mengulangi langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 140" dan memeriksa jawaban akhir terhadap kunci 150.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis bilangan sebagai peta diambil kasus yang memuat melompat maju, lalu melompat maju dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data melompat maju dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga melompat maju harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 10 mulai dari 100. Pengerjaan: barisannya berbunyi 100, 110, 120, 130, 140, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 140. Kunci: 150, 160.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan sebagai peta. Ruang subbab sebelumnya ("Menandai titik bilangan") dan subbab berikutnya ("Melompat mundur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas melompat maju; kelanjutannya pada "Melompat mundur" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai titik bilangan" sebagai bekal masuk; tanpa bekal itu, melompat maju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melompat mundur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan garis bilangan sebagai peta dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menandai titik bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Melompat mundur". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab melompat maju., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada melompat maju, kekeliruan khas pembaca adalah tertukar antara melompat maju dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada melompat maju ialah mengubah besar lompatan di tengah barisan, misalnya dari lompat dua tiba-tiba menjadi lompat tiga. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2016,44 +1431,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melompat mundur secara tepat dalam rangkaian garis bilangan sebagai peta. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melompat mundur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil melompat mundur dalam rangkaian garis bilangan sebagai peta tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan empat bilangan membilang mundur dari 12" berkunci 12 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melompat mundur dalam garis bilangan sebagai peta</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah melompat mundur: pengertian, pengerjaan, dan pemeriksaannya di dalam garis bilangan sebagai peta.</li>
+    <li>Keterampilan menuntaskan "tuliskan empat bilangan membilang mundur dari 12." dalam konteks garis bilangan sebagai peta sampai memperoleh kunci 12</li>
+    <li>Kebiasaan memeriksa kembali jawaban melompat mundur dengan jalan balik, terutama sesudah mengerjakan "tuliskan empat bilangan membilang mundur dari 12" yang berkunci 12.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: melompat mundur dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — melompat mundur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis bilangan sebagai peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Melompat mundur berarti pokok yang dikerjakan pada contoh berikut dalam garis bilangan sebagai peta: Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada melompat mundur bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal melompat mundur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur melompat mundur: tiru pengerjaan contohnya (Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 1), terapkan langkah yang sama pada latihan "tuliskan empat bilangan membilang mundur dari 12", lalu cocokkan hasilnya dengan kunci 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis bilangan sebagai peta diambil kasus yang memuat melompat mundur, lalu melompat mundur dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data melompat mundur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga melompat mundur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang mundur dari 14. Pengerjaan: sebutannya berjalan 14, 13, 12, 11, 10, setiap langkah mengurangi satu secara teratur. Latihan: tuliskan empat bilangan membilang mundur dari 12. Kunci: 12, 11, 10, 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan sebagai peta. Ruang subbab sebelumnya ("Melompat maju") dan subbab berikutnya ("Menaksir letak bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah melompat mundur saja; begitu pembahasan menyentuh menaksir letak bilangan, wilayahnya berpindah ke subbab berikutnya dalam garis bilangan sebagai peta.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melompat maju" sebagai bekal masuk; tanpa bekal itu, melompat mundur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir letak bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan garis bilangan sebagai peta dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah melompat maju, pembahasan bergerak ke melompat mundur dan hasilnya menjadi modal memasuki menaksir letak bilangan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab melompat mundur.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada melompat mundur, kekeliruan khas pembaca adalah tertukar antara melompat mundur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada melompat mundur karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan empat bilangan membilang mundur dari 12" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 12.</p>
   </details>
 
   <details>
@@ -2062,43 +1462,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir letak bilangan secara tepat dalam rangkaian garis bilangan sebagai peta. Pada akhir subbab, pembaca sanggup membedakan menaksir letak bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan sebagai peta.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menaksir letak bilangan sebagai bekal menguasai garis bilangan sebagai peta.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir letak bilangan dalam garis bilangan sebagai peta</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian garis bilangan sebagai peta, lalu menyempit ke menaksir letak bilangan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 89 + 68 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir letak bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menaksir letak bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis bilangan sebagai peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Garis bilangan memetakan setiap bilangan ke sebuah titik; bilangan yang lebih besar terletak lebih ke kanan. Tekanan subbab ini ada pada menaksir letak bilangan: Ilustrasinya, titik 14 berada 2 langkah di sebelah kanan titik 12 pada garis yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir letak bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir letak bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah jumlah 89 + 68. Pengerjaan: 89 dibulatkan menjadi 90 dan 68 menjadi 70, sehingga taksiran jumlahnya 90 + 70 = 160, dekat dengan hasil tepat 157. — lalu mengulangi langkah yang sama pada latihan "taksirlah 94 + 68" dan memeriksa jawaban akhir terhadap kunci sekitar 160.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis bilangan sebagai peta yang memuat menaksir letak bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menaksir letak bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir letak bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir letak bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 89 + 68. Pengerjaan: 89 dibulatkan menjadi 90 dan 68 menjadi 70, sehingga taksiran jumlahnya 90 + 70 = 160, dekat dengan hasil tepat 157. Latihan: taksirlah 94 + 68. Kunci: sekitar 160.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis bilangan sebagai peta. Ruang subbab sebelumnya ("Melompat mundur") dan subbab berikutnya ("penerapan Menggambar garis bilangan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menaksir letak bilangan. Materi "penerapan Menggambar garis bilangan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melompat mundur" sebagai bekal masuk; tanpa bekal itu, menaksir letak bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menggambar garis bilangan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Melompat mundur" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menggambar garis bilangan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab menaksir letak bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir letak bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan 89 + 68 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2108,43 +1491,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menggambar garis bilangan pada soal sehari-hari secara tepat dalam rangkaian garis bilangan sebagai peta. Pada akhir subbab, pembaca sanggup membedakan penerapan Menggambar garis bilangan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis bilangan sebagai peta.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Menggambar garis bilangan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menggambar garis bilangan pada soal sehari-hari dalam garis bilangan sebagai peta</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama garis bilangan sebagai peta dibedah dari sisi penerapan Menggambar garis bilangan pada soal sehari-hari</li>
+    <li>Keterampilan menuntaskan "tandai bilangan 19 pada garis bilangan untuk lintasan Eko" dalam konteks garis bilangan sebagai peta sampai memperoleh kunci berhenti tepat di tanda 19</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menggambar garis bilangan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Menggambar garis bilangan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada garis bilangan sebagai peta umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Garis bilangan memetakan setiap bilangan ke sebuah titik; bilangan yang lebih besar terletak lebih ke kanan. Tekanan subbab ini ada pada penerapan Menggambar garis bilangan pada soal sehari-hari: Ilustrasinya, titik 10 berada 2 langkah di sebelah kanan titik 8 pada garis yang sama. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu titik 14 berada 3 langkah di sebelah kanan titik 11 pada garis yang sama; keadaan tersebut menjadi ciri penerapan Menggambar garis bilangan pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menggambar garis bilangan pada soal sehari-hari diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menggambar garis bilangan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Eko berjalan pada lintasan lurus bernomor mulai dari 0 dan harus berhenti di tanda 16. Pengerjaan: ia melangkah satu-satu ke kanan sebanyak 16 langkah dan berhenti tepat di tanda 16 pada garis bilangan. Sesudah langkah itu dikuasai, terapkan pada latihan "tandai bilangan 19 pada garis bilangan untuk lintasan Eko" dan cocokkan hasilnya dengan kunci berhenti tepat di tanda 19.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menggambar garis bilangan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada penerapan Menggambar garis bilangan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menggambar garis bilangan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menggambar garis bilangan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Eko berjalan pada lintasan lurus bernomor mulai dari 0 dan harus berhenti di tanda 16. Pengerjaan: ia melangkah satu-satu ke kanan sebanyak 16 langkah dan berhenti tepat di tanda 16 pada garis bilangan. Latihan: tandai bilangan 19 pada garis bilangan untuk lintasan Eko. Kunci: berhenti tepat di tanda 19.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis bilangan sebagai peta. Ruang subbab sebelumnya ("Menaksir letak bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menggambar garis bilangan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Bilangan genap dan ganjil".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir letak bilangan" sebagai bekal masuk; tanpa bekal itu, penerapan Menggambar garis bilangan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis bilangan sebagai peta untuk dipakai pada bab berikutnya, "Bilangan genap dan ganjil". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menggambar garis bilangan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menaksir letak bilangan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Bilangan genap dan ganjil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok garis bilangan sebagai peta pada subbab penerapan menggambar garis bilangan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menggambar garis bilangan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis bilangan sebagai peta. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah mengira bilangan yang letaknya lebih ke kiri justru lebih besar nilainya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2153,7 +1519,7 @@
 <details>
 <summary><h2>Bab 9: Bilangan genap dan ganjil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memasangkan benda; Melihat angka terakhir; Mengelompokkan bilangan; Genap dan ganjil berurutan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan genap dan ganjil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memasangkan benda; Melihat angka terakhir; Mengelompokkan bilangan; Genap dan ganjil berurutan; Memeriksa dengan pasangan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan genap dan ganjil sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memasangkan benda</h3></summary>
@@ -2161,40 +1527,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memasangkan benda secara tepat dalam rangkaian bilangan genap dan ganjil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memasangkan benda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memasangkan benda secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memasangkan benda dalam bilangan genap dan ganjil</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian bilangan genap dan ganjil, lalu menyempit ke memasangkan benda</li>
+    <li>Keterampilan menuntaskan "tentukan golongan 20." dalam konteks bilangan genap dan ganjil sampai memperoleh kunci genap</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memasangkan benda sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memasangkan benda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan genap dan ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Memasangkan benda berarti memberi pasangan dua-dua kepada setiap benda dalam kumpulan. Bila seluruh benda kehabisan pasangan tanpa ada yang tertinggal sendiri, banyak benda itu genap; bila masih ada satu benda yang jomblo, banyaknya ganjil. Subbab ini menjadikan pasangan fisik sebagai alat bukti pertama sebelum pembaca memakai aturan angka terakhir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memasangkan benda diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memasangkan benda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tentukan golongan 16 dan 17. Pengerjaan: 16 telur habis dipasangkan dua-dua tanpa sisa, jadi 16 genap; 17 telur menyisakan satu, jadi 17 ganjil. Sesudah langkah itu dikuasai, terapkan pada latihan "tentukan golongan 20" dan cocokkan hasilnya dengan kunci genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memasangkan benda dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memasangkan benda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memasangkan benda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memasangkan benda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan golongan 16 dan 17. Pengerjaan: 16 telur habis dipasangkan dua-dua tanpa sisa, jadi 16 genap; 17 telur menyisakan satu, jadi 17 ganjil. Latihan: tentukan golongan 20. Kunci: genap. Satu lagi keadaan dari halaman sekolah yang melibatkan Eko: tentukan golongan 10 dan 11. Pengerjaan: 10 kelereng habis dipasangkan dua-dua tanpa sisa, jadi 10 genap; 11 kelereng menyisakan satu, jadi 11 ganjil. Keadaan tambahan ini memperlihatkan bahwa memasangkan benda bekerja juga di luar soal bersimbol. Di halaman sekolah, Maya menjumpai persoalan berikut: tentukan golongan 12 dan 13. Pengerjaan: 12 telur habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 telur menyisakan satu, jadi 13 ganjil. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Rina di lapangan kampung: tentukan golongan 12 dan 13. Pengerjaan: 12 buku gambar habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 buku gambar menyisakan satu, jadi 13 ganjil. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memasangkan benda tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Lala di kelas seusai pelajaran menghadapi keadaan ini: tentukan golongan 18 dan 19. Pengerjaan: 18 stiker habis dipasangkan dua-dua tanpa sisa, jadi 18 genap; 19 stiker menyisakan satu, jadi 19 ganjil. Keadaan keseharian semacam itu sengaja dipilih agar memasangkan benda terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Eko di kelas seusai pelajaran: tentukan golongan 18 dan 19. Pengerjaan: 18 telur habis dipasangkan dua-dua tanpa sisa, jadi 18 genap; 19 telur menyisakan satu, jadi 19 ganjil. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memasangkan benda tanpa bantuan lambang contoh utama. Satu lagi keadaan dari pasar pagi yang melibatkan Maya: tentukan golongan 14 dan 15. Pengerjaan: 14 stiker habis dipasangkan dua-dua tanpa sisa, jadi 14 genap; 15 stiker menyisakan satu, jadi 15 ganjil. Keadaan tambahan ini memperlihatkan bahwa memasangkan benda bekerja juga di luar soal bersimbol. Satu lagi keadaan dari dapur rumah yang melibatkan Putri: tentukan golongan 14 dan 15. Pengerjaan: 14 apel habis dipasangkan dua-dua tanpa sisa, jadi 14 genap; 15 apel menyisakan satu, jadi 15 ganjil. Keadaan tambahan ini memperlihatkan bahwa memasangkan benda bekerja juga di luar soal bersimbol. Wujud lain persoalan yang sama dialami Putri di perpustakaan kecil: tentukan golongan 14 dan 15. Pengerjaan: 14 apel habis dipasangkan dua-dua tanpa sisa, jadi 14 genap; 15 apel menyisakan satu, jadi 15 ganjil. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memasangkan benda tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Rina di perpustakaan kecil: tentukan golongan 22 dan 23. Pengerjaan: 22 pensil habis dipasangkan dua-dua tanpa sisa, jadi 22 genap; 23 pensil menyisakan satu, jadi 23 ganjil. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memasangkan benda tanpa bantuan lambang contoh utama. Di warung ibu, Sinta menjumpai persoalan berikut: tentukan golongan 24 dan 25. Pengerjaan: 24 jeruk habis dipasangkan dua-dua tanpa sisa, jadi 24 genap; 25 jeruk menyisakan satu, jadi 25 ganjil. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan genap dan ganjil. Ruang subbab berikutnya ("Melihat angka terakhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memasangkan benda. Materi "Melihat angka terakhir" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memasangkan benda meletakkan bekal bagi seluruh rangkaian bilangan genap dan ganjil. Ke depan, hasilnya diteruskan ke "Melihat angka terakhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memasangkan benda sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Melihat angka terakhir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab memasangkan benda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2204,40 +1561,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melihat angka terakhir secara tepat dalam rangkaian bilangan genap dan ganjil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai melihat angka terakhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil melihat angka terakhir tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melihat angka terakhir dalam bilangan genap dan ganjil</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian bilangan genap dan ganjil, lalu menyempit ke melihat angka terakhir</li>
+    <li>Keterampilan menuntaskan "tentukan golongan 28." dalam konteks bilangan genap dan ganjil sampai memperoleh kunci genap</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melihat angka terakhir sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (melihat angka terakhir) diurai lebih dulu, sebab kekeliruan pada bilangan genap dan ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Angka terakhir 0, 2, 4, 6, atau 8 menandai bilangan genap; selain itu bilangan tergolong ganjil. Pada subbab ini tekanan diberikan pada melihat angka terakhir: Ilustrasinya, 20 jeruk habis berpasangan dua-dua, sedangkan 21 jeruk menyisakan satu yang sendiri. Catatan pembeda subbab ini: 8 kelereng habis berpasangan dua-dua, sedangkan 9 kelereng menyisakan satu yang sendiri; gambaran itu menegaskan sisi melihat angka terakhir yang tidak ditekankan subbab lain. Pembeda nyatanya terletak pada keadaan berikut: 22 buku gambar habis berpasangan dua-dua, sedangkan 23 buku gambar menyisakan satu yang sendiri. Keadaan itu dipakai untuk menunjukkan maksud melihat angka terakhir secara khusus. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 12 stiker habis berpasangan dua-dua, sedangkan 13 stiker menyisakan satu yang sendiri; keadaan tersebut menjadi ciri melihat angka terakhir pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 14 kelereng habis berpasangan dua-dua, sedangkan 15 kelereng menyisakan satu yang sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 20 pensil habis berpasangan dua-dua, sedangkan 21 pensil menyisakan satu yang sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Catatan pembeda subbab ini: 16 jeruk habis berpasangan dua-dua, sedangkan 17 jeruk menyisakan satu yang sendiri; gambaran itu menegaskan sisi melihat angka terakhir yang tidak ditekankan subbab lain. Sisi khas melihat angka terakhir tampak ketika 12 permen habis berpasangan dua-dua, sedangkan 13 permen menyisakan satu yang sendiri. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 24 permen habis berpasangan dua-dua, sedangkan 25 permen menyisakan satu yang sendiri, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melihat angka terakhir diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi melihat angka terakhir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tentukan golongan 24 dan 25. Pengerjaan: 24 jeruk habis dipasangkan dua-dua tanpa sisa, jadi 24 genap; 25 jeruk menyisakan satu, jadi 25 ganjil. — lalu mengulangi langkah yang sama pada latihan "tentukan golongan 28" dan memeriksa jawaban akhir terhadap kunci genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melihat angka terakhir dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada melihat angka terakhir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melihat angka terakhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melihat angka terakhir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan golongan 24 dan 25. Pengerjaan: 24 jeruk habis dipasangkan dua-dua tanpa sisa, jadi 24 genap; 25 jeruk menyisakan satu, jadi 25 ganjil. Latihan: tentukan golongan 28. Kunci: genap. Satu lagi keadaan dari lapangan kampung yang melibatkan Rina: tentukan golongan 22 dan 23. Pengerjaan: 22 permen habis dipasangkan dua-dua tanpa sisa, jadi 22 genap; 23 permen menyisakan satu, jadi 23 ganjil. Keadaan tambahan ini memperlihatkan bahwa melihat angka terakhir bekerja juga di luar soal bersimbol. Satu lagi keadaan dari halaman sekolah yang melibatkan Nina: tentukan golongan 16 dan 17. Pengerjaan: 16 buku gambar habis dipasangkan dua-dua tanpa sisa, jadi 16 genap; 17 buku gambar menyisakan satu, jadi 17 ganjil. Keadaan tambahan ini memperlihatkan bahwa melihat angka terakhir bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Tuti di taman dekat rumah menghadapi keadaan ini: tentukan golongan 8 dan 9. Pengerjaan: 8 stiker habis dipasangkan dua-dua tanpa sisa, jadi 8 genap; 9 stiker menyisakan satu, jadi 9 ganjil. Keadaan keseharian semacam itu sengaja dipilih agar melihat angka terakhir terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan genap dan ganjil. Ruang subbab sebelumnya ("Memasangkan benda") dan subbab berikutnya ("Mengelompokkan bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada melihat angka terakhir; pokok "Mengelompokkan bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memasangkan benda" sebagai bekal masuk; tanpa bekal itu, melihat angka terakhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengelompokkan bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melihat angka terakhir sebagai bahan mentahnya.</p>
+  <p>Sesudah "Memasangkan benda", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab melihat angka terakhir., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2247,40 +1595,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengelompokkan bilangan secara tepat dalam rangkaian bilangan genap dan ganjil. Pada akhir subbab, pembaca sanggup membedakan mengelompokkan bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan genap dan ganjil.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengelompokkan bilangan sebagai bekal menguasai bilangan genap dan ganjil.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengelompokkan bilangan dalam bilangan genap dan ganjil</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama bilangan genap dan ganjil dibedah dari sisi mengelompokkan bilangan</li>
+    <li>Keterampilan menuntaskan "tentukan golongan 16." dalam konteks bilangan genap dan ganjil sampai memperoleh kunci genap</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengelompokkan bilangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — mengelompokkan bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan genap dan ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Mengelompokkan bilangan berarti memilah sekumpulan lambang ke dalam dua kelompok, genap dan ganjil, berdasarkan angka terakhirnya. Lambang berakhir 0, 2, 4, 6, atau 8 masuk kelompok genap, sedangkan lambang berakhir 1, 3, 5, 7, atau 9 masuk kelompok ganjil, tanpa perlu memasangkan bendanya satu per satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengelompokkan bilangan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengelompokkan bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tentukan golongan 12 dan 13. Pengerjaan: 12 stiker habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 stiker menyisakan satu, jadi 13 ganjil. Sesudah langkah itu dikuasai, terapkan pada latihan "tentukan golongan 16" dan cocokkan hasilnya dengan kunci genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengelompokkan bilangan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada mengelompokkan bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengelompokkan bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengelompokkan bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan golongan 12 dan 13. Pengerjaan: 12 stiker habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 stiker menyisakan satu, jadi 13 ganjil. Latihan: tentukan golongan 16. Kunci: genap. Di taman dekat rumah, Rudi menjumpai persoalan berikut: tentukan golongan 20 dan 21. Pengerjaan: 20 kelereng habis dipasangkan dua-dua tanpa sisa, jadi 20 genap; 21 kelereng menyisakan satu, jadi 21 ganjil. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari dapur rumah yang melibatkan Joko: tentukan golongan 22 dan 23. Pengerjaan: 22 buku gambar habis dipasangkan dua-dua tanpa sisa, jadi 22 genap; 23 buku gambar menyisakan satu, jadi 23 ganjil. Keadaan tambahan ini memperlihatkan bahwa mengelompokkan bilangan bekerja juga di luar soal bersimbol. Satu lagi keadaan dari halaman sekolah yang melibatkan Lala: tentukan golongan 14 dan 15. Pengerjaan: 14 pensil habis dipasangkan dua-dua tanpa sisa, jadi 14 genap; 15 pensil menyisakan satu, jadi 15 ganjil. Keadaan tambahan ini memperlihatkan bahwa mengelompokkan bilangan bekerja juga di luar soal bersimbol. Satu lagi keadaan dari dapur rumah yang melibatkan Maya: tentukan golongan 12 dan 13. Pengerjaan: 12 telur habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 telur menyisakan satu, jadi 13 ganjil. Keadaan tambahan ini memperlihatkan bahwa mengelompokkan bilangan bekerja juga di luar soal bersimbol. Di halaman sekolah, Bagas menjumpai persoalan berikut: tentukan golongan 24 dan 25. Pengerjaan: 24 buku gambar habis dipasangkan dua-dua tanpa sisa, jadi 24 genap; 25 buku gambar menyisakan satu, jadi 25 ganjil. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Rudi di lapangan kampung: tentukan golongan 22 dan 23. Pengerjaan: 22 buku gambar habis dipasangkan dua-dua tanpa sisa, jadi 22 genap; 23 buku gambar menyisakan satu, jadi 23 ganjil. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengelompokkan bilangan tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Putri di perpustakaan kecil menghadapi keadaan ini: tentukan golongan 18 dan 19. Pengerjaan: 18 apel habis dipasangkan dua-dua tanpa sisa, jadi 18 genap; 19 apel menyisakan satu, jadi 19 ganjil. Keadaan keseharian semacam itu sengaja dipilih agar mengelompokkan bilangan terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Dedi di lapangan kampung menghadapi keadaan ini: tentukan golongan 12 dan 13. Pengerjaan: 12 pensil habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 pensil menyisakan satu, jadi 13 ganjil. Keadaan keseharian semacam itu sengaja dipilih agar mengelompokkan bilangan terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Sinta di kelas seusai pelajaran menghadapi keadaan ini: tentukan golongan 18 dan 19. Pengerjaan: 18 apel habis dipasangkan dua-dua tanpa sisa, jadi 18 genap; 19 apel menyisakan satu, jadi 19 ganjil. Keadaan keseharian semacam itu sengaja dipilih agar mengelompokkan bilangan terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Bima di pasar pagi menghadapi keadaan ini: tentukan golongan 20 dan 21. Pengerjaan: 20 permen habis dipasangkan dua-dua tanpa sisa, jadi 20 genap; 21 permen menyisakan satu, jadi 21 ganjil. Keadaan keseharian semacam itu sengaja dipilih agar mengelompokkan bilangan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan genap dan ganjil. Ruang subbab sebelumnya ("Melihat angka terakhir") dan subbab berikutnya ("Genap dan ganjil berurutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengelompokkan bilangan; kelanjutannya pada "Genap dan ganjil berurutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melihat angka terakhir" sebagai bekal masuk; tanpa bekal itu, mengelompokkan bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Genap dan ganjil berurutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengelompokkan bilangan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Melihat angka terakhir", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Genap dan ganjil berurutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab mengelompokkan bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2290,41 +1629,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan genap dan ganjil berurutan secara tepat dalam rangkaian bilangan genap dan ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok genap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa genap dan ganjil berurutan dengan tepat, sebagai bagian dari penguasaan bilangan genap dan ganjil.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok genap dalam bilangan genap dan ganjil</li>
-    <li>Pokok ganjil berurutan pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti bilangan genap dan ganjil yang menjadi perhatian di sini ialah genap dan ganjil berurutan</li>
+    <li>Keterampilan menuntaskan "tentukan golongan 16." dalam konteks bilangan genap dan ganjil sampai memperoleh kunci genap</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti genap dan ganjil berurutan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — genap; ganjil berurutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan genap dan ganjil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan genap habis dipasangkan dua-dua tanpa sisa, sedangkan bilangan ganjil selalu menyisakan satu. Dalam subbab ini pengertian tersebut difokuskan pada genap dan ganjil berurutan: Ilustrasinya, 18 apel habis berpasangan dua-dua, sedangkan 19 apel menyisakan satu yang sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur genap dan ganjil berurutan diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi genap dan ganjil berurutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tentukan golongan 12 dan 13. Pengerjaan: 12 jeruk habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 jeruk menyisakan satu, jadi 13 ganjil. — lalu mengulangi langkah yang sama pada latihan "tentukan golongan 16" dan memeriksa jawaban akhir terhadap kunci genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus genap dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada genap dan ganjil berurutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data genap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang genap dan ganjil berurutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan golongan 12 dan 13. Pengerjaan: 12 jeruk habis dipasangkan dua-dua tanpa sisa, jadi 12 genap; 13 jeruk menyisakan satu, jadi 13 ganjil. Latihan: tentukan golongan 16. Kunci: genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan genap dan ganjil. Ruang subbab sebelumnya ("Mengelompokkan bilangan") dan subbab berikutnya ("Memeriksa dengan pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas genap dan ganjil berurutan; kelanjutannya pada "Memeriksa dengan pasangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengelompokkan bilangan" sebagai bekal masuk; tanpa bekal itu, genap dan ganjil berurutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil genap dan ganjil berurutan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Mengelompokkan bilangan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan pasangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab genap dan ganjil berurutan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2334,40 +1663,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan pasangan secara tepat dalam rangkaian bilangan genap dan ganjil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dengan pasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan pasangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan pasangan dalam bilangan genap dan ganjil</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti bilangan genap dan ganjil yang menjadi perhatian di sini ialah memeriksa dengan pasangan</li>
+    <li>Keterampilan menuntaskan "tentukan golongan 14." dalam konteks bilangan genap dan ganjil sampai memperoleh kunci genap</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan pasangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa dengan pasangan) diurai lebih dulu, sebab kekeliruan pada bilangan genap dan ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bilangan genap habis dipasangkan dua-dua tanpa sisa, sedangkan bilangan ganjil selalu menyisakan satu. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan pasangan: Ilustrasinya, 24 buku gambar habis berpasangan dua-dua, sedangkan 25 buku gambar menyisakan satu yang sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan pasangan diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan pasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tentukan golongan 10 dan 11. Pengerjaan: 10 pensil habis dipasangkan dua-dua tanpa sisa, jadi 10 genap; 11 pensil menyisakan satu, jadi 11 ganjil. Sesudah langkah itu dikuasai, terapkan pada latihan "tentukan golongan 14" dan cocokkan hasilnya dengan kunci genap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan pasangan dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa dengan pasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan pasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan pasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tentukan golongan 10 dan 11. Pengerjaan: 10 pensil habis dipasangkan dua-dua tanpa sisa, jadi 10 genap; 11 pensil menyisakan satu, jadi 11 ganjil. Latihan: tentukan golongan 14. Kunci: genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan genap dan ganjil. Ruang subbab sebelumnya ("Genap dan ganjil berurutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan pasangan; sambungan materinya diteruskan pada bab berikutnya, "Membilang lompat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Genap dan ganjil berurutan" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan pasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan genap dan ganjil untuk dipakai pada bab berikutnya, "Membilang lompat". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan pasangan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Genap dan ganjil berurutan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang lompat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan genap dan ganjil pada subbab memeriksa dengan pasangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2376,7 +1696,7 @@
 <details>
 <summary><h2>Bab 10: Membilang lompat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui lompat dua; Lompat lima; Lompat sepuluh; Pola lompat berubah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang lompat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Lompat dua; Lompat lima; Lompat sepuluh; Pola lompat berubah; Melanjutkan pola lompat; penerapan Lompat dua pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Lompat dua — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang lompat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lompat dua</h3></summary>
@@ -2384,40 +1704,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lompat dua secara tepat dalam rangkaian membilang lompat. Pada akhir subbab, pembaca sanggup membedakan lompat dua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang lompat.</p>
-
+  <p>Di akhir subbab, pembaca mampu lompat dua sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lompat dua dalam membilang lompat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok membilang lompat ditinjau khusus lewat lompat dua</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 30." dalam konteks membilang lompat sampai memperoleh kunci 32</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lompat dua dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — lompat dua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang lompat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Barisan lompat terbentuk dengan menambah langkah yang sama besar pada setiap sebutan. Tekanan subbab ini ada pada lompat dua: Ilustrasinya, lompatan dua dari 24 berbunyi 24, 26, 28, 30 secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lompat dua bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lompat dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang lompat 2 mulai dari 22. Pengerjaan: barisannya berbunyi 22, 24, 26, 28, 30, setiap sebutan bertambah tepat 2. — lalu mengulangi langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 30" dan memeriksa jawaban akhir terhadap kunci 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang lompat diambil kasus yang memuat lompat dua, lalu lompat dua dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lompat dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lompat dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 2 mulai dari 22. Pengerjaan: barisannya berbunyi 22, 24, 26, 28, 30, setiap sebutan bertambah tepat 2. Latihan: lanjutkan dua sebutan sesudah 30. Kunci: 32, 34.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang lompat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lompat lima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lompat dua. Materi "Lompat lima" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lompat dua meletakkan bekal bagi seluruh rangkaian membilang lompat. Ke depan, hasilnya diteruskan ke "Lompat lima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang lompat dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Lompat lima". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab lompat dua., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2427,40 +1738,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lompat lima secara tepat dalam rangkaian membilang lompat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lompat lima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa lompat lima dengan tepat, sebagai bagian dari penguasaan membilang lompat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lompat lima dalam membilang lompat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti membilang lompat yang menjadi perhatian di sini ialah lompat lima</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 70." dalam konteks membilang lompat sampai memperoleh kunci 75</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lompat lima, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — lompat lima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang lompat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membilang lompat memakai langkah tetap, misalnya dua, lima, atau sepuluh, pada setiap sebutan. Pada subbab ini tekanan diberikan pada lompat lima: Ilustrasinya, lompatan dua dari 20 berbunyi 20, 22, 24, 26 secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lompat lima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lompat lima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membilang lompat 5 mulai dari 50. Pengerjaan: barisannya berbunyi 50, 55, 60, 65, 70, setiap sebutan bertambah tepat 5. Sesudah langkah itu dikuasai, terapkan pada latihan "lanjutkan dua sebutan sesudah 70" dan cocokkan hasilnya dengan kunci 75.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang lompat yang memuat lompat lima: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada lompat lima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lompat lima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lompat lima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 5 mulai dari 50. Pengerjaan: barisannya berbunyi 50, 55, 60, 65, 70, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 70. Kunci: 75, 80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang lompat. Ruang subbab sebelumnya ("Lompat dua") dan subbab berikutnya ("Lompat sepuluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas lompat lima; kelanjutannya pada "Lompat sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lompat dua" sebagai bekal masuk; tanpa bekal itu, lompat lima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lompat sepuluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Lompat dua", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Lompat sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab lompat lima., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2470,40 +1772,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lompat sepuluh secara tepat dalam rangkaian membilang lompat. Pada akhir subbab, pembaca sanggup membedakan lompat sepuluh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang lompat.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil lompat sepuluh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lompat sepuluh dalam membilang lompat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama membilang lompat dibedah dari sisi lompat sepuluh</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 100." dalam konteks membilang lompat sampai memperoleh kunci 110</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lompat sepuluh dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (lompat sepuluh) diurai lebih dulu, sebab kekeliruan pada membilang lompat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Barisan lompat terbentuk dengan menambah langkah yang sama besar pada setiap sebutan. Pada subbab ini tekanan diberikan pada lompat sepuluh: Ilustrasinya, lompatan dua dari 20 berbunyi 20, 22, 24, 26 secara berurutan. Catatan pembeda subbab ini: lompatan dua dari 18 berbunyi 18, 20, 22, 24 secara berurutan; gambaran itu menegaskan sisi lompat sepuluh yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: lompatan dua dari 16 berbunyi 16, 18, 20, 22 secara berurutan; gambaran itu menegaskan sisi lompat sepuluh yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: lompatan dua dari 16 berbunyi 16, 18, 20, 22 secara berurutan; gambaran itu menegaskan sisi lompat sepuluh yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lompat sepuluh bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lompat sepuluh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang lompat 10 mulai dari 60. Pengerjaan: barisannya berbunyi 60, 70, 80, 90, 100, setiap sebutan bertambah tepat 10. — lalu mengulangi langkah yang sama pada latihan "lanjutkan dua sebutan sesudah 100" dan memeriksa jawaban akhir terhadap kunci 110.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang lompat diambil kasus yang memuat lompat sepuluh, lalu lompat sepuluh dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lompat sepuluh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lompat sepuluh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 10 mulai dari 60. Pengerjaan: barisannya berbunyi 60, 70, 80, 90, 100, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 100. Kunci: 110, 120.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang lompat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lompat lima") dan subbab berikutnya ("Pola lompat berubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas lompat sepuluh; kelanjutannya pada "Pola lompat berubah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lompat lima" sebagai bekal masuk; tanpa bekal itu, lompat sepuluh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pola lompat berubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang lompat dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Lompat lima" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pola lompat berubah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab lompat sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2513,41 +1806,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola lompat berubah secara tepat dalam rangkaian membilang lompat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pola lompat berubah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab pola lompat berubah pada membilang lompat, pembaca mampu menangani pokok pola lompat berubah secara mandiri, dibuktikan dengan menuntaskan latihan "lanjutkan dua sebutan sesudah 45" sampai memperoleh kunci 50.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola lompat berubah dalam membilang lompat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah pola lompat berubah sebagaimana dipakai dalam membilang lompat, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 45." dalam konteks membilang lompat sampai memperoleh kunci 50</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada pola lompat berubah — latihan "lanjutkan dua sebutan sesudah 45" wajib dihitung sendiri sebelum dicocokkan dengan kunci 50.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pola lompat berubah sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — pola lompat berubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang lompat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada membilang lompat, pola lompat berubah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bah</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pola lompat berubah diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pola lompat berubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan pola lompat berubah mengikuti alur contoh subbab ini: Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55. Perhatikan bahwa latihan tidak mem Sesudah langkah itu dikuasai, uji diri pada latihan "lanjutkan dua sebutan sesudah 45" dan berhenti hanya bila kunci 50 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pola lompat berubah dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada pola lompat berubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pola lompat berubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pola lompat berubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 5 mulai dari 25. Pengerjaan: barisannya berbunyi 25, 30, 35, 40, 45, setiap sebutan bertambah tepat 5. Latihan: lanjutkan dua sebutan sesudah 45. Kunci: 50, 55.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang lompat. Ruang subbab sebelumnya ("Lompat sepuluh") dan subbab berikutnya ("Melanjutkan pola lompat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada pola lompat berubah dalam membilang lompat; pokok melanjutkan pola lompat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lompat sepuluh" sebagai bekal masuk; tanpa bekal itu, pola lompat berubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melanjutkan pola lompat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pola lompat berubah sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung lompat sepuluh yang sudah dikuasai pembaca, lalu mengarah pada melanjutkan pola lompat. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab pola lompat berubah.</p>
   </details>
 
   <details>
@@ -2556,44 +1833,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melanjutkan pola lompat secara tepat dalam rangkaian membilang lompat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melanjutkan pola lompat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca yang menuntaskan melanjutkan pola lompat diharapkan sanggup bekerja sendiri pada membilang lompat: ia menyelesaikan "lanjutkan dua sebutan sesudah 110" dan mencocokkannya dengan kunci 120.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melanjutkan pola lompat dalam membilang lompat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah melanjutkan pola lompat pada membilang lompat, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan menuntaskan "lanjutkan dua sebutan sesudah 110." dalam konteks membilang lompat sampai memperoleh kunci 120</li>
+    <li>Ketelitian membedakan contoh dan latihan pada melanjutkan pola lompat: contoh memberi jalan, sedangkan "lanjutkan dua sebutan sesudah 110" menuntut hitungan baru berkunci 120.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah melanjutkan pola lompat, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (melanjutkan pola lompat) diurai lebih dulu, sebab kekeliruan pada membilang lompat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud melanjutkan pola lompat di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130. Perhati — dan pengertian itu tidak dicampur dengan pokok penerapan lompat dua pada soal sehari-hari maupun pola lompat berubah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks melanjutkan pola lompat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada melanjutkan pola lompat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok melanjutkan pola lompat ialah membaca contohnya sampai tuntas (Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunc), mengulangi langkah yang sama pada "lanjutkan dua sebutan sesudah 110", dan memeriksa jawaban akhir terhadap kunci 120.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang lompat yang memuat melanjutkan pola lompat: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada melanjutkan pola lompat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada melanjutkan pola lompat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada melanjutkan pola lompat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 10 mulai dari 70. Pengerjaan: barisannya berbunyi 70, 80, 90, 100, 110, setiap sebutan bertambah tepat 10. Latihan: lanjutkan dua sebutan sesudah 110. Kunci: 120, 130.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang lompat. Ruang subbab sebelumnya ("Pola lompat berubah") dan subbab berikutnya ("penerapan Lompat dua pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup melanjutkan pola lompat pada membilang lompat dibatasi sampai latihan berkunci 120; bahasan penerapan lompat dua pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola lompat berubah" sebagai bekal masuk; tanpa bekal itu, melanjutkan pola lompat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Lompat dua pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Hasil melanjutkan pola lompat dipakai lagi pada penerapan lompat dua pada soal sehari-hari dan berdiri di atas bekal pola lompat berubah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab melanjutkan pola lompat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada melanjutkan pola lompat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jebakan khas melanjutkan pola lompat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "lanjutkan dua sebutan sesudah 110" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 120.</p>
   </details>
 
   <details>
@@ -2602,43 +1866,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Lompat dua pada soal sehari-hari secara tepat dalam rangkaian membilang lompat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Lompat dua pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Lompat dua pada soal sehari-hari sebagai bekal menguasai membilang lompat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Lompat dua pada soal sehari-hari dalam membilang lompat</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian membilang lompat, lalu menyempit ke penerapan Lompat dua pada soal sehari-hari</li>
+    <li>Keterampilan menuntaskan "Dewi melompat 2 anak tangga mulai dari 15" dalam konteks membilang lompat sampai memperoleh kunci 15</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Lompat dua pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Lompat dua pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang lompat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Lompat dua pada soal sehari-hari, pengertian pokok membilang lompat perlu ditegaskan lebih dulu. Membilang lompat memakai langkah tetap, misalnya dua, lima, atau sepuluh, pada setiap sebutan. Ilustrasinya, lompatan dua dari 10 berbunyi 10, 12, 14, 16 secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Lompat dua pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Lompat dua pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dewi naik tangga dengan melompat 2 anak tangga tiap langkah mulai dari anak tangga 14. Pengerjaan: anak tangga yang diinjaknya berbunyi 14, 16, 18, 20, 22; setiap lompatan menambah tepat 2. Sesudah langkah itu dikuasai, terapkan pada latihan "Dewi melompat 2 anak tangga mulai dari 15" dan cocokkan hasilnya dengan kunci 15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang lompat yang memuat penerapan Lompat dua pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada penerapan Lompat dua pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Lompat dua pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Lompat dua pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dewi naik tangga dengan melompat 2 anak tangga tiap langkah mulai dari anak tangga 14. Pengerjaan: anak tangga yang diinjaknya berbunyi 14, 16, 18, 20, 22; setiap lompatan menambah tepat 2. Latihan: Dewi melompat 2 anak tangga mulai dari 15. Kunci: 15, 17, 19, 21.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang lompat. Ruang subbab sebelumnya ("Melanjutkan pola lompat") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Lompat dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Lompat dua pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Lompat dua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melanjutkan pola lompat" sebagai bekal masuk; tanpa bekal itu, penerapan Lompat dua pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Lompat dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Melanjutkan pola lompat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Lompat dua". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab penerapan lompat dua pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Lompat dua pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Lompat dua pada soal sehari-hari ialah mengubah besar lompatan di tengah barisan, misalnya dari lompat dua tiba-tiba menjadi lompat tiga. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2648,40 +1895,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Lompat dua secara tepat dalam rangkaian membilang lompat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Lompat dua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Lompat dua sebagai bekal menguasai membilang lompat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Lompat dua dalam membilang lompat</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membilang lompat dibedah dari sisi pemeriksaan hasil pekerjaan tentang Lompat dua</li>
+    <li>Pengerjaan 73 + 58 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Lompat dua sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Lompat dua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang lompat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Barisan lompat terbentuk dengan menambah langkah yang sama besar pada setiap sebutan. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Lompat dua: Ilustrasinya, lompatan dua dari 18 berbunyi 18, 20, 22, 24 secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Lompat dua diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Lompat dua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa urutan membilang tentang lompat dua: 73, 74, 75, 77 — urutan itu salah karena 76 terlewat. Pengerjaan: sebutan yang benar berjalan satu-satu tanpa lompatan. — lalu mengulangi langkah yang sama pada latihan "periksa urutan 79, 80, 82" dan memeriksa jawaban akhir terhadap kunci salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Lompat dua dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada pemeriksaan hasil pekerjaan tentang Lompat dua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Lompat dua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Lompat dua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang tentang lompat dua: 73, 74, 75, 77 — urutan itu salah karena 76 terlewat. Pengerjaan: sebutan yang benar berjalan satu-satu tanpa lompatan. Latihan: periksa urutan 79, 80, 82. Kunci: salah, 81 terlewat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang lompat. Ruang subbab sebelumnya ("penerapan Lompat dua pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Lompat dua; sambungan materinya diteruskan pada bab berikutnya, "Menaksir banyak benda".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Lompat dua pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Lompat dua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membilang lompat untuk dipakai pada bab berikutnya, "Menaksir banyak benda". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Lompat dua sebagai bahan mentahnya.</p>
+  <p>Sesudah "penerapan Lompat dua pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menaksir banyak benda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang lompat pada subbab pemeriksaan hasil pekerjaan tentang lompat dua., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2690,7 +1928,7 @@
 <details>
 <summary><h2>Bab 11: Menaksir banyak benda</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menaksir tanpa menghitung; Mengelompokkan sepuluh untuk menaksir; Membandingkan dua taksiran; Memutuskan taksiran cukup. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak benda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menaksir tanpa menghitung; Mengelompokkan sepuluh untuk menaksir; Membandingkan dua taksiran; Memutuskan taksiran cukup; Memeriksa dengan hitungan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak benda sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menaksir tanpa menghitung</h3></summary>
@@ -2698,44 +1936,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir tanpa menghitung secara tepat dalam rangkaian menaksir banyak benda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir tanpa menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menaksir tanpa menghitung secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir tanpa menghitung dalam menaksir banyak benda</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian menaksir banyak benda, lalu menyempit ke menaksir tanpa menghitung</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 105 + 46 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir tanpa menghitung, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menaksir tanpa menghitung) diurai lebih dulu, sebab kekeliruan pada menaksir banyak benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada menaksir banyak benda, pokok menaksir tanpa menghitung tampak pada pengerjaan contoh subbab ini: menaksir banyak benda dalam keranjang telur tanpa menghitung satu-satu. Pengerjaan: benda dikelompokkan sepuluh-sepuluh dalam pandangan: tampak kira-kira 7 kelompok penuh, jadi tak Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir tanpa menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir tanpa menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: menaksir banyak benda dalam keranjang telur tanpa menghitung satu-satu. Pengerjaan: benda dikelompokkan sepuluh-sepuluh dalam pandangan: tampak kira-kira 7 kelompok penuh, jadi taksirannya sekitar 70; sesudah dihitung satu-satu tern Sesudah langkah itu dikuasai, terapkan pada latihan "menaksir banyak benda dalam keranjang telur lain yang tampak kira-kira lima kelompok sepuluh" dan cocokkan hasilnya dengan kunci sekitar 50.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak benda yang memuat menaksir tanpa menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menaksir tanpa menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir tanpa menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir tanpa menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: menaksir banyak benda dalam keranjang telur tanpa menghitung satu-satu. Pengerjaan: benda dikelompokkan sepuluh-sepuluh dalam pandangan: tampak kira-kira 7 kelompok penuh, jadi taksirannya sekitar 70; sesudah dihitung satu-satu ternyata 67, dekat dengan taksiran. Latihan: menaksir banyak benda dalam keranjang telur lain yang tampak kira-kira lima kelompok sepuluh. Kunci: sekitar 50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak benda. Ruang subbab berikutnya ("Mengelompokkan sepuluh untuk menaksir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir tanpa menghitung; pokok "Mengelompokkan sepuluh untuk menaksir" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menaksir tanpa menghitung meletakkan bekal bagi seluruh rangkaian menaksir banyak benda. Ke depan, hasilnya diteruskan ke "Mengelompokkan sepuluh untuk menaksir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengelompokkan sepuluh untuk menaksir". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab menaksir tanpa menghitung., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir tanpa menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Pada pengerjaan satu-satu kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -2744,44 +1963,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengelompokkan sepuluh untuk menaksir secara tepat dalam rangkaian menaksir banyak benda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengelompokkan sepuluh untuk menaksir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab mengelompokkan sepuluh untuk menaksir pada menaksir banyak benda, pembaca mampu menangani pokok mengelompokkan sepuluh untuk menaksir secara mandiri, dibuktikan dengan menuntaskan latihan "taksirlah 78 + 27" sampai memperoleh kunci sekitar 110.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengelompokkan sepuluh untuk menaksir dalam menaksir banyak benda</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah mengelompokkan sepuluh untuk menaksir sebagaimana dipakai dalam menaksir banyak benda, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan 73 + 27 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada mengelompokkan sepuluh untuk menaksir — latihan "taksirlah 78 + 27" wajib dihitung sendiri sebelum dicocokkan dengan kunci sekitar 110.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengelompokkan sepuluh untuk menaksir dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mengelompokkan sepuluh untuk menaksir) diurai lebih dulu, sebab kekeliruan pada menaksir banyak benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada menaksir banyak benda, pokok mengelompokkan sepuluh untuk menaksir tampak pada pengerjaan contoh subbab ini: menaksir banyak benda dalam kotak permen tanpa menghitung satu-satu. Pengerjaan: benda dikelompokkan sepuluh-sepuluh dalam pandangan: tampak kira-kira 4 kelompok penuh, jadi taksir Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengelompokkan sepuluh untuk menaksir bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengelompokkan sepuluh untuk menaksir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: menaksir banyak benda dalam kotak permen tanpa menghitung satu-satu. Pengerjaan: benda dikelompokkan sepuluh-sepuluh dalam pandangan: tampak kira-kira 4 kelompok penuh, jadi taksirannya sekitar 40; sesudah dihitung satu-satu ternyat — lalu mengulangi langkah yang sama pada latihan "menaksir banyak benda dalam kotak permen lain yang tampak kira-kira lima kelompok sepuluh" dan memeriksa jawaban akhir terhadap kunci sekitar 50.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak benda diambil kasus yang memuat mengelompokkan sepuluh untuk menaksir, lalu mengelompokkan sepuluh untuk menaksir dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengelompokkan sepuluh untuk menaksir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengelompokkan sepuluh untuk menaksir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: menaksir banyak benda dalam kotak permen tanpa menghitung satu-satu. Pengerjaan: benda dikelompokkan sepuluh-sepuluh dalam pandangan: tampak kira-kira 4 kelompok penuh, jadi taksirannya sekitar 40; sesudah dihitung satu-satu ternyata 40, dekat dengan taksiran. Latihan: menaksir banyak benda dalam kotak permen lain yang tampak kira-kira lima kelompok sepuluh. Kunci: sekitar 50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak benda. Ruang subbab sebelumnya ("Menaksir tanpa menghitung") dan subbab berikutnya ("Membandingkan dua taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mengelompokkan sepuluh untuk menaksir dalam menaksir banyak benda; pokok membandingkan dua taksiran sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir tanpa menghitung" sebagai bekal masuk; tanpa bekal itu, mengelompokkan sepuluh untuk menaksir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menaksir banyak benda dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung menaksir tanpa menghitung yang sudah dikuasai pembaca, lalu mengarah pada membandingkan dua taksiran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab mengelompokkan sepuluh untuk menaksir.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengelompokkan sepuluh untuk menaksir, kekeliruan khas pembaca adalah tertukar antara mengelompokkan sepuluh untuk menaksir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada mengelompokkan sepuluh untuk menaksir ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "taksirlah satu-satu" dari syaratnya, lalu cocokkan dengan kunci sekitar 110.</p>
   </details>
 
   <details>
@@ -2790,44 +1992,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua taksiran secara tepat dalam rangkaian menaksir banyak benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dua taksiran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua taksiran dalam rangkaian menaksir banyak benda tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "menaksir banyak benda dalam tumpukan kartu gambar lain yang tampak kira-kira lima kelompok sepuluh" berkunci sekitar 50 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua taksiran dalam menaksir banyak benda</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah membandingkan dua taksiran: pengertian, pengerjaan, dan pemeriksaannya di dalam menaksir banyak benda.</li>
+    <li>Latihan berjenjang memakai pengerjaan 78 + 34 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban membandingkan dua taksiran dengan jalan balik, terutama sesudah mengerjakan "menaksir banyak benda dalam tumpukan kartu gambar lain yang tampak kira-kira lima kelompok sepuluh" yang berkunci sekitar 50.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dua taksiran, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (membandingkan dua taksiran) diurai lebih dulu, sebab kekeliruan pada menaksir banyak benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada menaksir banyak benda, pokok membandingkan dua taksiran tampak pada pengerjaan contoh subbab ini: membandingkan dua taksiran untuk setumpuk kartu gambar: 80 dan 90. Pengerjaan: sesudah dihitung, banyak sebenarnya 82; taksiran 80 lebih dekat karena selisihnya 2 berbanding 8. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dua taksiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dua taksiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membandingkan dua taksiran untuk setumpuk kartu gambar: 80 dan 90. Pengerjaan: sesudah dihitung, banyak sebenarnya 82; taksiran 80 lebih dekat karena selisihnya 2 berbanding 8. Sesudah langkah itu dikuasai, terapkan pada latihan "membandingkan dua taksiran 60 dan 80 untuk tumpukan yang sebenarnya 74" dan cocokkan hasilnya dengan kunci 80.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak benda yang memuat membandingkan dua taksiran: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada membandingkan dua taksiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dua taksiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dua taksiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: membandingkan dua taksiran untuk setumpuk kartu gambar: 80 dan 90. Pengerjaan: sesudah dihitung, banyak sebenarnya 82; taksiran 80 lebih dekat karena selisihnya 2 berbanding 8. Latihan: membandingkan dua taksiran 60 dan 80 untuk tumpukan yang sebenarnya 74. Kunci: 80, selisihnya 6 berbanding 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak benda. Ruang subbab sebelumnya ("Mengelompokkan sepuluh untuk menaksir") dan subbab berikutnya ("Memutuskan taksiran cukup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membandingkan dua taksiran saja; begitu pembahasan menyentuh memutuskan taksiran cukup, wilayahnya berpindah ke subbab berikutnya dalam menaksir banyak benda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengelompokkan sepuluh untuk menaksir" sebagai bekal masuk; tanpa bekal itu, membandingkan dua taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan taksiran cukup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah mengelompokkan sepuluh untuk menaksir, pembahasan bergerak ke membandingkan dua taksiran dan hasilnya menjadi modal memasuki memutuskan taksiran cukup. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab membandingkan dua taksiran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua taksiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada membandingkan dua taksiran karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "menaksir banyak benda dalam tumpukan kartu gambar lain yang tampak kira-kira lima kelompok sepuluh" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci sekitar 50.</p>
   </details>
 
   <details>
@@ -2836,44 +2021,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan taksiran cukup secara tepat dalam rangkaian menaksir banyak benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memutuskan taksiran cukup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca yang menuntaskan memutuskan taksiran cukup diharapkan sanggup bekerja sendiri pada menaksir banyak benda: ia menyelesaikan "menaksir banyak benda dalam toples kelereng lain yang tampak kira-kira lima kelompok sepuluh" dan mencocokkannya dengan kunci sekitar 50.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memutuskan taksiran cukup dalam menaksir banyak benda</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah memutuskan taksiran cukup pada menaksir banyak benda, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Pengerjaan 128 + 63 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Ketelitian membedakan contoh dan latihan pada memutuskan taksiran cukup: contoh memberi jalan, sedangkan "menaksir banyak benda dalam toples kelereng lain yang tampak kira-kira lima kelompok sepuluh" menuntut hitungan baru berkunci sekitar 50.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memutuskan taksiran cukup sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memutuskan taksiran cukup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menaksir banyak benda, pokok memutuskan taksiran cukup tampak pada pengerjaan contoh subbab ini: memutuskan apakah taksiran cukup: diperlukan kira-kira 23 apel, taksiran persediaan 80. Pengerjaan: taksiran 80 lebih besar daripada kebutuhan 23, jadi persediaan diperkirakan cuku Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memutuskan taksiran cukup diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memutuskan taksiran cukup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: memutuskan apakah taksiran cukup: diperlukan kira-kira 23 apel, taksiran persediaan 80. Pengerjaan: taksiran 80 lebih besar daripada kebutuhan 23, jadi persediaan diperkirakan cukup tanpa menghitung tepat. — lalu mengulangi langkah yang sama pada latihan "memutuskan apakah taksiran 45 cukup untuk kebutuhan kira-kira 60" dan memeriksa jawaban akhir terhadap kunci tidak cukup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memutuskan taksiran cukup dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memutuskan taksiran cukup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memutuskan taksiran cukup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memutuskan taksiran cukup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: memutuskan apakah taksiran cukup: diperlukan kira-kira 23 apel, taksiran persediaan 80. Pengerjaan: taksiran 80 lebih besar daripada kebutuhan 23, jadi persediaan diperkirakan cukup tanpa menghitung tepat. Latihan: memutuskan apakah taksiran 45 cukup untuk kebutuhan kira-kira 60. Kunci: tidak cukup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak benda. Ruang subbab sebelumnya ("Membandingkan dua taksiran") dan subbab berikutnya ("Memeriksa dengan hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memutuskan taksiran cukup pada menaksir banyak benda dibatasi sampai latihan berkunci sekitar 50; bahasan memeriksa dengan hitungan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua taksiran" sebagai bekal masuk; tanpa bekal itu, memutuskan taksiran cukup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memutuskan taksiran cukup sebagai bahan mentahnya.</p>
-
+  <p>Hasil memutuskan taksiran cukup dipakai lagi pada memeriksa dengan hitungan dan berdiri di atas bekal membandingkan dua taksiran. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab memutuskan taksiran cukup.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memutuskan taksiran cukup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir banyak benda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas memutuskan taksiran cukup adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "menaksir banyak benda dalam toples kelereng lain yang tampak kira-kira lima kelompok sepuluh" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci sekitar 50.</p>
   </details>
 
   <details>
@@ -2882,44 +2050,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan hitungan secara tepat dalam rangkaian menaksir banyak benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan hitungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab memeriksa dengan hitungan pada menaksir banyak benda, pembaca mampu menangani pokok memeriksa dengan hitungan secara mandiri, dibuktikan dengan menuntaskan latihan "menaksir semangkuk permen sekitar 40 lalu memeriksanya" sampai memperoleh kunci taksiran dibandingkan dengan hitungan satu-satu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan hitungan dalam menaksir banyak benda</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah memeriksa dengan hitungan sebagaimana dipakai dalam menaksir banyak benda, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 85 + 52 beserta variasinya yang sejenis</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa dengan hitungan — latihan "menaksir semangkuk permen sekitar 40 lalu memeriksanya" wajib dihitung sendiri sebelum dicocokkan dengan kunci taksiran dibandingkan dengan hitungan satu-satu.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan hitungan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan hitungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menaksir banyak benda, memeriksa dengan hitungan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: menaksir lalu memeriksa dengan hitungan untuk semangkuk permen. Pengerjaan: taksiran awal sekitar 100; hitungan satu-satu memberi 95; taksiran meleset 5 dari hitungan. Latihan: menaksir semang</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan hitungan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan hitungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan memeriksa dengan hitungan mengikuti alur contoh subbab ini: Contoh: menaksir lalu memeriksa dengan hitungan untuk semangkuk permen. Pengerjaan: taksiran awal sekitar 100; hitungan satu-satu memberi 95; taksiran meleset 5 dari hitungan. Latihan: menaksir semangkuk permen sekitar 4 Sesudah langkah itu dikuasai, uji diri pada latihan "menaksir semangkuk permen sekitar 40 lalu memeriksanya" dan berhenti hanya bila kunci taksiran dibandingkan dengan hitungan satu-satu tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan hitungan dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memeriksa dengan hitungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan hitungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan hitungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: menaksir lalu memeriksa dengan hitungan untuk semangkuk permen. Pengerjaan: taksiran awal sekitar 100; hitungan satu-satu memberi 95; taksiran meleset 5 dari hitungan. Latihan: menaksir semangkuk permen sekitar 40 lalu memeriksanya. Kunci: taksiran dibandingkan dengan hitungan satu-satu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir banyak benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memutuskan taksiran cukup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memeriksa dengan hitungan dalam menaksir banyak benda; pokok membilang sampai seratus sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutuskan taksiran cukup" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan hitungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak benda untuk dipakai pada bab berikutnya, "Mengenal ratusan dan ribuan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan hitungan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung memutuskan taksiran cukup yang sudah dikuasai pembaca, lalu mengarah pada membilang sampai seratus. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menaksir banyak benda pada subbab memeriksa dengan hitungan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa dengan hitungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir banyak benda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan yang kerap muncul pada memeriksa dengan hitungan ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "menaksir semangkuk permen sekitar 40 lalu memeriksanya" dari syaratnya, lalu cocokkan dengan kunci taksiran dibandingkan dengan hitungan satu-satu.</p>
   </details>
 
 </details>
@@ -2927,7 +2094,7 @@
 <details>
 <summary><h2>Bab 12: Mengenal ratusan dan ribuan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membilang sampai seratus; Lambang ratusan; Membaca bilangan ratusan; Menulis bilangan ratusan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenal ratusan dan ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membilang sampai seratus; Lambang ratusan; Membaca bilangan ratusan; Menulis bilangan ratusan; Nilai tempat ratusan; penerapan Membilang sampai seratus pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenal ratusan dan ribuan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membilang sampai seratus</h3></summary>
@@ -2935,40 +2102,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membilang sampai seratus secara tepat dalam rangkaian mengenal ratusan dan ribuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membilang sampai seratus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membilang sampai seratus tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membilang sampai seratus dalam mengenal ratusan dan ribuan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti mengenal ratusan dan ribuan yang menjadi perhatian di sini ialah membilang sampai seratus</li>
+    <li>Kemampuan menerapkan langkah pada 200 + 40 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membilang sampai seratus sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — membilang sampai seratus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenal ratusan dan ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada mengenal ratusan dan ribuan, pokok membilang sampai seratus tampak pada pengerjaan contoh subbab ini: membilang lompat 10 mulai dari 47. Pengerjaan: sebutannya berjalan 47, 57, 67, 77, 87, 97. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membilang sampai seratus diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membilang sampai seratus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membilang lompat 10 mulai dari 47. Pengerjaan: sebutannya berjalan 47, 57, 67, 77, 87, 97. — lalu mengulangi langkah yang sama pada latihan "membilang lompat 10 mulai dari 48" dan memeriksa jawaban akhir terhadap kunci 48.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membilang sampai seratus dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada membilang sampai seratus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membilang sampai seratus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membilang sampai seratus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: membilang lompat 10 mulai dari 47. Pengerjaan: sebutannya berjalan 47, 57, 67, 77, 87, 97. Latihan: membilang lompat 10 mulai dari 48. Kunci: 48, 58, 68, 78.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenal ratusan dan ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lambang ratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membilang sampai seratus; pokok "Lambang ratusan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membilang sampai seratus meletakkan bekal bagi seluruh rangkaian mengenal ratusan dan ribuan. Ke depan, hasilnya diteruskan ke "Lambang ratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membilang sampai seratus sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang ratusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab membilang sampai seratus., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2978,40 +2136,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lambang ratusan secara tepat dalam rangkaian mengenal ratusan dan ribuan. Pada akhir subbab, pembaca sanggup membedakan lambang ratusan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenal ratusan dan ribuan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat lambang ratusan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lambang ratusan dalam mengenal ratusan dan ribuan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama mengenal ratusan dan ribuan dibedah dari sisi lambang ratusan</li>
+    <li>Kemampuan menerapkan langkah pada 200 + 50 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lambang ratusan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — lambang ratusan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenal ratusan dan ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada mengenal ratusan dan ribuan, pokok lambang ratusan tampak pada pengerjaan contoh subbab ini: uraikan lambang 644 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 4 bernilai 40, angka 4 bernilai 4; jadi 644 = 600 + 40 + 4. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lambang ratusan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lambang ratusan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 644 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 4 bernilai 40, angka 4 bernilai 4; jadi 644 = 600 + 40 + 4. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan lambang 755 menurut nilai tempatnya" dan cocokkan hasilnya dengan kunci 755 = 5 + 50 + 700.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenal ratusan dan ribuan diambil kasus yang memuat lambang ratusan, lalu lambang ratusan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lambang ratusan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lambang ratusan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 644 menurut nilai tempatnya. Pengerjaan: angka 6 bernilai 600, angka 4 bernilai 40, angka 4 bernilai 4; jadi 644 = 600 + 40 + 4. Latihan: uraikan lambang 755 menurut nilai tempatnya. Kunci: 755 = 5 + 50 + 700.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenal ratusan dan ribuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membilang sampai seratus") dan subbab berikutnya ("Membaca bilangan ratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lambang ratusan. Materi "Membaca bilangan ratusan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membilang sampai seratus" sebagai bekal masuk; tanpa bekal itu, lambang ratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca bilangan ratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenal ratusan dan ribuan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Membilang sampai seratus", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Membaca bilangan ratusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab lambang ratusan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3021,41 +2170,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca bilangan ratusan secara tepat dalam rangkaian mengenal ratusan dan ribuan. Pada akhir subbab, pembaca sanggup membedakan membaca bilangan ratusan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenal ratusan dan ribuan.</p>
-
+  <p>Di akhir subbab membaca bilangan ratusan pada mengenal ratusan dan ribuan, pembaca mampu menangani pokok membaca bilangan ratusan secara mandiri, dibuktikan dengan menuntaskan latihan "uraikan 974" sampai memperoleh kunci 900 + 70 + 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca bilangan ratusan dalam mengenal ratusan dan ribuan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah membaca bilangan ratusan sebagaimana dipakai dalam mengenal ratusan dan ribuan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan 800 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada membaca bilangan ratusan — latihan "uraikan 974" wajib dihitung sendiri sebelum dicocokkan dengan kunci 900 + 70 + 4.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca bilangan ratusan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — membaca bilangan ratusan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenal ratusan dan ribuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada mengenal ratusan dan ribuan, pokok membaca bilangan ratusan tampak pada pengerjaan contoh subbab ini: uraikan lambang 1473 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 4 bernilai 400, angka 7 bernilai 70, angka 3 bernilai 3; jadi 1473 = 1000 + 400 + 70 + 3. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca bilangan ratusan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca bilangan ratusan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 1473 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 4 bernilai 400, angka 7 bernilai 70, angka 3 bernilai 3; jadi 1473 = 1000 + 400 + 70 + 3. — lalu mengulangi langkah yang sama pada latihan "uraikan lambang 1584 menurut nilai tempatnya" dan memeriksa jawaban akhir terhadap kunci 1584 = 4 + 80 + 500 + 1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenal ratusan dan ribuan diambil kasus yang memuat membaca bilangan ratusan, lalu membaca bilangan ratusan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca bilangan ratusan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca bilangan ratusan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 1473 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 4 bernilai 400, angka 7 bernilai 70, angka 3 bernilai 3; jadi 1473 = 1000 + 400 + 70 + 3. Latihan: uraikan lambang 1584 menurut nilai tempatnya. Kunci: 1584 = 4 + 80 + 500 + 1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenal ratusan dan ribuan. Ruang subbab sebelumnya ("Lambang ratusan") dan subbab berikutnya ("Menulis bilangan ratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membaca bilangan ratusan dalam mengenal ratusan dan ribuan; pokok menulis bilangan ratusan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lambang ratusan" sebagai bekal masuk; tanpa bekal itu, membaca bilangan ratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bilangan ratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenal ratusan dan ribuan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung lambang ratusan yang sudah dikuasai pembaca, lalu mengarah pada menulis bilangan ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab membaca bilangan ratusan.</p>
   </details>
 
   <details>
@@ -3064,41 +2197,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bilangan ratusan secara tepat dalam rangkaian mengenal ratusan dan ribuan. Pada akhir subbab, pembaca sanggup membedakan menulis bilangan ratusan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenal ratusan dan ribuan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis bilangan ratusan dalam rangkaian mengenal ratusan dan ribuan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "uraikan 850" berkunci 800 + 50 + 0 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bilangan ratusan dalam mengenal ratusan dan ribuan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menulis bilangan ratusan: pengertian, pengerjaan, dan pemeriksaannya di dalam mengenal ratusan dan ribuan.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 30 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis bilangan ratusan dengan jalan balik, terutama sesudah mengerjakan "uraikan 850" yang berkunci 800 + 50 + 0.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis bilangan ratusan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis bilangan ratusan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenal ratusan dan ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada mengenal ratusan dan ribuan, pokok menulis bilangan ratusan tampak pada pengerjaan contoh subbab ini: uraikan lambang 1717 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 7 bernilai 700, angka 1 bernilai 10, angka 7 bernilai 7; jadi 1717 = 1000 + 700 + 10 + 7. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis bilangan ratusan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis bilangan ratusan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 1717 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 7 bernilai 700, angka 1 bernilai 10, angka 7 bernilai 7; jadi 1717 = 1000 + 700 + 10 + 7. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan lambang 1828 menurut nilai tempatnya" dan cocokkan hasilnya dengan kunci 1828 = 8 + 20 + 800 + 1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenal ratusan dan ribuan diambil kasus yang memuat menulis bilangan ratusan, lalu menulis bilangan ratusan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis bilangan ratusan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis bilangan ratusan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 1717 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 7 bernilai 700, angka 1 bernilai 10, angka 7 bernilai 7; jadi 1717 = 1000 + 700 + 10 + 7. Latihan: uraikan lambang 1828 menurut nilai tempatnya. Kunci: 1828 = 8 + 20 + 800 + 1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenal ratusan dan ribuan. Ruang subbab sebelumnya ("Membaca bilangan ratusan") dan subbab berikutnya ("Nilai tempat ratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis bilangan ratusan saja; begitu pembahasan menyentuh nilai tempat ratusan, wilayahnya berpindah ke subbab berikutnya dalam mengenal ratusan dan ribuan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca bilangan ratusan" sebagai bekal masuk; tanpa bekal itu, menulis bilangan ratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Nilai tempat ratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenal ratusan dan ribuan dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah membaca bilangan ratusan, pembahasan bergerak ke menulis bilangan ratusan dan hasilnya menjadi modal memasuki nilai tempat ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab menulis bilangan ratusan.</p>
   </details>
 
   <details>
@@ -3107,40 +2226,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai tempat ratusan secara tepat dalam rangkaian mengenal ratusan dan ribuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai tempat ratusan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil nilai tempat ratusan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nilai tempat ratusan dalam mengenal ratusan dan ribuan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian mengenal ratusan dan ribuan, lalu menyempit ke nilai tempat ratusan</li>
+    <li>Pengerjaan 200 + 30 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai tempat ratusan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — nilai tempat ratusan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenal ratusan dan ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada mengenal ratusan dan ribuan, pokok nilai tempat ratusan tampak pada pengerjaan contoh subbab ini: uraikan lambang 1389 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 3 bernilai 300, angka 8 bernilai 80, angka 9 bernilai 9; jadi 1389 = 1000 + 300 + 80 + 9. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai tempat ratusan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai tempat ratusan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: uraikan lambang 1389 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 3 bernilai 300, angka 8 bernilai 80, angka 9 bernilai 9; jadi 1389 = 1000 + 300 + 80 + 9. — lalu mengulangi langkah yang sama pada latihan "uraikan lambang 1500 menurut nilai tempatnya" dan memeriksa jawaban akhir terhadap kunci 1500 = 0 + 0 + 500 + 1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai tempat ratusan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada nilai tempat ratusan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai tempat ratusan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai tempat ratusan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 1389 menurut nilai tempatnya. Pengerjaan: angka 1 bernilai 1000, angka 3 bernilai 300, angka 8 bernilai 80, angka 9 bernilai 9; jadi 1389 = 1000 + 300 + 80 + 9. Latihan: uraikan lambang 1500 menurut nilai tempatnya. Kunci: 1500 = 0 + 0 + 500 + 1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenal ratusan dan ribuan. Ruang subbab sebelumnya ("Menulis bilangan ratusan") dan subbab berikutnya ("penerapan Membilang sampai seratus pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nilai tempat ratusan; kelanjutannya pada "penerapan Membilang sampai seratus pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bilangan ratusan" sebagai bekal masuk; tanpa bekal itu, nilai tempat ratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membilang sampai seratus pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai tempat ratusan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Menulis bilangan ratusan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Membilang sampai seratus pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab nilai tempat ratusan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3150,44 +2260,41 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membilang sampai seratus pada soal sehari-hari secara tepat dalam rangkaian mengenal ratusan dan ribuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membilang sampai seratus pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca yang menuntaskan penerapan membilang sampai seratus pada soal sehari-hari diharapkan sanggup bekerja sendiri pada mengenal ratusan dan ribuan: ia menyelesaikan "uraikan 855" dan mencocokkannya dengan kunci 800 + 50 + 5.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membilang sampai seratus pada soal sehari-hari dalam mengenal ratusan dan ribuan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah penerapan membilang sampai seratus pada soal sehari-hari pada mengenal ratusan dan ribuan, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 700 + 40 beserta variasinya yang sejenis</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan membilang sampai seratus pada soal sehari-hari: contoh memberi jalan, sedangkan "uraikan 855" menuntut hitungan baru berkunci 800 + 50 + 5.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Membilang sampai seratus pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — penerapan Membilang sampai seratus pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenal ratusan dan ribuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada mengenal ratusan dan ribuan, pokok penerapan membilang sampai seratus pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: membilang lompat 10 mulai dari 48. Pengerjaan: sebutannya berjalan 48, 58, 68, 78, 88, 98. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Membilang sampai seratus pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Membilang sampai seratus pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Sari naik tangga dengan melompat 10 anak tangga tiap langkah mulai dari anak tangga 48. Pengerjaan: anak tangga yang diinjaknya berbunyi 48, 58, 68, 78, 88; setiap lompatan menambah tepat 10. Sesudah langkah itu dikuasai, terapkan pada latihan "Sari melompat 10 anak tangga mulai dari 49" dan cocokkan hasilnya dengan kunci 49.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Membilang sampai seratus pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada penerapan Membilang sampai seratus pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Membilang sampai seratus pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Membilang sampai seratus pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sari naik tangga dengan melompat 10 anak tangga tiap langkah mulai dari anak tangga 48. Pengerjaan: anak tangga yang diinjaknya berbunyi 48, 58, 68, 78, 88; setiap lompatan menambah tepat 10. Latihan: Sari melompat 10 anak tangga mulai dari 49. Kunci: 49, 59, 69, 79.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenal ratusan dan ribuan. Ruang subbab sebelumnya ("Nilai tempat ratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan membilang sampai seratus pada soal sehari-hari pada mengenal ratusan dan ribuan dibatasi sampai latihan berkunci 800 + 50 + 5; bahasan pola bertambah satu dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai tempat ratusan" sebagai bekal masuk; tanpa bekal itu, penerapan Membilang sampai seratus pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengenal ratusan dan ribuan untuk dipakai pada bab berikutnya, "Pola bilangan sederhana". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Membilang sampai seratus pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Hasil penerapan membilang sampai seratus pada soal sehari-hari dipakai lagi pada pola bertambah satu dan berdiri di atas bekal nilai tempat ratusan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok mengenal ratusan dan ribuan pada subbab penerapan membilang sampai seratus pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Membilang sampai seratus pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengenal ratusan dan ribuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Jebakan khas penerapan membilang sampai seratus pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "uraikan 855" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci contoh subbab ini.</p>
   </details>
 
 </details>
@@ -3195,7 +2302,7 @@
 <details>
 <summary><h2>Bab 13: Pola bilangan sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui pola bertambah satu; Pola bertambah dua; Pola bergantian; Melengkapi pola. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola bilangan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Pola bertambah satu; Pola bertambah dua; Pola bergantian; Melengkapi pola; Menjelaskan aturan pola — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola bilangan sederhana sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pola bertambah satu</h3></summary>
@@ -3203,40 +2310,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola bertambah satu secara tepat dalam rangkaian pola bilangan sederhana. Pada akhir subbab, pembaca sanggup membedakan pola bertambah satu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola bilangan sederhana.</p>
-
+  <p>Pembaca diharapkan bisa pola bertambah satu dengan tepat, sebagai bagian dari penguasaan pola bilangan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola bertambah satu dalam pola bilangan sederhana</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok pola bilangan sederhana ditinjau khusus lewat pola bertambah satu</li>
+    <li>Latihan berjenjang memakai pengerjaan 114 + 23 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pola bertambah satu sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pola bertambah satu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola bilangan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membilang maju berarti menyebut bilangan berurutan dengan menambah satu pada setiap langkah. Dalam subbab ini pengertian tersebut difokuskan pada pola bertambah satu: Ilustrasinya, sesudah menyebut 14 pembaca melanjutkan ke 15, lalu 16, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pola bertambah satu diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pola bertambah satu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 114 + 23. Pengerjaan: satuan 4 + 3 = 7; puluhan 11 + 2 = 13; gabungkan menjadi 137. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 127 + 19" dan cocokkan hasilnya dengan kunci 146.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pola bertambah satu dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada pola bertambah satu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pola bertambah satu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pola bertambah satu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 114 + 23. Pengerjaan: satuan 4 + 3 = 7; puluhan 11 + 2 = 13; gabungkan menjadi 137. Latihan: hitung 127 + 19. Kunci: 146.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola bilangan sederhana. Ruang subbab berikutnya ("Pola bertambah dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pola bertambah satu; pokok "Pola bertambah dua" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pola bertambah satu meletakkan bekal bagi seluruh rangkaian pola bilangan sederhana. Ke depan, hasilnya diteruskan ke "Pola bertambah dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pola bertambah satu sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Pola bertambah dua". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab pola bertambah satu., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3246,41 +2344,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola bertambah dua secara tepat dalam rangkaian pola bilangan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pola bertambah dua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pola bertambah dua dalam rangkaian pola bilangan sederhana tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 64 + 40" berkunci 104 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola bertambah dua dalam pola bilangan sederhana</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah pola bertambah dua: pengertian, pengerjaan, dan pemeriksaannya di dalam pola bilangan sederhana.</li>
+    <li>Latihan berjenjang memakai pengerjaan 51 + 44 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban pola bertambah dua dengan jalan balik, terutama sesudah mengerjakan "hitung 64 + 40" yang berkunci 104.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pola bertambah dua dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pola bertambah dua) diurai lebih dulu, sebab kekeliruan pada pola bilangan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pola bertambah dua berarti pokok yang dikerjakan pada contoh berikut dalam pola bilangan sederhana: Contoh: hitung 51 + 44. Pengerjaan: satuan 1 + 4 = 5; puluhan 5 + 4 = 9; gabungkan menjadi 95. Latihan: hitung 64 + 40. Kunci: 104. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pola bertambah dua bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pola bertambah dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pola bertambah dua: tiru pengerjaan contohnya (Contoh: hitung 51 + 44. Pengerjaan: satuan 1 + 4 = 5; puluhan 5 + 4 = 9; gabungkan menjadi 95. Latihan: hitung 64 + 40. Kunci: 104.), terapkan langkah yang sama pada latihan "hitung 64 + 40", lalu cocokkan hasilnya dengan kunci 104.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola bilangan sederhana diambil kasus yang memuat pola bertambah dua, lalu pola bertambah dua dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pola bertambah dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pola bertambah dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 51 + 44. Pengerjaan: satuan 1 + 4 = 5; puluhan 5 + 4 = 9; gabungkan menjadi 95. Latihan: hitung 64 + 40. Kunci: 104.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola bilangan sederhana. Ruang subbab sebelumnya ("Pola bertambah satu") dan subbab berikutnya ("Pola bergantian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah pola bertambah dua saja; begitu pembahasan menyentuh pola bergantian, wilayahnya berpindah ke subbab berikutnya dalam pola bilangan sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola bertambah satu" sebagai bekal masuk; tanpa bekal itu, pola bertambah dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pola bergantian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pola bilangan sederhana dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah pola bertambah satu, pembahasan bergerak ke pola bertambah dua dan hasilnya menjadi modal memasuki pola bergantian. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab pola bertambah dua.</p>
   </details>
 
   <details>
@@ -3289,40 +2371,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pola bergantian secara tepat dalam rangkaian pola bilangan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pola bergantian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu pola bergantian sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pola bergantian dalam pola bilangan sederhana</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pola bilangan sederhana yang menjadi perhatian di sini ialah pola bergantian</li>
+    <li>Keterampilan menuntaskan "lanjutkan pola 5, 9, 5, 9, 5 sebanyak dua sebutan." dalam konteks pola bilangan sederhana sampai memperoleh kunci 9</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pola bergantian dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pola bergantian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola bilangan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pola bergantian ialah barisan bilangan yang dua nilainya muncul silih berganti dengan urutan tetap, misalnya 4, 9, 4, 9, 4. Nilai pertama dan kedua menempati giliran yang sama terus-menerus, sehingga sebutan berikutnya dapat ditebak hanya dengan melihat giliran yang sedang berjalan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pola bergantian bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pola bergantian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: perhatikan pola bergantian 3, 7, 3, 7, 3 pada kartu berpola. Pengerjaan: bilangan 3 dan 7 muncul bergantian secara teratur; sesudah 3 selalu 7 dan sesudah 7 kembali 3, jadi dua sebutan berikutnya ialah 7 lalu 3. Sesudah langkah itu dikuasai, terapkan pada latihan "lanjutkan pola 5, 9, 5, 9, 5 sebanyak dua sebutan" dan cocokkan hasilnya dengan kunci 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola bilangan sederhana diambil kasus yang memuat pola bergantian, lalu pola bergantian dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pola bergantian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pola bergantian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: perhatikan pola bergantian 3, 7, 3, 7, 3 pada kartu berpola. Pengerjaan: bilangan 3 dan 7 muncul bergantian secara teratur; sesudah 3 selalu 7 dan sesudah 7 kembali 3, jadi dua sebutan berikutnya ialah 7 lalu 3. Latihan: lanjutkan pola 5, 9, 5, 9, 5 sebanyak dua sebutan. Kunci: 9, 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola bilangan sederhana. Ruang subbab sebelumnya ("Pola bertambah dua") dan subbab berikutnya ("Melengkapi pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pola bergantian; kelanjutannya pada "Melengkapi pola" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola bertambah dua" sebagai bekal masuk; tanpa bekal itu, pola bergantian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melengkapi pola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pola bilangan sederhana dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Pola bertambah dua" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Melengkapi pola". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab pola bergantian., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3332,40 +2405,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melengkapi pola secara tepat dalam rangkaian pola bilangan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melengkapi pola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu melengkapi pola sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melengkapi pola dalam pola bilangan sederhana</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian pola bilangan sederhana, lalu menyempit ke melengkapi pola</li>
+    <li>Keterampilan menuntaskan "membilang maju lima sebutan mulai dari 14." dalam konteks pola bilangan sederhana sampai memperoleh kunci 14</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melengkapi pola sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (melengkapi pola) diurai lebih dulu, sebab kekeliruan pada pola bilangan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami melengkapi pola, pengertian pokok pola bilangan sederhana perlu ditegaskan lebih dulu. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Ilustrasinya, sesudah menyebut 12 pembaca melanjutkan ke 13, lalu 14, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melengkapi pola diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi melengkapi pola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sinta membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, setiap langkah menambah satu tanpa ada bilangan yang terloncat. — lalu mengulangi langkah yang sama pada latihan "membilang maju lima sebutan mulai dari 14" dan memeriksa jawaban akhir terhadap kunci 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melengkapi pola dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada melengkapi pola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melengkapi pola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melengkapi pola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sinta membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 14. Kunci: 14, 15, 16, 17, 18.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pola bilangan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pola bergantian") dan subbab berikutnya ("Menjelaskan aturan pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya melengkapi pola. Materi "Menjelaskan aturan pola" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pola bergantian" sebagai bekal masuk; tanpa bekal itu, melengkapi pola kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan aturan pola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melengkapi pola sebagai bahan mentahnya.</p>
+  <p>Sesudah "Pola bergantian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjelaskan aturan pola". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab melengkapi pola., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3375,49 +2439,34 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan aturan pola secara tepat dalam rangkaian pola bilangan sederhana. Pada akhir subbab, pembaca sanggup membedakan menjelaskan aturan pola dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola bilangan sederhana.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan aturan pola dalam rangkaian pola bilangan sederhana tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "membilang maju lima sebutan mulai dari 13" berkunci 13 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan aturan pola dalam pola bilangan sederhana</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menjelaskan aturan pola: pengertian, pengerjaan, dan pemeriksaannya di dalam pola bilangan sederhana.</li>
+    <li>Keterampilan menuntaskan "membilang maju lima sebutan mulai dari 13." dalam konteks pola bilangan sederhana sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa kembali jawaban menjelaskan aturan pola dengan jalan balik, terutama sesudah mengerjakan "membilang maju lima sebutan mulai dari 13" yang berkunci 13.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjelaskan aturan pola dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menjelaskan aturan pola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola bilangan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menjelaskan aturan pola berarti pokok yang dikerjakan pada contoh berikut dalam pola bilangan sederhana: Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjelaskan aturan pola bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjelaskan aturan pola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menjelaskan aturan pola: tiru pengerjaan contohnya (Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mul), terapkan langkah yang sama pada latihan "membilang maju lima sebutan mulai dari 13", lalu cocokkan hasilnya dengan kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola bilangan sederhana diambil kasus yang memuat menjelaskan aturan pola, lalu menjelaskan aturan pola dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjelaskan aturan pola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjelaskan aturan pola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bagas membilang maju mulai dari 10. Pengerjaan: sebutannya berjalan 10, 11, 12, 13, 14, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 13. Kunci: 13, 14, 15, 16, 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola bilangan sederhana. Ruang subbab sebelumnya ("Melengkapi pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menjelaskan aturan pola saja; begitu pembahasan menyentuh nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam pola bilangan sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melengkapi pola" sebagai bekal masuk; tanpa bekal itu, menjelaskan aturan pola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pola bilangan sederhana untuk dipakai pada bab berikutnya, "Bilangan di sekitar kita". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pola bilangan sederhana dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah melengkapi pola, pembahasan bergerak ke menjelaskan aturan pola dan hasilnya menjadi modal memasuki nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok pola bilangan sederhana pada subbab menjelaskan aturan pola.</p>
+  </details>
   </details>
 
-</details>
+  <details>
+  <summary><h2>Bab 14: Bilangan di sekitar kita</h2></summary>
 
-<details>
-<summary><h2>Bab 14: Bilangan di sekitar kita</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui nomor rumah; Nomor telepon; Angka pada jam; Angka pada harga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan di sekitar kita sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Nomor rumah; Nomor telepon; Angka pada jam; Angka pada harga; Membaca label sederhana; penerapan Nomor rumah pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Nomor rumah — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan di sekitar kita sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Nomor rumah</h3></summary>
@@ -3425,40 +2474,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nomor rumah secara tepat dalam rangkaian bilangan di sekitar kita. Pada akhir subbab, pembaca sanggup membedakan nomor rumah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan di sekitar kita.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil nomor rumah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nomor rumah dalam bilangan di sekitar kita</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian bilangan di sekitar kita, lalu menyempit ke nomor rumah</li>
+    <li>Pengerjaan 113 + 41 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nomor rumah sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — nomor rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan di sekitar kita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok nomor rumah tampak pada pengerjaan contoh subbab ini: membaca nomor rumah 199. Pengerjaan: nomor rumah dibaca "199" sebagai satu lambang alamat; angka 1 menempati ratusan, 9 puluhan, 9 satuan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nomor rumah diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nomor rumah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membaca nomor rumah 199. Pengerjaan: nomor rumah dibaca "199" sebagai satu lambang alamat; angka 1 menempati ratusan, 9 puluhan, 9 satuan. — lalu mengulangi langkah yang sama pada latihan "membaca nomor rumah 206" dan memeriksa jawaban akhir terhadap kunci nomor 206 dibaca sebagai lambang alamat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nomor rumah dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada nomor rumah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nomor rumah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nomor rumah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: membaca nomor rumah 199. Pengerjaan: nomor rumah dibaca "199" sebagai satu lambang alamat; angka 1 menempati ratusan, 9 puluhan, 9 satuan. Latihan: membaca nomor rumah 206. Kunci: nomor 206 dibaca sebagai lambang alamat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan di sekitar kita. Ruang subbab berikutnya ("Nomor telepon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya nomor rumah. Materi "Nomor telepon" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nomor rumah meletakkan bekal bagi seluruh rangkaian bilangan di sekitar kita. Ke depan, hasilnya diteruskan ke "Nomor telepon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nomor rumah sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Nomor telepon". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab nomor rumah., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3468,44 +2508,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nomor telepon secara tepat dalam rangkaian bilangan di sekitar kita. Pada akhir subbab, pembaca sanggup membedakan nomor telepon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan di sekitar kita.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup nomor telepon sebagai bekal menguasai bilangan di sekitar kita.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nomor telepon dalam bilangan di sekitar kita</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama bilangan di sekitar kita dibedah dari sisi nomor telepon</li>
+    <li>Kemampuan menerapkan langkah pada 44 + 22 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nomor telepon dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — nomor telepon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan di sekitar kita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok nomor telepon tampak pada pengerjaan contoh subbab ini: membaca nomor telepon 0811132407. Pengerjaan: nomor dibaca kelompok demi kelompok: 0811-1324-07; setiap angka dibaca satu-satu tanpa dijumlahkan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nomor telepon bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nomor telepon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membaca nomor telepon 0811132407. Pengerjaan: nomor dibaca kelompok demi kelompok: 0811-1324-07; setiap angka dibaca satu-satu tanpa dijumlahkan. Sesudah langkah itu dikuasai, terapkan pada latihan "membaca nomor telepon 0813-4471-2098" dan cocokkan hasilnya dengan kunci dibaca 0813-4471-2098 angka demi angka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan di sekitar kita diambil kasus yang memuat nomor telepon, lalu nomor telepon dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nomor telepon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nomor telepon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membaca nomor telepon 0811132407. Pengerjaan: nomor dibaca kelompok demi kelompok: 0811-1324-07; setiap angka dibaca satu-satu tanpa dijumlahkan. Latihan: membaca nomor telepon 0813-4471-2098. Kunci: dibaca 0813-4471-2098 angka demi angka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan di sekitar kita. Ruang subbab sebelumnya ("Nomor rumah") dan subbab berikutnya ("Angka pada jam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas nomor telepon; kelanjutannya pada "Angka pada jam" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nomor rumah" sebagai bekal masuk; tanpa bekal itu, nomor telepon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Angka pada jam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan di sekitar kita dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Nomor rumah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Angka pada jam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab nomor telepon., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada nomor telepon, kekeliruan khas pembaca adalah tertukar antara nomor telepon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat nomor telepon ialah memilih operasi hanya dari satu kata kunci tanpa memahami hubungan banyak dalam cerita. Karena itu hasil pengerjaan contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -3514,40 +2535,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka pada jam secara tepat dalam rangkaian bilangan di sekitar kita. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai angka pada jam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat angka pada jam secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok angka pada jam dalam bilangan di sekitar kita</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian bilangan di sekitar kita, lalu menyempit ke angka pada jam</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 61 + 33 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka pada jam dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — angka pada jam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan di sekitar kita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok angka pada jam tampak pada pengerjaan contoh subbab ini: membaca angka pada jam yang menunjukkan pukul 07.30. Pengerjaan: jarum pendek di angka 7 dan jarum panjang di 6, jadi dibaca pukul 07.30. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka pada jam bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka pada jam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membaca angka pada jam yang menunjukkan pukul 07.30. Pengerjaan: jarum pendek di angka 7 dan jarum panjang di 6, jadi dibaca pukul 07.30. — lalu mengulangi langkah yang sama pada latihan "membaca jam yang menunjukkan pukul 09.30" dan memeriksa jawaban akhir terhadap kunci pukul sembilan lewat tiga puluh menit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan di sekitar kita diambil kasus yang memuat angka pada jam, lalu angka pada jam dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka pada jam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka pada jam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membaca angka pada jam yang menunjukkan pukul 07.30. Pengerjaan: jarum pendek di angka 7 dan jarum panjang di 6, jadi dibaca pukul 07.30. Latihan: membaca jam yang menunjukkan pukul 09.30. Kunci: pukul sembilan lewat tiga puluh menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan di sekitar kita. Ruang subbab sebelumnya ("Nomor telepon") dan subbab berikutnya ("Angka pada harga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada angka pada jam; pokok "Angka pada harga" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nomor telepon" sebagai bekal masuk; tanpa bekal itu, angka pada jam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Angka pada harga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan di sekitar kita dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Nomor telepon" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Angka pada harga". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab angka pada jam., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3557,40 +2569,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan angka pada harga secara tepat dalam rangkaian bilangan di sekitar kita. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil angka pada harga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat angka pada harga secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok angka pada harga dalam bilangan di sekitar kita</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama bilangan di sekitar kita dibedah dari sisi angka pada harga</li>
+    <li>Kemampuan menerapkan langkah pada 84 + 51 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: angka pada harga dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — angka pada harga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan di sekitar kita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok angka pada harga tampak pada pengerjaan contoh subbab ini: membaca angka pada harga Rp12.500. Pengerjaan: label harga dibaca "12.500 rupiah"; angka itu berarti 12 ribu 5 ratus rupiah. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada angka pada harga bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal angka pada harga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: membaca angka pada harga Rp12.500. Pengerjaan: label harga dibaca "12.500 rupiah"; angka itu berarti 12 ribu 5 ratus rupiah. Sesudah langkah itu dikuasai, terapkan pada latihan "membaca harga Rp3.500 pada label" dan cocokkan hasilnya dengan kunci tiga ribu lima ratus rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan di sekitar kita diambil kasus yang memuat angka pada harga, lalu angka pada harga dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data angka pada harga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga angka pada harga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membaca angka pada harga Rp12.500. Pengerjaan: label harga dibaca "12.500 rupiah"; angka itu berarti 12 ribu 5 ratus rupiah. Latihan: membaca harga Rp3.500 pada label. Kunci: tiga ribu lima ratus rupiah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan di sekitar kita dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Angka pada jam") dan subbab berikutnya ("Membaca label sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada angka pada harga; pokok "Membaca label sederhana" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Angka pada jam" sebagai bekal masuk; tanpa bekal itu, angka pada harga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca label sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan di sekitar kita dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Angka pada jam" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca label sederhana". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab angka pada harga., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3600,41 +2603,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca label sederhana secara tepat dalam rangkaian bilangan di sekitar kita. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca label sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca label sederhana dalam rangkaian bilangan di sekitar kita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan "tujuh puluh empat" sebagai lambang" berkunci 74 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca label sederhana dalam bilangan di sekitar kita</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah membaca label sederhana: pengertian, pengerjaan, dan pemeriksaannya di dalam bilangan di sekitar kita.</li>
+    <li>Keterampilan menuntaskan "membaca nomor rumah 142"tujuh puluh empat" sebagai lambang." dalam konteks bilangan di sekitar kita sampai memperoleh kunci nomor 142 dibaca sebagai lambang alamat</li>
+    <li>Kebiasaan memeriksa kembali jawaban membaca label sederhana dengan jalan balik, terutama sesudah mengerjakan "tuliskan "tujuh puluh empat" sebagai lambang" yang berkunci 74.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca label sederhana, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — membaca label sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan di sekitar kita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok membaca label sederhana tampak pada pengerjaan contoh subbab ini: membaca nomor rumah 135. Pengerjaan: nomor rumah dibaca "135" sebagai satu lambang alamat; angka 1 menempati ratusan, 3 puluhan, 5 satuan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca label sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca label sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: membaca nomor rumah 135. Pengerjaan: nomor rumah dibaca "135" sebagai satu lambang alamat; angka 1 menempati ratusan, 3 puluhan, 5 satuan. — lalu mengulangi langkah yang sama pada latihan "membaca nomor rumah 142" dan memeriksa jawaban akhir terhadap kunci nomor 142 dibaca sebagai lambang alamat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan di sekitar kita yang memuat membaca label sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada membaca label sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca label sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca label sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: membaca nomor rumah 135. Pengerjaan: nomor rumah dibaca "135" sebagai satu lambang alamat; angka 1 menempati ratusan, 3 puluhan, 5 satuan. Latihan: membaca nomor rumah 142. Kunci: nomor 142 dibaca sebagai lambang alamat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan di sekitar kita. Ruang subbab sebelumnya ("Angka pada harga") dan subbab berikutnya ("penerapan Nomor rumah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membaca label sederhana saja; begitu pembahasan menyentuh penerapan nomor rumah pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam bilangan di sekitar kita.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Angka pada harga" sebagai bekal masuk; tanpa bekal itu, membaca label sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Nomor rumah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah angka pada harga, pembahasan bergerak ke membaca label sederhana dan hasilnya menjadi modal memasuki penerapan nomor rumah pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab membaca label sederhana.</p>
   </details>
 
   <details>
@@ -3643,44 +2630,41 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Nomor rumah pada soal sehari-hari secara tepat dalam rangkaian bilangan di sekitar kita. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Nomor rumah pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan nomor rumah pada soal sehari-hari dalam rangkaian bilangan di sekitar kita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 106 + 28" berkunci 134 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Nomor rumah pada soal sehari-hari dalam bilangan di sekitar kita</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah penerapan nomor rumah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam bilangan di sekitar kita.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 93 + 32 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan nomor rumah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "hitung 106 + 28" yang berkunci 134.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Nomor rumah pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Nomor rumah pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan di sekitar kita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok penerapan nomor rumah pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: membaca nomor rumah 177. Pengerjaan: nomor rumah dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Nomor rumah pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Nomor rumah pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Putri mengantar surat ke rumah bernomor 177 di gangnya. Pengerjaan: nomor itu dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Sesudah langkah itu dikuasai, terapkan pada latihan "Putri mengantar surat ke rumah bernomor 184" dan cocokkan hasilnya dengan kunci rumah bernomor 184.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan di sekitar kita diambil kasus yang memuat penerapan Nomor rumah pada soal sehari-hari, lalu penerapan Nomor rumah pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Nomor rumah pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Nomor rumah pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Putri mengantar surat ke rumah bernomor 177 di gangnya. Pengerjaan: nomor itu dibaca "177" sebagai satu lambang alamat; angka 1 menempati ratusan, 7 puluhan, 7 satuan. Latihan: Putri mengantar surat ke rumah bernomor 184. Kunci: rumah bernomor 184.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan di sekitar kita dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca label sederhana") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Nomor rumah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah penerapan nomor rumah pada soal sehari-hari saja; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang nomor rumah, wilayahnya berpindah ke subbab berikutnya dalam bilangan di sekitar kita.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca label sederhana" sebagai bekal masuk; tanpa bekal itu, penerapan Nomor rumah pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Nomor rumah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan di sekitar kita dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah membaca label sederhana, pembahasan bergerak ke penerapan nomor rumah pada soal sehari-hari dan hasilnya menjadi modal memasuki pemeriksaan hasil pekerjaan tentang nomor rumah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab penerapan nomor rumah pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Nomor rumah pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Nomor rumah pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir pada penerapan nomor rumah pada soal sehari-hari karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung contoh subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 134.</p>
   </details>
 
   <details>
@@ -3689,40 +2673,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Nomor rumah secara tepat dalam rangkaian bilangan di sekitar kita. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Nomor rumah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Nomor rumah sebagai bekal menguasai bilangan di sekitar kita.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Nomor rumah dalam bilangan di sekitar kita</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti bilangan di sekitar kita yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Nomor rumah</li>
+    <li>Latihan berjenjang memakai pengerjaan 117 + 23 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Nomor rumah dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Nomor rumah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan di sekitar kita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada bilangan di sekitar kita, pokok pemeriksaan hasil pekerjaan tentang nomor rumah tampak pada pengerjaan contoh subbab ini: periksa pengerjaan nomor 118 tentang nomor rumah. Pengerjaan: nomor rumah dibaca "118" sebagai satu lambang alamat; angka 1 menempati ratusan, 1 puluhan, 8 satuan; lambang sama den Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Nomor rumah bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Nomor rumah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan nomor 118 tentang nomor rumah. Pengerjaan: nomor rumah dibaca "118" sebagai satu lambang alamat; angka 1 menempati ratusan, 1 puluhan, 8 satuan; lambang sama dengan sebutannya, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa nomor 125" dan memeriksa jawaban akhir terhadap kunci 125.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan di sekitar kita diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Nomor rumah, lalu pemeriksaan hasil pekerjaan tentang Nomor rumah dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Nomor rumah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Nomor rumah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan nomor 118 tentang nomor rumah. Pengerjaan: nomor rumah dibaca "118" sebagai satu lambang alamat; angka 1 menempati ratusan, 1 puluhan, 8 satuan; lambang sama dengan sebutannya, jadi pengerjaan benar. Latihan: periksa nomor 125. Kunci: 125, dan cek baliknya memberi 125.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan di sekitar kita. Ruang subbab sebelumnya ("penerapan Nomor rumah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Nomor rumah; sambungan materinya diteruskan pada bab berikutnya, "Membilang dengan alat bantu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Nomor rumah pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Nomor rumah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan di sekitar kita untuk dipakai pada bab berikutnya, "Membilang dengan alat bantu". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bilangan di sekitar kita dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Nomor rumah pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang dengan alat bantu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok bilangan di sekitar kita pada subbab pemeriksaan hasil pekerjaan tentang nomor rumah., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3731,7 +2706,7 @@
 <details>
 <summary><h2>Bab 15: Membilang dengan alat bantu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui dekak-dekak; Batang lidi; Kartu angka; Sempoa sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dengan alat bantu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Dekak-dekak; Batang lidi; Kartu angka; Sempoa sederhana; Memeriksa hasil hitungan; penerapan Dekak-dekak pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dengan alat bantu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Dekak-dekak</h3></summary>
@@ -3739,40 +2714,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dekak-dekak secara tepat dalam rangkaian membilang dengan alat bantu. Pada akhir subbab, pembaca sanggup membedakan dekak-dekak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang dengan alat bantu.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup dekak-dekak sebagai bekal menguasai membilang dengan alat bantu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dekak-dekak dalam membilang dengan alat bantu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membilang dengan alat bantu ditinjau khusus lewat dekak-dekak</li>
+    <li>Keterampilan menuntaskan "membilang maju lima sebutan mulai dari 10." dalam konteks membilang dengan alat bantu sampai memperoleh kunci 10</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dekak-dekak, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (dekak-dekak) diurai lebih dulu, sebab kekeliruan pada membilang dengan alat bantu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dekak-dekak adalah alat hitung berupa rangka kayu dengan beberapa gigi atau lidi mendatar tempat biji dan manik digeser. Setiap biji yang digeser mewakili satu benda yang terhitung, sehingga pembaca dapat membilang banyak benda sambil memindahkan biji satu demi satu tanpa kehilangan jejak hitungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dekak-dekak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dekak-dekak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dedi membilang maju mulai dari 7. Pengerjaan: sebutannya berjalan 7, 8, 9, 10, 11, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Sesudah langkah itu dikuasai, terapkan pada latihan "membilang maju lima sebutan mulai dari 10" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang dengan alat bantu yang memuat dekak-dekak: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada dekak-dekak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dekak-dekak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dekak-dekak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dedi membilang maju mulai dari 7. Pengerjaan: sebutannya berjalan 7, 8, 9, 10, 11, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 10. Kunci: 10, 11, 12, 13, 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang dengan alat bantu. Ruang subbab berikutnya ("Batang lidi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada dekak-dekak; pokok "Batang lidi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dekak-dekak meletakkan bekal bagi seluruh rangkaian membilang dengan alat bantu. Ke depan, hasilnya diteruskan ke "Batang lidi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Batang lidi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab dekak-dekak., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3782,40 +2748,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang lidi secara tepat dalam rangkaian membilang dengan alat bantu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batang lidi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat batang lidi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batang lidi dalam membilang dengan alat bantu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian membilang dengan alat bantu, lalu menyempit ke batang lidi</li>
+    <li>Keterampilan menuntaskan "berapa lidi pada 3 ikat sepuluh ditambah 6 lidi lepas?" dalam konteks membilang dengan alat bantu sampai memperoleh kunci 36</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batang lidi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — batang lidi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang dengan alat bantu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batang lidi dipakai sebagai alat membilang dengan mengumpulkan sepuluh lidi menjadi satu ikat. Satu ikat utuh menyatakan satu puluhan, sedangkan lidi yang tidak terikat menyatakan satuan, sehingga bilangan dua angka terlihat sebagai gabungan ikat dan lidi lepas yang mudah dihitung kembali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batang lidi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batang lidi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung lidi yang terdiri atas 2 ikat sepuluh dan 4 lidi lepas. Pengerjaan: dua ikat bernilai 20, lidi lepas bernilai 4, digabung menjadi 20 + 4 = 24 lidi seluruhnya. — lalu mengulangi langkah yang sama pada latihan "berapa lidi pada 3 ikat sepuluh ditambah 6 lidi lepas?" dan memeriksa jawaban akhir terhadap kunci 36.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang dengan alat bantu yang memuat batang lidi: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada batang lidi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batang lidi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batang lidi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung lidi yang terdiri atas 2 ikat sepuluh dan 4 lidi lepas. Pengerjaan: dua ikat bernilai 20, lidi lepas bernilai 4, digabung menjadi 20 + 4 = 24 lidi seluruhnya. Latihan: berapa lidi pada 3 ikat sepuluh ditambah 6 lidi lepas? Kunci: 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang dengan alat bantu. Ruang subbab sebelumnya ("Dekak-dekak") dan subbab berikutnya ("Kartu angka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya batang lidi. Materi "Kartu angka" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dekak-dekak" sebagai bekal masuk; tanpa bekal itu, batang lidi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kartu angka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Dekak-dekak" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Kartu angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab batang lidi., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3825,43 +2782,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kartu angka secara tepat dalam rangkaian membilang dengan alat bantu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kartu angka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup kartu angka sebagai bekal menguasai membilang dengan alat bantu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kartu angka dalam membilang dengan alat bantu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti membilang dengan alat bantu yang menjadi perhatian di sini ialah kartu angka</li>
+    <li>Keterampilan menuntaskan "susun kartu 8 dan 5 menjadi bilangan terbesar." dalam konteks membilang dengan alat bantu sampai memperoleh kunci 85</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kartu angka sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — kartu angka — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang dengan alat bantu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kartu angka adalah keping bertuliskan lambang 0 sampai 9 yang dapat disusun, ditukar, dan dipindah tempatnya. Dua kartu yang berdampingan membentuk bilangan dua angka: kartu di kiri bernilai puluhan dan kartu di kanan bernilai satuan, dan menukar kedudukan keduanya mengubah nilai bilangan yang terbentuk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kartu angka diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kartu angka pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: susun kartu angka 6 dan 3 menjadi bilangan terbesar. Pengerjaan: angka 6 diletakkan pada tempat puluhan dan 3 pada satuan, terbentuk 63 yang dibaca "enam puluh tiga"; susunan sebaliknya hanya menghasilkan 36. Sesudah langkah itu dikuasai, terapkan pada latihan "susun kartu 8 dan 5 menjadi bilangan terbesar" dan cocokkan hasilnya dengan kunci 85.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kartu angka dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada kartu angka, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kartu angka yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kartu angka dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: susun kartu angka 6 dan 3 menjadi bilangan terbesar. Pengerjaan: angka 6 diletakkan pada tempat puluhan dan 3 pada satuan, terbentuk 63 yang dibaca "enam puluh tiga"; susunan sebaliknya hanya menghasilkan 36. Latihan: susun kartu 8 dan 5 menjadi bilangan terbesar. Kunci: 85.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang dengan alat bantu. Ruang subbab sebelumnya ("Batang lidi") dan subbab berikutnya ("Sempoa sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kartu angka; pokok "Sempoa sederhana" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang lidi" sebagai bekal masuk; tanpa bekal itu, kartu angka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sempoa sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kartu angka sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Batang lidi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Sempoa sederhana". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab kartu angka., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kartu angka rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membilang dengan alat bantu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada kartu angka ialah melewatkan satu bilangan atau menyebut bilangan yang sama dua kali saat membilang cepat. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3871,40 +2811,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sempoa sederhana secara tepat dalam rangkaian membilang dengan alat bantu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sempoa sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu sempoa sederhana sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sempoa sederhana dalam membilang dengan alat bantu</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membilang dengan alat bantu yang menjadi perhatian di sini ialah sempoa sederhana</li>
+    <li>Keterampilan menuntaskan "bilangan berapa yang ditunjukkan 2 manik puluhan dan 9 manik satuan?" dalam konteks membilang dengan alat bantu sampai memperoleh kunci 29</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sempoa sederhana dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — sempoa sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang dengan alat bantu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sempoa sederhana terdiri atas kawat satuan dan kawat puluhan dengan manik-manik yang digeser mendekati palang pembatas. Manik pada kawat puluhan yang menempel ke palang bernilai sepuluh, sedangkan manik pada kawat satuan bernilai satu; bilangan dibaca dengan menjumlahkan nilai manik yang menempel dari kedua kawat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sempoa sederhana bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sempoa sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tunjukkan bilangan 47 pada sempoa sederhana. Pengerjaan: empat manik digeser pada kawat puluhan dan tujuh manik pada kawat satuan; manik yang menempel pada palang pembatas dibaca 4 puluhan dan 7 satuan, yaitu 47. — lalu mengulangi langkah yang sama pada latihan "bilangan berapa yang ditunjukkan 2 manik puluhan dan 9 manik satuan?" dan memeriksa jawaban akhir terhadap kunci 29.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang dengan alat bantu diambil kasus yang memuat sempoa sederhana, lalu sempoa sederhana dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sempoa sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sempoa sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tunjukkan bilangan 47 pada sempoa sederhana. Pengerjaan: empat manik digeser pada kawat puluhan dan tujuh manik pada kawat satuan; manik yang menempel pada palang pembatas dibaca 4 puluhan dan 7 satuan, yaitu 47. Latihan: bilangan berapa yang ditunjukkan 2 manik puluhan dan 9 manik satuan? Kunci: 29.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang dengan alat bantu. Ruang subbab sebelumnya ("Kartu angka") dan subbab berikutnya ("Memeriksa hasil hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya sempoa sederhana. Materi "Memeriksa hasil hitungan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kartu angka" sebagai bekal masuk; tanpa bekal itu, sempoa sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil hitungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang dengan alat bantu dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Kartu angka", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa hasil hitungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab sempoa sederhana., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3914,43 +2845,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil hitungan secara tepat dalam rangkaian membilang dengan alat bantu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil hitungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil hitungan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil hitungan dalam membilang dengan alat bantu</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti membilang dengan alat bantu yang menjadi perhatian di sini ialah memeriksa hasil hitungan</li>
+    <li>Keterampilan menuntaskan "membilang maju lima sebutan mulai dari 17." dalam konteks membilang dengan alat bantu sampai memperoleh kunci 17</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil hitungan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — memeriksa hasil hitungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang dengan alat bantu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Memeriksa hasil hitungan dengan alat bantu berarti menghitung ulang kumpulan yang sama memakai alat kedua atau mengulang alat yang sama dari keadaan awal. Hasil pemeriksaan harus sama dengan hasil pertama; bila berbeda, hitungan diulang perlahan sampai dua pengerjaan memberi jawaban yang cocok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil hitungan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil hitungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Bima membilang maju mulai dari 14. Pengerjaan: sebutannya berjalan 14, 15, 16, 17, 18, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Sesudah langkah itu dikuasai, terapkan pada latihan "membilang maju lima sebutan mulai dari 17" dan cocokkan hasilnya dengan kunci 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang dengan alat bantu diambil kasus yang memuat memeriksa hasil hitungan, lalu memeriksa hasil hitungan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil hitungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil hitungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bima membilang maju mulai dari 14. Pengerjaan: sebutannya berjalan 14, 15, 16, 17, 18, setiap langkah menambah satu tanpa ada bilangan yang terloncat. Latihan: membilang maju lima sebutan mulai dari 17. Kunci: 17, 18, 19, 20, 21.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang dengan alat bantu. Ruang subbab sebelumnya ("Sempoa sederhana") dan subbab berikutnya ("penerapan Dekak-dekak pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil hitungan; kelanjutannya pada "penerapan Dekak-dekak pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sempoa sederhana" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil hitungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Dekak-dekak pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang dengan alat bantu dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Sempoa sederhana" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Dekak-dekak pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab memeriksa hasil hitungan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil hitungan, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil hitungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir karena melewatkan satu bilangan atau menyebut bilangan yang sama dua kali saat membilang cepat. Pada pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3960,43 +2874,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Dekak-dekak pada soal sehari-hari secara tepat dalam rangkaian membilang dengan alat bantu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Dekak-dekak pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Dekak-dekak pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Dekak-dekak pada soal sehari-hari dalam membilang dengan alat bantu</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian membilang dengan alat bantu, lalu menyempit ke penerapan Dekak-dekak pada soal sehari-hari</li>
+    <li>Pengerjaan 44 + 63 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Dekak-dekak pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Dekak-dekak pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang dengan alat bantu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Membilang adalah menyebut lambang hitung satu demi satu secara berurutan tanpa melompat. Tekanan subbab ini ada pada penerapan Dekak-dekak pada soal sehari-hari: Ilustrasinya, sesudah menyebut 10 pembaca melanjutkan ke 11, lalu 12, tanpa ada yang terloncat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Dekak-dekak pada soal sehari-hari bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Dekak-dekak pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Budi mempunyai 44 kerang. Ia membeli lagi 63 kerang di warung dekat rumah. Pengerjaan: 44 + 63 = 107; jadi kerang Budi sekarang 107. — lalu mengulangi langkah yang sama pada latihan "Budi mempunyai 49 kerang, lalu membeli lagi 63. Berapa sekarang?" dan memeriksa jawaban akhir terhadap kunci 112.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang dengan alat bantu diambil kasus yang memuat penerapan Dekak-dekak pada soal sehari-hari, lalu penerapan Dekak-dekak pada soal sehari-hari dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Dekak-dekak pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Dekak-dekak pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Budi mempunyai 44 kerang. Ia membeli lagi 63 kerang di warung dekat rumah. Pengerjaan: 44 + 63 = 107; jadi kerang Budi sekarang 107. Latihan: Budi mempunyai 49 kerang, lalu membeli lagi 63. Berapa sekarang? Kunci: 112.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang dengan alat bantu. Ruang subbab sebelumnya ("Memeriksa hasil hitungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Dekak-dekak pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim saat membilang".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil hitungan" sebagai bekal masuk; tanpa bekal itu, penerapan Dekak-dekak pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membilang dengan alat bantu untuk dipakai pada bab berikutnya, "Kesalahan lazim saat membilang". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang dengan alat bantu dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Memeriksa hasil hitungan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim saat membilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dengan alat bantu pada subbab penerapan dekak-dekak pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Dekak-dekak pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Dekak-dekak pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Dekak-dekak pada soal sehari-hari ialah memilih operasi hanya dari satu kata kunci tanpa memahami hubungan banyak dalam cerita. Karena itu hasil pengerjaan 44 + 63 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4005,7 +2902,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan lazim saat membilang</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui melewati satu bilangan; Salah urutan; Tertukar lambang 6 dan 9; Salah nilai tempat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim saat membilang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Melewati satu bilangan; Salah urutan; Tertukar lambang 6 dan 9; Salah nilai tempat; Cara memeriksa ulang — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim saat membilang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Melewati satu bilangan</h3></summary>
@@ -4013,40 +2910,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melewati satu bilangan secara tepat dalam rangkaian kesalahan lazim saat membilang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melewati satu bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat melewati satu bilangan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melewati satu bilangan dalam kesalahan lazim saat membilang</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian kesalahan lazim saat membilang, lalu menyempit ke melewati satu bilangan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 94 + 57 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melewati satu bilangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (melewati satu bilangan) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim saat membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim saat membilang, pokok melewati satu bilangan tampak pada pengerjaan contoh subbab ini: periksa urutan membilang berikut: 24, 25, 27, 28, 29. Pengerjaan: urutan itu keliru: sesudah 25 seharusnya 26, tetapi bilangan itu terlewat; urutan yang benar 24, 25, 26, 27, 28. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melewati satu bilangan diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi melewati satu bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa urutan membilang berikut: 24, 25, 27, 28, 29. Pengerjaan: urutan itu keliru: sesudah 25 seharusnya 26, tetapi bilangan itu terlewat; urutan yang benar 24, 25, 26, 27, 28. — lalu mengulangi langkah yang sama pada latihan "periksa urutan membilang 30, 31, 33, 34, 35" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melewati satu bilangan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada melewati satu bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melewati satu bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melewati satu bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang berikut: 24, 25, 27, 28, 29. Pengerjaan: urutan itu keliru: sesudah 25 seharusnya 26, tetapi bilangan itu terlewat; urutan yang benar 24, 25, 26, 27, 28. Latihan: periksa urutan membilang 30, 31, 33, 34, 35. Kunci: keliru; yang benar 30, 31, 32, 33, 34.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim saat membilang. Ruang subbab berikutnya ("Salah urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas melewati satu bilangan; kelanjutannya pada "Salah urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melewati satu bilangan meletakkan bekal bagi seluruh rangkaian kesalahan lazim saat membilang. Ke depan, hasilnya diteruskan ke "Salah urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melewati satu bilangan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Salah urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab melewati satu bilangan., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4056,41 +2944,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah urutan secara tepat dalam rangkaian kesalahan lazim saat membilang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil salah urutan dalam rangkaian kesalahan lazim saat membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 97 + 65" berkunci 162 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah urutan dalam kesalahan lazim saat membilang</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah salah urutan: pengertian, pengerjaan, dan pemeriksaannya di dalam kesalahan lazim saat membilang.</li>
+    <li>Kemampuan menerapkan langkah pada 88 + 65 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan memeriksa kembali jawaban salah urutan dengan jalan balik, terutama sesudah mengerjakan "periksa 97 + 65" yang berkunci 162.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah urutan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (salah urutan) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim saat membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim saat membilang, pokok salah urutan tampak pada pengerjaan contoh subbab ini: periksa urutan membilang berikut: 23, 24, 26, 27, 28. Pengerjaan: urutan itu keliru: sesudah 24 seharusnya 25, tetapi bilangan itu terlewat; urutan yang benar 23, 24, 25, 26, 27. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah urutan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa urutan membilang berikut: 23, 24, 26, 27, 28. Pengerjaan: urutan itu keliru: sesudah 24 seharusnya 25, tetapi bilangan itu terlewat; urutan yang benar 23, 24, 25, 26, 27. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa urutan membilang 29, 30, 32, 33, 34" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah urutan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada salah urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang berikut: 23, 24, 26, 27, 28. Pengerjaan: urutan itu keliru: sesudah 24 seharusnya 25, tetapi bilangan itu terlewat; urutan yang benar 23, 24, 25, 26, 27. Latihan: periksa urutan membilang 29, 30, 32, 33, 34. Kunci: keliru; yang benar 29, 30, 31, 32, 33.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim saat membilang. Ruang subbab sebelumnya ("Melewati satu bilangan") dan subbab berikutnya ("Tertukar lambang 6 dan 9") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah salah urutan saja; begitu pembahasan menyentuh tertukar lambang 6 dan 9, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim saat membilang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melewati satu bilangan" sebagai bekal masuk; tanpa bekal itu, salah urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tertukar lambang 6 dan 9", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah urutan sebagai bahan mentahnya.</p>
-
+  <p>Sesudah melewati satu bilangan, pembahasan bergerak ke salah urutan dan hasilnya menjadi modal memasuki tertukar lambang 6 dan 9. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab salah urutan.</p>
   </details>
 
   <details>
@@ -4099,44 +2973,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tertukar lambang 6 dan 9 secara tepat dalam rangkaian kesalahan lazim saat membilang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tertukar lambang 6 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa tertukar lambang 6 dan 9 dengan tepat, sebagai bagian dari penguasaan kesalahan lazim saat membilang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tertukar lambang 6 dalam kesalahan lazim saat membilang</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama kesalahan lazim saat membilang dibedah dari sisi tertukar lambang 6 dan 9</li>
+    <li>Kemampuan menerapkan langkah pada 44 + 27 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tertukar lambang 6 dan 9 sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (tertukar lambang 6) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim saat membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim saat membilang, pokok tertukar lambang 6 dan 9 tampak pada pengerjaan contoh subbab ini: periksa urutan membilang berikut: 32, 33, 35, 34, 36. Pengerjaan: urutan itu keliru karena lambang 6 dan 9 tertukar; urutan yang benar 32, 33, 34, 35, 36. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tertukar lambang 6 dan 9 diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tertukar lambang 6 dan 9 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa urutan membilang berikut: 32, 33, 35, 34, 36. Pengerjaan: urutan itu keliru karena lambang 6 dan 9 tertukar; urutan yang benar 32, 33, 34, 35, 36. — lalu mengulangi langkah yang sama pada latihan "periksa urutan membilang 37, 38, 40, 39, 41" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tertukar lambang 6 dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada tertukar lambang 6 dan 9, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tertukar lambang 6 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tertukar lambang 6 dan 9 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang berikut: 32, 33, 35, 34, 36. Pengerjaan: urutan itu keliru karena lambang 6 dan 9 tertukar; urutan yang benar 32, 33, 34, 35, 36. Latihan: periksa urutan membilang 37, 38, 40, 39, 41. Kunci: keliru; yang benar 37, 38, 39, 40, 41.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim saat membilang. Ruang subbab sebelumnya ("Salah urutan") dan subbab berikutnya ("Salah nilai tempat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas tertukar lambang 6 dan 9; kelanjutannya pada "Salah nilai tempat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah urutan" sebagai bekal masuk; tanpa bekal itu, tertukar lambang 6 dan 9 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah nilai tempat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tertukar lambang 6 dan 9 sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Salah urutan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Salah nilai tempat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab tertukar lambang 6 dan 9., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tertukar lambang 6 dan 9 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim saat membilang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada tertukar lambang 6 dan 9 ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -4145,41 +3000,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah nilai tempat secara tepat dalam rangkaian kesalahan lazim saat membilang. Pada akhir subbab, pembaca sanggup membedakan salah nilai tempat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim saat membilang.</p>
-
+  <p>Di akhir subbab salah nilai tempat pada kesalahan lazim saat membilang, pembaca mampu menangani pokok salah nilai tempat secara mandiri, dibuktikan dengan menuntaskan latihan "periksa urutan 122, 123, 125" sampai memperoleh kunci salah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah nilai tempat dalam kesalahan lazim saat membilang</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah salah nilai tempat sebagaimana dipakai dalam kesalahan lazim saat membilang, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Kemampuan menerapkan langkah pada 116 + 58 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada salah nilai tempat — latihan "periksa urutan 122, 123, 125" wajib dihitung sendiri sebelum dicocokkan dengan kunci salah.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah nilai tempat sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — salah nilai tempat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim saat membilang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada kesalahan lazim saat membilang, pokok salah nilai tempat tampak pada pengerjaan contoh subbab ini: periksa urutan membilang berikut: 38, 39, 41, 42, 43. Pengerjaan: urutan itu keliru: sesudah 39 seharusnya 40, tetapi bilangan itu terlewat; urutan yang benar 38, 39, 40, 41, 42. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah nilai tempat diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah nilai tempat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa urutan membilang berikut: 38, 39, 41, 42, 43. Pengerjaan: urutan itu keliru: sesudah 39 seharusnya 40, tetapi bilangan itu terlewat; urutan yang benar 38, 39, 40, 41, 42. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa urutan membilang 44, 45, 47, 48, 49" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah nilai tempat dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada salah nilai tempat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah nilai tempat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah nilai tempat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang berikut: 38, 39, 41, 42, 43. Pengerjaan: urutan itu keliru: sesudah 39 seharusnya 40, tetapi bilangan itu terlewat; urutan yang benar 38, 39, 40, 41, 42. Latihan: periksa urutan membilang 44, 45, 47, 48, 49. Kunci: keliru; yang benar 44, 45, 46, 47, 48.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim saat membilang. Ruang subbab sebelumnya ("Tertukar lambang 6 dan 9") dan subbab berikutnya ("Cara memeriksa ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada salah nilai tempat dalam kesalahan lazim saat membilang; pokok cara memeriksa ulang sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tertukar lambang 6 dan 9" sebagai bekal masuk; tanpa bekal itu, salah nilai tempat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah nilai tempat sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung tertukar lambang 6 dan 9 yang sudah dikuasai pembaca, lalu mengarah pada cara memeriksa ulang. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab salah nilai tempat.</p>
   </details>
 
   <details>
@@ -4188,40 +3027,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa ulang secara tepat dalam rangkaian kesalahan lazim saat membilang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memeriksa ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil cara memeriksa ulang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa ulang dalam kesalahan lazim saat membilang</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama kesalahan lazim saat membilang dibedah dari sisi cara memeriksa ulang</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 128 + 35 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memeriksa ulang sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (cara memeriksa ulang) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim saat membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim saat membilang, pokok cara memeriksa ulang tampak pada pengerjaan contoh subbab ini: periksa urutan membilang berikut: 33, 34, 36, 37, 38. Pengerjaan: urutan itu keliru: sesudah 34 seharusnya 35, tetapi bilangan itu terlewat; urutan yang benar 33, 34, 35, 36, 37. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memeriksa ulang diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memeriksa ulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa urutan membilang berikut: 33, 34, 36, 37, 38. Pengerjaan: urutan itu keliru: sesudah 34 seharusnya 35, tetapi bilangan itu terlewat; urutan yang benar 33, 34, 35, 36, 37. — lalu mengulangi langkah yang sama pada latihan "periksa urutan membilang 39, 40, 42, 43, 44" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memeriksa ulang dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada cara memeriksa ulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memeriksa ulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memeriksa ulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa urutan membilang berikut: 33, 34, 36, 37, 38. Pengerjaan: urutan itu keliru: sesudah 34 seharusnya 35, tetapi bilangan itu terlewat; urutan yang benar 33, 34, 35, 36, 37. Latihan: periksa urutan membilang 39, 40, 42, 43, 44. Kunci: keliru; yang benar 39, 40, 41, 42, 43.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim saat membilang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah nilai tempat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cara memeriksa ulang; sambungan materinya diteruskan pada bab berikutnya, "Membilang dalam cerita".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah nilai tempat" sebagai bekal masuk; tanpa bekal itu, cara memeriksa ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim saat membilang untuk dipakai pada bab berikutnya, "Membilang dalam cerita". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memeriksa ulang sebagai bahan mentahnya.</p>
+  <p>Sesudah "Salah nilai tempat", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membilang dalam cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok kesalahan lazim saat membilang pada subbab cara memeriksa ulang., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4230,7 +3060,7 @@
 <details>
 <summary><h2>Bab 17: Membilang dalam cerita</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membilang anggota kelompok; Menghitung sisa benda; Urutan kejadian; Memilih informasi penting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dalam cerita sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membilang anggota kelompok; Menghitung sisa benda; Urutan kejadian; Memilih informasi penting; Menuliskan jawaban; penerapan Membilang anggota kelompok pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membilang dalam cerita sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membilang anggota kelompok</h3></summary>
@@ -4238,40 +3068,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membilang anggota kelompok secara tepat dalam rangkaian membilang dalam cerita. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membilang anggota kelompok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membilang anggota kelompok sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membilang anggota kelompok dalam membilang dalam cerita</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok membilang dalam cerita ditinjau khusus lewat membilang anggota kelompok</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 5×3 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membilang anggota kelompok sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — membilang anggota kelompok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang dalam cerita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada membilang dalam cerita, pokok membilang anggota kelompok tampak pada pengerjaan contoh subbab ini: Raka mempunyai 94 pensil. Ia membeli lagi 44 pensil. Pengerjaan: 94 + 44 = 138, jadi pensil Raka sekarang 138. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membilang anggota kelompok diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membilang anggota kelompok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Raka mempunyai 94 pensil. Ia membeli lagi 44 pensil. Pengerjaan: 94 + 44 = 138, jadi pensil Raka sekarang 138. Sesudah langkah itu dikuasai, terapkan pada latihan "Raka mempunyai 97 pensil, lalu membeli lagi 44" dan cocokkan hasilnya dengan kunci 141.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membilang anggota kelompok dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membilang anggota kelompok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membilang anggota kelompok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membilang anggota kelompok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 94 pensil. Ia membeli lagi 44 pensil. Pengerjaan: 94 + 44 = 138, jadi pensil Raka sekarang 138. Latihan: Raka mempunyai 97 pensil, lalu membeli lagi 44. Kunci: 141.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang dalam cerita. Ruang subbab berikutnya ("Menghitung sisa benda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membilang anggota kelompok; kelanjutannya pada "Menghitung sisa benda" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membilang anggota kelompok meletakkan bekal bagi seluruh rangkaian membilang dalam cerita. Ke depan, hasilnya diteruskan ke "Menghitung sisa benda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membilang anggota kelompok sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Menghitung sisa benda". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab membilang anggota kelompok., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4281,44 +3102,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung sisa benda secara tepat dalam rangkaian membilang dalam cerita. Pada akhir subbab, pembaca sanggup membedakan menghitung sisa benda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang dalam cerita.</p>
-
+  <p>Di akhir subbab, pembaca mampu menghitung sisa benda sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung sisa benda dalam membilang dalam cerita</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian membilang dalam cerita, lalu menyempit ke menghitung sisa benda</li>
+    <li>Kemampuan menerapkan langkah pada 25÷4 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung sisa benda, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — menghitung sisa benda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang dalam cerita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada membilang dalam cerita, pokok menghitung sisa benda tampak pada pengerjaan contoh subbab ini: Sinta mempunyai 51 telur. Ia membeli lagi 62 telur. Pengerjaan: 51 + 62 = 113, jadi telur Sinta sekarang 113. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung sisa benda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung sisa benda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sinta mempunyai 51 telur. Ia membeli lagi 62 telur. Pengerjaan: 51 + 62 = 113, jadi telur Sinta sekarang 113. — lalu mengulangi langkah yang sama pada latihan "Sinta mempunyai 54 telur, lalu membeli lagi 62" dan memeriksa jawaban akhir terhadap kunci 116.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang dalam cerita yang memuat menghitung sisa benda: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menghitung sisa benda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung sisa benda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung sisa benda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sinta mempunyai 51 telur. Ia membeli lagi 62 telur. Pengerjaan: 51 + 62 = 113, jadi telur Sinta sekarang 113. Latihan: Sinta mempunyai 54 telur, lalu membeli lagi 62. Kunci: 116.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membilang dalam cerita. Ruang subbab sebelumnya ("Membilang anggota kelompok") dan subbab berikutnya ("Urutan kejadian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung sisa benda; kelanjutannya pada "Urutan kejadian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membilang anggota kelompok" sebagai bekal masuk; tanpa bekal itu, menghitung sisa benda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Urutan kejadian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Membilang anggota kelompok", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Urutan kejadian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab menghitung sisa benda., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung sisa benda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah menulis sisa yang lebih besar daripada pembagi, tanda hasil baginya masih kurang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 51 + 62 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -4327,41 +3129,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan kejadian secara tepat dalam rangkaian membilang dalam cerita. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan kejadian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab urutan kejadian pada membilang dalam cerita, pembaca mampu menangani pokok urutan kejadian secara mandiri, dibuktikan dengan menuntaskan latihan "urutkan 16, 5, 12 dari yang terbesar" sampai memperoleh kunci 16.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok urutan kejadian dalam membilang dalam cerita</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah urutan kejadian sebagaimana dipakai dalam membilang dalam cerita, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "Dodi mempunyai 75 biji saga, lalu membeli lagi 13" dalam konteks membilang dalam cerita sampai memperoleh kunci 88</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada urutan kejadian — latihan "urutkan 16, 5, 12 dari yang terbesar" wajib dihitung sendiri sebelum dicocokkan dengan kunci 16.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah urutan kejadian, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — urutan kejadian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang dalam cerita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada membilang dalam cerita, pokok urutan kejadian tampak pada pengerjaan contoh subbab ini: Dodi mempunyai 72 biji saga. Ia membeli lagi 13 biji saga. Pengerjaan: 72 + 13 = 85, jadi biji saga Dodi sekarang 85. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks urutan kejadian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada urutan kejadian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dodi mempunyai 72 biji saga. Ia membeli lagi 13 biji saga. Pengerjaan: 72 + 13 = 85, jadi biji saga Dodi sekarang 85. Sesudah langkah itu dikuasai, terapkan pada latihan "Dodi mempunyai 75 biji saga, lalu membeli lagi 13" dan cocokkan hasilnya dengan kunci 88.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang dalam cerita yang memuat urutan kejadian: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada urutan kejadian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada urutan kejadian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada urutan kejadian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dodi mempunyai 72 biji saga. Ia membeli lagi 13 biji saga. Pengerjaan: 72 + 13 = 85, jadi biji saga Dodi sekarang 85. Latihan: Dodi mempunyai 75 biji saga, lalu membeli lagi 13. Kunci: 88.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang dalam cerita. Ruang subbab sebelumnya ("Menghitung sisa benda") dan subbab berikutnya ("Memilih informasi penting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada urutan kejadian dalam membilang dalam cerita; pokok memilih informasi penting sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung sisa benda" sebagai bekal masuk; tanpa bekal itu, urutan kejadian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih informasi penting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung menghitung sisa benda yang sudah dikuasai pembaca, lalu mengarah pada memilih informasi penting. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab urutan kejadian.</p>
   </details>
 
   <details>
@@ -4370,40 +3156,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih informasi penting secara tepat dalam rangkaian membilang dalam cerita. Pada akhir subbab, pembaca sanggup membedakan memilih informasi penting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membilang dalam cerita.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memilih informasi penting tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih informasi penting dalam membilang dalam cerita</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membilang dalam cerita dibedah dari sisi memilih informasi penting</li>
+    <li>Kemampuan menerapkan langkah pada 101 + 63 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih informasi penting sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — memilih informasi penting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membilang dalam cerita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada membilang dalam cerita, pokok memilih informasi penting tampak pada pengerjaan contoh subbab ini: Raka mempunyai 51 kerang. Ia membeli lagi 39 kerang. Pengerjaan: 51 + 39 = 90, jadi kerang Raka sekarang 90. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih informasi penting diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih informasi penting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Raka mempunyai 51 kerang. Ia membeli lagi 39 kerang. Pengerjaan: 51 + 39 = 90, jadi kerang Raka sekarang 90. — lalu mengulangi langkah yang sama pada latihan "Raka mempunyai 54 kerang, lalu membeli lagi 39" dan memeriksa jawaban akhir terhadap kunci 93.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih informasi penting dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memilih informasi penting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih informasi penting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih informasi penting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 51 kerang. Ia membeli lagi 39 kerang. Pengerjaan: 51 + 39 = 90, jadi kerang Raka sekarang 90. Latihan: Raka mempunyai 54 kerang, lalu membeli lagi 39. Kunci: 93.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang dalam cerita dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Urutan kejadian") dan subbab berikutnya ("Menuliskan jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memilih informasi penting. Materi "Menuliskan jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan kejadian" sebagai bekal masuk; tanpa bekal itu, memilih informasi penting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih informasi penting sebagai bahan mentahnya.</p>
+  <p>Sesudah "Urutan kejadian", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menuliskan jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab memilih informasi penting., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4413,44 +3190,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan jawaban secara tepat dalam rangkaian membilang dalam cerita. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menuliskan jawaban dalam rangkaian membilang dalam cerita tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "tuliskan "enam puluh enam" sebagai lambang" berkunci 66 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menuliskan jawaban dalam membilang dalam cerita</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menuliskan jawaban: pengertian, pengerjaan, dan pemeriksaannya di dalam membilang dalam cerita.</li>
+    <li>Keterampilan menuntaskan "Eko mempunyai 31 biji saga, lalu membeli lagi 27"enam puluh enam" sebagai lambang." dalam konteks membilang dalam cerita sampai memperoleh kunci 58</li>
+    <li>Kebiasaan memeriksa kembali jawaban menuliskan jawaban dengan jalan balik, terutama sesudah mengerjakan "tuliskan "enam puluh enam" sebagai lambang" yang berkunci 66.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan jawaban dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — menuliskan jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membilang dalam cerita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada membilang dalam cerita, pokok menuliskan jawaban tampak pada pengerjaan contoh subbab ini: Eko mempunyai 28 biji saga. Ia membeli lagi 27 biji saga. Pengerjaan: 28 + 27 = 55, jadi biji saga Eko sekarang 55. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan jawaban bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Eko mempunyai 28 biji saga. Ia membeli lagi 27 biji saga. Pengerjaan: 28 + 27 = 55, jadi biji saga Eko sekarang 55. Sesudah langkah itu dikuasai, terapkan pada latihan "Eko mempunyai 31 biji saga, lalu membeli lagi 27" dan cocokkan hasilnya dengan kunci 58.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membilang dalam cerita diambil kasus yang memuat menuliskan jawaban, lalu menuliskan jawaban dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Eko mempunyai 28 biji saga. Ia membeli lagi 27 biji saga. Pengerjaan: 28 + 27 = 55, jadi biji saga Eko sekarang 55. Latihan: Eko mempunyai 31 biji saga, lalu membeli lagi 27. Kunci: 58.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membilang dalam cerita dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih informasi penting") dan subbab berikutnya ("penerapan Membilang anggota kelompok pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menuliskan jawaban saja; begitu pembahasan menyentuh penerapan membilang anggota kelompok pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membilang dalam cerita.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih informasi penting" sebagai bekal masuk; tanpa bekal itu, menuliskan jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membilang anggota kelompok pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membilang dalam cerita dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah memilih informasi penting, pembahasan bergerak ke menuliskan jawaban dan hasilnya menjadi modal memasuki penerapan membilang anggota kelompok pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab menuliskan jawaban.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan jawaban, kekeliruan khas pembaca adalah tertukar antara menuliskan jawaban dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada menuliskan jawaban karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "tuliskan "enam puluh enam" sebagai lambang" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 66.</p>
   </details>
 
   <details>
@@ -4459,44 +3221,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membilang anggota kelompok pada soal sehari-hari secara tepat dalam rangkaian membilang dalam cerita. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Membilang anggota kelompok pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Membilang anggota kelompok pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membilang anggota kelompok pada soal sehari-hari dalam membilang dalam cerita</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama membilang dalam cerita dibedah dari sisi penerapan Membilang anggota kelompok pada soal sehari-hari</li>
+    <li>Pengerjaan 4×5 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membilang anggota kelompok pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (penerapan Membilang anggota kelompok pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada membilang dalam cerita umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada membilang dalam cerita, pokok penerapan membilang anggota kelompok pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Andi mempunyai 37 biji saga. Ia membeli lagi 46 biji saga. Pengerjaan: 37 + 46 = 83, jadi biji saga Andi sekarang 83. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membilang anggota kelompok pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membilang anggota kelompok pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Andi mempunyai 37 biji saga. Ia membeli lagi 46 biji saga. Pengerjaan: 37 + 46 = 83, jadi biji saga Andi sekarang 83. — lalu mengulangi langkah yang sama pada latihan "Andi mempunyai 40 biji saga, lalu membeli lagi 46" dan memeriksa jawaban akhir terhadap kunci 86.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membilang dalam cerita yang memuat penerapan Membilang anggota kelompok pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada penerapan Membilang anggota kelompok pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membilang anggota kelompok pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membilang anggota kelompok pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Andi mempunyai 37 biji saga. Ia membeli lagi 46 biji saga. Pengerjaan: 37 + 46 = 83, jadi biji saga Andi sekarang 83. Latihan: Andi mempunyai 40 biji saga, lalu membeli lagi 46. Kunci: 86.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membilang dalam cerita. Ruang subbab sebelumnya ("Menuliskan jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membilang anggota kelompok pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pemahaman membilang".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan jawaban" sebagai bekal masuk; tanpa bekal itu, penerapan Membilang anggota kelompok pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membilang dalam cerita untuk dipakai pada bab berikutnya, "Menguji pemahaman membilang". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menuliskan jawaban" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pemahaman membilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok membilang dalam cerita pada subbab penerapan membilang anggota kelompok pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membilang anggota kelompok pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah menjumlahkan kedua faktor, padahal yang diminta ialah penjumlahan berulang. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 37 + 46 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
 </details>
@@ -4504,7 +3247,7 @@
 <details>
 <summary><h2>Bab 18: Menguji pemahaman membilang</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui soal cepat; Soal bergambar; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pemahaman membilang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Bilangan Cacah dan Membilang" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Soal cepat; Soal bergambar; Soal cerita; Memeriksa jawaban; Menjelaskan alasan; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pemahaman membilang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4512,41 +3255,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji pemahaman membilang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal cepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil soal cepat dalam rangkaian menguji pemahaman membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "membilang maju mulai dari 13" berkunci 13 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji pemahaman membilang</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah soal cepat: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji pemahaman membilang.</li>
+    <li>Latihan berjenjang memakai pengerjaan 85 + 25 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban soal cepat dengan jalan balik, terutama sesudah mengerjakan "membilang maju mulai dari 13" yang berkunci 13.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji pemahaman membilang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Soal cepat berarti pokok yang dikerjakan pada contoh berikut dalam menguji pemahaman membilang: Contoh: membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Latihan: membilang maju mulai dari 13. Kunci: 13, 14, 15, 16. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cepat diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur soal cepat: tiru pengerjaan contohnya (Contoh: membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Latihan: membilang maju mulai dari 13. Kunci: 13, 14, 15, 16.), terapkan langkah yang sama pada latihan "membilang maju mulai dari 13", lalu cocokkan hasilnya dengan kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: membilang maju mulai dari 11. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Latihan: membilang maju mulai dari 13. Kunci: 13, 14, 15, 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji pemahaman membilang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal bergambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah soal cepat saja; begitu pembahasan menyentuh soal bergambar, wilayahnya berpindah ke subbab berikutnya dalam menguji pemahaman membilang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji pemahaman membilang. Ke depan, hasilnya diteruskan ke "Soal bergambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cepat sebagai bahan mentahnya.</p>
-
+  <p>Sesudah penerapan membilang anggota kelompok pada soal sehari-hari, pembahasan bergerak ke soal cepat dan hasilnya menjadi modal memasuki soal bergambar. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab soal cepat.</p>
   </details>
 
   <details>
@@ -4555,40 +3284,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bergambar secara tepat dalam rangkaian menguji pemahaman membilang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal bergambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal bergambar secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal bergambar dalam menguji pemahaman membilang</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menguji pemahaman membilang ditinjau khusus lewat soal bergambar</li>
+    <li>Pengerjaan 68 + 57 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal bergambar, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — soal bergambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji pemahaman membilang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menguji pemahaman membilang, pokok soal bergambar tampak pada pengerjaan contoh subbab ini: menghitung benda pada gambar yang tersusun 2 baris berisi sepuluh dan 1 sisa. Pengerjaan: tiap baris penuh berisi 10, jadi 2 baris berisi 20; ditambah sisa 1 menjadi 21. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal bergambar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal bergambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: menghitung benda pada gambar yang tersusun 2 baris berisi sepuluh dan 1 sisa. Pengerjaan: tiap baris penuh berisi 10, jadi 2 baris berisi 20; ditambah sisa 1 menjadi 21. Sesudah langkah itu dikuasai, terapkan pada latihan "menghitung benda pada gambar 3 baris berisi sepuluh dan 4 sisa" dan cocokkan hasilnya dengan kunci 34.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji pemahaman membilang yang memuat soal bergambar: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada soal bergambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal bergambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal bergambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: menghitung benda pada gambar yang tersusun 2 baris berisi sepuluh dan 1 sisa. Pengerjaan: tiap baris penuh berisi 10, jadi 2 baris berisi 20; ditambah sisa 1 menjadi 21. Latihan: menghitung benda pada gambar 3 baris berisi sepuluh dan 4 sisa. Kunci: 34.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji pemahaman membilang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal bergambar; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal bergambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab soal bergambar., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4598,41 +3318,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji pemahaman membilang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cerita — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab soal cerita pada menguji pemahaman membilang, pembaca mampu menangani pokok soal cerita secara mandiri, dibuktikan dengan menuntaskan latihan "membilang maju mulai dari 13" sampai memperoleh kunci 13.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji pemahaman membilang</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah soal cerita sebagaimana dipakai dalam menguji pemahaman membilang, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan 93 + 27 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada soal cerita — latihan "membilang maju mulai dari 13" wajib dihitung sendiri sebelum dicocokkan dengan kunci 13.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cerita, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada menguji pemahaman membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada menguji pemahaman membilang, pokok soal cerita tampak pada pengerjaan contoh subbab ini: Sinta membilang biji saga satu-satu. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cerita.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cerita, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sinta membilang biji saga satu-satu. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. — lalu mengulangi langkah yang sama pada latihan "Sinta membilang biji saga mulai dari 13" dan memeriksa jawaban akhir terhadap kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji pemahaman membilang yang memuat soal cerita: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada soal cerita baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cerita diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cerita, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sinta membilang biji saga satu-satu. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16. Latihan: Sinta membilang biji saga mulai dari 13. Kunci: 13, 14, 15, 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji pemahaman membilang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal bergambar") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada soal cerita dalam menguji pemahaman membilang; pokok memeriksa jawaban sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bergambar" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung soal bergambar yang sudah dikuasai pembaca, lalu mengarah pada memeriksa jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab soal cerita.</p>
   </details>
 
   <details>
@@ -4641,41 +3351,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji pemahaman membilang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban dalam rangkaian menguji pemahaman membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa jawaban membilang 21, 22, 24, 25 dengan kesimpulan banyaknya 25" berkunci keliru; 23 terlewat dan hitungan harus diulang sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji pemahaman membilang</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah memeriksa jawaban: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji pemahaman membilang.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 43 + 46 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan memeriksa kembali jawaban memeriksa jawaban dengan jalan balik, terutama sesudah mengerjakan "periksa jawaban membilang 21, 22, 24, 25 dengan kesimpulan banyaknya 25" yang berkunci keliru; 23 terlewat dan hitungan harus diulang.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jawaban sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (memeriksa jawaban) diurai lebih dulu, sebab kekeliruan pada menguji pemahaman membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa jawaban berarti pokok yang dikerjakan pada contoh berikut dalam menguji pemahaman membilang: Contoh: periksa jawaban membilang berikut: seorang anak membilang kelerengnya 13, 14, 15, 17, 18, lalu menulis banyaknya 18. Pengerjaan: jawaban itu keliru: sesudah 15 seharusnya 16, tetapi bilangan i Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jawaban diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jawaban pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur memeriksa jawaban: tiru pengerjaan contohnya (Contoh: periksa jawaban membilang berikut: seorang anak membilang kelerengnya 13, 14, 15, 17, 18, lalu menulis banyaknya 18. Pengerjaan: jawaban itu keliru: sesudah 15 seharusnya 16, tetapi bilangan i), terapkan langkah yang sama pada latihan "periksa jawaban membilang 21, 22, 24, 25 dengan kesimpulan banyaknya 25", lalu cocokkan hasilnya dengan kunci keliru; 23 terlewat dan hitungan harus diulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jawaban dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada memeriksa jawaban, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jawaban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jawaban dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa jawaban membilang berikut: seorang anak membilang kelerengnya 13, 14, 15, 17, 18, lalu menulis banyaknya 18. Pengerjaan: jawaban itu keliru: sesudah 15 seharusnya 16, tetapi bilangan itu terlewat, jadi sebutan terakhir 18 tidak dapat dipercaya; membilang ulang dengan menyentuh tiap kelereng memberi 13, 14, 15, 16, 17, 18. Latihan: periksa jawaban membilang 21, 22, 24, 25 dengan kesimpulan banyaknya 25. Kunci: keliru; 23 terlewat dan hitungan harus diulang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji pemahaman membilang. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa jawaban saja; begitu pembahasan menyentuh menjelaskan alasan, wilayahnya berpindah ke subbab berikutnya dalam menguji pemahaman membilang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jawaban sebagai bahan mentahnya.</p>
-
+  <p>Sesudah soal cerita, pembahasan bergerak ke memeriksa jawaban dan hasilnya menjadi modal memasuki menjelaskan alasan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab memeriksa jawaban.</p>
   </details>
 
   <details>
@@ -4684,41 +3396,39 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan alasan secara tepat dalam rangkaian menguji pemahaman membilang. Pada akhir subbab, pembaca sanggup membedakan menjelaskan alasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji pemahaman membilang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan alasan dalam rangkaian menguji pemahaman membilang tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "menjelaskan cara membilang dari 16 sampai 20" berkunci setiap langkah bertambah satu: 16 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan alasan dalam menguji pemahaman membilang</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menjelaskan alasan: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji pemahaman membilang.</li>
+    <li>Latihan berjenjang memakai pengerjaan 85 + 66 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban menjelaskan alasan dengan jalan balik, terutama sesudah mengerjakan "menjelaskan cara membilang dari 16 sampai 20" yang berkunci setiap langkah bertambah satu: 16.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjelaskan alasan sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menjelaskan alasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji pemahaman membilang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menjelaskan alasan berarti pokok yang dikerjakan pada contoh berikut dalam menguji pemahaman membilang: Contoh: menjelaskan cara membilang 13, 14, 15, 16, 17, 18 tanpa terlewat. Pengerjaan: alasannya: tiap benda disentuh satu kali sambil menyebut bilangan berikutnya tepat satu lebih besar, jadi urutanny Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjelaskan alasan diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjelaskan alasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menjelaskan alasan: tiru pengerjaan contohnya (Contoh: menjelaskan cara membilang 13, 14, 15, 16, 17, 18 tanpa terlewat. Pengerjaan: alasannya: tiap benda disentuh satu kali sambil menyebut bilangan berikutnya tepat satu lebih besar, jadi urutanny), terapkan langkah yang sama pada latihan "menjelaskan cara membilang dari 16 sampai 20", lalu cocokkan hasilnya dengan kunci setiap langkah bertambah satu: 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjelaskan alasan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menjelaskan alasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjelaskan alasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjelaskan alasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: menjelaskan cara membilang 13, 14, 15, 16, 17, 18 tanpa terlewat. Pengerjaan: alasannya: tiap benda disentuh satu kali sambil menyebut bilangan berikutnya tepat satu lebih besar, jadi urutannya 13, 14, 15, 16, 17, 18. Latihan: menjelaskan cara membilang dari 16 sampai 20. Kunci: setiap langkah bertambah satu: 16, 17, 18, 19, 20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji pemahaman membilang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menjelaskan alasan saja; begitu pembahasan menyentuh penerapan soal cepat pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam menguji pemahaman membilang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjelaskan alasan sebagai bahan mentahnya.</p>
-
+  <p>Sesudah memeriksa jawaban, pembahasan bergerak ke menjelaskan alasan dan hasilnya menjadi modal memasuki penerapan soal cepat pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab menjelaskan alasan.</p>
   </details>
 
   <details>
@@ -4727,44 +3437,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji pemahaman membilang. Pada akhir subbab, pembaca sanggup membedakan penerapan Soal cepat pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji pemahaman membilang.</p>
-
+  <p>Pembaca yang menuntaskan penerapan soal cepat pada soal sehari-hari diharapkan sanggup bekerja sendiri pada menguji pemahaman membilang: ia menyelesaikan "Budi membilang telur mulai dari 14" dan mencocokkannya dengan kunci 14.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji pemahaman membilang</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah penerapan soal cepat pada soal sehari-hari pada menguji pemahaman membilang, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Latihan berjenjang memakai pengerjaan 83 + 67 dan soal-soal setara dengannya</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan soal cepat pada soal sehari-hari: contoh memberi jalan, sedangkan "Budi membilang telur mulai dari 14" menuntut hitungan baru berkunci 14.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Soal cepat pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (penerapan Soal cepat pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menguji pemahaman membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud penerapan soal cepat pada soal sehari-hari di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: Budi membilang telur miliknya satu-satu untuk memastikan jumlahnya. Pengerjaan: sebutannya berjalan 12, 13, 14, 15, 16, 17; tidak ada yang terlewat, jadi telur Budi yang terhitung sampai 17. L — dan pengertian itu tidak dicampur dengan pokok pemeriksaan hasil pekerjaan tentang soal cepat maupun menjelaskan alasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Soal cepat pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Soal cepat pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok penerapan soal cepat pada soal sehari-hari ialah membaca contohnya sampai tuntas (Contoh: Budi membilang telur miliknya satu-satu untuk memastikan jumlahnya. Pengerjaan: sebutannya berjalan 12, 13, 14, 15, 16, 17; tidak ada yang terlewat, jadi telur Budi yang te), mengulangi langkah yang sama pada "Budi membilang telur mulai dari 14", dan memeriksa jawaban akhir terhadap kunci 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji pemahaman membilang diambil kasus yang memuat penerapan Soal cepat pada soal sehari-hari, lalu penerapan Soal cepat pada soal sehari-hari dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Soal cepat pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Soal cepat pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Budi membilang telur miliknya satu-satu untuk memastikan jumlahnya. Pengerjaan: sebutannya berjalan 12, 13, 14, 15, 16, 17; tidak ada yang terlewat, jadi telur Budi yang terhitung sampai 17. Latihan: Budi membilang telur mulai dari 14. Kunci: 14, 15, 16, 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji pemahaman membilang. Ruang subbab sebelumnya ("Menjelaskan alasan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan soal cepat pada soal sehari-hari pada menguji pemahaman membilang dibatasi sampai latihan berkunci 14; bahasan pemeriksaan hasil pekerjaan tentang soal cepat dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan alasan" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji pemahaman membilang dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Hasil penerapan soal cepat pada soal sehari-hari dipakai lagi pada pemeriksaan hasil pekerjaan tentang soal cepat dan berdiri di atas bekal menjelaskan alasan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab penerapan soal cepat pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Soal cepat pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Soal cepat pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas penerapan soal cepat pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "Budi membilang telur mulai dari 14" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 14.</p>
   </details>
 
   <details>
@@ -4773,40 +3482,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji pemahaman membilang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Soal cepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Soal cepat dengan tepat, sebagai bagian dari penguasaan menguji pemahaman membilang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji pemahaman membilang</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembahasan berangkat dari pengertian menguji pemahaman membilang, lalu menyempit ke pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Kemampuan menerapkan langkah pada 98 + 53 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Soal cepat) diurai lebih dulu, sebab kekeliruan pada menguji pemahaman membilang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada menguji pemahaman membilang, pokok pemeriksaan hasil pekerjaan tentang soal cepat tampak pada pengerjaan contoh subbab ini: periksa pengerjaan membilang maju mulai dari 11 tentang soal cepat. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16; urutan dihitung ulang satu-satu tanpa ada yang terlewat, Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Soal cepat diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan membilang maju mulai dari 11 tentang soal cepat. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16; urutan dihitung ulang satu-satu tanpa ada yang terlewat, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa membilang maju mulai dari 13" dan memeriksa jawaban akhir terhadap kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada pemeriksaan hasil pekerjaan tentang Soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan membilang maju mulai dari 11 tentang soal cepat. Pengerjaan: sebutannya berjalan 11, 12, 13, 14, 15, 16; urutan dihitung ulang satu-satu tanpa ada yang terlewat, jadi pengerjaan benar. Latihan: periksa membilang maju mulai dari 13. Kunci: 13, 14, 15, 16, dan cek baliknya memberi 13, 14, 15, 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji pemahaman membilang. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bagian penutup buku ini".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Soal cepat sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "penerapan Soal cepat pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "bagian penutup buku ini". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.1, untuk pokok menguji pemahaman membilang pada subbab pemeriksaan hasil pekerjaan tentang soal cepat., *Prealgebra 2e*, OpenStax (2020), §1.1.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 

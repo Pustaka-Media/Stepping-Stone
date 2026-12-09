@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Satuan waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui detik, menit, jam; Hubungan antar satuan; Contoh; Memeriksa dengan jam kedua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui detik, menit, jam; Hubungan antar satuan; Contoh; Memeriksa dengan jam kedua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Detik, menit, jam</h3></summary>
@@ -15,41 +15,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan detik, menit, jam secara tepat dalam rangkaian satuan waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai detik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat detik, menit, jam secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok detik dalam satuan waktu</li>
-    <li>Pokok menit pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok satuan waktu ditinjau khusus lewat detik, menit, jam</li>
+    <li>Keterampilan menyelesaikan soal "4 jam 15 menit dalam menit" sampai memperoleh kunci 255 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah detik, menit, jam, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — detik; menit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Faktor antar satuan waktu tidak selalu sepuluh: jam ke menit enam puluh, hari ke jam dua puluh empat. Tekanan subbab ini ada pada detik, menit, jam: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri detik, menit, jam pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud detik, menit, jam secara khusus. Catatan pembeda subbab ini: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi detik, menit, jam yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks detik, menit, jam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada detik, menit, jam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur detik, menit, jam mengikuti alur pengerjaan contohnya sendiri: mula-mula 3 × 60 = 180 menit, ditambah 40 menjadi 220 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan waktu yang memuat detik: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada detik, menit, jam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada detik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada detik, menit, jam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1 jam 30 menit = 60 + 30 = 90 menit. Latihan: Ubah 2 jam 15 menit ke menit. Kunci: 135 menit. Wujud lain persoalan yang sama dialami Sinta di kelas seusai pelajaran: nyatakan 2 jam 30 menit dalam menit. Pengerjaan: 2 × 60 = 120 menit, ditambah 30 menjadi 150 menit. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang detik, menit, jam tanpa bantuan lambang contoh utama. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Tuti: nyatakan 6 jam 90 menit dalam menit. Pengerjaan: 6 × 60 = 360 menit, ditambah 90 menjadi 450 menit. Keadaan tambahan ini memperlihatkan bahwa detik, menit, jam bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan waktu. Ruang subbab berikutnya ("Hubungan antar satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas detik, menit, jam; kelanjutannya pada "Hubungan antar satuan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, detik, menit, jam meletakkan bekal bagi seluruh rangkaian satuan waktu. Ke depan, hasilnya diteruskan ke "Hubungan antar satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Hubungan antar satuan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -59,40 +42,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan antar satuan secara tepat dalam rangkaian satuan waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan antar satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa hubungan antar satuan dengan tepat, sebagai bagian dari penguasaan satuan waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan antar satuan dalam satuan waktu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok satuan waktu ditinjau khusus lewat hubungan antar satuan</li>
+    <li>Keterampilan menyelesaikan soal "7 jam 15 menit dalam menit" sampai memperoleh kunci 435 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan antar satuan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — hubungan antar satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satuan waktu bertingkat detik, menit, jam, hari, minggu, bulan, tahun; tiap tingkat mempunyai faktor tetap terhadap tingkat di bawahnya. Dalam subbab ini pengertian tersebut difokuskan pada hubungan antar satuan: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud hubungan antar satuan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan antar satuan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan antar satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk hubungan antar satuan, langkah yang dilatih ialah: 6 × 60 = 360 menit, ditambah 70 menjadi 430 menit; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan waktu diambil kasus yang memuat hubungan antar satuan, lalu hubungan antar satuan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan antar satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan antar satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 jam 70 menit dalam menit. Pengerjaan: 6 × 60 = 360 menit, ditambah 70 menjadi 430 menit. Latihan: 7 jam 15 menit dalam menit. Kunci: 435 menit. Angka 7 dan 7 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari warung ibu yang melibatkan Bima: nyatakan 5 jam 90 menit dalam menit. Pengerjaan: 5 × 60 = 300 menit, ditambah 90 menjadi 390 menit. Keadaan tambahan ini memperlihatkan bahwa hubungan antar satuan bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan waktu. Ruang subbab sebelumnya ("Detik, menit, jam") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada hubungan antar satuan; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Detik, menit, jam" sebagai bekal masuk; tanpa bekal itu, hubungan antar satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan waktu dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Detik, menit, jam", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -102,40 +69,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian satuan waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan satuan waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam satuan waktu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama satuan waktu dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "7 jam 15 menit dalam menit" sampai memperoleh kunci 435 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada satuan waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satuan waktu bertingkat detik, menit, jam, hari, minggu, bulan, tahun; tiap tingkat mempunyai faktor tetap terhadap tingkat di bawahnya. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Catatan pembeda subbab ini: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain. Catatan pembeda subbab ini: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 60 = 360 menit, ditambah 40 menjadi 400 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan waktu diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 jam 40 menit dalam menit. Pengerjaan: 6 × 60 = 360 menit, ditambah 40 menjadi 400 menit. Latihan: 7 jam 15 menit dalam menit. Kunci: 435 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji. Di warung ibu, Joko menjumpai persoalan berikut: nyatakan 6 jam 50 menit dalam menit. Pengerjaan: 6 × 60 = 360 menit, ditambah 50 menjadi 410 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di perpustakaan kecil, Rudi menjumpai persoalan berikut: nyatakan 4 jam 90 menit dalam menit. Pengerjaan: 4 × 60 = 240 menit, ditambah 90 menjadi 330 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Hubungan antar satuan") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa dengan jam kedua" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan antar satuan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan waktu dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Hubungan antar satuan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan jam kedua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -145,40 +96,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian satuan waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan jam kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa dengan jam kedua secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam satuan waktu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok satuan waktu ditinjau khusus lewat memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "3 jam 15 menit dalam menit" sampai memperoleh kunci 195 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan jam kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor antar satuan waktu tidak selalu sepuluh: jam ke menit enam puluh, hari ke jam dua puluh empat. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan jam kedua: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Sisi khas memeriksa dengan jam kedua tampak ketika pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa dengan jam kedua mengikuti alur pengerjaan contohnya sendiri: mula-mula 2 × 60 = 120 menit, ditambah 20 menjadi 140 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan waktu diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 2 jam 20 menit dalam menit. Pengerjaan: 2 × 60 = 120 menit, ditambah 20 menjadi 140 menit. Latihan: 3 jam 15 menit dalam menit. Kunci: 195 menit. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 2 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Dedi di pasar pagi menghadapi keadaan ini: nyatakan 4 jam 60 menit dalam menit. Pengerjaan: 4 × 60 = 240 menit, ditambah 60 menjadi 300 menit. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa dengan jam kedua terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan waktu. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan jam kedua; kelanjutannya pada "Membaca jadwal dengan teliti" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan waktu dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Membaca jadwal dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -188,40 +123,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian satuan waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca jadwal dengan teliti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca jadwal dengan teliti sebagai bekal menguasai satuan waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam satuan waktu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama satuan waktu dibedah dari sisi membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "4 jam 15 menit dalam menit" sampai memperoleh kunci 255 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca jadwal dengan teliti dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (membaca jadwal dengan teliti) diurai lebih dulu, sebab kekeliruan pada satuan waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami membaca jadwal dengan teliti, pengertian pokok satuan waktu perlu ditegaskan lebih dulu. Faktor antar satuan waktu tidak selalu sepuluh: jam ke menit enam puluh, hari ke jam dua puluh empat. Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri membaca jadwal dengan teliti pada bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas membaca jadwal dengan teliti tampak ketika pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca jadwal dengan teliti bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca jadwal dengan teliti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur membaca jadwal dengan teliti mengikuti alur pengerjaan contohnya sendiri: mula-mula 3 × 60 = 180 menit, ditambah 40 menjadi 220 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan waktu diambil kasus yang memuat membaca jadwal dengan teliti, lalu membaca jadwal dengan teliti dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca jadwal dengan teliti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca jadwal dengan teliti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 3 jam 40 menit dalam menit. Pengerjaan: 3 × 60 = 180 menit, ditambah 40 menjadi 220 menit. Latihan: 4 jam 15 menit dalam menit. Kunci: 255 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 5, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Sari di perpustakaan kecil: nyatakan 8 jam 30 menit dalam menit. Pengerjaan: 8 × 60 = 480 menit, ditambah 30 menjadi 510 menit. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membaca jadwal dengan teliti tanpa bantuan lambang contoh utama. Sebagai variasi, bayangkan Rina di pasar pagi menghadapi keadaan ini: nyatakan 7 jam 70 menit dalam menit. Pengerjaan: 7 × 60 = 420 menit, ditambah 70 menjadi 490 menit. Keadaan keseharian semacam itu sengaja dipilih agar membaca jadwal dengan teliti terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("penerapan Detik, menit, jam pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca jadwal dengan teliti; pokok "penerapan Detik, menit, jam pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Detik, menit, jam pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan satuan waktu dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan jam kedua" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Detik, menit, jam pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -231,45 +150,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Detik, menit, jam pada soal sehari-hari secara tepat dalam rangkaian satuan waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Detik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Detik, menit, jam pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Detik dalam satuan waktu</li>
-    <li>Pokok menit pada subbab ini</li>
-    <li>Pokok jam pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama satuan waktu dibedah dari sisi penerapan Detik, menit, jam pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "7 jam 15 menit dalam menit" sampai memperoleh kunci 435 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Detik, menit, jam pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Detik; menit; jam pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satuan waktu bertingkat detik, menit, jam, hari, minggu, bulan, tahun; tiap tingkat mempunyai faktor tetap terhadap tingkat di bawahnya. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Detik, menit, jam pada soal sehari-hari: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata penerapan Detik, menit, jam pada soal sehari-hari dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Detik, menit, jam pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Detik, menit, jam pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Detik, menit, jam pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 60 = 360 menit, ditambah 30 menjadi 390 menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Detik dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada penerapan Detik, menit, jam pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Detik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Detik, menit, jam pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 jam 30 menit dalam menit. Pengerjaan: 6 × 60 = 360 menit, ditambah 30 menjadi 390 menit. Latihan: 7 jam 15 menit dalam menit. Kunci: 435 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Sari di taman dekat rumah menghadapi keadaan ini: nyatakan 6 jam 30 menit dalam menit. Pengerjaan: 6 × 60 = 360 menit, ditambah 30 menjadi 390 menit. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Detik, menit, jam pada soal sehari-hari terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Fajar di dapur rumah menghadapi keadaan ini: nyatakan 2 jam 80 menit dalam menit. Pengerjaan: 2 × 60 = 120 menit, ditambah 80 menjadi 200 menit. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Detik, menit, jam pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam satuan waktu. Ruang subbab sebelumnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Detik, menit, jam pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membaca jam".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jadwal dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Detik, menit, jam pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal satuan waktu untuk dipakai pada bab berikutnya, "Membaca jam". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Detik, menit, jam pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Membaca jadwal dengan teliti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca jam". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Detik, menit, jam pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam satuan waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Detik, menit, jam pada soal sehari-hari adalah menganggap satu minggu selalu tepat 30 hari dibagi empat, bukan 7 hari. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 6 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -278,7 +178,7 @@
 <details>
 <summary><h2>Bab 2: Membaca jam</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui jam analog; Jam digital; Contoh; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca jam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui jam analog; Jam digital; Contoh; Kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca jam sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jam analog</h3></summary>
@@ -286,40 +186,36 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jam analog secara tepat dalam rangkaian membaca jam. Pada akhir subbab, pembaca sanggup membedakan jam analog dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca jam.</p>
-
+  <p>Pembaca diharapkan bisa jam analog dengan tepat, sebagai bagian dari penguasaan membaca jam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jam analog dalam membaca jam</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan jam analog dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "jarum panjang di angka 6." dalam konteks membaca jam sampai memperoleh kunci menit 30</li>
+    <li>Kewaspadaan terhadap menukar jarum jam — kekeliruan yang pada jam analog wajib dihindari — dan jarum menit saat membaca jam</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jam analog dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (jam analog) diurai lebih dulu, sebab kekeliruan pada membaca jam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengertian yang bekerja pada jam analog ialah ini: Pokok ini ditegaskan lagi dari sisi bacajam agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam jam analog, besaran pada membaca jam dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan jam analog tidak dapat ditukar dengan subbab lain dalam membaca jam, apalagi bila sampai menukar jarum jam dan jarum menit saat membaca jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jam analog bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jam analog dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur jam analog pada rangkaian membaca jam bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "jarum panjang di angka 6.", dan diakhiri pencocokan dengan kunci menit 30 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca jam diambil kasus yang memuat jam analog, lalu jam analog dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jam analog dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jam analog harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Andi beraktivitas merapikan catatan pelajaran di pasar pagi dan memperoleh soal jarum pendek di antara 7 dan 8, jarum panjang di angka 6; pukul berapa? Ia menulis langkahnya dengan teliti: jam 7 lebih, menit 30, yaitu pukul 7.30 dalam format jam dan menit. Latihan penutup untuknya: jarum panjang di angka 6. Kunci: menit 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca jam. Ruang subbab berikutnya ("Jam digital") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup jam analog pada membaca jam berhenti sebelum pokok jam digital; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada membaca jam ialah besaran, satuan, dan alat yang menjadi ciri subbab jam analog ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jam analog meletakkan bekal bagi seluruh rangkaian membaca jam. Ke depan, hasilnya diteruskan ke "Jam digital", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca jam dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah penerapan Detik, menit, jam pada soal sehari-hari, urutan membaca jam berlanjut ke jam analog; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -329,40 +225,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jam digital secara tepat dalam rangkaian membaca jam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jam digital — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu jam digital sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jam digital dalam membaca jam</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Letak jam digital di antara subbab-subbab membaca jam beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "jam digital pukul 7 lebih 45; berapa menit sesudah pukul 7" dalam konteks membaca jam sampai memperoleh kunci 45 menit</li>
+    <li>Kewaspadaan terhadap menukar jarum jam — kekeliruan yang pada jam digital wajib dihindari — dan jarum menit saat membaca jam</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jam digital, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — jam digital — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca jam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jam digital menampilkan waktu sebagai angka jam dan menit yang dipisahkan titik dua, tanpa jarum yang harus ditafsirkan posisinya. Pengertian yang bekerja pada jam digital ialah ini: Membaca jam analog: jarum pendek menunjukkan jam dan jarum panjang menunjukkan menit (tiap angka besar bernilai 5 menit). Keadaan yang memperlihatkannya ialah dalam jam digital, besaran pada membaca jam dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan jam digital tidak dapat ditukar dengan subbab lain dalam membaca jam, apalagi bila sampai menukar jarum jam dan jarum menit saat membaca jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jam digital.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jam digital, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur jam digital pada rangkaian membaca jam bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "jam digital pukul 7 lebih 45; berapa menit sesudah pukul 7", dan diakhiri pencocokan dengan kunci 45 menit serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca jam yang memuat jam digital: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada jam digital baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jam digital diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jam digital, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di halaman sekolah, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan jam digital menunjukkan pukul 6 lebih 20 menit; berapa menit sejak pukul 6 Cara menyelesaikannya: menit yang ditampilkan adalah 20 menit sesudah jam 6 Latihan lanjutannya berbunyi jam digital pukul 7 lebih 45; berapa menit sesudah pukul 7 Kunci: 45 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca jam. Ruang subbab sebelumnya ("Jam analog") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan jam digital saja. Begitu pembahasan menyentuh contoh, wilayahnya sudah berpindah ke subbab berikutnya dalam membaca jam. Penanda batasnya pada membaca jam ialah besaran, satuan, dan alat yang menjadi ciri subbab jam digital ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jam analog" sebagai bekal masuk; tanpa bekal itu, jam digital kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari jam analog dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju jam digital sebagai tekanan baru pada membaca jam. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -372,40 +260,38 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian membaca jam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai membaca jam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam membaca jam</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukan contoh terhadap subbab sebelum dan sesudahnya dalam membaca jam</li>
+    <li>Keterampilan menuntaskan "jarum panjang di angka 6." dalam konteks membaca jam sampai memperoleh kunci menit 30</li>
+    <li>Kewaspadaan terhadap menukar jarum jam — kekeliruan yang pada contoh wajib dihindari — dan jarum menit saat membaca jam</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca jam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam membaca jam, kedudukan contoh bertumpu pada pengertian berikut. Membaca jam analog: jarum pendek menunjukkan jam dan jarum panjang menunjukkan menit (tiap angka besar bernilai 5 menit). Wujud nyatanya tampak ketika dalam contoh, besaran pada membaca jam dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menukar jarum jam dan jarum menit saat membaca jam harus dicegah sejak langkah pertama contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pada membaca jam, pengerjaan contoh mengikuti alur contohnya sendiri: jam 7 lebih, menit 25, yaitu pukul 7; sesudah itu latihan "jarum panjang di angka 6." dikerjakan dan dicocokkan dengan kunci menit 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca jam diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Lala sedang memeriksa ukuran peralatan di bengkel sepeda ketika menjumpai persoalan jarum pendek di antara 7 dan 8, jarum panjang di angka 5; pukul berapa? Ia menanganinya begini: jam 7 lebih, menit 25, yaitu pukul 7.25 dalam format jam dan menit. Kedudukan contoh di sini ialah jembatan: sesudah contoh membaca jam ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan jarum panjang di angka 6. Kunci: menit 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca jam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jam digital") dan subbab berikutnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada membaca jam berhenti sebelum pokok kesalahan lazim; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada membaca jam ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jam digital" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan lazim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca jam dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah jam digital, urutan membaca jam berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -415,43 +301,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan lazim secara tepat dalam rangkaian membaca jam. Pada akhir subbab, pembaca sanggup membedakan kesalahan lazim dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca jam.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup kesalahan lazim sebagai bekal menguasai membaca jam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan lazim dalam membaca jam</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membaca jam ditinjau khusus lewat kesalahan lazim</li>
+    <li>Keterampilan menyelesaikan soal "jarum panjang di angka 6" sampai memperoleh kunci menit 30</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan lazim, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — kesalahan lazim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca jam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami kesalahan lazim, pengertian pokok membaca jam perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi bacajam agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan lazim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan lazim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan kesalahan lazim berjalan runtut: diawali jam 5 lebih, menit 15, yaitu pukul 5.15 dalam format jam dan menit; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca jam yang memuat kesalahan lazim: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada kesalahan lazim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan lazim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan lazim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jarum pendek di antara 5 dan 6, jarum panjang di angka 3; pukul berapa? Pengerjaan: jam 5 lebih, menit 15, yaitu pukul 5.15 dalam format jam dan menit. Latihan: jarum panjang di angka 6. Kunci: menit 30. Latihan memakai bilangan lain, antara lain 4 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca jam. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya kesalahan lazim. Materi "Memeriksa dengan jam kedua" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, kesalahan lazim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan jam kedua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan lazim ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab kesalahan lazim adalah menukar jarum jam dan jarum menit saat membaca jam. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -461,40 +330,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian membaca jam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dengan jam kedua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan jam kedua tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam membaca jam</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama membaca jam dibedah dari sisi memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "jarum panjang di angka 6" sampai memperoleh kunci menit 30</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan jam kedua, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — memeriksa dengan jam kedua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca jam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca jam analog: jarum pendek menunjukkan jam dan jarum panjang menunjukkan menit (tiap angka besar bernilai 5 menit). Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan jam kedua: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan jam kedua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan jam kedua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur memeriksa dengan jam kedua mengikuti alur pengerjaan contohnya sendiri: mula-mula jam 5 lebih, menit 20, yaitu pukul 5.20 dalam format jam dan menit; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca jam yang memuat memeriksa dengan jam kedua: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa dengan jam kedua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan jam kedua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan jam kedua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jarum pendek di antara 5 dan 6, jarum panjang di angka 4; pukul berapa? Pengerjaan: jam 5 lebih, menit 20, yaitu pukul 5.20 dalam format jam dan menit. Latihan: jarum panjang di angka 6. Kunci: menit 30. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca jam. Ruang subbab sebelumnya ("Kesalahan lazim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan jam kedua; sambungan materinya diteruskan pada bab berikutnya, "Mengubah jam ke menit".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan lazim" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca jam untuk dipakai pada bab berikutnya, "Mengubah jam ke menit". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Kesalahan lazim", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengubah jam ke menit". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -503,7 +356,7 @@
 <details>
 <summary><h2>Bab 3: Mengubah jam ke menit</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan perkalian enam puluh; Contoh; Memeriksa dengan jam kedua; Membaca jadwal dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah jam ke menit sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan perkalian enam puluh; Contoh; Memeriksa dengan jam kedua; Membaca jadwal dengan teliti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah jam ke menit sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan perkalian enam puluh</h3></summary>
@@ -511,40 +364,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan perkalian enam puluh secara tepat dalam rangkaian mengubah jam ke menit. Pada akhir subbab, pembaca sanggup membedakan aturan perkalian enam puluh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah jam ke menit.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat aturan perkalian enam puluh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan perkalian enam puluh dalam mengubah jam ke menit</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti mengubah jam ke menit yang menjadi perhatian di sini ialah aturan perkalian enam puluh</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aturan perkalian enam puluh, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — aturan perkalian enam puluh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengubah jam ke menit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami aturan perkalian enam puluh, pengertian pokok mengubah jam ke menit perlu ditegaskan lebih dulu. Mengubah jam ke menit mengalikan banyaknya jam dengan enam puluh lalu menambah sisa menitnya. Ilustrasinya, 2 jam sama dengan 120 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aturan perkalian enam puluh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aturan perkalian enam puluh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan aturan perkalian enam puluh berjalan runtut: diawali 4 × 100 = 400 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah jam ke menit yang memuat aturan perkalian enam puluh: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada aturan perkalian enam puluh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aturan perkalian enam puluh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aturan perkalian enam puluh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah jam ke menit. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas aturan perkalian enam puluh; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan perkalian enam puluh meletakkan bekal bagi seluruh rangkaian mengubah jam ke menit. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -554,40 +391,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian mengubah jam ke menit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai mengubah jam ke menit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam mengubah jam ke menit</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok mengubah jam ke menit ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada mengubah jam ke menit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengubah jam ke menit mengalikan banyaknya jam dengan enam puluh lalu menambah sisa menitnya. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, 2 jam sama dengan 120 menit. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 2 jam sama dengan 120 menit; keadaan tersebut menjadi ciri contoh pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 2 jam sama dengan 120 menit. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 2 jam sama dengan 120 menit. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 6 × 100 = 600 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah jam ke menit diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Putri di lapangan kampung: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama. Di pasar pagi, Joko menjumpai persoalan berikut: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Bima di lapangan kampung: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah jam ke menit. Ruang subbab sebelumnya ("Aturan perkalian enam puluh") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa dengan jam kedua" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan perkalian enam puluh" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengubah jam ke menit dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Aturan perkalian enam puluh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan jam kedua". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -597,40 +418,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian mengubah jam ke menit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan jam kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa dengan jam kedua secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam mengubah jam ke menit</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok mengubah jam ke menit ditinjau khusus lewat memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan jam kedua, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada mengubah jam ke menit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa ubahan jam ke menit dengan jam kedua berarti menguji hasil kali enam puluh memakai penjumlahan berulang. Dua jalan yang memberi hasil sama membuat ubahan itu dapat dipercaya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan jam kedua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan jam kedua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kalikan jam dengan 60, tambahkan sisa menitnya, lalu periksa dengan menambahkan 60 sebanyak banyaknya jam pada sisa menit yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah jam ke menit yang memuat memeriksa dengan jam kedua: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada memeriksa dengan jam kedua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan jam kedua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan jam kedua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa 2 jam 20 menit sama dengan 140 menit. Pengerjaan: 60 ditambah 60 ditambah 20 sama dengan 140, cocok dengan 2 kali 60 tambah 20. Latihan: periksa 3 jam 10 menit. Kunci: 190 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengubah jam ke menit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan jam kedua; kelanjutannya pada "Membaca jadwal dengan teliti" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca jadwal dengan teliti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -640,40 +445,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian mengubah jam ke menit. Pada akhir subbab, pembaca sanggup membedakan membaca jadwal dengan teliti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah jam ke menit.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca jadwal dengan teliti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam mengubah jam ke menit</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama mengubah jam ke menit dibedah dari sisi membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca jadwal dengan teliti sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — membaca jadwal dengan teliti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah jam ke menit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Satu jam selalu enam puluh menit, sehingga jam ke menit dikalikan enam puluh. Dalam subbab ini pengertian tersebut difokuskan pada membaca jadwal dengan teliti: Ilustrasinya, 2 jam sama dengan 120 menit. Sisi khas membaca jadwal dengan teliti tampak ketika 2 jam sama dengan 120 menit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca jadwal dengan teliti diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca jadwal dengan teliti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membaca jadwal dengan teliti, langkah yang dilatih ialah: 4 × 100 = 400 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca jadwal dengan teliti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada membaca jadwal dengan teliti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca jadwal dengan teliti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca jadwal dengan teliti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Latihan memakai bilangan lain, antara lain 3 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di kelas seusai pelajaran, Nina menjumpai persoalan berikut: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengubah jam ke menit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membaca jadwal dengan teliti. Materi "Menulis catatan waktu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca jadwal dengan teliti sebagai bahan mentahnya.</p>
+  <p>Sesudah "Memeriksa dengan jam kedua", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Menulis catatan waktu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -683,43 +472,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian mengubah jam ke menit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis catatan waktu dengan tepat, sebagai bagian dari penguasaan mengubah jam ke menit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam mengubah jam ke menit</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa menulis catatan waktu ditempatkan pada rangkaian mengubah jam ke menit dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "10 meter ke sentimeter." sampai memperoleh kunci 1000 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menulis catatan waktu wajib dihindari — jammenit dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan waktu sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada mengubah jam ke menit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengubah jam ke menit mengalikan banyaknya jam dengan enam puluh lalu menambah sisa menitnya. Subbab menulis catatan waktu menerapkan pengertian mengubah jam ke menit itu pada keadaan khasnya sendiri: 2 jam sama dengan 120 menit. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok jammenit dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan waktu diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja menulis catatan waktu dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 8 × 100 = 800 cm dijalankan, dan hasilnya diperiksa balik. Latihan "10 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 1000 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan waktu dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada menulis catatan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di warung ibu, Nina yang tengah merapikan catatan pelajaran diminta menuntaskan nyatakan 8 meter dalam sentimeter. Cara menyelesaikannya: 8 × 100 = 800 cm. Latihan lanjutannya berbunyi 10 meter ke sentimeter. Kunci: 1000 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengubah jam ke menit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca jadwal dengan teliti") dan subbab berikutnya ("penerapan Aturan perkalian enam puluh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis catatan waktu saja. Begitu pembahasan menyentuh penerapan Aturan perkalian enam puluh pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam mengubah jam ke menit.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jadwal dengan teliti" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan perkalian enam puluh pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan waktu sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung membaca jadwal dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan waktu dalam rangkaian mengubah jam ke menit. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis catatan waktu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengubah jam ke menit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menulis catatan waktu karena mengabaikan kekhasan pokok jammenit dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1000 cm terbukti kembali.</p>
+  
+  
 
   </details>
 
@@ -729,43 +502,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan perkalian enam puluh pada soal sehari-hari secara tepat dalam rangkaian mengubah jam ke menit. Pada akhir subbab, pembaca sanggup membedakan penerapan Aturan perkalian enam puluh pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah jam ke menit.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Aturan perkalian enam puluh pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan perkalian enam puluh pada soal sehari-hari dalam mengubah jam ke menit</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok mengubah jam ke menit ditinjau khusus lewat penerapan Aturan perkalian enam puluh pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Aturan perkalian enam puluh pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (penerapan Aturan perkalian enam puluh pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada mengubah jam ke menit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Aturan kali enam puluh berlaku pada soal sehari-hari seperti lama film, perjalanan, dan kegiatan yang dinyatakan dalam jam. Mengubahnya ke menit membuat perbandingan lama kegiatan menjadi langsung terlihat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Aturan perkalian enam puluh pada soal sehari-hari diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Aturan perkalian enam puluh pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kalikan banyaknya jam dengan 60 dan tambahkan menit yang menyertainya; hasil menit itulah yang dibandingkan atau dijumlahkan dalam soal cerita.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Aturan perkalian enam puluh pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada penerapan Aturan perkalian enam puluh pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Aturan perkalian enam puluh pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Aturan perkalian enam puluh pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: film berdurasi 1 jam 45 menit; berapa menit film itu? Pengerjaan: 60 ditambah 45 sama dengan 105 menit. Latihan: perjalanan 2 jam 5 menit dalam menit. Kunci: 125 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah jam ke menit. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Aturan perkalian enam puluh pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan perkalian enam puluh pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Aturan perkalian enam puluh pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Menulis catatan waktu" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Aturan perkalian enam puluh pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mengubah jam ke menit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Aturan perkalian enam puluh pada soal sehari-hari ialah mengabaikan kekhasan pokok jammenit dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -775,40 +531,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh secara tepat dalam rangkaian mengubah jam ke menit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh dalam mengubah jam ke menit</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok mengubah jam ke menit ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah jam ke menit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Mengubah jam ke menit mengalikan banyaknya jam dengan enam puluh lalu menambah sisa menitnya. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh: Ilustrasinya, 2 jam sama dengan 120 menit. Satu gambaran yang hanya dibahas di sini: 2 jam sama dengan 120 menit. Dari gambaran itu pembaca melihat wujud nyata pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh berjalan runtut: diawali 6 × 100 = 600 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Lala di kelas seusai pelajaran menghadapi keadaan ini: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Keadaan keseharian semacam itu sengaja dipilih agar pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah jam ke menit. Ruang subbab sebelumnya ("penerapan Aturan perkalian enam puluh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh; sambungan materinya diteruskan pada bab berikutnya, "Menghitung selang waktu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Aturan perkalian enam puluh pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengubah jam ke menit untuk dipakai pada bab berikutnya, "Menghitung selang waktu". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Aturan perkalian enam puluh sebagai bahan mentahnya.</p>
+  <p>Bekal dari "penerapan Aturan perkalian enam puluh pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menghitung selang waktu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -817,7 +557,7 @@
 <details>
 <summary><h2>Bab 4: Menghitung selang waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui waktu mulai; Waktu selesai; Contoh; Memeriksa dengan jam kedua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung selang waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui waktu mulai; Waktu selesai; Contoh; Memeriksa dengan jam kedua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung selang waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Waktu mulai</h3></summary>
@@ -825,40 +565,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu mulai secara tepat dalam rangkaian menghitung selang waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai waktu mulai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa waktu mulai dengan tepat, sebagai bagian dari penguasaan menghitung selang waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu mulai dalam menghitung selang waktu</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menghitung selang waktu dibedah dari sisi waktu mulai</li>
+    <li>Keterampilan menyelesaikan soal "mulai pukul 9.30 selama 3 jam 30 menit" sampai memperoleh kunci pukul 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu mulai, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — waktu mulai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung selang waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selang waktu adalah waktu akhir dikurangi waktu awal, dikerjakan dengan meminjam 60 menit atau 24 jam bila perlu. Dalam subbab ini pengertian tersebut difokuskan pada waktu mulai: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu mulai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu mulai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan waktu mulai berjalan runtut: diawali 9 + 3 = pukul 12.00; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung selang waktu yang memuat waktu mulai: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada waktu mulai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu mulai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu mulai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kegiatan mulai pukul 9.00 dan berlangsung 3 jam; kapan selesai? Pengerjaan: 9 + 3 = pukul 12.00. Latihan: mulai pukul 9.30 selama 3 jam 30 menit. Kunci: pukul 13.00. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung selang waktu. Ruang subbab berikutnya ("Waktu selesai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya waktu mulai. Materi "Waktu selesai" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, waktu mulai meletakkan bekal bagi seluruh rangkaian menghitung selang waktu. Ke depan, hasilnya diteruskan ke "Waktu selesai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Waktu selesai". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -868,40 +592,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu selesai secara tepat dalam rangkaian menghitung selang waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok waktu selesai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil waktu selesai tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu selesai dalam menghitung selang waktu</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama menghitung selang waktu dibedah dari sisi waktu selesai</li>
+    <li>Keterampilan menyelesaikan soal "mulai pukul 10.30 selama 7 jam 30 menit" sampai memperoleh kunci pukul 18</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu selesai, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — waktu selesai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung selang waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selang waktu adalah waktu akhir dikurangi waktu awal, dikerjakan dengan meminjam 60 menit atau 24 jam bila perlu. Pada subbab ini tekanan diberikan pada waktu selesai: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu selesai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu selesai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur waktu selesai mengikuti alur pengerjaan contohnya sendiri: mula-mula 10 + 7 = pukul 17.00; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung selang waktu yang memuat waktu selesai: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada waktu selesai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu selesai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu selesai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kegiatan mulai pukul 10.00 dan berlangsung 7 jam; kapan selesai? Pengerjaan: 10 + 7 = pukul 17.00. Latihan: mulai pukul 10.30 selama 7 jam 30 menit. Kunci: pukul 18.00. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung selang waktu. Ruang subbab sebelumnya ("Waktu mulai") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas waktu selesai; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu mulai" sebagai bekal masuk; tanpa bekal itu, waktu selesai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Waktu mulai", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Contoh". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -911,40 +619,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menghitung selang waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai menghitung selang waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menghitung selang waktu</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian menghitung selang waktu dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "mulai pukul 10.30 selama 7 jam 30 menit." sampai memperoleh kunci pukul 18.00</li>
+    <li>Kewaspadaan terhadap mengurangkan waktu tanpa — kekeliruan yang pada contoh wajib dihindari — meminjam 60 menit bila menit awal lebih besar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada menghitung selang waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Selang waktu adalah waktu akhir dikurangi waktu awal, yang di dalam subbab contoh ditekankan secara khusus, dikerjakan dengan meminjam 60 menit atau 24 jam bila perlu. Keadaan yang memperlihatkannya ialah dalam contoh, besaran pada menghitung selang waktu dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam menghitung selang waktu, apalagi bila sampai mengurangkan waktu tanpa meminjam 60 menit bila menit awal lebih besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja contoh dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 10 + 7 = pukul 17 dijalankan, dan hasilnya diperiksa balik. Latihan "mulai pukul 10.30 selama 7 jam 30 menit." menjadi bukti penguasaan karena kuncinya pukul 18.00.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung selang waktu diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Dedi beraktivitas membantu pekerjaan rumah di gudang kecil sekolah dan memperoleh soal kegiatan mulai pukul 10.00 dan berlangsung 7 jam; kapan selesai? Ia menulis langkahnya dengan teliti: 10 + 7 = pukul 17.00. Latihan penutup untuknya: mulai pukul 10.30 selama 7 jam 30 menit. Kunci: pukul 18.00.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung selang waktu. Ruang subbab sebelumnya ("Waktu selesai") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada menghitung selang waktu berhenti sebelum pokok memeriksa dengan jam kedua; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu selesai" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menghitung selang waktu dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari waktu selesai dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada menghitung selang waktu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -954,40 +647,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian menghitung selang waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan jam kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan jam kedua tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam menghitung selang waktu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menghitung selang waktu yang menjadi perhatian di sini ialah memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "mulai pukul 8.30 selama 5 jam 30 menit" sampai memperoleh kunci pukul 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada menghitung selang waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa dengan jam kedua, pengertian pokok menghitung selang waktu perlu ditegaskan lebih dulu. Selang waktu adalah waktu akhir dikurangi waktu awal, dikerjakan dengan meminjam 60 menit atau 24 jam bila perlu. Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa dengan jam kedua berjalan runtut: diawali 8 + 5 = pukul 13.00; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung selang waktu diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kegiatan mulai pukul 8.00 dan berlangsung 5 jam; kapan selesai? Pengerjaan: 8 + 5 = pukul 13.00. Latihan: mulai pukul 8.30 selama 5 jam 30 menit. Kunci: pukul 14.00. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung selang waktu. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan jam kedua; pokok "Menulis catatan waktu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menghitung selang waktu dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan waktu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -997,40 +674,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian menghitung selang waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis catatan waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis catatan waktu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam menghitung selang waktu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti menghitung selang waktu yang menjadi perhatian di sini ialah menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "mulai pukul 14.30 selama 5 jam 30 menit" sampai memperoleh kunci pukul 20</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan waktu sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada menghitung selang waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis catatan waktu, pengertian pokok menghitung selang waktu perlu ditegaskan lebih dulu. Selang waktu adalah waktu akhir dikurangi waktu awal, dikerjakan dengan meminjam 60 menit atau 24 jam bila perlu. Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan waktu diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis catatan waktu, langkah yang dilatih ialah: 14 + 5 = pukul 19.00; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan waktu dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis catatan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kegiatan mulai pukul 14.00 dan berlangsung 5 jam; kapan selesai? Pengerjaan: 14 + 5 = pukul 19.00. Latihan: mulai pukul 14.30 selama 5 jam 30 menit. Kunci: pukul 20.00. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung selang waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis catatan waktu; sambungan materinya diteruskan pada bab berikutnya, "Menjumlah waktu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung selang waktu untuk dipakai pada bab berikutnya, "Menjumlah waktu". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan waktu sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan jam kedua" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menjumlah waktu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1039,7 +700,7 @@
 <details>
 <summary><h2>Bab 5: Menjumlah waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Memeriksa dengan jam kedua; Menulis catatan waktu; Waktu lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Memeriksa dengan jam kedua; Menulis catatan waktu; Waktu lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh</h3></summary>
@@ -1047,40 +708,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menjumlah waktu. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menjumlah waktu.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menjumlah waktu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian menjumlah waktu dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "11 meter ke sentimeter." sampai memperoleh kunci 1100 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada contoh wajib dihindari — jumlahwaktu dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menjumlah waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada contoh ialah ini: Menjumlah waktu menambahkan menit dan jam secara terpisah lalu memindahkan tiap enam puluh menit menjadi satu jam. Keadaan yang memperlihatkannya ialah 45 menit ditambah 30 menit adalah 1 jam 15 menit. Karena itu pembahasan contoh tidak dapat ditukar dengan subbab lain dalam menjumlah waktu, apalagi bila sampai mengabaikan kekhasan pokok jumlahwaktu dan menyamakannya dengan pokok tetangga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja contoh dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 9 × 100 = 900 cm dijalankan, dan hasilnya diperiksa balik. Latihan "11 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 1100 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah waktu diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sari sedang membantu pekerjaan rumah di kelas seusai pelajaran ketika menjumpai persoalan nyatakan 9 meter dalam sentimeter. Ia menanganinya begini: 9 × 100 = 900 cm. Sesudah itu ia berlatih dengan 11 meter ke sentimeter. Kunci: 1100 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menjumlah waktu. Ruang subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah contoh dalam bingkai menjumlah waktu; kelanjutan berupa memeriksa dengan jam kedua dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh meletakkan bekal bagi seluruh rangkaian menjumlah waktu. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah waktu dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menulis catatan waktu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian menjumlah waktu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -1090,43 +736,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian menjumlah waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dengan jam kedua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan jam kedua sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam menjumlah waktu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menjumlah waktu dibedah dari sisi memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada menjumlah waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah waktu yang melewati enam puluh menit dipindahkan menjadi tambahan satu jam. Pada subbab ini tekanan diberikan pada memeriksa dengan jam kedua: Ilustrasinya, 45 menit ditambah 30 menit adalah 1 jam 15 menit. Catatan pembeda subbab ini: 45 menit ditambah 30 menit adalah 1 jam 15 menit; gambaran itu menegaskan sisi memeriksa dengan jam kedua yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 45 menit ditambah 30 menit adalah 1 jam 15 menit, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Satu gambaran yang hanya dibahas di sini: 45 menit ditambah 30 menit adalah 1 jam 15 menit. Dari gambaran itu pembaca melihat wujud nyata memeriksa dengan jam kedua dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa dengan jam kedua berjalan runtut: diawali 8 × 100 = 800 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah waktu diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Latihan memakai bilangan lain, antara lain 7 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari dapur rumah yang melibatkan Rina: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Keadaan tambahan ini memperlihatkan bahwa memeriksa dengan jam kedua bekerja juga di luar soal bersimbol. Di halaman sekolah, Dedi menjumpai persoalan berikut: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan jam kedua; kelanjutannya pada "Menulis catatan waktu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah waktu dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menulis catatan waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan jam kedua, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan jam kedua dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan jam kedua ialah mengabaikan kekhasan pokok jumlahwaktu dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 8 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1136,40 +765,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian menjumlah waktu. Pada akhir subbab, pembaca sanggup membedakan menulis catatan waktu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menjumlah waktu.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis catatan waktu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam menjumlah waktu</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian yang menjadi tumpuan menulis catatan waktu dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "10 meter ke sentimeter." sampai memperoleh kunci 1000 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menulis catatan waktu wajib dihindari — jumlahwaktu dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan waktu, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada menjumlah waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam menjumlah waktu, kedudukan menulis catatan waktu bertumpu pada pengertian berikut. Menjumlah waktu menambahkan menit dan jam secara terpisah lalu memindahkan tiap enam puluh menit menjadi satu jam. Wujud nyatanya tampak ketika 45 menit ditambah 30 menit adalah 1 jam 15 menit; dari wujud itu pula terlihat mengapa mengabaikan kekhasan pokok jumlahwaktu dan menyamakannya dengan pokok tetangga harus dicegah sejak langkah pertama menulis catatan waktu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menulis catatan waktu, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "10 meter ke sentimeter." yang jawabannya 1000 cm. Pemeriksaan balik menutup rangkaian menulis catatan waktu ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah waktu yang memuat menulis catatan waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menulis catatan waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Dedi di pasar pagi selagi membantu pekerjaan rumah menghadapi nyatakan 8 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 8 × 100 = 800 cm. Soal sejajar untuk latihan ialah 10 meter ke sentimeter. Kunci: 1000 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis catatan waktu dalam bingkai menjumlah waktu; kelanjutan berupa waktu lain yang setara dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah memeriksa dengan jam kedua, urutan menjumlah waktu berlanjut ke menulis catatan waktu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -1179,40 +793,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu lain yang setara secara tepat dalam rangkaian menjumlah waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu lain yang setara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat waktu lain yang setara secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu lain yang setara dalam menjumlah waktu</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti menjumlah waktu yang menjadi perhatian di sini ialah waktu lain yang setara</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: waktu lain yang setara dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (waktu lain yang setara) diurai lebih dulu, sebab kekeliruan pada menjumlah waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menjumlah waktu menambahkan menit dan jam secara terpisah lalu memindahkan tiap enam puluh menit menjadi satu jam. Dalam subbab ini pengertian tersebut difokuskan pada waktu lain yang setara: Ilustrasinya, 45 menit ditambah 30 menit adalah 1 jam 15 menit. Pembeda nyatanya terletak pada keadaan berikut: 45 menit ditambah 30 menit adalah 1 jam 15 menit. Keadaan itu dipakai untuk menunjukkan maksud waktu lain yang setara secara khusus. Pembeda nyatanya terletak pada keadaan berikut: 45 menit ditambah 30 menit adalah 1 jam 15 menit. Keadaan itu dipakai untuk menunjukkan maksud waktu lain yang setara secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada waktu lain yang setara bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal waktu lain yang setara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan waktu lain yang setara berjalan runtut: diawali 10 × 100 = 1000 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah waktu diambil kasus yang memuat waktu lain yang setara, lalu waktu lain yang setara dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data waktu lain yang setara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga waktu lain yang setara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari lapangan kampung yang melibatkan Dedi: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Keadaan tambahan ini memperlihatkan bahwa waktu lain yang setara bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Putri di warung ibu menghadapi keadaan ini: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Keadaan keseharian semacam itu sengaja dipilih agar waktu lain yang setara terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya waktu lain yang setara. Materi "Membaca jadwal dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, waktu lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah waktu dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menulis catatan waktu", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca jadwal dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1222,40 +820,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian menjumlah waktu. Pada akhir subbab, pembaca sanggup membedakan membaca jadwal dengan teliti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menjumlah waktu.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca jadwal dengan teliti sebagai bekal menguasai menjumlah waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam menjumlah waktu</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti menjumlah waktu yang menjadi perhatian di sini ialah membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca jadwal dengan teliti, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — membaca jadwal dengan teliti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menjumlah waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menjumlah waktu menambahkan menit dan jam secara terpisah lalu memindahkan tiap enam puluh menit menjadi satu jam. Pada subbab ini tekanan diberikan pada membaca jadwal dengan teliti: Ilustrasinya, 45 menit ditambah 30 menit adalah 1 jam 15 menit. Satu gambaran yang hanya dibahas di sini: 45 menit ditambah 30 menit adalah 1 jam 15 menit. Dari gambaran itu pembaca melihat wujud nyata membaca jadwal dengan teliti dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca jadwal dengan teliti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca jadwal dengan teliti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan membaca jadwal dengan teliti berjalan runtut: diawali 5 × 100 = 500 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah waktu yang memuat membaca jadwal dengan teliti: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada membaca jadwal dengan teliti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca jadwal dengan teliti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca jadwal dengan teliti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Maya di kelas seusai pelajaran: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membaca jadwal dengan teliti tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menjumlah waktu. Ruang subbab sebelumnya ("Waktu lain yang setara") dan subbab berikutnya ("penerapan Contoh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca jadwal dengan teliti; kelanjutannya pada "penerapan Contoh pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu lain yang setara" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Contoh pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Waktu lain yang setara" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Contoh pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1265,43 +847,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Contoh pada soal sehari-hari secara tepat dalam rangkaian menjumlah waktu. Pada akhir subbab, pembaca sanggup membedakan penerapan Contoh pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menjumlah waktu.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Contoh pada soal sehari-hari sebagai bekal menguasai menjumlah waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Contoh pada soal sehari-hari dalam menjumlah waktu</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hal pertama yang ditegaskan pada penerapan Contoh pada soal sehari-hari: pengertian pokoknya dalam menjumlah waktu</li>
+    <li>Keterampilan menuntaskan "8 meter ke sentimeter." sampai memperoleh kunci 800 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada penerapan Contoh pada soal sehari-hari wajib dihindari — jumlahwaktu dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Contoh pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (penerapan Contoh pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menjumlah waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah waktu yang melewati enam puluh menit dipindahkan menjadi tambahan satu jam. Subbab penerapan Contoh pada soal sehari-hari menerapkan pengertian menjumlah waktu itu pada keadaan khasnya sendiri: 45 menit ditambah 30 menit adalah 1 jam 15 menit. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok jumlahwaktu dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Contoh pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Contoh pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk penerapan Contoh pada soal sehari-hari, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "8 meter ke sentimeter." yang jawabannya 800 cm. Pemeriksaan balik menutup rangkaian penerapan Contoh pada soal sehari-hari ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah waktu yang memuat penerapan Contoh pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada penerapan Contoh pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Contoh pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Contoh pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Dedi di balai warga selagi menimbang bahan prakarya menghadapi nyatakan 6 meter dalam sentimeter. Penyelesaiannya berjalan sebagai berikut: 6 × 100 = 600 cm. Soal sejajar untuk latihan ialah 8 meter ke sentimeter. Kunci: 800 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Contoh pada soal sehari-hari pada menjumlah waktu berhenti sebelum pokok nama hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jadwal dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Contoh pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menjumlah waktu untuk dipakai pada bab berikutnya, "Hari dan minggu". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari membaca jadwal dengan teliti dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Contoh pada soal sehari-hari sebagai tekanan baru pada menjumlah waktu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Contoh pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Contoh pada soal sehari-hari ialah mengabaikan kekhasan pokok jumlahwaktu dan menyamakannya dengan pokok tetangga. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil 800 cm dengan pengerjaan balik.</p>
+  
+  
 
   </details>
 
@@ -1310,7 +876,7 @@
 <details>
 <summary><h2>Bab 6: Hari dan minggu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui nama hari; Hubungan hari dan minggu; Contoh; Memeriksa dengan jam kedua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hari dan minggu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui nama hari; Hubungan hari dan minggu; Contoh; Memeriksa dengan jam kedua. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hari dan minggu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Nama hari</h3></summary>
@@ -1318,40 +884,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nama hari secara tepat dalam rangkaian hari dan minggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nama hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu nama hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nama hari dalam hari dan minggu</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama hari dan minggu dibedah dari sisi nama hari</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nama hari sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (nama hari) diurai lebih dulu, sebab kekeliruan pada hari dan minggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami nama hari, pengertian pokok hari dan minggu perlu ditegaskan lebih dulu. Hari kedelapan sejak Senin adalah Senin lagi karena siklus minggu berulang tiap tujuh hari. Ilustrasinya, seminggu sesudah Senin adalah Senin berikutnya. Pembeda nyatanya terletak pada keadaan berikut: seminggu sesudah Senin adalah Senin berikutnya. Keadaan itu dipakai untuk menunjukkan maksud nama hari secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nama hari diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nama hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur nama hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 10 × 100 = 1000 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nama hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada nama hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nama hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nama hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hari dan minggu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Hubungan hari dan minggu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya nama hari. Materi "Hubungan hari dan minggu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nama hari meletakkan bekal bagi seluruh rangkaian hari dan minggu. Ke depan, hasilnya diteruskan ke "Hubungan hari dan minggu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nama hari sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Hubungan hari dan minggu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1361,41 +911,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan hari dan minggu secara tepat dalam rangkaian hari dan minggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat hubungan hari dan minggu secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan hari dalam hari dan minggu</li>
-    <li>Pokok minggu pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok hari dan minggu ditinjau khusus lewat hubungan hari dan minggu</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan hari dan minggu sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (hubungan hari; minggu) diurai lebih dulu, sebab kekeliruan pada hari dan minggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hari kedelapan sejak Senin adalah Senin lagi karena siklus minggu berulang tiap tujuh hari. Pada subbab ini tekanan diberikan pada hubungan hari dan minggu: Ilustrasinya, seminggu sesudah Senin adalah Senin berikutnya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu seminggu sesudah Senin adalah Senin berikutnya; keadaan tersebut menjadi ciri hubungan hari dan minggu pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan hari dan minggu diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan hari dan minggu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur hubungan hari dan minggu mengikuti alur pengerjaan contohnya sendiri: mula-mula 4 × 100 = 400 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan hari dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada hubungan hari dan minggu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan hari dan minggu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 2, agar ketepatan langkah pembaca teruji. Di kelas seusai pelajaran, Sinta menjumpai persoalan berikut: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hari dan minggu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nama hari") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada hubungan hari dan minggu; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nama hari" sebagai bekal masuk; tanpa bekal itu, hubungan hari dan minggu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan hari dan minggu sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Nama hari" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1405,40 +938,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian hari dan minggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam hari dan minggu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok hari dan minggu ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada hari dan minggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hari kedelapan sejak Senin adalah Senin lagi karena siklus minggu berulang tiap tujuh hari. Tekanan subbab ini ada pada contoh: Ilustrasinya, seminggu sesudah Senin adalah Senin berikutnya. Pembeda nyatanya terletak pada keadaan berikut: seminggu sesudah Senin adalah Senin berikutnya. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali 6 × 100 = 600 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Angka 5 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hari dan minggu. Ruang subbab sebelumnya ("Hubungan hari dan minggu") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa dengan jam kedua" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan hari dan minggu" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Hubungan hari dan minggu" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan jam kedua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1448,40 +965,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian hari dan minggu. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan jam kedua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hari dan minggu.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan jam kedua sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam hari dan minggu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti hari dan minggu yang menjadi perhatian di sini ialah memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan jam kedua sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan jam kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hari dan minggu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu minggu terdiri atas tujuh hari; hari-hari berurutan dalam siklus Senin sampai Minggu. Tekanan subbab ini ada pada memeriksa dengan jam kedua: Ilustrasinya, seminggu sesudah Senin adalah Senin berikutnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: seminggu sesudah Senin adalah Senin berikutnya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan jam kedua diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan jam kedua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa dengan jam kedua berjalan runtut: diawali 10 × 100 = 1000 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan jam kedua dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada memeriksa dengan jam kedua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan jam kedua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan jam kedua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Latihan memakai bilangan lain, antara lain 9 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Lala di kelas seusai pelajaran menghadapi keadaan ini: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa dengan jam kedua terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hari dan minggu. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan jam kedua; pokok "Membaca jadwal dengan teliti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan jam kedua sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Membaca jadwal dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1491,40 +992,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian hari dan minggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca jadwal dengan teliti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca jadwal dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam hari dan minggu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok hari dan minggu ditinjau khusus lewat membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca jadwal dengan teliti, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membaca jadwal dengan teliti) diurai lebih dulu, sebab kekeliruan pada hari dan minggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hari kedelapan sejak Senin adalah Senin lagi karena siklus minggu berulang tiap tujuh hari. Pada subbab ini tekanan diberikan pada membaca jadwal dengan teliti: Ilustrasinya, seminggu sesudah Senin adalah Senin berikutnya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: seminggu sesudah Senin adalah Senin berikutnya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca jadwal dengan teliti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca jadwal dengan teliti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur membaca jadwal dengan teliti mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × 100 = 900 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hari dan minggu yang memuat membaca jadwal dengan teliti: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada membaca jadwal dengan teliti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca jadwal dengan teliti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca jadwal dengan teliti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari dapur rumah yang melibatkan Andi: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Keadaan tambahan ini memperlihatkan bahwa membaca jadwal dengan teliti bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hari dan minggu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca jadwal dengan teliti; sambungan materinya diteruskan pada bab berikutnya, "Bulan dan tahun".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hari dan minggu untuk dipakai pada bab berikutnya, "Bulan dan tahun". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa dengan jam kedua" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Bulan dan tahun". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1533,7 +1018,7 @@
 <details>
 <summary><h2>Bab 7: Bulan dan tahun</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui jumlah hari tiap bulan; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bulan dan tahun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui jumlah hari tiap bulan; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bulan dan tahun sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jumlah hari tiap bulan</h3></summary>
@@ -1541,40 +1026,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah hari tiap bulan secara tepat dalam rangkaian bulan dan tahun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jumlah hari tiap bulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil jumlah hari tiap bulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jumlah hari tiap bulan dalam bulan dan tahun</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti bulan dan tahun yang menjadi perhatian di sini ialah jumlah hari tiap bulan</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jumlah hari tiap bulan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — jumlah hari tiap bulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bulan dan tahun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satu tahun terdiri atas dua belas bulan dengan jumlah hari 28 sampai 31 menurut bulannya. Dalam subbab ini pengertian tersebut difokuskan pada jumlah hari tiap bulan: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari. Catatan pembeda subbab ini: Januari mempunyai 31 hari sedangkan April 30 hari; gambaran itu menegaskan sisi jumlah hari tiap bulan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jumlah hari tiap bulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jumlah hari tiap bulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur jumlah hari tiap bulan mengikuti alur pengerjaan contohnya sendiri: mula-mula 9 × 100 = 900 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bulan dan tahun yang memuat jumlah hari tiap bulan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada jumlah hari tiap bulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jumlah hari tiap bulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jumlah hari tiap bulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Latihan memakai bilangan lain, antara lain 8 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Fajar di perpustakaan kecil: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang jumlah hari tiap bulan tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bulan dan tahun. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas jumlah hari tiap bulan; kelanjutannya pada "Contoh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah hari tiap bulan meletakkan bekal bagi seluruh rangkaian bulan dan tahun. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1584,40 +1053,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian bulan dan tahun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai bulan dan tahun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam bulan dan tahun</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti bulan dan tahun yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bulan dan tahun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Satu tahun terdiri atas dua belas bulan dengan jumlah hari 28 sampai 31 menurut bulannya. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: Januari mempunyai 31 hari sedangkan April 30 hari, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali 5 × 100 = 500 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bulan dan tahun diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 3, agar ketepatan langkah pembaca teruji. Di lapangan kampung, Maya menjumpai persoalan berikut: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bulan dan tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jumlah hari tiap bulan") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa dengan jam kedua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah hari tiap bulan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bulan dan tahun dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Jumlah hari tiap bulan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan jam kedua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1627,43 +1080,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian bulan dan tahun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan jam kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memeriksa dengan jam kedua secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam bulan dan tahun</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok bulan dan tahun ditinjau khusus lewat memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada bulan dan tahun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Banyaknya hari dalam setahun adalah 365, atau 366 pada tahun kabisat. Tekanan subbab ini ada pada memeriksa dengan jam kedua: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari. Sisi khas memeriksa dengan jam kedua tampak ketika Januari mempunyai 31 hari sedangkan April 30 hari. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa dengan jam kedua, langkah yang dilatih ialah: 4 × 100 = 400 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bulan dan tahun diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Angka 3 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bulan dan tahun. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan jam kedua; kelanjutannya pada "Menulis catatan waktu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bulan dan tahun dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis catatan waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan jam kedua, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan jam kedua dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan jam kedua ialah mengabaikan kekhasan pokok bulantahun dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1673,43 +1109,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian bulan dan tahun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis catatan waktu dengan tepat, sebagai bagian dari penguasaan bulan dan tahun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam bulan dan tahun</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti bulan dan tahun yang menjadi perhatian di sini ialah menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan waktu, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bulan dan tahun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Banyaknya hari dalam setahun adalah 365, atau 366 pada tahun kabisat. Dalam subbab ini pengertian tersebut difokuskan pada menulis catatan waktu: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis catatan waktu mengikuti alur pengerjaan contohnya sendiri: mula-mula 6 × 100 = 600 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bulan dan tahun yang memuat menulis catatan waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menulis catatan waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Latihan memakai bilangan lain, antara lain 5 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bulan dan tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan waktu. Materi "Membaca jadwal dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Memeriksa dengan jam kedua" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca jadwal dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menulis catatan waktu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada menulis catatan waktu ialah mengabaikan kekhasan pokok bulantahun dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1719,40 +1138,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian bulan dan tahun. Pada akhir subbab, pembaca sanggup membedakan membaca jadwal dengan teliti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bulan dan tahun.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca jadwal dengan teliti tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam bulan dan tahun</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama bulan dan tahun dibedah dari sisi membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca jadwal dengan teliti dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membaca jadwal dengan teliti) diurai lebih dulu, sebab kekeliruan pada bulan dan tahun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Banyaknya hari dalam setahun adalah 365, atau 366 pada tahun kabisat. Tekanan subbab ini ada pada membaca jadwal dengan teliti: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari. Satu gambaran yang hanya dibahas di sini: Januari mempunyai 31 hari sedangkan April 30 hari. Dari gambaran itu pembaca melihat wujud nyata membaca jadwal dengan teliti dalam bab ini. Satu gambaran yang hanya dibahas di sini: Januari mempunyai 31 hari sedangkan April 30 hari. Dari gambaran itu pembaca melihat wujud nyata membaca jadwal dengan teliti dalam bab ini. Catatan pembeda subbab ini: Januari mempunyai 31 hari sedangkan April 30 hari; gambaran itu menegaskan sisi membaca jadwal dengan teliti yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca jadwal dengan teliti bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca jadwal dengan teliti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membaca jadwal dengan teliti, langkah yang dilatih ialah: 7 × 100 = 700 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bulan dan tahun diambil kasus yang memuat membaca jadwal dengan teliti, lalu membaca jadwal dengan teliti dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca jadwal dengan teliti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca jadwal dengan teliti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal. Di dapur rumah, Maya menjumpai persoalan berikut: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari pasar pagi yang melibatkan Sari: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Keadaan tambahan ini memperlihatkan bahwa membaca jadwal dengan teliti bekerja juga di luar soal bersimbol. Di kelas seusai pelajaran, Putri menjumpai persoalan berikut: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bulan dan tahun. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("penerapan Jumlah hari tiap bulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca jadwal dengan teliti; pokok "penerapan Jumlah hari tiap bulan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Jumlah hari tiap bulan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan bulan dan tahun dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menulis catatan waktu", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Jumlah hari tiap bulan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1762,43 +1165,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Jumlah hari tiap bulan pada soal sehari-hari secara tepat dalam rangkaian bulan dan tahun. Pada akhir subbab, pembaca sanggup membedakan penerapan Jumlah hari tiap bulan pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bulan dan tahun.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Jumlah hari tiap bulan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan bulan dan tahun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Jumlah hari tiap bulan pada soal sehari-hari dalam bulan dan tahun</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti bulan dan tahun yang menjadi perhatian di sini ialah penerapan Jumlah hari tiap bulan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Jumlah hari tiap bulan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Jumlah hari tiap bulan pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bulan dan tahun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Banyaknya hari dalam setahun adalah 365, atau 366 pada tahun kabisat. Tekanan subbab ini ada pada penerapan Jumlah hari tiap bulan pada soal sehari-hari: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Jumlah hari tiap bulan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Jumlah hari tiap bulan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Jumlah hari tiap bulan pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × 100 = 800 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bulan dan tahun yang memuat penerapan Jumlah hari tiap bulan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada penerapan Jumlah hari tiap bulan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Jumlah hari tiap bulan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Jumlah hari tiap bulan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bulan dan tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca jadwal dengan teliti") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Jumlah hari tiap bulan pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jadwal dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Jumlah hari tiap bulan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Membaca jadwal dengan teliti" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Jumlah hari tiap bulan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Jumlah hari tiap bulan pada soal sehari-hari ialah mengabaikan kekhasan pokok bulantahun dan menyamakannya dengan pokok tetangga. Karena itu hasil pengerjaan 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1808,40 +1194,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan secara tepat dalam rangkaian bulan dan tahun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan dalam bulan dan tahun</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti bulan dan tahun yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bulan dan tahun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu tahun terdiri atas dua belas bulan dengan jumlah hari 28 sampai 31 menurut bulannya. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan: Ilustrasinya, Januari mempunyai 31 hari sedangkan April 30 hari. Pembeda nyatanya terletak pada keadaan berikut: Januari mempunyai 31 hari sedangkan April 30 hari. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan berjalan runtut: diawali 9 × 100 = 900 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bulan dan tahun yang memuat pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bulan dan tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Jumlah hari tiap bulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan; sambungan materinya diteruskan pada bab berikutnya, "Tahun kabisat".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Jumlah hari tiap bulan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Jumlah hari tiap bulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bulan dan tahun untuk dipakai pada bab berikutnya, "Tahun kabisat". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "penerapan Jumlah hari tiap bulan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Tahun kabisat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1850,7 +1220,7 @@
 <details>
 <summary><h2>Bab 8: Tahun kabisat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan kabisat; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tahun kabisat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui aturan kabisat; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tahun kabisat sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan kabisat</h3></summary>
@@ -1858,40 +1228,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan kabisat secara tepat dalam rangkaian tahun kabisat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aturan kabisat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup aturan kabisat sebagai bekal menguasai tahun kabisat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan kabisat dalam tahun kabisat</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti tahun kabisat yang menjadi perhatian di sini ialah aturan kabisat</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aturan kabisat, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — aturan kabisat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tahun kabisat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami aturan kabisat, pengertian pokok tahun kabisat perlu ditegaskan lebih dulu. Tahun kabisat mempunyai 366 hari dengan Februari 29 hari; terjadi tiap tahun yang habis dibagi empat, dengan aturan abad khusus. Ilustrasinya, tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Satu gambaran yang hanya dibahas di sini: tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Dari gambaran itu pembaca melihat wujud nyata aturan kabisat dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aturan kabisat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aturan kabisat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan aturan kabisat berjalan runtut: diawali 9 × 100 = 900 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tahun kabisat yang memuat aturan kabisat: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada aturan kabisat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aturan kabisat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aturan kabisat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Latihan memakai bilangan lain, antara lain 8 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Nina: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Keadaan tambahan ini memperlihatkan bahwa aturan kabisat bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tahun kabisat. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya aturan kabisat. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan kabisat meletakkan bekal bagi seluruh rangkaian tahun kabisat. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1901,40 +1255,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian tahun kabisat. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tahun kabisat.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam tahun kabisat</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok tahun kabisat ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tahun kabisat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok tahun kabisat perlu ditegaskan lebih dulu. Tahun kabisat mempunyai 366 hari dengan Februari 29 hari; terjadi tiap tahun yang habis dibagi empat, dengan aturan abad khusus. Ilustrasinya, tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad; keadaan tersebut menjadi ciri contoh pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: 10 × 100 = 1000 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tahun kabisat diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tahun kabisat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Aturan kabisat") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa dengan jam kedua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan kabisat" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan tahun kabisat dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Aturan kabisat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan jam kedua". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1944,40 +1282,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian tahun kabisat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dengan jam kedua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan jam kedua tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam tahun kabisat</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok tahun kabisat ditinjau khusus lewat memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan jam kedua sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — memeriksa dengan jam kedua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tahun kabisat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memeriksa dengan jam kedua, pengertian pokok tahun kabisat perlu ditegaskan lebih dulu. Tahun abad hanya kabisat bila habis dibagi 400, misalnya 2000 kabisat sedangkan 1900 bukan. Ilustrasinya, tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan jam kedua diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan jam kedua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa dengan jam kedua dapat dibaca dari contoh: pertama 8 × 100 = 800 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan jam kedua dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada memeriksa dengan jam kedua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan jam kedua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan jam kedua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tahun kabisat. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan jam kedua. Materi "Menulis catatan waktu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan jam kedua sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -1987,40 +1309,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian tahun kabisat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis catatan waktu dengan tepat, sebagai bagian dari penguasaan tahun kabisat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam tahun kabisat</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama tahun kabisat dibedah dari sisi menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "9 meter ke sentimeter" sampai memperoleh kunci 900 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan waktu sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tahun kabisat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Tahun abad hanya kabisat bila habis dibagi 400, misalnya 2000 kabisat sedangkan 1900 bukan. Tekanan subbab ini ada pada menulis catatan waktu: Ilustrasinya, tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad; keadaan tersebut menjadi ciri menulis catatan waktu pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad; keadaan tersebut menjadi ciri menulis catatan waktu pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan waktu diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis catatan waktu mengikuti alur pengerjaan contohnya sendiri: mula-mula 7 × 100 = 700 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan waktu dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis catatan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Latihan: 9 meter ke sentimeter. Kunci: 900 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal. Di lapangan kampung, Andi menjumpai persoalan berikut: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di lapangan kampung, Rina menjumpai persoalan berikut: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tahun kabisat. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis catatan waktu; pokok "Membaca jadwal dengan teliti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan waktu sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan jam kedua" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca jadwal dengan teliti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2030,40 +1336,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian tahun kabisat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca jadwal dengan teliti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca jadwal dengan teliti sebagai bekal menguasai tahun kabisat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam tahun kabisat</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok tahun kabisat ditinjau khusus lewat membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca jadwal dengan teliti, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — membaca jadwal dengan teliti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tahun kabisat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membaca jadwal dengan teliti, pengertian pokok tahun kabisat perlu ditegaskan lebih dulu. Tahun abad hanya kabisat bila habis dibagi 400, misalnya 2000 kabisat sedangkan 1900 bukan. Ilustrasinya, tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Pembeda nyatanya terletak pada keadaan berikut: tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Keadaan itu dipakai untuk menunjukkan maksud membaca jadwal dengan teliti secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca jadwal dengan teliti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca jadwal dengan teliti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk membaca jadwal dengan teliti, langkah yang dilatih ialah: 9 × 100 = 900 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tahun kabisat yang memuat membaca jadwal dengan teliti: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada membaca jadwal dengan teliti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca jadwal dengan teliti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca jadwal dengan teliti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Latihan memakai bilangan lain, antara lain 8 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Rina di perpustakaan kecil: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membaca jadwal dengan teliti tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tahun kabisat. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("penerapan Aturan kabisat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membaca jadwal dengan teliti. Materi "penerapan Aturan kabisat pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan kabisat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menulis catatan waktu" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Aturan kabisat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2073,43 +1363,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan kabisat pada soal sehari-hari secara tepat dalam rangkaian tahun kabisat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Aturan kabisat pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Aturan kabisat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan kabisat pada soal sehari-hari dalam tahun kabisat</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian yang menjadi tumpuan penerapan Aturan kabisat pada soal sehari-hari dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "11 meter ke sentimeter." sampai memperoleh kunci 1100 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada penerapan Aturan kabisat pada soal sehari-hari wajib dihindari — kabisat dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Aturan kabisat pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — penerapan Aturan kabisat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tahun kabisat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tahun abad hanya kabisat bila habis dibagi 400, yang di dalam subbab penerapan Aturan kabisat pada soal sehari-hari ditekankan secara khusus, misalnya 2000 kabisat sedangkan 1900 bukan. Subbab penerapan Aturan kabisat pada soal sehari-hari menerapkan pengertian tahun kabisat itu pada keadaan khasnya sendiri: tahun 2024 kabisat sebab habis dibagi 4 dan bukan tahun abad. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok kabisat dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Aturan kabisat pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Aturan kabisat pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja penerapan Aturan kabisat pada soal sehari-hari dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 9 × 100 = 900 cm dijalankan, dan hasilnya diperiksa balik. Latihan "11 meter ke sentimeter." menjadi bukti penguasaan karena kuncinya 1100 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Aturan kabisat pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada penerapan Aturan kabisat pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Aturan kabisat pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Aturan kabisat pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bagas sedang menyiapkan laporan kelompok di kios fotokopi ketika menjumpai persoalan nyatakan 9 meter dalam sentimeter. Ia menanganinya begini: 9 × 100 = 900 cm. Sesudah itu ia berlatih dengan 11 meter ke sentimeter. Kunci: 1100 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tahun kabisat. Ruang subbab sebelumnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan Aturan kabisat pada soal sehari-hari pada tahun kabisat berhenti sebelum pokok menghitung hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jadwal dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan kabisat pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tahun kabisat untuk dipakai pada bab berikutnya, "Selisih tanggal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Aturan kabisat pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung membaca jadwal dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Aturan kabisat pada soal sehari-hari dalam rangkaian tahun kabisat. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Aturan kabisat pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tahun kabisat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Aturan kabisat pada soal sehari-hari karena mengabaikan kekhasan pokok kabisat dan menyamakannya dengan pokok tetangga. Obatnya ialah memperlambat pengerjaan contoh, menandai satuan pada tiap langkah, dan tidak menyatakan selesai sebelum kunci 1100 cm terbukti kembali.</p>
+  
+  
 
   </details>
 
@@ -2118,7 +1392,7 @@
 <details>
 <summary><h2>Bab 9: Selisih tanggal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menghitung hari; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih tanggal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menghitung hari; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selisih tanggal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menghitung hari</h3></summary>
@@ -2126,43 +1400,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung hari secara tepat dalam rangkaian selisih tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung hari dalam selisih tanggal</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama selisih tanggal dibedah dari sisi menghitung hari</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menghitung hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selisih tanggal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami menghitung hari, pengertian pokok selisih tanggal perlu ditegaskan lebih dulu. Selisih tanggal melewati pergantian bulan dihitung dari sisa hari bulan pertama lalu ditambah tanggal bulan tujuan. Ilustrasinya, dari 10 Mei ke 17 Mei berselisih 7 hari. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: dari 10 Mei ke 17 Mei berselisih 7 hari, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menghitung hari, langkah yang dilatih ialah: 4 × 100 = 400 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang selisih tanggal yang memuat menghitung hari: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menghitung hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Sinta di halaman sekolah menghadapi keadaan ini: nyatakan 7 meter dalam sentimeter. Pengerjaan: 7 × 100 = 700 cm. Keadaan keseharian semacam itu sengaja dipilih agar menghitung hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih tanggal. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menghitung hari. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung hari meletakkan bekal bagi seluruh rangkaian selisih tanggal. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab menghitung hari adalah mengabaikan kekhasan pokok selisihtanggal dan menyamakannya dengan pokok tetangga. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2172,40 +1429,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian selisih tanggal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam selisih tanggal</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok selisih tanggal ditinjau khusus lewat contoh</li>
+    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam selisih tanggal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih tanggal adalah banyaknya hari antara dua tanggal, dihitung melewati sisa hari bulan berjalan. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, dari 10 Mei ke 17 Mei berselisih 7 hari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 8 × 100 = 800 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Latihan memakai bilangan lain, antara lain 7 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih tanggal. Ruang subbab sebelumnya ("Menghitung hari") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh; kelanjutannya pada "Memeriksa dengan jam kedua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung hari" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Sesudah "Menghitung hari", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan jam kedua". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2215,43 +1456,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian selisih tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dengan jam kedua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan jam kedua sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam selisih tanggal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok selisih tanggal ditinjau khusus lewat memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan jam kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selisih tanggal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Selisih tanggal adalah banyaknya hari antara dua tanggal, dihitung melewati sisa hari bulan berjalan. Pada subbab ini tekanan diberikan pada memeriksa dengan jam kedua: Ilustrasinya, dari 10 Mei ke 17 Mei berselisih 7 hari. Pembeda nyatanya terletak pada keadaan berikut: dari 10 Mei ke 17 Mei berselisih 7 hari. Keadaan itu dipakai untuk menunjukkan maksud memeriksa dengan jam kedua secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa dengan jam kedua mengikuti alur pengerjaan contohnya sendiri: mula-mula 10 × 100 = 1000 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selisih tanggal diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Maya di pasar pagi menghadapi keadaan ini: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa dengan jam kedua terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam selisih tanggal. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa dengan jam kedua; kelanjutannya pada "Menulis catatan waktu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan selisih tanggal dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Contoh", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan jam kedua, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan jam kedua dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan jam kedua ialah mengabaikan kekhasan pokok selisihtanggal dan menyamakannya dengan pokok tetangga. Obatnya, pengerjaan 10 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2261,40 +1485,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian selisih tanggal. Pada akhir subbab, pembaca sanggup membedakan menulis catatan waktu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam selisih tanggal.</p>
-
+  <p>Pembaca diharapkan bisa menulis catatan waktu dengan tepat, sebagai bagian dari penguasaan selisih tanggal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam selisih tanggal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hal pertama yang ditegaskan pada menulis catatan waktu: pengertian pokoknya dalam selisih tanggal</li>
+    <li>Keterampilan menuntaskan "10 meter ke sentimeter." sampai memperoleh kunci 1000 cm</li>
+    <li>Kewaspadaan terhadap mengabaikan kekhasan pokok — kekeliruan yang pada menulis catatan waktu wajib dihindari — selisihtanggal dan menyamakannya dengan pokok tetangga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan waktu sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — menulis catatan waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selisih tanggal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Selisih tanggal melewati pergantian bulan dihitung dari sisa hari bulan pertama lalu ditambah tanggal bulan tujuan. Subbab menulis catatan waktu menerapkan pengertian selisih tanggal itu pada keadaan khasnya sendiri: dari 10 Mei ke 17 Mei berselisih 7 hari. Penerapan tersebut dijaga dari kekeliruan mengabaikan kekhasan pokok selisihtanggal dan menyamakannya dengan pokok tetangga, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan waktu diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pada menulis catatan waktu bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "10 meter ke sentimeter.", dan diakhiri pencocokan dengan kunci 1000 cm serta pengerjaan balik khas selisih tanggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan waktu dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menulis catatan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Rudi beraktivitas menimbang bahan prakarya di kios fotokopi dan memperoleh soal nyatakan 8 meter dalam sentimeter. Ia menulis langkahnya dengan teliti: 8 × 100 = 800 cm. Latihan penutup untuknya: 10 meter ke sentimeter. Kunci: 1000 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih tanggal. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menulis catatan waktu pada selisih tanggal berhenti sebelum pokok waktu lain yang setara; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan waktu sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung memeriksa dengan jam kedua yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis catatan waktu dalam rangkaian selisih tanggal. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -2304,43 +1513,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu lain yang setara secara tepat dalam rangkaian selisih tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu lain yang setara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu waktu lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu lain yang setara dalam selisih tanggal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti selisih tanggal yang menjadi perhatian di sini ialah waktu lain yang setara</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu lain yang setara, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — waktu lain yang setara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selisih tanggal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Selisih tanggal adalah banyaknya hari antara dua tanggal, dihitung melewati sisa hari bulan berjalan. Dalam subbab ini pengertian tersebut difokuskan pada waktu lain yang setara: Ilustrasinya, dari 10 Mei ke 17 Mei berselisih 7 hari. Satu gambaran yang hanya dibahas di sini: dari 10 Mei ke 17 Mei berselisih 7 hari. Dari gambaran itu pembaca melihat wujud nyata waktu lain yang setara dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu lain yang setara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu lain yang setara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada waktu lain yang setara dapat dibaca dari contoh: pertama 5 × 100 = 500 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang selisih tanggal yang memuat waktu lain yang setara: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada waktu lain yang setara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu lain yang setara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu lain yang setara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Latihan memakai bilangan lain, antara lain 4 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di warung ibu, Tuti menjumpai persoalan berikut: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selisih tanggal. Ruang subbab sebelumnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada waktu lain yang setara; sambungan materinya diteruskan pada bab berikutnya, "Menghitung umur".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, waktu lain yang setara kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal selisih tanggal untuk dipakai pada bab berikutnya, "Menghitung umur". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menulis catatan waktu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menghitung umur". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada waktu lain yang setara ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat waktu lain yang setara ialah mengabaikan kekhasan pokok selisihtanggal dan menyamakannya dengan pokok tetangga. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2349,7 +1541,7 @@
 <details>
 <summary><h2>Bab 10: Menghitung umur</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui tahun, bulan, hari; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung umur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui tahun, bulan, hari; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung umur sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Tahun, bulan, hari</h3></summary>
@@ -2357,42 +1549,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tahun, bulan, hari secara tepat dalam rangkaian menghitung umur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tahun tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa tahun, bulan, hari dengan tepat, sebagai bagian dari penguasaan menghitung umur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tahun dalam menghitung umur</li>
-    <li>Pokok bulan pada subbab ini</li>
-    <li>Pokok hari pada subbab ini</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian menghitung umur sebagaimana dipakai khusus oleh tahun, bulan, hari</li>
+    <li>Keterampilan menuntaskan "lahir 2009, sudah ulang tahun di 2026." sampai memperoleh kunci 17 tahun</li>
+    <li>Kewaspadaan terhadap menghitung umur hanya — kekeliruan yang pada tahun, bulan, hari wajib dihindari — dari selisih tahun tanpa memeriksa tanggal ulang tahun</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tahun, bulan, hari dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — tahun; bulan; hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung umur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengertian yang bekerja pada tahun, bulan, hari ialah ini: Pokok ini ditegaskan lagi dari sisi umur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keadaan yang memperlihatkannya ialah dalam tahun, bulan, hari, besaran pada menghitung umur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan tahun, bulan, hari tidak dapat ditukar dengan subbab lain dalam menghitung umur, apalagi bila sampai menghitung umur hanya dari selisih tahun tanpa memeriksa tanggal ulang tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tahun, bulan, hari bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tahun, bulan, hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pada tahun, bulan, hari bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "lahir 2009, sudah ulang tahun di 2026.", dan diakhiri pencocokan dengan kunci 17 tahun serta pengerjaan balik khas menghitung umur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung umur diambil kasus yang memuat tahun, lalu tahun, bulan, hari dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tahun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tahun, bulan, hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Lala sedang menyiapkan laporan kelompok di perpustakaan kecil ketika menjumpai persoalan rani lahir tahun 2011 dan sudah berulang tahun pada 2026; berapa umurnya? Ia menanganinya begini: 2026 − 2011 = 15 tahun. Sesudah itu ia berlatih dengan lahir 2009, sudah ulang tahun di 2026. Kunci: 17 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung umur. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup tahun, bulan, hari pada menghitung umur berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tahun, bulan, hari meletakkan bekal bagi seluruh rangkaian menghitung umur. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menghitung umur dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari waktu lain yang setara dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju tahun, bulan, hari sebagai tekanan baru pada menghitung umur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
 
   </details>
 
@@ -2402,40 +1578,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menghitung umur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menghitung umur</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "lahir 2011, sudah ulang tahun di 2026." sampai memperoleh kunci 15 tahun</li>
+    <li>Kewaspadaan terhadap menghitung umur hanya — kekeliruan yang pada contoh wajib dihindari — dari selisih tahun tanpa memeriksa tanggal ulang tahun</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada menghitung umur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam menghitung umur, kedudukan contoh bertumpu pada pengertian berikut. Umur dihitung dari selisih tahun, yang di dalam subbab contoh ditekankan secara khusus, disesuaikan apakah ulang tahun pada tahun berjalan sudah terlewati atau belum. Wujud nyatanya tampak ketika dalam contoh, besaran pada menghitung umur dicatat beserta satuannya agar tidak tertukar dengan besaran lain; dari wujud itu pula terlihat mengapa menghitung umur hanya dari selisih tahun tanpa memeriksa tanggal ulang tahun harus dicegah sejak langkah pertama contoh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk contoh, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat, kemudian menguji diri pada "lahir 2011, sudah ulang tahun di 2026." yang jawabannya 15 tahun. Pemeriksaan balik menutup rangkaian contoh ini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung umur diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Rudi di perpustakaan kecil selagi mengatur jadwal piket menghadapi rani lahir tahun 2013 dan sudah berulang tahun pada 2026; berapa umurnya? Penyelesaiannya berjalan sebagai berikut: 2026 − 2013 = 13 tahun. Soal sejajar untuk latihan ialah lahir 2011, sudah ulang tahun di 2026. Kunci: 15 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung umur. Ruang subbab sebelumnya ("Tahun, bulan, hari") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah contoh dalam bingkai menghitung umur; kelanjutan berupa memeriksa dengan jam kedua dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tahun, bulan, hari" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menghitung umur dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung tahun, bulan, hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian menghitung umur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -2445,40 +1608,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian menghitung umur. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan jam kedua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung umur.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa dengan jam kedua dengan tepat, sebagai bagian dari penguasaan menghitung umur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam menghitung umur</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Letak memeriksa dengan jam kedua di antara subbab-subbab menghitung umur beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "lahir 2014, sudah ulang tahun di 2026." sampai memperoleh kunci 12 tahun</li>
+    <li>Kewaspadaan terhadap menghitung umur hanya — kekeliruan yang pada memeriksa dengan jam kedua wajib dihindari — dari selisih tahun tanpa memeriksa tanggal ulang tahun</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan jam kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung umur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Umur dihitung dari selisih tahun, yang di dalam subbab memeriksa dengan jam kedua ditekankan secara khusus, disesuaikan apakah ulang tahun pada tahun berjalan sudah terlewati atau belum. Subbab memeriksa dengan jam kedua menerapkan pengertian menghitung umur itu pada keadaan khasnya sendiri: dalam memeriksa dengan jam kedua, besaran pada menghitung umur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Penerapan tersebut dijaga dari kekeliruan menghitung umur hanya dari selisih tahun tanpa memeriksa tanggal ulang tahun, yang menjadi penanda batas pembahasan subbab ini terhadap subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pada memeriksa dengan jam kedua bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "lahir 2014, sudah ulang tahun di 2026.", dan diakhiri pencocokan dengan kunci 12 tahun serta pengerjaan balik khas menghitung umur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung umur diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Nina di pasar pagi selagi menimbang bahan prakarya menghadapi rani lahir tahun 2016 dan sudah berulang tahun pada 2026; berapa umurnya? Penyelesaiannya berjalan sebagai berikut: 2026 − 2016 = 10 tahun. Soal sejajar untuk latihan ialah lahir 2014, sudah ulang tahun di 2026. Kunci: 12 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung umur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa dengan jam kedua pada menghitung umur berhenti sebelum pokok menulis catatan waktu; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menghitung umur dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa dengan jam kedua sebagai tekanan baru pada menghitung umur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
 
   </details>
 
@@ -2488,40 +1638,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian menghitung umur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis catatan waktu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam menghitung umur</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama menghitung umur dibedah dari sisi menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "lahir 2009, sudah ulang tahun di 2026" sampai memperoleh kunci 17 tahun</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan waktu, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada menghitung umur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menulis catatan waktu, pengertian pokok menghitung umur perlu ditegaskan lebih dulu. Umur dihitung dari selisih tahun, disesuaikan apakah ulang tahun pada tahun berjalan sudah terlewati atau belum. Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis catatan waktu mengikuti alur pengerjaan contohnya sendiri: mula-mula 2026 − 2011 = 15 tahun; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung umur yang memuat menulis catatan waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menulis catatan waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Rani lahir tahun 2011 dan sudah berulang tahun pada 2026; berapa umurnya? Pengerjaan: 2026 − 2011 = 15 tahun. Latihan: lahir 2009, sudah ulang tahun di 2026. Kunci: 17 tahun. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung umur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis catatan waktu; kelanjutannya pada "Waktu lain yang setara" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa dengan jam kedua" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Waktu lain yang setara". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2531,40 +1665,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu lain yang setara secara tepat dalam rangkaian menghitung umur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu lain yang setara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil waktu lain yang setara tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu lain yang setara dalam menghitung umur</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukan waktu lain yang setara terhadap subbab sebelum dan sesudahnya dalam menghitung umur</li>
+    <li>Keterampilan menuntaskan "lahir 2008, sudah ulang tahun di 2026." sampai memperoleh kunci 18 tahun</li>
+    <li>Kewaspadaan terhadap menghitung umur hanya — kekeliruan yang pada waktu lain yang setara wajib dihindari — dari selisih tahun tanpa memeriksa tanggal ulang tahun</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah waktu lain yang setara, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (waktu lain yang setara) diurai lebih dulu, sebab kekeliruan pada menghitung umur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengertian yang bekerja pada waktu lain yang setara ialah ini: Umur dihitung dari selisih tahun, yang di dalam subbab waktu lain yang setara ditekankan secara khusus, disesuaikan apakah ulang tahun pada tahun berjalan sudah terlewati atau belum. Keadaan yang memperlihatkannya ialah dalam waktu lain yang setara, besaran pada menghitung umur dicatat beserta satuannya agar tidak tertukar dengan besaran lain. Karena itu pembahasan waktu lain yang setara tidak dapat ditukar dengan subbab lain dalam menghitung umur, apalagi bila sampai menghitung umur hanya dari selisih tahun tanpa memeriksa tanggal ulang tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks waktu lain yang setara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada waktu lain yang setara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja waktu lain yang setara dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah 2026 − 2010 = 16 tahun dijalankan, dan hasilnya diperiksa balik. Latihan "lahir 2008, sudah ulang tahun di 2026." menjadi bukti penguasaan karena kuncinya 18 tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung umur yang memuat waktu lain yang setara: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada waktu lain yang setara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada waktu lain yang setara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada waktu lain yang setara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Bagas beraktivitas mengatur jadwal piket di warung ibu dan memperoleh soal rani lahir tahun 2010 dan sudah berulang tahun pada 2026; berapa umurnya? Ia menulis langkahnya dengan teliti: 2026 − 2010 = 16 tahun. Latihan penutup untuknya: lahir 2008, sudah ulang tahun di 2026. Kunci: 18 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung umur. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("penerapan Tahun, bulan, hari pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan waktu lain yang setara saja. Begitu pembahasan menyentuh penerapan Tahun, bulan, hari pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam menghitung umur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, waktu lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Tahun, bulan, hari pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari menulis catatan waktu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju waktu lain yang setara sebagai tekanan baru pada menghitung umur. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
 
   </details>
 
@@ -2574,45 +1693,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Tahun, bulan, hari pada soal sehari-hari secara tepat dalam rangkaian menghitung umur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Tahun — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Tahun, bulan, hari pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan menghitung umur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Tahun dalam menghitung umur</li>
-    <li>Pokok bulan pada subbab ini</li>
-    <li>Pokok hari pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama menghitung umur dibedah dari sisi penerapan Tahun, bulan, hari pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "lahir 2014, sudah ulang tahun di 2026" sampai memperoleh kunci 12 tahun</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Tahun, bulan, hari pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Tahun; bulan; hari pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung umur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Tahun, bulan, hari pada soal sehari-hari, pengertian pokok menghitung umur perlu ditegaskan lebih dulu. Umur dihitung dari selisih tahun, disesuaikan apakah ulang tahun pada tahun berjalan sudah terlewati atau belum. Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Tahun, bulan, hari pada soal sehari-hari bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Tahun, bulan, hari pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Tahun, bulan, hari pada soal sehari-hari berjalan runtut: diawali 2026 − 2016 = 10 tahun; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung umur diambil kasus yang memuat penerapan Tahun, lalu penerapan Tahun, bulan, hari pada soal sehari-hari dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Tahun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Tahun, bulan, hari pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rani lahir tahun 2016 dan sudah berulang tahun pada 2026; berapa umurnya? Pengerjaan: 2026 − 2016 = 10 tahun. Latihan: lahir 2014, sudah ulang tahun di 2026. Kunci: 12 tahun. Angka 3 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung umur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Waktu lain yang setara") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Tahun, bulan, hari pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu lain yang setara" sebagai bekal masuk; tanpa bekal itu, penerapan Tahun, bulan, hari pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menghitung umur dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Waktu lain yang setara" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Tahun, bulan, hari pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Tahun dan bulan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Tahun, bulan, hari pada soal sehari-hari ialah menghitung umur hanya dari selisih tahun tanpa memeriksa tanggal ulang tahun. Karena itu hasil pengerjaan 2016 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2622,42 +1722,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari secara tepat dalam rangkaian menghitung umur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Tahun tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari sebagai bekal menguasai menghitung umur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Tahun dalam menghitung umur</li>
-    <li>Pokok bulan pada subbab ini</li>
-    <li>Pokok hari pada subbab ini</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti menghitung umur yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari</li>
+    <li>Keterampilan menyelesaikan soal "lahir 2012, sudah ulang tahun di 2026" sampai memperoleh kunci 14 tahun</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Tahun; bulan; hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung umur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi umur agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Pembeda nyatanya terletak pada keadaan berikut: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Keadaan itu dipakai untuk menunjukkan maksud pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari dapat dibaca dari contoh: pertama 2026 − 2014 = 12 tahun; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Tahun dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Tahun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Rani lahir tahun 2014 dan sudah berulang tahun pada 2026; berapa umurnya? Pengerjaan: 2026 − 2014 = 12 tahun. Latihan: lahir 2012, sudah ulang tahun di 2026. Kunci: 14 tahun. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di perpustakaan kecil, Rudi menjumpai persoalan berikut: Rani lahir tahun 2010 dan sudah berulang tahun pada 2026; berapa umurnya? Pengerjaan: 2026 − 2010 = 16 tahun. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung umur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Tahun, bulan, hari pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari; sambungan materinya diteruskan pada bab berikutnya, "Menentukan hari pada tanggal".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Tahun, bulan, hari pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung umur untuk dipakai pada bab berikutnya, "Menentukan hari pada tanggal". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Tahun, bulan, hari sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "penerapan Tahun, bulan, hari pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menentukan hari pada tanggal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2666,7 +1748,7 @@
 <details>
 <summary><h2>Bab 11: Menentukan hari pada tanggal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui mengamati pola; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan hari pada tanggal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui mengamati pola; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan hari pada tanggal sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengamati pola</h3></summary>
@@ -2674,40 +1756,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengamati pola secara tepat dalam rangkaian menentukan hari pada tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengamati pola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengamati pola sebagai bekal menguasai menentukan hari pada tanggal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengamati pola dalam menentukan hari pada tanggal</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menentukan hari pada tanggal ditinjau khusus lewat mengamati pola</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengamati pola, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (mengamati pola) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menentukan hari pada tanggal berarti menghitung maju atau mundur dalam siklus tujuh hari dari hari yang diketahui. Pada subbab ini tekanan diberikan pada mengamati pola: Ilustrasinya, 10 hari sesudah Rabu adalah Sabtu. Catatan pembeda subbab ini: 10 hari sesudah Rabu adalah Sabtu; gambaran itu menegaskan sisi mengamati pola yang tidak ditekankan subbab lain. Sisi khas mengamati pola tampak ketika 10 hari sesudah Rabu adalah Sabtu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: 10 hari sesudah Rabu adalah Sabtu; gambaran itu menegaskan sisi mengamati pola yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengamati pola.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengamati pola, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mengamati pola dapat dibaca dari contoh: pertama 6 × 100 = 600 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan hari pada tanggal yang memuat mengamati pola: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada mengamati pola baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengamati pola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengamati pola, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Eko di perpustakaan kecil: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang mengamati pola tanpa bantuan lambang contoh utama. Satu lagi keadaan dari halaman sekolah yang melibatkan Dedi: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Keadaan tambahan ini memperlihatkan bahwa mengamati pola bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Joko di taman dekat rumah menghadapi keadaan ini: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Keadaan keseharian semacam itu sengaja dipilih agar mengamati pola terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan hari pada tanggal. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengamati pola. Materi "Contoh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengamati pola meletakkan bekal bagi seluruh rangkaian menentukan hari pada tanggal. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2717,40 +1783,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menentukan hari pada tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menentukan hari pada tanggal</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti menentukan hari pada tanggal yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "6 meter ke sentimeter" sampai memperoleh kunci 600 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menentukan hari pada tanggal berarti menghitung maju atau mundur dalam siklus tujuh hari dari hari yang diketahui. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, 10 hari sesudah Rabu adalah Sabtu. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 10 hari sesudah Rabu adalah Sabtu, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas contoh tampak ketika 10 hari sesudah Rabu adalah Sabtu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada contoh dapat dibaca dari contoh: pertama 4 × 100 = 400 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan hari pada tanggal yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Latihan: 6 meter ke sentimeter. Kunci: 600 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 4, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari warung ibu yang melibatkan Andi: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol. Satu lagi keadaan dari lapangan kampung yang melibatkan Bagas: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan hari pada tanggal. Ruang subbab sebelumnya ("Mengamati pola") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa dengan jam kedua" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengamati pola" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Mengamati pola" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan jam kedua". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2760,43 +1810,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian menentukan hari pada tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dengan jam kedua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa dengan jam kedua sebagai bekal menguasai menentukan hari pada tanggal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam menentukan hari pada tanggal</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok menentukan hari pada tanggal ditinjau khusus lewat memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan jam kedua sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan jam kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan hari pada tanggal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menentukan hari pada tanggal berarti menghitung maju atau mundur dalam siklus tujuh hari dari hari yang diketahui. Pada subbab ini tekanan diberikan pada memeriksa dengan jam kedua: Ilustrasinya, 10 hari sesudah Rabu adalah Sabtu. Sisi khas memeriksa dengan jam kedua tampak ketika 10 hari sesudah Rabu adalah Sabtu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: 10 hari sesudah Rabu adalah Sabtu; gambaran itu menegaskan sisi memeriksa dengan jam kedua yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 10 hari sesudah Rabu adalah Sabtu; keadaan tersebut menjadi ciri memeriksa dengan jam kedua pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan jam kedua diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan jam kedua pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa dengan jam kedua berjalan runtut: diawali 8 × 100 = 800 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan jam kedua dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa dengan jam kedua, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan jam kedua yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan jam kedua dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Latihan memakai bilangan lain, antara lain 7 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Rina di warung ibu menghadapi keadaan ini: nyatakan 4 meter dalam sentimeter. Pengerjaan: 4 × 100 = 400 cm. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa dengan jam kedua terasa dekat dengan pengalaman pembaca. Sebagai variasi, bayangkan Bagas di halaman sekolah menghadapi keadaan ini: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Keadaan keseharian semacam itu sengaja dipilih agar memeriksa dengan jam kedua terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan hari pada tanggal. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan jam kedua. Materi "Menulis catatan waktu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan jam kedua sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Menulis catatan waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa dengan jam kedua rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan hari pada tanggal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa dengan jam kedua karena mengabaikan kekhasan pokok haritanggal dan menyamakannya dengan pokok tetangga. Pada pengerjaan 8 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2806,40 +1839,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian menentukan hari pada tanggal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis catatan waktu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan waktu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam menentukan hari pada tanggal</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti menentukan hari pada tanggal yang menjadi perhatian di sini ialah menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan waktu sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menentukan hari pada tanggal berarti menghitung maju atau mundur dalam siklus tujuh hari dari hari yang diketahui. Pada subbab ini tekanan diberikan pada menulis catatan waktu: Ilustrasinya, 10 hari sesudah Rabu adalah Sabtu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan waktu diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menulis catatan waktu mengikuti alur pengerjaan contohnya sendiri: mula-mula 5 × 100 = 500 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan waktu dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis catatan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan hari pada tanggal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan waktu. Materi "Membaca jadwal dengan teliti" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan waktu sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan jam kedua" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membaca jadwal dengan teliti". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2849,40 +1866,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian menentukan hari pada tanggal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca jadwal dengan teliti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca jadwal dengan teliti secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam menentukan hari pada tanggal</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok menentukan hari pada tanggal ditinjau khusus lewat membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca jadwal dengan teliti sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membaca jadwal dengan teliti) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menentukan hari pada tanggal berarti menghitung maju atau mundur dalam siklus tujuh hari dari hari yang diketahui. Tekanan subbab ini ada pada membaca jadwal dengan teliti: Ilustrasinya, 10 hari sesudah Rabu adalah Sabtu. Sisi khas membaca jadwal dengan teliti tampak ketika 10 hari sesudah Rabu adalah Sabtu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca jadwal dengan teliti diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca jadwal dengan teliti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membaca jadwal dengan teliti dapat dibaca dari contoh: pertama 5 × 100 = 500 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca jadwal dengan teliti dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada membaca jadwal dengan teliti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca jadwal dengan teliti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca jadwal dengan teliti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Sinta: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Keadaan tambahan ini memperlihatkan bahwa membaca jadwal dengan teliti bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan hari pada tanggal. Ruang subbab sebelumnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca jadwal dengan teliti; sambungan materinya diteruskan pada bab berikutnya, "Menyusun jadwal harian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan hari pada tanggal untuk dipakai pada bab berikutnya, "Menyusun jadwal harian". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca jadwal dengan teliti sebagai bahan mentahnya.</p>
+  <p>Sesudah "Menulis catatan waktu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Menyusun jadwal harian". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -2891,7 +1892,7 @@
 <details>
 <summary><h2>Bab 12: Menyusun jadwal harian</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menentukan kegiatan; Membagi waktu; Contoh; Memeriksa jadwal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun jadwal harian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menentukan kegiatan; Membagi waktu; Contoh; Memeriksa jadwal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun jadwal harian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menentukan kegiatan</h3></summary>
@@ -2899,43 +1900,74 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan kegiatan secara tepat dalam rangkaian menyusun jadwal harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menentukan kegiatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menentukan kegiatan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan kegiatan dalam menyusun jadwal harian</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa menentukan kegiatan ditempatkan pada rangkaian menyusun jadwal harian dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "kegiatan 45 menit mulai 09.15." dalam konteks menyusun jadwal harian sampai memperoleh kunci selesai 10.00</li>
+    <li>Kewaspadaan terhadap menjumlahkan waktu mulai — kekeliruan yang pada menentukan kegiatan wajib dihindari — dengan durasi memakai sistem ratus menit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menentukan kegiatan sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menentukan kegiatan) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menentukan kegiatan pada jadwal harian berarti memilih kegiatan apa saja yang mengisi hari itu sebelum jamnya diatur. Daftar kegiatan yang lengkap mencegah waktu terpakai dua kali untuk dua kegiatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menentukan kegiatan diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menentukan kegiatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis semua kegiatan wajib lebih dulu, lalu kegiatan pilihan; setiap kegiatan diberi perkiraan lama waktu sebelum ditempatkan pada jam tertentu dalam jadwal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menentukan kegiatan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menentukan kegiatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menentukan kegiatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menentukan kegiatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kegiatan pagi adalah bangun pukul 05.00 dan berangkat sekolah pukul 07.00; berapa lama waktu bersiap? Pengerjaan: dari 05.00 ke 07.00 adalah 2 jam. Latihan: selang 06.00 sampai 07.30. Kunci: 1 jam 30 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal harian. Ruang subbab berikutnya ("Membagi waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menentukan kegiatan dalam bingkai menyusun jadwal harian; kelanjutan berupa membagi waktu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menyusun jadwal harian ialah besaran, satuan, dan alat yang menjadi ciri subbab menentukan kegiatan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menentukan kegiatan meletakkan bekal bagi seluruh rangkaian menyusun jadwal harian. Ke depan, hasilnya diteruskan ke "Membagi waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menentukan kegiatan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung membaca jadwal dengan teliti yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menentukan kegiatan dalam rangkaian menyusun jadwal harian. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menentukan kegiatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun jadwal harian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menentukan kegiatan ialah menjumlahkan waktu mulai dengan durasi memakai sistem ratus menit. Pada contoh subbab ini kekeliruan itu dicegah dengan menuliskan setiap langkah secara terpisah dan memeriksa hasil selesai 10.00 dengan pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2945,43 +1977,65 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi waktu secara tepat dalam rangkaian menyusun jadwal harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membagi waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membagi waktu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi waktu dalam menyusun jadwal harian</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Waktu yang tersedia dipotong menjadi bagian kegiatan tanpa melebihi jumlah seluruhnya</li>
+    <li>Keterampilan menuntaskan "bagi 90 menit menjadi 40, 10, dan 40" sampai memperoleh kunci jumlahnya 90 menit, pas</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membagi waktu, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membagi waktu) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membagi waktu berarti memotong waktu yang tersedia menjadi bagian-bagian untuk tiap kegiatan. Jumlah seluruh bagian tidak boleh melebihi waktu yang tersedia sejak mulai sampai selesai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membagi waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membagi waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung lama waktu seluruhnya dalam menit, beri bagian untuk tiap kegiatan, dan jumlahkan kembali bagian-bagian itu sebagai pemeriksaan terakhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun jadwal harian yang memuat membagi waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada membagi waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membagi waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membagi waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 60 menit sore dibagi belajar 25 menit, istirahat 10 menit, belajar lagi 25 menit. Pengerjaan: 25 tambah 10 tambah 25 sama dengan 60, pas dengan waktu yang tersedia. Latihan: bagi 90 menit menjadi 40, 10, dan 40. Kunci: jumlahnya 90 menit, pas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan kegiatan") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan membagi waktu berhenti di sini; pembagian waktu berhenti pada jumlah potongan; pemeriksaan bentrok dikerjakan subbab lain. Pokok "Contoh" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan kegiatan" sebagai bekal masuk; tanpa bekal itu, membagi waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menentukan kegiatan"; kegiatan yang sudah ditentukan sebelumnya kini diberi jatah waktunya masing-masing. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membagi waktu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan khas pada membagi waktu ialah membagi waktu sehingga jumlah potongannya melebihi waktu yang tersedia. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci jumlahnya 90 menit, pas melalui pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2991,40 +2045,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian menyusun jadwal harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan menyusun jadwal harian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam menyusun jadwal harian</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti menyusun jadwal harian yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "kegiatan 45 menit mulai 09.15" sampai memperoleh kunci selesai 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun jadwal harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jadwal menyusun kegiatan menurut waktu mulai dan lama kegiatannya; waktu selesai adalah waktu mulai ditambah durasi. Dalam subbab ini pengertian tersebut difokuskan pada contoh: Ilustrasinya, pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Satu gambaran yang hanya dibahas di sini: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya. Dari gambaran itu pembaca melihat wujud nyata contoh dalam bab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri contoh pada bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu pada pokok waktu dan kalender besaran dinyatakan dengan satuan bakunya dan hasilnya selalu ditulis beserta satuannya; keadaan tersebut menjadi ciri contoh pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh, langkah yang dilatih ialah: 90 menit = 1 jam 30 menit; dilanjutkan selesai pukul 08.30; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pelajaran mulai 07.00 selama 90 menit; kapan selesai dalam jam dan menit? Pengerjaan: 90 menit = 1 jam 30 menit; selesai pukul 08.30. Latihan: kegiatan 45 menit mulai 09.15. Kunci: selesai 10.00. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 3 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Lala di warung ibu: pelajaran mulai 07.00 selama 90 menit; kapan selesai dalam jam dan menit? Pengerjaan: 90 menit = 1 jam 30 menit; selesai pukul 08.30. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang contoh tanpa bantuan lambang contoh utama. Di perpustakaan kecil, Andi menjumpai persoalan berikut: pelajaran mulai 07.00 selama 90 menit; kapan selesai dalam jam dan menit? Pengerjaan: 90 menit = 1 jam 30 menit; selesai pukul 08.30. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Sebagai variasi, bayangkan Tuti di warung ibu menghadapi keadaan ini: pelajaran mulai 07.00 selama 90 menit; kapan selesai dalam jam dan menit? Pengerjaan: 90 menit = 1 jam 30 menit; selesai pukul 08.30. Keadaan keseharian semacam itu sengaja dipilih agar contoh terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal harian. Ruang subbab sebelumnya ("Membagi waktu") dan subbab berikutnya ("Memeriksa jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh. Materi "Memeriksa jadwal" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi waktu" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Sesudah "Membagi waktu", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa jadwal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3034,40 +2072,55 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jadwal secara tepat dalam rangkaian menyusun jadwal harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jadwal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa jadwal sebagai bekal menguasai menyusun jadwal harian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jadwal dalam menyusun jadwal harian</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara contoh dan menulis catatan waktu, hanya subbab inilah yang menuntaskan memeriksa jadwal dalam rangkaian menyusun jadwal harian.</li>
+    <li>Keterampilan menuntaskan "kegiatan 45 menit mulai 09.15." dalam konteks menyusun jadwal harian sampai memperoleh kunci selesai 10.00</li>
+    <li>Kewaspadaan terhadap menjumlahkan waktu mulai — kekeliruan yang pada memeriksa jadwal wajib dihindari — dengan durasi memakai sistem ratus menit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jadwal, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memeriksa jadwal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun jadwal harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memeriksa jadwal berarti memburu bentrok dan kekosongan yang tidak masuk akal pada jadwal yang sudah disusun. Dua kegiatan pada jam yang bertumpuk adalah tanda jadwal belum dapat dipakai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jadwal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jadwal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca jadwal dari kegiatan pertama sampai terakhir, cocokkan jam selesai tiap kegiatan dengan jam mulai kegiatan berikutnya, dan tandai tumpang tindih yang ditemukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun jadwal harian yang memuat memeriksa jadwal: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memeriksa jadwal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jadwal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jadwal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: les pukul 08.00 sampai 09.00 dan latihan pukul 08.30; periksalah. Pengerjaan: latihan mulai sebelum les selesai, jadi kedua jadwal itu bentrok. Latihan: kegiatan 10.00-11.00 lalu 11.00-12.00. Kunci: tidak bentrok, berimpit tepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal harian. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa jadwal dalam bingkai menyusun jadwal harian; kelanjutan berupa menulis catatan waktu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada menyusun jadwal harian ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa jadwal ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa jadwal dalam rangkaian menyusun jadwal harian. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3077,40 +2130,68 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian menyusun jadwal harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis catatan waktu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis catatan waktu secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam menyusun jadwal harian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari memeriksa jadwal yang mendahuluinya, subbab ini menekankan menulis catatan waktu; sesudahnya barulah penerapan Menentukan kegiatan pada soal sehari-hari dikerjakan.</li>
+    <li>Keterampilan menuntaskan "kegiatan 45 menit mulai 09.15." dalam konteks menyusun jadwal harian sampai memperoleh kunci selesai 10.00</li>
+    <li>Kewaspadaan terhadap menjumlahkan waktu mulai — kekeliruan yang pada menulis catatan waktu wajib dihindari — dengan durasi memakai sistem ratus menit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis catatan waktu sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menulis catatan waktu berarti menuangkan jadwal ke tabel berisi kegiatan, jam mulai, dan jam selesai. Catatan yang rapi membuat lama tiap kegiatan dapat dihitung dan diperiksa orang lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis catatan waktu diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis catatan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Buat tiga kolom untuk kegiatan, mulai, dan selesai; isi setiap baris dengan satu kegiatan, lalu hitung durasi pada kolom tambahan bila diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis catatan waktu dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada menulis catatan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis catatan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis catatan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: catatan menulis upacara pukul 07.00 sampai 07.45. Pengerjaan: dari 07.00 ke 07.45 adalah 45 menit durasi upacara. Latihan: kegiatan 08.00 sampai 08.50. Kunci: 50 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal harian. Ruang subbab sebelumnya ("Memeriksa jadwal") dan subbab berikutnya ("penerapan Menentukan kegiatan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan menulis catatan waktu saja. Begitu pembahasan menyentuh penerapan Menentukan kegiatan pada soal sehari-hari, wilayahnya sudah berpindah ke subbab berikutnya dalam menyusun jadwal harian. Penanda batasnya pada menyusun jadwal harian ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan waktu ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jadwal" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menentukan kegiatan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis catatan waktu sebagai bahan mentahnya.</p>
+  <p>Bekal dari memeriksa jadwal dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis catatan waktu sebagai tekanan baru pada menyusun jadwal harian. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3120,43 +2201,71 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menentukan kegiatan pada soal sehari-hari secara tepat dalam rangkaian menyusun jadwal harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menentukan kegiatan pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Menentukan kegiatan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menentukan kegiatan pada soal sehari-hari dalam menyusun jadwal harian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Jadwal sore nyata seorang siswa menjadi bahan penerapan penentuan kegiatan</li>
+    <li>Keterampilan menuntaskan "bermain 16.00 sampai 17.15" sampai memperoleh kunci 1 jam 15 menit</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menentukan kegiatan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (penerapan Menentukan kegiatan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menerapkan penentuan kegiatan pada soal sehari-hari berarti menyusun jadwal dari peristiwa nyata, bukan dari daftar karangan. Kegiatan sore seorang siswa menjadi bahan jadwal yang dapat langsung dicoba keesokan harinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menentukan kegiatan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menentukan kegiatan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil kegiatan nyata sore hari, tulis jam mulai dan selesainya dari pengalaman, lalu susun menjadi jadwal dan periksa tidak ada jam yang bertumpuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun jadwal harian yang memuat penerapan Menentukan kegiatan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada penerapan Menentukan kegiatan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menentukan kegiatan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menentukan kegiatan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: les sore berlangsung 15.30 sampai 17.00; berapa lamanya? Pengerjaan: dari 15.30 ke 17.00 adalah 1 jam 30 menit. Latihan: bermain 16.00 sampai 17.15. Kunci: 1 jam 15 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun jadwal harian. Ruang subbab sebelumnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan penerapan Menentukan kegiatan pada soal sehari-hari berhenti di sini; penerapan berhenti pada jadwal satu sore; jadwal mingguan dibahas pada proyek. Pokok "Contoh" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, penerapan Menentukan kegiatan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun jadwal harian untuk dipakai pada bab berikutnya, "Durasi kegiatan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menulis catatan waktu"; kegiatan dan jatah waktu yang disusun sebelumnya diuji pada sore yang sebenarnya. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menentukan kegiatan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan khas pada penerapan Menentukan kegiatan pada soal sehari-hari ialah menyusun jadwal dari kegiatan karangan yang tidak pernah dilakukan. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci 1 jam 15 menit melalui pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3165,7 +2274,7 @@
 <details>
 <summary><h2>Bab 13: Durasi kegiatan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Memeriksa dengan jam kedua; Menulis catatan waktu; Waktu lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan durasi kegiatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui contoh; Memeriksa dengan jam kedua; Menulis catatan waktu; Waktu lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan durasi kegiatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Contoh</h3></summary>
@@ -3173,40 +2282,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian durasi kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam durasi kegiatan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama durasi kegiatan dibedah dari sisi contoh</li>
+    <li>Keterampilan menyelesaikan soal "7 meter ke sentimeter" sampai memperoleh kunci 700 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada durasi kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Durasi tidak bergantung satuan akhirnya; ia dapat dinyatakan dalam menit atau jam-menit. Pada subbab ini tekanan diberikan pada contoh: Ilustrasinya, kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit. Pembeda nyatanya terletak pada keadaan berikut: kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit. Keadaan itu dipakai untuk menunjukkan maksud contoh secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan contoh berjalan runtut: diawali 5 × 100 = 500 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang durasi kegiatan yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 5 meter dalam sentimeter. Pengerjaan: 5 × 100 = 500 cm. Latihan: 7 meter ke sentimeter. Kunci: 700 cm. Angka 4 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Satu lagi keadaan dari halaman sekolah yang melibatkan Lala: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Keadaan tambahan ini memperlihatkan bahwa contoh bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini durasi kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa dengan jam kedua" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh meletakkan bekal bagi seluruh rangkaian durasi kegiatan. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan jam kedua". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3216,40 +2309,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian durasi kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan jam kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa dengan jam kedua sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam durasi kegiatan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama durasi kegiatan dibedah dari sisi memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "11 meter ke sentimeter" sampai memperoleh kunci 1100 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada durasi kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Durasi kegiatan adalah selang antara saat mulai dan saat selesai kegiatan itu. Pada subbab ini tekanan diberikan pada memeriksa dengan jam kedua: Ilustrasinya, kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa dengan jam kedua, langkah yang dilatih ialah: 9 × 100 = 900 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi durasi kegiatan diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Latihan: 11 meter ke sentimeter. Kunci: 1100 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 4 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini durasi kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan jam kedua. Materi "Menulis catatan waktu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan durasi kegiatan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Contoh" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis catatan waktu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3259,40 +2336,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian durasi kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis catatan waktu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis catatan waktu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam durasi kegiatan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti durasi kegiatan yang menjadi perhatian di sini ialah menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "10 meter ke sentimeter" sampai memperoleh kunci 1000 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis catatan waktu, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menulis catatan waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam durasi kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Durasi tidak bergantung satuan akhirnya; ia dapat dinyatakan dalam menit atau jam-menit. Tekanan subbab ini ada pada menulis catatan waktu: Ilustrasinya, kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis catatan waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis catatan waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menulis catatan waktu berjalan runtut: diawali 8 × 100 = 800 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang durasi kegiatan yang memuat menulis catatan waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada menulis catatan waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis catatan waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis catatan waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Latihan: 10 meter ke sentimeter. Kunci: 1000 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini durasi kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis catatan waktu. Materi "Waktu lain yang setara" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Memeriksa dengan jam kedua" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Waktu lain yang setara". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3302,40 +2363,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu lain yang setara secara tepat dalam rangkaian durasi kegiatan. Pada akhir subbab, pembaca sanggup membedakan waktu lain yang setara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam durasi kegiatan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup waktu lain yang setara sebagai bekal menguasai durasi kegiatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu lain yang setara dalam durasi kegiatan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti durasi kegiatan yang menjadi perhatian di sini ialah waktu lain yang setara</li>
+    <li>Keterampilan menyelesaikan soal "12 meter ke sentimeter" sampai memperoleh kunci 1200 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: waktu lain yang setara dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — waktu lain yang setara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di durasi kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Durasi kegiatan adalah selang antara saat mulai dan saat selesai kegiatan itu. Tekanan subbab ini ada pada waktu lain yang setara: Ilustrasinya, kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit. Satu gambaran yang hanya dibahas di sini: kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit. Dari gambaran itu pembaca melihat wujud nyata waktu lain yang setara dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit; keadaan tersebut menjadi ciri waktu lain yang setara pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada waktu lain yang setara bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal waktu lain yang setara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada waktu lain yang setara dapat dibaca dari contoh: pertama 10 × 100 = 1000 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi durasi kegiatan diambil kasus yang memuat waktu lain yang setara, lalu waktu lain yang setara dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data waktu lain yang setara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga waktu lain yang setara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 10 meter dalam sentimeter. Pengerjaan: 10 × 100 = 1000 cm. Latihan: 12 meter ke sentimeter. Kunci: 1200 cm. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Wujud lain persoalan yang sama dialami Sinta di perpustakaan kecil: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang waktu lain yang setara tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Dedi di lapangan kampung: nyatakan 9 meter dalam sentimeter. Pengerjaan: 9 × 100 = 900 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang waktu lain yang setara tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam durasi kegiatan. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada waktu lain yang setara; pokok "Membaca jadwal dengan teliti" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, waktu lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan durasi kegiatan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menulis catatan waktu", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca jadwal dengan teliti". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3345,40 +2390,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian durasi kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca jadwal dengan teliti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa membaca jadwal dengan teliti dengan tepat, sebagai bagian dari penguasaan durasi kegiatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam durasi kegiatan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok durasi kegiatan ditinjau khusus lewat membaca jadwal dengan teliti</li>
+    <li>Keterampilan menyelesaikan soal "8 meter ke sentimeter" sampai memperoleh kunci 800 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca jadwal dengan teliti sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membaca jadwal dengan teliti) diurai lebih dulu, sebab kekeliruan pada durasi kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Durasi kegiatan adalah selang antara saat mulai dan saat selesai kegiatan itu. Pada subbab ini tekanan diberikan pada membaca jadwal dengan teliti: Ilustrasinya, kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit. Sisi khas membaca jadwal dengan teliti tampak ketika kegiatan pukul 08.00 sampai 09.30 berdurasi 1 jam 30 menit. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca jadwal dengan teliti diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca jadwal dengan teliti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan membaca jadwal dengan teliti berjalan runtut: diawali 6 × 100 = 600 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca jadwal dengan teliti dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada membaca jadwal dengan teliti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca jadwal dengan teliti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca jadwal dengan teliti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 6 meter dalam sentimeter. Pengerjaan: 6 × 100 = 600 cm. Latihan: 8 meter ke sentimeter. Kunci: 800 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Eko di halaman sekolah: nyatakan 8 meter dalam sentimeter. Pengerjaan: 8 × 100 = 800 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang membaca jadwal dengan teliti tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam durasi kegiatan. Ruang subbab sebelumnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membaca jadwal dengan teliti; sambungan materinya diteruskan pada bab berikutnya, "Pengenalan zona waktu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu lain yang setara" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal durasi kegiatan untuk dipakai pada bab berikutnya, "Pengenalan zona waktu". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca jadwal dengan teliti sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Waktu lain yang setara" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengenalan zona waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3387,7 +2416,7 @@
 <details>
 <summary><h2>Bab 14: Pengenalan zona waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti zona waktu; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan zona waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui arti zona waktu; Contoh; Memeriksa dengan jam kedua; Menulis catatan waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengenalan zona waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti zona waktu</h3></summary>
@@ -3395,40 +2424,72 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti zona waktu secara tepat dalam rangkaian pengenalan zona waktu. Pada akhir subbab, pembaca sanggup membedakan arti zona waktu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengenalan zona waktu.</p>
-
+  <p>Pembaca diharapkan bisa arti zona waktu dengan tepat, sebagai bagian dari penguasaan pengenalan zona waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti zona waktu dalam pengenalan zona waktu</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pengenalan zona waktu sebagaimana dipakai khusus oleh arti zona waktu</li>
+    <li>Keterampilan menuntaskan "pukul 12.00 WIT sama dengan pukul berapa WIB?" dalam konteks pengenalan zona waktu sampai memperoleh kunci 10.00 WIB, dua jam lebih lambat</li>
+    <li>Kewaspadaan terhadap menambah selisih zona — kekeliruan yang pada arti zona waktu wajib dihindari — waktu ke arah yang terbalik saat bepergian ke timur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arti zona waktu dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — arti zona waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengenalan zona waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Zona waktu adalah pembagian bumi menjadi wilayah-wilayah yang jam setempatnya berbeda bilangan jam bulat. Indonesia mempunyai tiga zona: WIB, WITA, dan WIT, masing-masing berselisih satu jam berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arti zona waktu bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arti zona waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tentukan kota asal dan tujuannya, tambahkan selisih zona bila tujuan di timur, kurangkan bila di barat, lalu tuliskan nama zonanya sesudah jam hasil hitungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengenalan zona waktu diambil kasus yang memuat arti zona waktu, lalu arti zona waktu dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arti zona waktu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arti zona waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jakarta menunjukkan pukul 09.00 WIB; pukul berapa di Makassar? Pengerjaan: Makassar berada di WITA, satu jam lebih cepat, jadi pukul 10.00 WITA. Latihan: Jakarta 12.00 WIB, pukul berapa di Jayapura? Kunci: 14.00 WIT.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengenalan zona waktu. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup arti zona waktu pada pengenalan zona waktu berhenti sebelum pokok contoh; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pengenalan zona waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab arti zona waktu ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti zona waktu meletakkan bekal bagi seluruh rangkaian pengenalan zona waktu. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengenalan zona waktu dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah membaca jadwal dengan teliti, urutan pengenalan zona waktu berlanjut ke arti zona waktu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3438,40 +2499,68 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian pengenalan zona waktu. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengenalan zona waktu.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam pengenalan zona waktu</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Di antara arti zona waktu dan memeriksa dengan jam kedua, hanya subbab inilah yang menuntaskan contoh dalam rangkaian pengenalan zona waktu.</li>
+    <li>Keterampilan menuntaskan "pukul 12.00 WIT sama dengan pukul berapa WIB?" dalam konteks pengenalan zona waktu sampai memperoleh kunci 10.00 WIB, dua jam lebih lambat</li>
+    <li>Kewaspadaan terhadap menambah selisih zona — kekeliruan yang pada contoh wajib dihindari — waktu ke arah yang terbalik saat bepergian ke timur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengenalan zona waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Contoh zona waktu memperlihatkan jam yang sama pada satu peristiwa dibaca berbeda di dua kota. Peristiwa keberangkatan tidak berubah; yang berubah hanyalah penunjuk jam setempat di tiap zona.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil jam di kota asal, tambahkan selisih zona menuju kota timur, dan sebutkan jam baru beserta singkatan zonanya sebagai jawaban lengkap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pesawat berangkat pukul 08.00 WIB dari Jakarta; jam berapa penunjuk waktu di Jayapura saat itu? Pengerjaan: Jayapura dua jam lebih cepat, jadi pukul 10.00 WIT. Latihan: Jakarta 15.00 WIB ke Makassar. Kunci: 16.00 WITA.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengenalan zona waktu. Ruang subbab sebelumnya ("Arti zona waktu") dan subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan contoh saja. Begitu pembahasan menyentuh memeriksa dengan jam kedua, wilayahnya sudah berpindah ke subbab berikutnya dalam pengenalan zona waktu. Penanda batasnya pada pengenalan zona waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab contoh ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti zona waktu" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung arti zona waktu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian pengenalan zona waktu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3481,40 +2570,72 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian pengenalan zona waktu. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan jam kedua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengenalan zona waktu.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa dengan jam kedua dengan tepat, sebagai bagian dari penguasaan pengenalan zona waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam pengenalan zona waktu</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum menulis catatan waktu, dan tekanan memeriksa dengan jam kedua tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "pukul 12.00 WIT sama dengan pukul berapa WIB?" dalam konteks pengenalan zona waktu sampai memperoleh kunci 10.00 WIB, dua jam lebih lambat</li>
+    <li>Kewaspadaan terhadap menambah selisih zona — kekeliruan yang pada memeriksa dengan jam kedua wajib dihindari — waktu ke arah yang terbalik saat bepergian ke timur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan jam kedua dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada pengenalan zona waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa dengan jam kedua berarti membandingkan jam setempat dengan jam dari zona lain sebagai alat uji. Selisih kedua jam harus sama dengan selisih zona yang resmi, jika tidak salah satu jam salah diatur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan jam kedua bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan jam kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca jam kota pertama, baca jam kota kedua pada saat yang sama, kurangkan keduanya, dan cocokkan selisihnya dengan selisih zona yang seharusnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengenalan zona waktu diambil kasus yang memuat memeriksa dengan jam kedua, lalu memeriksa dengan jam kedua dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan jam kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan jam kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jam di Jakarta 20.00 dan telepon saudara di Balikpapan menunjukkan 21.00; periksalah. Pengerjaan: selisihnya 1 jam, cocok dengan WIB ke WITA. Latihan: Jakarta 07.00, Jayapura 09.00. Kunci: selisih 2 jam, cocok.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengenalan zona waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah memeriksa dengan jam kedua dalam bingkai pengenalan zona waktu; kelanjutan berupa menulis catatan waktu dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pengenalan zona waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab memeriksa dengan jam kedua ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengenalan zona waktu dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa dengan jam kedua dalam rangkaian pengenalan zona waktu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3524,40 +2645,72 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian pengenalan zona waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis catatan waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis catatan waktu secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam pengenalan zona waktu</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah memeriksa dengan jam kedua dan sebelum membaca jadwal dengan teliti, dan tekanan menulis catatan waktu tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "pukul 12.00 WIT sama dengan pukul berapa WIB?" dalam konteks pengenalan zona waktu sampai memperoleh kunci 10.00 WIB, dua jam lebih lambat</li>
+    <li>Kewaspadaan terhadap menambah selisih zona — kekeliruan yang pada menulis catatan waktu wajib dihindari — waktu ke arah yang terbalik saat bepergian ke timur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan waktu dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menulis catatan waktu) diurai lebih dulu, sebab kekeliruan pada pengenalan zona waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menulis catatan waktu lintas zona berarti mencatat satu peristiwa dalam dua atau tiga penunjuk zona sekaligus. Catatan semacam itu mencegah kesalahan membaca jadwal perjalanan antar kota.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan waktu bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis nama peristiwa pada kolom pertama, lalu jamnya pada kolom WIB, WITA, dan WIT dengan menambah satu jam tiap berpindah zona ke timur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengenalan zona waktu diambil kasus yang memuat menulis catatan waktu, lalu menulis catatan waktu dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan waktu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: catatan menulis rapat mulai 13.00 WIB, 14.00 WITA, 15.00 WIT. Pengerjaan: tiap kolom bertambah satu jam ke arah timur. Latihan: tulis 09.00 WIB dalam WITA dan WIT. Kunci: 10.00 WITA dan 11.00 WIT.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengenalan zona waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Membaca jadwal dengan teliti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis catatan waktu dalam bingkai pengenalan zona waktu; kelanjutan berupa membaca jadwal dengan teliti dibiarkan untuk subbab sesudahnya. Penanda batasnya pada pengenalan zona waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab menulis catatan waktu ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca jadwal dengan teliti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengenalan zona waktu dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah memeriksa dengan jam kedua, urutan pengenalan zona waktu berlanjut ke menulis catatan waktu; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3567,40 +2720,72 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jadwal dengan teliti secara tepat dalam rangkaian pengenalan zona waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca jadwal dengan teliti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membaca jadwal dengan teliti sebagai bekal menguasai pengenalan zona waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca jadwal dengan teliti dalam pengenalan zona waktu</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari menulis catatan waktu yang mendahuluinya, subbab ini menekankan membaca jadwal dengan teliti; sesudahnya barulah penerapan Arti zona waktu pada soal sehari-hari dikerjakan.</li>
+    <li>Keterampilan menuntaskan "pukul 12.00 WIT sama dengan pukul berapa WIB?" dalam konteks pengenalan zona waktu sampai memperoleh kunci 10.00 WIB, dua jam lebih lambat</li>
+    <li>Kewaspadaan terhadap menambah selisih zona — kekeliruan yang pada membaca jadwal dengan teliti wajib dihindari — waktu ke arah yang terbalik saat bepergian ke timur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca jadwal dengan teliti sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membaca jadwal dengan teliti) diurai lebih dulu, sebab kekeliruan pada pengenalan zona waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membaca jadwal lintas zona dengan teliti berarti memperhatikan singkatan zona yang mengikuti jam pada jadwal. Jam tiba yang tampak lebih lambat dapat sebenarnya lebih cepat bila zonanya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca jadwal dengan teliti diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca jadwal dengan teliti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lingkari singkatan zona pada tiap jam, ubah semua jam ke satu zona yang sama, barulah bandingkan urutan peristiwa pada jadwal itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca jadwal dengan teliti dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada membaca jadwal dengan teliti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca jadwal dengan teliti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca jadwal dengan teliti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pesawat tiba pukul 13.40 WITA; jam berapa itu dalam WIB? Pengerjaan: WITA satu jam lebih cepat, jadi tiba pukul 12.40 WIB. Latihan: tiba 18.20 WIT dalam WITA. Kunci: 17.20 WITA.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengenalan zona waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("penerapan Arti zona waktu pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membaca jadwal dengan teliti pada pengenalan zona waktu berhenti sebelum pokok penerapan Arti zona waktu pada soal sehari-hari; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya. Penanda batasnya pada pengenalan zona waktu ialah besaran, satuan, dan alat yang menjadi ciri subbab membaca jadwal dengan teliti ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, membaca jadwal dengan teliti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Arti zona waktu pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca jadwal dengan teliti sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung menulis catatan waktu yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membaca jadwal dengan teliti dalam rangkaian pengenalan zona waktu. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3610,43 +2795,75 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Arti zona waktu pada soal sehari-hari secara tepat dalam rangkaian pengenalan zona waktu. Pada akhir subbab, pembaca sanggup membedakan penerapan Arti zona waktu pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengenalan zona waktu.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Arti zona waktu pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Arti zona waktu pada soal sehari-hari dalam pengenalan zona waktu</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Jam di kota tujuan menentukan sopan tidaknya menelepon lintas zona</li>
+    <li>Keterampilan menuntaskan "latihan pada contoh subbab ini" sampai memperoleh kunci kunci contoh</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Arti zona waktu pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (penerapan Arti zona waktu pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada pengenalan zona waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menerapkan arti zona waktu terasa saat menelepon atau berkirim kabar ke kota yang berbeda zona. Jam malam di kota tujuan menjadi pertimbangan kesopanan yang dihitung dari selisih zona.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Arti zona waktu pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Arti zona waktu pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung jam di kota tujuan dari jam setempat ditambah selisih zonanya, lalu putuskan tindakan berdasarkan jam tujuan, bukan jam sendiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Arti zona waktu pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada penerapan Arti zona waktu pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Arti zona waktu pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Arti zona waktu pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pukul 19.00 WIB di Jakarta; bolehkah menelepon saudara di Jayapura? Pengerjaan: di Jayapura pukul 21.00 WIT, masih wajar untuk menelepon singkat. Latihan: Jakarta 22.00 WIB, pukul berapa di Jayapura? Kunci: 00.00 WIT tengah malam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengenalan zona waktu. Ruang subbab sebelumnya ("Membaca jadwal dengan teliti") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Arti zona waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan penerapan Arti zona waktu pada soal sehari-hari berhenti di sini; penerapan berhenti pada keputusan menelepon; pemeriksaan klaim zona dikerjakan subbab penutup. Pokok "pemeriksaan hasil pekerjaan tentang Arti zona waktu" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jadwal dengan teliti" sebagai bekal masuk; tanpa bekal itu, penerapan Arti zona waktu pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Arti zona waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Arti zona waktu pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membaca jadwal dengan teliti"; arti zona waktu dan catatan lintas zona sebelumnya dipakai mengambil keputusan nyata. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Arti zona waktu pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengenalan zona waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan khas pada penerapan Arti zona waktu pada soal sehari-hari ialah menilai waktu menelepon dari jam sendiri tanpa menghitung jam tujuan. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci kunci contoh melalui pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3656,43 +2873,69 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Arti zona waktu secara tepat dalam rangkaian pengenalan zona waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Arti zona waktu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Arti zona waktu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Arti zona waktu dalam pengenalan zona waktu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Klaim selisih zona diuji dengan operasi kebalikan menuju zona asal</li>
+    <li>Keterampilan menuntaskan "periksa klaim Jakarta ke Makassar 1 jam" sampai memperoleh kunci benar</li>
+    <li>Kewaspadaan khas subbab ini terhadap kekeliruan yang dijaga sejak langkah pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Arti zona waktu sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Arti zona waktu) diurai lebih dulu, sebab kekeliruan pada pengenalan zona waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa hasil pekerjaan zona waktu berarti menguji klaim selisih jam dengan peta zona atau jam kedua. Klaim selisih yang tidak bulat satu-dua jam untuk Indonesia patut dicurigai sejak awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Arti zona waktu diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Arti zona waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil hasil pekerjaan, ubah kembali ke zona asal dengan operasi kebalikannya, dan periksa apakah jam awal diperoleh lagi tanpa sisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Arti zona waktu dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada pemeriksaan hasil pekerjaan tentang Arti zona waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Arti zona waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Arti zona waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa klaim Jakarta ke Jayapura berselisih 3 jam. Pengerjaan: WIB ke WIT melewati satu zona antara, selisihnya 2 jam, jadi klaim itu salah. Latihan: periksa klaim Jakarta ke Makassar 1 jam. Kunci: benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengenalan zona waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Arti zona waktu pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan pemeriksaan hasil pekerjaan tentang Arti zona waktu berhenti di sini; pemeriksaan ini menutup bab zona waktu; soal cerita campuran menunggu bab berikutnya. Pokok "Salah konversi" menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Arti zona waktu pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Arti zona waktu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengenalan zona waktu untuk dipakai pada bab berikutnya, "Kesalahan lazim waktu". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Arti zona waktu sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "penerapan Arti zona waktu pada soal sehari-hari"; seluruh bahasan zona waktu sebelumnya diuji kebenarannya di subbab penutup ini. Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Arti zona waktu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengenalan zona waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan khas pada pemeriksaan hasil pekerjaan tentang Arti zona waktu ialah menerima klaim selisih zona tanpa mengubah kembali ke jam asal. Pada pengerjaan contoh subbab ini kekeliruan itu dicegah dengan menuliskan satuan pada setiap langkah dan memeriksa kunci benar melalui pengerjaan balik.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3701,7 +2944,7 @@
 <details>
 <summary><h2>Bab 15: Kesalahan lazim waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah konversi; Salah selang; Salah menghitung hari; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui salah konversi; Salah selang; Salah menghitung hari; Cara memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah konversi</h3></summary>
@@ -3709,43 +2952,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah konversi secara tepat dalam rangkaian kesalahan lazim waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah konversi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa salah konversi dengan tepat, sebagai bagian dari penguasaan kesalahan lazim waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah konversi dalam kesalahan lazim waktu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kesalahan lazim waktu yang menjadi perhatian di sini ialah salah konversi</li>
+    <li>Keterampilan menyelesaikan soal "ubah 9 m 25 cm ke cm" sampai memperoleh kunci 925 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah konversi sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — salah konversi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bab kesalahan lazim waktu dan kalender mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Dalam subbab ini pengertian tersebut difokuskan pada salah konversi: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah konversi diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk salah konversi, langkah yang dilatih ialah: 870 cm, dan dibagi 100 kembali 8 m lebih 70 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah konversi dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada salah konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah konversi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 8 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 870 cm, dan dibagi 100 kembali 8 m lebih 70 cm. Latihan: ubah 9 m 25 cm ke cm. Kunci: 925 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim waktu. Ruang subbab berikutnya ("Salah selang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya salah konversi. Materi "Salah selang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah konversi meletakkan bekal bagi seluruh rangkaian kesalahan lazim waktu. Ke depan, hasilnya diteruskan ke "Salah selang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah konversi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah selang". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat salah konversi ialah mengulangi kesalahan waktu dan kalender yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Karena itu hasil pengerjaan 8 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3755,40 +2981,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah selang secara tepat dalam rangkaian kesalahan lazim waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah selang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah selang sebagai bekal menguasai kesalahan lazim waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah selang dalam kesalahan lazim waktu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok kesalahan lazim waktu ditinjau khusus lewat salah selang</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah selang sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — salah selang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami salah selang, pengertian pokok kesalahan lazim waktu perlu ditegaskan lebih dulu. Bab kesalahan lazim waktu dan kalender mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Sisi khas salah selang tampak ketika kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah selang diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah selang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada salah selang dapat dibaca dari contoh: pertama 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah selang dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada salah selang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah selang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah selang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Maya di lapangan kampung: ubah 10 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1060 cm, dan dibagi 100 kembali 10 m lebih 60 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang salah selang tanpa bantuan lambang contoh utama. Di pasar pagi, Maya menjumpai persoalan berikut: ubah 7 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim waktu. Ruang subbab sebelumnya ("Salah konversi") dan subbab berikutnya ("Salah menghitung hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya salah selang. Materi "Salah menghitung hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah konversi" sebagai bekal masuk; tanpa bekal itu, salah selang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menghitung hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah selang sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Salah konversi" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Salah menghitung hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3798,43 +3008,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung hari secara tepat dalam rangkaian kesalahan lazim waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menghitung hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa salah menghitung hari dengan tepat, sebagai bagian dari penguasaan kesalahan lazim waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menghitung hari dalam kesalahan lazim waktu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama kesalahan lazim waktu dibedah dari sisi salah menghitung hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 11 m 25 cm ke cm" sampai memperoleh kunci 1125 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menghitung hari sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — salah menghitung hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bab kesalahan lazim waktu dan kalender mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Pada subbab ini tekanan diberikan pada salah menghitung hari: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menghitung hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah menghitung hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan salah menghitung hari berjalan runtut: diawali 1020 cm, dan dibagi 100 kembali 10 m lebih 20 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menghitung hari dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada salah menghitung hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menghitung hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menghitung hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 10 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1020 cm, dan dibagi 100 kembali 10 m lebih 20 cm. Latihan: ubah 11 m 25 cm ke cm. Kunci: 1125 cm. Latihan memakai bilangan lain, antara lain 9 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Lala di warung ibu menghadapi keadaan ini: ubah 9 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 990 cm, dan dibagi 100 kembali 9 m lebih 90 cm. Keadaan keseharian semacam itu sengaja dipilih agar salah menghitung hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim waktu. Ruang subbab sebelumnya ("Salah selang") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah menghitung hari; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah selang" sebagai bekal masuk; tanpa bekal itu, salah menghitung hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menghitung hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Salah selang", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menghitung hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab salah menghitung hari adalah mengulangi kesalahan waktu dan kalender yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 10 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3844,43 +3037,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim waktu. Pada akhir subbab, pembaca sanggup membedakan cara memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim waktu.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil cara memeriksa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim waktu</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok kesalahan lazim waktu ditinjau khusus lewat cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memeriksa dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (cara memeriksa) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi kesalahan33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada cara memeriksa: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memeriksa bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk cara memeriksa, langkah yang dilatih ialah: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim waktu diambil kasus yang memuat cara memeriksa, lalu cara memeriksa dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Latihan memakai bilangan lain, antara lain 6 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim waktu. Ruang subbab sebelumnya ("Salah menghitung hari") dan subbab berikutnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "Latihan bertingkat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung hari" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan bertingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim waktu dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Salah menghitung hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Latihan bertingkat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada cara memeriksa, kekeliruan khas pembaca adalah tertukar antara cara memeriksa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada cara memeriksa ialah mengulangi kesalahan waktu dan kalender yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Obatnya, pengerjaan 7 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3890,40 +3066,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan bertingkat secara tepat dalam rangkaian kesalahan lazim waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan bertingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa latihan bertingkat dengan tepat, sebagai bagian dari penguasaan kesalahan lazim waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan bertingkat dalam kesalahan lazim waktu</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama kesalahan lazim waktu dibedah dari sisi latihan bertingkat</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan bertingkat, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — latihan bertingkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bab kesalahan lazim waktu dan kalender mengumpulkan kekeliruan yang paling sering terjadi dan pembetulan beserta pemeriksaannya. Pada subbab ini tekanan diberikan pada latihan bertingkat: Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Satu gambaran yang hanya dibahas di sini: kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu. Dari gambaran itu pembaca melihat wujud nyata latihan bertingkat dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan latihan bertingkat berjalan runtut: diawali 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim waktu yang memuat latihan bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada latihan bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 70 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 470 cm, dan dibagi 100 kembali 4 m lebih 70 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di taman dekat rumah, Nina menjumpai persoalan berikut: ubah 8 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 880 cm, dan dibagi 100 kembali 8 m lebih 80 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim waktu. Ruang subbab sebelumnya ("Cara memeriksa") dan subbab berikutnya ("penerapan Salah konversi pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada latihan bertingkat; pokok "penerapan Salah konversi pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan bertingkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Salah konversi pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Cara memeriksa" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Salah konversi pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -3933,43 +3093,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Salah konversi pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim waktu. Pada akhir subbab, pembaca sanggup membedakan penerapan Salah konversi pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim waktu.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Salah konversi pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan kesalahan lazim waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Salah konversi pada soal sehari-hari dalam kesalahan lazim waktu</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kesalahan lazim waktu yang menjadi perhatian di sini ialah penerapan Salah konversi pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Salah konversi pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Salah konversi pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami penerapan Salah konversi pada soal sehari-hari, pengertian pokok kesalahan lazim waktu perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi kesalahan33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, kesalahan pada subbab ini dibetulkan dengan memeriksa satuan lebih dulu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Salah konversi pada soal sehari-hari diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Salah konversi pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Salah konversi pada soal sehari-hari dapat dibaca dari contoh: pertama 750 cm, dan dibagi 100 kembali 7 m lebih 50 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Salah konversi pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada penerapan Salah konversi pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Salah konversi pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Salah konversi pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 50 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 750 cm, dan dibagi 100 kembali 7 m lebih 50 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim waktu. Ruang subbab sebelumnya ("Latihan bertingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Salah konversi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita waktu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan bertingkat" sebagai bekal masuk; tanpa bekal itu, penerapan Salah konversi pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim waktu untuk dipakai pada bab berikutnya, "Soal cerita waktu". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Salah konversi pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Latihan bertingkat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Salah konversi pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Salah konversi pada soal sehari-hari karena mengulangi kesalahan waktu dan kalender yang sudah dibahas karena tidak memeriksa satuan dan cara kedua. Pada pengerjaan 7 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3978,7 +3121,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Memeriksa dengan jam kedua; Menulis catatan waktu; Waktu lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun langkah; Memeriksa dengan jam kedua; Menulis catatan waktu; Waktu lain yang setara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun langkah</h3></summary>
@@ -3986,43 +3129,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun langkah secara tepat dalam rangkaian soal cerita waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun langkah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun langkah dalam soal cerita waktu</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok soal cerita waktu ditinjau khusus lewat menyusun langkah</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun langkah sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menyusun langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi cerita33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menyusun langkah: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Sisi khas menyusun langkah tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; gambaran itu menegaskan sisi menyusun langkah yang tidak ditekankan subbab lain. Sisi khas menyusun langkah tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun langkah diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur menyusun langkah mengikuti alur pengerjaan contohnya sendiri: mula-mula 960 cm, dan dibagi 100 kembali 9 m lebih 60 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun langkah dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada menyusun langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 960 cm, dan dibagi 100 kembali 9 m lebih 60 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 7 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Rina di perpustakaan kecil menghadapi keadaan ini: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Keadaan keseharian semacam itu sengaja dipilih agar menyusun langkah terasa dekat dengan pengalaman pembaca. Wujud lain persoalan yang sama dialami Nina di perpustakaan kecil: ubah 4 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 480 cm, dan dibagi 100 kembali 4 m lebih 80 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menyusun langkah tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita waktu. Ruang subbab berikutnya ("Memeriksa dengan jam kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun langkah; kelanjutannya pada "Memeriksa dengan jam kedua" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun langkah meletakkan bekal bagi seluruh rangkaian soal cerita waktu. Ke depan, hasilnya diteruskan ke "Memeriksa dengan jam kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun langkah sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Memeriksa dengan jam kedua". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menyusun langkah ialah berhenti pada angka hasil waktu dan kalender tanpa menafsirkan maknanya dalam cerita. Obatnya, pengerjaan 9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4032,40 +3158,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan jam kedua secara tepat dalam rangkaian soal cerita waktu. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan jam kedua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita waktu.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa dengan jam kedua sebagai bekal menguasai soal cerita waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan jam kedua dalam soal cerita waktu</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti soal cerita waktu yang menjadi perhatian di sini ialah memeriksa dengan jam kedua</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan jam kedua, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (memeriksa dengan jam kedua) diurai lebih dulu, sebab kekeliruan pada soal cerita waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa soal cerita waktu dengan jam kedua berarti menghitung durasi cerita dari jam mulai dan selesai lalu mengujinya dengan cara lain. Jam kedua di sini adalah hitungan menit yang memastikan selang tidak salah jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan jam kedua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan jam kedua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah jam mulai dan selesai ke menit, kurangkan, lalu ubah kembali ke jam dan menit; hasil kedua cara harus sama persis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita waktu yang memuat memeriksa dengan jam kedua: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa dengan jam kedua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan jam kedua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan jam kedua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bus berangkat 15.45 dan tiba 17.15; berapa lama perjalanan? Pengerjaan: 17.15 adalah 1.035 menit dan 15.45 adalah 945 menit, selisihnya 90 menit atau 1 jam 30 menit. Latihan: 09.20 sampai 10.50. Kunci: 1 jam 30 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun langkah") dan subbab berikutnya ("Menulis catatan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan jam kedua. Materi "Menulis catatan waktu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan jam kedua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis catatan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Menyusun langkah", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menulis catatan waktu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4075,43 +3185,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis catatan waktu secara tepat dalam rangkaian soal cerita waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis catatan waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis catatan waktu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis catatan waktu dalam soal cerita waktu</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok soal cerita waktu ditinjau khusus lewat menulis catatan waktu</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis catatan waktu dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menulis catatan waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Soal cerita waktu dan kalender menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Tekanan subbab ini ada pada menulis catatan waktu: Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Catatan pembeda subbab ini: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung; gambaran itu menegaskan sisi menulis catatan waktu yang tidak ditekankan subbab lain. Sisi khas menulis catatan waktu tampak ketika cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis catatan waktu bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis catatan waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan menulis catatan waktu berjalan runtut: diawali 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita waktu diambil kasus yang memuat menulis catatan waktu, lalu menulis catatan waktu dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis catatan waktu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis catatan waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 3, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Fajar di taman dekat rumah menghadapi keadaan ini: ubah 9 m 80 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 980 cm, dan dibagi 100 kembali 9 m lebih 80 cm. Keadaan keseharian semacam itu sengaja dipilih agar menulis catatan waktu terasa dekat dengan pengalaman pembaca. Di pasar pagi, Putri menjumpai persoalan berikut: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dengan jam kedua") dan subbab berikutnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis catatan waktu; kelanjutannya pada "Waktu lain yang setara" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan jam kedua" sebagai bekal masuk; tanpa bekal itu, menulis catatan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Waktu lain yang setara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita waktu dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Memeriksa dengan jam kedua" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Waktu lain yang setara". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis catatan waktu, kekeliruan khas pembaca adalah tertukar antara menulis catatan waktu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menulis catatan waktu ialah berhenti pada angka hasil waktu dan kalender tanpa menafsirkan maknanya dalam cerita. Obatnya, pengerjaan 9 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4121,40 +3214,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu lain yang setara secara tepat dalam rangkaian soal cerita waktu. Pada akhir subbab, pembaca sanggup membedakan waktu lain yang setara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita waktu.</p>
-
+  <p>Di akhir subbab, pembaca mampu waktu lain yang setara sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu lain yang setara dalam soal cerita waktu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti soal cerita waktu yang menjadi perhatian di sini ialah waktu lain yang setara</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti waktu lain yang setara sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — waktu lain yang setara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami waktu lain yang setara, pengertian pokok soal cerita waktu perlu ditegaskan lebih dulu. Soal cerita waktu dan kalender menuntut besaran pada cerita diidentifikasi satuannya, dikonversi bila perlu, dikerjakan, dan hasilnya ditafsirkan kembali. Ilustrasinya, cerita sehari-hari diterjemahkan dengan menyamakan satuan sebelum menghitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur waktu lain yang setara diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi waktu lain yang setara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk waktu lain yang setara, langkah yang dilatih ialah: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus waktu lain yang setara dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada waktu lain yang setara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data waktu lain yang setara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang waktu lain yang setara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 730 cm, dan dibagi 100 kembali 7 m lebih 30 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita waktu. Ruang subbab sebelumnya ("Menulis catatan waktu") dan subbab berikutnya ("Menyusun soal serupa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada waktu lain yang setara; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis catatan waktu" sebagai bekal masuk; tanpa bekal itu, waktu lain yang setara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun soal serupa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil waktu lain yang setara sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Menulis catatan waktu" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal serupa". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4164,43 +3241,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun soal serupa secara tepat dalam rangkaian soal cerita waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun soal serupa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyusun soal serupa secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun soal serupa dalam soal cerita waktu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok soal cerita waktu ditinjau khusus lewat menyusun soal serupa</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun soal serupa sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menyusun soal serupa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menyusun soal serupa berarti membuat soal cerita waktu baru dengan pola yang sama seperti contoh, lengkap dengan kuncinya. Soal buatan sendiri membuktikan pembaca memahami pola, bukan menghafal satu cerita.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun soal serupa diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun soal serupa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil pola selang waktu dari contoh, ganti peristiwa dan jamnya dengan peristiwa keseharian lain, hitung jawabannya lebih dulu, dan tulis kunci itu terpisah dari soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun soal serupa dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menyusun soal serupa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun soal serupa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun soal serupa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh susunan: latihan tari mulai 16.10 dan selesai 17.40; berapa lama latihannya? Pengerjaan: selangnya 1 jam 30 menit. Latihan: buat soal serupa untuk kegiatan pukul 08.15 sampai 09.45. Kunci: durasi 1 jam 30 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Waktu lain yang setara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun soal serupa; sambungan materinya diteruskan pada bab berikutnya, "Proyek jadwal mingguan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu lain yang setara" sebagai bekal masuk; tanpa bekal itu, menyusun soal serupa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita waktu untuk dipakai pada bab berikutnya, "Proyek jadwal mingguan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun soal serupa sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Waktu lain yang setara", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek jadwal mingguan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun soal serupa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porogapit (pembagian bersusun) langkah demi langkah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab menyusun soal serupa adalah berhenti pada angka hasil waktu dan kalender tanpa menafsirkan maknanya dalam cerita. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4209,7 +3269,7 @@
 <details>
 <summary><h2>Bab 17: Proyek jadwal mingguan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun jadwal; Menyajikan hasil; Memeriksa jadwal; Menilai jadwal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek jadwal mingguan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui menyusun jadwal; Menyajikan hasil; Memeriksa jadwal; Menilai jadwal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek jadwal mingguan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun jadwal</h3></summary>
@@ -4217,43 +3277,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun jadwal secara tepat dalam rangkaian proyek jadwal mingguan. Pada akhir subbab, pembaca sanggup membedakan menyusun jadwal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek jadwal mingguan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyusun jadwal sebagai bekal menguasai proyek jadwal mingguan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun jadwal dalam proyek jadwal mingguan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok proyek jadwal mingguan ditinjau khusus lewat menyusun jadwal</li>
+    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun jadwal sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menyusun jadwal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek jadwal mingguan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Proyek waktu dan kalender meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Pada subbab ini tekanan diberikan pada menyusun jadwal: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Catatan pembeda subbab ini: hasil proyek diumumkan bersama tabel ukurannya; gambaran itu menegaskan sisi menyusun jadwal yang tidak ditekankan subbab lain. Sisi khas menyusun jadwal tampak ketika hasil proyek diumumkan bersama tabel ukurannya. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun jadwal diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun jadwal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menyusun jadwal berjalan runtut: diawali 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun jadwal dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menyusun jadwal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun jadwal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun jadwal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 6 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Rudi: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Keadaan tambahan ini memperlihatkan bahwa menyusun jadwal bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proyek jadwal mingguan. Ruang subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyusun jadwal; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun jadwal meletakkan bekal bagi seluruh rangkaian proyek jadwal mingguan. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun jadwal sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyajikan hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun jadwal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek jadwal mingguan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menyusun jadwal karena menyajikan hasil proyek waktu dan kalender tanpa tabel data yang mendasarinya. Pada pengerjaan 5 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4263,43 +3306,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian proyek jadwal mingguan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyajikan hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyajikan hasil sebagai bekal menguasai proyek jadwal mingguan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan hasil dalam proyek jadwal mingguan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti proyek jadwal mingguan yang menjadi perhatian di sini ialah menyajikan hasil</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyajikan hasil dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menyajikan hasil) diurai lebih dulu, sebab kekeliruan pada proyek jadwal mingguan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menyajikan hasil, pengertian pokok proyek jadwal mingguan perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi proyek33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyajikan hasil bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyajikan hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menyajikan hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek jadwal mingguan diambil kasus yang memuat menyajikan hasil, lalu menyajikan hasil dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyajikan hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyajikan hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek jadwal mingguan. Ruang subbab sebelumnya ("Menyusun jadwal") dan subbab berikutnya ("Memeriksa jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menyajikan hasil. Materi "Memeriksa jadwal" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun jadwal" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek jadwal mingguan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menyusun jadwal", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa jadwal". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyajikan hasil, kekeliruan khas pembaca adalah tertukar antara menyajikan hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menyajikan hasil karena menyajikan hasil proyek waktu dan kalender tanpa tabel data yang mendasarinya. Pada pengerjaan 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4309,40 +3335,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jadwal secara tepat dalam rangkaian proyek jadwal mingguan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jadwal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa jadwal dengan tepat, sebagai bagian dari penguasaan proyek jadwal mingguan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jadwal dalam proyek jadwal mingguan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok proyek jadwal mingguan ditinjau khusus lewat memeriksa jadwal</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8 m 25 cm ke cm" sampai memperoleh kunci 825 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jadwal, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (memeriksa jadwal) diurai lebih dulu, sebab kekeliruan pada proyek jadwal mingguan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Proyek waktu dan kalender meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Pada subbab ini tekanan diberikan pada memeriksa jadwal: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jadwal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jadwal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa jadwal, langkah yang dilatih ialah: 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek jadwal mingguan yang memuat memeriksa jadwal: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa jadwal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jadwal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jadwal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 7 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 740 cm, dan dibagi 100 kembali 7 m lebih 40 cm. Latihan: ubah 8 m 25 cm ke cm. Kunci: 825 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek jadwal mingguan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("Menilai jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa jadwal; kelanjutannya pada "Menilai jadwal" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menilai jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Menyajikan hasil" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menilai jadwal". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4352,40 +3362,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menilai jadwal secara tepat dalam rangkaian proyek jadwal mingguan. Pada akhir subbab, pembaca sanggup membedakan menilai jadwal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek jadwal mingguan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menilai jadwal secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menilai jadwal dalam proyek jadwal mingguan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti proyek jadwal mingguan yang menjadi perhatian di sini ialah menilai jadwal</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menilai jadwal dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menilai jadwal) diurai lebih dulu, sebab kekeliruan pada proyek jadwal mingguan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi proyek33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menilai jadwal: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menilai jadwal bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menilai jadwal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menilai jadwal dapat dibaca dari contoh: pertama 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek jadwal mingguan diambil kasus yang memuat menilai jadwal, lalu menilai jadwal dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menilai jadwal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menilai jadwal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 430 cm, dan dibagi 100 kembali 4 m lebih 30 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Dedi di pasar pagi: ubah 7 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 720 cm, dan dibagi 100 kembali 7 m lebih 20 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menilai jadwal tanpa bantuan lambang contoh utama. Wujud lain persoalan yang sama dialami Rudi di kelas seusai pelajaran: ubah 5 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menilai jadwal tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek jadwal mingguan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jadwal") dan subbab berikutnya ("Menulis refleksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menilai jadwal; kelanjutannya pada "Menulis refleksi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jadwal" sebagai bekal masuk; tanpa bekal itu, menilai jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis refleksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek jadwal mingguan dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memeriksa jadwal" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis refleksi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4395,43 +3389,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis refleksi secara tepat dalam rangkaian proyek jadwal mingguan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis refleksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis refleksi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis refleksi dalam proyek jadwal mingguan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti proyek jadwal mingguan yang menjadi perhatian di sini ialah menulis refleksi</li>
+    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis refleksi dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menulis refleksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek jadwal mingguan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi proyek33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada menulis refleksi: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya. Catatan pembeda subbab ini: hasil proyek diumumkan bersama tabel ukurannya; gambaran itu menegaskan sisi menulis refleksi yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: hasil proyek diumumkan bersama tabel ukurannya, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis refleksi bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis refleksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menulis refleksi mengikuti alur pengerjaan contohnya sendiri: mula-mula 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek jadwal mingguan diambil kasus yang memuat menulis refleksi, lalu menulis refleksi dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis refleksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis refleksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 5 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 560 cm, dan dibagi 100 kembali 5 m lebih 60 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 8 menuntut pengerjaan baru dari awal. Di halaman sekolah, Lala menjumpai persoalan berikut: ubah 8 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 860 cm, dan dibagi 100 kembali 8 m lebih 60 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek jadwal mingguan. Ruang subbab sebelumnya ("Menilai jadwal") dan subbab berikutnya ("penerapan Menyusun jadwal pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menulis refleksi; kelanjutannya pada "penerapan Menyusun jadwal pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menilai jadwal" sebagai bekal masuk; tanpa bekal itu, menulis refleksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun jadwal pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek jadwal mingguan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menilai jadwal" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menyusun jadwal pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis refleksi, kekeliruan khas pembaca adalah tertukar antara menulis refleksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menulis refleksi ialah menyajikan hasil proyek waktu dan kalender tanpa tabel data yang mendasarinya. Karena itu hasil pengerjaan 5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4441,43 +3418,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun jadwal pada soal sehari-hari secara tepat dalam rangkaian proyek jadwal mingguan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Menyusun jadwal pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menyusun jadwal pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun jadwal pada soal sehari-hari dalam proyek jadwal mingguan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok proyek jadwal mingguan ditinjau khusus lewat penerapan Menyusun jadwal pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menyusun jadwal pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (penerapan Menyusun jadwal pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada proyek jadwal mingguan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Proyek waktu dan kalender meminta kelompok mengukur atau mencatat benda nyata, mengolah hasilnya, dan menyajikannya untuk dinilai. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Menyusun jadwal pada soal sehari-hari: Ilustrasinya, hasil proyek diumumkan bersama tabel ukurannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menyusun jadwal pada soal sehari-hari bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menyusun jadwal pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Menyusun jadwal pada soal sehari-hari, langkah yang dilatih ialah: 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek jadwal mingguan diambil kasus yang memuat penerapan Menyusun jadwal pada soal sehari-hari, lalu penerapan Menyusun jadwal pada soal sehari-hari dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menyusun jadwal pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menyusun jadwal pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 420 cm, dan dibagi 100 kembali 4 m lebih 20 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek jadwal mingguan. Ruang subbab sebelumnya ("Menulis refleksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menyusun jadwal pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji waktu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis refleksi" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun jadwal pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek jadwal mingguan untuk dipakai pada bab berikutnya, "Menguji waktu". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek jadwal mingguan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis refleksi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji waktu". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menyusun jadwal pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menyusun jadwal pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menyusun jadwal pada soal sehari-hari ialah menyajikan hasil proyek waktu dan kalender tanpa tabel data yang mendasarinya. Obatnya, pengerjaan 4 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4486,7 +3446,7 @@
 <details>
 <summary><h2>Bab 18: Menguji waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Waktu dan Kalender" (Bidang Matematika, cabang Aritmatika, kelompok 08. Pengukuran &amp; Konversi Satuan). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji waktu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4494,40 +3454,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji waktu. Pada akhir subbab, pembaca sanggup membedakan soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji waktu.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji waktu</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti menguji waktu yang menjadi perhatian di sini ialah soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cepat, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (soal cepat) diurai lebih dulu, sebab kekeliruan pada menguji waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ujian waktu dan kalender mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Pada subbab ini tekanan diberikan pada soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Sisi khas soal cepat tampak ketika soal ujian dikerjakan dari konversi yang paling dikuasai. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Pembeda nyatanya terletak pada keadaan berikut: soal ujian dikerjakan dari konversi yang paling dikuasai. Keadaan itu dipakai untuk menunjukkan maksud soal cepat secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji waktu yang memuat soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Angka 8 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di pasar pagi, Maya menjumpai persoalan berikut: ubah 10 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 1090 cm, dan dibagi 100 kembali 10 m lebih 90 cm. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji waktu. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Soal campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4537,40 +3481,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji waktu. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji waktu.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal campuran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji waktu</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama menguji waktu dibedah dari sisi soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 10 m 25 cm ke cm" sampai memperoleh kunci 1025 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada menguji waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ujian waktu dan kalender mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Pada subbab ini tekanan diberikan pada soal campuran: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: soal ujian dikerjakan dari konversi yang paling dikuasai, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu soal ujian dikerjakan dari konversi yang paling dikuasai; keadaan tersebut menjadi ciri soal campuran pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur soal campuran mengikuti alur pengerjaan contohnya sendiri: mula-mula 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji waktu diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9 m 20 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 920 cm, dan dibagi 100 kembali 9 m lebih 20 cm. Latihan: ubah 10 m 25 cm ke cm. Kunci: 1025 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Andi di perpustakaan kecil menghadapi keadaan ini: ubah 9 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 940 cm, dan dibagi 100 kembali 9 m lebih 40 cm. Keadaan keseharian semacam itu sengaja dipilih agar soal campuran terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji waktu dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4580,43 +3508,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal cerita tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji waktu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama menguji waktu dibedah dari sisi soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cerita sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — soal cerita — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi ujian33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Pada subbab ini tekanan diberikan pada soal cerita: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cerita diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cerita pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk soal cerita, langkah yang dilatih ialah: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cerita dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada soal cerita, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cerita yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cerita dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 60 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 460 cm, dan dibagi 100 kembali 4 m lebih 60 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Latihan memakai bilangan lain, antara lain 3 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal cerita. Materi "Memeriksa jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cerita sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Soal campuran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal cerita rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat soal cerita ialah menghabiskan waktu pada satu soal ujian waktu dan kalender dan melewatkan soal lain. Karena itu hasil pengerjaan 4 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4626,40 +3537,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa jawaban dengan tepat, sebagai bagian dari penguasaan menguji waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji waktu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti menguji waktu yang menjadi perhatian di sini ialah memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jawaban sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — memeriksa jawaban — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ujian waktu dan kalender mencampur soal cepat konversi, soal hitungan, dan soal cerita untuk melihat keterampilan yang sudah mantap. Pada subbab ini tekanan diberikan pada memeriksa jawaban: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jawaban diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jawaban pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memeriksa jawaban, langkah yang dilatih ialah: 630 cm, dan dibagi 100 kembali 6 m lebih 30 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jawaban dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada memeriksa jawaban, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jawaban yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jawaban dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 6 m 30 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 630 cm, dan dibagi 100 kembali 6 m lebih 30 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Latihan memakai bilangan lain, antara lain 5 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji waktu. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa jawaban; pokok "Menjelaskan strategi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jawaban sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menjelaskan strategi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4669,40 +3564,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menjelaskan strategi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menjelaskan strategi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji waktu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji waktu ditinjau khusus lewat menjelaskan strategi</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5 m 25 cm ke cm" sampai memperoleh kunci 525 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjelaskan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — menjelaskan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pokok ini ditegaskan lagi dari sisi ujian33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Dalam subbab ini pengertian tersebut difokuskan pada menjelaskan strategi: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjelaskan strategi diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjelaskan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menjelaskan strategi berjalan runtut: diawali 440 cm, dan dibagi 100 kembali 4 m lebih 40 cm; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjelaskan strategi dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menjelaskan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjelaskan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjelaskan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 4 m 40 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 440 cm, dan dibagi 100 kembali 4 m lebih 40 cm. Latihan: ubah 5 m 25 cm ke cm. Kunci: 525 cm. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji waktu. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjelaskan strategi; pokok "penerapan Soal cepat pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjelaskan strategi sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Soal cepat pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 
@@ -4712,43 +3591,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Soal cepat pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Soal cepat pada soal sehari-hari sebagai bekal menguasai menguji waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji waktu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama menguji waktu dibedah dari sisi penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 6 m 25 cm ke cm" sampai memperoleh kunci 625 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Soal cepat pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Soal cepat pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menguji waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Soal cepat pada soal sehari-hari, pengertian pokok menguji waktu perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi ujian33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Soal cepat pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Soal cepat pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk penerapan Soal cepat pada soal sehari-hari, langkah yang dilatih ialah: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji waktu yang memuat penerapan Soal cepat pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Soal cepat pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Soal cepat pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Soal cepat pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 5 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 590 cm, dan dibagi 100 kembali 5 m lebih 90 cm. Latihan: ubah 6 m 25 cm ke cm. Kunci: 625 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 2 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Soal cepat pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Soal cepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menjelaskan strategi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Soal cepat". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab penerapan Soal cepat pada soal sehari-hari adalah menghabiskan waktu pada satu soal ujian waktu dan kalender dan melewatkan soal lain. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4758,40 +3620,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Soal cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Soal cepat dengan tepat, sebagai bagian dari penguasaan menguji waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji waktu</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama menguji waktu dibedah dari sisi pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7 m 25 cm ke cm" sampai memperoleh kunci 725 cm</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Soal cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pokok ini ditegaskan lagi dari sisi ujian33 agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, soal ujian dikerjakan dari konversi yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Soal cepat diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Soal cepat mengikuti alur pengerjaan contohnya sendiri: mula-mula 690 cm, dan dibagi 100 kembali 6 m lebih 90 cm; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada pemeriksaan hasil pekerjaan tentang Soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 6 m 90 cm ke sentimeter dan periksa dengan membagi kembali. Pengerjaan: 690 cm, dan dibagi 100 kembali 6 m lebih 90 cm. Latihan: ubah 7 m 25 cm ke cm. Kunci: 725 cm. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji waktu. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Pengukuran &amp; Konversi Satuan. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Soal cepat sebagai bahan mentahnya.</p>
+  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §5.2.</p>
+  
 
   </details>
 

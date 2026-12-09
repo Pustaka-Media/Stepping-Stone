@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 41</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Soal Olimpiade Tingkat Dasar" menguraikan rangkaian bab berikut: membaca soal olimpiade; mencoba kasus kecil; soal bilangan dan digit; soal sisa dan keterbagian; soal KPK dan FPB; soal umur dan perbandingan; soal kerja bersama; soal campuran bahan — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 39 ("Teka-teki Aritmatika") — membahas pokoknya masing-masing dan tidak diulang di sini. Ruang lingkup selebihnya tidak dibahas dalam buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Soal Olimpiade Tingkat Dasar" menguraikan 18 bab berikut: Bab 1 Membaca soal olimpiade; Bab 2 Mencoba kasus kecil; Bab 3 Soal bilangan dan digit; Bab 4 Soal sisa dan keterbagian; Bab 5 Soal KPK dan FPB; Bab 6 Soal umur dan perbandingan; Bab 7 Soal kerja bersama; Bab 8 Soal campuran bahan; Bab 9 Soal kecepatan; Bab 10 Soal menghitung banyak cara; Bab 11 Soal kandang merpati; Bab 12 Soal pola dan barisan; Bab 13 Soal uang dan kembalian; Bab 14 Soal luas dan keliling; Bab 15 Menulis jawaban olimpiade; Bab 16 Kesalahan lazim di olimpiade; Bab 17 Simulasi olimpiade kelas; Bab 18 Menguji olimpiade dasar — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika yang sama — Buku 38 ("Pola Bilangan dan Barisan"); Buku 39 ("Teka-teki Aritmatika") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Membaca soal olimpiade</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menandai yang diketahui; Menandai yang ditanya; Mengenali jebakan; Mencoba kasus kecil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca soal olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menandai yang diketahui; Menandai yang ditanya; Mengenali jebakan; Mencoba kasus kecil pada membaca soal olimpiade; Menulis jawaban lengkap pada membaca soal olimpiade; penerapan Menandai yang diketahui pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca soal olimpiade sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menandai yang diketahui</h3></summary>
@@ -15,40 +15,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai yang diketahui secara tepat dalam rangkaian membaca soal olimpiade. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai yang diketahui — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menandai yang diketahui dengan tepat, sebagai bagian dari penguasaan membaca soal olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai yang diketahui dalam membaca soal olimpiade</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membaca soal olimpiade yang menjadi perhatian di sini ialah menandai yang diketahui</li>
+    <li>Keterampilan menyelesaikan soal "Untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya?" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai yang diketahui dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menandai yang diketahui) diurai lebih dulu, sebab kekeliruan pada membaca soal olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menandai yang diketahui, pengertian pokok membaca soal olimpiade perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok bacasoal agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, pada pokok soal olimpiade dasar aturan utamanya diterapkan pada satu contoh kecil yang dapat diperiksa langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai yang diketahui bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai yang diketahui dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: Contoh: Soal: 3 kotak berisi masing-masing 4 kelereng; diketahui 3 kotak dan 4 per kotak; jumlah 3×4=12. Latihan: Untuk 5 kotak masing-masing 2 kelere Sesudah langkah itu dikuasai, terapkan pada latihan "Untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya?" dan cocokkan hasilnya dengan kunci 5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca soal olimpiade diambil kasus yang memuat menandai yang diketahui, lalu menandai yang diketahui dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai yang diketahui dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai yang diketahui harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Soal: 3 kotak berisi masing-masing 4 kelereng; diketahui 3 kotak dan 4 per kotak; jumlah 3×4=12. Latihan: Untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya? Kunci: 5, 2 per kotak, total 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca soal olimpiade. Ruang subbab berikutnya ("Menandai yang ditanya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menandai yang diketahui; kelanjutannya pada "Menandai yang ditanya" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menandai yang diketahui meletakkan bekal bagi seluruh rangkaian membaca soal olimpiade. Ke depan, hasilnya diteruskan ke "Menandai yang ditanya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca soal olimpiade dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menandai yang ditanya". Sumber belajar yang sejalan untuk pokok membaca soal olimpiade pada subbab menandai yang diketahui: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
 
   </details>
 
@@ -58,40 +42,46 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai yang ditanya secara tepat dalam rangkaian membaca soal olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai yang ditanya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menandai yang ditanya sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menandai yang ditanya dalam membaca soal olimpiade</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian membaca soal olimpiade sebagaimana dipakai khusus oleh menandai yang ditanya</li>
+    <li>Keterampilan menuntaskan "satuan yang ditandai pada "berapa rupiah kembalian"?" dalam konteks membaca soal olimpiade sampai memperoleh kunci rupiah, 2 per kotak, total 10</li>
+    <li>Kebiasaan memeriksa kembali jawaban menandai yang ditanya dengan jalan balik, terutama sesudah mengerjakan "satuan yang ditandai pada "berapa rupiah kembalian"?" yang berkunci rupiah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai yang ditanya dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menandai yang ditanya) diurai lebih dulu, sebab kekeliruan pada membaca soal olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menandai yang ditanya berarti menggarisbawahi kalimat pertanyaan dan menuliskan satuannya di tepi halaman. Pada soal lama perjalanan, satuan jam yang ditandai mencegah jawaban berhenti pada kecepatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai yang ditanya bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai yang ditanya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca kalimat terakhir soal, garisbawahi kata pertanyaannya, tuliskan satuan jawaban yang diminta, dan cocokkan satuan hasil hitunganmu dengan satuan itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca soal olimpiade diambil kasus yang memuat menandai yang ditanya, lalu menandai yang ditanya dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai yang ditanya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai yang ditanya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: "berapa jam perjalanan 180 km pada 60 km/jam?" ditandai jam; hitungan 180/60 = 3 berjawaban 3 jam. Latihan: satuan yang ditandai pada "berapa rupiah kembalian"? Kunci: rupiah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca soal olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai yang diketahui") dan subbab berikutnya ("Mengenali jebakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menandai yang ditanya; begitu pembahasan menyentuh mengenali jebakan, wilayahnya berpindah ke subbab berikutnya dalam membaca soal olimpiade.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai yang diketahui" sebagai bekal masuk; tanpa bekal itu, menandai yang ditanya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengenali jebakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca soal olimpiade dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung menandai yang diketahui yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menandai yang ditanya dalam rangkaian membaca soal olimpiade. Sumber belajar yang sejalan untuk pokok membaca soal olimpiade pada subbab menandai yang ditanya: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -101,130 +91,117 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengenali jebakan secara tepat dalam rangkaian membaca soal olimpiade. Pada akhir subbab, pembaca sanggup membedakan mengenali jebakan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca soal olimpiade.</p>
-
+  <p>Pembaca diharapkan bisa mengenali jebakan dengan tepat, sebagai bagian dari penguasaan membaca soal olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengenali jebakan dalam membaca soal olimpiade</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Di antara menandai yang ditanya dan mencoba kasus kecil, hanya subbab inilah yang menuntaskan mengenali jebakan dalam rangkaian membaca soal olimpiade.</li>
+    <li>Keterampilan menuntaskan "bilangan jebakan pada "5 ekor burung, 3 kg beras untuk 6 anak"?" dalam konteks membaca soal olimpiade sampai memperoleh kunci 5 ekor burung bila ditanya beras per anak, 2 per kotak, total 10</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mengenali jebakan: contoh memberi jalan, sedangkan "bilangan jebakan pada "5 ekor burung, 3 kg beras untuk 6 anak"?" menuntut pengerjaan baru berkunci 5 ekor burung bila ditanya beras per anak.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengenali jebakan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — mengenali jebakan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca soal olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jebakan soal olimpiade yang lazim adalah bilangan besar yang tidak dipakai, misalnya tinggi pohon pada soal kecepatan bus. Bilangan itu benar dalam cerita tetapi tidak berhubungan dengan yang ditanyakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengenali jebakan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengenali jebakan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca pertanyaan terakhir lebih dahulu, tandai bilangan yang berhubungan dengannya, lalu abaikan bilangan cerita yang tidak masuk hubungan itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca soal olimpiade diambil kasus yang memuat mengenali jebakan, lalu mengenali jebakan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengenali jebakan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengenali jebakan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: "pohon setinggi 12 m di tepi jalan 240 km; bus 60 km/jam" menanyakan waktu 4 jam; tinggi pohon adalah jebakan. Latihan: bilangan jebakan pada "5 ekor burung, 3 kg beras untuk 6 anak"? Kunci: 5 ekor burung bila ditanya beras per anak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca soal olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai yang ditanya") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mengenali jebakan pada membaca soal olimpiade dibatasi sampai pembaca menuntaskan latihan "bilangan jebakan pada "5 ekor burung, 3 kg beras untuk 6 anak"?" berkunci 5 ekor burung bila ditanya beras per anak; bahasan mencoba kasus kecil pada membaca soal olimpiade dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai yang ditanya" sebagai bekal masuk; tanpa bekal itu, mengenali jebakan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca soal olimpiade dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari menandai yang ditanya dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengenali jebakan sebagai tekanan baru pada membaca soal olimpiade. Sumber belajar yang sejalan untuk pokok membaca soal olimpiade pada subbab mengenali jebakan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Mencoba kasus kecil</h3></summary>
+  <summary><h3>D. Mencoba kasus kecil pada membaca soal olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian membaca soal olimpiade. Pada akhir subbab, pembaca sanggup membedakan mencoba kasus kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca soal olimpiade.</p>
-
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam membaca soal olimpiade</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah mengenali jebakan dan sebelum menulis jawaban lengkap, dan tekanan mencoba kasus kecil tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "tulis total untuk 1, 2, 3 kotak berisi 3 kelereng, lalu total 4 kotak" dalam konteks membaca soal olimpiade sampai memperoleh kunci 3, 2 per kotak, total 10</li>
+    <li>Kewaspadaan terhadap kekeliruan khas mencoba kasus kecil pada membaca soal olimpiade — latihan "tulis total untuk 1, 2, 3 kotak berisi 3 kelereng, lalu total 4 kotak" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 3.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada membaca soal olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada membaca soal olimpiade, mencoba kasus kecil pada membaca soal olimpiade dibahas lewat pengerjaan contohnya sendiri: Contoh: untuk 1, 2, 3 kotak yang masing-masing berisi 4 kelereng, totalnya berturut-turut 4, 8, 12. Polanya bertambah 4 setiap kotak ditambah, sehingga untuk 4 kotak totalnya 16. Alasan umumnya: n kot Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Singkatnya, mencoba kasus kecil dikerjakan dengan membaca soal membaca soal olimpiade, meniru alur contoh dari langkah contoh, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca soal olimpiade yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk 1, 2, 3 kotak yang masing-masing berisi 4 kelereng, totalnya berturut-turut 4, 8, 12. Polanya bertambah 4 setiap kotak ditambah, sehingga untuk 4 kotak totalnya 16. Alasan umumnya: n kotak masing-masing berisi 4 kelereng memuat 4n kelereng; kasus kecil memperlihatkan pola itu sebelum alasan umumnya dipakai. Latihan: tulis total untuk 1, 2, 3 kotak berisi 3 kelereng, lalu total 4 kotak. Kunci: 3, 6, 9, lalu 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca soal olimpiade. Ruang subbab sebelumnya ("Mengenali jebakan") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mencoba kasus kecil pada membaca soal olimpiade dalam membaca soal olimpiade; batasnya tegas pada latihan "tulis total untuk 1, 2, 3 kotak berisi 3 kelereng, lalu total 4 kotak" berkunci 3. Pokok menulis jawaban lengkap pada membaca soal olimpiade tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengenali jebakan" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah mengenali jebakan, urutan membaca soal olimpiade berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok membaca soal olimpiade pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada membaca soal olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian membaca soal olimpiade. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis jawaban lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam membaca soal olimpiade</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hal pertama yang ditegaskan pada menulis jawaban lengkap: pengertian pokoknya dalam membaca soal olimpiade</li>
+    <li>Keterampilan menuntaskan "kalimat kesimpulan untuk 120 km pada 40 km/jam" dalam konteks membaca soal olimpiade sampai memperoleh kunci jadi lama perjalanan 3 jam, 2 per kotak, total 10</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada membaca soal olimpiade dengan jalan balik, terutama sesudah mengerjakan "kalimat kesimpulan untuk 120 km pada 40 km/jam" yang berkunci jadi lama perjalanan 3 jam.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca soal olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jawaban olimpiade lengkap memuat langkah, alasan singkat tiap langkah, dan kalimat kesimpulan yang mengulang pertanyaan. Kesimpulan berbunyi "jadi lama perjalanan 4 jam", bukan hanya angka 4 yang mengambang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis hitungan dengan satuan pada tiap langkah, beri alasan satu frasa untuk langkah kunci, dan akhiri dengan kalimat yang menjawab pertanyaan memakai satuan yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca soal olimpiade diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 240 km dibagi 60 km/jam sama dengan 4 jam karena waktu adalah jarak dibagi kecepatan; jadi lama perjalanan 4 jam. Latihan: kalimat kesimpulan untuk 120 km pada 40 km/jam. Kunci: jadi lama perjalanan 3 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca soal olimpiade. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("penerapan Menandai yang diketahui pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada membaca soal olimpiade; begitu pembahasan menyentuh penerapan menandai yang diketahui pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam membaca soal olimpiade.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menandai yang diketahui pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca soal olimpiade dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari mencoba kasus kecil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada membaca soal olimpiade. Sumber belajar yang sejalan untuk pokok membaca soal olimpiade pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis jawaban lengkap, kekeliruan khas pembaca adalah tertukar antara menulis jawaban lengkap dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada menulis jawaban lengkap pada membaca soal olimpiade karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "kalimat kesimpulan untuk 120 km pada 40 km/jam" dikerjakan langkah demi langkah dan dicocokkan dengan kunci jadi lama perjalanan 3 jam.</p>
   </details>
 
   <details>
@@ -233,44 +210,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menandai yang diketahui pada soal sehari-hari secara tepat dalam rangkaian membaca soal olimpiade. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menandai yang diketahui pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menandai yang diketahui pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menandai yang diketahui pada soal sehari-hari dalam membaca soal olimpiade</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian membaca soal olimpiade sebagaimana dipakai khusus oleh penerapan Menandai yang diketahui pada soal sehari-hari</li>
+    <li>Keterampilan menuntaskan "Untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya?" dalam konteks membaca soal olimpiade sampai memperoleh kunci 5, 2 per kotak, total 10</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan menandai yang diketahui pada soal sehari-hari: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Menandai yang diketahui pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Menandai yang diketahui pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca soal olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud penerapan menandai yang diketahui pada soal sehari-hari ialah pokok pada contoh subbab ini — Contoh dalam kisah: di warung ibu, Fajar yang tengah menyiapkan laporan kelompok diminta menuntaskan soal: 3 kotak berisi masing-masing 3 kelereng; diketahui 3 kotak dan 3 per kotak; jumlah  — dibedakan dari pokok menyusun tabel kasus yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Menandai yang diketahui pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Menandai yang diketahui pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja penerapan Menandai yang diketahui pada soal sehari-hari pada membaca soal olimpiade dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah penerapan menandai yang diketahui pada soal sehari-hari membuktikan bahwa membaca soal olimpiade bekerja pada peristiwa nyata, bukan hanya pada soal tertulis dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca soal olimpiade diambil kasus yang memuat penerapan Menandai yang diketahui pada soal sehari-hari, lalu penerapan Menandai yang diketahui pada soal sehari-hari dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Menandai yang diketahui pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Menandai yang diketahui pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di warung ibu, Fajar yang tengah menyiapkan laporan kelompok diminta menuntaskan soal: 3 kotak berisi masing-masing 3 kelereng; diketahui 3 kotak dan 3 per kotak; jumlah 3×3=9. penerapan Menandai yang diketahui pada soal sehari-hari membuktikan bahwa membaca soal olimpiade bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Latihan lanjutannya berbunyi untuk 5 kotak masing-masing 2 kelereng, apa yang diketahui dan jumlahnya? Kunci: 5, 2 per kotak, total 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca soal olimpiade. Ruang subbab sebelumnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan menandai yang diketahui pada soal sehari-hari pada membaca soal olimpiade dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan menyusun tabel kasus dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Menandai yang diketahui pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca soal olimpiade untuk dipakai pada bab berikutnya, "Mencoba kasus kecil". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca soal olimpiade dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah menulis jawaban lengkap, urutan membaca soal olimpiade berlanjut ke penerapan Menandai yang diketahui pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Menandai yang diketahui pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Menandai yang diketahui pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas penerapan menandai yang diketahui pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
   </details>
 
 </details>
@@ -278,7 +236,7 @@
 <details>
 <summary><h2>Bab 2: Mencoba kasus kecil</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun tabel kasus; Mengamati pola; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencoba kasus kecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun tabel kasus; Mengamati pola; Mencoba kasus kecil pada mencoba kasus kecil; Membandingkan strategi pada mencoba kasus kecil; Menulis jawaban lengkap pada mencoba kasus kecil — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mencoba kasus kecil sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun tabel kasus</h3></summary>
@@ -286,44 +244,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun tabel kasus secara tepat dalam rangkaian mencoba kasus kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun tabel kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun tabel kasus tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun tabel kasus dalam mencoba kasus kecil</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian mencoba kasus kecil sebagaimana dipakai khusus oleh menyusun tabel kasus</li>
+    <li>Keterampilan menuntaskan "baris ke-6 pola 3, 5, 7." dalam konteks mencoba kasus kecil sampai memperoleh kunci 13</li>
+    <li>Kebiasaan memeriksa kembali jawaban menyusun tabel kasus dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun tabel kasus, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — menyusun tabel kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mencoba kasus kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menyusun tabel kasus berarti pokok yang dikerjakan pada contoh berikut dalam mencoba kasus kecil: Contoh: Bayangkan Joko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pad</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun tabel kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun tabel kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja menyusun tabel kasus pada mencoba kasus kecil dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah pola kasus kecil menunjukkan tiap baris menambah 2 kursi dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mencoba kasus kecil yang memuat menyusun tabel kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada menyusun tabel kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun tabel kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun tabel kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Joko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pada baris ke-9. Penyelesaiannya berjalan sebagai berikut: pola kasus kecil menunjukkan tiap baris menambah 2 kursi. Soal sejajar untuk latihan ialah baris ke-6 pola 3, 5, 7. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mencoba kasus kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mengamati pola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menyusun tabel kasus; begitu pembahasan menyentuh mengamati pola, wilayahnya berpindah ke subbab berikutnya dalam mencoba kasus kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun tabel kasus meletakkan bekal bagi seluruh rangkaian mencoba kasus kecil. Ke depan, hasilnya diteruskan ke "Mengamati pola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah penerapan Menandai yang diketahui pada soal sehari-hari, urutan mencoba kasus kecil berlanjut ke menyusun tabel kasus; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun tabel kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada menyusun tabel kasus karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
   </details>
 
   <details>
@@ -332,172 +271,177 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengamati pola secara tepat dalam rangkaian mencoba kasus kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengamati pola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengamati pola secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengamati pola dalam mencoba kasus kecil</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menyusun tabel kasus dan sebelum mencoba kasus kecil, dan tekanan mengamati pola tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "gambar 4 kantong isi 5" dalam konteks mencoba kasus kecil sampai memperoleh kunci 20 terlabel pada gambar</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mengamati pola: contoh memberi jalan, sedangkan "gambar 4 kantong isi 5" menuntut pengerjaan baru berkunci 20 terlabel pada gambar.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengamati pola dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — mengamati pola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mencoba kasus kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menggambar masalah berarti menerjemahkan kalimat soal ke sketsa yang memuat semua bilangan yang diketahui. Sketsa yang baik memperlihatkan hubungan antara bilangan itu tanpa perlu membaca ulang soalnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengamati pola bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengamati pola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca soal satu kalimat, gambar unsur yang disebut, beri label bilangan pada gambar, dan ulangi sampai semua kalimat terwakili dalam sketsa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mencoba kasus kecil diambil kasus yang memuat mengamati pola, lalu mengamati pola dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengamati pola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengamati pola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 3 rak masing-masing 8 buku digambar 3 baris berisi 8 titik, berlabel 8 per baris; total terbaca dari gambar 24. Pengerjaan: label pada gambar menggantikan kalimat soal. Latihan: gambar 4 kantong isi 5. Kunci: 20 terlabel pada gambar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mencoba kasus kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun tabel kasus") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mengamati pola pada mencoba kasus kecil dibatasi sampai pembaca menuntaskan latihan "gambar 4 kantong isi 5" berkunci 20 terlabel pada gambar; bahasan mencoba kasus kecil pada mencoba kasus kecil dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun tabel kasus" sebagai bekal masuk; tanpa bekal itu, mengamati pola kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mencoba kasus kecil dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari menyusun tabel kasus dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengamati pola sebagai tekanan baru pada mencoba kasus kecil. Sumber belajar yang sejalan untuk pokok mencoba kasus kecil pada subbab mengamati pola: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada mencoba kasus kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian mencoba kasus kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencoba kasus kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam mencoba kasus kecil</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara mengamati pola dan membandingkan strategi, hanya subbab inilah yang menuntaskan mencoba kasus kecil dalam rangkaian mencoba kasus kecil.</li>
+    <li>Keterampilan menuntaskan "model 3 baris isi 7" dalam konteks mencoba kasus kecil sampai memperoleh kunci 21</li>
+    <li>Kewaspadaan terhadap kekeliruan khas mencoba kasus kecil pada mencoba kasus kecil — latihan "model 3 baris isi 7" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 21.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencoba kasus kecil sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — mencoba kasus kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mencoba kasus kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Model gambar pada strategi visual adalah susunan balok atau titik yang mewakili operasi soal. Model itu dihitung langsung dari gambarnya: daerah yang diarsir, baris yang terisi, dan bagian yang kosong dibaca sebagai bilangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencoba kasus kecil diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencoba kasus kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun model sesuai banyak dan isi yang diketahui, hitung unsur model satu per satu, dan tuliskan hasil hitungan gambar itu sebagai jawaban sementara.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencoba kasus kecil dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada mencoba kasus kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencoba kasus kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencoba kasus kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh model: 4 baris balok berisi 6 memberi total 24 balok yang terhitung dari gambar. Pengerjaan: 4×6 dibaca dari baris dan kolom model. Latihan: model 3 baris isi 7. Kunci: 21.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mencoba kasus kecil. Ruang subbab sebelumnya ("Mengamati pola") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mencoba kasus kecil pada mencoba kasus kecil dalam mencoba kasus kecil; batasnya tegas pada latihan "model 3 baris isi 7" berkunci 21. Pokok membandingkan strategi pada mencoba kasus kecil tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengamati pola" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencoba kasus kecil sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung mengamati pola yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian mencoba kasus kecil. Sumber belajar yang sejalan untuk pokok mencoba kasus kecil pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada mencoba kasus kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian mencoba kasus kecil. Pada akhir subbab, pembaca sanggup membedakan membandingkan strategi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mencoba kasus kecil.</p>
-
+  <p>Sesudah mempelajari Membandingkan strategi pada Mencoba kasus kecil, pembaca sanggup menyelesaikan latihan "lanjutannya berbunyi baris ke-6 pola 3, 5, 7" dan membuktikan sendiri bahwa kunci 13. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam mencoba kasus kecil</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti subbab ini dirumuskan begini: Membandingkan strategi perlu dibaca dari pengertiannya, bukan dari judulnya saja.</li>
+    <li>Latihan pengujinya berbunyi "baris ke-8 pola 4, 7, 10 dengan dua strategi" dengan kunci 13.</li>
+    <li>Kedudukannya menjembatani Mencoba kasus kecil menuju Menulis jawaban lengkap di dalam Mencoba kasus kecil.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mencoba kasus kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membandingkan strategi pada mencoba kasus kecil berarti pokok yang dikerjakan pada contoh berikut dalam mencoba kasus kecil: Contoh dua strategi: baris kursi 3, 5, 7 dicoba pada kasus kecil satu, dua, tiga baris untuk melihat tambahan 2 kursi, dan strategi rumus memberi baris ke-6 = 3 + 5×2 = 13; kedua strategi sepakat 13. </p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan strategi kasus kecil (mencoba susunan awal untuk menemukan aturan) dengan strategi rumus suku; keduanya harus bertemu, seperti baris ke-6 pola 3, 5, 7 yang sama-sama 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mencoba kasus kecil yang memuat membandingkan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada membandingkan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dua strategi: baris kursi 3, 5, 7 dicoba pada kasus kecil satu, dua, tiga baris untuk melihat tambahan 2 kursi, dan strategi rumus memberi baris ke-6 = 3 + 5×2 = 13; kedua strategi sepakat 13. Latihan: baris ke-8 pola 4, 7, 10 dengan dua strategi. Kunci: 25, sebab 4 + 7×3 = 25.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mencoba kasus kecil. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkupnya berhenti pada Membandingkan strategi dalam Mencoba kasus kecil. Pokok Menulis jawaban lengkap sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Mencoba kasus kecil tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari Mencoba kasus kecil dibawa masuk, lalu diarahkan khusus menuju Membandingkan strategi; dari sini jalan belajar berlanjut ke Menulis jawaban lengkap dalam Mencoba kasus kecil. Sumber belajar yang sejalan untuk pokok mencoba kasus kecil pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan strategi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khasnya ialah berhenti pada kasus kecil tanpa rumus, sehingga baris jauh tidak terjangkau; obatnya, ubah temuan kasus kecil menjadi rumus beda tetap.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada mencoba kasus kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian mencoba kasus kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis jawaban lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam mencoba kasus kecil</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara membandingkan strategi dan menyusun bilangan dari digit, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian mencoba kasus kecil.</li>
+    <li>Keterampilan menuntaskan "baris ke-6 pola 3, 5, 7." dalam konteks mencoba kasus kecil sampai memperoleh kunci 13</li>
+    <li>Ketelitian membedakan contoh dan latihan pada menulis jawaban lengkap pada mencoba kasus kecil: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (menulis jawaban lengkap) diurai lebih dulu, sebab kekeliruan pada mencoba kasus kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud menulis jawaban lengkap pada mencoba kasus kecil ialah pokok pada contoh subbab ini — Contoh: Tuti sedang menimbang bahan prakarya di balai warga ketika menjumpai persoalan contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipaka — dibedakan dari pokok menyusun bilangan dari digit yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menulis jawaban lengkap dalam mencoba kasus kecil, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari pola kasus kecil menunjukkan tiap baris menambah 2 kursi — kemudian menguji diri pada "baris ke-6 pola 3, 5, 7." yang jawabannya 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mencoba kasus kecil diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Tuti sedang menimbang bahan prakarya di balai warga ketika menjumpai persoalan contoh kasus kecil: baris kursi 3, 5, 7 diuji dari susunan kecil 1, 2, 3 baris sebelum aturan +2 dipakai pada baris ke-9. Ia menanganinya begini: pola kasus kecil menunjukkan tiap baris menambah 2 kursi. Sesudah itu ia berlatih dengan baris ke-6 pola 3, 5, 7. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mencoba kasus kecil. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menulis jawaban lengkap pada mencoba kasus kecil pada mencoba kasus kecil dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan menyusun bilangan dari digit dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mencoba kasus kecil untuk dipakai pada bab berikutnya, "Soal bilangan dan digit". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mencoba kasus kecil dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada mencoba kasus kecil. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -506,7 +450,7 @@
 <details>
 <summary><h2>Bab 3: Soal bilangan dan digit</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun bilangan dari digit; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal bilangan dan digit sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun bilangan dari digit; Contoh pada soal bilangan dan digit; Mencoba kasus kecil pada soal bilangan dan digit; Membandingkan strategi pada soal bilangan dan digit; Menulis jawaban lengkap pada soal bilangan dan digit; penerapan Menyusun bilangan dari digit pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal bilangan dan digit sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun bilangan dari digit</h3></summary>
@@ -514,222 +458,173 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun bilangan dari digit secara tepat dalam rangkaian soal bilangan dan digit. Pada akhir subbab, pembaca sanggup membedakan menyusun bilangan dari digit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal bilangan dan digit.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyusun bilangan dari digit sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun bilangan dari digit dalam soal bilangan dan digit</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian yang menjadi tumpuan menyusun bilangan dari digit dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "terbesar dari angka 3, 7, 5." dalam konteks soal bilangan dan digit sampai memperoleh kunci 753</li>
+    <li>Ketelitian membedakan contoh dan latihan pada menyusun bilangan dari digit: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun bilangan dari digit dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menyusun bilangan dari digit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal bilangan dan digit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud menyusun bilangan dari digit ialah pokok pada contoh subbab ini — Contoh: Bayangkan Sari di kelas seusai pelajaran selagi memeriksa ukuran peralatan menghadapi dari angka 7, 5, 3 bilangan terbesar 753 dan terkecil 357; selisihnya 396. Penyelesaiannya berja — dibedakan dari pokok contoh pada soal bilangan dan digit yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun bilangan dari digit bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun bilangan dari digit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menyusun bilangan dari digit pada rangkaian soal bilangan dan digit bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "terbesar dari angka 3, 7, 5.", dan diakhiri pencocokan dengan kunci 753 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal bilangan dan digit diambil kasus yang memuat menyusun bilangan dari digit, lalu menyusun bilangan dari digit dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun bilangan dari digit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun bilangan dari digit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sari di kelas seusai pelajaran selagi memeriksa ukuran peralatan menghadapi dari angka 7, 5, 3 bilangan terbesar 753 dan terkecil 357; selisihnya 396. Penyelesaiannya berjalan sebagai berikut: angka terbesar menempati ratusan pada bilangan terbesar. Soal sejajar untuk latihan ialah terbesar dari angka 3, 7, 5. Kunci: 753.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal bilangan dan digit. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun bilangan dari digit pada soal bilangan dan digit dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan contoh pada soal bilangan dan digit dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun bilangan dari digit meletakkan bekal bagi seluruh rangkaian soal bilangan dan digit. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal bilangan dan digit dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun bilangan dari digit dalam rangkaian soal bilangan dan digit. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun bilangan dari digit, kekeliruan khas pembaca adalah tertukar antara menyusun bilangan dari digit dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas menyusun bilangan dari digit adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal bilangan dan digit. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal bilangan dan digit.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai soal bilangan dan digit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal bilangan dan digit</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "terbesar dari angka 3, 7, 5." dalam konteks soal bilangan dan digit sampai memperoleh kunci 753</li>
+    <li>Kewaspadaan terhadap kekeliruan khas contoh pada soal bilangan dan digit — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal bilangan dan digit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal bilangan dan digit, contoh pada soal bilangan dan digit dibahas lewat pengerjaan contohnya sendiri: Contoh: Sewaktu menyusun data untuk mading di pos ronda, Maya menerima tantangan dari angka 5, 3, 1 bilangan terbesar 531 dan terkecil 135; selisihnya 396. Ia menjawab tantangan itu langkah demi langk Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa contoh: mulai dari kunci 753, telusuri kembali langkah contoh pada soal bilangan dan digit, dan pastikan latihan "terbesar dari angka 3, 7, 5." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal bilangan dan digit diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menyusun data untuk mading di pos ronda, Maya menerima tantangan dari angka 5, 3, 1 bilangan terbesar 531 dan terkecil 135; selisihnya 396. Ia menjawab tantangan itu langkah demi langkah: angka terbesar menempati ratusan pada bilangan terbesar. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal bilangan dan digit sebelum kegiatan lain dikerjakan. Tantangan penutupnya: terbesar dari angka 3, 7, 5. Kunci: 753.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal bilangan dan digit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun bilangan dari digit") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada contoh pada soal bilangan dan digit dalam soal bilangan dan digit; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok mencoba kasus kecil pada soal bilangan dan digit tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun bilangan dari digit" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal bilangan dan digit dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah menyusun bilangan dari digit, urutan soal bilangan dan digit berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal bilangan dan digit pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal bilangan dan digit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencoba kasus kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal bilangan dan digit</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mencoba kasus kecil; sesudahnya barulah membandingkan strategi dikerjakan.</li>
+    <li>Keterampilan menuntaskan "bilangan dua digit dari digit 4 dan 9 dengan kasus kecil yang sama" dalam konteks soal bilangan dan digit sampai memperoleh kunci 49 dan 94</li>
+    <li>Kebiasaan memeriksa kembali jawaban mencoba kasus kecil pada soal bilangan dan digit dengan jalan balik, terutama sesudah mengerjakan "bilangan dua digit dari digit 4 dan 9 dengan kasus kecil yang sama" yang berkunci 49 dan 94.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mencoba kasus kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal bilangan dan digit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kasus kecil pada strategi umum soal olimpiade memulai dari versi termudah soal itu sendiri: angka diperkecil sampai struktur soalnya terlihat. Kasus kecil bukan soal lain; ia adalah soal yang sama dalam ukuran mini seperti menguji dugaan 2+3+4 pada deret panjang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mulai dari kasus terkecil (satu digit), catat susunannya, lalu naikkan ke dua digit dengan menukar tempat; pada contoh digit 3 dan 7, kasus kecil menuntun ke 37 dan 73.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal bilangan dan digit yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kasus kecil: bilangan dua digit dari digit 3 dan 7 dicoba dari kasus satu digit lebih dahulu (3 dan 7), lalu susunan dua digitnya 37 dan 73. Latihan: bilangan dua digit dari digit 4 dan 9 dengan kasus kecil yang sama. Kunci: 49 dan 94.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal bilangan dan digit. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya mencoba kasus kecil pada soal bilangan dan digit; begitu pembahasan menyentuh membandingkan strategi pada soal bilangan dan digit, wilayahnya berpindah ke subbab berikutnya dalam soal bilangan dan digit.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mencoba kasus kecil sebagai tekanan baru pada soal bilangan dan digit. Sumber belajar yang sejalan untuk pokok soal bilangan dan digit pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal bilangan dan digit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diarahkan menguasai Membandingkan strategi dalam lingkungan Soal bilangan dan digit: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" sampai cocok dengan kunci 753.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal bilangan dan digit</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Berbeda dari Mencoba kasus kecil, tekanan di sini terletak sepenuhnya pada Membandingkan strategi.</li>
+    <li>Pengertian yang dipakai: Perhatikan pengertian ini sebelum mengerjakan membandingkan strategi. Keterampilan itu diuji pada latihan "bilangan dua digit terbesar dari digit 2, 6, 9 dengan dua strategi." berkunci 96.</li>
+    <li>Ukurannya ialah latihan "Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: dari angka 5, 3, 1 bi" yang berkunci 753.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal bilangan dan digit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud membandingkan strategi pada soal bilangan dan digit ialah pokok pada contoh subbab ini — Contoh dua strategi: bilangan dua digit terbesar dari digit 3, 5, 8 dicari dengan mendaftar semua susunan (35, 38, 53, 58, 83, 85) dan dengan aturan nilai tempat (digit terbesar di puluhan,  — dibedakan dari pokok menulis jawaban lengkap pada soal bilangan dan digit yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan strategi mendaftar semua susunan dengan strategi aturan nilai tempat; daftar memeriksa kelengkapan, aturan memberi jalan cepat, dan pada contoh keduanya memberi 85.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal bilangan dan digit yang memuat membandingkan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada membandingkan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dua strategi: bilangan dua digit terbesar dari digit 3, 5, 8 dicari dengan mendaftar semua susunan (35, 38, 53, 58, 83, 85) dan dengan aturan nilai tempat (digit terbesar di puluhan, berikutnya di satuan) — keduanya memberi 85. Latihan: bilangan dua digit terbesar dari digit 2, 6, 9 dengan dua strategi. Kunci: 96.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal bilangan dan digit. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di sini hanya Membandingkan strategi yang diuraikan. Begitu pembahasan menyentuh Menulis jawaban lengkap, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah Mencoba kasus kecil dikuasai, Membandingkan strategi menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Menulis jawaban lengkap. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan strategi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (garis bilangan bulat: suhu, utang, dan kedalaman); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khasnya ialah mendaftar tanpa urutan sehingga ada susunan yang terlewat atau terhitung dua kali; obatnya, daftarkan menurut digit puluhannya secara berurutan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal bilangan dan digit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal bilangan dan digit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sesudah mempelajari Menulis jawaban lengkap pada Soal bilangan dan digit, pembaca sanggup menyelesaikan latihan "aturan luas persegi dari 1, 4, 9." dan membuktikan sendiri bahwa kunci s kali s. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal bilangan dan digit</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti subbab ini dirumuskan begini: Menemukan pola umum dari kasus kecil berarti melihat perubahan yang sama pada beberapa ukuran dan menyatakannya satu kali untuk semua ukuran.</li>
+    <li>Latihan pengujinya berbunyi "jumlah digit 12 dan puluhan dua lebihnya dari satuan; tulis jawaban lengkapnya" dengan kunci s kali s.</li>
+    <li>Kedudukannya menjembatani Membandingkan strategi menuju penerapan Menyusun bilangan dari digit pada soal sehari-hari di dalam Soal bilangan dan digit.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis jawaban lengkap sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menulis jawaban lengkap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal bilangan dan digit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menemukan pola umum dari kasus kecil berarti melihat perubahan yang sama pada beberapa ukuran dan menyatakannya satu kali untuk semua ukuran. Pola "bertambah 2" menjadi aturan "suku berikutnya = suku kini + 2" untuk ukuran apa pun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis jawaban lengkap diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis jawaban lengkap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis jawaban soal digit secara lengkap: tetapkan digit satuan, turunkan digit puluhan dari syaratnya, susun bilangannya, dan periksa kedua syarat tertulis; pada contoh, 63 lolos kedua syarat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis jawaban lengkap dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis jawaban lengkap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis jawaban lengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis jawaban lengkap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh jawaban lengkap: bilangan dua digit yang digit puluhannya dua kali digit satuan dan jumlah digitnya 9 ialah 63 — ditulis lengkap: satuan 3, puluhan 2×3 = 6, pemeriksaan 6+3 = 9. Latihan: jumlah digit 12 dan puluhan dua lebihnya dari satuan; tulis jawaban lengkapnya. Kunci: 75, sebab satuan 5 dan puluhan 7 memenuhi 7+5 = 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal bilangan dan digit. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Menyusun bilangan dari digit pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkupnya berhenti pada Menulis jawaban lengkap dalam Soal bilangan dan digit. Pokok penerapan Menyusun bilangan dari digit pada soal sehari-hari sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Membandingkan strategi tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyusun bilangan dari digit pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis jawaban lengkap sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari Membandingkan strategi dibawa masuk, lalu diarahkan khusus menuju Menulis jawaban lengkap; dari sini jalan belajar berlanjut ke penerapan Menyusun bilangan dari digit pada soal sehari-hari dalam Soal bilangan dan digit. Sumber belajar yang sejalan untuk pokok soal bilangan dan digit pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis jawaban lengkap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal bilangan dan digit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khasnya ialah menulis bilangan akhir tanpa pemeriksaan syarat, misalnya 36 untuk contoh; obatnya, uji jumlah dan perbandingan digit sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -738,44 +633,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyusun bilangan dari digit pada soal sehari-hari secara tepat dalam rangkaian soal bilangan dan digit. Pada akhir subbab, pembaca sanggup membedakan penerapan Menyusun bilangan dari digit pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal bilangan dan digit.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Menyusun bilangan dari digit pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyusun bilangan dari digit pada soal sehari-hari dalam soal bilangan dan digit</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis jawaban lengkap dan sebelum pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit, dan tekanan penerapan Menyusun bilangan dari digit pada soal sehari-hari tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "bilangan tiga digit terkecil dari digit 0, 3, 9" dalam konteks soal bilangan dan digit sampai memperoleh kunci 309</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan menyusun bilangan dari digit pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "bilangan tiga digit terkecil dari digit 0, 3, 9" yang berkunci 309.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menyusun bilangan dari digit pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menyusun bilangan dari digit pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal bilangan dan digit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menguji tebakan umum pada soal olimpiade berarti mengambil satu keadaan nyata yang memenuhi syarat soal dan memeriksa tebakan berlaku di sana. Satu kegagalan pada keadaan nyata menolak tebakan untuk seluruh soal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menyusun bilangan dari digit pada soal sehari-hari diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menyusun bilangan dari digit pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun bilangan terkecil dari digit dengan menaruh digit bukan nol terkecil di tempat tertinggi, nol sesudahnya, lalu digit terbesar; pada contoh 0, 4, 7, hasilnya 407.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menyusun bilangan dari digit pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada penerapan Menyusun bilangan dari digit pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menyusun bilangan dari digit pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menyusun bilangan dari digit pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bilangan tiga digit terkecil dari digit 0, 4, 7 disusun dengan menaruh digit bukan nol terkecil di ratusan: 407. Latihan: bilangan tiga digit terkecil dari digit 0, 3, 9. Kunci: 309.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal bilangan dan digit. Ruang subbab sebelumnya ("Menulis jawaban lengkap") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya penerapan menyusun bilangan dari digit pada soal sehari-hari; begitu pembahasan menyentuh pemeriksaan hasil pekerjaan tentang menyusun bilangan dari digit, wilayahnya berpindah ke subbab berikutnya dalam soal bilangan dan digit.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Menyusun bilangan dari digit pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menyusun bilangan dari digit pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Menyusun bilangan dari digit pada soal sehari-hari dalam rangkaian soal bilangan dan digit. Sumber belajar yang sejalan untuk pokok soal bilangan dan digit pada subbab penerapan menyusun bilangan dari digit pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menyusun bilangan dari digit pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal bilangan dan digit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khasnya ialah menaruh nol di ratusan sehingga hasilnya bukan bilangan tiga digit; obatnya, tempat tertinggi tidak pernah diisi nol.</p>
   </details>
 
   <details>
@@ -784,44 +660,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit secara tepat dalam rangkaian soal bilangan dan digit. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal bilangan dan digit.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dalam soal bilangan dan digit</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit terhadap subbab sebelum dan sesudahnya dalam soal bilangan dan digit</li>
+    <li>Keterampilan menuntaskan "periksa klaim bilangan terkecil dari digit 1, 5, 9 adalah 195" dalam konteks soal bilangan dan digit sampai memperoleh kunci klaim salah</li>
+    <li>Ketelitian membedakan contoh dan latihan pada pemeriksaan hasil pekerjaan tentang menyusun bilangan dari digit: contoh memberi jalan, sedangkan "periksa klaim bilangan terkecil dari digit 1, 5, 9 adalah 195" menuntut pengerjaan baru berkunci klaim salah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal bilangan dan digit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memeriksa pola umum berarti mengujinya pada ukuran yang belum dipakai ketika pola itu ditemukan. Ukuran baru yang meleset menunjukkan pola umum itu hanya kebetulan berlaku pada kasus kecilnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa susunan bilangan dari digit dengan mengurutkan digitnya: terbesar menurun, terkecil menaik (nol tidak di depan); pada contoh, urutan menurun 8, 6, 2 membuktikan klaim 826 salah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal bilangan dan digit diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit, lalu pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh pemeriksaan: klaim bilangan terbesar dari digit 2, 6, 8 adalah 826 diperiksa dan ditolak, sebab susunan menurun yang benar ialah 862. Latihan: periksa klaim bilangan terkecil dari digit 1, 5, 9 adalah 195. Kunci: klaim salah; yang benar 159.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal bilangan dan digit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Menyusun bilangan dari digit pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup pemeriksaan hasil pekerjaan tentang menyusun bilangan dari digit pada soal bilangan dan digit dibatasi sampai pembaca menuntaskan latihan "periksa klaim bilangan terkecil dari digit 1, 5, 9 adalah 195" berkunci klaim salah; bahasan memakai aturan sisa dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menyusun bilangan dari digit pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal bilangan dan digit untuk dipakai pada bab berikutnya, "Soal sisa dan keterbagian". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal bilangan dan digit dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung penerapan Menyusun bilangan dari digit pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dalam rangkaian soal bilangan dan digit. Sumber belajar yang sejalan untuk pokok soal bilangan dan digit pada subbab pemeriksaan hasil pekerjaan tentang menyusun bilangan dari digit: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan khas memeriksa susunan ialah hanya menukar dua digit yang tampak janggal; obatnya, urutkan seluruh digit dari awal sebelum menilai klaim.</p>
   </details>
 
 </details>
@@ -829,7 +686,7 @@
 <details>
 <summary><h2>Bab 4: Soal sisa dan keterbagian</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui memakai aturan sisa; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal sisa dan keterbagian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Memakai aturan sisa; Contoh pada soal sisa dan keterbagian; Mencoba kasus kecil pada soal sisa dan keterbagian; Membandingkan strategi pada soal sisa dan keterbagian; Menulis jawaban lengkap pada soal sisa dan keterbagian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal sisa dan keterbagian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memakai aturan sisa</h3></summary>
@@ -837,215 +694,227 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai aturan sisa secara tepat dalam rangkaian soal sisa dan keterbagian. Pada akhir subbab, pembaca sanggup membedakan memakai aturan sisa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal sisa dan keterbagian.</p>
-
+  <p>Pembaca diarahkan menguasai Memakai aturan sisa dalam lingkungan Soal sisa dan keterbagian: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "Contoh tanya-jawab: “Bagaimana menyelesaikan bayangkan Rudi toko kelontong selagi menimbang bahan prakarya " sampai cocok dengan kunci 12. Pertanyaan penutupnya:  Kunci: 12.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai aturan sisa dalam soal sisa dan keterbagian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit, tekanan di sini terletak sepenuhnya pada Memakai aturan sisa.</li>
+    <li>Pengertian yang dipakai: Perhatikan pengertian ini sebelum mengerjakan memakai aturan sisa.</li>
+    <li>Ukurannya ialah latihan "Contoh tanya-jawab: “Bagaimana menyelesaikan bayangkan Rudi toko kelontong selagi menimbang bahan prakarya " yang berkunci 12. Pertanyaan penutupnya:  Kunci: 12.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai aturan sisa, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (memakai aturan sisa) diurai lebih dulu, sebab kekeliruan pada soal sisa dan keterbagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal sisa dan keterbagian, memakai aturan sisa dibahas lewat pengerjaan contohnya sendiri: Contoh: Perhatikan persoalan berikut: bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Penyelesaiannya berjalan sebagai berikut: daftar bilangan bersisa 2 dari Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai aturan sisa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai aturan sisa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutannya: baca persoalan Soal sisa dan keterbagian, tiru alur contoh yang diberikan, dan tutup dengan latihan "ialah bilangan dibagi 5 sisa 2 terkecil di atas 10"; berhenti hanya bila kunci 12 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal sisa dan keterbagian yang memuat memakai aturan sisa: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada memakai aturan sisa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai aturan sisa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai aturan sisa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Perhatikan persoalan berikut: bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Penyelesaiannya berjalan sebagai berikut: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Langkah tersebut memang inti memakai aturan sisa di dalam soal sisa dan keterbagian, jadi Rudi tidak melompatinya. Kerjakan dengan pengertian Memakai aturan sisa langkah demi langkah, lalu lanjutkan ke latihan ialah bilangan dibagi 5 sisa 2 terkecil di atas 10 Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal sisa dan keterbagian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di sini hanya Memakai aturan sisa yang diuraikan. Begitu pembahasan menyentuh Contoh, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai aturan sisa meletakkan bekal bagi seluruh rangkaian soal sisa dan keterbagian. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah pemeriksaan hasil pekerjaan tentang Menyusun bilangan dari digit dikuasai, Memakai aturan sisa menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Contoh. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal sisa dan keterbagian. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal sisa dan keterbagian.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal sisa dan keterbagian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbeda dari memakai aturan sisa yang mendahuluinya, subbab ini menekankan contoh; sesudahnya barulah mencoba kasus kecil dikerjakan.</li>
+    <li>Keterampilan menuntaskan "47 dibagi 6" dalam konteks soal sisa dan keterbagian sampai memperoleh kunci 7 sisa 5</li>
+    <li>Kebiasaan memeriksa kembali jawaban contoh pada soal sisa dan keterbagian dengan jalan balik, terutama sesudah mengerjakan "47 dibagi 6" yang berkunci 7 sisa 5.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal sisa dan keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bilangan 50 yang dibagi 7 menghasilkan 7 sisa 1 karena 7×7 = 49. Contoh sisa ini menunjukkan hasil bagi ditulis terpisah dari sisanya; mencampurkan keduanya menjadi 7,1 adalah kekeliruan tempat nilai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kalikan pembagi dengan hasil bagi yang tidak melampaui bilangan, kurangkan untuk sisanya, dan tulis jawaban sebagai hasil bagi beserta sisa, bukan desimal campuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal sisa dan keterbagian yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 65 dibagi 8 adalah 8 sisa 1 sebab 8×8 = 64. Latihan: 47 dibagi 6. Kunci: 7 sisa 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal sisa dan keterbagian. Ruang subbab sebelumnya ("Memakai aturan sisa") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya contoh pada soal sisa dan keterbagian; begitu pembahasan menyentuh mencoba kasus kecil pada soal sisa dan keterbagian, wilayahnya berpindah ke subbab berikutnya dalam soal sisa dan keterbagian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai aturan sisa" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah memakai aturan sisa, urutan soal sisa dan keterbagian berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal sisa dan keterbagian pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal sisa dan keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencoba kasus kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal sisa dan keterbagian</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian soal sisa dan keterbagian sebagaimana dipakai khusus oleh mencoba kasus kecil</li>
+    <li>Keterampilan menuntaskan "bilangan dibagi 5 sisa 2 terkecil di atas 10." dalam konteks soal sisa dan keterbagian sampai memperoleh kunci 12</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mencoba kasus kecil pada soal sisa dan keterbagian: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencoba kasus kecil dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada soal sisa dan keterbagian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud mencoba kasus kecil pada soal sisa dan keterbagian ialah pokok pada contoh subbab ini — Catatan kerja Bagas di kios fotokopi selagi membantu pekerjaan rumah: persoalannya ialah bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Tulisannya  — dibedakan dari pokok membandingkan strategi pada soal sisa dan keterbagian yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencoba kasus kecil bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencoba kasus kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa mencoba kasus kecil: mulai dari kunci 12, telusuri kembali langkah contoh pada soal sisa dan keterbagian, dan pastikan latihan "bilangan dibagi 5 sisa 2 terkecil di atas 10." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal sisa dan keterbagian diambil kasus yang memuat mencoba kasus kecil, lalu mencoba kasus kecil dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencoba kasus kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencoba kasus kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Catatan kerja Bagas di kios fotokopi selagi membantu pekerjaan rumah: persoalannya ialah bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 adalah 7; 22 juga memenuhi. Tulisannya berbunyi: daftar bilangan bersisa 2 dari 5 adalah 2, 7, 12, 17, 22, 27; Langkah tersebut memang inti mencoba kasus kecil di dalam soal sisa dan keterbagian, jadi Bagas tidak melompatinya. yang pertama bersisa 1 dari 3 adalah 7. Di bawah catatan itu ia menambahkan latihan bilangan dibagi 5 sisa 2 terkecil di atas 10. Kunci: 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal sisa dan keterbagian. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mencoba kasus kecil pada soal sisa dan keterbagian pada soal sisa dan keterbagian dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan membandingkan strategi pada soal sisa dan keterbagian dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal sisa dan keterbagian dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah contoh, urutan soal sisa dan keterbagian berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal sisa dan keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan strategi sebagai bekal menguasai soal sisa dan keterbagian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal sisa dan keterbagian</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa membandingkan strategi ditempatkan pada rangkaian soal sisa dan keterbagian dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "bilangan di bawah 40 yang dibagi 4 sisa 3 dan dibagi 5 sisa 2, dengan dua strategi" dalam konteks soal sisa dan keterbagian sampai memperoleh kunci 7 dan 27</li>
+    <li>Kewaspadaan terhadap kekeliruan khas membandingkan strategi pada soal sisa dan keterbagian — latihan "bilangan di bawah 40 yang dibagi 4 sisa 3 dan dibagi 5 sisa 2, dengan dua strategi" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 7 dan 27.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal sisa dan keterbagian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal sisa dan keterbagian, membandingkan strategi pada soal sisa dan keterbagian dibahas lewat pengerjaan contohnya sendiri: Contoh dua strategi: bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 dicari dengan mendaftar 2, 7, 12, 17, 22, 27 lalu menyaring sisa 1 dari 3, dan dengan mencoba kasus kecil berurutan — Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan strategi diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan strategi mendaftar bilangan bersisa tertentu lalu menyaringnya dengan strategi mencoba kasus kecil berurutan; pada contoh, kedua strategi menemukan 7 dan 22, bukan 7 saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan strategi dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membandingkan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dua strategi: bilangan di bawah 30 yang dibagi 5 sisa 2 dan dibagi 3 sisa 1 dicari dengan mendaftar 2, 7, 12, 17, 22, 27 lalu menyaring sisa 1 dari 3, dan dengan mencoba kasus kecil berurutan — kedua strategi memberi 7 dan 22. Latihan: bilangan di bawah 40 yang dibagi 4 sisa 3 dan dibagi 5 sisa 2, dengan dua strategi. Kunci: 7 dan 27.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal sisa dan keterbagian. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membandingkan strategi pada soal sisa dan keterbagian dalam soal sisa dan keterbagian; batasnya tegas pada latihan "bilangan di bawah 40 yang dibagi 4 sisa 3 dan dibagi 5 sisa 2, dengan dua strategi" berkunci 7 dan 27. Pokok menulis jawaban lengkap pada soal sisa dan keterbagian tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan strategi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung mencoba kasus kecil yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membandingkan strategi dalam rangkaian soal sisa dan keterbagian. Sumber belajar yang sejalan untuk pokok soal sisa dan keterbagian pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal sisa dan keterbagian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khasnya ialah berhenti pada jawaban pertama yang ditemukan; obatnya, daftar harus dituntaskan sampai batas soal sebab sering ada jawaban kedua seperti 22 pada contoh.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal sisa dan keterbagian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal sisa dan keterbagian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis jawaban lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal sisa dan keterbagian</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian soal sisa dan keterbagian sebagaimana dipakai khusus oleh menulis jawaban lengkap</li>
+    <li>Keterampilan menuntaskan "43 dibagi 6 dengan satuan pensil" dalam konteks soal sisa dan keterbagian sampai memperoleh kunci 7 pensil sisa 1 pensil</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada soal sisa dan keterbagian dengan jalan balik, terutama sesudah mengerjakan "43 dibagi 6 dengan satuan pensil" yang berkunci 7 pensil sisa 1 pensil.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis jawaban lengkap, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal sisa dan keterbagian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jawaban sisa yang lengkap menuliskan pembagian, perkalian pemeriksa, dan kesimpulan sisa dalam bahasa soal. Untuk 38 permen dibagi 5 anak, jawaban lengkap berbunyi tiap anak 7 dan sisa 3 permen, diperiksa 5×7 + 3 = 38.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis jawaban lengkap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis jawaban lengkap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis hasil bagi dan sisa, kalikan pembagi dengan hasil bagi lalu tambahkan sisa, dan nyatakan sisa dengan satuan benda pada soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal sisa dan keterbagian yang memuat menulis jawaban lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menulis jawaban lengkap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis jawaban lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis jawaban lengkap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 29 buku dibagi 4 rak adalah 7 buku per rak sisa 1 buku; pemeriksaan 4×7 + 1 = 29. Latihan: 43 dibagi 6 dengan satuan pensil. Kunci: 7 pensil sisa 1 pensil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal sisa dan keterbagian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada soal sisa dan keterbagian; begitu pembahasan menyentuh membaca ciri soal, wilayahnya berpindah ke subbab berikutnya dalam soal sisa dan keterbagian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal sisa dan keterbagian untuk dipakai pada bab berikutnya, "Soal KPK dan FPB". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada soal sisa dan keterbagian. Sumber belajar yang sejalan untuk pokok soal sisa dan keterbagian pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1054,7 +923,7 @@
 <details>
 <summary><h2>Bab 5: Soal KPK dan FPB</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membaca ciri soal; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal KPK dan FPB sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca ciri soal; Contoh pada soal kpk dan fpb; Mencoba kasus kecil pada soal kpk dan fpb; Membandingkan strategi pada soal kpk dan fpb; Menulis jawaban lengkap pada soal kpk dan fpb; penerapan Membaca ciri soal pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal KPK dan FPB sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca ciri soal</h3></summary>
@@ -1062,219 +931,235 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca ciri soal secara tepat dalam rangkaian soal KPK dan FPB. Pada akhir subbab, pembaca sanggup membedakan membaca ciri soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal KPK dan FPB.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca ciri soal tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca ciri soal dalam soal KPK dan FPB</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kata bersama lagi, bertemu kembali, dan menyala bersamaan menunjuk KPK.</li>
+    <li>Kata kelompok sama besar terbanyak menunjuk FPB. Keterampilan itu diuji pada latihan "24 dan 36 permen dibagi kelompok sama besar terbanyak memakai apa?" berkunci FPB 12.</li>
+    <li>Ciri soal dibaca sebelum angka soal dimasukkan ke daftar kelipatan atau faktor.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca ciri soal, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — membaca ciri soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal KPK dan FPB, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ciri soal KPK adalah kata bertemu lagi, bersama kembali, atau menyala bersamaan; ciri soal FPB adalah membagi habis menjadi kelompok sama besar terbanyak. Membaca ciri ini menentukan operasi sebelum bilangan disentuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca ciri soal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca ciri soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cari kata waktu bersamaan untuk KPK dan kata kelompok sama besar untuk FPB, lingkari kata penentu itu, dan catat operasi yang ditunjuknya di tepi soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal KPK dan FPB yang memuat membaca ciri soal: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada membaca ciri soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca ciri soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca ciri soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: lampu 6 dan 8 detik menyala bersama lagi pada KPK 24 detik. Latihan: 24 dan 36 permen dibagi kelompok sama besar terbanyak memakai apa? Kunci: FPB 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal KPK dan FPB. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkupnya berhenti pada memilih KPK atau FPB. Menghitung keduanya dengan faktorisasi prima dikerjakan pada contoh dan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca ciri soal meletakkan bekal bagi seluruh rangkaian soal KPK dan FPB. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membaca soal olimpiade bermuara di sini: satu kata penentu dalam kalimat soal mengarahkan seluruh strategi bilangan yang akan dipakai. Sumber belajar yang sejalan untuk pokok soal kpk dan fpb pada subbab membaca ciri soal: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca ciri soal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khasnya ialah memakai FPB untuk lampu yang menyala bersama. Lampu 6 dan 8 detik bertemu pada KPK 24 detik; FPB 2 tidak menjawab waktu bersama itu.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal KPK dan FPB. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal KPK dan FPB.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup contoh sebagai bekal menguasai soal KPK dan FPB.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal KPK dan FPB</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian yang menjadi tumpuan contoh dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "bus 10 dan 15 menit bersama lagi" dalam konteks soal KPK dan FPB sampai memperoleh kunci 30 menit; 6</li>
+    <li>Ketelitian membedakan contoh dan latihan pada contoh pada soal kpk dan fpb: contoh memberi jalan, sedangkan "bus 10 dan 15 menit bersama lagi" menuntut pengerjaan baru berkunci 30 menit.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal KPK dan FPB. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dua bus berangkat bersama dari terminal, yang satu berkeliling 12 menit dan yang lain 18 menit; keduanya berangkat bersama lagi sesudah 36 menit. Contoh terminal ini adalah wujud KPK sebagai waktu, bukan sebagai bilangan abstrak semata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftarkan kelipatan waktu kedua bus, lingkari kelipatan pertama yang sama, dan nyatakan waktu itu sebagai saat berangkat bersama berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal KPK dan FPB yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kelipatan 12 adalah 12, 24, 36 dan kelipatan 18 adalah 18, 36, bertemu pada 36 menit. Latihan: bus 10 dan 15 menit bersama lagi. Kunci: 30 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal KPK dan FPB. Ruang subbab sebelumnya ("Membaca ciri soal") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada soal kpk dan fpb pada soal kpk dan fpb dibatasi sampai pembaca menuntaskan latihan "bus 10 dan 15 menit bersama lagi" berkunci 30 menit; bahasan mencoba kasus kecil pada soal kpk dan fpb dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca ciri soal" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah membaca ciri soal, urutan soal KPK dan FPB berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal kpk dan fpb pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal KPK dan FPB. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencoba kasus kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mencoba kasus kecil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal KPK dan FPB</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah contoh dan sebelum membandingkan strategi, dan tekanan mencoba kasus kecil tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "KPK 3 dan 5; FPB 18 dan 24." dalam konteks soal KPK dan FPB sampai memperoleh kunci 15; 6</li>
+    <li>Kewaspadaan terhadap kekeliruan khas mencoba kasus kecil pada soal kpk dan fpb — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — mencoba kasus kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal KPK dan FPB, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal kpk dan fpb, mencoba kasus kecil pada soal kpk dan fpb dibahas lewat pengerjaan contohnya sendiri: Contoh dalam kisah: di toko kelontong, Rudi yang tengah menyiapkan laporan kelompok diminta menuntaskan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 2 Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah mencoba kasus kecil dapat ditulis bernomor: (1) baca persoalan soal KPK dan FPB dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kpk untuk bertemu, fpb untuk membagi rata; (3) uji pada latihan "KPK 3 dan 5; FPB 18 dan 24."; (4) cocokkan dengan kunci 15; 6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal KPK dan FPB yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di toko kelontong, Rudi yang tengah menyiapkan laporan kelompok diminta menuntaskan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Cara menyelesaikannya: KPK untuk bertemu, FPB untuk membagi rata. Latihan lanjutannya berbunyi kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal KPK dan FPB dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mencoba kasus kecil pada soal kpk dan fpb dalam soal kpk dan fpb; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok membandingkan strategi pada soal kpk dan fpb tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian soal KPK dan FPB. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal KPK dan FPB. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal KPK dan FPB</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Daftar kelipatan dan faktorisasi prima dibandingkan pada soal KPK dan FPB yang sama.</li>
+    <li>Kedua jalan wajib berhenti pada bilangan yang persis sama. Keterampilan itu diuji pada latihan "KPK(8, 12) dua jalan." berkunci 24.</li>
+    <li>Perbedaan kedua strategi terletak pada kecepatan, bukan pada jawaban akhir.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal KPK dan FPB. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membandingkan strategi pada soal KPK dan FPB berarti menyelesaikan soal yang sama lewat daftar kelipatan dan lewat faktorisasi prima. Dua jalan itu harus bertemu pada bilangan yang sama; perbedaannya hanya kecepatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan strategi diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan soal dengan mendaftar kelipatan atau faktor, ulangi dengan faktorisasi prima, dan cocokkan KPK atau FPB yang diperoleh kedua jalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan strategi dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membandingkan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: KPK(12, 18) lewat daftar adalah 36 (12, 24, 36 dan 18, 36) dan lewat faktorisasi 2²×3² = 36; kedua strategi cocok. Latihan: KPK(8, 12) dua jalan. Kunci: 24.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal KPK dan FPB dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batasnya membandingkan dua jalan untuk KPK dan FPB saja. Strategi menebak, menggambar, dan bekerja mundur tidak ikut dinilai dalam perbandingan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan strategi sebagai bahan mentahnya.</p>
-
+  <p>Strategi umum olimpiade menjadi konkret di sini: satu soal sengaja diselesaikan dua kali supaya pembaca melihat strategi bukan satu-satunya jalan. Sumber belajar yang sejalan untuk pokok soal kpk dan fpb pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal KPK dan FPB. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khasnya ialah berhenti pada kelipatan bersama pertama yang terlihat besar. Daftar 12, 24, 36 dan 18, 36 menunjukkan 36 untuk KPK 12 dan 18; mengambil 24 adalah kesalahan membaca daftar.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kpk dan fpb</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal KPK dan FPB. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis jawaban lengkap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab menulis jawaban lengkap pada soal kpk dan fpb pada soal kpk dan fpb, pembaca mampu menangani pokok menulis jawaban lengkap pada soal kpk dan fpb secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal KPK dan FPB</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menulis jawaban lengkap pada soal kpk dan fpb sebagaimana dipakai dalam soal kpk dan fpb, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan menuntaskan "KPK 3 dan 5; FPB 18 dan 24." dalam konteks soal KPK dan FPB sampai memperoleh kunci 15; 6</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menulis jawaban lengkap pada soal kpk dan fpb — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis jawaban lengkap, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal KPK dan FPB. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal kpk dan fpb, menulis jawaban lengkap pada soal kpk dan fpb dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi r</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis jawaban lengkap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis jawaban lengkap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan menulis jawaban lengkap pada soal kpk dan fpb mengikuti alur contoh subbab ini: Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal KPK dan FPB yang memuat menulis jawaban lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menulis jawaban lengkap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis jawaban lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis jawaban lengkap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Tuti di bengkel sepeda selagi merapikan catatan pelajaran menghadapi lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Penyelesaiannya berjalan sebagai berikut: KPK untuk bertemu, FPB untuk membagi rata. Soal sejajar untuk latihan ialah kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal KPK dan FPB. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Membaca ciri soal pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menulis jawaban lengkap pada soal kpk dan fpb dalam soal kpk dan fpb; pokok penerapan membaca ciri soal pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca ciri soal pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung membandingkan strategi pada soal kpk dan fpb yang sudah dikuasai pembaca, lalu mengarah pada penerapan membaca ciri soal pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok soal kpk dan fpb pada subbab menulis jawaban lengkap pada soal kpk dan fpb: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   </details>
 
   <details>
@@ -1283,44 +1168,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca ciri soal pada soal sehari-hari secara tepat dalam rangkaian soal KPK dan FPB. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membaca ciri soal pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan membaca ciri soal pada soal sehari-hari dalam rangkaian soal kpk dan fpb tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca ciri soal pada soal sehari-hari dalam soal KPK dan FPB</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah penerapan membaca ciri soal pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam soal kpk dan fpb.</li>
+    <li>Keterampilan menuntaskan "KPK 3 dan 5; FPB 18 dan 24." dalam konteks soal KPK dan FPB sampai memperoleh kunci 15; 6</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan membaca ciri soal pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membaca ciri soal pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (penerapan Membaca ciri soal pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada soal KPK dan FPB umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>penerapan Membaca ciri soal pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam soal kpk dan fpb: Contoh: Rudi sedang mengukur keperluan lomba kelas di halaman sekolah ketika menjumpai persoalan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 perme Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membaca ciri soal pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membaca ciri soal pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan membaca ciri soal pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: Rudi sedang mengukur keperluan lomba kelas di halaman sekolah ketika menjumpai persoalan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 perme), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal KPK dan FPB yang memuat penerapan Membaca ciri soal pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada penerapan Membaca ciri soal pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membaca ciri soal pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membaca ciri soal pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Rudi sedang mengukur keperluan lomba kelas di halaman sekolah ketika menjumpai persoalan lampu A berkedip tiap 4 detik dan B tiap 6 detik; bersama lagi sesudah KPK 12 detik, sedangkan 24 permen dibagi rata terbanyak ke FPB(24, 36) = 12 anak. Ia menanganinya begini: KPK untuk bertemu, FPB untuk membagi rata. penerapan Membaca ciri soal pada soal sehari-hari membuktikan bahwa soal KPK dan FPB bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Sesudah itu ia berlatih dengan kPK 3 dan 5; FPB 18 dan 24. Kunci: 15; 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal KPK dan FPB. Ruang subbab sebelumnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah penerapan membaca ciri soal pada soal sehari-hari saja; begitu pembahasan menyentuh menyusun hubungan, wilayahnya berpindah ke subbab berikutnya dalam soal kpk dan fpb.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca ciri soal pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal KPK dan FPB untuk dipakai pada bab berikutnya, "Soal umur dan perbandingan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menulis jawaban lengkap, urutan soal KPK dan FPB berlanjut ke penerapan Membaca ciri soal pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca ciri soal pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada penerapan membaca ciri soal pada soal sehari-hari karena terburu-buru menebak jawaban sebelum langkah contoh dipahami; karena itu latihan "latihan pada subbab ini" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci kunci yang tertulis.</p>
   </details>
 
 </details>
@@ -1328,7 +1198,7 @@
 <details>
 <summary><h2>Bab 6: Soal umur dan perbandingan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun hubungan; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal umur dan perbandingan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun hubungan; Contoh pada soal umur dan perbandingan; Mencoba kasus kecil pada soal umur dan perbandingan; Membandingkan strategi pada soal umur dan perbandingan; Menulis jawaban lengkap pada soal umur dan perbandingan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal umur dan perbandingan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun hubungan</h3></summary>
@@ -1336,221 +1206,196 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun hubungan secara tepat dalam rangkaian soal umur dan perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun hubungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menyusun hubungan dengan tepat, sebagai bagian dari penguasaan soal umur dan perbandingan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun hubungan dalam soal umur dan perbandingan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Letak menyusun hubungan di antara subbab-subbab soal umur dan perbandingan beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "Riko 3 kali adik, jumlah 24" dalam konteks soal umur dan perbandingan sampai memperoleh kunci adik 6</li>
+    <li>Ketelitian membedakan contoh dan latihan pada menyusun hubungan: contoh memberi jalan, sedangkan "Riko 3 kali adik, jumlah 24" menuntut pengerjaan baru berkunci adik 6.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun hubungan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menyusun hubungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal umur dan perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Hubungan umur disusun dari perbandingan umur pada satu tahun yang sama. Jika umur Sinta dua kali umur adiknya sekarang dan jumlahnya 18, hubungannya ditulis Sinta = 2 x adik pada tahun ini juga, bukan tahun lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun hubungan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun hubungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih umur termuda sebagai lambang, tulis umur lain sebagai kelipatan atau jumlah dari lambang itu pada tahun yang sama, dan gunakan jumlah umur untuk menentukan lambangnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun hubungan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menyusun hubungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun hubungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun hubungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: adik x, Sinta 2x, jumlah 3x = 18 sehingga x = 6 dan Sinta 12 tahun. Latihan: Riko 3 kali adik, jumlah 24. Kunci: adik 6, Riko 18.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal umur dan perbandingan. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menyusun hubungan pada soal umur dan perbandingan dibatasi sampai pembaca menuntaskan latihan "Riko 3 kali adik, jumlah 24" berkunci adik 6; bahasan contoh pada soal umur dan perbandingan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun hubungan meletakkan bekal bagi seluruh rangkaian soal umur dan perbandingan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun hubungan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari penerapan Membaca ciri soal pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menyusun hubungan sebagai tekanan baru pada soal umur dan perbandingan. Sumber belajar yang sejalan untuk pokok soal umur dan perbandingan pada subbab menyusun hubungan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun hubungan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal umur dan perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas menyusun hubungan adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "Riko 3 kali adik, jumlah 24" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci adik 6.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal umur dan perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Soal umur dan perbandingan, diuji oleh latihan "Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersau", dan dinyatakan tuntas bila kunci 13 dan 17 tahun. terjangkau tanpa bantuan contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal umur dan perbandingan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok yang dibahas di sini ialah contoh pada soal umur dan perbandingan sebagaimana dipakai dalam soal umur dan perbandingan, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Sesudah pengertian itu, latihan "Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersau" dikerjakan sampai kunci 13 dan 17 tahun.</li>
+    <li>Bagian ini tidak mengulang Menyusun hubungan; ia melangkah khusus ke pekerjaan Contoh.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal umur dan perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal umur dan perbandingan, contoh pada soal umur dan perbandingan dibahas lewat pengerjaan contohnya sendiri: Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Tulisannya berbunyi: (32 kurang 6) d Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja contoh pada soal umur dan perbandingan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal umur dan perbandingan yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Catatan kerja Dedi dapur rumah selagi memeriksa ukuran peralatan: persoalannya ialah jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Tulisannya berbunyi: (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal umur dan perbandingan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Di bawah catatan itu ia menambahkan latihan jumlah 30, selisih 4. Kunci: 13 dan 17 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal umur dan perbandingan. Ruang subbab sebelumnya ("Menyusun hubungan") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Mencoba kasus kecil dan pengulangan Menyusun hubungan berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun hubungan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Hubungannya dua arah: ia menerima bekal Menyusun hubungan dan menyiapkan pembaca menghadapi Mencoba kasus kecil, dengan Contoh sebagai mata rantai tengahnya. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal umur dan perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencoba kasus kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa mencoba kasus kecil dengan tepat, sebagai bagian dari penguasaan soal umur dan perbandingan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal umur dan perbandingan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hal pertama yang ditegaskan pada mencoba kasus kecil: pengertian pokoknya dalam soal umur dan perbandingan</li>
+    <li>Keterampilan menuntaskan "selisih 7 dan 14 sesudah 3 tahun" dalam konteks soal umur dan perbandingan sampai memperoleh kunci tetap 7</li>
+    <li>Kebiasaan memeriksa kembali jawaban mencoba kasus kecil pada soal umur dan perbandingan dengan jalan balik, terutama sesudah mengerjakan "selisih 7 dan 14 sesudah 3 tahun" yang berkunci tetap 7.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — mencoba kasus kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal umur dan perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kasus kecil umur memakai umur bulat kecil 5 dan 10 tahun untuk melihat perbandingan dua kali lipat. Ketika keduanya bertambah 5 tahun menjadi 10 dan 15, perbandingannya tidak lagi dua kali lipat; kasus ini menunjukkan perbandingan umur berubah sedangkan selisih tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil dua umur kecil yang perbandingannya mudah, tambahkan tahun yang sama keduanya, dan periksa mana yang berubah: perbandingan atau selisihnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal umur dan perbandingan yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 4 dan 8 berselisih 4 dan berbanding 2; sesudah 6 tahun menjadi 10 dan 14 tetap berselisih 4 tetapi tidak berbanding 2. Latihan: selisih 7 dan 14 sesudah 3 tahun. Kunci: tetap 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal umur dan perbandingan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya mencoba kasus kecil pada soal umur dan perbandingan; begitu pembahasan menyentuh membandingkan strategi pada soal umur dan perbandingan, wilayahnya berpindah ke subbab berikutnya dalam soal umur dan perbandingan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian soal umur dan perbandingan. Sumber belajar yang sejalan untuk pokok soal umur dan perbandingan pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencoba kasus kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada mencoba kasus kecil pada soal umur dan perbandingan karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "selisih 7 dan 14 sesudah 3 tahun" dikerjakan langkah demi langkah dan dicocokkan dengan kunci tetap 7.</p>
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal umur dan perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan strategi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan strategi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal umur dan perbandingan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tabel umur dan lambang x dibandingkan pada soal selisih umur yang sama.</li>
+    <li>Selisih umur menjadi jembatan antara cara tabel dan cara aljabar sederhana. Keterampilan itu diuji pada latihan "selisih 6, jumlah 30." berkunci 12 dan 18 tahun.</li>
+    <li>Kedua jalan harus menghasilkan pasangan umur yang sama persis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal umur dan perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dua strategi umur diperbandingkan pada selisih yang tetap: cara tabel menulis umur pada tahun berbeda, sedangkan cara aljabar menulis umur adik sebagai x dan kakak sebagai x + selisih. Keduanya berhenti pada umur yang sama; tabel lebih lambat tetapi terlihat, aljabar lebih pendek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selesaikan soal umur dengan tabel tahun, selesaikan sekali lagi dengan lambang x untuk umur termuda, dan cocokkan umur yang diperoleh dari kedua jalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal umur dan perbandingan yang memuat membandingkan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada membandingkan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: selisih 4 tahun dan jumlah 26 memberi umur 11 dan 15 lewat tabel maupun lewat x + (x+4) = 26. Latihan: selisih 6, jumlah 30. Kunci: 12 dan 18 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal umur dan perbandingan. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkupnya membandingkan tabel dan lambang untuk soal umur berselisih tetap. Perbandingan umur yang berubah menurut tahun dibahas pada subbab kasus kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kasus kecil umur memberi angka untuk tabel, sedangkan hubungan umur memberi lambangnya; perbandingan ini mempertemukan kedua bekal itu. Sumber belajar yang sejalan untuk pokok soal umur dan perbandingan pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan strategi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khasnya ialah menganggap perbandingan umur ikut tetap ketika tahun bertambah. Selisih 4 tahun dan jumlah 26 menghasilkan 11 dan 15 tahun dengan kedua cara, bukan perbandingan yang dipertahankan.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal umur dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal umur dan perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis jawaban lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal umur dan perbandingan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian soal umur dan perbandingan sebagaimana dipakai khusus oleh menulis jawaban lengkap</li>
+    <li>Keterampilan menuntaskan "jumlah 30, selisih 4." dalam konteks soal umur dan perbandingan sampai memperoleh kunci 13 dan 17 tahun</li>
+    <li>Kewaspadaan terhadap kekeliruan khas menulis jawaban lengkap pada soal umur dan perbandingan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis jawaban lengkap, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal umur dan perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal umur dan perbandingan, menulis jawaban lengkap pada soal umur dan perbandingan dibahas lewat pengerjaan contohnya sendiri: Contoh dalam kisah: di serambi masjid, Andi yang tengah mengukur keperluan lomba kelas diminta menuntaskan jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Cara menyelesa Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis jawaban lengkap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis jawaban lengkap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa menulis jawaban lengkap: mulai dari kunci 13 dan 17 tahun, telusuri kembali langkah contoh pada soal umur dan perbandingan, dan pastikan latihan "jumlah 30, selisih 4." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal umur dan perbandingan yang memuat menulis jawaban lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menulis jawaban lengkap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis jawaban lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis jawaban lengkap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di serambi masjid, Andi yang tengah mengukur keperluan lomba kelas diminta menuntaskan jumlah umur dua bersaudara 32 tahun dan selisihnya 6; umur yang muda 13 tahun. Cara menyelesaikannya: (32 kurang 6) dibagi 2 sama dengan 13, yang tua 19. Latihan lanjutannya berbunyi jumlah 30, selisih 4. Kunci: 13 dan 17 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal umur dan perbandingan. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menulis jawaban lengkap pada soal umur dan perbandingan dalam soal umur dan perbandingan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok laju kerja tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal umur dan perbandingan untuk dipakai pada bab berikutnya, "Soal kerja bersama". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada soal umur dan perbandingan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1559,7 +1404,7 @@
 <details>
 <summary><h2>Bab 7: Soal kerja bersama</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui laju kerja; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kerja bersama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Laju kerja; Contoh pada soal kerja bersama; Mencoba kasus kecil pada soal kerja bersama; Membandingkan strategi pada soal kerja bersama; Menulis jawaban lengkap pada soal kerja bersama; penerapan Laju kerja pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Laju kerja — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kerja bersama sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Laju kerja</h3></summary>
@@ -1567,218 +1412,208 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan laju kerja secara tepat dalam rangkaian soal kerja bersama. Pada akhir subbab, pembaca sanggup membedakan laju kerja dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kerja bersama.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup laju kerja sebagai bekal menguasai soal kerja bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok laju kerja dalam soal kerja bersama</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hal pertama yang ditegaskan pada laju kerja: pengertian pokoknya dalam soal kerja bersama</li>
+    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Kewaspadaan terhadap kekeliruan khas laju kerja — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah laju kerja, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (laju kerja) diurai lebih dulu, sebab kekeliruan pada soal kerja bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal kerja bersama, laju kerja dibahas lewat pengerjaan contohnya sendiri: Contoh terhitung: Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks laju kerja.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada laju kerja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: Contoh terhitung: Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju  Sesudah langkah itu dikuasai, terapkan pada latihan "latihan pada subbab ini" dan cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kerja bersama yang memuat laju kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada laju kerja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada laju kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada laju kerja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh terhitung: Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Sesudah contoh itu, kerjakan laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal kerja bersama. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada laju kerja dalam soal kerja bersama; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok contoh pada soal kerja bersama tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, laju kerja meletakkan bekal bagi seluruh rangkaian soal kerja bersama. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke laju kerja dalam rangkaian soal kerja bersama. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal kerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal kerja bersama</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Di antara laju kerja dan mencoba kasus kecil, hanya subbab inilah yang menuntaskan contoh dalam rangkaian soal kerja bersama.</li>
+    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Kebiasaan memeriksa kembali jawaban contoh pada soal kerja bersama dengan jalan balik, terutama sesudah mengerjakan "laju 1/4 dan 1/4 per jam; waktu bersama?" yang berkunci 2 jam.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada soal kerja bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Contoh pada soal kerja bersama berarti pokok yang dikerjakan pada contoh berikut dalam soal kerja bersama: Contoh berbentuk cerita: Putri beraktivitas menyusun data untuk mading di perpustakaan kecil dan memperoleh soal Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai da</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah contoh dapat ditulis bernomor: (1) baca persoalan soal kerja bersama dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam; (3) uji pada latihan "laju 1/4 dan 1/4 per jam; waktu bersama?"; (4) cocokkan dengan kunci 2 jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kerja bersama yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Putri beraktivitas menyusun data untuk mading di perpustakaan kecil dan memperoleh soal Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Ia menulis langkahnya dengan teliti: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kerja bersama ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Latihan penutup untuknya: laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal kerja bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Laju kerja") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya contoh pada soal kerja bersama; begitu pembahasan menyentuh mencoba kasus kecil pada soal kerja bersama, wilayahnya berpindah ke subbab berikutnya dalam soal kerja bersama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Laju kerja" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung laju kerja yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian soal kerja bersama. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada contoh pada soal kerja bersama karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "laju 1/4 dan 1/4 per jam; waktu bersama?" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 2 jam.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal kerja bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencoba kasus kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa mencoba kasus kecil dengan tepat, sebagai bagian dari penguasaan soal kerja bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal kerja bersama</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mencoba kasus kecil; sesudahnya barulah membandingkan strategi dikerjakan.</li>
+    <li>Keterampilan menuntaskan "laju 1/3 dan 1/3 bersama" dalam konteks soal kerja bersama sampai memperoleh kunci 1</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mencoba kasus kecil pada soal kerja bersama: contoh memberi jalan, sedangkan "laju 1/3 dan 1/3 bersama" menuntut pengerjaan baru berkunci 1.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencoba kasus kecil dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — mencoba kasus kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal kerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kasus kecil pada kerja bersama memulai dari pekerjaan yang dibagi dua orang berlaju sama: masing-masing menyelesaikan setengah pekerjaan. Dari kasus itu terlihat laju dijumlahkan, bukan waktunya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencoba kasus kecil bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencoba kasus kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ambil dua pekerja sama cepat, tulis laju masing-masing sebagai pecahan pekerjaan per jam, jumlahkan, dan balik untuk memperoleh waktu bersama pada kasus kecil itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal kerja bersama diambil kasus yang memuat mencoba kasus kecil, lalu mencoba kasus kecil dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencoba kasus kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencoba kasus kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kasus kecil: dua pekerja sama-sama berlaju 1/4 pekerjaan per jam; bersama lajunya 1/2, jadi selesai 2 jam. Pengerjaan: 1/4 + 1/4 = 1/2 pekerjaan per jam. Latihan: laju 1/3 dan 1/3 bersama. Kunci: 1,5 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kerja bersama. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mencoba kasus kecil pada soal kerja bersama pada soal kerja bersama dibatasi sampai pembaca menuntaskan latihan "laju 1/3 dan 1/3 bersama" berkunci 1; bahasan membandingkan strategi pada soal kerja bersama dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal kerja bersama dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah contoh, urutan soal kerja bersama berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal kerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan strategi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi pada soal kerja bersama dalam rangkaian soal kerja bersama tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal kerja bersama</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah membandingkan strategi pada soal kerja bersama: pengertian, pengerjaan, dan pemeriksaannya di dalam soal kerja bersama.</li>
+    <li>Keterampilan menuntaskan "dua pekerja masing-masing 4 jam dan 4 jam, dengan dua strategi" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Kebiasaan memeriksa kembali jawaban membandingkan strategi pada soal kerja bersama dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal kerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membandingkan strategi pada soal kerja bersama berarti pokok yang dikerjakan pada contoh berikut dalam soal kerja bersama: Contoh: Sewaktu berlatih Membandingkan strategi, seorang siswa menghadapi persoalan ini: Contoh: Rudi sedang menyusun data untuk mading di bengkel sepeda ketika menjumpai persoalan Ani menyelesaikan p Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan strategi diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan strategi laju (jumlahkan laju tiap pekerja) dengan strategi satuan waktu bersama; pada contoh ani dan Budi, kedua strategi memberi 2 jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan strategi dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada membandingkan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dua strategi: ani selesai dalam 6 jam dan Budi dalam 3 jam; strategi laju menjumlahkan 1/6 + 1/3 = 1/2 pekerjaan per jam sehingga bersama 2 jam, dan strategi satuan memeriksa bahwa dalam 6 jam mereka menyelesaikan 3 pekerjaan, juga 2 jam per pekerjaan. Latihan: dua pekerja masing-masing 4 jam dan 4 jam, dengan dua strategi. Kunci: 2 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kerja bersama. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah membandingkan strategi pada soal kerja bersama saja; begitu pembahasan menyentuh menulis jawaban lengkap pada soal kerja bersama, wilayahnya berpindah ke subbab berikutnya dalam soal kerja bersama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan strategi sebagai bahan mentahnya.</p>
-
+  <p>Sesudah mencoba kasus kecil pada soal kerja bersama, pembahasan bergerak ke membandingkan strategi pada soal kerja bersama dan hasilnya menjadi modal memasuki menulis jawaban lengkap pada soal kerja bersama. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab membandingkan strategi pada soal kerja bersama: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal kerja bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khasnya ialah merata-ratakan waktu 6 dan 3 menjadi 4,5 jam; obatnya, yang dijumlahkan adalah laju pekerjaan, bukan waktunya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kerja bersama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal kerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis jawaban lengkap dengan tepat, sebagai bagian dari penguasaan soal kerja bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal kerja bersama</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan menulis jawaban lengkap dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "uji 18 terhadap kelipatan 9" dalam konteks soal kerja bersama sampai memperoleh kunci ya</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada soal kerja bersama dengan jalan balik, terutama sesudah mengerjakan "uji 18 terhadap kelipatan 9" yang berkunci ya.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis jawaban lengkap, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menulis jawaban lengkap) diurai lebih dulu, sebab kekeliruan pada soal kerja bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menguji strategi pada peringkat campuran berarti satu soal diserahkan kepada dua strategi dan hasilnya diperbandingkan. Strategi yang memberi jawaban melanggar syarat soal ditolak untuk soal itu, walaupun strateginya sah pada soal lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis jawaban lengkap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis jawaban lengkap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pilih satu soal, tentukan dua strategi yang mungkin, kerjakan keduanya sampai jawaban, dan uji kedua jawaban pada syarat soal untuk menentukan yang dipertahankan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kerja bersama yang memuat menulis jawaban lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menulis jawaban lengkap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis jawaban lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis jawaban lengkap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: KPK(6, 9) lewat daftar kelipatan memberi 18 dan lewat penjumlahan laju (yang keliru tempatnya) memberi bilangan lain; syarat kelipatan bersama terkecil menahan 18. Latihan: uji 18 terhadap kelipatan 9. Kunci: ya, 18 = 9×2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kerja bersama. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Laju kerja pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada soal kerja bersama; begitu pembahasan menyentuh penerapan laju kerja pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam soal kerja bersama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Laju kerja pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari membandingkan strategi dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada soal kerja bersama. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1788,44 +1623,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Laju kerja pada soal sehari-hari secara tepat dalam rangkaian soal kerja bersama. Pada akhir subbab, pembaca sanggup membedakan penerapan Laju kerja pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kerja bersama.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Laju kerja pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Laju kerja pada soal sehari-hari dalam soal kerja bersama</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis jawaban lengkap dan sebelum pemeriksaan hasil pekerjaan tentang Laju kerja, dan tekanan penerapan Laju kerja pada soal sehari-hari tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "laju 1/4 dan 1/4 per jam; waktu bersama?" dalam konteks soal kerja bersama sampai memperoleh kunci 2 jam</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan laju kerja pada soal sehari-hari: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Laju kerja pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — penerapan Laju kerja pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal kerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud penerapan laju kerja pada soal sehari-hari ialah pokok pada contoh subbab ini — Contoh: Bayangkan Sinta di warung ibu selagi memeriksa ukuran peralatan menghadapi Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Penyelesa — dibedakan dari pokok pemeriksaan hasil pekerjaan tentang laju kerja yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Laju kerja pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Laju kerja pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja penerapan Laju kerja pada soal sehari-hari pada soal kerja bersama dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Laju kerja pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Laju kerja pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Laju kerja pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Laju kerja pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sinta di warung ibu selagi memeriksa ukuran peralatan menghadapi Ani menyelesaikan pekerjaan dalam 6 jam dan Budi dalam 3 jam; bersama mereka selesai dalam 2 jam. Penyelesaiannya berjalan sebagai berikut: laju bersama 1/6 tambah 1/3 sama dengan 1/2 pekerjaan per jam. penerapan Laju kerja pada soal sehari-hari membuktikan bahwa soal kerja bersama bekerja pada peristiwa nyata, bukan hanya pada soal tertulis. Soal sejajar untuk latihan ialah laju 1/4 dan 1/4 per jam; waktu bersama? Kunci: 2 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kerja bersama. Ruang subbab sebelumnya ("Menulis jawaban lengkap") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Laju kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan laju kerja pada soal sehari-hari pada soal kerja bersama dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan pemeriksaan hasil pekerjaan tentang laju kerja dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Laju kerja pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Laju kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Laju kerja pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari menulis jawaban lengkap dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju penerapan Laju kerja pada soal sehari-hari sebagai tekanan baru pada soal kerja bersama. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Laju kerja pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal kerja bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas penerapan laju kerja pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
   </details>
 
   <details>
@@ -1834,40 +1650,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Laju kerja secara tepat dalam rangkaian soal kerja bersama. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Laju kerja dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kerja bersama.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Laju kerja dengan tepat, sebagai bagian dari penguasaan soal kerja bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Laju kerja dalam soal kerja bersama</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Di antara penerapan Laju kerja pada soal sehari-hari dan kadar, hanya subbab inilah yang menuntaskan pemeriksaan hasil pekerjaan tentang Laju kerja dalam rangkaian soal kerja bersama.</li>
+    <li>Keterampilan menuntaskan "periksa klaim dua pekerja 4 jam dan 4 jam bersama selesai dalam 4 jam"berapa sisanya"?" dalam konteks soal kerja bersama sampai memperoleh kunci klaim salah</li>
+    <li>Kewaspadaan terhadap kekeliruan khas pemeriksaan hasil pekerjaan tentang laju kerja — latihan "periksa klaim dua pekerja 4 jam dan 4 jam bersama selesai dalam 4 jam" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci klaim salah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Laju kerja sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Laju kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal kerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memeriksa strategi yang dipilih berarti sebelum jawaban akhir ditulis, syarat soal dibaca sekali lagi dan strategi ditanya apakah memang menjawab syarat itu. Pemeriksaan ini mencegah jawaban benar untuk pertanyaan yang tidak diajukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Laju kerja diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Laju kerja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa klaim kerja bersama dengan menjumlahkan laju, bukan waktunya; pada contoh, laju gabungan 1/2 berarti 2 jam, sehingga klaim 3 jam gugur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Laju kerja dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada pemeriksaan hasil pekerjaan tentang Laju kerja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Laju kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Laju kerja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh pemeriksaan: klaim ani (6 jam) dan Budi (3 jam) bersama selesai dalam 3 jam ditolak, sebab lajunya 1/6 + 1/3 = 1/2 pekerjaan per jam, jadi waktunya 2 jam. Latihan: periksa klaim dua pekerja 4 jam dan 4 jam bersama selesai dalam 4 jam. Kunci: klaim salah; lajunya 1/4 + 1/4 = 1/2, jadi 2 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kerja bersama. Ruang subbab sebelumnya ("penerapan Laju kerja pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada pemeriksaan hasil pekerjaan tentang laju kerja dalam soal kerja bersama; batasnya tegas pada latihan "periksa klaim dua pekerja 4 jam dan 4 jam bersama selesai dalam 4 jam" berkunci klaim salah. Pokok kadar tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Laju kerja pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Laju kerja kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal kerja bersama untuk dipakai pada bab berikutnya, "Soal campuran bahan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Laju kerja sebagai bahan mentahnya.</p>
+  <p>Bekal dari penerapan Laju kerja pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pemeriksaan hasil pekerjaan tentang Laju kerja sebagai tekanan baru pada soal kerja bersama. Sumber belajar yang sejalan untuk pokok soal kerja bersama pada subbab pemeriksaan hasil pekerjaan tentang laju kerja: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1876,7 +1700,7 @@
 <details>
 <summary><h2>Bab 8: Soal campuran bahan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui kadar; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal campuran bahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Kadar; Contoh pada soal campuran bahan; Mencoba kasus kecil pada soal campuran bahan; Membandingkan strategi pada soal campuran bahan; Menulis jawaban lengkap pada soal campuran bahan; penerapan Kadar pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal campuran bahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Kadar</h3></summary>
@@ -1884,218 +1708,231 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kadar secara tepat dalam rangkaian soal campuran bahan. Pada akhir subbab, pembaca sanggup membedakan kadar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal campuran bahan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kadar secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kadar dalam soal campuran bahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Di antara pemeriksaan hasil pekerjaan tentang Laju kerja dan contoh, hanya subbab inilah yang menuntaskan kadar dalam rangkaian soal campuran bahan.</li>
+    <li>Keterampilan menuntaskan "25 gram dalam 250 gram" dalam konteks soal campuran bahan sampai memperoleh kunci 10%.000 per kg</li>
+    <li>Kebiasaan memeriksa kembali jawaban kadar dengan jalan balik, terutama sesudah mengerjakan "25 gram dalam 250 gram" yang berkunci 10%.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kadar sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (kadar) diurai lebih dulu, sebab kekeliruan pada soal campuran bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kadar pada soal campuran olimpiade adalah persen bahan terlarut dari seluruh campuran. Soal biasanya menyembunyikan kadar sebagai perbandingan bagian yang harus diubah dulu menjadi persen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kadar diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kadar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis banyak bahan dan total campuran, bagi keduanya, dan ubah ke persen; periksa kadar berada di antara kadar bahan penyusunnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kadar dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada kadar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kadar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kadar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 15 gram garam dalam 300 gram larutan berkadar 15/300 = 5%. Pengerjaan: 15 dibagi 300 adalah 0,05 atau 5%. Latihan: 25 gram dalam 250 gram. Kunci: 10%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal campuran bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya kadar; begitu pembahasan menyentuh contoh pada soal campuran bahan, wilayahnya berpindah ke subbab berikutnya dalam soal campuran bahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kadar meletakkan bekal bagi seluruh rangkaian soal campuran bahan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kadar sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Laju kerja yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke kadar dalam rangkaian soal campuran bahan. Sumber belajar yang sejalan untuk pokok soal campuran bahan pada subbab kadar: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal campuran bahan. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal campuran bahan.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan soal campuran bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal campuran bahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Letak contoh di antara subbab-subbab soal campuran bahan beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "200 ml kadar 10% ditambah 200 ml air" dalam konteks soal campuran bahan sampai memperoleh kunci 5%.000 per kg</li>
+    <li>Ketelitian membedakan contoh dan latihan pada contoh pada soal campuran bahan: contoh memberi jalan, sedangkan "200 ml kadar 10% ditambah 200 ml air" menuntut pengerjaan baru berkunci 5%.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada soal campuran bahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Contoh soal campuran memperlihatkan pengenceran: menambah air tidak mengubah banyak bahan terlarut, hanya memperbesar penyebut kadar. Karena itu kadar selalu turun ketika air ditambahkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung bahan terlarut dari kadar awal, tambahkan air ke total campuran, dan bagi bahan terlarut tetap itu dengan total baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal campuran bahan diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 100 ml larutan berkadar 20% mengandung 20 ml gula; ditambah 300 ml air kadarnya menjadi 20/400 = 5%. Pengerjaan: gula tetap 20, total menjadi 400. Latihan: 200 ml kadar 10% ditambah 200 ml air. Kunci: 5%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal campuran bahan. Ruang subbab sebelumnya ("Kadar") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada soal campuran bahan pada soal campuran bahan dibatasi sampai pembaca menuntaskan latihan "200 ml kadar 10% ditambah 200 ml air" berkunci 5%; bahasan mencoba kasus kecil pada soal campuran bahan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kadar" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal campuran bahan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah kadar, urutan soal campuran bahan berlanjut ke contoh; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal campuran bahan pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal campuran bahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencoba kasus kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mencoba kasus kecil dengan tepat, sebagai bagian dari penguasaan soal campuran bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal campuran bahan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mencoba kasus kecil; sesudahnya barulah membandingkan strategi dikerjakan.</li>
+    <li>Keterampilan menuntaskan "1 kg Rp6.000 dan 1 kg Rp10.000." dalam konteks soal campuran bahan sampai memperoleh kunci Rp8.000 per kg</li>
+    <li>Kewaspadaan terhadap kekeliruan khas mencoba kasus kecil pada soal campuran bahan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mencoba kasus kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal campuran bahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal campuran bahan, mencoba kasus kecil pada soal campuran bahan dibahas lewat pengerjaan contohnya sendiri: Contoh: Sewaktu berlatih Mencoba kasus kecil, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di lapangan kampung ketika menjumpai persoalan 2 kg beras Rp8.000 Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: Contoh: Sewaktu berlatih Mencoba kasus kecil, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di lapangan kam Sesudah langkah itu dikuasai, terapkan pada latihan "latihan pada subbab ini" dan cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal campuran bahan yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu berlatih Mencoba kasus kecil, seorang siswa menghadapi persoalan ini: Contoh: Fajar sedang menyiapkan laporan kelompok di lapangan kampung ketika menjumpai persoalan 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Ia menutup latihan dengan 1 kg Rp6.000 dan 1 kg Rp10.000. Kunci: Rp8.000 per kg
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal campuran bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mencoba kasus kecil pada soal campuran bahan dalam soal campuran bahan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok membandingkan strategi pada soal campuran bahan tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung contoh yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian soal campuran bahan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal campuran bahan. Pada akhir subbab, pembaca sanggup membedakan membandingkan strategi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal campuran bahan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membandingkan strategi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal campuran bahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "1 kg Rp6.000 dan 1 kg Rp10.000" dalam konteks soal campuran bahan sampai memperoleh kunci Rp8.000 per kg.000 per kg</li>
+    <li>Kebiasaan memeriksa kembali jawaban membandingkan strategi pada soal campuran bahan dengan jalan balik, terutama sesudah mengerjakan "1 kg Rp6.000 dan 1 kg Rp10.000" yang berkunci Rp8.000 per kg.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal campuran bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membandingkan strategi pada soal campuran bahan berarti pokok yang dikerjakan pada contoh berikut dalam soal campuran bahan: Contoh terhitung: 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Penyelesaiannya berjalan sebagai berikut: (2 kali 8.000 ditambah 3 kali 10.000) dibagi 5</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan strategi diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk Membandingkan strategi, pahami persoalannya lebih dahulu, kerjakan contoh di atas langkah demi langkah tanpa melompat, kemudian uji diri pada "1 kg Rp6.000 dan 1 kg Rp10.000" sampai hasilnya cocok dengan kunci Rp8.000 per kg.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan strategi dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada membandingkan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh terhitung: 2 kg beras Rp8.000 per kg dicampur 3 kg beras Rp10.000 per kg; harga campuran Rp9.200 per kg. Penyelesaiannya berjalan sebagai berikut: (2 kali 8.000 ditambah 3 kali 10.000) dibagi 5 sama dengan 9.200. Latihan: 1 kg Rp6.000 dan 1 kg Rp10.000. Kunci: Rp8.000 per kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal campuran bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya membandingkan strategi pada soal campuran bahan; begitu pembahasan menyentuh menulis jawaban lengkap pada soal campuran bahan, wilayahnya berpindah ke subbab berikutnya dalam soal campuran bahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan strategi sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari mencoba kasus kecil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membandingkan strategi sebagai tekanan baru pada soal campuran bahan. Sumber belajar yang sejalan untuk pokok soal campuran bahan pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal campuran bahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pembaca kerap tergelincir pada membandingkan strategi pada soal campuran bahan karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "1 kg Rp6.000 dan 1 kg Rp10.000" dikerjakan langkah demi langkah dan dicocokkan dengan kunci Rp8.000 per kg.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal campuran bahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal campuran bahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis jawaban lengkap dengan tepat, sebagai bagian dari penguasaan soal campuran bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal campuran bahan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Jawaban campuran lengkap memuat kadar awal, tambahan bahan, total akhir, dan kadar akhir.</li>
+    <li>Pemeriksaan rentang ditulis sebagai kalimat terakhir jawaban. Keterampilan itu diuji pada latihan "gula 30 dari 150 ditambah air 50." berkunci 15%.</li>
+    <li>Satuan gram atau mililiter menyertai setiap bilangan dalam jawaban.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal campuran bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jawaban campuran lengkap menuliskan kadar awal, banyak bahan yang ditambahkan, kadar akhir, dan pemeriksaan rentangnya dalam satu rangkaian. Jawaban yang hanya berbunyi "25%" tidak dapat diperiksa orang lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis bahan dan kadar yang diketahui, tulis hitungan bahan terlarut, tulis total akhir, nyatakan kadar hasil, dan tutup dengan pemeriksaan bahwa kadar itu berada di antara kadar bahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal campuran bahan diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh jawaban: gula 20 dari total awal 100, ditambah air 100 sehingga kadar akhir 20/200 = 10%, berada di bawah kadar awal 20% seperti seharusnya pengenceran. Latihan: gula 30 dari 150 ditambah air 50. Kunci: 15%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal campuran bahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Kadar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkupnya menuliskan jawaban campuran yang sudah ditemukan supaya dapat diperiksa orang lain. Menemukan susunan campuran dari dua bahan menjadi pokok subbab kadar dan contoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Kadar pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal campuran bahan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menulis jawaban lengkap adalah kebiasaan dari bab membaca soal; pada campuran kebiasaan itu berarti tidak ada hitungan gula yang disembunyikan. Sumber belajar yang sejalan untuk pokok soal campuran bahan pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis jawaban lengkap, kekeliruan khas pembaca adalah tertukar antara menulis jawaban lengkap dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khasnya ialah menulis hasil akhir "15%" tanpa gram gula dan total campurannya. Jawaban seperti itu tidak memperlihatkan apakah pengenceran sudah benar atau hanya menebak persen.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2105,43 +1942,51 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Kadar pada soal sehari-hari secara tepat dalam rangkaian soal campuran bahan. Pada akhir subbab, pembaca sanggup membedakan penerapan Kadar pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal campuran bahan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Kadar pada soal sehari-hari sebagai bekal menguasai soal campuran bahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Kadar pada soal sehari-hari dalam soal campuran bahan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kadar kuah di dapur dibaca dari gram garam dibagi seluruh gram kuah.</li>
+    <li>Menambah air hanya memperbesar pembagi, gram garamnya tetap. Keterampilan itu diuji pada latihan "300 gram berkadar 10% ditambah 200 gram air." berkunci 6%.</li>
+    <li>Kadar sesudah ditambah air selalu lebih rendah daripada kadar kuah semula.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Kadar pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — penerapan Kadar pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal campuran bahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di dapur, kadar garam kuah 2% berarti 10 gram garam dalam 500 gram kuah. Menambah air tanpa garam menurunkan kadar kuah itu walau rasa asin mutlaknya tidak berubah banyak dalam sendok pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Kadar pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Kadar pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tentukan gram garam dari persen kadar dan berat kuah, tambahkan air pada berat kuah saja, lalu bagi gram garam yang tetap dengan berat baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal campuran bahan yang memuat penerapan Kadar pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada penerapan Kadar pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Kadar pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Kadar pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 400 gram kuah berkadar 5% memuat 20 gram garam; ditambah 100 gram air kadarnya menjadi 20/500 = 4%. Latihan: 300 gram berkadar 10% ditambah 200 gram air. Kunci: 6%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal campuran bahan. Ruang subbab sebelumnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penerapan berhenti pada kuah dan minuman encer di dapur. Campuran logam, obat, dan pupuK pekat memakai kadar yang sama tetapi tidak dicontohkan di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Kadar pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal campuran bahan untuk dipakai pada bab berikutnya, "Soal kecepatan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Soal sehari-hari membawa kadar keluar dari gelas ukur menuju panci kuah; rumus bagiannya tidak berubah ketika wadahnya berganti. Sumber belajar yang sejalan untuk pokok soal campuran bahan pada subbab penerapan kadar pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Kadar pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khasnya ialah mengurangi gram garam ketika air ditambahkan. Kuah 400 gram berkadar 5% tetap memuat 20 gram garam sesudah menjadi 500 gram; kadarnya turun menjadi 4%.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2150,7 +1995,7 @@
 <details>
 <summary><h2>Bab 9: Soal kecepatan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui jarak dan waktu; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kecepatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Jarak dan waktu; Contoh pada soal kecepatan; Mencoba kasus kecil pada soal kecepatan; Membandingkan strategi pada soal kecepatan; Menulis jawaban lengkap pada soal kecepatan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kecepatan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Jarak dan waktu</h3></summary>
@@ -2158,219 +2003,160 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak dan waktu secara tepat dalam rangkaian soal kecepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup jarak dan waktu sebagai bekal menguasai soal kecepatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak dalam soal kecepatan</li>
-    <li>Pokok waktu pada subbab ini</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama soal kecepatan dibedah dari sisi jarak dan waktu</li>
+    <li>Keterampilan menyelesaikan soal "120 km dalam 2 jam" sampai memperoleh kunci 60 km/jam</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak dan waktu dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — jarak; waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Soal kecepatan memakai hubungan jarak, kecepatan, dan waktu; soal susul-menyusul memakai selisih kecepatan dua benda yang searah. Dalam subbab ini pengertian tersebut difokuskan pada jarak dan waktu: Ilustrasinya, pada pokok soal olimpiade dasar aturan utamanya diterapkan pada satu contoh kecil yang dapat diperiksa langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak dan waktu bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak dan waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk jarak dan waktu, langkah yang dilatih ialah: kecepatan adalah jarak dibagi waktu, 160 dibagi 2; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal kecepatan diambil kasus yang memuat jarak, lalu jarak dan waktu dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak dan waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: perjalanan 160 km dalam 2 jam berkecepatan 80 km/jam. Pengerjaan: kecepatan adalah jarak dibagi waktu, 160 dibagi 2. Latihan: 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal kecepatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada jarak dan waktu; pokok "Contoh pada soal kecepatan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jarak dan waktu meletakkan bekal bagi seluruh rangkaian soal kecepatan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal kecepatan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Contoh pada soal kecepatan". Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab jarak dan waktu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal kecepatan. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kecepatan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal kecepatan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengapa contoh ditempatkan pada rangkaian soal kecepatan dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "120 km dalam 2 jam." dalam konteks soal kecepatan sampai memperoleh kunci 60 km/jam</li>
+    <li>Kewaspadaan terhadap kekeliruan khas contoh pada soal kecepatan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bandingkan dengan subbab tetangganya, contoh dibedakan oleh tekanannya sendiri di dalam soal kecepatan. Soal kecepatan memakai hubungan jarak, yang di dalam subbab contoh ditekankan secara khusus, kecepatan, dan waktu; soal susul-menyusul memakai selisih kecepatan dua benda yang searah. Keadaan penandanya: dalam contoh, besaran pada soal kecepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk contoh dalam soal kecepatan, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kecepatan adalah jarak dibagi waktu, 160 dibagi 2 — kemudian menguji diri pada "120 km dalam 2 jam." yang jawabannya 60 km/jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menyiapkan laporan kelompok di warung ibu, Nina menerima tantangan perjalanan 160 km dalam 2 jam berkecepatan 80 km/jam. Ia menjawab tantangan itu langkah demi langkah: kecepatan adalah jarak dibagi waktu, 160 dibagi 2. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kecepatan ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kecepatan. Ruang subbab sebelumnya ("Jarak dan waktu") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada contoh pada soal kecepatan dalam soal kecepatan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok mencoba kasus kecil pada soal kecepatan tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak dan waktu" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Bekal dari jarak dan waktu dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada soal kecepatan. Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal kecepatan. Pada akhir subbab, pembaca sanggup membedakan mencoba kasus kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kecepatan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mencoba kasus kecil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal kecepatan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian yang menjadi tumpuan mencoba kasus kecil dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "120 km dalam 2 jam" dalam konteks soal kecepatan sampai memperoleh kunci 60 km/jam</li>
+    <li>Kebiasaan memeriksa kembali jawaban mencoba kasus kecil pada soal kecepatan dengan jalan balik, terutama sesudah mengerjakan "120 km dalam 2 jam" yang berkunci 60 km/jam.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada soal kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Apa yang dimaksud mencoba kasus kecil pada soal kecepatan? Jawabannya bertumpu pada pengertian ini: Pokok ini ditegaskan lagi dari sisi hubungan jarak dan waktu agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Contoh keadaannya ialah dalam mencoba kasus kecil, besaran pada soal kecepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain, dan dari keadaan itulah pembaca melihat beda mencoba kasus kecil dari subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah mencoba kasus kecil dapat ditulis bernomor: (1) baca persoalan soal kecepatan dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu kecepatan adalah jarak dibagi waktu, 140 dibagi 2; (3) uji pada latihan "120 km dalam 2 jam"; (4) cocokkan dengan kunci 60 km/jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kecepatan yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Andi beraktivitas menyiapkan laporan kelompok di balai warga dan memperoleh soal perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Ia menulis langkahnya dengan teliti: kecepatan adalah jarak dibagi waktu, 140 dibagi 2. Latihan penutup untuknya: 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kecepatan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya mencoba kasus kecil pada soal kecepatan; begitu pembahasan menyentuh membandingkan strategi pada soal kecepatan, wilayahnya berpindah ke subbab berikutnya dalam soal kecepatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah contoh, urutan soal kecepatan berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencoba kasus kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada mencoba kasus kecil pada soal kecepatan karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "120 km dalam 2 jam" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 60 km/jam.</p>
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal kecepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab membandingkan strategi pada soal kecepatan pada soal kecepatan, pembaca mampu menangani pokok membandingkan strategi pada soal kecepatan secara mandiri, dibuktikan dengan menuntaskan latihan "120 km dalam 2 jam" sampai memperoleh kunci 60 km/jam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal kecepatan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti soal kecepatan yang menjadi perhatian di sini ialah membandingkan strategi</li>
+    <li>Keterampilan menyelesaikan soal "120 km dalam 2 jam dengan dua strategi" sampai memperoleh kunci 60 km/jam</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal kecepatan, membandingkan strategi pada soal kecepatan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: perjalanan 140 km dalam 2 jam berkecepatan 70 km/jam. Pengerjaan: cara ini dibandingkan dengan jalan kedua yang berbeda untuk memastikan hasilnya sama; kecepatan adalah jar</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan strategi membagi jarak dengan waktu dan strategi mengalikan balik hasilnya; pada contoh 140 km dalam 2 jam, kecepatan 70 km/jam lolos pemeriksaan 70×2 = 140.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kecepatan yang memuat membandingkan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada membandingkan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dua strategi: perjalanan 140 km dalam 2 jam dihitung dengan strategi membagi jarak dengan waktu, 140÷2 = 70 km/jam, dan diperiksa dengan strategi mengalikan balik, 70×2 = 140. Latihan: 120 km dalam 2 jam dengan dua strategi. Kunci: 60 km/jam, sebab 120÷2 = 60 dan 60×2 = 120.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kecepatan. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada membandingkan strategi pada soal kecepatan dalam soal kecepatan; pokok menulis jawaban lengkap pada soal kecepatan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung mencoba kasus kecil pada soal kecepatan yang sudah dikuasai pembaca, lalu mengarah pada menulis jawaban lengkap pada soal kecepatan. Sumber belajar yang sejalan untuk pokok soal kecepatan pada subbab membandingkan strategi pada soal kecepatan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan strategi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khasnya ialah membalik pembagian menjadi 2÷140; obatnya, periksa satuan hasil — kecepatan harus km per jam, sehingga jaraklah yang dibagi waktu.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kecepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal kecepatan. Pada akhir subbab, pembaca sanggup membedakan menulis jawaban lengkap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kecepatan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal kecepatan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hal pertama yang ditegaskan pada menulis jawaban lengkap: pengertian pokoknya dalam soal kecepatan</li>
+    <li>Keterampilan menuntaskan "120 km dalam 2 jam." dalam konteks soal kecepatan sampai memperoleh kunci 60 km/jam</li>
+    <li>Kewaspadaan terhadap kekeliruan khas menulis jawaban lengkap pada soal kecepatan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal kecepatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sebelum menulis jawaban lengkap dikerjakan, pengertian soal kecepatan berikut perlu dipegang: Pokok ini ditegaskan lagi dari sisi hubungan jarak dan waktu agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Bila pengertian itu diterapkan, muncullah keadaan seperti dalam menulis jawaban lengkap, besaran pada soal kecepatan dicatat beserta satuannya agar tidak tertukar dengan besaran lain; di situlah letak khas menulis jawaban lengkap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tata kerja menulis jawaban lengkap pada soal kecepatan dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah kecepatan adalah jarak dibagi waktu, 180 dibagi 2 dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal kecepatan diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Maya sedang mengukur keperluan lomba kelas di pasar pagi ketika menjumpai persoalan perjalanan 180 km dalam 2 jam berkecepatan 90 km/jam. Ia menanganinya begini: kecepatan adalah jarak dibagi waktu, 180 dibagi 2. Sesudah itu ia berlatih dengan 120 km dalam 2 jam. Kunci: 60 km/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kecepatan. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menulis jawaban lengkap pada soal kecepatan dalam soal kecepatan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok aturan perkalian tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal kecepatan untuk dipakai pada bab berikutnya, "Soal menghitung banyak cara". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal kecepatan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung membandingkan strategi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis jawaban lengkap dalam rangkaian soal kecepatan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2379,7 +2165,7 @@
 <details>
 <summary><h2>Bab 10: Soal menghitung banyak cara</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui aturan perkalian; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal menghitung banyak cara sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Aturan perkalian; Contoh pada soal menghitung banyak cara; Mencoba kasus kecil pada soal menghitung banyak cara; Membandingkan strategi pada soal menghitung banyak cara; Menulis jawaban lengkap pada soal menghitung banyak cara; penerapan Aturan perkalian pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Aturan perkalian — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal menghitung banyak cara sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Aturan perkalian</h3></summary>
@@ -2387,219 +2173,204 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan perkalian secara tepat dalam rangkaian soal menghitung banyak cara. Pada akhir subbab, pembaca sanggup membedakan aturan perkalian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal menghitung banyak cara.</p>
-
+  <p>Di penghujung Aturan perkalian, pembaca diharapkan dapat menjelaskan kembali pengertian subbab ini dengan kata-katanya sendiri lalu menuntaskan "Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana m" berkunci 12 cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok aturan perkalian dalam soal menghitung banyak cara</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Aturan perkalian dipelajari sebagai pekerjaan khas Soal menghitung banyak cara, dengan pengertian: Aturan perkalian menyatakan banyak cara menggabungkan pilihan adalah hasil kali banyak pilihan pada tiap tahap yang bebas.</li>
+    <li>Pekerjaan itu diuji pada "Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana m"; kunci 12 cara. adalah tanda berhenti yang sah.</li>
+    <li>Sesudah subbab ini pembaca bergerak menuju Contoh.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aturan perkalian sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — aturan perkalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal menghitung banyak cara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal menghitung banyak cara, aturan perkalian dibahas lewat pengerjaan contohnya sendiri: Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana menghasilkan 4×3 = 12 paduan pakaian. Tulisannya berbunyi: tiap baju dipasangkan dengan sem Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aturan perkalian diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aturan perkalian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Singkatnya, aturan perkalian dikerjakan dengan membaca soal menghitung banyak cara, meniru alur contoh dari langkah tiap baju dipasangkan dengan semua celana, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aturan perkalian dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada aturan perkalian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aturan perkalian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aturan perkalian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Catatan kerja Bima di serambi masjid selagi menimbang bahan prakarya: persoalannya ialah 4 baju dan 3 celana menghasilkan 4×3 = 12 paduan pakaian. Tulisannya berbunyi: tiap baju dipasangkan dengan semua celana. Di bawah catatan itu ia menambahkan latihan 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal menghitung banyak cara dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan tidak melebar ke Contoh; ia selesai begitu latihan Aturan perkalian tuntas dan kunci 12 cara. diperiksa.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan perkalian meletakkan bekal bagi seluruh rangkaian soal menghitung banyak cara. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aturan perkalian sebagai bahan mentahnya.</p>
+  <p>Urutan belajar pada Soal menghitung banyak cara menempatkan Aturan perkalian sesudah Menulis jawaban lengkap; kedudukan itu menentukan bekal yang boleh dianggap sudah dikuasai pembaca. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal menghitung banyak cara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal menghitung banyak cara</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Letak contoh di antara subbab-subbab soal menghitung banyak cara beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "3 topi dan 4 syal." dalam konteks soal menghitung banyak cara sampai memperoleh kunci 12 cara</li>
+    <li>Kebiasaan memeriksa kembali jawaban contoh pada soal menghitung banyak cara dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal menghitung banyak cara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Contoh pada soal menghitung banyak cara berarti pokok yang dikerjakan pada contoh berikut dalam soal menghitung banyak cara: Contoh terhitung: itu langkah demi langkah: tiap baju dipasangkan dengan semua celana. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal menghitung banyak cara ini dipahami, kegiatan beriku</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: Contoh terhitung: itu langkah demi langkah: tiap baju dipasangkan dengan semua celana. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal me — lalu mengulangi langkah yang sama pada latihan "latihan pada subbab ini" dan memeriksa jawaban akhir terhadap kunci kunci yang tertulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal menghitung banyak cara diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh terhitung: itu langkah demi langkah: tiap baju dipasangkan dengan semua celana. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal menghitung banyak cara ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah contoh itu, kerjakan 3 topi dan 4 syal. Kunci: 12 cara
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal menghitung banyak cara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Aturan perkalian") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya contoh pada soal menghitung banyak cara; begitu pembahasan menyentuh mencoba kasus kecil pada soal menghitung banyak cara, wilayahnya berpindah ke subbab berikutnya dalam soal menghitung banyak cara.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan perkalian" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal menghitung banyak cara dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung aturan perkalian yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian soal menghitung banyak cara. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal menghitung banyak cara. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencoba kasus kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Kemampuan yang dibentuk ialah Mencoba kasus kecil sebagai bagian dari Soal menghitung banyak cara. Ukuran keberhasilannya sederhana: latihan "3 topi dan 4 syal." selesai dan hasilnya bertahan ketika diperiksa terhadap kunci 12 cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal menghitung banyak cara</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tiga hal dibedakan sejak awal: pengertian Mencoba kasus kecil, cara mengerjakannya pada Soal menghitung banyak cara, dan latihan penutup "3 topi dan 4 syal.".</li>
+    <li>Pengertiannya: Dalam soal menghitung banyak cara, kedudukan mencoba kasus kecil bertumpu pada pengertian berikut. Keterampilan itu diuji pada latihan "3 topi dan 4 syal." berkunci 12 cara.</li>
+    <li>Kunci 12 cara. dipakai memeriksa, bukan ditebak lebih dahulu.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — mencoba kasus kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal menghitung banyak cara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud mencoba kasus kecil pada soal menghitung banyak cara ialah pokok pada contoh subbab ini — Contoh berbentuk cerita: Bima beraktivitas memeriksa ukuran peralatan di dapur rumah dan memperoleh soal 2 baju dan 3 celana menghasilkan 2×3 = 6 paduan pakaian. Ia menulis langkahnya dengan — dibedakan dari pokok membandingkan strategi pada soal menghitung banyak cara yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa mencoba kasus kecil: mulai dari kunci 12 cara, telusuri kembali langkah contoh pada soal menghitung banyak cara, dan pastikan latihan "3 topi dan 4 syal" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal menghitung banyak cara yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Bima beraktivitas memeriksa ukuran peralatan di dapur rumah dan memperoleh soal 2 baju dan 3 celana menghasilkan 2×3 = 6 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal menghitung banyak cara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya pekerjaan Mencoba kasus kecil yang menjadi isi. Soal yang menuntut Membandingkan strategi dijawab pada subbab berikutnya, bukan dipaksakan masuk ke sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Tanpa Contoh, pekerjaan Mencoba kasus kecil kehilangan pijakan; tanpa Mencoba kasus kecil, langkah menuju Membandingkan strategi kehilangan penghubungnya pada Soal menghitung banyak cara. Sumber belajar yang sejalan untuk pokok soal menghitung banyak cara pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal menghitung banyak cara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan strategi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Bila subbab ini selesai, pembaca tidak lagi menebak ketika menghadapi Membandingkan strategi; ia mengerjakan latihan "3 topi dan 4 syal." secara runtut dan berhenti hanya sesudah kunci 12 cara. terkonfirmasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal menghitung banyak cara</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembaca memasuki Membandingkan strategi dari arah Mencoba kasus kecil: bekal sebelumnya dipakai, tekanannya berganti.</li>
+    <li>Pengertian pegangannya ialah: Pokok ini ditegaskan lagi dari sisi gabungan pilihan bertahap agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Keterampilan itu diuji pada latihan "5 topi dan 3 syal dengan dua strategi." berkunci 15 paduan.</li>
+    <li>Latihan "3 topi dan 4 syal." berkunci 12 cara. menutup pembahasan subbab ini.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan strategi dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (membandingkan strategi) diurai lebih dulu, sebab kekeliruan pada soal menghitung banyak cara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal menghitung banyak cara, membandingkan strategi pada soal menghitung banyak cara dibahas lewat pengerjaan contohnya sendiri: Contoh dua strategi: paduan 3 baju dan 4 celana dihitung dengan strategi mendaftar pasangan satu per satu dan dengan aturan perkalian 3×4 — keduanya memberi 12 paduan. Latihan: 5 topi dan 3 syal denga Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan strategi bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan strategi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan strategi mendaftar semua pasangan dengan aturan perkalian; daftar meyakinkan pada bilangan kecil, aturan perkalian mempercepat, dan pada contoh keduanya memberi 12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal menghitung banyak cara diambil kasus yang memuat membandingkan strategi, lalu membandingkan strategi dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan strategi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan strategi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dua strategi: paduan 3 baju dan 4 celana dihitung dengan strategi mendaftar pasangan satu per satu dan dengan aturan perkalian 3×4 — keduanya memberi 12 paduan. Latihan: 5 topi dan 3 syal dengan dua strategi. Kunci: 15 paduan, sebab 5×3 = 15.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal menghitung banyak cara. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas: Membandingkan strategi beserta latihan "3 topi dan 4 syal.". Yang ditunda: seluruh pokok Menulis jawaban lengkap dan pendalaman Mencoba kasus kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal menghitung banyak cara dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Keterkaitan subbab ini dibaca dari tetangganya: datang dari Mencoba kasus kecil, berfokus pada Membandingkan strategi, dan menyerahkan pembaca kepada Menulis jawaban lengkap. Sumber belajar yang sejalan untuk pokok soal menghitung banyak cara pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan strategi, kekeliruan khas pembaca adalah tertukar antara membandingkan strategi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan khasnya ialah menjumlahkan 3+4 = 7 alih-alih mengalikan; obatnya, tiap baju berpasangan dengan semua celana, jadi operasinya perkalian.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal menghitung banyak cara</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal menghitung banyak cara. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis jawaban lengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis jawaban lengkap secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal menghitung banyak cara</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Berbeda dari membandingkan strategi yang mendahuluinya, subbab ini menekankan menulis jawaban lengkap; sesudahnya barulah penerapan Aturan perkalian pada soal sehari-hari dikerjakan.</li>
+    <li>Keterampilan menuntaskan "3 topi dan 4 syal" dalam konteks soal menghitung banyak cara sampai memperoleh kunci 12 cara</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada soal menghitung banyak cara dengan jalan balik, terutama sesudah mengerjakan "3 topi dan 4 syal" yang berkunci 12 cara.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis jawaban lengkap sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal menghitung banyak cara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menulis jawaban lengkap pada soal menghitung banyak cara berarti pokok yang dikerjakan pada contoh berikut dalam soal menghitung banyak cara: Contoh berbentuk cerita: Eko beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal 5 baju dan 3 celana menghasilkan 5×3 = 15 paduan pakaian. Ia menulis langkahnya dengan telit</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis jawaban lengkap diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis jawaban lengkap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menulis jawaban lengkap dalam soal menghitung banyak cara, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari tiap baju dipasangkan dengan semua celana — kemudian menguji diri pada "3 topi dan 4 syal." yang jawabannya 12 cara.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis jawaban lengkap dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menulis jawaban lengkap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis jawaban lengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis jawaban lengkap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Eko beraktivitas menimbang bahan prakarya di taman dekat rumah dan memperoleh soal 5 baju dan 3 celana menghasilkan 5×3 = 15 paduan pakaian. Ia menulis langkahnya dengan teliti: tiap baju dipasangkan dengan semua celana. Latihan penutup untuknya: 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal menghitung banyak cara. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Aturan perkalian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada soal menghitung banyak cara; begitu pembahasan menyentuh penerapan aturan perkalian pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam soal menghitung banyak cara.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Aturan perkalian pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis jawaban lengkap sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung membandingkan strategi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis jawaban lengkap dalam rangkaian soal menghitung banyak cara. Sumber belajar yang sejalan untuk pokok soal menghitung banyak cara pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis jawaban lengkap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal menghitung banyak cara. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pembaca kerap tergelincir pada menulis jawaban lengkap pada soal menghitung banyak cara karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "3 topi dan 4 syal" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 12 cara.</p>
   </details>
 
   <details>
@@ -2608,44 +2379,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Aturan perkalian pada soal sehari-hari secara tepat dalam rangkaian soal menghitung banyak cara. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Aturan perkalian pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Aturan perkalian pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan soal menghitung banyak cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Aturan perkalian pada soal sehari-hari dalam soal menghitung banyak cara</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Di antara menulis jawaban lengkap dan pemeriksaan hasil pekerjaan tentang Aturan perkalian, hanya subbab inilah yang menuntaskan penerapan Aturan perkalian pada soal sehari-hari dalam rangkaian soal menghitung banyak cara.</li>
+    <li>Keterampilan menuntaskan "3 topi dan 4 syal." dalam konteks soal menghitung banyak cara sampai memperoleh kunci 12 cara</li>
+    <li>Ketelitian membedakan contoh dan latihan pada penerapan aturan perkalian pada soal sehari-hari: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Aturan perkalian pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (penerapan Aturan perkalian pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada soal menghitung banyak cara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud penerapan aturan perkalian pada soal sehari-hari ialah pokok pada contoh subbab ini — Contoh dalam percakapan: guru bertanya kepada Nina di gudang kecil sekolah tentang 4 baju dan 4 celana menghasilkan 4×4 = 16 paduan pakaian. Nina menjawab sambil menulis: tiap baju dipasangk — dibedakan dari pokok pemeriksaan hasil pekerjaan tentang aturan perkalian yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Aturan perkalian pada soal sehari-hari bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Aturan perkalian pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur penerapan Aturan perkalian pada soal sehari-hari pada rangkaian soal menghitung banyak cara bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "3 topi dan 4 syal.", dan diakhiri pencocokan dengan kunci 12 cara serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal menghitung banyak cara diambil kasus yang memuat penerapan Aturan perkalian pada soal sehari-hari, lalu penerapan Aturan perkalian pada soal sehari-hari dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Aturan perkalian pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Aturan perkalian pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam percakapan: guru bertanya kepada Nina di gudang kecil sekolah tentang 4 baju dan 4 celana menghasilkan 4×4 = 16 paduan pakaian. Nina menjawab sambil menulis: tiap baju dipasangkan dengan semua celana. penerapan Aturan perkalian pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai soal menghitung banyak cara tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Guru menutup dengan latihan 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal menghitung banyak cara. Ruang subbab sebelumnya ("Menulis jawaban lengkap") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Aturan perkalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup penerapan aturan perkalian pada soal sehari-hari pada soal menghitung banyak cara dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan pemeriksaan hasil pekerjaan tentang aturan perkalian dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Aturan perkalian pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Aturan perkalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal menghitung banyak cara dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke penerapan Aturan perkalian pada soal sehari-hari dalam rangkaian soal menghitung banyak cara. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Aturan perkalian pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Aturan perkalian pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas penerapan aturan perkalian pada soal sehari-hari adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
   </details>
 
   <details>
@@ -2654,40 +2406,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Aturan perkalian secara tepat dalam rangkaian soal menghitung banyak cara. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Aturan perkalian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal menghitung banyak cara.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Aturan perkalian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Aturan perkalian dalam soal menghitung banyak cara</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Di antara penerapan Aturan perkalian pada soal sehari-hari dan prinsip dasar, hanya subbab inilah yang menuntaskan pemeriksaan hasil pekerjaan tentang Aturan perkalian dalam rangkaian soal menghitung banyak cara.</li>
+    <li>Keterampilan menuntaskan "3 topi dan 4 syal." dalam konteks soal menghitung banyak cara sampai memperoleh kunci 12 cara</li>
+    <li>Kewaspadaan terhadap kekeliruan khas pemeriksaan hasil pekerjaan tentang aturan perkalian — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Aturan perkalian dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Aturan perkalian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal menghitung banyak cara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal menghitung banyak cara, pemeriksaan hasil pekerjaan tentang aturan perkalian dibahas lewat pengerjaan contohnya sendiri: Contoh: Bayangkan Andi pos ronda selagi mengatur jadwal piket menghadapi 3 baju dan 3 celana menghasilkan 3×3 = 9 paduan pakaian. Penyelesaiannya berjalan sebagai berikut: tiap baju dipasangkan dengan Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Aturan perkalian bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Aturan perkalian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa pemeriksaan hasil pekerjaan tentang Aturan perkalian: mulai dari kunci 12 cara, telusuri kembali langkah contoh pada soal menghitung banyak cara, dan pastikan latihan "3 topi dan 4 syal." memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal menghitung banyak cara diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Aturan perkalian, lalu pemeriksaan hasil pekerjaan tentang Aturan perkalian dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Aturan perkalian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Aturan perkalian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Andi pos ronda selagi mengatur jadwal piket menghadapi 3 baju dan 3 celana menghasilkan 3×3 = 9 paduan pakaian. Penyelesaiannya berjalan sebagai berikut: tiap baju dipasangkan dengan semua celana. Yang diperiksa pada pemeriksaan hasil pekerjaan tentang Aturan perkalian ialah kesesuaian satuan dan kewajaran hasil soal menghitung banyak cara; kesalahan yang ditemukan diperbaiki pada catatan, bukan ditutupi. Soal sejajar untuk latihan ialah 3 topi dan 4 syal. Kunci: 12 cara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal menghitung banyak cara. Ruang subbab sebelumnya ("penerapan Aturan perkalian pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada pemeriksaan hasil pekerjaan tentang aturan perkalian dalam soal menghitung banyak cara; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok prinsip dasar tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Aturan perkalian pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Aturan perkalian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal menghitung banyak cara untuk dipakai pada bab berikutnya, "Soal kandang merpati". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal menghitung banyak cara dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah penerapan Aturan perkalian pada soal sehari-hari, urutan soal menghitung banyak cara berlanjut ke pemeriksaan hasil pekerjaan tentang Aturan perkalian; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2696,7 +2455,7 @@
 <details>
 <summary><h2>Bab 11: Soal kandang merpati</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui prinsip dasar; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kandang merpati sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Prinsip dasar; Contoh pada soal kandang merpati; Mencoba kasus kecil pada soal kandang merpati; Membandingkan strategi pada soal kandang merpati; Menulis jawaban lengkap pada soal kandang merpati — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal kandang merpati sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Prinsip dasar</h3></summary>
@@ -2704,218 +2463,232 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip dasar secara tepat dalam rangkaian soal kandang merpati. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip dasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyatakan prinsip dasar kandang merpati dan menerapkannya pada soal benda dan wadah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok prinsip dasar dalam soal kandang merpati</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hal pertama yang ditegaskan pada prinsip dasar: pengertian pokoknya dalam soal kandang merpati</li>
+    <li>Keterampilan menuntaskan "13 siswa dan 12 bulan kelahiran; apa yang pasti terjadi?" dalam konteks soal kandang merpati sampai memperoleh kunci sekurang-kurangnya dua siswa lahir pada bulan yang sama</li>
+    <li>Kebiasaan memeriksa kembali jawaban prinsip dasar dengan jalan balik, terutama sesudah mengerjakan "13 siswa dan 12 bulan kelahiran; apa yang pasti terjadi?" yang berkunci sekurang-kurangnya dua siswa lahir pada bulan yang sama.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip dasar, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (prinsip dasar) diurai lebih dulu, sebab kekeliruan pada soal kandang merpati umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prinsip dasar kandang merpati (prinsip sarang merpati): bila banyak benda lebih besar daripada banyak wadahnya, sekurang-kurangnya satu wadah berisi dua benda atau lebih. Delapan burung yang masuk tujuh sangkar memaksa sekurang-kurangnya satu sangkar berisi 2 burung atau lebih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip dasar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip dasar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung banyak benda dan banyak wadahnya; bila benda lebih banyak daripada wadah, simpulkan sekurang-kurangnya satu wadah berisi minimal dua benda. Bila benda sebanyak wadah atau lebih sedikit, kesimpulan itu tidak dapat ditarik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kandang merpati yang memuat prinsip dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada prinsip dasar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip dasar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 8 burung masuk ke 7 sangkar. Karena 8 lebih besar daripada 7, sekurang-kurangnya satu sangkar berisi 2 burung atau lebih. Pengerjaan: bila tiap sangkar berisi maksimal 1 burung, kapasitas seluruhnya hanya 7, padahal burungnya 8. Latihan: 13 siswa dan 12 bulan kelahiran; apa yang pasti terjadi? Kunci: sekurang-kurangnya dua siswa lahir pada bulan yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kandang merpati. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya prinsip dasar; begitu pembahasan menyentuh contoh pada soal kandang merpati, wilayahnya berpindah ke subbab berikutnya dalam soal kandang merpati.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip dasar meletakkan bekal bagi seluruh rangkaian soal kandang merpati. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang Aturan perkalian yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke prinsip dasar dalam rangkaian soal kandang merpati. Sumber belajar yang sejalan untuk pokok soal kandang merpati pada subbab prinsip dasar: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal kandang merpati. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini tunggal: Contoh dikerjakan pembaca secara mandiri pada Soal kandang merpati, diuji oleh latihan "Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan ke", dan dinyatakan tuntas bila kunci satu sangkar berisi sekurang-kurangnya 2 burung. terjangkau tanpa bantuan contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal kandang merpati</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Yang pertama ditangkap pembaca ialah pengertian Contoh: Pengertian yang bekerja pada contoh ialah ini: Pokok ini ditegaskan lagi dari sisi hubungan banyak benda dan kotak agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama.</li>
+    <li>Sesudah pengertian itu, latihan "8 burung masuk 7 sangkar." dikerjakan sampai kunci satu sangkar berisi sekurang-kurangnya 2 burung.</li>
+    <li>Bagian ini tidak mengulang Prinsip dasar; ia melangkah khusus ke pekerjaan Contoh.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada soal kandang merpati umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud contoh pada soal kandang merpati ialah pokok pada contoh subbab ini — Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Ia menjawab tant — dibedakan dari pokok mencoba kasus kecil pada soal kandang merpati yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal kandang merpati, meniru alur contoh dari langkah 13 benda dimasukkan ke 12 kotak bulan, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal kandang merpati diambil kasus yang memuat contoh, lalu contoh dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menyusun data untuk mading di serambi masjid, Bima menerima tantangan 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Ia menjawab tantangan itu langkah demi langkah: 13 benda dimasukkan ke 12 kotak bulan. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal kandang merpati ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Tantangan penutupnya: 8 burung masuk 7 sangkar. Kunci: satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal kandang merpati dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Prinsip dasar") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batasnya tegas: pengertian dan latihan Contoh masuk, sedangkan Mencoba kasus kecil dan pengulangan Prinsip dasar berada di luar uraian subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prinsip dasar" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal kandang merpati dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Hubungannya dua arah: ia menerima bekal Prinsip dasar dan menyiapkan pembaca menghadapi Mencoba kasus kecil, dengan Contoh sebagai mata rantai tengahnya. Sumber belajar yang sejalan untuk pokok soal kandang merpati pada subbab contoh: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal kandang merpati. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencoba kasus kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mencoba kasus kecil sebagai bekal menguasai soal kandang merpati.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal kandang merpati</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Di antara contoh dan membandingkan strategi, hanya subbab inilah yang menuntaskan mencoba kasus kecil dalam rangkaian soal kandang merpati.</li>
+    <li>Keterampilan menuntaskan "8 burung masuk 7 sangkar" dalam konteks soal kandang merpati sampai memperoleh kunci satu sangkar berisi sekurang-kurangnya 2 burung</li>
+    <li>Kewaspadaan terhadap kekeliruan khas mencoba kasus kecil pada soal kandang merpati — latihan "8 burung masuk 7 sangkar" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada soal kandang merpati umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal kandang merpati, mencoba kasus kecil pada soal kandang merpati dibahas lewat pengerjaan contohnya sendiri: Contoh pengerjaan: Contoh dalam percakapan: guru bertanya kepada Putri di teras rumah tetangga tentang 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Latihan p Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan Mencoba kasus kecil dengan menelusuri contoh dari langkah pertama sampai hasilnya, lalu buktikan penguasaanmu pada "8 burung masuk 7 sangkar" berkunci satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal kandang merpati yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh pengerjaan: Contoh dalam percakapan: guru bertanya kepada Putri di teras rumah tetangga tentang 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Latihan penutupnya: 8 burung masuk 7 sangkar Kunci: satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal kandang merpati dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mencoba kasus kecil pada soal kandang merpati dalam soal kandang merpati; batasnya tegas pada latihan "8 burung masuk 7 sangkar" berkunci satu sangkar berisi sekurang-kurangnya 2 burung. Pokok membandingkan strategi pada soal kandang merpati tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mencoba kasus kecil sebagai tekanan baru pada soal kandang merpati. Sumber belajar yang sejalan untuk pokok soal kandang merpati pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal kandang merpati. Pada akhir subbab, pembaca sanggup membedakan membandingkan strategi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal kandang merpati.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal kandang merpati</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "9 burung dan 7 sangkar dengan dua strategi" dalam konteks soal kandang merpati sampai memperoleh kunci pasti ada sangkar berisi sedikitnya 2 burung</li>
+    <li>Kebiasaan memeriksa kembali jawaban membandingkan strategi pada soal kandang merpati dengan jalan balik, terutama sesudah mengerjakan "9 burung dan 7 sangkar dengan dua strategi" yang berkunci pasti ada sangkar berisi sedikitnya 2 burung.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan strategi dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal kandang merpati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menguji bekerja mundur berarti menjalankan hasil awal yang ditemukan ke depan dengan operasi soal semula. Hasil ujungnya harus sama persis dengan keadaan akhir yang diberikan; selisih berapa pun menolak jawaban itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan strategi bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan strategi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan strategi kasus terburuk (susun sebaran yang paling menghindari pengulangan) dengan prinsip kandang merpati; pada contoh 13 siswa, kasus terburuk pun gagal menghindari bulan yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal kandang merpati diambil kasus yang memuat membandingkan strategi, lalu membandingkan strategi dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan strategi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan strategi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dua strategi: 13 siswa dan 12 bulan lahir diperiksa dengan strategi kasus terburuk (12 siswa pertama bisa berbeda bulan semua, siswa ke-13 pasti mengulang) dan dengan prinsip kandang merpati — keduanya menyimpulkan pasti ada bulan yang sama. Latihan: 9 burung dan 7 sangkar dengan dua strategi. Kunci: pasti ada sangkar berisi sedikitnya 2 burung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kandang merpati. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya membandingkan strategi pada soal kandang merpati; begitu pembahasan menyentuh menulis jawaban lengkap pada soal kandang merpati, wilayahnya berpindah ke subbab berikutnya dalam soal kandang merpati.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal kandang merpati dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari mencoba kasus kecil dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju membandingkan strategi sebagai tekanan baru pada soal kandang merpati. Sumber belajar yang sejalan untuk pokok soal kandang merpati pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan strategi, kekeliruan khas pembaca adalah tertukar antara membandingkan strategi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan khasnya ialah menyebut bulan atau sangkar tertentu yang pasti terisi dua; obatnya, prinsip ini hanya menjamin adanya, bukan menunjuk tempatnya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal kandang merpati</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal kandang merpati. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Fokus belajar tertuju pada Menulis jawaban lengkap di dalam Soal kandang merpati. Pembaca berlatih lewat "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan", membandingkan hasilnya dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung., dan mengulang hanya pada langkah yang menyimpang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal kandang merpati</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tidak ada pokok lain yang dicampurkan: subbab ini hanya mengurus Menulis jawaban lengkap pada Soal kandang merpati.</li>
+    <li>Dasarnya dirumuskan: Apa yang dimaksud menulis jawaban lengkap pada soal kandang merpati? Jawabannya bertumpu pada pengertian ini: Prinsip kandang merpati menyatakan bila benda lebih banyak daripada kotaknya, yang di dalam subbab menulis jawaban lengkap ditekankan secara khusus, sekurang-kurangnya satu kotak berisi lebih dari satu benda.</li>
+    <li>Pembuktian penguasaan diserahkan kepada latihan "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan" dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis jawaban lengkap sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal kandang merpati. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Apa yang dimaksud menulis jawaban lengkap pada soal kandang merpati? Jawabannya bertumpu pada pengertian ini: Prinsip kandang merpati menyatakan bila benda lebih banyak daripada kotaknya, yang di dalam subbab menulis jawaban lengkap ditekankan secara khusus, sekurang-kurangnya satu kotak berisi lebih dari satu benda. Contoh keadaannya ialah tiga belas siswa tidak mungkin semuanya berbeda bulan lahirnya, dan dari keadaan itulah pembaca melihat beda menulis jawaban lengkap dari subbab tetangganya. Di antara membandingkan strategi dan mengenali pola, hanya subbab inilah yang menuntaskan menulis jawaban lengkap dalam rangkaian soal kandang merpati.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis jawaban lengkap diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis jawaban lengkap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah menulis jawaban lengkap dapat ditulis bernomor: (1) baca persoalan soal kandang merpati dan tandai satuannya; (2) kerjakan sebagaimana contoh, yaitu 13 benda dimasukkan ke 12 kotak bulan; (3) uji pada latihan "8 burung masuk 7 sangkar."; (4) cocokkan dengan kunci satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis jawaban lengkap dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada menulis jawaban lengkap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis jawaban lengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis jawaban lengkap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan kelahiran; sekurang-kurangnya 2 siswa lahir pada bulan yang sama. Tulisannya berbunyi: 13 benda dimasukkan ke 12 kotak bulan. Di bawah catatan itu ia menambahkan latihan 8 burung masuk 7 sangkar. Kunci: satu sangkar berisi sekurang-kurangnya 2 burung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal kandang merpati. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menutup diri pada Menulis jawaban lengkap. Ia tidak merangkum seluruh Soal kandang merpati dan tidak memulai Mengenali pola walaupun keduanya berdekatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal kandang merpati untuk dipakai pada bab berikutnya, "Soal pola dan barisan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis jawaban lengkap sebagai bahan mentahnya.</p>
-
+  <p>Pada peta Soal kandang merpati, Menulis jawaban lengkap bukan pokok lepas; ia menyambung Membandingkan strategi dengan pokok berikutnya melalui pengertian yang sama-sama dipakai. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis jawaban lengkap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal kandang merpati. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Yang membuat Menulis jawaban lengkap gagal biasanya bukan hitungan besar, melainkan satu langkah kecil yang dilompati. Latihan "Catatan kerja Fajar di warung ibu selagi menyiapkan laporan kelompok: persoalannya ialah 13 siswa dan 12 bulan" diperiksa ulang pada langkah pertamanya sebelum hasilnya diterima.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2924,7 +2697,7 @@
 <details>
 <summary><h2>Bab 12: Soal pola dan barisan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui mengenali pola; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal pola dan barisan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Mengenali pola; Contoh pada soal pola dan barisan; Mencoba kasus kecil pada soal pola dan barisan; Membandingkan strategi pada soal pola dan barisan; Menulis jawaban lengkap pada soal pola dan barisan; penerapan Mengenali pola pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal pola dan barisan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengenali pola</h3></summary>
@@ -2932,215 +2705,181 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengenali pola secara tepat dalam rangkaian soal pola dan barisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengenali pola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengenali pola sebagai bekal menguasai soal pola dan barisan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengenali pola dalam soal pola dan barisan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menulis jawaban lengkap dan sebelum contoh, dan tekanan mengenali pola tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "barisan 5, 9, … suku berikutnya?" dalam konteks soal pola dan barisan sampai memperoleh kunci 13</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mengenali pola: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengenali pola sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — mengenali pola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal pola dan barisan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang dimaksud mengenali pola ialah pokok pada contoh subbab ini — Contoh: Sewaktu menyusun data untuk mading di pos ronda, Bima menerima tantangan barisan 4, 8, 12, … mempunyai beda 4; suku berikutnya 16. Ia menjawab tantangan itu langkah demi langkah: tia — dibedakan dari pokok contoh pada soal pola dan barisan yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengenali pola diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengenali pola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Singkatnya, mengenali pola dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 4 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengenali pola dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada mengenali pola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengenali pola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengenali pola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu menyusun data untuk mading di pos ronda, Bima menerima tantangan barisan 4, 8, 12, … mempunyai beda 4; suku berikutnya 16. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 4 dari suku sebelumnya. Tantangan penutupnya: barisan 5, 9, … suku berikutnya? Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal pola dan barisan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mengenali pola pada soal pola dan barisan dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan contoh pada soal pola dan barisan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengenali pola meletakkan bekal bagi seluruh rangkaian soal pola dan barisan. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengenali pola sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mengenali pola dalam rangkaian soal pola dan barisan. Sumber belajar yang sejalan untuk pokok soal pola dan barisan pada subbab mengenali pola: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal pola dan barisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal pola dan barisan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian soal pola dan barisan sebagaimana dipakai khusus oleh contoh</li>
+    <li>Keterampilan menuntaskan "barisan 7, 9, … suku berikutnya?" dalam konteks soal pola dan barisan sampai memperoleh kunci 11</li>
+    <li>Kewaspadaan terhadap kekeliruan khas contoh pada soal pola dan barisan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada soal pola dan barisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal pola dan barisan, contoh pada soal pola dan barisan dibahas lewat pengerjaan contohnya sendiri: Catatan kerja Fajar di teras rumah tetangga selagi menyiapkan laporan kelompok: persoalannya ialah barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Tulisannya berbunyi: tiap suku ditambah 2 d Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Singkatnya, contoh dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pola dan barisan yang memuat contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Catatan kerja Fajar di teras rumah tetangga selagi menyiapkan laporan kelompok: persoalannya ialah barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Tulisannya berbunyi: tiap suku ditambah 2 dari suku sebelumnya. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal pola dan barisan sebelum kegiatan lain dikerjakan. Di bawah catatan itu ia menambahkan latihan barisan 7, 9, … suku berikutnya? Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal pola dan barisan. Ruang subbab sebelumnya ("Mengenali pola") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada contoh pada soal pola dan barisan dalam soal pola dan barisan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok mencoba kasus kecil pada soal pola dan barisan tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengenali pola" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari mengenali pola dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju contoh sebagai tekanan baru pada soal pola dan barisan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal pola dan barisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencoba kasus kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mencoba kasus kecil secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal pola dan barisan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukan mencoba kasus kecil terhadap subbab sebelum dan sesudahnya dalam soal pola dan barisan</li>
+    <li>Keterampilan menuntaskan "barisan 8, 12, … suku ke-4" dalam konteks soal pola dan barisan sampai memperoleh kunci 20</li>
+    <li>Kebiasaan memeriksa kembali jawaban mencoba kasus kecil pada soal pola dan barisan dengan jalan balik, terutama sesudah mengerjakan "barisan 8, 12, … suku ke-4" yang berkunci 20.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada soal pola dan barisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mencoba kasus kecil pada soal pola dan barisan berarti pokok yang dikerjakan pada contoh berikut dalam soal pola dan barisan: Contoh: barisan 7, 11, 15, … mempunyai beda 4; suku berikutnya 19. Pengerjaan: tiap suku ditambah 4 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×4. Latihan: barisan 8, </p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada soal pola dan barisan, pengerjaan mencoba kasus kecil mengikuti alur contohnya sendiri: tiap suku ditambah 4 dari suku sebelumnya; sesudah itu latihan "barisan 8, 12, … suku ke-4" dikerjakan dan dicocokkan dengan kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pola dan barisan yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 7, 11, 15, … mempunyai beda 4; suku berikutnya 19. Pengerjaan: tiap suku ditambah 4 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×4. Latihan: barisan 8, 12, … suku ke-4. Kunci: 20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal pola dan barisan. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya mencoba kasus kecil pada soal pola dan barisan; begitu pembahasan menyentuh membandingkan strategi pada soal pola dan barisan, wilayahnya berpindah ke subbab berikutnya dalam soal pola dan barisan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah contoh, urutan soal pola dan barisan berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal pola dan barisan pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal pola dan barisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal pola dan barisan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "suku ke-10 pola 5, 8, 11 dengan dua strategi" dalam konteks soal pola dan barisan sampai memperoleh kunci 32</li>
+    <li>Ketelitian membedakan contoh dan latihan pada membandingkan strategi pada soal pola dan barisan: contoh memberi jalan, sedangkan "suku ke-10 pola 5, 8, 11 dengan dua strategi" menuntut pengerjaan baru berkunci 32.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal pola dan barisan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang dimaksud membandingkan strategi pada soal pola dan barisan ialah pokok pada contoh subbab ini — Contoh dua strategi: suku ke-10 pola 7, 9, 11 dicari dengan strategi melanjutkan suku satu per satu dan dengan rumus 7 + 9×2 — keduanya memberi 25. Latihan: suku ke-10 pola 5, 8, 11 dengan d — dibedakan dari pokok menulis jawaban lengkap pada soal pola dan barisan yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan strategi diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan strategi melanjutkan pola suku demi suku dengan rumus suku ke-n; pada contoh pola 7, 9, 11, kedua strategi bertemu pada suku ke-10 sebesar 25.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan strategi dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membandingkan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dua strategi: suku ke-10 pola 7, 9, 11 dicari dengan strategi melanjutkan suku satu per satu dan dengan rumus 7 + 9×2 — keduanya memberi 25. Latihan: suku ke-10 pola 5, 8, 11 dengan dua strategi. Kunci: 32, sebab 5 + 9×3 = 32.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal pola dan barisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membandingkan strategi pada soal pola dan barisan pada soal pola dan barisan dibatasi sampai pembaca menuntaskan latihan "suku ke-10 pola 5, 8, 11 dengan dua strategi" berkunci 32; bahasan menulis jawaban lengkap pada soal pola dan barisan dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan strategi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung mencoba kasus kecil yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke membandingkan strategi dalam rangkaian soal pola dan barisan. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal pola dan barisan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khasnya ialah melanjutkan pola tanpa memeriksa beda di tengah jalan; obatnya, beda harus tetap sama pada setiap langkah, dan rumus memeriksanya sekaligus.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal pola dan barisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal pola dan barisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis jawaban lengkap dengan tepat, sebagai bagian dari penguasaan soal pola dan barisan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal pola dan barisan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukan menulis jawaban lengkap terhadap subbab sebelum dan sesudahnya dalam soal pola dan barisan</li>
+    <li>Keterampilan menuntaskan "barisan 5, 8, … suku berikutnya?" dalam konteks soal pola dan barisan sampai memperoleh kunci 11</li>
+    <li>Kewaspadaan terhadap kekeliruan khas menulis jawaban lengkap pada soal pola dan barisan — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menulis jawaban lengkap, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal pola dan barisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal pola dan barisan, menulis jawaban lengkap pada soal pola dan barisan dibahas lewat pengerjaan contohnya sendiri: Contoh: Sewaktu merapikan catatan pelajaran di pos ronda, Fajar menerima tantangan barisan 4, 7, 10, … mempunyai beda 3; suku berikutnya 13. Ia menjawab tantangan itu langkah demi langkah: tiap suku d Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menulis jawaban lengkap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menulis jawaban lengkap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menulis jawaban lengkap pada rangkaian soal pola dan barisan bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 5, 8, … suku berikutnya?", dan diakhiri pencocokan dengan kunci 11 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pola dan barisan yang memuat menulis jawaban lengkap: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menulis jawaban lengkap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menulis jawaban lengkap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menulis jawaban lengkap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sewaktu merapikan catatan pelajaran di pos ronda, Fajar menerima tantangan barisan 4, 7, 10, … mempunyai beda 3; suku berikutnya 13. Ia menjawab tantangan itu langkah demi langkah: tiap suku ditambah 3 dari suku sebelumnya. Tantangan penutupnya: barisan 5, 8, … suku berikutnya? Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal pola dan barisan. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Mengenali pola pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menulis jawaban lengkap pada soal pola dan barisan dalam soal pola dan barisan; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok penerapan mengenali pola pada soal sehari-hari tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Mengenali pola pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung membandingkan strategi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis jawaban lengkap dalam rangkaian soal pola dan barisan. Sumber belajar yang sejalan untuk pokok soal pola dan barisan pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3150,44 +2889,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Mengenali pola pada soal sehari-hari secara tepat dalam rangkaian soal pola dan barisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Mengenali pola pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab penerapan mengenali pola pada soal sehari-hari pada soal pola dan barisan, pembaca mampu menangani pokok penerapan mengenali pola pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "barisan 7, 9, … suku berikutnya?" sampai memperoleh kunci 11.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Mengenali pola pada soal sehari-hari dalam soal pola dan barisan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Letak penerapan Mengenali pola pada soal sehari-hari di antara subbab-subbab soal pola dan barisan beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "barisan 10, 12, … suku ke-4" dalam konteks soal pola dan barisan sampai memperoleh kunci 16</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan mengenali pola pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "barisan 10, 12, … suku ke-4" yang berkunci 16.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Mengenali pola pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — penerapan Mengenali pola pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal pola dan barisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal pola dan barisan, penerapan mengenali pola pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Sewaktu mengukur keperluan lomba kelas di lapangan kampung, Nina menerima tantangan barisan 6, 8, 10, … mempunyai beda 2; suku berikutnya 12. Ia menjawab tantangan itu lang</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Mengenali pola pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Mengenali pola pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Singkatnya, penerapan Mengenali pola pada soal sehari-hari dikerjakan dengan membaca soal pola dan barisan, meniru alur contoh dari langkah tiap suku ditambah 2 dari suku sebelumnya, lalu membuktikan hasil lewat pengerjaan balik sebelum jawaban dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pola dan barisan yang memuat penerapan Mengenali pola pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada penerapan Mengenali pola pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Mengenali pola pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Mengenali pola pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan 9, 11, 13, … mempunyai beda 2; suku berikutnya 15. Pengerjaan: tiap suku ditambah 2 dari suku sebelumnya, dan suku ketiga diperiksa dari suku pertama ditambah 2×2. Latihan: barisan 10, 12, … suku ke-4. Kunci: 16.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal pola dan barisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada penerapan mengenali pola pada soal sehari-hari dalam soal pola dan barisan; pokok menyusun kemungkinan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Mengenali pola pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal pola dan barisan untuk dipakai pada bab berikutnya, "Soal uang dan kembalian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung menulis jawaban lengkap yang sudah dikuasai pembaca, lalu mengarah pada menyusun kemungkinan. Sumber belajar yang sejalan untuk pokok soal pola dan barisan pada subbab penerapan mengenali pola pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Mengenali pola pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada penerapan mengenali pola pada soal sehari-hari karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "barisan 10, 12, … suku ke-4" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 16.</p>
   </details>
 
 </details>
@@ -3195,7 +2915,7 @@
 <details>
 <summary><h2>Bab 13: Soal uang dan kembalian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyusun kemungkinan; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal uang dan kembalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyusun kemungkinan; Contoh pada soal uang dan kembalian; Mencoba kasus kecil pada soal uang dan kembalian; Membandingkan strategi pada soal uang dan kembalian; Menulis jawaban lengkap pada soal uang dan kembalian — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal uang dan kembalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyusun kemungkinan</h3></summary>
@@ -3203,221 +2923,234 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kemungkinan secara tepat dalam rangkaian soal uang dan kembalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun kemungkinan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyusun kemungkinan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun kemungkinan dalam soal uang dan kembalian</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah penerapan Mengenali pola pada soal sehari-hari dan sebelum contoh, dan tekanan menyusun kemungkinan tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "susun dua kemungkinan kembalian 400 rupiah dari keping 200, 100, dan 50" dalam konteks soal uang dan kembalian sampai memperoleh kunci misalnya 200+200 dan 200+100+100</li>
+    <li>Kewaspadaan terhadap kekeliruan khas menyusun kemungkinan — latihan "susun dua kemungkinan kembalian 400 rupiah dari keping 200, 100, dan 50" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci misalnya 200+200 dan 200+100+100.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun kemungkinan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — menyusun kemungkinan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal uang dan kembalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Strategi teka-teki pada olimpiade dimulai dengan menulis ruang kemungkinannya: semua pasangan bilangan yang memenuhi satu syarat termudah. Tebakan kemudian dipilih dari dalam ruang itu, bukan dari bilangan sembarang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun kemungkinan diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun kemungkinan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun kemungkinan susunan uang dari keping terbesar lebih dahulu, kurangkan, lalu lanjutkan ke keping lebih kecil; pada contoh kembalian 300, susunan dimulai 200+100.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun kemungkinan dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menyusun kemungkinan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun kemungkinan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun kemungkinan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kembalian 300 rupiah dari pembayaran 1.000 untuk harga 700 disusun kemungkinannya: 200+100, 100+100+100, dan 50×6. Latihan: susun dua kemungkinan kembalian 400 rupiah dari keping 200, 100, dan 50. Kunci: misalnya 200+200 dan 200+100+100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal uang dan kembalian. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menyusun kemungkinan dalam soal uang dan kembalian; batasnya tegas pada latihan "susun dua kemungkinan kembalian 400 rupiah dari keping 200, 100, dan 50" berkunci misalnya 200+200 dan 200+100+100. Pokok contoh pada soal uang dan kembalian tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun kemungkinan meletakkan bekal bagi seluruh rangkaian soal uang dan kembalian. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun kemungkinan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung penerapan Mengenali pola pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyusun kemungkinan dalam rangkaian soal uang dan kembalian. Sumber belajar yang sejalan untuk pokok soal uang dan kembalian pada subbab menyusun kemungkinan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun kemungkinan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal uang dan kembalian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khas menyusun kemungkinan uang ialah mengulang susunan yang sama dengan urutan berbeda; obatnya, susun selalu dari keping terbesar ke terkecil supaya tiap susunan tercatat sekali.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal uang dan kembalian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai Contoh berarti sanggup berpindah dari contoh menuju latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng" tanpa mengganti cara di tengah jalan; kunci 250 = 200+50. menjadi penanda penguasaan itu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal uang dan kembalian</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dari pengertian menuju penerapan, urutan subbab ini ialah: pahami Contoh lewat rumusan "Pokok ini ditegaskan lagi dari sisi susunan pecahan uang agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama."</li>
+    <li>Terapkan rumusan itu pada latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng".</li>
+    <li>Nyatakan selesai hanya bila kunci 250 = 200+50. diperoleh dan dapat dijelaskan kembali.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (contoh) diurai lebih dulu, sebab kekeliruan pada soal uang dan kembalian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Contoh pada soal uang dan kembalian berarti pokok yang dikerjakan pada contoh berikut dalam soal uang dan kembalian: Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai be</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur contoh pada rangkaian soal uang dan kembalian bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "kembalian dari 500 untuk harga 250.", dan diakhiri pencocokan dengan kunci 250 = 200+50 serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai berikut: kembalian disusun dari pecahan terbesar yang tersedia. Contoh pada subbab ini dipilih sebagai wakil paling jelas dari soal uang dan kembalian sebelum kegiatan lain dikerjakan. Soal sejajar untuk latihan ialah kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal uang dan kembalian. Ruang subbab sebelumnya ("Menyusun kemungkinan") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas akhirnya ialah kunci 250 = 200+50. pada latihan Contoh; melampaui itu berarti memasuki Mencoba kasus kecil yang bukan urusan subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kemungkinan" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
-
+  <p>Pembaca yang selesai dari Menyusun kemungkinan memakai bekal itu di sini, dan hasil Contoh yang tuntas menjadi bekal memasuki Mencoba kasus kecil. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal uang dan kembalian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan penutup pada subbab ini ialah berhenti sesudah contoh dan menganggap latihan pasti sama. Latihan "Contoh: Bayangkan Putri di halaman sekolah selagi membantu pekerjaan rumah menghadapi membayar 650 rupiah deng" tetap harus dikerjakan; kunci 250 = 200+50. adalah buktinya.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal uang dan kembalian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencoba kasus kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mencoba kasus kecil dengan tepat, sebagai bagian dari penguasaan soal uang dan kembalian.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal uang dan kembalian</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengapa mencoba kasus kecil ditempatkan pada rangkaian soal uang dan kembalian dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "kembalian dari 500 untuk harga 250." dalam konteks soal uang dan kembalian sampai memperoleh kunci 250 = 200+50</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mencoba kasus kecil pada soal uang dan kembalian: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencoba kasus kecil dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada soal uang dan kembalian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud mencoba kasus kecil pada soal uang dan kembalian ialah pokok pada contoh subbab ini — Contoh: Bayangkan Sinta di pos ronda selagi menyusun data untuk mading menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan seba — dibedakan dari pokok membandingkan strategi pada soal uang dan kembalian yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencoba kasus kecil bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencoba kasus kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mencoba kasus kecil dalam soal uang dan kembalian, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari kembalian disusun dari pecahan terbesar yang tersedia — kemudian menguji diri pada "kembalian dari 500 untuk harga 250." yang jawabannya 250 = 200+50.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal uang dan kembalian diambil kasus yang memuat mencoba kasus kecil, lalu mencoba kasus kecil dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencoba kasus kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencoba kasus kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sinta di pos ronda selagi menyusun data untuk mading menghadapi membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Penyelesaiannya berjalan sebagai berikut: kembalian disusun dari pecahan terbesar yang tersedia. Soal sejajar untuk latihan ialah kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal uang dan kembalian. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mencoba kasus kecil pada soal uang dan kembalian pada soal uang dan kembalian dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan membandingkan strategi pada soal uang dan kembalian dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal uang dan kembalian dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari contoh dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mencoba kasus kecil sebagai tekanan baru pada soal uang dan kembalian. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal uang dan kembalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan strategi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan strategi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal uang dan kembalian</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kembalian dihitung dengan pengurangan langsung dan dengan menambah naik menuju uang bayar.</li>
+    <li>Lompatan naik melewati bilangan bulat terdekat, misalnya 37 menuju 40 lalu 50 ribu. Keterampilan itu diuji pada latihan "kembalian 75 ribu untuk harga 49 ribu." berkunci 26 ribu.</li>
+    <li>Kedua jalan dipilih menurut lompatan yang paling mudah terlihat oleh penghitung.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan strategi dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal uang dan kembalian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Strategi uang dibandingkan antara menghitung kembalian dengan pengurangan langsung dan dengan menambah naik dari harga ke uang yang dibayarkan. Untuk harga 37 ribu dibayar 50 ribu, menambah naik 37 ke 40 lalu ke 50 memberi 13 ribu yang sama dengan 50 - 37.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan strategi bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan strategi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung kembalian dengan mengurangi harga dari uang bayar, hitung kembali dengan lompatan naik menuju uang bayar, dan pakai jalan kedua hanya bila lompatannya lebih mudah terlihat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal uang dan kembalian diambil kasus yang memuat membandingkan strategi, lalu membandingkan strategi dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan strategi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan strategi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: harga 68 ribu dibayar 100 ribu; pengurangan memberi 32 ribu dan lompatan 68 ke 70 ke 100 juga 32 ribu. Latihan: kembalian 75 ribu untuk harga 49 ribu. Kunci: 26 ribu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal uang dan kembalian. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batasnya hanya membandingkan dua cara kembalian uang kertas. Menghitung banyak koin paling sedikit dan kembalian bersisa pecahan kecil tidak masuk perbandingan ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal uang dan kembalian dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Uang sekolah dan uang jajan menjadi latihan strategi: soal yang sama memperlihatkan bahwa strategi dapat dipilih sesudah ciri angkanya terlihat. Sumber belajar yang sejalan untuk pokok soal uang dan kembalian pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan strategi, kekeliruan khas pembaca adalah tertukar antara membandingkan strategi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khasnya ialah menjumlahkan lompatan naik tanpa mencatatnya. Harga 68 ribu menuju 100 ribu adalah 2 ribu lalu 30 ribu, total 32 ribu; melupakan lompatan pertama menghasilkan kembalian yang kurang.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal uang dan kembalian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal uang dan kembalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal uang dan kembalian</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Letak menulis jawaban lengkap di antara subbab-subbab soal uang dan kembalian beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "kembalian dari 500 untuk harga 250" dalam konteks soal uang dan kembalian sampai memperoleh kunci 250 = 200+50</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada soal uang dan kembalian dengan jalan balik, terutama sesudah mengerjakan "kembalian dari 500 untuk harga 250" yang berkunci 250 = 200+50.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis jawaban lengkap sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menulis jawaban lengkap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal uang dan kembalian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis jawaban lengkap pada soal uang dan kembalian berarti pokok yang dikerjakan pada contoh berikut dalam soal uang dan kembalian: Contoh berbentuk cerita: Bima beraktivitas menimbang bahan prakarya di kios fotokopi dan memperoleh soal membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Ia menulis langk</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis jawaban lengkap diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis jawaban lengkap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan terbalik untuk memeriksa menulis jawaban lengkap: mulai dari kunci 250 = 200+50, telusuri kembali langkah contoh pada soal uang dan kembalian, dan pastikan latihan "kembalian dari 500 untuk harga 250" memang menuntut langkah yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis jawaban lengkap dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis jawaban lengkap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis jawaban lengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis jawaban lengkap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Bima beraktivitas menimbang bahan prakarya di kios fotokopi dan memperoleh soal membayar 650 rupiah dengan uang 1.000 menghasilkan kembalian 350 = 200+100+50. Ia menulis langkahnya dengan teliti: kembalian disusun dari pecahan terbesar yang tersedia. Latihan penutup untuknya: kembalian dari 500 untuk harga 250. Kunci: 250 = 200+50.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal uang dan kembalian. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada soal uang dan kembalian; begitu pembahasan menyentuh membaca gambar, wilayahnya berpindah ke subbab berikutnya dalam soal uang dan kembalian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal uang dan kembalian untuk dipakai pada bab berikutnya, "Soal luas dan keliling". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis jawaban lengkap sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung membandingkan strategi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menulis jawaban lengkap dalam rangkaian soal uang dan kembalian. Sumber belajar yang sejalan untuk pokok soal uang dan kembalian pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3426,7 +3159,7 @@
 <details>
 <summary><h2>Bab 14: Soal luas dan keliling</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui membaca gambar; Contoh; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal luas dan keliling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Membaca gambar; Contoh pada soal luas dan keliling; Mencoba kasus kecil pada soal luas dan keliling; Membandingkan strategi pada soal luas dan keliling; Menulis jawaban lengkap pada soal luas dan keliling; penerapan Membaca gambar pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Membaca gambar — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal luas dan keliling sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membaca gambar</h3></summary>
@@ -3434,216 +3167,210 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca gambar secara tepat dalam rangkaian soal luas dan keliling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sesudah mempelajari Membaca gambar pada Soal luas dan keliling, pembaca sanggup menyelesaikan latihan "Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 1" dan membuktikan sendiri bahwa kunci 84 cm persegi; 38 cm. memang tercapai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca gambar dalam soal luas dan keliling</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti subbab ini dirumuskan begini: Pengertian yang bekerja pada membaca gambar ialah ini: Soal luas dan keliling pada olimpiade sering menyembunyikan bangun gabungan yang harus dipecah menjadi persegi dan persegi panjang.</li>
+    <li>Latihan pengujinya berbunyi "Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 1" dengan kunci 84 cm persegi; 38 cm.</li>
+    <li>Kedudukannya menjembatani Menulis jawaban lengkap menuju Contoh di dalam Soal luas dan keliling.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca gambar dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — membaca gambar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal luas dan keliling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membaca gambar berarti pokok yang dikerjakan pada contoh berikut dalam soal luas dan keliling: Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 13 cm kali 6 cm luasnya 78 cm persegi dan kelilingnya 38 cm. Ia menanganinya begini: luas p</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca gambar bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca gambar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membaca gambar dalam soal luas dan keliling, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari luas panjang kali lebar, keliling dua kali jumlah keduanya — kemudian menguji diri pada "12 kali 7 luas dan keliling." yang jawabannya 84 cm persegi; 38 cm.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal luas dan keliling diambil kasus yang memuat membaca gambar, lalu membaca gambar dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca gambar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Eko sedang menyiapkan laporan kelompok di halaman sekolah ketika menjumpai persoalan persegi panjang 13 cm kali 6 cm luasnya 78 cm persegi dan kelilingnya 38 cm. Ia menanganinya begini: luas panjang kali lebar, keliling dua kali jumlah keduanya. Sesudah itu ia berlatih dengan 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal luas dan keliling dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkupnya berhenti pada Membaca gambar dalam Soal luas dan keliling. Pokok Contoh sengaja diserahkan kepada subbab sesudahnya, sedangkan pengulangan Menulis jawaban lengkap tidak dibuka kembali di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca gambar meletakkan bekal bagi seluruh rangkaian soal luas dan keliling. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal luas dan keliling dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari Menulis jawaban lengkap dibawa masuk, lalu diarahkan khusus menuju Membaca gambar; dari sini jalan belajar berlanjut ke Contoh dalam Soal luas dan keliling. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh</h3></summary>
+  <summary><h3>B. Contoh pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian soal luas dan keliling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa contoh dengan tepat, sebagai bagian dari penguasaan soal luas dan keliling.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam soal luas dan keliling</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hal pertama yang ditegaskan pada contoh: pengertian pokoknya dalam soal luas dan keliling</li>
+    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>
+    <li>Ketelitian membedakan contoh dan latihan pada contoh pada soal luas dan keliling: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal luas dan keliling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud contoh pada soal luas dan keliling ialah pokok pada contoh subbab ini — Contoh: Putri sedang menyiapkan laporan kelompok di perpustakaan kecil ketika menjumpai persoalan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm. Ia menanganinya  — dibedakan dari pokok mencoba kasus kecil pada soal luas dan keliling yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tata kerja contoh pada soal luas dan keliling dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah luas panjang kali lebar, keliling dua kali jumlah keduanya dijalankan, dan hasilnya diperiksa balik sebelum ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Putri sedang menyiapkan laporan kelompok di perpustakaan kecil ketika menjumpai persoalan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26 cm. Ia menanganinya begini: luas panjang kali lebar, keliling dua kali jumlah keduanya. Kedudukan contoh di sini ialah jembatan: sesudah contoh soal luas dan keliling ini dipahami, kegiatan berikutnya dikerjakan tanpa bimbingan penuh. Sesudah itu ia berlatih dengan 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan keliling. Ruang subbab sebelumnya ("Membaca gambar") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup contoh pada soal luas dan keliling pada soal luas dan keliling dibatasi sampai pembaca menuntaskan latihan "latihan pada subbab ini" berkunci kunci yang tertulis; bahasan mencoba kasus kecil pada soal luas dan keliling dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca gambar" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung membaca gambar yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke contoh dalam rangkaian soal luas dan keliling. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian soal luas dan keliling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencoba kasus kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam soal luas dan keliling</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian soal luas dan keliling sebagaimana dipakai khusus oleh mencoba kasus kecil</li>
+    <li>Keterampilan menuntaskan "keliling persegi sisi 6" dalam konteks soal luas dan keliling sampai memperoleh kunci 24; 38 cm</li>
+    <li>Kewaspadaan terhadap kekeliruan khas mencoba kasus kecil pada soal luas dan keliling — latihan "keliling persegi sisi 6" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 24.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — mencoba kasus kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal luas dan keliling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kasus kecil pada luas memakai persegi bersisi 1, 2, 3 yang luasnya 1, 4, 9. Dari kasus kecil itu pola kuadrat luas terlihat sebelum bangun besar pada soal sebenarnya dihitung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung luas bangun terkecil lebih dulu, naikkan ukurannya satu tingkat, catat pola luasnya, dan pakai pola itu untuk memeriksa bangun soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal luas dan keliling yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kasus kecil: persegi sisi 1, 2, 3 luasnya 1, 4, 9; persegi sisi 6 pada soal luasnya 36 mengikuti pola kuadrat. Pengerjaan: 6×6 = 36. Latihan: keliling persegi sisi 6. Kunci: 24.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan keliling. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada mencoba kasus kecil pada soal luas dan keliling dalam soal luas dan keliling; batasnya tegas pada latihan "keliling persegi sisi 6" berkunci 24. Pokok membandingkan strategi pada soal luas dan keliling tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah contoh, urutan soal luas dan keliling berlanjut ke mencoba kasus kecil; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab mencoba kasus kecil: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian soal luas dan keliling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca yang menuntaskan membandingkan strategi pada soal luas dan keliling diharapkan sanggup bekerja sendiri pada soal luas dan keliling: ia menyelesaikan "latihan pada subbab ini" dan mencocokkannya dengan kunci kunci yang tertulis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam soal luas dan keliling</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah membandingkan strategi pada soal luas dan keliling pada soal luas dan keliling, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan menuntaskan "persegi panjang 9×4 dengan dua strategi" dalam konteks soal luas dan keliling sampai memperoleh kunci luas 36 dan keliling 26; 38 cm</li>
+    <li>Ketelitian membedakan contoh dan latihan pada membandingkan strategi pada soal luas dan keliling: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut hitungan baru berkunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan strategi dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal luas dan keliling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang dimaksud membandingkan strategi pada soal luas dan keliling di sini ialah pokok yang tampak pada contoh subbab ini — Contoh tanya-jawab: “Bagaimana menyelesaikan di kios fotokopi, Dedi yang tengah menyiapkan laporan kelompok diminta menuntaskan persegi panjang 7 cm kali 6 cm luasnya 42 cm persegi dan kelilingnya 26  — dan pengertian itu tidak dicampur dengan pokok menulis jawaban lengkap pada soal luas dan keliling maupun mencoba kasus kecil pada soal luas dan keliling.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan strategi bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan strategi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan strategi menghitung petak satuan dengan rumus luas dan keliling; pada contoh 8×5, petak dan rumus sama-sama memberi luas 40 dan keliling 26.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal luas dan keliling diambil kasus yang memuat membandingkan strategi, lalu membandingkan strategi dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan strategi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan strategi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dua strategi: luas persegi panjang 8×5 dihitung dengan strategi petak satuan (menghitung 40 petak) dan dengan rumus panjang×lebar — keduanya 40, sedangkan kelilingnya 2×(8+5) = 26. Latihan: persegi panjang 9×4 dengan dua strategi. Kunci: luas 36 dan keliling 26.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal luas dan keliling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membandingkan strategi pada soal luas dan keliling pada soal luas dan keliling dibatasi sampai latihan berkunci kunci yang tertulis; bahasan menulis jawaban lengkap pada soal luas dan keliling dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal luas dan keliling dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Hasil membandingkan strategi pada soal luas dan keliling dipakai lagi pada menulis jawaban lengkap pada soal luas dan keliling dan berdiri di atas bekal mencoba kasus kecil pada soal luas dan keliling. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab membandingkan strategi pada soal luas dan keliling: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan strategi, kekeliruan khas pembaca adalah tertukar antara membandingkan strategi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan khasnya ialah tertukar antara luas dan keliling, misalnya menjawab 26 untuk luas; obatnya, luas menghitung petak di dalam, keliling menjumlah sisi di sekeliling.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>E. Menulis jawaban lengkap pada soal luas dan keliling</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian soal luas dan keliling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap pada soal luas dan keliling dalam rangkaian soal luas dan keliling tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam soal luas dan keliling</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menulis jawaban lengkap pada soal luas dan keliling: pengertian, pengerjaan, dan pemeriksaannya di dalam soal luas dan keliling.</li>
+    <li>Keterampilan menuntaskan "12 kali 7 luas dan keliling." dalam konteks soal luas dan keliling sampai memperoleh kunci 84 cm persegi; 38 cm</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada soal luas dan keliling dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal luas dan keliling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menulis jawaban lengkap pada soal luas dan keliling berarti pokok yang dikerjakan pada contoh berikut dalam soal luas dan keliling: Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaik Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menulis jawaban lengkap pada soal luas dan keliling: tiru pengerjaan contohnya (Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaik), terapkan langkah yang sama pada latihan "latihan pada subbab ini", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal luas dan keliling diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di taman dekat rumah, Bagas yang tengah memeriksa ukuran peralatan diminta menuntaskan persegi panjang 10 cm kali 6 cm luasnya 60 cm persegi dan kelilingnya 32 cm. Cara menyelesaikannya: luas panjang kali lebar, keliling dua kali jumlah keduanya. Latihan lanjutannya berbunyi 12 kali 7 luas dan keliling. Kunci: 84 cm persegi; 38 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan keliling. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Membaca gambar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menulis jawaban lengkap pada soal luas dan keliling saja; begitu pembahasan menyentuh penerapan membaca gambar pada soal sehari-hari, wilayahnya berpindah ke subbab berikutnya dalam soal luas dan keliling.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membaca gambar pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal luas dan keliling dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah membandingkan strategi pada soal luas dan keliling, pembahasan bergerak ke menulis jawaban lengkap pada soal luas dan keliling dan hasilnya menjadi modal memasuki penerapan membaca gambar pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab menulis jawaban lengkap pada soal luas dan keliling: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   </details>
 
   <details>
@@ -3652,44 +3379,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membaca gambar pada soal sehari-hari secara tepat dalam rangkaian soal luas dan keliling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Membaca gambar pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membaca gambar pada soal sehari-hari sebagai bekal menguasai soal luas dan keliling.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membaca gambar pada soal sehari-hari dalam soal luas dan keliling</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian yang menjadi tumpuan penerapan Membaca gambar pada soal sehari-hari dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "denah 9 m × 5 m; baca dan hitung luas serta kelilingnya" dalam konteks soal luas dan keliling sampai memperoleh kunci luas 45 m² dan keliling 28 m; 38 cm</li>
+    <li>Kewaspadaan terhadap kekeliruan khas penerapan membaca gambar pada soal sehari-hari — latihan "denah 9 m × 5 m; baca dan hitung luas serta kelilingnya" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci luas 45 m² dan keliling 28 m.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Membaca gambar pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (penerapan Membaca gambar pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada soal luas dan keliling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batas peringkat pada soal gabungan adalah pengingat bab-bab yang sudah dipelajari saja yang boleh dipakai. Bila soal campuran menuntut cara yang belum dipelajari, carilah jalan lain dari dalam peringkat soal itu sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Membaca gambar pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Membaca gambar pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca panjang dan lebar dari gambar lebih dahulu, tuliskan satuannya, baru hitung luas dan keliling; pada contoh denah 12×6, luas 72 m² dan keliling 36 m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal luas dan keliling yang memuat penerapan Membaca gambar pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada penerapan Membaca gambar pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Membaca gambar pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Membaca gambar pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh membaca gambar: denah persegi panjang 12 m × 6 m dibaca panjang dan lebarnya dari gambar, luasnya 72 m² dan kelilingnya 36 m. Latihan: denah 9 m × 5 m; baca dan hitung luas serta kelilingnya. Kunci: luas 45 m² dan keliling 28 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan keliling. Ruang subbab sebelumnya ("Menulis jawaban lengkap") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Membaca gambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada penerapan membaca gambar pada soal sehari-hari dalam soal luas dan keliling; batasnya tegas pada latihan "denah 9 m × 5 m; baca dan hitung luas serta kelilingnya" berkunci luas 45 m² dan keliling 28 m. Pokok pemeriksaan hasil pekerjaan tentang membaca gambar tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, penerapan Membaca gambar pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Membaca gambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menulis jawaban lengkap, urutan soal luas dan keliling berlanjut ke penerapan Membaca gambar pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab penerapan membaca gambar pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Membaca gambar pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khas membaca gambar ialah tertukar sisi yang berdekatan dengan sisi yang berhadapan; obatnya, tandai panjang dan lebar pada gambar sebelum menghitung.</p>
   </details>
 
   <details>
@@ -3698,44 +3406,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Membaca gambar secara tepat dalam rangkaian soal luas dan keliling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Membaca gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Membaca gambar tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Membaca gambar dalam soal luas dan keliling</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kedudukan pemeriksaan hasil pekerjaan tentang Membaca gambar terhadap subbab sebelum dan sesudahnya dalam soal luas dan keliling</li>
+    <li>Keterampilan menuntaskan "periksa klaim luas persegi panjang 6×4 adalah 20" dalam konteks soal luas dan keliling sampai memperoleh kunci klaim salah; 38 cm</li>
+    <li>Kebiasaan memeriksa kembali jawaban pemeriksaan hasil pekerjaan tentang membaca gambar dengan jalan balik, terutama sesudah mengerjakan "periksa klaim luas persegi panjang 6×4 adalah 20" yang berkunci klaim salah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Membaca gambar sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Membaca gambar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal luas dan keliling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menulis semua peringkat berarti jawaban akhir memuat urutan bab yang dipakai dan hasil antara tiap babnya. Pembaca dapat mengikuti jalan yang ditempuh peringkat demi peringkat tanpa menebak pintasan yang terlewat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Membaca gambar diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Membaca gambar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa klaim luas dengan menghitung ulang panjang×lebar dan membandingkannya dengan keliling 2×(panjang+lebar); pada contoh persegi sisi 7, luas 49 dan keliling 28 tidak boleh tertukar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Membaca gambar dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pemeriksaan hasil pekerjaan tentang Membaca gambar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Membaca gambar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Membaca gambar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh pemeriksaan: klaim luas persegi sisi 7 adalah 28 ditolak, sebab 28 adalah kelilingnya; luas yang benar 49. Latihan: periksa klaim luas persegi panjang 6×4 adalah 20. Kunci: klaim salah; luasnya 24 dan 20 adalah kelilingnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal luas dan keliling. Ruang subbab sebelumnya ("penerapan Membaca gambar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya pemeriksaan hasil pekerjaan tentang membaca gambar; begitu pembahasan menyentuh menuliskan langkah, wilayahnya berpindah ke subbab berikutnya dalam soal luas dan keliling.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Membaca gambar pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Membaca gambar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal luas dan keliling untuk dipakai pada bab berikutnya, "Menulis jawaban olimpiade". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Membaca gambar sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari penerapan Membaca gambar pada soal sehari-hari dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju pemeriksaan hasil pekerjaan tentang Membaca gambar sebagai tekanan baru pada soal luas dan keliling. Sumber belajar yang sejalan untuk pokok soal luas dan keliling pada subbab pemeriksaan hasil pekerjaan tentang membaca gambar: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Membaca gambar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal luas dan keliling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khasnya ialah memakai rumus keliling untuk luas; obatnya, luas selalu mengalikan dua sisi yang berdekatan dan satuannya persegi.</p>
   </details>
 
 </details>
@@ -3743,7 +3432,7 @@
 <details>
 <summary><h2>Bab 15: Menulis jawaban olimpiade</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menuliskan langkah; Memberi alasan tiap langkah; Menulis jawaban lengkap; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis jawaban olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menuliskan langkah; Memberi alasan tiap langkah; Menulis jawaban lengkap pada menulis jawaban olimpiade; Membandingkan strategi pada menulis jawaban olimpiade; Memeriksa langkah pada menulis jawaban olimpiade; penerapan Menuliskan langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis jawaban olimpiade sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menuliskan langkah</h3></summary>
@@ -3751,44 +3440,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan langkah secara tepat dalam rangkaian menulis jawaban olimpiade. Pada akhir subbab, pembaca sanggup membedakan menuliskan langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menulis jawaban olimpiade.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menuliskan langkah secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menuliskan langkah dalam menulis jawaban olimpiade</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hal pertama yang ditegaskan pada menuliskan langkah: pengertian pokoknya dalam menulis jawaban olimpiade</li>
+    <li>Keterampilan menuntaskan "syarat tersembunyi "sisa 2 bila dibagi 5"" dalam konteks menulis jawaban olimpiade sampai memperoleh kunci bilangan berbentuk 5k+2</li>
+    <li>Ketelitian membedakan contoh dan latihan pada menuliskan langkah: contoh memberi jalan, sedangkan "syarat tersembunyi "sisa 2 bila dibagi 5"" menuntut pengerjaan baru berkunci bilangan berbentuk 5k+2.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menuliskan langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis jawaban olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca soal olimpiade berarti membedakan yang diketahui, yang ditanyakan, dan syarat tersembunyi di dalamnya. Syarat tersembunyi, misalnya bilangan harus bulat, sering menjadi penentu jawaban yang sesungguhnya dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan langkah bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Garisbawahi bilangan yang diketahui, lingkari yang ditanyakan, dan tuliskan syarat tersembunyi yang tersirat dari kata-kata soal pada baris terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis jawaban olimpiade diambil kasus yang memuat menuliskan langkah, lalu menuliskan langkah dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: "kelereng dibagikan sama rata ke 6 anak, lebihnya tidak ada" menyembunyikan syarat jumlah kelereng adalah kelipatan 6. Pengerjaan: syarat itu tidak tertulis sebagai angka tetapi menentukan kandidatnya. Latihan: syarat tersembunyi "sisa 2 bila dibagi 5". Kunci: bilangan berbentuk 5k+2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis jawaban olimpiade. Ruang subbab berikutnya ("Memberi alasan tiap langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menuliskan langkah pada menulis jawaban olimpiade dibatasi sampai pembaca menuntaskan latihan "syarat tersembunyi "sisa 2 bila dibagi 5"" berkunci bilangan berbentuk 5k+2; bahasan memberi alasan tiap langkah dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menuliskan langkah meletakkan bekal bagi seluruh rangkaian menulis jawaban olimpiade. Ke depan, hasilnya diteruskan ke "Memberi alasan tiap langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis jawaban olimpiade dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari pemeriksaan hasil pekerjaan tentang Membaca gambar dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menuliskan langkah sebagai tekanan baru pada menulis jawaban olimpiade. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab menuliskan langkah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan langkah, kekeliruan khas pembaca adalah tertukar antara menuliskan langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas menuliskan langkah adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "syarat tersembunyi "sisa 2 bila dibagi 5"" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci bilangan berbentuk 5k+2.</p>
   </details>
 
   <details>
@@ -3797,179 +3467,126 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memberi alasan tiap langkah secara tepat dalam rangkaian menulis jawaban olimpiade. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memberi alasan tiap langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memberi alasan tiap langkah dengan tepat, sebagai bagian dari penguasaan menulis jawaban olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memberi alasan tiap langkah dalam menulis jawaban olimpiade</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kedudukannya khas: subbab ini berdiri sesudah menuliskan langkah dan sebelum menulis jawaban lengkap, dan tekanan memberi alasan tiap langkah tidak dibahas oleh keduanya.</li>
+    <li>Keterampilan menuntaskan "ceritakan kembali 30 dibagi 5 sama rata" dalam konteks menulis jawaban olimpiade sampai memperoleh kunci tiap bagian 6</li>
+    <li>Kewaspadaan terhadap kekeliruan khas memberi alasan tiap langkah — latihan "ceritakan kembali 30 dibagi 5 sama rata" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci tiap bagian 6.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memberi alasan tiap langkah, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memberi alasan tiap langkah) diurai lebih dulu, sebab kekeliruan pada menulis jawaban olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memahami soal olimpiade berarti dapat menceritakan kembali soalnya dengan kata-kata sendiri tanpa mengubah satu pun bilangan dan syaratnya. Siswa yang belum dapat menceritakan kembali belum siap memilih strategi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memberi alasan tiap langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memberi alasan tiap langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tutup soal, ceritakan kembali isinya dengan kalimat sendiri, buka soal, dan cocokkan bilangan serta syarat pada ceritamu dengan teks aslinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menulis jawaban olimpiade yang memuat memberi alasan tiap langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada memberi alasan tiap langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memberi alasan tiap langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memberi alasan tiap langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: soal "24 permen untuk 6 anak sama rata" diceritakan kembali "setiap anak mendapat permen sama banyak dari 24 permen" — bilangan 24 dan 6 tidak berubah. Latihan: ceritakan kembali 30 dibagi 5 sama rata. Kunci: tiap bagian 6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis jawaban olimpiade. Ruang subbab sebelumnya ("Menuliskan langkah") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memberi alasan tiap langkah dalam menulis jawaban olimpiade; batasnya tegas pada latihan "ceritakan kembali 30 dibagi 5 sama rata" berkunci tiap bagian 6. Pokok menulis jawaban lengkap pada menulis jawaban olimpiade tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan langkah" sebagai bekal masuk; tanpa bekal itu, memberi alasan tiap langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung menuliskan langkah yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memberi alasan tiap langkah dalam rangkaian menulis jawaban olimpiade. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab memberi alasan tiap langkah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memberi alasan tiap langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan yang kerap muncul pada memberi alasan tiap langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "ceritakan kembali 30 dibagi 5 sama rata" dari syarat soalnya, lalu cocokkan dengan kunci tiap bagian 6.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>C. Menulis jawaban lengkap pada menulis jawaban olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian menulis jawaban olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis jawaban lengkap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis jawaban lengkap dengan tepat, sebagai bagian dari penguasaan menulis jawaban olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam menulis jawaban olimpiade</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian yang menjadi tumpuan menulis jawaban lengkap dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "daftar untuk 40 dibagi 8 anak" dalam konteks menulis jawaban olimpiade sampai memperoleh kunci ditanyakan bagian tiap anak</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada menulis jawaban olimpiade dengan jalan balik, terutama sesudah mengerjakan "daftar untuk 40 dibagi 8 anak" yang berkunci ditanyakan bagian tiap anak.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — menulis jawaban lengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menulis jawaban olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menentukan yang diketahui dan ditanyakan adalah pasangan daftar yang selalu ditulis sebelum strategi dipilih. Daftar yang diketahui memuat bilangan beserta satuannya; daftar ditanyakan memuat satu kalimat pertanyaan tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca soal dua kali, tulis daftar "diketahui" bernomor dengan satuan lengkap, tulis satu baris "ditanyakan", dan baru sesudah itu pilih strategi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis jawaban olimpiade diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: diketahui 5 kotak, 8 permen per kotak; ditanyakan jumlah seluruh permen — strategi perkalian dipilih dari daftar itu. Pengerjaan: daftar mendahului strategi, bukan sebaliknya. Latihan: daftar untuk 40 dibagi 8 anak. Kunci: ditanyakan bagian tiap anak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menulis jawaban olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memberi alasan tiap langkah") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada menulis jawaban olimpiade; begitu pembahasan menyentuh membandingkan strategi pada menulis jawaban olimpiade, wilayahnya berpindah ke subbab berikutnya dalam menulis jawaban olimpiade.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memberi alasan tiap langkah" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis jawaban olimpiade dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari memberi alasan tiap langkah dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju menulis jawaban lengkap sebagai tekanan baru pada menulis jawaban olimpiade. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada menulis jawaban olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian menulis jawaban olimpiade. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membandingkan strategi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam menulis jawaban olimpiade</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Letak membandingkan strategi di antara subbab-subbab menulis jawaban olimpiade beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "perkecil 240÷30 menjadi pembagian bilangan puluhan" dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 24÷3 = 8</li>
+    <li>Ketelitian membedakan contoh dan latihan pada membandingkan strategi pada menulis jawaban olimpiade: contoh memberi jalan, sedangkan "perkecil 240÷30 menjadi pembagian bilangan puluhan" menuntut pengerjaan baru berkunci 24÷3 = 8.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membandingkan strategi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menulis jawaban olimpiade, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menguji jawaban olimpiade dengan soal yang lebih mudah berarti mengganti bilangan besar dengan bilangan kecil yang strukturnya sama. Cara kerja yang benar harus tetap menghasilkan jawaban wajar pada versi kecilnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kecilkan bilangan soal dengan struktur tetap, kerjakan versi kecil dengan cara yang sama, dan periksa langkahnya menghasilkan jawaban yang dapat diverifikasi langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menulis jawaban olimpiade yang memuat membandingkan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada membandingkan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bagi 12 kelereng ke 3 anak (masing-masing 4, terverifikasi) menjadi ujian cara untuk bagi 1.200 ke 30 anak (40). Pengerjaan: cara pembagian sama, skala berbeda. Latihan: perkecil 240÷30 menjadi pembagian bilangan puluhan. Kunci: 24÷3 = 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menulis jawaban olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis jawaban lengkap") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membandingkan strategi pada menulis jawaban olimpiade pada menulis jawaban olimpiade dibatasi sampai pembaca menuntaskan latihan "perkecil 240÷30 menjadi pembagian bilangan puluhan" berkunci 24÷3 = 8; bahasan memeriksa langkah pada menulis jawaban olimpiade dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menulis jawaban lengkap, urutan menulis jawaban olimpiade berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab membandingkan strategi: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan strategi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jebakan khas membandingkan strategi pada menulis jawaban olimpiade adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "perkecil 240÷30 menjadi pembagian bilangan puluhan" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci 24÷3 = 8.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada menulis jawaban olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian menulis jawaban olimpiade. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa langkah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah dalam menulis jawaban olimpiade</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian menulis jawaban olimpiade sebagaimana dipakai khusus oleh memeriksa langkah</li>
+    <li>Keterampilan menuntaskan "tulis alasan 1+…+10 = 55." dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 5 pasang berjumlah 11</li>
+    <li>Kewaspadaan terhadap kekeliruan khas memeriksa langkah pada menulis jawaban olimpiade — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menulis jawaban olimpiade, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menulis jawaban olimpiade, memeriksa langkah pada menulis jawaban olimpiade dibahas lewat pengerjaan contohnya sendiri: Contoh: Nina sedang membantu pekerjaan rumah di dapur rumah ketika menjumpai persoalan contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Ia menangan Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa langkah bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa langkah dalam menulis jawaban olimpiade, urutannya ialah memahami persoalan, menjalankan pengerjaan contoh tanpa melompat — dimulai dari alasan pasangan ditulis, bukan hanya hasil akhir — kemudian menguji diri pada "tulis alasan 1+…+10 = 55." yang jawabannya 5 pasang berjumlah 11.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menulis jawaban olimpiade diambil kasus yang memuat memeriksa langkah, lalu memeriksa langkah dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Nina sedang membantu pekerjaan rumah di dapur rumah ketika menjumpai persoalan contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Ia menanganinya begini: alasan pasangan ditulis, bukan hanya hasil akhir. Pada memeriksa langkah, pekerjaan menulis jawaban olimpiade diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Sesudah itu ia berlatih dengan tulis alasan 1+…+10 = 55. Kunci: 5 pasang berjumlah 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menulis jawaban olimpiade. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Menuliskan langkah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memeriksa langkah pada menulis jawaban olimpiade dalam menulis jawaban olimpiade; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok penerapan menuliskan langkah pada soal sehari-hari tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menuliskan langkah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menulis jawaban olimpiade dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung membandingkan strategi yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke memeriksa langkah dalam rangkaian menulis jawaban olimpiade. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan yang kerap muncul pada memeriksa langkah pada menulis jawaban olimpiade ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syarat soalnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>
   </details>
 
   <details>
@@ -3978,52 +3595,40 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menuliskan langkah pada soal sehari-hari secara tepat dalam rangkaian menulis jawaban olimpiade. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menuliskan langkah pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan menuliskan langkah pada soal sehari-hari dalam rangkaian menulis jawaban olimpiade tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "latihan pada subbab ini" berkunci kunci yang tertulis sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menuliskan langkah pada soal sehari-hari dalam menulis jawaban olimpiade</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah penerapan menuliskan langkah pada soal sehari-hari: pengertian, pengerjaan, dan pemeriksaannya di dalam menulis jawaban olimpiade.</li>
+    <li>Keterampilan menuntaskan "jumlah 1+2+…+40" dalam konteks menulis jawaban olimpiade sampai memperoleh kunci 820</li>
+    <li>Kebiasaan memeriksa kembali jawaban penerapan menuliskan langkah pada soal sehari-hari dengan jalan balik, terutama sesudah mengerjakan "latihan pada subbab ini" yang berkunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menuliskan langkah pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (penerapan Menuliskan langkah pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menulis jawaban olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>penerapan Menuliskan langkah pada soal sehari-hari berarti pokok yang dikerjakan pada contoh berikut dalam menulis jawaban olimpiade: Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menuliskan langkah pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menuliskan langkah pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan menuliskan langkah pada soal sehari-hari: tiru pengerjaan contohnya (Contoh: Perhatikan persoalan berikut: contoh jawaban: 1+2+…+20 = 210 sebab 10 pasang awal-akhir masing-masing berjumlah 21 dan 10×21 = 210. Penyelesaiannya berjalan sebagai berikut: alasan pasangan di), terapkan langkah yang sama pada latihan "jumlah 1+2+…+40", lalu cocokkan hasilnya dengan kunci kunci yang tertulis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menulis jawaban olimpiade yang memuat penerapan Menuliskan langkah pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada penerapan Menuliskan langkah pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menuliskan langkah pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menuliskan langkah pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jumlah 1+2+…+30 dihitung dengan pasangan awal-akhir: 15 pasang × 31 = 465. Pengerjaan: tiap pasangan berjumlah 31 dan banyaknya separuh dari 30. Latihan: jumlah 1+2+…+40. Kunci: 820.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menulis jawaban olimpiade. Ruang subbab sebelumnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah penerapan menuliskan langkah pada soal sehari-hari saja; begitu pembahasan menyentuh salah membaca soal, wilayahnya berpindah ke subbab berikutnya dalam menulis jawaban olimpiade.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa langkah" sebagai bekal masuk; tanpa bekal itu, penerapan Menuliskan langkah pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menulis jawaban olimpiade untuk dipakai pada bab berikutnya, "Kesalahan lazim di olimpiade". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah memeriksa langkah pada menulis jawaban olimpiade, pembahasan bergerak ke penerapan menuliskan langkah pada soal sehari-hari dan hasilnya menjadi modal memasuki salah membaca soal. Sumber belajar yang sejalan untuk pokok menulis jawaban olimpiade pada subbab penerapan menuliskan langkah pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menuliskan langkah pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada penerapan menuliskan langkah pada soal sehari-hari karena terburu-buru menebak hasil sebelum langkah contoh dipahami; karena itu latihan "jumlah 1+2+…+40" dikerjakan langkah demi langkah dan dicocokkan dengan kunci 820.</p>
   </details>
 
 </details>
 
 <details>
+</details>
+
+
+
+<details>
 <summary><h2>Bab 16: Kesalahan lazim di olimpiade</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui salah membaca soal; Menghitung ganda; Mencoba kasus kecil; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim di olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Salah membaca soal; Menghitung ganda; Mencoba kasus kecil pada kesalahan lazim di olimpiade; Membandingkan strategi pada kesalahan lazim di olimpiade; Memeriksa langkah pada kesalahan lazim di olimpiade — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim di olimpiade sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah membaca soal</h3></summary>
@@ -4031,40 +3636,28 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah membaca soal secara tepat dalam rangkaian kesalahan lazim di olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup salah membaca soal sebagai bekal menguasai kesalahan lazim di olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah membaca soal dalam kesalahan lazim di olimpiade</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Letak salah membaca soal di antara subbab-subbab kesalahan lazim di olimpiade beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "barisan 5, 9, … suku ke-4." sampai memperoleh kunci 17</li>
+    <li>Kewaspadaan terhadap kekeliruan khas salah membaca soal — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah membaca soal, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — salah membaca soal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim di olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada kesalahan lazim di olimpiade, salah membaca soal dibahas lewat pengerjaan contohnya sendiri: Contoh: Bayangkan Fajar di kelas seusai pelajaran selagi menyiapkan laporan kelompok menghadapi barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku t Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah membaca soal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah membaca soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tata kerja salah membaca soal dibaca dari contohnya: mula-mula soal ditangani sebagaimana bunyi persoalannya, lalu langkah suku berikutnya 17 dijalankan, dan hasilnya diperiksa balik. Latihan "barisan 5, 9, … suku ke-4." menjadi bukti penguasaan karena kuncinya 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim di olimpiade yang memuat salah membaca soal: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada salah membaca soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah membaca soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah membaca soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Fajar di kelas seusai pelajaran selagi menyiapkan laporan kelompok menghadapi barisan 5, 9, 13, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 17. Soal sejajar untuk latihan ialah barisan 5, 9, … suku ke-4. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim di olimpiade. Ruang subbab berikutnya ("Menghitung ganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup salah membaca soal pada kesalahan lazim di olimpiade berhenti sebelum pokok menghitung ganda; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah membaca soal meletakkan bekal bagi seluruh rangkaian kesalahan lazim di olimpiade. Ke depan, hasilnya diteruskan ke "Menghitung ganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah penerapan Menuliskan langkah pada soal sehari-hari, urutan kesalahan lazim di olimpiade berlanjut ke salah membaca soal; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4074,179 +3667,122 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung ganda secara tepat dalam rangkaian kesalahan lazim di olimpiade. Pada akhir subbab, pembaca sanggup membedakan menghitung ganda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim di olimpiade.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menghitung ganda sebagai bekal menguasai kesalahan lazim di olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung ganda dalam kesalahan lazim di olimpiade</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa menghitung ganda ditempatkan pada rangkaian kesalahan lazim di olimpiade dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "periksa klaim suku ke-6 barisan 11, 16, … ialah 31" dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci klaim salah; suku ke-6 ialah 36; suku ke-6 ialah 36</li>
+    <li>Kebiasaan memeriksa kembali jawaban menghitung ganda dengan jalan balik, terutama sesudah mengerjakan "periksa klaim suku ke-6 barisan 11, 16, … ialah 31" yang berkunci klaim salah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung ganda, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menghitung ganda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim di olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sebelum menghitung ganda dikerjakan, pengertian kesalahan lazim di olimpiade berikut perlu dipegang: Bab kesalahan lazim soal olimpiade dasar mengumpulkan kekeliruan yang paling sering terjadi dan memperlihatkan pembetulan serta pemeriksaan yang menyertainya. Bila pengertian itu diterapkan, muncullah keadaan seperti kesalahan pada soal olimpiade dasar dibetulkan dengan memeriksa syarat soal lebih dulu; di situlah letak khas menghitung ganda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung ganda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung ganda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa klaim pada menghitung ganda dengan menghitung suku yang diminta dari beda tetapnya: suku ke-n ialah suku pertama ditambah (n−1) kali beda, lalu bandingkan hasilnya dengan klaim; pada contoh, suku ke-5 barisan 8, 12, … ialah 24, bukan 20.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim di olimpiade yang memuat menghitung ganda: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada menghitung ganda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung ganda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung ganda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh klaim yang keliru: barisan 8, 12, … disebut bersuku ke-5 sebesar 20; klaim itu berhenti satu suku terlalu dini. Pengerjaan: bedanya 4, sehingga suku ke-5 ialah 8 + 4×4 = 24. Latihan: periksa klaim suku ke-6 barisan 11, 16, … ialah 31. Kunci: klaim salah; suku ke-6 ialah 36, sebab 11 + 5×5 = 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim di olimpiade. Ruang subbab sebelumnya ("Salah membaca soal") dan subbab berikutnya ("Mencoba kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menghitung ganda; begitu pembahasan menyentuh mencoba kasus kecil pada kesalahan lazim di olimpiade, wilayahnya berpindah ke subbab berikutnya dalam kesalahan lazim di olimpiade.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah membaca soal" sebagai bekal masuk; tanpa bekal itu, menghitung ganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencoba kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah salah membaca soal, urutan kesalahan lazim di olimpiade berlanjut ke menghitung ganda; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok kesalahan lazim di olimpiade pada subbab menghitung ganda: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ganda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khas pada menghitung ganda ialah berhenti satu suku terlalu dini, seperti menyebut 20 sebagai suku ke-5 barisan 8, 12, …; obatnya, kalikan beda dengan (n−1), bukan dengan n−2, sebelum menambah suku pertama.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mencoba kasus kecil</h3></summary>
+  <summary><h3>C. Mencoba kasus kecil pada kesalahan lazim di olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba kasus kecil secara tepat dalam rangkaian kesalahan lazim di olimpiade. Pada akhir subbab, pembaca sanggup membedakan mencoba kasus kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim di olimpiade.</p>
-
+  <p>Pembaca diharapkan bisa mencoba kasus kecil dengan tepat, sebagai bagian dari penguasaan kesalahan lazim di olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencoba kasus kecil dalam kesalahan lazim di olimpiade</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Letak mencoba kasus kecil di antara subbab-subbab kesalahan lazim di olimpiade beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "barisan 7, 11, … suku ke-4." sampai memperoleh kunci 19</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mencoba kasus kecil pada kesalahan lazim di olimpiade: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba kasus kecil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mencoba kasus kecil) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim di olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud mencoba kasus kecil pada kesalahan lazim di olimpiade ialah pokok pada contoh subbab ini — Contoh dalam kisah: di dapur rumah, Rina yang tengah mengukur keperluan lomba kelas diminta menuntaskan barisan 7, 11, 15, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan di — dibedakan dari pokok membandingkan strategi pada kesalahan lazim di olimpiade yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur pada mencoba kasus kecil bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 7, 11, … suku ke-4.", dan diakhiri pencocokan dengan kunci 19 serta pengerjaan balik khas kesalahan lazim di olimpiade.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim di olimpiade yang memuat mencoba kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada mencoba kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di dapur rumah, Rina yang tengah mengukur keperluan lomba kelas diminta menuntaskan barisan 7, 11, 15, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Cara menyelesaikannya: suku berikutnya 19. Latihan lanjutannya berbunyi barisan 7, 11, … suku ke-4. Kunci: 19.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim di olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung ganda") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah mencoba kasus kecil dalam bingkai kesalahan lazim di olimpiade; kelanjutan berupa membandingkan strategi dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung ganda" sebagai bekal masuk; tanpa bekal itu, mencoba kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung menghitung ganda yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke mencoba kasus kecil dalam rangkaian kesalahan lazim di olimpiade. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada kesalahan lazim di olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian kesalahan lazim di olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan strategi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa membandingkan strategi dengan tepat, sebagai bagian dari penguasaan kesalahan lazim di olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam kesalahan lazim di olimpiade</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hal pertama yang ditegaskan pada membandingkan strategi: pengertian pokoknya dalam kesalahan lazim di olimpiade</li>
+    <li>Keterampilan menuntaskan "periksa klaim jumlah 1 sampai 20 adalah 200 dengan dua strategi" sampai memperoleh kunci klaim salah</li>
+    <li>Kewaspadaan terhadap kekeliruan khas membandingkan strategi pada kesalahan lazim di olimpiade — latihan "periksa klaim jumlah 1 sampai 20 adalah 200 dengan dua strategi" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci klaim salah.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan strategi, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membandingkan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim di olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada kesalahan lazim di olimpiade, membandingkan strategi pada kesalahan lazim di olimpiade dibahas lewat pengerjaan contohnya sendiri: Contoh dua strategi: klaim jumlah 1 sampai 10 adalah 50 diperiksa dengan strategi pasangan awal-akhir (5 pasang × 11 = 55) dan dengan penjumlahan berurutan — keduanya 55, jadi klaim salah. Latihan: pe Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan strategi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan strategi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan strategi pasangan awal-akhir dengan penjumlahan berurutan untuk memeriksa klaim jumlah berurutan; pada contoh, kedua strategi sepakat 55 sehingga klaim 50 ditolak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim di olimpiade yang memuat membandingkan strategi: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada membandingkan strategi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan strategi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan strategi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dua strategi: klaim jumlah 1 sampai 10 adalah 50 diperiksa dengan strategi pasangan awal-akhir (5 pasang × 11 = 55) dan dengan penjumlahan berurutan — keduanya 55, jadi klaim salah. Latihan: periksa klaim jumlah 1 sampai 20 adalah 200 dengan dua strategi. Kunci: klaim salah; jumlahnya 210, sebab 10 pasang × 21 = 210.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim di olimpiade. Ruang subbab sebelumnya ("Mencoba kasus kecil") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membandingkan strategi pada kesalahan lazim di olimpiade berhenti sebelum pokok memeriksa langkah; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba kasus kecil" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah mencoba kasus kecil, urutan kesalahan lazim di olimpiade berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan strategi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khasnya ialah memeriksa klaim dengan cara yang sama seperti cara klaim itu dibuat; obatnya, selalu sediakan strategi kedua yang jalannya berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada kesalahan lazim di olimpiade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian kesalahan lazim di olimpiade. Pada akhir subbab, pembaca sanggup membedakan memeriksa langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim di olimpiade.</p>
-
+  <p>Di akhir subbab memeriksa langkah pada kesalahan lazim di olimpiade pada kesalahan lazim di olimpiade, pembaca mampu menangani pokok memeriksa langkah pada kesalahan lazim di olimpiade secara mandiri, dibuktikan dengan menuntaskan latihan "latihan pada subbab ini" sampai memperoleh kunci kunci yang tertulis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah dalam kesalahan lazim di olimpiade</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <ul>
+    <ul>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah memeriksa langkah pada kesalahan lazim di olimpiade sebagaimana dipakai dalam kesalahan lazim di olimpiade, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan menuntaskan "barisan 5, 7, … suku ke-4." dalam konteks kesalahan lazim di olimpiade sampai memperoleh kunci 11</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada memeriksa langkah pada kesalahan lazim di olimpiade — latihan "latihan pada subbab ini" wajib dihitung sendiri sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
+  </ul>
+  </ul>
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim di olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim di olimpiade, memeriksa langkah pada kesalahan lazim di olimpiade dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Bayangkan Eko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangg</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan memeriksa langkah pada kesalahan lazim di olimpiade mengikuti alur contoh subbab ini: Contoh: Bayangkan Eko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaianny Sesudah langkah itu dikuasai, uji diri pada latihan "latihan pada subbab ini" dan berhenti hanya bila kunci kunci yang tertulis tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada memeriksa langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Eko di teras rumah tetangga selagi memeriksa ukuran peralatan menghadapi barisan 5, 7, 9, … dikerjakan dengan aturan tambah 2 sampai suku yang diminta dan diperiksa pada suku tetangganya. Penyelesaiannya berjalan sebagai berikut: suku berikutnya 11. Pada memeriksa langkah, pekerjaan kesalahan lazim di olimpiade diperiksa dari satuan yang tertulis, bukan hanya dari bilangan akhirnya. Soal sejajar untuk latihan ialah barisan 5, 7, … suku ke-4. Kunci: 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim di olimpiade. Ruang subbab sebelumnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memeriksa langkah pada kesalahan lazim di olimpiade dalam kesalahan lazim di olimpiade; pokok menyiapkan soal sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim di olimpiade untuk dipakai pada bab berikutnya, "Simulasi olimpiade kelas". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung membandingkan strategi pada kesalahan lazim di olimpiade yang sudah dikuasai pembaca, lalu mengarah pada menyiapkan soal. Sumber belajar yang sejalan untuk pokok kesalahan lazim di olimpiade pada subbab memeriksa langkah pada kesalahan lazim di olimpiade: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim di olimpiade. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan yang kerap muncul pada memeriksa langkah pada kesalahan lazim di olimpiade ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syaratnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>
   </details>
 
 </details>
@@ -4254,7 +3790,7 @@
 <details>
 <summary><h2>Bab 17: Simulasi olimpiade kelas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui menyiapkan soal; Mengatur waktu; Membahas bersama; Menulis jawaban lengkap. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan simulasi olimpiade kelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Menyiapkan soal; Mengatur waktu; Membahas bersama; Menulis jawaban lengkap pada simulasi olimpiade kelas; Memeriksa langkah pada simulasi olimpiade kelas; penerapan Menyiapkan soal pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan simulasi olimpiade kelas sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menyiapkan soal</h3></summary>
@@ -4262,40 +3798,48 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyiapkan soal secara tepat dalam rangkaian simulasi olimpiade kelas. Pada akhir subbab, pembaca sanggup membedakan menyiapkan soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam simulasi olimpiade kelas.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menyiapkan soal secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyiapkan soal dalam simulasi olimpiade kelas</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Letak menyiapkan soal di antara subbab-subbab simulasi olimpiade kelas beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "baris untuk kata "sisa pembagian"" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci penalaran modular/sisa</li>
+    <li>Kebiasaan memeriksa kembali jawaban menyiapkan soal dengan jalan balik, terutama sesudah mengerjakan "baris untuk kata "sisa pembagian"" yang berkunci penalaran modular/sisa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyiapkan soal sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menyiapkan soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simulasi olimpiade kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Matriks keputusan pada peringkat campuran olimpiade adalah tabel yang memilih strategi menurut ciri soal: ada kata "sisa", pakai modular; ada "paling sedikit pasti", pakai prinsip sarang merpati. Pemilihan strategi dibaca dari tabel, bukan dihafal urutannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyiapkan soal diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyiapkan soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Baca kata kunci pada soal, cari baris ciri itu pada tabel keputusan, dan ambil strategi yang tertulis pada baris tersebut sebelum mulai menghitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyiapkan soal dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menyiapkan soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyiapkan soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyiapkan soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: soal berbunyi "paling sedikit pasti ada dua yang sama" — baris merpati pada tabel menunjuk prinsip sarang merpati sebagai strateginya. Pengerjaan: ciri dibaca dulu, strategi menyusul. Latihan: baris untuk kata "sisa pembagian". Kunci: penalaran modular/sisa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam simulasi olimpiade kelas. Ruang subbab berikutnya ("Mengatur waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menyiapkan soal; begitu pembahasan menyentuh mengatur waktu, wilayahnya berpindah ke subbab berikutnya dalam simulasi olimpiade kelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyiapkan soal meletakkan bekal bagi seluruh rangkaian simulasi olimpiade kelas. Ke depan, hasilnya diteruskan ke "Mengatur waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyiapkan soal sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung memeriksa langkah yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke menyiapkan soal dalam rangkaian simulasi olimpiade kelas. Sumber belajar yang sejalan untuk pokok simulasi olimpiade kelas pada subbab menyiapkan soal: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4305,40 +3849,47 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengatur waktu secara tepat dalam rangkaian simulasi olimpiade kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengatur waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengatur waktu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengatur waktu dalam simulasi olimpiade kelas</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian yang menjadi tumpuan mengatur waktu dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "4 soal dalam 20 menit" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci 5 menit tiap soal</li>
+    <li>Ketelitian membedakan contoh dan latihan pada mengatur waktu: contoh memberi jalan, sedangkan "4 soal dalam 20 menit" menuntut pengerjaan baru berkunci 5 menit tiap soal.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengatur waktu, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — mengatur waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simulasi olimpiade kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang dimaksud mengatur waktu ialah pokok pada contoh subbab ini — Contoh berbentuk cerita: Fajar beraktivitas mengatur jadwal piket di gudang kecil sekolah dan memperoleh soal contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bil — dibedakan dari pokok membahas bersama yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengatur waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengatur waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada simulasi olimpiade kelas, pengerjaan mengatur waktu mengikuti alur contohnya sendiri: batas waktu dibagi banyak soal untuk mengatur laju; sesudah itu latihan "4 soal dalam 20 menit" dikerjakan dan dicocokkan dengan kunci 5 menit tiap soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simulasi olimpiade kelas yang memuat mengatur waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada mengatur waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengatur waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengatur waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Fajar beraktivitas mengatur jadwal piket di gudang kecil sekolah dan memperoleh soal contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi rata. Ia menulis langkahnya dengan teliti: batas waktu dibagi banyak soal untuk mengatur laju. Latihan penutup untuknya: 4 soal dalam 20 menit. Kunci: 5 menit tiap soal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini simulasi olimpiade kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyiapkan soal") dan subbab berikutnya ("Membahas bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup mengatur waktu pada simulasi olimpiade kelas dibatasi sampai pembaca menuntaskan latihan "4 soal dalam 20 menit" berkunci 5 menit tiap soal; bahasan membahas bersama dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyiapkan soal" sebagai bekal masuk; tanpa bekal itu, mengatur waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membahas bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari menyiapkan soal dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju mengatur waktu sebagai tekanan baru pada simulasi olimpiade kelas. Sumber belajar yang sejalan untuk pokok simulasi olimpiade kelas pada subbab mengatur waktu: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4348,133 +3899,130 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membahas bersama secara tepat dalam rangkaian simulasi olimpiade kelas. Pada akhir subbab, pembaca sanggup membedakan membahas bersama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam simulasi olimpiade kelas.</p>
-
+  <p>Pembaca diarahkan menguasai Membahas bersama dalam lingkungan Simulasi olimpiade kelas: bukan menghafal bunyinya, melainkan memakai pengertiannya pada latihan "ciri pengesah untuk soal kelompok sama besar." sampai cocok dengan kunci FPB.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membahas bersama dalam simulasi olimpiade kelas</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Berbeda dari Mengatur waktu, tekanan di sini terletak sepenuhnya pada Membahas bersama.</li>
+    <li>Pengertian yang dipakai: Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB. Keterampilan itu diuji pada latihan "ciri pengesah untuk soal kelompok sama besar." berkunci FPB.</li>
+    <li>Ukurannya ialah latihan "ciri pengesah untuk soal kelompok sama besar" yang berkunci FPB.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membahas bersama sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (membahas bersama) diurai lebih dulu, sebab kekeliruan pada simulasi olimpiade kelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB. Pembahasan berhenti pada alasan yang sesuai ciri soal, bukan pada siapa yang menjawab paling cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membahas bersama diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membahas bersama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis dua jawaban yang berbeda di papan, minta tiap penanggung jawab menyebutkan ciri soal yang dipakai, dan cocokan ciri itu dengan pertanyaan soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membahas bersama dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada membahas bersama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membahas bersama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membahas bersama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh bahasan: soal lampu bersama dijawab 24 oleh kelompok KPK dan 12 oleh kelompok FPB; ciri "bersama lagi" menegaskan KPK 24, bukan FPB untuk 6 dan 8 detik. Latihan: ciri pengesah untuk soal kelompok sama besar. Kunci: FPB.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini simulasi olimpiade kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengatur waktu") dan subbab berikutnya ("Menulis jawaban lengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di sini hanya Membahas bersama yang diuraikan. Begitu pembahasan menyentuh Menulis jawaban lengkap, uraian berhenti karena pokok itu mempunyai tempatnya sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengatur waktu" sebagai bekal masuk; tanpa bekal itu, membahas bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis jawaban lengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membahas bersama sebagai bahan mentahnya.</p>
-
+  <p>Sesudah Mengatur waktu dikuasai, Membahas bersama menjadi tekanan berikutnya; penguasaan subbab ini menjadi modal memasuki Menulis jawaban lengkap. Sumber belajar yang sejalan untuk pokok simulasi olimpiade kelas pada subbab membahas bersama: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membahas bersama rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam simulasi olimpiade kelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pada Membahas bersama, pembaca kerap melompat dari pengertian menuju jawaban. Obatnya ialah kembali ke rumusan "Membahas simulasi bersama berarti jawaban yang berbeda dibuka alasannya di depan kelas: satu kelompok menjelaskan mengapa memilih KPK, kelompok lain mengapa FPB." lalu mengerjakan latihan "ciri pengesah untuk soal kelompok sama besar" langkah demi langkah.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Menulis jawaban lengkap</h3></summary>
+  <summary><h3>D. Menulis jawaban lengkap pada simulasi olimpiade kelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis jawaban lengkap secara tepat dalam rangkaian simulasi olimpiade kelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis jawaban lengkap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis jawaban lengkap dengan tepat, sebagai bagian dari penguasaan simulasi olimpiade kelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis jawaban lengkap dalam simulasi olimpiade kelas</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian yang menjadi tumpuan menulis jawaban lengkap dan bedanya dari pokok tetangga</li>
+    <li>Keterampilan menuntaskan "apakah KPK(4, 6) = 12 bersisa 2 bila dibagi 6?" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci tidak</li>
+    <li>Kebiasaan memeriksa kembali jawaban menulis jawaban lengkap pada simulasi olimpiade kelas dengan jalan balik, terutama sesudah mengerjakan "apakah KPK(4, 6) = 12 bersisa 2 bila dibagi 6?" yang berkunci tidak.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis jawaban lengkap dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menulis jawaban lengkap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simulasi olimpiade kelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menguji matriks keputusan berarti menjalankan satu soal pada dua baris strategi yang berdekatan dan memeriksa hasilnya. Baris yang memberi jawaban mustahil ditandai supaya tidak dipilih lagi untuk ciri soal tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis jawaban lengkap bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis jawaban lengkap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ambil satu soal, kerjakan dengan strategi dari dua baris yang mirip, bandingkan jawaban keduanya, dan tandai baris yang jawabannya melanggar syarat soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi simulasi olimpiade kelas diambil kasus yang memuat menulis jawaban lengkap, lalu menulis jawaban lengkap dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis jawaban lengkap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis jawaban lengkap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bilangan yang dibagi 4 bersisa 3 dan dibagi 6 bersisa 5 adalah 23, sebab 23 = 5×4 + 3 = 3×6 + 5; jalan KPK memberi 24, tetapi 24 = 6×4 + 0 melanggar syarat sisa, jadi baris KPK ditandai keliru untuk ciri ini. Latihan: apakah KPK(4, 6) = 12 bersisa 2 bila dibagi 6? Kunci: tidak, bersisa 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam simulasi olimpiade kelas. Ruang subbab sebelumnya ("Membahas bersama") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini hanya menulis jawaban lengkap pada simulasi olimpiade kelas; begitu pembahasan menyentuh memeriksa langkah pada simulasi olimpiade kelas, wilayahnya berpindah ke subbab berikutnya dalam simulasi olimpiade kelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membahas bersama" sebagai bekal masuk; tanpa bekal itu, menulis jawaban lengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan simulasi olimpiade kelas dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah membahas bersama, urutan simulasi olimpiade kelas berlanjut ke menulis jawaban lengkap; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan untuk pokok simulasi olimpiade kelas pada subbab menulis jawaban lengkap: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada simulasi olimpiade kelas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian simulasi olimpiade kelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa langkah dengan tepat, sebagai bagian dari penguasaan simulasi olimpiade kelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah dalam simulasi olimpiade kelas</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kedudukan memeriksa langkah terhadap subbab sebelum dan sesudahnya dalam simulasi olimpiade kelas</li>
+    <li>Keterampilan menuntaskan "alasan langkah 240/60 = 4" dalam konteks simulasi olimpiade kelas sampai memperoleh kunci waktu = jarak dibagi kecepatan</li>
+    <li>Ketelitian membedakan contoh dan latihan pada memeriksa langkah pada simulasi olimpiade kelas: contoh memberi jalan, sedangkan "alasan langkah 240/60 = 4" menuntut pengerjaan baru berkunci waktu = jarak dibagi kecepatan.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa langkah) diurai lebih dulu, sebab kekeliruan pada simulasi olimpiade kelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Memeriksa langkah sesudah simulasi berarti urutan pengerjaan dibaca mundur dari jawaban menuju soal. Langkah pertama yang tidak dapat dijelaskan dari langkah sebelumnya ditandai sebagai tempat latihan berikutnya dimulai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis jawaban akhir, tanyakan alasan langkah terakhir, mundur satu langkah demi satu langkah sambil mencatat langkah yang tidak beralasan, dan berhenti pada langkah rapuh pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada memeriksa langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jawaban KPK 24 ditelusur mundur ke daftar kelipatan 6 dan 8; bila daftar berhenti pada 12 dan 16 tanpa kelipatan bersama, langkah daftarlah yang rapuh. Latihan: alasan langkah 240/60 = 4. Kunci: waktu = jarak dibagi kecepatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini simulasi olimpiade kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis jawaban lengkap") dan subbab berikutnya ("penerapan Menyiapkan soal pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup memeriksa langkah pada simulasi olimpiade kelas pada simulasi olimpiade kelas dibatasi sampai pembaca menuntaskan latihan "alasan langkah 240/60 = 4" berkunci waktu = jarak dibagi kecepatan; bahasan penerapan menyiapkan soal pada soal sehari-hari dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis jawaban lengkap" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menyiapkan soal pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari menulis jawaban lengkap dipakai lagi di sini; dari bekal itu pembahasan bergerak menuju memeriksa langkah sebagai tekanan baru pada simulasi olimpiade kelas. Sumber belajar yang sejalan untuk pokok simulasi olimpiade kelas pada subbab memeriksa langkah: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam simulasi olimpiade kelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas memeriksa langkah pada simulasi olimpiade kelas adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "alasan langkah 240/60 = 4" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci waktu = jarak dibagi kecepatan.</p>
   </details>
 
   <details>
@@ -4483,44 +4031,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menyiapkan soal pada soal sehari-hari secara tepat dalam rangkaian simulasi olimpiade kelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Menyiapkan soal pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Menyiapkan soal pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan simulasi olimpiade kelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menyiapkan soal pada soal sehari-hari dalam simulasi olimpiade kelas</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berbeda dari memeriksa langkah yang mendahuluinya, subbab ini menekankan penerapan Menyiapkan soal pada soal sehari-hari; sesudahnya barulah soal cepat dikerjakan.</li>
+    <li>Keterampilan menuntaskan "4 soal dalam 20 menit." dalam konteks simulasi olimpiade kelas sampai memperoleh kunci 5 menit tiap soal</li>
+    <li>Kewaspadaan terhadap kekeliruan khas penerapan menyiapkan soal pada soal sehari-hari — latihan "latihan pada subbab ini" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menyiapkan soal pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (penerapan Menyiapkan soal pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada simulasi olimpiade kelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada simulasi olimpiade kelas, penerapan menyiapkan soal pada soal sehari-hari dibahas lewat pengerjaan contohnya sendiri: Contoh dalam kisah: di kelas seusai pelajaran, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi Pengertian itu yang dipakai pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menyiapkan soal pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menyiapkan soal pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penerapan Menyiapkan soal pada soal sehari-hari pada rangkaian simulasi olimpiade kelas bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "4 soal dalam 20 menit.", dan diakhiri pencocokan dengan kunci 5 menit tiap soal serta pengerjaan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simulasi olimpiade kelas yang memuat penerapan Menyiapkan soal pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada penerapan Menyiapkan soal pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menyiapkan soal pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menyiapkan soal pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: di kelas seusai pelajaran, Nina yang tengah menyiapkan laporan kelompok diminta menuntaskan contoh simulasi: 5 soal dikerjakan dalam 30 menit, berarti 6 menit tiap soal bila dibagi rata. Cara menyelesaikannya: batas waktu dibagi banyak soal untuk mengatur laju. penerapan Menyiapkan soal pada soal sehari-hari terlihat pada kegiatan sehari-hari yang memakai simulasi olimpiade kelas tanpa disadari, dan subbab ini menunjukkannya secara eksplisit. Latihan lanjutannya berbunyi 4 soal dalam 20 menit. Kunci: 5 menit tiap soal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini simulasi olimpiade kelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada penerapan menyiapkan soal pada soal sehari-hari dalam simulasi olimpiade kelas; batasnya tegas pada latihan "latihan pada subbab ini" berkunci kunci yang tertulis. Pokok soal cepat tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa langkah" sebagai bekal masuk; tanpa bekal itu, penerapan Menyiapkan soal pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal simulasi olimpiade kelas untuk dipakai pada bab berikutnya, "Menguji olimpiade dasar". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah memeriksa langkah, urutan simulasi olimpiade kelas berlanjut ke penerapan Menyiapkan soal pada soal sehari-hari; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menyiapkan soal pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan yang kerap muncul pada penerapan menyiapkan soal pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "latihan pada subbab ini" dari syarat soalnya, lalu cocokkan dengan kunci kunci yang tertulis.</p>
   </details>
 
 </details>
@@ -4528,7 +4057,7 @@
 <details>
 <summary><h2>Bab 18: Menguji olimpiade dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui soal cepat; Soal campuran; Soal cerita; Membandingkan strategi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji olimpiade dasar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Soal Olimpiade Tingkat Dasar" (Bidang Matematika, cabang Aritmatika, kelompok 09. Penalaran &amp; Olimpiade Aritmatika). Isi bab bergerak melalui Soal cepat; Soal campuran; Soal cerita; Membandingkan strategi pada menguji olimpiade dasar; Memeriksa langkah pada menguji olimpiade dasar; penerapan Soal cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Soal cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji olimpiade dasar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4536,44 +4065,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji olimpiade dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji olimpiade dasar</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hal pertama yang ditegaskan pada soal cepat: pengertian pokoknya dalam menguji olimpiade dasar</li>
+    <li>Keterampilan menuntaskan "barisan 6, 10, … suku ke-4." sampai memperoleh kunci 18</li>
+    <li>Ketelitian membedakan contoh dan latihan pada soal cepat: contoh memberi jalan, sedangkan "latihan pada subbab ini" menuntut pengerjaan baru berkunci kunci yang tertulis.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (soal cepat) diurai lebih dulu, sebab kekeliruan pada menguji olimpiade dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud soal cepat ialah pokok pada contoh subbab ini — Contoh: Nina sedang membantu pekerjaan rumah di bengkel sepeda ketika menjumpai persoalan barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada s — dibedakan dari pokok soal campuran yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cepat diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur pada soal cepat bergerak dari soal menuju pengerjaan contoh yang runtut, diteruskan latihan "barisan 6, 10, … suku ke-4.", dan diakhiri pencocokan dengan kunci 18 serta pengerjaan balik khas menguji olimpiade dasar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Nina sedang membantu pekerjaan rumah di bengkel sepeda ketika menjumpai persoalan barisan 6, 10, 14, … dikerjakan dengan aturan tambah 4 sampai suku yang diminta dan diperiksa pada suku tetangganya. Ia menanganinya begini: suku berikutnya 18. Sesudah itu ia berlatih dengan barisan 6, 10, … suku ke-4. Kunci: 18.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji olimpiade dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan soal cepat saja. Begitu pembahasan menyentuh soal campuran, wilayahnya sudah berpindah ke subbab berikutnya dalam menguji olimpiade dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji olimpiade dasar. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cepat sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung penerapan Menyiapkan soal pada soal sehari-hari yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke soal cepat dalam rangkaian menguji olimpiade dasar. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal cepat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji olimpiade dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas soal cepat adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "latihan pada subbab ini" harus disesuaikan dengan syaratnya sendiri sampai bertemu kunci kunci yang tertulis.</p>
   </details>
 
   <details>
@@ -4582,44 +4092,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji olimpiade dasar. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji olimpiade dasar.</p>
-
+  <p>Pembaca diharapkan bisa soal campuran dengan tepat, sebagai bagian dari penguasaan menguji olimpiade dasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji olimpiade dasar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti menguji olimpiade dasar yang menjadi perhatian di sini ialah soal campuran</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 11, 14, …" sampai memperoleh kunci 85</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji olimpiade dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami soal campuran, pengertian pokok menguji olimpiade dasar perlu ditegaskan lebih dulu. Pokok ini ditegaskan lagi dari sisi pokok ujian agar pembaca tidak mencampurnya dengan pokok tetangga dalam bab yang sama. Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hadapi soal campuran pada soal campuran dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 18 sedangkan jumlah 4 suku pertama 44.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji olimpiade dasar yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh ujian pada soal campuran: (1) suku ke-6 barisan 8, 10, … ialah 8 + 5×2 = 18; (2) jumlah 4 suku pertamanya 44; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 11, 14, …. Kunci: 85, sebab 5×11 + 10×3 = 85.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji olimpiade dasar. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal campuran; pokok "Soal cerita" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Soal cepat", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab soal campuran: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kekeliruan khas pada soal campuran ialah tertukar antara rumus suku dan rumus jumlah, misalnya menjawab suku ke-6 dengan jumlah 4 suku; obatnya, baca kembali yang ditanya — satu suku atau jumlah beberapa suku — sebelum memilih cara.</p>
   </details>
 
   <details>
@@ -4628,133 +4119,85 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji olimpiade dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cerita dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji olimpiade dasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji olimpiade dasar</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedudukan soal cerita terhadap subbab sebelum dan sesudahnya dalam menguji olimpiade dasar</li>
+    <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 10, 13, …" sampai memperoleh kunci 80</li>
+    <li>Kebiasaan memeriksa kembali jawaban soal cerita dengan jalan balik, terutama sesudah mengerjakan "jumlah 5 suku pertama barisan 10, 13, …" yang berkunci 80.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cerita, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (soal cerita) diurai lebih dulu, sebab kekeliruan pada menguji olimpiade dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Soal cerita berarti pokok yang dikerjakan pada contoh berikut dalam menguji olimpiade dasar: Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memaka</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cerita.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cerita, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hadapi soal campuran pada soal cerita dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 17 sedangkan jumlah 4 suku pertama 40.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji olimpiade dasar yang memuat soal cerita: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada soal cerita baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cerita diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cerita, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh ujian pada soal cerita: (1) suku ke-6 barisan 7, 9, … ialah 7 + 5×2 = 17; (2) jumlah 4 suku pertamanya 40; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 13, …. Kunci: 80, sebab 5×10 + 10×3 = 80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji olimpiade dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Membandingkan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup soal cerita pada menguji olimpiade dasar berhenti sebelum pokok membandingkan strategi; pokok itu sengaja tidak diuraikan di sini dan menjadi urusan subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung soal campuran yang sudah dikuasai pembaca, lalu mengarahkannya khusus ke soal cerita dalam rangkaian menguji olimpiade dasar. Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab soal cerita: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
   <details>
-  <summary><h3>D. Membandingkan strategi</h3></summary>
+  <summary><h3>D. Membandingkan strategi pada menguji olimpiade dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan strategi secara tepat dalam rangkaian menguji olimpiade dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan strategi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan strategi dalam menguji olimpiade dasar</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengapa membandingkan strategi ditempatkan pada rangkaian menguji olimpiade dasar dan pengertian apa yang menopangnya</li>
+    <li>Keterampilan menuntaskan "suku ke-6 pola 6, 10, 14 dengan dua strategi" sampai memperoleh kunci 26</li>
+    <li>Ketelitian membedakan contoh dan latihan pada membandingkan strategi pada menguji olimpiade dasar: contoh memberi jalan, sedangkan "suku ke-6 pola 6, 10, 14 dengan dua strategi" menuntut pengerjaan baru berkunci 26.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (membandingkan strategi) diurai lebih dulu, sebab kekeliruan pada menguji olimpiade dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud membandingkan strategi pada menguji olimpiade dasar ialah pokok pada contoh subbab ini — Contoh ujian dua strategi: suku ke-5 pola 4, 7, 10 dicari dengan melanjutkan suku (4, 7, 10, 13, 16) dan dengan rumus 4 + 4×3 — keduanya 16. Latihan: suku ke-6 pola 6, 10, 14 dengan dua stra — dibedakan dari pokok memeriksa langkah pada menguji olimpiade dasar yang dibahas sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan strategi diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada ujian, kerjakan soal pola dengan strategi melanjutkan suku, lalu periksa dengan rumus suku ke-n sebelum menjawab; pada contoh pola 4, 7, 10, kedua strategi memberi suku ke-5 sebesar 16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan strategi dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada membandingkan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh ujian dua strategi: suku ke-5 pola 4, 7, 10 dicari dengan melanjutkan suku (4, 7, 10, 13, 16) dan dengan rumus 4 + 4×3 — keduanya 16. Latihan: suku ke-6 pola 6, 10, 14 dengan dua strategi. Kunci: 26, sebab 6 + 5×4 = 26.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji olimpiade dasar. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini menuntaskan membandingkan strategi saja. Begitu pembahasan menyentuh memeriksa langkah, wilayahnya sudah berpindah ke subbab berikutnya dalam menguji olimpiade dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, membandingkan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan strategi sebagai bahan mentahnya.</p>
-
+  <p>Sesudah soal cerita, urutan menguji olimpiade dasar berlanjut ke membandingkan strategi; keduanya saling menopang dan tidak berdiri sendiri. Sumber belajar yang sejalan: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji olimpiade dasar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan khas ujian ialah menulis jawaban dari strategi pertama tanpa pemeriksaan; obatnya, strategi kedua yang singkat selalu sempat dikerjakan untuk soal pola.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa langkah</h3></summary>
+  <summary><h3>E. Memeriksa langkah pada menguji olimpiade dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian menguji olimpiade dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab memeriksa langkah pada menguji olimpiade dasar pada menguji olimpiade dasar, pembaca mampu menangani pokok memeriksa langkah pada menguji olimpiade dasar secara mandiri, dibuktikan dengan menuntaskan latihan "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70, sebab 5×8 + 10×3 = 70.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah dalam menguji olimpiade dasar</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Letak memeriksa langkah di antara subbab-subbab menguji olimpiade dasar beserta tekanan khasnya</li>
+    <li>Keterampilan menuntaskan "jumlah 5 suku pertama barisan 8, 11, …" sampai memperoleh kunci 70</li>
+    <li>Kewaspadaan terhadap kekeliruan khas memeriksa langkah pada menguji olimpiade dasar — latihan "jumlah 5 suku pertama barisan 8, 11, …" dikerjakan langkah demi langkah sebelum dicocokkan dengan kunci 70.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — memeriksa langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji olimpiade dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menguji olimpiade dasar, memeriksa langkah pada menguji olimpiade dasar dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada memeriksa langkah pada menguji olimpiade dasar: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: keti</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa langkah bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hadapi soal campuran pada memeriksa langkah pada menguji olimpiade dasar dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 15 sedangkan jumlah 4 suku pertama 32.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji olimpiade dasar diambil kasus yang memuat memeriksa langkah, lalu memeriksa langkah dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh ujian pada memeriksa langkah pada menguji olimpiade dasar: (1) suku ke-6 barisan 5, 7, … ialah 5 + 5×2 = 15; (2) jumlah 4 suku pertamanya 32; (3) bedanya 2. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 11, …. Kunci: 70, sebab 5×8 + 10×3 = 70.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji olimpiade dasar. Ruang subbab sebelumnya ("Membandingkan strategi") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memeriksa langkah pada menguji olimpiade dasar dalam menguji olimpiade dasar; pokok penerapan soal cepat pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan strategi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji olimpiade dasar dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung membandingkan strategi pada menguji olimpiade dasar yang sudah dikuasai pembaca, lalu mengarah pada penerapan soal cepat pada soal sehari-hari. Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab memeriksa langkah pada menguji olimpiade dasar: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan khas pada memeriksa langkah pada menguji olimpiade dasar ialah tertukar antara rumus suku dan rumus jumlah, misalnya menjawab suku ke-6 dengan jumlah 4 suku; obatnya, baca kembali yang ditanya — satu suku atau jumlah beberapa suku — sebelum memilih cara.</p>
   </details>
 
   <details>
@@ -4763,44 +4206,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji olimpiade dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Soal cepat pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab penerapan soal cepat pada soal sehari-hari pada menguji olimpiade dasar, pembaca mampu menangani pokok penerapan soal cepat pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "jumlah 5 suku pertama barisan 8, 12, …" sampai memperoleh kunci 80.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji olimpiade dasar</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah penerapan soal cepat pada soal sehari-hari sebagaimana dipakai dalam menguji olimpiade dasar, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 8, 12, …" sampai memperoleh kunci 80</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan soal cepat pada soal sehari-hari — latihan "jumlah 5 suku pertama barisan 8, 12, …" wajib dihitung sendiri sebelum dicocokkan dengan kunci 80.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Soal cepat pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Soal cepat pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada menguji olimpiade dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada menguji olimpiade dasar, penerapan soal cepat pada soal sehari-hari dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 5, 8, … ialah 5 + 5×3 = 20; (2) jumlah 4 suku pertamanya 38; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yan</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Soal cepat pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Soal cepat pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan penerapan soal cepat pada soal sehari-hari mengikuti alur contoh subbab ini: Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 5, 8, … ialah 5 + 5×3 = 20; (2) jumlah 4 suku pertamanya 38; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku  Sesudah langkah itu dikuasai, uji diri pada latihan "jumlah 5 suku pertama barisan 8, 12, …" dan berhenti hanya bila kunci 80 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji olimpiade dasar yang memuat penerapan Soal cepat pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Soal cepat pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Soal cepat pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Soal cepat pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh ujian pada penerapan soal cepat pada soal sehari-hari: (1) suku ke-6 barisan 5, 8, … ialah 5 + 5×3 = 20; (2) jumlah 4 suku pertamanya 38; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 8, 12, …. Kunci: 80, sebab 5×8 + 10×4 = 80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji olimpiade dasar. Ruang subbab sebelumnya ("Memeriksa langkah") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada penerapan soal cepat pada soal sehari-hari dalam menguji olimpiade dasar; pokok pemeriksaan hasil pekerjaan tentang soal cepat sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa langkah" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung memeriksa langkah pada menguji olimpiade dasar yang sudah dikuasai pembaca, lalu mengarah pada pemeriksaan hasil pekerjaan tentang soal cepat. Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab penerapan soal cepat pada soal sehari-hari: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Soal cepat pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan yang kerap muncul pada penerapan soal cepat pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "jumlah 5 suku pertama barisan 8, 12, …" dari syaratnya, lalu cocokkan dengan kunci 80.</p>
   </details>
 
   <details>
@@ -4809,40 +4235,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji olimpiade dasar. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji olimpiade dasar.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Soal cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji olimpiade dasar</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti menguji olimpiade dasar yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "jumlah 5 suku pertama barisan 10, 14, …" sampai memperoleh kunci 90</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Soal cepat dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Soal cepat) diurai lebih dulu, sebab kekeliruan pada menguji olimpiade dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ujian soal olimpiade dasar mencampur soal cepat, soal hitungan, dan soal cerita untuk melihat keterampilan soal olimpiade dasar mana yang sudah mantap. Dalam subbab ini pengertian tersebut difokuskan pada pemeriksaan hasil pekerjaan tentang Soal cepat: Ilustrasinya, soal ujian dikerjakan dari hitungan soal olimpiade dasar yang paling dikuasai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Soal cepat bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Soal cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hadapi soal campuran pada pemeriksaan hasil pekerjaan tentang soal cepat dengan menentukan bedanya lebih dahulu, memakai pengali (n−1) untuk suku ke-n, dan pasangan awal-akhir untuk jumlah; pada contoh, suku ke-6 ialah 22 sedangkan jumlah 4 suku pertama 46.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji olimpiade dasar diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Soal cepat, lalu pemeriksaan hasil pekerjaan tentang Soal cepat dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Soal cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Soal cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh ujian pada pemeriksaan hasil pekerjaan tentang soal cepat: (1) suku ke-6 barisan 7, 10, … ialah 7 + 5×3 = 22; (2) jumlah 4 suku pertamanya 46; (3) bedanya 3. Pengerjaan: ketiga soal memakai beda yang sama, tetapi suku ke-n memakai pengali (n−1) sedangkan jumlah memakai pasangan suku awal-akhir. Latihan: jumlah 5 suku pertama barisan 10, 14, …. Kunci: 90, sebab 5×10 + 10×4 = 90.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji olimpiade dasar. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 09. Penalaran &amp; Olimpiade Aritmatika. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji olimpiade dasar dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Sumber belajar yang sejalan untuk pokok menguji olimpiade dasar pada subbab pemeriksaan hasil pekerjaan tentang soal cepat: Pólya, *How to Solve It*, Princeton University Press (1945).</p>
+  
 
   </details>
 

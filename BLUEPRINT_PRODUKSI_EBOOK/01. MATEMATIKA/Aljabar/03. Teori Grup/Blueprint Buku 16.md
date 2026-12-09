@@ -1,1672 +1,3016 @@
-# Grup Abelian dan Pengantar Klasifikasi Grup Sederhana: Teorema Dasar dan Teorema Kunci
+<h1>Grup Abelian dan Pengantar Klasifikasi Grup Sederhana: Teorema Dasar dan Teorema Kunci</h1>
 
-## Daftar Bab Buku 16
+<h2>Daftar Bab Buku 16</h2>
 
 <details>
-<summary><strong>Bab 1: Produk langsung grup abelian</strong></summary>
+<summary><h2>Bab 1: Produk langsung grup abelian</h2></summary>
 
-**Catatan:** Koordinat menyediakan model eksplisit sebelum teorema klasifikasi.
+<p><strong>Catatan:</strong> Koordinat menyediakan model eksplisit sebelum teorema klasifikasi.</p>
 
+  <details>
+  <summary><h3>A. Operasi koordinat</h3></summary>
+
+  <p><strong>Catatan:</strong> Ukuran produk belum menentukan tipe grup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi model produk pada pembahasan operasi koordinat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Operasi koordinat; • A×B dengan (a,b)+(c,d)=(a+c,b+d).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A×B dengan (a,b)+(c,d)=(a+c,b+d).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Warisi identitas dan invers per koordinat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C4×C2 mempunyai delapan pasangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Buku 12–15; ruang vektor Buku 09 hanya untuk interpretasi A/pA. Detail finite fields Buku 22 dirujuk, bukan prasyarat survei nama keluarga; hasil operasi koordinat menyiapkan Bab 1B (Produk internal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Produk internal</h3></summary>
+
+  <p><strong>Catatan:</strong> Intersection dua faktor saja cukup hanya pada kasus dua faktor.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan peta produk isomorfisme pada pembahasan produk internal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Produk internal; • A=HK dengan H∩K={e}, hk=kh.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A=HK dengan H∩K={e}, hk=kh.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan (h,k)↦hk, cek kernel dan onto.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C6 adalah produk internal subgroup orde2 dan3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 1A (Operasi koordinat); hasil produk internal menyiapkan Bab 1C (Orde pasangan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Orde pasangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil kali orde hanya jika coprime.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan invariant produk pada pembahasan orde pasangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Orde pasangan; • lcm(ord a,ord b).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>lcm(ord a,ord b).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan kapan kedua koordinat identitas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Generator C4 dan C2 memberi pasangan orde4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 1B (Produk internal); hasil orde pasangan menyiapkan Bab 1D (Eksponen grup finite abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Eksponen grup finite abelian</h3></summary>
+
+  <p><strong>Catatan:</strong> Eksponen tidak selalu ukuran grup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan eksponen dari kardinalitas pada pembahasan eksponen grup finite abelian.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Eksponen grup finite abelian; • exp A=lcm semua orde unsur.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>exp A=lcm semua orde unsur.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari integer terkecil yang mematikan setiap unsur.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C4×C2 mempunyai eksponen4 dan orde8.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 1C (Orde pasangan); hasil eksponen grup finite abelian menyiapkan Bab 1E (Produk trivial dan faktor satu). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Produk trivial dan faktor satu</h3></summary>
+
+  <p><strong>Catatan:</strong> Faktor identitas tidak menjadi bagian unik dekomposisi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghapus faktor tanpa informasi pada pembahasan produk trivial dan faktor satu.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Produk trivial dan faktor satu; • C1×A≅A.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>C1×A≅A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis peta proyeksi bijektif.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C1×C5 memberi C5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Produk finite; semidirect product dan representasi linear tidak dibuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 1D (Eksponen grup finite abelian); hasil produk trivial dan faktor satu menyiapkan Bab 2 (Komponen primer dan pemisahan prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Komponen primer dan pemisahan prima</h2></summary>
+
+<p><strong>Catatan:</strong> Bagian dengan orde pangkat prima dapat dipisahkan secara kanonik.</p>
+
+  <details>
+  <summary><h3>A. Komponen p-primer</h3></summary>
+
+  <p><strong>Catatan:</strong> Identitas termasuk setiap komponen primer.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan subgroup primer pada pembahasan komponen p-primer.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Komponen p-primer; • A_p={a:ord a suatu pangkat p}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A_p={a:ord a suatu pangkat p}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Produk dua unsur dimatikan pangkat p maksimum.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada C12, komponen2 berorde4 dan komponen3 berorde3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A finite abelian; komutativitas esensial bagi closure.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 1 (Produk langsung grup abelian); hasil komponen p-primer menyiapkan Bab 2B (Intersection prima berbeda). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Intersection prima berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Disjointness berarti selain identitas saja.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan hambatan orde pada pembahasan intersection prima berbeda.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Intersection prima berbeda; • A_p∩A_q={e} bila p≠q.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A_p∩A_q={e} bila p≠q.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Orde unsur membagi dua pangkat coprime.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Intersection komponen2 dan3 di C12 trivial.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A finite abelian; komutativitas esensial bagi closure.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 2A (Komponen p-primer); hasil intersection prima berbeda menyiapkan Bab 2C (Membangun komponen unsur). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membangun komponen unsur</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemisahan bergantung modulus orde yang dipilih.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah satu unsur ke bagian primer pada pembahasan membangun komponen unsur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Membangun komponen unsur; • Bézout pada faktor orde.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bézout pada faktor orde.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih eksponen yang menjumlah menjadi1 modulo orde.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam C12 aditif, 1=9+4 modulo12, dengan orde4 dan3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A finite abelian; komutativitas esensial bagi closure.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 2B (Intersection prima berbeda); hasil membangun komponen unsur menyiapkan Bab 2D (Produk semua komponen). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Produk semua komponen</h3></summary>
+
+  <p><strong>Catatan:</strong> Intersection satu komponen dengan produk yang lain harus trivial.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan existence dan uniqueness komponen pada pembahasan produk semua komponen.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Produk semua komponen; • A≅Π_p A_p.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A≅Π_p A_p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan coprime orders untuk kernel dan Bézout untuk onto.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C60 terurai ke komponen orde4,3,5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A finite abelian; komutativitas esensial bagi closure.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 2C (Membangun komponen unsur); hasil produk semua komponen menyiapkan Bab 2E (Keunikan komponen primer). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keunikan komponen primer</h3></summary>
+
+  <p><strong>Catatan:</strong> Komponen primer lebih kanonik daripada faktor siklik individunya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan komponen tidak bergantung generator pada pembahasan keunikan komponen primer.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Keunikan komponen primer; • Isomorfisme menjaga orde.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Isomorfisme menjaga orde.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan setiap isomorfisme memetakan A_p ke B_p.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan dua model koordinat grup orde12.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A finite abelian; komutativitas esensial bagi closure.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 2D (Produk semua komponen); hasil keunikan komponen primer menyiapkan Bab 3 (Grup abelian pangkat prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Grup abelian pangkat prima</h2></summary>
+
+<p><strong>Catatan:</strong> Setelah prima dipisahkan, masalah tinggal faktor siklik pangkat p.</p>
+
+  <details>
+  <summary><h3>A. Definisi p-group finite</h3></summary>
+
+  <p><strong>Catatan:</strong> Arah balik memerlukan theorem keberadaan unsur prima.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyamakan dua kriteria pada abelian finite pada pembahasan definisi p-group finite.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Definisi p-group finite; • card A=p^a.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>card A=p^a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan Lagrange; arah balik dirujuk Bab 10 sesudah bukti Cauchy.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Grup orde8 memiliki semua orde unsur pangkat2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 2 (Komponen primer dan pemisahan prima); hasil definisi p-group finite menyiapkan Bab 3B (Unsur orde maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Unsur orde maksimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Maksimum orde harus tersedia melalui kehinggaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan maksimum dengan eksponen pada pembahasan unsur orde maksimal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Unsur orde maksimal; • Pilih g dengan ord g=p^m maksimum.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilih g dengan ord g=p^m maksimum.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Semua orde unsur adalah pangkat prima yang sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di C8×C2, generator faktor C8 berorde maksimal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 3A (Definisi p-group finite); hasil unsur orde maksimal menyiapkan Bab 3C (Unsur di luar faktor siklik). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Unsur di luar faktor siklik</h3></summary>
+
+  <p><strong>Catatan:</strong> Perbaikan unsur membuat langkah induksi bekerja.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun unsur orde p terpisah pada pembahasan unsur di luar faktor siklik.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Unsur di luar faktor siklik; • h di luar ⟨g⟩ berorde minimum.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>h di luar ⟨g⟩ berorde minimum.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>A grup abelian p-hingga, g berorde maksimum p^m; bila ⟨g⟩≠A pilih h∉⟨g⟩ berorde minimum → hᵖ∈⟨g⟩ (bila tidak, hᵖ unsur di luar ⟨g⟩ berorde lebih kecil, kontradiksi) → tulis hᵖ=gʳ; ord(hᵖ)≤p^(m−1) memaksa p membagi r → k=h·g^(−r/p) memenuhi kᵖ=e dan k∉⟨g⟩ → K=⟨k⟩ berorde p dan K∩⟨g⟩={e}.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>A=C₄×C₂, g=(1,0) berorde 4, h=(0,1)∉⟨g⟩ dengan h²=e=g⁰ (r=0), jadi k=h, K=⟨(0,1)⟩ berorde 2, dan K∩⟨g⟩={e}. Latihan: jelaskan mengapa kᵖ=e mengikuti k=h·g^(−r/p) pada grup abelian.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 3B (Unsur orde maksimal); hasil unsur di luar faktor siklik menyiapkan Bab 3D (Komplemen faktor maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Komplemen faktor maksimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak setiap subgroup cyclic arbitrary mempunyai komplemen.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun bukti induksi lemma splitting pada pembahasan komplemen faktor maksimal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Komplemen faktor maksimal; • A≅⟨g⟩×H.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A≅⟨g⟩×H.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>bentuk K=⟨k⟩ berorde p dari Bab 3C → pada A/K citra g tetap berorde p^m dan maksimum → induksi memberi komplemen H̄ bagi ⟨gK⟩ di A/K → ambil H prapeta H̄ → H∩⟨g⟩={e} (unsur irisan memetakan ke irisan trivial di hasil bagi dan K∩⟨g⟩={e}) → |⟨g⟩|·|H|=|A| → A=⟨g⟩×H.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>A=C₄×C₂ (orde 8), g=(1,0), K=⟨(0,1)⟩: |A/K|=4, ambil H=K; ⟨g⟩∩H={e} dan |⟨g⟩|·|H|=4·2=8=|A|, jadi A=⟨g⟩×H. Latihan: ikuti ukuran dan irisan (intersection) pada tahap hasil bagi untuk A=C₉×C₃.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 3C (Unsur di luar faktor siklik); hasil komplemen faktor maksimal menyiapkan Bab 3E (Tandingan komplemen arbitrary). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tandingan komplemen arbitrary</h3></summary>
+
+  <p><strong>Catatan:</strong> Syarat generator berorde maksimal bukan kosmetik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak splitting terlalu kuat pada pembahasan tandingan komplemen arbitrary.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Tandingan komplemen arbitrary; • Subgroup orde2 dalam C4.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Subgroup orde2 dalam C4.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Enumerasi kandidat subgroup komplemen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>⟨2⟩ di C4 tidak mempunyai komplemen internal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian p-group; tidak menyatakan semua p-group abelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 3D (Komplemen faktor maksimal); hasil tandingan komplemen arbitrary menyiapkan Bab 4 (Teorema dasar abelian hingga). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Teorema dasar abelian hingga</h2></summary>
+
+<p><strong>Catatan:</strong> Existence klasifikasi dibuktikan setelah reduksi primer dan lemma splitting.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan existence</h3></summary>
+
+  <p><strong>Catatan:</strong> Prima boleh berulang pada faktor berbeda.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan bentuk normal yang dijanjikan pada pembahasan pernyataan existence.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Pernyataan existence; • A≅Π_i C_(p_i^α_i).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A≅Π_i C_(p_i^α_i).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan jenis prima dan pangkat positif.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C12 dapat ditulis C4×C3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 3 (Grup abelian pangkat prima); hasil pernyataan existence menyiapkan Bab 4B (Induksi pada ukuran p-group). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Induksi pada ukuran p-group</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak cukup mengulang pernyataan theorem sebagai bukti.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan dekomposisi faktor p pada pembahasan induksi pada ukuran p-group.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Induksi pada ukuran p-group; • Faktor maksimal dan komplemen lebih kecil.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor maksimal dan komplemen lebih kecil.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ulangi lemma splitting sampai grup trivial.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa proses berhenti karena kardinalitas turun.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 4A (Pernyataan existence); hasil induksi pada ukuran p-group menyiapkan Bab 4C (Gabungkan komponen berbeda prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Gabungkan komponen berbeda prima</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemisahan prima dan pemisahan faktor cyclic adalah tahap berbeda.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan existence umum pada pembahasan gabungkan komponen berbeda prima.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Gabungkan komponen berbeda prima; • Produk dekomposisi A_p.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produk dekomposisi A_p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan pemisahan primer lalu induksi setiap komponen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: grup abelian orde 72=2³·3² dipecah menjadi komponen-2 berorde 8 dan komponen-3 berorde 9; tiap komponen diinduksi terpisah (misalnya tipe C8 dan C9) lalu digabung menjadi C8×C9≅C72 karena gcd(8,9)=1. Latihan: tentukan orde komponen-2 dan komponen-3 untuk orde 360=2³·3²·5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Komponen prima berbeda digabung bebas di akhir; jangan menggabungkan eksponen lintas prima ke satu faktor siklik sebelum memeriksa koprima orde faktor-faktornya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 4B (Induksi pada ukuran p-group); hasil gabungkan komponen berbeda prima menyiapkan Bab 4D (Elementary divisors). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Elementary divisors</h3></summary>
+
+  <p><strong>Catatan:</strong> Urutan penulisan faktor tidak memberi tipe baru.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menormalisasi data faktor pada pembahasan elementary divisors.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Elementary divisors; • Daftar p^α_i lebih besar dari 1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar p^α_i lebih besar dari 1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan per prima dan eksponen, abaikan faktor satu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C4×C2×C9 memiliki elementary divisors4,2,9.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 4C (Gabungkan komponen berbeda prima); hasil elementary divisors menyiapkan Bab 4E (Existence berbeda dari uniqueness). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Existence berbeda dari uniqueness</h3></summary>
+
+  <p><strong>Catatan:</strong> Bukti uniqueness memerlukan informasi tambahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan masalah identifikasi pada pembahasan existence berbeda dari uniqueness.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Existence berbeda dari uniqueness; • Bentuk produk belum otomatis unik.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk produk belum otomatis unik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan bukti ada decomposition dari invariant pemaksanya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan daftar faktor orde8.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 4D (Elementary divisors); hasil existence berbeda dari uniqueness menyiapkan Bab 5 (Invariant filtrasi dan uniqueness). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Invariant filtrasi dan uniqueness</h2></summary>
+
+<p><strong>Catatan:</strong> Jumlah unsur yang dimatikan p^j merekonstruksi partisi eksponen.</p>
+
+  <details>
+  <summary><h3>A. Subgroup p^jA</h3></summary>
+
+  <p><strong>Catatan:</strong> Image perkalian berbeda dari kernel perkalian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung filtrasi image pada pembahasan subgroup p^ja.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Subgroup p^jA; • p^jA={p^j a:a∈A}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>p^jA={p^j a:a∈A}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan abelian agar map perkalian scalar homomorfisme.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C8×C2 mempunyai ukuran pA=4 untuk p=2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Himpunan p^jA adalah image perkalian scalar; bedakan dari kernel A[p^j].</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 4 (Teorema dasar abelian hingga); hasil subgroup p^ja menyiapkan Bab 5B (Kernel scalar p^j). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kernel scalar p^j</h3></summary>
+
+  <p><strong>Catatan:</strong> Satu hitungan subgroup dapat membedakan tipe.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jumlah torsion terbatas pada pembahasan kernel scalar p^j.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Kernel scalar p^j; • A[p^j]={a:p^j a=0}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A[p^j]={a:p^j a=0}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dalam faktor C_(p^α), jumlah kernel p^min(j,α).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada C8×C2, A[2] berukuran4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Untuk kernel gunakan persamaan p^j a=0; identitas termasuk hitungan dan hanya dibuang bila menghitung orde tepat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 5A (Subgroup p^jA); hasil kernel scalar p^j menyiapkan Bab 5C (Selisih log ukuran). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Selisih log ukuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Log di sini integer exact, bukan aproksimasi numerik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan jumlah faktor panjang minimal j pada pembahasan selisih log ukuran.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Selisih log ukuran; • t_j=log_p card A[p^j].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>t_j=log_p card A[p^j].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>t_j−t_(j−1) sama banyak α_i≥j.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C8×C2 memberi t1=2,t2=3,t3=4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. j≥0 dan t0=0; log_p yang dipakai adalah integer exact karena menghitung subgroup p-primer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 5B (Kernel scalar p^j); hasil selisih log ukuran menyiapkan Bab 5D (Rekonstruksi partisi eksponen). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Rekonstruksi partisi eksponen</h3></summary>
+
+  <p><strong>Catatan:</strong> Data semua j mengendalikan uniqueness, bukan hanya eksponen grup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memulihkan multiplicity faktor pada pembahasan rekonstruksi partisi eksponen.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Rekonstruksi partisi eksponen; • r_j=t_j−t_(j−1).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>r_j=t_j−t_(j−1).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlah α_i=j ialah r_j−r_(j+1).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk C4×C4, r1=r2=2,r3=0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Data r_j akhirnya nol; multiplicity eksponen j diperoleh dari r_j−r_(j+1), bukan dari satu nilai eksponen grup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 5C (Selisih log ukuran); hasil rekonstruksi partisi eksponen menyiapkan Bab 5E (Keunikan elementary divisors). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keunikan elementary divisors</h3></summary>
+
+  <p><strong>Catatan:</strong> Faktor sebagai subgroup konkret tidak harus unik meski daftar tipe unik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun argumen invariant lengkap pada pembahasan keunikan elementary divisors.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Keunikan elementary divisors; • Isomorfisme menjaga A[p^j].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Isomorfisme menjaga A[p^j].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Samakan t_j setiap prima lalu pulihkan faktor.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa decomposition berbeda urutan tetap tipe sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Perbandingan dua grup dilakukan untuk setiap prima p pada komponen primernya; subgroup faktor konkret tidak harus unik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 5D (Rekonstruksi partisi eksponen); hasil keunikan elementary divisors menyiapkan Bab 6 (Bentuk faktor invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Bentuk faktor invariant</h2></summary>
+
+<p><strong>Catatan:</strong> Faktor coprime dapat digabung tetapi harus disusun dengan aturan divisibility.</p>
+
+  <details>
+  <summary><h3>A. Faktor invariant</h3></summary>
+
+  <p><strong>Catatan:</strong> Daftar arbitrary cyclic factors belum bentuk invariant.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan bentuk dari elementary divisors pada pembahasan faktor invariant.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Faktor invariant; • d1 membagi d2 membagi … membagi dr.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>d1 membagi d2 membagi … membagi dr.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis faktor nontrivial saja.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C₂×C₁₂ mempunyai faktor invariant 2|12 (satu rantai saja). Latihan: tentukan faktor invariant bagi C₃×C₁₈ dan periksa rantai divisibilitasnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Faktor berorde1 diabaikan dan diurutkan d1 membagi d2 hingga dr.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 5 (Invariant filtrasi dan uniqueness); hasil faktor invariant menyiapkan Bab 6B (Menyelaraskan eksponen tiap prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menyelaraskan eksponen tiap prima</h3></summary>
+
+  <p><strong>Catatan:</strong> Padding di sisi salah merusak divisibility.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun faktor invariant sistematis pada pembahasan menyelaraskan eksponen tiap prima.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Menyelaraskan eksponen tiap prima; • Padding nol di kiri daftar eksponen menaik.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Padding nol di kiri daftar eksponen menaik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan pangkat prima per kolom.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C4×C2×C9 menjadi C2×C36.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Eksponen tiap prima diurutkan menaik dan dipad nol di kiri, lalu faktor prime-power berbeda prima digabung.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 6A (Faktor invariant); hasil menyelaraskan eksponen tiap prima menyiapkan Bab 6C (Memecah faktor invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memecah faktor invariant</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua representasi bisa menyatakan grup sama.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengembalikan elementary divisors pada pembahasan memecah faktor invariant.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Memecah faktor invariant; • Faktorisasi setiap d_i ke prime powers.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktorisasi setiap d_i ke prime powers.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan faktor coprime dengan theorem cyclic.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C₆×C₁₂ dipecah per prima: komponen 2 adalah C₂×C₄ dan komponen 3 adalah C₃×C₃. Latihan: pecahkan C₄×C₁₈ menjadi komponen 2 dan komponen 3-nya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Setiap d_i difaktorkan ke prime powers dan faktor coprime dipisahkan; repeated primes tidak diperlakukan coprime.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 6B (Menyelaraskan eksponen tiap prima); hasil memecah faktor invariant menyiapkan Bab 6D (Menghindari duplikasi bentuk). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghindari duplikasi bentuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Kesamaan ukuran belum cukup, tetapi bentuk normal sama cukup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyamakan dua daftar produk pada pembahasan menghindari duplikasi bentuk.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Menghindari duplikasi bentuk; • Normalisasi sebelum menghitung tipe.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Normalisasi sebelum menghitung tipe.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversi keduanya ke satu bentuk normal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C3×C4 dan C12 bukan dua tipe berbeda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Kedua daftar harus dinormalisasi ke konvensi sama sebelum dibandingkan; kesamaan orde total saja tidak cukup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 6C (Memecah faktor invariant); hasil menghindari duplikasi bentuk menyiapkan Bab 6E (Siklik dalam bentuk invariant). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Siklik dalam bentuk invariant</h3></summary>
+
+  <p><strong>Catatan:</strong> Klasifikasi menjawab kapan satu generator cukup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji siklik dari decomposition pada pembahasan siklik dalam bentuk invariant.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Siklik dalam bentuk invariant; • Hanya satu faktor nontrivial.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hanya satu faktor nontrivial.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan eksponen dengan kardinalitas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C2×C36 tidak cyclic walau orde72.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Criterion cyclic memakai tepat satu faktor nontrivial dalam bentuk invariant; jangan menghitung faktor satu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 6D (Menghindari duplikasi bentuk); hasil siklik dalam bentuk invariant menyiapkan Bab 7 (Menghitung tipe abelian orde tertentu). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Menghitung tipe abelian orde tertentu</h2></summary>
+
+<p><strong>Catatan:</strong> Partisi eksponen prima mengubah klasifikasi menjadi pencacahan finite.</p>
+
+  <details>
+  <summary><h3>A. Partisi eksponen</h3></summary>
+
+  <p><strong>Catatan:</strong> Urutan partisi tidak membuat grup baru.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan partisi dengan p-factors pada pembahasan partisi eksponen.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Partisi eksponen; • α=λ1+…+λr.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>α=λ1+…+λr.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap λ positif menjadi C_(p^λ).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Orde8 memberi partisi3;2+1;1+1+1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 6 (Bentuk faktor invariant); hasil partisi eksponen menyiapkan Bab 7B (Tiga tipe orde delapan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Tiga tipe orde delapan</h3></summary>
+
+  <p><strong>Catatan:</strong> Jumlah dimatikan2 termasuk identitas, jadi perlu dikurangi satu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan dengan orde unsur dua pada pembahasan tiga tipe orde delapan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Tiga tipe orde delapan; • C8,C4×C2,C2³.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>C8,C4×C2,C2³.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Enumerasi kernel perkalian2 dan kurangi identitas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah unsur orde tepat2 adalah1,3,7.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 7A (Partisi eksponen); hasil tiga tipe orde delapan menyiapkan Bab 7C (Tipe orde tujuh puluh dua). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tipe orde tujuh puluh dua</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil tidak mencakup semua grup orde72.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencacah pilihan komponen independen pada pembahasan tipe orde tujuh puluh dua.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Tipe orde tujuh puluh dua; • 72=2³3².</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>72=2³3².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gabungkan tiga partisi3 dan dua partisi2.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh terhitung: orde 72=2³·3² — partisi eksponen 3 bagi prima 2 ada tiga ((3),(2,1),(1,1,1)) dan partisi eksponen 2 bagi prima 3 ada dua ((2),(1,1)); pilihan kedua komponen bebas, jadi 3×2=6 tipe abelian orde 72. Latihan: hitung banyak tipe untuk orde 108=2²·3³ dengan cara yang sama (kunci: 2×3=6).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 7B (Tiga tipe orde delapan); hasil tipe orde tujuh puluh dua menyiapkan Bab 7D (Daftar bentuk normal orde72). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Daftar bentuk normal orde72</h3></summary>
+
+  <p><strong>Catatan:</strong> Keunikan menjamin hasil daftar tidak berulang tersembunyi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun semua tipe tanpa duplikasi pada pembahasan daftar bentuk normal orde72.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Daftar bentuk normal orde72; • Komponen2 dipasangkan komponen3.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komponen2 dipasangkan komponen3.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversi tiap pasangan ke invariant factors.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C8×C9=C72 dan C4×C2×C9=C2×C36.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 7C (Tipe orde tujuh puluh dua); hasil daftar bentuk normal orde72 menyiapkan Bab 7E (Pemeriksaan daftar tipe). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan daftar tipe</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua invariant sederhana kadang sudah membedakan tipe.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji kelengkapan klasifikasi finite pada pembahasan pemeriksaan daftar tipe.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Pemeriksaan daftar tipe; • Produk ukuran dan data torsion.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produk ukuran dan data torsion.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan jumlah partisi dan orde tiap hasil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bedakan C6×C12 dari C2×C36 lewat banyak unsur dimatikan3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 7D (Daftar bentuk normal orde72); hasil pemeriksaan daftar tipe menyiapkan Bab 8 (Generator minimal dan torsion abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Generator minimal dan torsion abelian</h2></summary>
+
+<p><strong>Catatan:</strong> Klasifikasi memberi batas generator, bukan hanya bentuk produk.</p>
+
+  <details>
+  <summary><h3>A. Generator dari faktor koordinat</h3></summary>
+
+  <p><strong>Catatan:</strong> Himpunan pembangkit tersedia langsung dari model.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun himpunan pembangkit eksplisit pada pembahasan generator dari faktor koordinat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Generator dari faktor koordinat; • Satu generator per faktor cyclic.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu generator per faktor cyclic.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan unit coordinate vectors.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C4×C2 dibangkitkan (1,0),(0,1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian; teori modul formal ditunda Buku 23.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 7 (Menghitung tipe abelian orde tertentu); hasil generator dari faktor koordinat menyiapkan Bab 8B (Batas bawah lewat A/pA). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas bawah lewat A/pA</h3></summary>
+
+  <p><strong>Catatan:</strong> Satu unsur tidak dapat membangkitkan dimensi lebih besar satu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan minimalitas generator pada pembahasan batas bawah lewat a/pa.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Batas bawah lewat A/pA; • Elementary abelian quotient.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Elementary abelian quotient.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Citra setiap generator harus membangkitkan vector space quotient.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C2³ memerlukan tiga generator.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian; teori modul formal ditunda Buku 23.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 8A (Generator dari faktor koordinat); hasil batas bawah lewat a/pa menyiapkan Bab 8C (Jumlah generator minimum finite). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Jumlah generator minimum finite</h3></summary>
+
+  <p><strong>Catatan:</strong> Jumlah seluruh elementary divisors dapat berlebihan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan bentuk invariant dengan rank generator pada pembahasan jumlah generator minimum finite.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Jumlah generator minimum finite; • Maksimum jumlah p-factors antar prima.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Maksimum jumlah p-factors antar prima.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gabungkan batas bawah quotient dan generator koordinat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C2×C36 perlu dua generator.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Finite abelian; teori modul formal ditunda Buku 23.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 8B (Batas bawah lewat A/pA); hasil jumlah generator minimum finite menyiapkan Bab 8D (Torsion subgroup umum). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Torsion subgroup umum</h3></summary>
+
+  <p><strong>Catatan:</strong> Pada grup nonabelian torsion set tidak otomatis subgroup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan closure torsion abelian pada pembahasan torsion subgroup umum.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Torsion subgroup umum; • T(A)={a:na=0 untuk suatu n lebih besar dari 0}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T(A)={a:na=0 untuk suatu n lebih besar dari 0}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan kelipatan bersama annihilators.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam Z×C6, torsion={0}×C6.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>khusus subgrup torsion T(A) pada grup abelian (boleh tak hingga); klasifikasi grup hingga tetap milik Bab 8A–C.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 8C (Jumlah generator minimum finite); hasil torsion subgroup umum menyiapkan Bab 8E (Torsion-free tidak selalu cyclic). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Torsion-free tidak selalu cyclic</h3></summary>
+
+  <p><strong>Catatan:</strong> Torsion-free tidak sama dengan satu generator.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji batas konsep pada pembahasan torsion-free tidak selalu cyclic.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Torsion-free tidak selalu cyclic; • Z².</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Z².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>tunjukkan tidak ada unsur tak nol berorde hingga, tetapi pembangkit tunggal tidak cukup.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>(1,0) dan (0,1) tidak kelipatan satu pasangan integer.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>khusus contoh tandingan torsion-free tak siklik ℤ² pada ranah tak hingga; jangan diterapkan pada grup hingga (yang torsion-free hanyalah grup trivial).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 8D (Torsion subgroup umum); hasil torsion-free tidak selalu cyclic menyiapkan Bab 9 (Abelian dibangkitkan hingga dan rank). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Abelian dibangkitkan hingga dan rank</h2></summary>
+
+<p><strong>Catatan:</strong> Bagian infinite disajikan sebagai theorem struktural dengan batas proof jelas.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan finite-generated</h3></summary>
+
+  <p><strong>Catatan:</strong> Proof umum finite-generated tidak diatribusi pada pembacaan theorem saja.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bagian bebas dan torsion pada pembahasan pernyataan finite-generated.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Pernyataan finite-generated; • A≅Z^r×T dengan T finite abelian.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A≅Z^r×T dengan T finite abelian.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bedakan finite generation dari finite cardinality.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Z×C6 dibangkitkan dua unsur tetapi infinite.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 8 (Generator minimal dan torsion abelian); hasil pernyataan finite-generated menyiapkan Bab 9B (Rank bebas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rank bebas</h3></summary>
+
+  <p><strong>Catatan:</strong> Independensi integer berbeda dari sekadar unsur berbeda.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan independent directions pada pembahasan rank bebas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Rank bebas; • r jumlah faktor Z.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>r jumlah faktor Z.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan hubungan integer pada kandidat generator.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Z² mempunyai dua arah independen.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 9A (Pernyataan finite-generated); hasil rank bebas menyiapkan Bab 9C (Torsion canonically determined). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Torsion canonically determined</h3></summary>
+
+  <p><strong>Catatan:</strong> Torsion dibaca tanpa memilih decomposition konkret.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan bagian finite intrinsik pada pembahasan torsion canonically determined.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Torsion canonically determined; • T(A) invariant under isomorphism.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T(A) invariant under isomorphism.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Isomorfisme menjaga persamaan na=0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Z×C4 tidak isomorfik Z×C2².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 9B (Rank bebas); hasil torsion canonically determined menyiapkan Bab 9D (Mengapa Q bukan finite-generated abelian). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengapa Q bukan finite-generated abelian</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak semua grup abelian masuk theorem finite-generated.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun tandingan perluasan theorem pada pembahasan mengapa q bukan finite-generated abelian.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Mengapa Q bukan finite-generated abelian; • Denominator generator finite mempunyai kelipatan bersama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Denominator generator finite mempunyai kelipatan bersama.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih denominator prima baru yang tidak dihasilkan generator.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tidak ada himpunan finite rational yang membangkitkan seluruh Q aditif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 9C (Torsion canonically determined); hasil mengapa q bukan finite-generated abelian menyiapkan Bab 9E (Batas pembuktian rank decomposition). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batas pembuktian rank decomposition</h3></summary>
+
+  <p><strong>Catatan:</strong> Kejujuran kedalaman lebih penting daripada klaim bukti lengkap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah teorema A≅Z^r×T dapat diterapkan dengan memeriksa sifat abelian dan finite generation, tanpa menyamakan generated finite dengan finite cardinality.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Menguji generation oleh daftar finite; • Memisahkan rank dari subgroup torsion; • Membatasi penggunaan theorem pada hipotesisnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>A abelian dibangkitkan hingga berarti terdapat n≥0 dan a1,…,an∈A sehingga untuk setiap a∈A ada integer k1,…,kn dengan a=Σ ki ai; ditulis A=⟨a1,…,an⟩.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tuliskan daftar generator finite atau buktikan tidak ada; baru gunakan pernyataan A≅Z^r×T dengan T finite. Bedakan keputusan hipotesis dari pembuktian theorem.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>A=Z×C6 memenuhi hipotesis dengan dua generator, sedangkan Q aditif tidak. Jelaskan di mana penerapan theorem pada Q akan gagal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Theorem struktur dinyatakan hanya untuk A abelian finitely generated. Bukti struktur umum infinite dan alat modul tidak dibuka; sifat finite generation tidak berarti card A finite.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alat: B16-08D Definisi &amp; notasi torsion dan B16-09D tandingan Q. Menyiapkan perbandingan invariant rank/torsion; theorem finite B16-04 tidak dipakai sebagai proof kasus infinite. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Cauchy dan unsur berorde prima</h2></summary>
+
+<p><strong>Catatan:</strong> Lagrange memberi syarat perlu; Cauchy memberi keberadaan untuk pembagi prima.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan Cauchy</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak menyimpulkan ada subgroup setiap pembagi komposit.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan keberadaan unsur orde p ketika p membagi orde grup finite melalui alur Cauchy yang tidak menggunakan klasifikasi abelian atau converse Lagrange.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Menyatakan hipotesis prima dan finite; • Memilih proof tuple-rotation; • Menjelaskan tidak adanya ketergantungan sirkular.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Cauchy: untuk setiap grup finite G dan setiap prima p yang membagi card G, terdapat g∈G dengan ord(g)=p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Nyatakan theorem; bangun set tuple di unit berikut; gunakan aksi Cp dan congruence fixed-points untuk memperoleh akar nonidentitas, lalu prima p memaksa orde tepat p.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk card G=30, rangkai bukti untuk p=2,3,5; jelaskan mengapa p=6 bukan input theorem meski6 membagi30.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>p prima dan p membagi card G; tidak menyimpulkan existence subgroup setiap pembagi komposit. Proof dirangkai dari B16-10B–D, tanpa memakai hasil klasifikasi abelian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bandingkan batas theorem di B12-17E satu kali saja. Alat: B15-12B Rumus &amp; prosedur congruence fixed-points; menyiapkan B16-10B–E dan existence Sylow, bukan mengambil alih Lagrange. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Tuple berproduk identitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Urutan produk tetap penting pada nonabelian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun set hitung bukti pada pembahasan tuple berproduk identitas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Tuple berproduk identitas; • X={(g1,…,gp):g1…gp=e}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>X={(g1,…,gp):g1…gp=e}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih p−1 unsur, unsur akhir dipaksa invers produk.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>card X=card(G)^(p−1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 10A (Pernyataan Cauchy); hasil tuple berproduk identitas menyiapkan Bab 10C (Rotasi tuple mempertahankan X). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Rotasi tuple mempertahankan X</h3></summary>
+
+  <p><strong>Catatan:</strong> Konjugasi menjelaskan mengapa rotasi sah tanpa commute.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan aksi Cp pada pembahasan rotasi tuple mempertahankan x.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Rotasi tuple mempertahankan X; • g1…gp=e ⇒ g2…gpg1=e.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>g1…gp=e ⇒ g2…gpg1=e.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai g1⁻¹(g1…gp)g1=e.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tunjukkan formula untuk triple.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 10B (Tuple berproduk identitas); hasil rotasi tuple mempertahankan x menyiapkan Bab 10D (Titik tetap rotasi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Titik tetap rotasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Prime p membuat nonidentity roots berorde tepat p.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan congruence fixed-points pada pembahasan titik tetap rotasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Titik tetap rotasi; • Tuple konstan (g,…,g) dengan g^p=e.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tuple konstan (g,…,g) dengan g^p=e.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlah fixed points kelipatan p dan memuat tuple identitas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Harus ada setidaknya satu g nonidentitas dengan g^p=e.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai B15-12B Rumus &amp; prosedur congruence fixed-points untuk aksi Cp serta B16-10B–C yang membangun set tuple dan aksinya. Hasil akar nonidentitas menyiapkan B16-10E subgroup orde p; tidak bergantung klasifikasi abelian. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Subgroup dari Cauchy</h3></summary>
+
+  <p><strong>Catatan:</strong> Cauchy belum menjanjikan normalitas subgroup tersebut.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah unsur menjadi subgroup pada pembahasan subgroup dari cauchy.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Subgroup dari Cauchy; • ⟨g⟩ berorde p.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>⟨g⟩ berorde p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan orde unsur dan fondasi Buku 13.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada grup orde20, ada subgroup orde5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>G finite, p prime membagi card(G); gunakan aksi Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 10D (Titik tetap rotasi); hasil subgroup dari cauchy menyiapkan Bab 11 (Sylow: keberadaan subgroup p maksimal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Sylow: keberadaan subgroup p maksimal</h2></summary>
+
+<p><strong>Catatan:</strong> Sylow memperkuat Cauchy dari satu prima ke pangkat prima maksimum.</p>
+
+  <details>
+  <summary><h3>A. Definisi Sylow p-subgroup</h3></summary>
+
+  <p><strong>Catatan:</strong> Maksimal p-power bukan subgroup maksimal arbitrary.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan ukuran target pada pembahasan definisi sylow p-subgroup.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Definisi Sylow p-subgroup; • P≤G dengan card P=p^a.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P≤G dengan card P=p^a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan card G terlebih dahulu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk card G=72, Sylow2 berorde8 dan Sylow3 berorde9.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>card G=p^a m, p tidak membagi m; G finite.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 10 (Cauchy dan unsur berorde prima); hasil definisi sylow p-subgroup menyiapkan Bab 11B (Pernyataan existence Sylow). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pernyataan existence Sylow</h3></summary>
+
+  <p><strong>Catatan:</strong> Lagrange sendirian tidak membuktikan keberadaan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan theorem keberadaan pada pembahasan pernyataan existence sylow.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Pernyataan existence Sylow; • Ada P berorde p^a.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ada P berorde p^a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bedakan mencari kandidat dan theorem jaminan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada orde20, target Sylow2 ialah4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>card G=p^a m, p tidak membagi m; G finite.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 11A (Definisi Sylow p-subgroup); hasil pernyataan existence sylow menyiapkan Bab 11C (Aksi pada subset berukuran p^a). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Aksi pada subset berukuran p^a</h3></summary>
+
+  <p><strong>Catatan:</strong> Proof membutuhkan lemma aritmetika, bukan sekadar gambar orbit.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun jalur proof existence pada pembahasan aksi pada subset berukuran p^a.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Aksi pada subset berukuran p^a; • G mengaksi melalui translasi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>G mengaksi melalui translasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan binomial(p^a m,p^a)≡m mod p, dari koefisien (1+t)^(p^a m)≡(1+t^(p^a))^m, untuk menemukan orbit indeks coprime p.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tulis lemma counting sebelum mengeklaim subgroup penetap tepat p^a.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>card G=p^a m, p tidak membagi m; G finite.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 11B (Pernyataan existence Sylow); hasil aksi pada subset berukuran p^a menyiapkan Bab 11D (Batas ukuran stabilizer subset). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas ukuran stabilizer subset</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak menyamakan stabilizer subset dengan subgroup subset itu sendiri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengontrol subgroup penetap subset pada pembahasan batas ukuran stabilizer subset.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Batas ukuran stabilizer subset; • Penerjemahan bertindak bebas pada tiap orbit unsur.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerjemahan bertindak bebas pada tiap orbit unsur.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukuran stabilizer membagi ukuran subset; indeks orbit coprime p memaksa p-part penuh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan dua pembagian yang memberi stabilizer orde p^a.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>card G=p^a m, p tidak membagi m; G finite.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 11C (Aksi pada subset berukuran p^a); hasil batas ukuran stabilizer subset menyiapkan Bab 11E (Kasus grup p seluruhnya). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus grup p seluruhnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Sylow normal dapat sama dengan seluruh grup.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kasus batas Sylow pada pembahasan kasus grup p seluruhnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Kasus grup p seluruhnya; • m=1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>m=1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>G sendiri satu-satunya Sylow p-subgroup.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Grup orde27 mempunyai n3=1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>card G=p^a m, p tidak membagi m; G finite.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 11D (Batas ukuran stabilizer subset); hasil kasus grup p seluruhnya menyiapkan Bab 12 (Sylow: containment dan konjugasi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Sylow: containment dan konjugasi</h2></summary>
+
+<p><strong>Catatan:</strong> Aksi p-subgroup pada koset menyambungkan semua subgroup primer.</p>
+
+  <details>
+  <summary><h3>A. Aksi Q pada G/P</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak perlu P normal untuk membentuk aksi koset.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun aksi koset terbatas pada pembahasan aksi q pada g/p.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Aksi Q pada G/P; • Q suatu p-subgroup, P Sylow p.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Q suatu p-subgroup, P Sylow p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Indeks P coprime p, maka ada koset fixed oleh Q.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gunakan card(G/P)=m.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan existence Sylow dan fixed-point congruence Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 11 (Sylow: keberadaan subgroup p maksimal); hasil aksi q pada g/p menyiapkan Bab 12B (Fixed koset memberi containment). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Fixed koset memberi containment</h3></summary>
+
+  <p><strong>Catatan:</strong> Arah conjugation harus mengikuti wakil gP.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan arti stabilizer koset pada pembahasan fixed koset memberi containment.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Fixed koset memberi containment; • Q·gP=gP ⇒ g⁻¹Qg⊆P.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Q·gP=gP ⇒ g⁻¹Qg⊆P.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis qgP=gP untuk semua q.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setiap p-subgroup termuat suatu conjugate P.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan existence Sylow dan fixed-point congruence Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 12A (Aksi Q pada G/P); hasil fixed koset memberi containment menyiapkan Bab 12C (Dua Sylow conjugate). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Dua Sylow conjugate</h3></summary>
+
+  <p><strong>Catatan:</strong> Ukuran sama memberi equality hanya setelah containment.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah containment menjadi equality pada pembahasan dua sylow conjugate.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Dua Sylow conjugate; • Q,P sama ukuran p^a.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Q,P sama ukuran p^a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan kehinggaan dan kardinalitas sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Semua Sylow5 grup orde20 conjugate.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan existence Sylow dan fixed-point congruence Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 12B (Fixed koset memberi containment); hasil dua sylow conjugate menyiapkan Bab 12D (Normalizer dan orbit Sylow). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Normalizer dan orbit Sylow</h3></summary>
+
+  <p><strong>Catatan:</strong> Normalizer berbeda dari centralizer elemen.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jumlah conjugates pada pembahasan normalizer dan orbit sylow.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Normalizer dan orbit Sylow; • n_p=[G:N_G(P)].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_p=[G:N_G(P)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan orbit–stabilizer pada set subgroup.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada S3, n2=3 dan normalizer transposition subgroup orde2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan existence Sylow dan fixed-point congruence Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 12C (Dua Sylow conjugate); hasil normalizer dan orbit sylow menyiapkan Bab 12E (Unik iff normal). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Unik iff normal</h3></summary>
+
+  <p><strong>Catatan:</strong> Satu Sylow yang dipilih bukan berarti hanya ada satu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan equivalence melalui conjugacy pada pembahasan unik iff normal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Unik iff normal; • n_p=1 iff P◁G.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_p=1 iff P◁G.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Normal berarti semua conjugates sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sylow3 pada S3 unik dan normal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan existence Sylow dan fixed-point congruence Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 12D (Normalizer dan orbit Sylow); hasil unik iff normal menyiapkan Bab 13 (Sylow: congruence dan batas jumlah). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Sylow: congruence dan batas jumlah</h2></summary>
+
+<p><strong>Catatan:</strong> Dua syarat angka harus digunakan bersama dan tetap hanya syarat perlu.</p>
+
+  <details>
+  <summary><h3>A. Divisibility jumlah Sylow</h3></summary>
+
+  <p><strong>Catatan:</strong> Jangan sekadar menulis n_p membagi card G yang lebih lemah.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan batas dari indeks pada pembahasan divisibility jumlah sylow.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Divisibility jumlah Sylow; • n_p=[G:N_G(P)] membagi m.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_p=[G:N_G(P)] membagi m.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Karena P⊆N_G(P), indeks normalizer membagi indeks P.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk orde12, n3 membagi4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>n_p membagi m dan n_p≡1 mod p.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 12 (Sylow: containment dan konjugasi); hasil divisibility jumlah sylow menyiapkan Bab 13B (Congruence jumlah Sylow). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Congruence jumlah Sylow</h3></summary>
+
+  <p><strong>Catatan:</strong> Keunikan fixed point perlu argumen, bukan asumsi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan melalui aksi P pada set Sylow pada pembahasan congruence jumlah sylow.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Congruence jumlah Sylow; • n_p≡1 mod p.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_p≡1 mod p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan hanya P fixed; jika P normalizes Q, product PQ p-subgroup memaksa P=Q.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa orbit selain fixed mempunyai ukuran kelipatan p.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>n_p membagi m dan n_p≡1 mod p.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 13A (Divisibility jumlah Sylow); hasil congruence jumlah sylow menyiapkan Bab 13C (Daftar kandidat angka). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Daftar kandidat angka</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua kandidat tidak menyatakan keduanya direalisasi otomatis.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyaring semua kemungkinan pada pembahasan daftar kandidat angka.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Daftar kandidat angka; • D∣m dan D≡1 mod p.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>D∣m dan D≡1 mod p.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Enumerasi divisors m lalu uji congruence.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk orde12, n3∈{1,4}.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>n_p membagi m dan n_p≡1 mod p.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 13B (Congruence jumlah Sylow); hasil daftar kandidat angka menyiapkan Bab 13D (Normalitas dari singleton kandidat). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Normalitas dari singleton kandidat</h3></summary>
+
+  <p><strong>Catatan:</strong> Perlu memastikan subgroup bukan identitas atau seluruh G.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menarik kesimpulan struktur pada pembahasan normalitas dari singleton kandidat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Normalitas dari singleton kandidat; • Jika daftar hanya {1}, P normal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika daftar hanya {1}, P normal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk orde20, n5 membagi4 sehingga n5=1.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Orde20 tidak sederhana karena Sylow5 proper nontrivial.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>n_p membagi m dan n_p≡1 mod p.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 13C (Daftar kandidat angka); hasil normalitas dari singleton kandidat menyiapkan Bab 13E (Kandidat nontrivial belum simplicity). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kandidat nontrivial belum simplicity</h3></summary>
+
+  <p><strong>Catatan:</strong> Simplicity meniadakan semua normal proper, bukan hanya Sylow.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membatasi kesimpulan angka pada pembahasan kandidat nontrivial belum simplicity.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Kandidat nontrivial belum simplicity; • Semua n_p lebih besar dari 1 belum cukup.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua n_p lebih besar dari 1 belum cukup.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari normal subgroup yang tidak Sylow.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>A4 mempunyai V4 normal walau beberapa hitungan tampak longgar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>n_p membagi m dan n_p≡1 mod p.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 13D (Normalitas dari singleton kandidat); hasil kandidat nontrivial belum simplicity menyiapkan Bab 14 (Penerapan Sylow pada orde kecil). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Penerapan Sylow pada orde kecil</h2></summary>
+
+<p><strong>Catatan:</strong> Kongruensi menjadi alat eliminasi struktur tanpa mengklaim klasifikasi lengkap.</p>
+
+  <details>
+  <summary><h3>A. Grup orde pq dengan p lebih kecil dari q</h3></summary>
+
+  <p><strong>Catatan:</strong> Normalitas satu faktor tidak otomatis seluruh grup cyclic.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan normalitas Sylow q pada pembahasan grup orde pq dengan p lebih kecil dari q.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Grup orde pq dengan p lebih kecil dari q; • n_q membagi p dan ≡1 mod q.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_q membagi p dan ≡1 mod q.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Satu-satunya pilihan n_q=1.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Grup orde15 mempunyai normal Sylow5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memakai daftar database sebagai pengganti bukti.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 13 (Sylow: congruence dan batas jumlah); hasil grup orde pq dengan p lebih kecil dari q menyiapkan Bab 14B (Kapan orde pq cyclic). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kapan orde pq cyclic</h3></summary>
+
+  <p><strong>Catatan:</strong> Kasus orde6 tidak memenuhi syarat dan memungkinkan S3.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan dua Sylow normal pada pembahasan kapan orde pq cyclic.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Kapan orde pq cyclic; • p tidak membagi q−1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>p tidak membagi q−1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>n_p membagi q; opsi q ditolak congruence, lalu dua subgroup normal coprime commute.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Grup orde15 cyclic.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memakai daftar database sebagai pengganti bukti.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 14A (Grup orde pq dengan p lebih kecil dari q); hasil kapan orde pq cyclic menyiapkan Bab 14C (Orde dua puluh). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Orde dua puluh</h3></summary>
+
+  <p><strong>Catatan:</strong> Non-simple berbeda dari abelian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak simplicity dengan witness tepat pada pembahasan orde dua puluh.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Orde dua puluh; • n5=1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n5=1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan subgroup normal orde5, bukan seluruh grup.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tuliskan kernel/proyeksi quotient ukuran4 bila subgroup dipilih.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memakai daftar database sebagai pengganti bukti.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 14B (Kapan orde pq cyclic); hasil orde dua puluh menyiapkan Bab 14D (Orde lima puluh enam). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Orde lima puluh enam</h3></summary>
+
+  <p><strong>Catatan:</strong> Intersection subgroup orde7 trivial karena prima.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan penghitungan unsur pada pembahasan orde lima puluh enam.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Orde lima puluh enam; • n7∈{1,8}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n7∈{1,8}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika n7=8, ada48 unsur orde7, sisa delapan memaksa Sylow2 unik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Buktikan grup orde56 tidak sederhana.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memakai daftar database sebagai pengganti bukti.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 14C (Orde dua puluh); hasil orde lima puluh enam menyiapkan Bab 14E (Orde tiga puluh). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Orde tiga puluh</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung jenis orde berbeda menghindari overlap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan dua tipe unsur pada pembahasan orde tiga puluh.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Orde tiga puluh; • n5∈{1,6},n3∈{1,10}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n5∈{1,6},n3∈{1,10}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika keduanya maksimum, 24+20 unsur nonidentitas melebihi29.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Salah satu Sylow3 atau5 normal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memakai daftar database sebagai pengganti bukti.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 14D (Orde lima puluh enam); hasil orde tiga puluh menyiapkan Bab 15 (Kesederhanaan dan normal subgroup). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Sylow Theorems".</p>
+
+  </details>
+
+</details>
+
 <details>
-<summary><strong>A. Operasi koordinat</strong></summary>
-
-**Catatan:** Ukuran produk belum menentukan tipe grup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memverifikasi model produk pada pembahasan operasi koordinat.
-- **Poin bahasan:** • Operasi koordinat; • A×B dengan (a,b)+(c,d)=(a+c,b+d). Rujukan: R03-S08.
-- **Definisi & notasi:** A×B dengan (a,b)+(c,d)=(a+c,b+d).
-- **Rumus & prosedur:** Warisi identitas dan invers per koordinat.
-- **Contoh & latihan:** C4×C2 mempunyai delapan pasangan.
-- **Batas & asumsi:** Produk finite; semidirect product dan representasi linear tidak dibuka.
-- **Keterkaitan:** Memakai Buku 12–15; ruang vektor Buku 09 hanya untuk interpretasi A/pA. Detail finite fields Buku 22 dirujuk, bukan prasyarat survei nama keluarga; hasil operasi koordinat menyiapkan Bab 1B (Produk internal).
+<summary><h2>Bab 15: Kesederhanaan dan normal subgroup</h2></summary>
+
+<p><strong>Catatan:</strong> Simple berarti tidak ada normal proper nontrivial, bukan tidak ada subgrup.</p>
+
+  <details>
+  <summary><h3>A. Definisi sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Grup identitas tidak dimasukkan simple.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan subgroup dan normal subgroup pada pembahasan definisi sederhana.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Definisi sederhana; • Normal subgroups hanya {e} dan G.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Normal subgroups hanya {e} dan G.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji contoh cyclic prime.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C5 simple meski mempunyai subgrup trivial.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Grup sederhana didefinisikan nontrivial.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 14 (Penerapan Sylow pada orde kecil); hasil definisi sederhana menyiapkan Bab 15B (Abelian simple iff orde prima). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Abelian simple iff orde prima</h3></summary>
+
+  <p><strong>Catatan:</strong> Ini berlaku tanpa asumsi finite awal untuk abelian simple.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan klasifikasi abelian simple pada pembahasan abelian simple iff orde prima.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>• Abelian simple iff orde prima; • Setiap subgroup abelian normal.</p>
 
-<details>
-<summary><strong>B. Produk internal</strong></summary>
-
-**Catatan:** Intersection dua faktor saja cukup hanya pada kasus dua faktor.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan peta produk isomorfisme pada pembahasan produk internal.
-- **Poin bahasan:** • Produk internal; • A=HK dengan H∩K={e}, hk=kh. Rujukan: R03-S08.
-- **Definisi & notasi:** A=HK dengan H∩K={e}, hk=kh.
-- **Rumus & prosedur:** Gunakan (h,k)↦hk, cek kernel dan onto.
-- **Contoh & latihan:** C6 adalah produk internal subgroup orde2 dan3.
-- **Batas & asumsi:** Produk finite; semidirect product dan representasi linear tidak dibuka.
-- **Keterkaitan:** Memakai Bab 1A (Operasi koordinat); hasil produk internal menyiapkan Bab 1C (Orde pasangan).
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap subgroup abelian normal.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Unsur nonidentitas membangkitkan G, lalu cyclic composite punya subgroup proper.</p>
 
-<details>
-<summary><strong>C. Orde pasangan</strong></summary>
-
-**Catatan:** Hasil kali orde hanya jika coprime.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menggunakan invariant produk pada pembahasan orde pasangan.
-- **Poin bahasan:** • Orde pasangan; • lcm(ord a,ord b). Rujukan: R03-S08.
-- **Definisi & notasi:** lcm(ord a,ord b).
-- **Rumus & prosedur:** Tentukan kapan kedua koordinat identitas.
-- **Contoh & latihan:** Generator C4 dan C2 memberi pasangan orde4.
-- **Batas & asumsi:** Produk finite; semidirect product dan representasi linear tidak dibuka.
-- **Keterkaitan:** Memakai Bab 1B (Produk internal); hasil orde pasangan menyiapkan Bab 1D (Eksponen grup finite abelian).
+  <h4>Contoh &amp; latihan</h4>
+  <p>Z bukan simple karena 2Z normal proper.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>Grup sederhana didefinisikan nontrivial.</p>
 
-<details>
-<summary><strong>D. Eksponen grup finite abelian</strong></summary>
-
-**Catatan:** Eksponen tidak selalu ukuran grup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan eksponen dari kardinalitas pada pembahasan eksponen grup finite abelian.
-- **Poin bahasan:** • Eksponen grup finite abelian; • exp A=lcm semua orde unsur. Rujukan: R03-S08.
-- **Definisi & notasi:** exp A=lcm semua orde unsur.
-- **Rumus & prosedur:** Cari integer terkecil yang mematikan setiap unsur.
-- **Contoh & latihan:** C4×C2 mempunyai eksponen4 dan orde8.
-- **Batas & asumsi:** Produk finite; semidirect product dan representasi linear tidak dibuka.
-- **Keterkaitan:** Memakai Bab 1C (Orde pasangan); hasil eksponen grup finite abelian menyiapkan Bab 1E (Produk trivial dan faktor satu).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 15A (Definisi sederhana); hasil abelian simple iff orde prima menyiapkan Bab 15C (Kernel peta dari simple group). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>E. Produk trivial dan faktor satu</strong></summary>
-
-**Catatan:** Faktor identitas tidak menjadi bagian unik dekomposisi.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghapus faktor tanpa informasi pada pembahasan produk trivial dan faktor satu.
-- **Poin bahasan:** • Produk trivial dan faktor satu; • C1×A≅A. Rujukan: R03-S08.
-- **Definisi & notasi:** C1×A≅A.
-- **Rumus & prosedur:** Tulis peta proyeksi bijektif.
-- **Contoh & latihan:** C1×C5 memberi C5.
-- **Batas & asumsi:** Produk finite; semidirect product dan representasi linear tidak dibuka.
-- **Keterkaitan:** Memakai Bab 1D (Eksponen grup finite abelian); hasil produk trivial dan faktor satu menyiapkan Bab 2 (Komponen primer dan pemisahan prima).
+  <details>
+  <summary><h3>C. Kernel peta dari simple group</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Map trivial ke codomain nontrivial tidak surjektif.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>Bab 2: Komponen primer dan pemisahan prima</strong></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan alternatif injektif atau trivial pada pembahasan kernel peta dari simple group.</p>
 
-**Catatan:** Bagian dengan orde pangkat prima dapat dipisahkan secara kanonik.
+  <h4>Poin bahasan</h4>
+  <p>• Kernel peta dari simple group; • Kerφ={e} atau G.</p>
 
-<details>
-<summary><strong>A. Komponen p-primer</strong></summary>
-
-**Catatan:** Identitas termasuk setiap komponen primer.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan subgroup primer pada pembahasan komponen p-primer.
-- **Poin bahasan:** • Komponen p-primer; • A_p={a:ord a suatu pangkat p}. Rujukan: R03-S08.
-- **Definisi & notasi:** A_p={a:ord a suatu pangkat p}.
-- **Rumus & prosedur:** Produk dua unsur dimatikan pangkat p maksimum.
-- **Contoh & latihan:** Pada C12, komponen2 berorde4 dan komponen3 berorde3.
-- **Batas & asumsi:** A finite abelian; komutativitas esensial bagi closure.
-- **Keterkaitan:** Memakai Bab 1 (Produk langsung grup abelian); hasil komponen p-primer menyiapkan Bab 2B (Intersection prima berbeda).
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kerφ={e} atau G.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan normalitas kernel.</p>
 
-<details>
-<summary><strong>B. Intersection prima berbeda</strong></summary>
-
-**Catatan:** Disjointness berarti selain identitas saja.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan hambatan orde pada pembahasan intersection prima berbeda.
-- **Poin bahasan:** • Intersection prima berbeda; • A_p∩A_q={e} bila p≠q. Rujukan: R03-S08.
-- **Definisi & notasi:** A_p∩A_q={e} bila p≠q.
-- **Rumus & prosedur:** Orde unsur membagi dua pangkat coprime.
-- **Contoh & latihan:** Intersection komponen2 dan3 di C12 trivial.
-- **Batas & asumsi:** A finite abelian; komutativitas esensial bagi closure.
-- **Keterkaitan:** Memakai Bab 2A (Komponen p-primer); hasil intersection prima berbeda menyiapkan Bab 2C (Membangun komponen unsur).
+  <h4>Contoh &amp; latihan</h4>
+  <p>Peta nontrivial dari A5 harus injektif.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>Grup sederhana didefinisikan nontrivial.</p>
 
-<details>
-<summary><strong>C. Membangun komponen unsur</strong></summary>
-
-**Catatan:** Pemisahan bergantung modulus orde yang dipilih.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memecah satu unsur ke bagian primer pada pembahasan membangun komponen unsur.
-- **Poin bahasan:** • Membangun komponen unsur; • Bézout pada faktor orde. Rujukan: R03-S08.
-- **Definisi & notasi:** Bézout pada faktor orde.
-- **Rumus & prosedur:** Pilih eksponen yang menjumlah menjadi1 modulo orde.
-- **Contoh & latihan:** Dalam C12 aditif, 1=9+4 modulo12, dengan orde4 dan3.
-- **Batas & asumsi:** A finite abelian; komutativitas esensial bagi closure.
-- **Keterkaitan:** Memakai Bab 2B (Intersection prima berbeda); hasil membangun komponen unsur menyiapkan Bab 2D (Produk semua komponen).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 15B (Abelian simple iff orde prima); hasil kernel peta dari simple group menyiapkan Bab 15D (Normal subgroup sebagai union kelas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>D. Produk semua komponen</strong></summary>
-
-**Catatan:** Intersection satu komponen dengan produk yang lain harus trivial.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan existence dan uniqueness komponen pada pembahasan produk semua komponen.
-- **Poin bahasan:** • Produk semua komponen; • A≅Π_p A_p. Rujukan: R03-S08.
-- **Definisi & notasi:** A≅Π_p A_p.
-- **Rumus & prosedur:** Gunakan coprime orders untuk kernel dan Bézout untuk onto.
-- **Contoh & latihan:** C60 terurai ke komponen orde4,3,5.
-- **Batas & asumsi:** A finite abelian; komutativitas esensial bagi closure.
-- **Keterkaitan:** Memakai Bab 2C (Membangun komponen unsur); hasil produk semua komponen menyiapkan Bab 2E (Keunikan komponen primer).
+  <details>
+  <summary><h3>D. Normal subgroup sebagai union kelas</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Union sembarang kelas belum pasti subgroup.</p>
 
-<details>
-<summary><strong>E. Keunikan komponen primer</strong></summary>
-
-**Catatan:** Komponen primer lebih kanonik daripada faktor siklik individunya.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan komponen tidak bergantung generator pada pembahasan keunikan komponen primer.
-- **Poin bahasan:** • Keunikan komponen primer; • Isomorfisme menjaga orde. Rujukan: R03-S08.
-- **Definisi & notasi:** Isomorfisme menjaga orde.
-- **Rumus & prosedur:** Tunjukkan setiap isomorfisme memetakan A_p ke B_p.
-- **Contoh & latihan:** Bandingkan dua model koordinat grup orde12.
-- **Batas & asumsi:** A finite abelian; komutativitas esensial bagi closure.
-- **Keterkaitan:** Memakai Bab 2D (Produk semua komponen); hasil keunikan komponen primer menyiapkan Bab 3 (Grup abelian pangkat prima).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengembangkan uji class-size pada pembahasan normal subgroup sebagai union kelas.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>• Normal subgroup sebagai union kelas; • N◁G memuat seluruh kelas tiap anggotanya.</p>
 
-<details>
-<summary><strong>Bab 3: Grup abelian pangkat prima</strong></summary>
+  <h4>Definisi &amp; notasi</h4>
+  <p>N◁G memuat seluruh kelas tiap anggotanya.</p>
 
-**Catatan:** Setelah prima dipisahkan, masalah tinggal faktor siklik pangkat p.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gabungkan union kelas dan Lagrange.</p>
 
-<details>
-<summary><strong>A. Definisi p-group finite</strong></summary>
-
-**Catatan:** Arah balik memerlukan theorem keberadaan unsur prima.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyamakan dua kriteria pada abelian finite pada pembahasan definisi p-group finite.
-- **Poin bahasan:** • Definisi p-group finite; • card A=p^a. Rujukan: R03-S08.
-- **Definisi & notasi:** card A=p^a.
-- **Rumus & prosedur:** Gunakan Lagrange; arah balik dirujuk Bab 10 sesudah bukti Cauchy.
-- **Contoh & latihan:** Grup orde8 memiliki semua orde unsur pangkat2.
-- **Batas & asumsi:** Finite abelian p-group; tidak menyatakan semua p-group abelian.
-- **Keterkaitan:** Memakai Bab 2 (Komponen primer dan pemisahan prima); hasil definisi p-group finite menyiapkan Bab 3B (Unsur orde maksimal).
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada A5 gunakan ukuran kelas untuk membatasi ukuran normal.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>Grup sederhana didefinisikan nontrivial.</p>
 
-<details>
-<summary><strong>B. Unsur orde maksimal</strong></summary>
-
-**Catatan:** Maksimum orde harus tersedia melalui kehinggaan.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghubungkan maksimum dengan eksponen pada pembahasan unsur orde maksimal.
-- **Poin bahasan:** • Unsur orde maksimal; • Pilih g dengan ord g=p^m maksimum. Rujukan: R03-S08.
-- **Definisi & notasi:** Pilih g dengan ord g=p^m maksimum.
-- **Rumus & prosedur:** Semua orde unsur adalah pangkat prima yang sama.
-- **Contoh & latihan:** Di C8×C2, generator faktor C8 berorde maksimal.
-- **Batas & asumsi:** Finite abelian p-group; tidak menyatakan semua p-group abelian.
-- **Keterkaitan:** Memakai Bab 3A (Definisi p-group finite); hasil unsur orde maksimal menyiapkan Bab 3C (Unsur di luar faktor siklik).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 15C (Kernel peta dari simple group); hasil normal subgroup sebagai union kelas menyiapkan Bab 15E (Simplicity berbeda dari solvability). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>C. Unsur di luar faktor siklik</strong></summary>
-
-**Catatan:** Perbaikan unsur membuat langkah induksi bekerja.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membangun unsur orde p terpisah pada pembahasan unsur di luar faktor siklik.
-- **Poin bahasan:** • Unsur di luar faktor siklik; • h di luar ⟨g⟩ berorde minimum. Rujukan: R03-S08.
-- **Definisi & notasi:** h di luar ⟨g⟩ berorde minimum.
-- **Rumus & prosedur:** Jika h^p=g^(ps), g^(−s)h mempunyai pangkat p identitas.
-- **Contoh & latihan:** Uraikan mengapa p membagi eksponen r ketika h^p=g^r.
-- **Batas & asumsi:** Finite abelian p-group; tidak menyatakan semua p-group abelian.
-- **Keterkaitan:** Memakai Bab 3B (Unsur orde maksimal); hasil unsur di luar faktor siklik menyiapkan Bab 3D (Komplemen faktor maksimal).
+  <details>
+  <summary><h3>E. Simplicity berbeda dari solvability</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Pengantar struktur tidak mengambil alih teori Galois.</p>
 
-<details>
-<summary><strong>D. Komplemen faktor maksimal</strong></summary>
-
-**Catatan:** Tidak setiap subgroup cyclic arbitrary mempunyai komplemen.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyusun bukti induksi lemma splitting pada pembahasan komplemen faktor maksimal.
-- **Poin bahasan:** • Komplemen faktor maksimal; • A≅⟨g⟩×H. Rujukan: R03-S08.
-- **Definisi & notasi:** A≅⟨g⟩×H.
-- **Rumus & prosedur:** Quotient oleh subgroup orde p terpisah, angkat komplemen melalui correspondence.
-- **Contoh & latihan:** Ikuti ukuran dan intersection pada setiap tahap.
-- **Batas & asumsi:** Finite abelian p-group; tidak menyatakan semua p-group abelian.
-- **Keterkaitan:** Memakai Bab 3C (Unsur di luar faktor siklik); hasil komplemen faktor maksimal menyiapkan Bab 3E (Tandingan komplemen arbitrary).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan batas istilah pada pembahasan simplicity berbeda dari solvability.</p>
 
-<details>
-<summary><strong>E. Tandingan komplemen arbitrary</strong></summary>
-
-**Catatan:** Syarat generator berorde maksimal bukan kosmetik.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menolak splitting terlalu kuat pada pembahasan tandingan komplemen arbitrary.
-- **Poin bahasan:** • Tandingan komplemen arbitrary; • Subgroup orde2 dalam C4. Rujukan: R03-S08.
-- **Definisi & notasi:** Subgroup orde2 dalam C4.
-- **Rumus & prosedur:** Enumerasi kandidat subgroup komplemen.
-- **Contoh & latihan:** ⟨2⟩ di C4 tidak mempunyai komplemen internal.
-- **Batas & asumsi:** Finite abelian p-group; tidak menyatakan semua p-group abelian.
-- **Keterkaitan:** Memakai Bab 3D (Komplemen faktor maksimal); hasil tandingan komplemen arbitrary menyiapkan Bab 4 (Teorema dasar abelian hingga).
+  <h4>Poin bahasan</h4>
+  <p>• Simplicity berbeda dari solvability; • Simple nonabelian sebagai penghalang rangkaian abelian.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simple nonabelian sebagai penghalang rangkaian abelian.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cukup sebut normal factors; teori solvable dan Galois penuh milik Buku21.</p>
 
-<details>
-<summary><strong>Bab 4: Teorema dasar abelian hingga</strong></summary>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan C5 dan A5 tanpa membahas solusi polinomial.</p>
 
-**Catatan:** Existence klasifikasi dibuktikan setelah reduksi primer dan lemma splitting.
+  <h4>Batas Cakupan</h4>
+  <p>Grup sederhana didefinisikan nontrivial.</p>
 
-<details>
-<summary><strong>A. Pernyataan existence</strong></summary>
-
-**Catatan:** Prima boleh berulang pada faktor berbeda.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menentukan bentuk normal yang dijanjikan pada pembahasan pernyataan existence.
-- **Poin bahasan:** • Pernyataan existence; • A≅Π_i C_(p_i^α_i). Rujukan: R03-S08.
-- **Definisi & notasi:** A≅Π_i C_(p_i^α_i).
-- **Rumus & prosedur:** Pisahkan jenis prima dan pangkat positif.
-- **Contoh & latihan:** C12 dapat ditulis C4×C3.
-- **Batas & asumsi:** Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.
-- **Keterkaitan:** Memakai Bab 3 (Grup abelian pangkat prima); hasil pernyataan existence menyiapkan Bab 4B (Induksi pada ukuran p-group).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 15D (Normal subgroup sebagai union kelas); hasil simplicity berbeda dari solvability menyiapkan Bab 16 (A4 dan A5 sebagai studi kesederhanaan). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
+  </details>
+
 </details>
 
 <details>
-<summary><strong>B. Induksi pada ukuran p-group</strong></summary>
-
-**Catatan:** Tidak cukup mengulang pernyataan theorem sebagai bukti.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan dekomposisi faktor p pada pembahasan induksi pada ukuran p-group.
-- **Poin bahasan:** • Induksi pada ukuran p-group; • Faktor maksimal dan komplemen lebih kecil. Rujukan: R03-S08.
-- **Definisi & notasi:** Faktor maksimal dan komplemen lebih kecil.
-- **Rumus & prosedur:** Ulangi lemma splitting sampai grup trivial.
-- **Contoh & latihan:** Jelaskan mengapa proses berhenti karena kardinalitas turun.
-- **Batas & asumsi:** Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.
-- **Keterkaitan:** Memakai Bab 4A (Pernyataan existence); hasil induksi pada ukuran p-group menyiapkan Bab 4C (Gabungkan komponen berbeda prima).
+<summary><h2>Bab 16: A4 dan A5 sebagai studi kesederhanaan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Batas n≥5 pada alternating sederhana harus diuji dengan contoh rendah.</p>
 
-<details>
-<summary><strong>C. Gabungkan komponen berbeda prima</strong></summary>
-
-**Catatan:** Pemisahan prima dan pemisahan faktor cyclic adalah tahap berbeda.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyelesaikan existence umum pada pembahasan gabungkan komponen berbeda prima.
-- **Poin bahasan:** • Gabungkan komponen berbeda prima; • Produk dekomposisi A_p. Rujukan: R03-S08.
-- **Definisi & notasi:** Produk dekomposisi A_p.
-- **Rumus & prosedur:** Gunakan pemisahan primer lalu induksi setiap komponen.
-- **Contoh & latihan:** Grup abelian orde72 memiliki komponen2 dan3.
-- **Batas & asumsi:** Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.
-- **Keterkaitan:** Memakai Bab 4B (Induksi pada ukuran p-group); hasil gabungkan komponen berbeda prima menyiapkan Bab 4D (Elementary divisors).
+  <details>
+  <summary><h3>A. A4 tanpa subgrup orde enam</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Normal proper menggugurkan simplicity A4.</p>
 
-<details>
-<summary><strong>D. Elementary divisors</strong></summary>
-
-**Catatan:** Urutan penulisan faktor tidak memberi tipe baru.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menormalisasi data faktor pada pembahasan elementary divisors.
-- **Poin bahasan:** • Elementary divisors; • Daftar p^α_i&gt;1. Rujukan: R03-S08.
-- **Definisi & notasi:** Daftar p^α_i&gt;1.
-- **Rumus & prosedur:** Urutkan per prima dan eksponen, abaikan faktor satu.
-- **Contoh & latihan:** C4×C2×C9 memiliki elementary divisors4,2,9.
-- **Batas & asumsi:** Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.
-- **Keterkaitan:** Memakai Bab 4C (Gabungkan komponen berbeda prima); hasil elementary divisors menyiapkan Bab 4E (Existence berbeda dari uniqueness).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan A4 tidak mempunyai subgroup berorde6 dengan memadukan indeks dua dan citra unsur berorde3.</p>
 
-<details>
-<summary><strong>E. Existence berbeda dari uniqueness</strong></summary>
-
-**Catatan:** Bukti uniqueness memerlukan informasi tambahan.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu merumuskan masalah identifikasi pada pembahasan existence berbeda dari uniqueness.
-- **Poin bahasan:** • Existence berbeda dari uniqueness; • Bentuk produk belum otomatis unik. Rujukan: R03-S08.
-- **Definisi & notasi:** Bentuk produk belum otomatis unik.
-- **Rumus & prosedur:** Pisahkan bukti ada decomposition dari invariant pemaksanya.
-- **Contoh & latihan:** Bandingkan daftar faktor orde8.
-- **Batas & asumsi:** Bukti elementary finite; tidak memakai modul atau Smith normal form sebagai prasyarat.
-- **Keterkaitan:** Memakai Bab 4D (Elementary divisors); hasil existence berbeda dari uniqueness menyiapkan Bab 5 (Invariant filtrasi dan uniqueness).
+  <h4>Poin bahasan</h4>
+  <p>• Mengubah subgroup indeks dua menjadi kernel; • Membatasi orde citra tiap3-siklus; • Memperoleh kontradiksi lewat jumlah anggota kernel.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>A4={σ∈S4:sgnσ=1} berorde12. Jika H≤A4 berorde6, [A4:H]=2 dan π:A4→A4/H mempunyai kernel H; setiap3-siklus berorde3.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Andaikan H orde6; buktikan H normal; untuk3-siklus c, ord π(c) membagi3 dan2 sehingga π(c)=e; hitung delapan3-siklus berbeda dan identitas dalam H.</p>
 
-<details>
-<summary><strong>Bab 5: Invariant filtrasi dan uniqueness</strong></summary>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ada delapan3-siklus dalam A4. Semuanya dipetakan ke identitas quotient orde2, sehingga H harus memuat setidaknya sembilan unsur bersama e, bertentangan card H=6.</p>
 
-**Catatan:** Jumlah unsur yang dimatikan p^j merekonstruksi partisi eksponen.
+  <h4>Batas Cakupan</h4>
+  <p>A4 finite dan H diasumsikan ada hanya untuk kontradiksi. Orde citra membagi orde asal; quotient A4/H berorde2 karena H indeks dua sehingga normal.</p>
 
-<details>
-<summary><strong>A. Subgroup p^jA</strong></summary>
-
-**Catatan:** Image perkalian berbeda dari kernel perkalian.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung filtrasi image pada pembahasan subgroup p^ja.
-- **Poin bahasan:** • Subgroup p^jA; • p^jA={p^j a:a∈A}. Rujukan: R03-S08.
-- **Definisi & notasi:** p^jA={p^j a:a∈A}.
-- **Rumus & prosedur:** Gunakan abelian agar map perkalian scalar homomorfisme.
-- **Contoh & latihan:** C8×C2 mempunyai ukuran pA=4 untuk p=2.
-- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Himpunan p^jA adalah image perkalian scalar; bedakan dari kernel A[p^j].
-- **Keterkaitan:** Memakai Bab 4 (Teorema dasar abelian hingga); hasil subgroup p^ja menyiapkan Bab 5B (Kernel scalar p^j).
+  <h4>Keterkaitan</h4>
+  <p>Memakai B14-05D normalitas indeks dua, B14-08E orde citra dan B13-16B pencacahan3-siklus. Menuntaskan janji B12-17E; V4 normal cukup dirujuk B14-05E, tidak dibuktikan ulang. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>B. Kernel scalar p^j</strong></summary>
-
-**Catatan:** Satu hitungan subgroup dapat membedakan tipe.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung jumlah torsion terbatas pada pembahasan kernel scalar p^j.
-- **Poin bahasan:** • Kernel scalar p^j; • A[p^j]={a:p^j a=0}. Rujukan: R03-S08.
-- **Definisi & notasi:** A[p^j]={a:p^j a=0}.
-- **Rumus & prosedur:** Dalam faktor C_(p^α), jumlah kernel p^min(j,α).
-- **Contoh & latihan:** Pada C8×C2, A[2] berukuran4.
-- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Untuk kernel gunakan persamaan p^j a=0; identitas termasuk hitungan dan hanya dibuang bila menghitung orde tepat.
-- **Keterkaitan:** Memakai Bab 5A (Subgroup p^jA); hasil kernel scalar p^j menyiapkan Bab 5C (Selisih log ukuran).
+  <details>
+  <summary><h3>B. Tipe unsur A5</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Tipe Sn belum tentu satu kelas di An.</p>
 
-<details>
-<summary><strong>C. Selisih log ukuran</strong></summary>
-
-**Catatan:** Log di sini integer exact, bukan aproksimasi numerik.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menentukan jumlah faktor panjang minimal j pada pembahasan selisih log ukuran.
-- **Poin bahasan:** • Selisih log ukuran; • t_j=log_p card A[p^j]. Rujukan: R03-S08.
-- **Definisi & notasi:** t_j=log_p card A[p^j].
-- **Rumus & prosedur:** t_j−t_(j−1) sama banyak α_i≥j.
-- **Contoh & latihan:** C8×C2 memberi t1=2,t2=3,t3=4.
-- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. j≥0 dan t0=0; log_p yang dipakai adalah integer exact karena menghitung subgroup p-primer.
-- **Keterkaitan:** Memakai Bab 5B (Kernel scalar p^j); hasil selisih log ukuran menyiapkan Bab 5D (Rekonstruksi partisi eksponen).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencacah semua unsur pada pembahasan tipe unsur a5.</p>
 
-<details>
-<summary><strong>D. Rekonstruksi partisi eksponen</strong></summary>
-
-**Catatan:** Data semua j mengendalikan uniqueness, bukan hanya eksponen grup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memulihkan multiplicity faktor pada pembahasan rekonstruksi partisi eksponen.
-- **Poin bahasan:** • Rekonstruksi partisi eksponen; • r_j=t_j−t_(j−1). Rujukan: R03-S08.
-- **Definisi & notasi:** r_j=t_j−t_(j−1).
-- **Rumus & prosedur:** Jumlah α_i=j ialah r_j−r_(j+1).
-- **Contoh & latihan:** Untuk C4×C4, r1=r2=2,r3=0.
-- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Data r_j akhirnya nol; multiplicity eksponen j diperoleh dari r_j−r_(j+1), bukan dari satu nilai eksponen grup.
-- **Keterkaitan:** Memakai Bab 5C (Selisih log ukuran); hasil rekonstruksi partisi eksponen menyiapkan Bab 5E (Keunikan elementary divisors).
+  <h4>Poin bahasan</h4>
+  <p>• Tipe unsur A5; • Identitas, double transpositions,3-cycles,5-cycles.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas, double transpositions,3-cycles,5-cycles.</p>
 
-<details>
-<summary><strong>E. Keunikan elementary divisors</strong></summary>
-
-**Catatan:** Faktor sebagai subgroup konkret tidak harus unik meski daftar tipe unik.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyusun argumen invariant lengkap pada pembahasan keunikan elementary divisors.
-- **Poin bahasan:** • Keunikan elementary divisors; • Isomorfisme menjaga A[p^j]. Rujukan: R03-S08.
-- **Definisi & notasi:** Isomorfisme menjaga A[p^j].
-- **Rumus & prosedur:** Samakan t_j setiap prima lalu pulihkan faktor.
-- **Contoh & latihan:** Jelaskan mengapa decomposition berbeda urutan tetap tipe sama.
-- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Perbandingan dua grup dilakukan untuk setiap prima p pada komponen primernya; subgroup faktor konkret tidak harus unik.
-- **Keterkaitan:** Memakai Bab 5D (Rekonstruksi partisi eksponen); hasil keunikan elementary divisors menyiapkan Bab 6 (Bentuk faktor invariant).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan rumus tipe siklus.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ukuran tipe1,15,20,24 menjumlah60.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
-<details>
-<summary><strong>Bab 6: Bentuk faktor invariant</strong></summary>
+  <h4>Keterkaitan</h4>
+  <p>Memakai B13-16D Rumus &amp; prosedur pencacahan cycle type dan B16-15D normal subgroup sebagai union kelas. Setelah hambatan subgroup pada B16-16A, hitungan tipe menyiapkan pemisahan kelas B16-16C; parity tetap milik Buku13. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-**Catatan:** Faktor coprime dapat digabung tetapi harus disusun dengan aturan divisibility.
+  </details>
 
-<details>
-<summary><strong>A. Faktor invariant</strong></summary>
-
-**Catatan:** Daftar arbitrary cyclic factors belum bentuk invariant.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan bentuk dari elementary divisors pada pembahasan faktor invariant.
-- **Poin bahasan:** • Faktor invariant; • d1 membagi d2 membagi … membagi dr. Rujukan: R03-S08.
-- **Definisi & notasi:** d1 membagi d2 membagi … membagi dr.
-- **Rumus & prosedur:** Tulis faktor nontrivial saja.
-- **Contoh & latihan:** C2×C12 memenuhi rantai divisibility.
-- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Faktor berorde1 diabaikan dan diurutkan d1 membagi d2 hingga dr.
-- **Keterkaitan:** Memakai Bab 5 (Invariant filtrasi dan uniqueness); hasil faktor invariant menyiapkan Bab 6B (Menyelaraskan eksponen tiap prima).
+  <details>
+  <summary><h3>C. Pemisahan kelas 5-siklus</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Split classes perlu dihitung, bukan disalin dari S5.</p>
 
-<details>
-<summary><strong>B. Menyelaraskan eksponen tiap prima</strong></summary>
-
-**Catatan:** Padding di sisi salah merusak divisibility.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membangun faktor invariant sistematis pada pembahasan menyelaraskan eksponen tiap prima.
-- **Poin bahasan:** • Menyelaraskan eksponen tiap prima; • Padding nol di kiri daftar eksponen menaik. Rujukan: R03-S08.
-- **Definisi & notasi:** Padding nol di kiri daftar eksponen menaik.
-- **Rumus & prosedur:** Kalikan pangkat prima per kolom.
-- **Contoh & latihan:** C4×C2×C9 menjadi C2×C36.
-- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Eksponen tiap prima diurutkan menaik dan dipad nol di kiri, lalu faktor prime-power berbeda prima digabung.
-- **Keterkaitan:** Memakai Bab 6A (Faktor invariant); hasil menyelaraskan eksponen tiap prima menyiapkan Bab 6C (Memecah faktor invariant).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung dua kelas ukuran12 pada pembahasan pemisahan kelas 5-siklus.</p>
 
-<details>
-<summary><strong>C. Memecah faktor invariant</strong></summary>
-
-**Catatan:** Dua representasi bisa menyatakan grup sama.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengembalikan elementary divisors pada pembahasan memecah faktor invariant.
-- **Poin bahasan:** • Memecah faktor invariant; • Faktorisasi setiap d_i ke prime powers. Rujukan: R03-S08.
-- **Definisi & notasi:** Faktorisasi setiap d_i ke prime powers.
-- **Rumus & prosedur:** Pisahkan faktor coprime dengan theorem cyclic.
-- **Contoh & latihan:** C6×C12 menghasilkan komponen2: C2×C4, komponen3:C3×C3.
-- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Setiap d_i difaktorkan ke prime powers dan faktor coprime dipisahkan; repeated primes tidak diperlakukan coprime.
-- **Keterkaitan:** Memakai Bab 6B (Menyelaraskan eksponen tiap prima); hasil memecah faktor invariant menyiapkan Bab 6D (Menghindari duplikasi bentuk).
+  <h4>Poin bahasan</h4>
+  <p>• Pemisahan kelas 5-siklus; • Centralizer di A5 berorde5.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Centralizer di A5 berorde5.</p>
 
-<details>
-<summary><strong>D. Menghindari duplikasi bentuk</strong></summary>
-
-**Catatan:** Kesamaan ukuran belum cukup, tetapi bentuk normal sama cukup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyamakan dua daftar produk pada pembahasan menghindari duplikasi bentuk.
-- **Poin bahasan:** • Menghindari duplikasi bentuk; • Normalisasi sebelum menghitung tipe. Rujukan: R03-S08.
-- **Definisi & notasi:** Normalisasi sebelum menghitung tipe.
-- **Rumus & prosedur:** Konversi keduanya ke satu bentuk normal.
-- **Contoh & latihan:** C3×C4 dan C12 bukan dua tipe berbeda.
-- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Kedua daftar harus dinormalisasi ke konvensi sama sebelum dibandingkan; kesamaan orde total saja tidak cukup.
-- **Keterkaitan:** Memakai Bab 6C (Memecah faktor invariant); hasil menghindari duplikasi bentuk menyiapkan Bab 6E (Siklik dalam bentuk invariant).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Orbit conjugation A5 memberi12, total tipe24.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tulis ukuran kelas A5:1,15,20,12,12.</p>
 
-<details>
-<summary><strong>E. Siklik dalam bentuk invariant</strong></summary>
-
-**Catatan:** Klasifikasi menjawab kapan satu generator cukup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menguji siklik dari decomposition pada pembahasan siklik dalam bentuk invariant.
-- **Poin bahasan:** • Siklik dalam bentuk invariant; • Hanya satu faktor nontrivial. Rujukan: R03-S08.
-- **Definisi & notasi:** Hanya satu faktor nontrivial.
-- **Rumus & prosedur:** Bandingkan eksponen dengan kardinalitas.
-- **Contoh & latihan:** C2×C36 tidak cyclic walau orde72.
-- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Criterion cyclic memakai tepat satu faktor nontrivial dalam bentuk invariant; jangan menghitung faktor satu.
-- **Keterkaitan:** Memakai Bab 6D (Menghindari duplikasi bentuk); hasil siklik dalam bentuk invariant menyiapkan Bab 7 (Menghitung tipe abelian orde tertentu).
+  <h4>Batas Cakupan</h4>
+  <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 16B (Tipe unsur A5); hasil pemisahan kelas 5-siklus menyiapkan Bab 16D (Uji normal dengan ukuran kelas). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>Bab 7: Menghitung tipe abelian orde tertentu</strong></summary>
+  <details>
+  <summary><h3>D. Uji normal dengan ukuran kelas</h3></summary>
 
-**Catatan:** Partisi eksponen prima mengubah klasifikasi menjadi pencacahan finite.
+  <p><strong>Catatan:</strong> Lagrange dipakai setelah union kelas, bukan menggantikannya.</p>
 
-<details>
-<summary><strong>A. Partisi eksponen</strong></summary>
-
-**Catatan:** Urutan partisi tidak membuat grup baru.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghubungkan partisi dengan p-factors pada pembahasan partisi eksponen.
-- **Poin bahasan:** • Partisi eksponen; • α=λ1+…+λr. Rujukan: R03-S08.
-- **Definisi & notasi:** α=λ1+…+λr.
-- **Rumus & prosedur:** Setiap λ positif menjadi C_(p^λ).
-- **Contoh & latihan:** Orde8 memberi partisi3;2+1;1+1+1.
-- **Batas & asumsi:** Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.
-- **Keterkaitan:** Memakai Bab 6 (Bentuk faktor invariant); hasil partisi eksponen menyiapkan Bab 7B (Tiga tipe orde delapan).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan simplicity A5 pada pembahasan uji normal dengan ukuran kelas.</p>
 
-<details>
-<summary><strong>B. Tiga tipe orde delapan</strong></summary>
-
-**Catatan:** Jumlah dimatikan2 termasuk identitas, jadi perlu dikurangi satu.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan dengan orde unsur dua pada pembahasan tiga tipe orde delapan.
-- **Poin bahasan:** • Tiga tipe orde delapan; • C8,C4×C2,C2³. Rujukan: R03-S08.
-- **Definisi & notasi:** C8,C4×C2,C2³.
-- **Rumus & prosedur:** Enumerasi kernel perkalian2 dan kurangi identitas.
-- **Contoh & latihan:** Jumlah unsur orde tepat2 adalah1,3,7.
-- **Batas & asumsi:** Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.
-- **Keterkaitan:** Memakai Bab 7A (Partisi eksponen); hasil tiga tipe orde delapan menyiapkan Bab 7C (Tipe orde tujuh puluh dua).
+  <h4>Poin bahasan</h4>
+  <p>• Uji normal dengan ukuran kelas; • card N=1+jumlah ukuran kelas terpilih.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>card N=1+jumlah ukuran kelas terpilih.</p>
 
-<details>
-<summary><strong>C. Tipe orde tujuh puluh dua</strong></summary>
-
-**Catatan:** Hasil tidak mencakup semua grup orde72.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mencacah pilihan komponen independen pada pembahasan tipe orde tujuh puluh dua.
-- **Poin bahasan:** • Tipe orde tujuh puluh dua; • 72=2³3². Rujukan: R03-S08.
-- **Definisi & notasi:** 72=2³3².
-- **Rumus & prosedur:** Gabungkan tiga partisi3 dan dua partisi2.
-- **Contoh & latihan:** Ada enam tipe abelian orde72.
-- **Batas & asumsi:** Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.
-- **Keterkaitan:** Memakai Bab 7B (Tiga tipe orde delapan); hasil tipe orde tujuh puluh dua menyiapkan Bab 7D (Daftar bentuk normal orde72).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Enumerasi subset multiset15,20,12,12 dan syarat membagi60.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hanya ukuran1 dan60 memenuhi syarat.</p>
 
-<details>
-<summary><strong>D. Daftar bentuk normal orde72</strong></summary>
-
-**Catatan:** Keunikan menjamin hasil daftar tidak berulang tersembunyi.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyusun semua tipe tanpa duplikasi pada pembahasan daftar bentuk normal orde72.
-- **Poin bahasan:** • Daftar bentuk normal orde72; • Komponen2 dipasangkan komponen3. Rujukan: R03-S08.
-- **Definisi & notasi:** Komponen2 dipasangkan komponen3.
-- **Rumus & prosedur:** Konversi tiap pasangan ke invariant factors.
-- **Contoh & latihan:** C8×C9=C72 dan C4×C2×C9=C2×C36.
-- **Batas & asumsi:** Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.
-- **Keterkaitan:** Memakai Bab 7C (Tipe orde tujuh puluh dua); hasil daftar bentuk normal orde72 menyiapkan Bab 7E (Pemeriksaan daftar tipe).
+  <h4>Batas Cakupan</h4>
+  <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai B15-11C Rumus &amp; prosedur persamaan kelas dan B12-17A divisibility orde subgroup. Gabungkan kelas dari B16-16C untuk uji normal subgroup A5; proof umum An tetap B16-17. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-<details>
-<summary><strong>E. Pemeriksaan daftar tipe</strong></summary>
-
-**Catatan:** Dua invariant sederhana kadang sudah membedakan tipe.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menguji kelengkapan klasifikasi finite pada pembahasan pemeriksaan daftar tipe.
-- **Poin bahasan:** • Pemeriksaan daftar tipe; • Produk ukuran dan data torsion. Rujukan: R03-S08.
-- **Definisi & notasi:** Produk ukuran dan data torsion.
-- **Rumus & prosedur:** Cocokkan jumlah partisi dan orde tiap hasil.
-- **Contoh & latihan:** Bedakan C6×C12 dari C2×C36 lewat banyak unsur dimatikan3.
-- **Batas & asumsi:** Mencacah tipe isomorfisme, bukan jumlah grup berlabel atau semua grup nonabelian.
-- **Keterkaitan:** Memakai Bab 7D (Daftar bentuk normal orde72); hasil pemeriksaan daftar tipe menyiapkan Bab 8 (Generator minimal dan torsion abelian).
+  </details>
 
-</details>
+  <details>
+  <summary><h3>E. Rangkuman batas alternating</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Contoh kecil dapat menggugurkan atau mendukung syarat, bukan membuktikan generalisasi.</p>
 
-<details>
-<summary><strong>Bab 8: Generator minimal dan torsion abelian</strong></summary>
+  <p><strong>Brief:</strong></p>
 
-**Catatan:** Klasifikasi memberi batas generator, bukan hanya bentuk produk.
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan hasil tiap n pada pembahasan rangkuman batas alternating.</p>
 
-<details>
-<summary><strong>A. Generator dari faktor koordinat</strong></summary>
-
-**Catatan:** Himpunan pembangkit tersedia langsung dari model.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membangun himpunan pembangkit eksplisit pada pembahasan generator dari faktor koordinat.
-- **Poin bahasan:** • Generator dari faktor koordinat; • Satu generator per faktor cyclic. Rujukan: R03-S08.
-- **Definisi & notasi:** Satu generator per faktor cyclic.
-- **Rumus & prosedur:** Gunakan unit coordinate vectors.
-- **Contoh & latihan:** C4×C2 dibangkitkan (1,0),(0,1).
-- **Batas & asumsi:** Finite abelian; teori modul formal ditunda Buku 23.
-- **Keterkaitan:** Memakai Bab 7 (Menghitung tipe abelian orde tertentu); hasil generator dari faktor koordinat menyiapkan Bab 8B (Batas bawah lewat A/pA).
+  <h4>Poin bahasan</h4>
+  <p>• Rangkuman batas alternating; • A3 cyclic prime, A4 non-simple, A5 simple.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>A3 cyclic prime, A4 non-simple, A5 simple.</p>
 
-<details>
-<summary><strong>B. Batas bawah lewat A/pA</strong></summary>
-
-**Catatan:** Satu unsur tidak dapat membangkitkan dimensi lebih besar satu.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan minimalitas generator pada pembahasan batas bawah lewat a/pa.
-- **Poin bahasan:** • Batas bawah lewat A/pA; • Elementary abelian quotient. Rujukan: R03-S08.
-- **Definisi & notasi:** Elementary abelian quotient.
-- **Rumus & prosedur:** Citra setiap generator harus membangkitkan vector space quotient.
-- **Contoh & latihan:** C2³ memerlukan tiga generator.
-- **Batas & asumsi:** Finite abelian; teori modul formal ditunda Buku 23.
-- **Keterkaitan:** Memakai Bab 8A (Generator dari faktor koordinat); hasil batas bawah lewat a/pa menyiapkan Bab 8C (Jumlah generator minimum finite).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan mana argumen langsung dan mana theorem umum.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jangan mengekstrapolasi A4 ke semua An.</p>
 
-<details>
-<summary><strong>C. Jumlah generator minimum finite</strong></summary>
-
-**Catatan:** Jumlah seluruh elementary divisors dapat berlebihan.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghubungkan bentuk invariant dengan rank generator pada pembahasan jumlah generator minimum finite.
-- **Poin bahasan:** • Jumlah generator minimum finite; • Maksimum jumlah p-factors antar prima. Rujukan: R03-S08.
-- **Definisi & notasi:** Maksimum jumlah p-factors antar prima.
-- **Rumus & prosedur:** Gabungkan batas bawah quotient dan generator koordinat.
-- **Contoh & latihan:** C2×C36 perlu dua generator.
-- **Batas & asumsi:** Finite abelian; teori modul formal ditunda Buku 23.
-- **Keterkaitan:** Memakai Bab 8B (Batas bawah lewat A/pA); hasil jumlah generator minimum finite menyiapkan Bab 8D (Torsion subgroup umum).
+  <h4>Batas Cakupan</h4>
+  <p>Aksi konjugasi dan class equation Buku 15 prasyarat.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 16D (Uji normal dengan ukuran kelas); hasil rangkuman batas alternating menyiapkan Bab 17 (Teorema An sederhana dan batas bukti). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-<details>
-<summary><strong>D. Torsion subgroup umum</strong></summary>
-
-**Catatan:** Pada grup nonabelian torsion set tidak otomatis subgroup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan closure torsion abelian pada pembahasan torsion subgroup umum.
-- **Poin bahasan:** • Torsion subgroup umum; • T(A)={a:na=0 untuk suatu n&gt;0}. Rujukan: R03-S08.
-- **Definisi & notasi:** T(A)={a:na=0 untuk suatu n&gt;0}.
-- **Rumus & prosedur:** Gunakan kelipatan bersama annihilators.
-- **Contoh & latihan:** Dalam Z×C6, torsion={0}×C6.
-- **Batas & asumsi:** Finite abelian; teori modul formal ditunda Buku 23.
-- **Keterkaitan:** Memakai Bab 8C (Jumlah generator minimum finite); hasil torsion subgroup umum menyiapkan Bab 8E (Torsion-free tidak selalu cyclic).
+  </details>
 
 </details>
 
 <details>
-<summary><strong>E. Torsion-free tidak selalu cyclic</strong></summary>
-
-**Catatan:** Torsion-free tidak sama dengan satu generator.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menguji batas konsep pada pembahasan torsion-free tidak selalu cyclic.
-- **Poin bahasan:** • Torsion-free tidak selalu cyclic; • Z². Rujukan: R03-S08.
-- **Definisi & notasi:** Z².
-- **Rumus & prosedur:** Tunjukkan tidak ada unsur nonzero berorde finite tetapi butuh dua generator.
-- **Contoh & latihan:** (1,0) dan (0,1) tidak kelipatan satu pasangan integer.
-- **Batas & asumsi:** Finite abelian; teori modul formal ditunda Buku 23.
-- **Keterkaitan:** Memakai Bab 8D (Torsion subgroup umum); hasil torsion-free tidak selalu cyclic menyiapkan Bab 9 (Abelian dibangkitkan hingga dan rank).
+<summary><h2>Bab 17: Teorema An sederhana dan batas bukti</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Kerangka 3-siklus menjelaskan theorem tanpa menjanjikan proof CFSG.</p>
 
-</details>
+  <details>
+  <summary><h3>A. An dibangkitkan 3-siklus</h3></summary>
 
-<details>
-<summary><strong>Bab 9: Abelian dibangkitkan hingga dan rank</strong></summary>
+  <p><strong>Catatan:</strong> Formula bergantung konvensi kanan dahulu.</p>
 
-**Catatan:** Bagian infinite disajikan sebagai theorem struktural dengan batas proof jelas.
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>A. Pernyataan finite-generated</strong></summary>
-
-**Catatan:** Proof umum finite-generated tidak diatribusi pada pembacaan theorem saja.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengenali bagian bebas dan torsion pada pembahasan pernyataan finite-generated.
-- **Poin bahasan:** • Pernyataan finite-generated; • A≅Z^r×T dengan T finite abelian. Rujukan: R03-S08.
-- **Definisi & notasi:** A≅Z^r×T dengan T finite abelian.
-- **Rumus & prosedur:** Bedakan finite generation dari finite cardinality.
-- **Contoh & latihan:** Z×C6 dibangkitkan dua unsur tetapi infinite.
-- **Batas & asumsi:** Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.
-- **Keterkaitan:** Memakai Bab 8 (Generator minimal dan torsion abelian); hasil pernyataan finite-generated menyiapkan Bab 9B (Rank bebas).
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan generator alternating pada pembahasan an dibangkitkan 3-siklus.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>• An dibangkitkan 3-siklus; • Produk genap transposisi dikelompokkan berpasangan.</p>
 
-<details>
-<summary><strong>B. Rank bebas</strong></summary>
-
-**Catatan:** Independensi integer berbeda dari sekadar unsur berbeda.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menafsirkan independent directions pada pembahasan rank bebas.
-- **Poin bahasan:** • Rank bebas; • r jumlah faktor Z. Rujukan: R03-S08.
-- **Definisi & notasi:** r jumlah faktor Z.
-- **Rumus & prosedur:** Bandingkan hubungan integer pada kandidat generator.
-- **Contoh & latihan:** Z² mempunyai dua arah independen.
-- **Batas & asumsi:** Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.
-- **Keterkaitan:** Memakai Bab 9A (Pernyataan finite-generated); hasil rank bebas menyiapkan Bab 9C (Torsion canonically determined).
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produk genap transposisi dikelompokkan berpasangan.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dua transposisi beririsan atau disjoint ditulis sebagai produk 3-siklus.</p>
 
-<details>
-<summary><strong>C. Torsion canonically determined</strong></summary>
-
-**Catatan:** Torsion dibaca tanpa memilih decomposition konkret.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memisahkan bagian finite intrinsik pada pembahasan torsion canonically determined.
-- **Poin bahasan:** • Torsion canonically determined; • T(A) invariant under isomorphism. Rujukan: R03-S08.
-- **Definisi & notasi:** T(A) invariant under isomorphism.
-- **Rumus & prosedur:** Isomorfisme menjaga persamaan na=0.
-- **Contoh & latihan:** Z×C4 tidak isomorfik Z×C2².
-- **Batas & asumsi:** Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.
-- **Keterkaitan:** Memakai Bab 9B (Rank bebas); hasil torsion canonically determined menyiapkan Bab 9D (Mengapa Q bukan finite-generated abelian).
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan komposisi kanan dahulu verifikasi (12)(34)=(132)(134); lalu ubah pasangan transposisi beririsan menjadi satu3-siklus.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>n≥5 dan An grup permutasi genap pada n label. Generator3-siklus diturunkan dari pasangan transposisi, memakai komposisi kanan dahulu.</p>
 
-<details>
-<summary><strong>D. Mengapa Q bukan finite-generated abelian</strong></summary>
-
-**Catatan:** Tidak semua grup abelian masuk theorem finite-generated.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membangun tandingan perluasan theorem pada pembahasan mengapa q bukan finite-generated abelian.
-- **Poin bahasan:** • Mengapa Q bukan finite-generated abelian; • Denominator generator finite mempunyai kelipatan bersama. Rujukan: R03-S08.
-- **Definisi & notasi:** Denominator generator finite mempunyai kelipatan bersama.
-- **Rumus & prosedur:** Pilih denominator prima baru yang tidak dihasilkan generator.
-- **Contoh & latihan:** Tidak ada himpunan finite rational yang membangkitkan seluruh Q aditif.
-- **Batas & asumsi:** Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.
-- **Keterkaitan:** Memakai Bab 9C (Torsion canonically determined); hasil mengapa q bukan finite-generated abelian menyiapkan Bab 9E (Batas pembuktian rank decomposition).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 16 (A4 dan A5 sebagai studi kesederhanaan); hasil an dibangkitkan 3-siklus menyiapkan Bab 17B (Normal subgroup berisi satu 3-siklus). Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications, Annual Edition 2024, §10.2 (The Simplicity of the Alternating Groups).</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>E. Batas pembuktian rank decomposition</strong></summary>
-
-**Catatan:** Kejujuran kedalaman lebih penting daripada klaim bukti lengkap.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menentukan apakah teorema A≅Z^r×T dapat diterapkan dengan memeriksa sifat abelian dan finite generation, tanpa menyamakan generated finite dengan finite cardinality.
-- **Poin bahasan:** • Menguji generation oleh daftar finite; • Memisahkan rank dari subgroup torsion; • Membatasi penggunaan theorem pada hipotesisnya. Rujukan: R03-S08.
-- **Definisi & notasi:** A abelian dibangkitkan hingga berarti terdapat n≥0 dan a1,…,an∈A sehingga untuk setiap a∈A ada integer k1,…,kn dengan a=Σ ki ai; ditulis A=⟨a1,…,an⟩.
-- **Rumus & prosedur:** Tuliskan daftar generator finite atau buktikan tidak ada; baru gunakan pernyataan A≅Z^r×T dengan T finite. Bedakan keputusan hipotesis dari pembuktian theorem.
-- **Contoh & latihan:** A=Z×C6 memenuhi hipotesis dengan dua generator, sedangkan Q aditif tidak. Jelaskan di mana penerapan theorem pada Q akan gagal.
-- **Batas & asumsi:** Theorem struktur dinyatakan hanya untuk A abelian finitely generated. Bukti struktur umum infinite dan alat modul tidak dibuka; sifat finite generation tidak berarti card A finite.
-- **Keterkaitan:** Alat: B16-08D Definisi &amp; notasi torsion dan B16-09D tandingan Q. Menyiapkan perbandingan invariant rank/torsion; theorem finite B16-04 tidak dipakai sebagai proof kasus infinite.
+  <details>
+  <summary><h3>B. Normal subgroup berisi satu 3-siklus</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Normalitas memasukkan seluruh conjugates pembangkit.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>Bab 10: Cauchy dan unsur berorde prima</strong></summary>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun route ke seluruh An pada pembahasan normal subgroup berisi satu 3-siklus.</p>
 
-**Catatan:** Lagrange memberi syarat perlu; Cauchy memberi keberadaan untuk pembagi prima.
+  <h4>Poin bahasan</h4>
+  <p>• Normal subgroup berisi satu 3-siklus; • Semua 3-siklus conjugate dalam An untuk n≥5.</p>
 
-<details>
-<summary><strong>A. Pernyataan Cauchy</strong></summary>
-
-**Catatan:** Tidak menyimpulkan ada subgroup setiap pembagi komposit.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan keberadaan unsur orde p ketika p membagi orde grup finite melalui alur Cauchy yang tidak menggunakan klasifikasi abelian atau converse Lagrange.
-- **Poin bahasan:** • Menyatakan hipotesis prima dan finite; • Memilih proof tuple-rotation; • Menjelaskan tidak adanya ketergantungan sirkular. Rujukan: R03-S09.
-- **Definisi & notasi:** Teorema Cauchy: untuk setiap grup finite G dan setiap prima p yang membagi card G, terdapat g∈G dengan ord(g)=p.
-- **Rumus & prosedur:** Nyatakan theorem; bangun set tuple di unit berikut; gunakan aksi Cp dan congruence fixed-points untuk memperoleh akar nonidentitas, lalu prima p memaksa orde tepat p.
-- **Contoh & latihan:** Untuk card G=30, rangkai bukti untuk p=2,3,5; jelaskan mengapa p=6 bukan input theorem meski6 membagi30.
-- **Batas & asumsi:** p prima dan p membagi card G; tidak menyimpulkan existence subgroup setiap pembagi komposit. Proof dirangkai dari B16-10B–D, tanpa memakai hasil klasifikasi abelian.
-- **Keterkaitan:** Bandingkan batas theorem di B12-17E satu kali saja. Alat: B15-12B Rumus &amp; prosedur congruence fixed-points; menyiapkan B16-10B–E dan existence Sylow, bukan mengambil alih Lagrange.
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua 3-siklus conjugate dalam An untuk n≥5.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bangun konjugator lalu koreksi paritas dengan dua label di luar support bila perlu.</p>
 
-<details>
-<summary><strong>B. Tuple berproduk identitas</strong></summary>
-
-**Catatan:** Urutan produk tetap penting pada nonabelian.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyusun set hitung bukti pada pembahasan tuple berproduk identitas.
-- **Poin bahasan:** • Tuple berproduk identitas; • X={(g1,…,gp):g1…gp=e}. Rujukan: R03-S09.
-- **Definisi & notasi:** X={(g1,…,gp):g1…gp=e}.
-- **Rumus & prosedur:** Pilih p−1 unsur, unsur akhir dipaksa invers produk.
-- **Contoh & latihan:** card X=card(G)^(p−1).
-- **Batas & asumsi:** G finite, p prime membagi card(G); gunakan aksi Buku 15.
-- **Keterkaitan:** Memakai Bab 10A (Pernyataan Cauchy); hasil tuple berproduk identitas menyiapkan Bab 10C (Rotasi tuple mempertahankan X).
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengapa dua label tambahan memberi syarat n≥5?</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>n≥5 dan An grup permutasi genap pada n label. Ambil N◁An yang memuat satu3-siklus; dua label di luar support memberi koreksi paritas konjugator.</p>
 
-<details>
-<summary><strong>C. Rotasi tuple mempertahankan X</strong></summary>
-
-**Catatan:** Konjugasi menjelaskan mengapa rotasi sah tanpa commute.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan aksi Cp pada pembahasan rotasi tuple mempertahankan x.
-- **Poin bahasan:** • Rotasi tuple mempertahankan X; • g1…gp=e ⇒ g2…gpg1=e. Rujukan: R03-S09.
-- **Definisi & notasi:** g1…gp=e ⇒ g2…gpg1=e.
-- **Rumus & prosedur:** Pakai g1⁻¹(g1…gp)g1=e.
-- **Contoh & latihan:** Tunjukkan formula untuk triple.
-- **Batas & asumsi:** G finite, p prime membagi card(G); gunakan aksi Buku 15.
-- **Keterkaitan:** Memakai Bab 10B (Tuple berproduk identitas); hasil rotasi tuple mempertahankan x menyiapkan Bab 10D (Titik tetap rotasi).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 17A (An dibangkitkan 3-siklus); hasil normal subgroup berisi satu 3-siklus menyiapkan Bab 17C (Lemma normal nontrivial memuat 3-siklus). Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications, Annual Edition 2024, §10.2 (The Simplicity of the Alternating Groups).</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>D. Titik tetap rotasi</strong></summary>
-
-**Catatan:** Prime p membuat nonidentity roots berorde tepat p.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menggunakan congruence fixed-points pada pembahasan titik tetap rotasi.
-- **Poin bahasan:** • Titik tetap rotasi; • Tuple konstan (g,…,g) dengan g^p=e. Rujukan: R03-S09.
-- **Definisi & notasi:** Tuple konstan (g,…,g) dengan g^p=e.
-- **Rumus & prosedur:** Jumlah fixed points kelipatan p dan memuat tuple identitas.
-- **Contoh & latihan:** Harus ada setidaknya satu g nonidentitas dengan g^p=e.
-- **Batas & asumsi:** G finite, p prime membagi card(G); gunakan aksi Buku 15.
-- **Keterkaitan:** Memakai B15-12B Rumus &amp; prosedur congruence fixed-points untuk aksi Cp serta B16-10B–C yang membangun set tuple dan aksinya. Hasil akar nonidentitas menyiapkan B16-10E subgroup orde p; tidak bergantung klasifikasi abelian.
+  <details>
+  <summary><h3>C. Lemma normal nontrivial memuat 3-siklus</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Kerangka proof tidak boleh dipasarkan sebagai proof lengkap.</p>
 
-<details>
-<summary><strong>E. Subgroup dari Cauchy</strong></summary>
-
-**Catatan:** Cauchy belum menjanjikan normalitas subgroup tersebut.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengubah unsur menjadi subgroup pada pembahasan subgroup dari cauchy.
-- **Poin bahasan:** • Subgroup dari Cauchy; • ⟨g⟩ berorde p. Rujukan: R03-S09.
-- **Definisi & notasi:** ⟨g⟩ berorde p.
-- **Rumus & prosedur:** Gunakan orde unsur dan fondasi Buku 13.
-- **Contoh & latihan:** Pada grup orde20, ada subgroup orde5.
-- **Batas & asumsi:** G finite, p prime membagi card(G); gunakan aksi Buku 15.
-- **Keterkaitan:** Memakai Bab 10D (Titik tetap rotasi); hasil subgroup dari cauchy menyiapkan Bab 11 (Sylow: keberadaan subgroup p maksimal).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan3-siklus di dalam normal subgroup nontrivial An dengan memisahkan tipe siklus dan menggunakan label kelima pada kasus double transpositions.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>• Memilih σ nonidentitas dalam N; • Menurunkan dukungan komutator lewat kasus siklus; • Menguji langkah label kelima secara eksplisit.</p>
 
-<details>
-<summary><strong>Bab 11: Sylow: keberadaan subgroup p maksimal</strong></summary>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk n≥5 dan {e}≠N◁An, normalitas memastikan σ⁻¹τσ τ⁻¹∈N bagi setiap σ∈N dan τ∈An. Dukungan permutasi ialah set label yang tidak tetap.</p>
 
-**Catatan:** Sylow memperkuat Cauchy dari satu prima ke pangkat prima maksimum.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>empat kasus konstruktif untuk σ∈N nonidentitas (N◁Aₙ, n≥5): (i) σ memuat siklus panjang r lebih besar dari 3 → komutator dengan τ=(a₁a₂a₃)∈Aₙ menghasilkan (a₁a₃aᵣ)∈N; (ii) σ memuat dua 3-siklus lepas → τ=(a₁a₂a₄) memberi 5-siklus, reduksi ke (i); (iii) σ tepat satu 3-siklus plus transposisi lepas → σ² memberi invers 3-siklusnya; (iv) σ hanya produk transposisi lepas → komutator dengan τ=(a₁a₂a₃) memberi (a₁a₃)(a₂a₄), lalu label kelima b dan μ=(a₁a₃b) memberi (a₁a₃b)∈N; bila σ sendiri 3-siklus, selesai langsung. Semua komutator berada di N oleh normalitas.</p>
 
-<details>
-<summary><strong>A. Definisi Sylow p-subgroup</strong></summary>
-
-**Catatan:** Maksimal p-power bukan subgroup maksimal arbitrary.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menentukan ukuran target pada pembahasan definisi sylow p-subgroup.
-- **Poin bahasan:** • Definisi Sylow p-subgroup; • P≤G dengan card P=p^a. Rujukan: R03-S09.
-- **Definisi & notasi:** P≤G dengan card P=p^a.
-- **Rumus & prosedur:** Faktorkan card G terlebih dahulu.
-- **Contoh & latihan:** Untuk card G=72, Sylow2 berorde8 dan Sylow3 berorde9.
-- **Batas & asumsi:** card G=p^a m, p tidak membagi m; G finite.
-- **Keterkaitan:** Memakai Bab 10 (Cauchy dan unsur berorde prima); hasil definisi sylow p-subgroup menyiapkan Bab 11B (Pernyataan existence Sylow).
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk σ=(12)(34),τ=(123), periksa δ=σ⁻¹τσ τ⁻¹=(13)(24); dengan μ=(135), periksa μ⁻¹δμδ=(135). Jelaskan pemakaian label kelima.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>n≥5; σ nonidentitas dan τ genap. Keempat kasus pada Rumus &amp; prosedur kini diuraikan sebagai langkah bukti lemma (mengikuti Judson, Abstract Algebra §10.2), bukan hanya contoh; bukti kesederhanaan Aₙ diselesaikan pada Bab 17D.</p>
 
-<details>
-<summary><strong>B. Pernyataan existence Sylow</strong></summary>
-
-**Catatan:** Lagrange sendirian tidak membuktikan keberadaan.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menempatkan theorem keberadaan pada pembahasan pernyataan existence sylow.
-- **Poin bahasan:** • Pernyataan existence Sylow; • Ada P berorde p^a. Rujukan: R03-S09.
-- **Definisi & notasi:** Ada P berorde p^a.
-- **Rumus & prosedur:** Bedakan mencari kandidat dan theorem jaminan.
-- **Contoh & latihan:** Pada orde20, target Sylow2 ialah4.
-- **Batas & asumsi:** card G=p^a m, p tidak membagi m; G finite.
-- **Keterkaitan:** Memakai Bab 11A (Definisi Sylow p-subgroup); hasil pernyataan existence sylow menyiapkan Bab 11C (Aksi pada subset berukuran p^a).
+  <h4>Keterkaitan</h4>
+  <p>Memakai B13-17A Rumus &amp; prosedur relabeling dan B14-05A normalitas. Menyiapkan B16-17D bersama B16-17B; proof CFSG tidak termasuk. Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications, Annual Edition 2024, §10.2 (The Simplicity of the Alternating Groups).</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>C. Aksi pada subset berukuran p^a</strong></summary>
-
-**Catatan:** Proof membutuhkan lemma aritmetika, bukan sekadar gambar orbit.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyusun jalur proof existence pada pembahasan aksi pada subset berukuran p^a.
-- **Poin bahasan:** • Aksi pada subset berukuran p^a; • G mengaksi melalui translasi. Rujukan: R03-S09.
-- **Definisi & notasi:** G mengaksi melalui translasi.
-- **Rumus & prosedur:** Gunakan binomial(p^a m,p^a)≡m mod p, dari koefisien (1+t)^(p^a m)≡(1+t^(p^a))^m, untuk menemukan orbit indeks coprime p.
-- **Contoh & latihan:** Tulis lemma counting sebelum mengeklaim subgroup penetap tepat p^a.
-- **Batas & asumsi:** card G=p^a m, p tidak membagi m; G finite.
-- **Keterkaitan:** Memakai Bab 11B (Pernyataan existence Sylow); hasil aksi pada subset berukuran p^a menyiapkan Bab 11D (Batas ukuran stabilizer subset).
+  <details>
+  <summary><h3>D. Theorem alternating sederhana</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Kesimpulan memakai lemma umum, bukan pemeriksaan finite contoh saja.</p>
 
-<details>
-<summary><strong>D. Batas ukuran stabilizer subset</strong></summary>
-
-**Catatan:** Tidak menyamakan stabilizer subset dengan subgroup subset itu sendiri.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengontrol subgroup penetap subset pada pembahasan batas ukuran stabilizer subset.
-- **Poin bahasan:** • Batas ukuran stabilizer subset; • Penerjemahan bertindak bebas pada tiap orbit unsur. Rujukan: R03-S09.
-- **Definisi & notasi:** Penerjemahan bertindak bebas pada tiap orbit unsur.
-- **Rumus & prosedur:** Ukuran stabilizer membagi ukuran subset; indeks orbit coprime p memaksa p-part penuh.
-- **Contoh & latihan:** Jelaskan dua pembagian yang memberi stabilizer orde p^a.
-- **Batas & asumsi:** card G=p^a m, p tidak membagi m; G finite.
-- **Keterkaitan:** Memakai Bab 11C (Aksi pada subset berukuran p^a); hasil batas ukuran stabilizer subset menyiapkan Bab 11E (Kasus grup p seluruhnya).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkai lemma bersyarat eksplisit pada pembahasan theorem alternating sederhana.</p>
 
-<details>
-<summary><strong>E. Kasus grup p seluruhnya</strong></summary>
-
-**Catatan:** Sylow normal dapat sama dengan seluruh grup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu memeriksa kasus batas Sylow pada pembahasan kasus grup p seluruhnya.
-- **Poin bahasan:** • Kasus grup p seluruhnya; • m=1. Rujukan: R03-S09.
-- **Definisi & notasi:** m=1.
-- **Rumus & prosedur:** G sendiri satu-satunya Sylow p-subgroup.
-- **Contoh & latihan:** Grup orde27 mempunyai n3=1.
-- **Batas & asumsi:** card G=p^a m, p tidak membagi m; G finite.
-- **Keterkaitan:** Memakai Bab 11D (Batas ukuran stabilizer subset); hasil kasus grup p seluruhnya menyiapkan Bab 12 (Sylow: containment dan konjugasi).
+  <h4>Poin bahasan</h4>
+  <p>• Theorem alternating sederhana; • n≥5 ⇒ An simple.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>n≥5 ⇒ An simple.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>ambil {e}≠N◁Aₙ → lemma Bab 17C memberi satu 3-siklus di N → konjugasi oleh unsur Aₙ (Bab 17A–B) memberi semua 3-siklus → 3-siklus membangkitkan Aₙ → N=Aₙ.</p>
 
-<details>
-<summary><strong>Bab 12: Sylow: containment dan konjugasi</strong></summary>
+  <h4>Contoh &amp; latihan</h4>
+  <p>A6 berada dalam cakupan theorem walau orde berbeda A5.</p>
 
-**Catatan:** Aksi p-subgroup pada koset menyambungkan semua subgroup primer.
+  <h4>Batas Cakupan</h4>
+  <p>n≥5 dan An grup permutasi genap pada n label. Setelah lemma N mengandung3-siklus dan lemma pembangkitan dibuktikan, simpulkan N=An; jangan memakai simplicity sebagai asumsi.</p>
 
-<details>
-<summary><strong>A. Aksi Q pada G/P</strong></summary>
-
-**Catatan:** Tidak perlu P normal untuk membentuk aksi koset.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membangun aksi koset terbatas pada pembahasan aksi q pada g/p.
-- **Poin bahasan:** • Aksi Q pada G/P; • Q suatu p-subgroup, P Sylow p. Rujukan: R03-S09.
-- **Definisi & notasi:** Q suatu p-subgroup, P Sylow p.
-- **Rumus & prosedur:** Indeks P coprime p, maka ada koset fixed oleh Q.
-- **Contoh & latihan:** Gunakan card(G/P)=m.
-- **Batas & asumsi:** Gunakan existence Sylow dan fixed-point congruence Buku 15.
-- **Keterkaitan:** Memakai Bab 11 (Sylow: keberadaan subgroup p maksimal); hasil aksi q pada g/p menyiapkan Bab 12B (Fixed koset memberi containment).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 17C (Lemma normal nontrivial memuat 3-siklus); hasil theorem alternating sederhana menyiapkan Bab 17E (Alternating dan klasifikasi finite simple). Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications, Annual Edition 2024, §10.2 (The Simplicity of the Alternating Groups).</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>B. Fixed koset memberi containment</strong></summary>
-
-**Catatan:** Arah conjugation harus mengikuti wakil gP.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menurunkan arti stabilizer koset pada pembahasan fixed koset memberi containment.
-- **Poin bahasan:** • Fixed koset memberi containment; • Q·gP=gP ⇒ g⁻¹Qg⊆P. Rujukan: R03-S09.
-- **Definisi & notasi:** Q·gP=gP ⇒ g⁻¹Qg⊆P.
-- **Rumus & prosedur:** Tulis qgP=gP untuk semua q.
-- **Contoh & latihan:** Setiap p-subgroup termuat suatu conjugate P.
-- **Batas & asumsi:** Gunakan existence Sylow dan fixed-point congruence Buku 15.
-- **Keterkaitan:** Memakai Bab 12A (Aksi Q pada G/P); hasil fixed koset memberi containment menyiapkan Bab 12C (Dua Sylow conjugate).
+  <details>
+  <summary><h3>E. Alternating dan klasifikasi finite simple</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Peta klasifikasi lebih luas daripada proof satu keluarga.</p>
 
-<details>
-<summary><strong>C. Dua Sylow conjugate</strong></summary>
-
-**Catatan:** Ukuran sama memberi equality hanya setelah containment.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengubah containment menjadi equality pada pembahasan dua sylow conjugate.
-- **Poin bahasan:** • Dua Sylow conjugate; • Q,P sama ukuran p^a. Rujukan: R03-S09.
-- **Definisi & notasi:** Q,P sama ukuran p^a.
-- **Rumus & prosedur:** Gunakan kehinggaan dan kardinalitas sama.
-- **Contoh & latihan:** Semua Sylow5 grup orde20 conjugate.
-- **Batas & asumsi:** Gunakan existence Sylow dan fixed-point congruence Buku 15.
-- **Keterkaitan:** Memakai Bab 12B (Fixed koset memberi containment); hasil dua sylow conjugate menyiapkan Bab 12D (Normalizer dan orbit Sylow).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membatasi jangkauan theorem pada pembahasan alternating dan klasifikasi finite simple.</p>
 
-<details>
-<summary><strong>D. Normalizer dan orbit Sylow</strong></summary>
-
-**Catatan:** Normalizer berbeda dari centralizer elemen.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung jumlah conjugates pada pembahasan normalizer dan orbit sylow.
-- **Poin bahasan:** • Normalizer dan orbit Sylow; • n_p=[G:N_G(P)]. Rujukan: R03-S09.
-- **Definisi & notasi:** n_p=[G:N_G(P)].
-- **Rumus & prosedur:** Gunakan orbit–stabilizer pada set subgroup.
-- **Contoh & latihan:** Pada S3, n2=3 dan normalizer transposition subgroup orde2.
-- **Batas & asumsi:** Gunakan existence Sylow dan fixed-point congruence Buku 15.
-- **Keterkaitan:** Memakai Bab 12C (Dua Sylow conjugate); hasil normalizer dan orbit sylow menyiapkan Bab 12E (Unik iff normal).
+  <h4>Poin bahasan</h4>
+  <p>• Alternating dan klasifikasi finite simple; • Satu keluarga bukan semua keluarga.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu keluarga bukan semua keluarga.</p>
 
-<details>
-<summary><strong>E. Unik iff normal</strong></summary>
-
-**Catatan:** Satu Sylow yang dipilih bukan berarti hanya ada satu.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan equivalence melalui conjugacy pada pembahasan unik iff normal.
-- **Poin bahasan:** • Unik iff normal; • n_p=1 iff P◁G. Rujukan: R03-S09.
-- **Definisi & notasi:** n_p=1 iff P◁G.
-- **Rumus & prosedur:** Normal berarti semua conjugates sama.
-- **Contoh & latihan:** Sylow3 pada S3 unik dan normal.
-- **Batas & asumsi:** Gunakan existence Sylow dan fixed-point congruence Buku 15.
-- **Keterkaitan:** Memakai Bab 12D (Normalizer dan orbit Sylow); hasil unik iff normal menyiapkan Bab 13 (Sylow: congruence dan batas jumlah).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan An dari cyclic prime dan keluarga lain dalam referensi GAP.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tidak semua simple nonabelian adalah alternating.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>n≥5 dan An grup permutasi genap pada n label. Simplicity An hanya satu keluarga finite simple; tidak memberi proof klasifikasi seluruh finite simple groups.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 17D (Theorem alternating sederhana); hasil alternating dan klasifikasi finite simple menyiapkan Bab 18 (Peta klasifikasi grup sederhana hingga). Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications, Annual Edition 2024, §10.2 (The Simplicity of the Alternating Groups).</p>
 
+  </details>
+
 </details>
 
 <details>
-<summary><strong>Bab 13: Sylow: congruence dan batas jumlah</strong></summary>
+<summary><h2>Bab 18: Peta klasifikasi grup sederhana hingga</h2></summary>
 
-**Catatan:** Dua syarat angka harus digunakan bersama dan tetap hanya syarat perlu.
+<p><strong>Catatan:</strong> Dokumentasi GAP memberi taksonomi, bukan proof teorema klasifikasi.</p>
 
-<details>
-<summary><strong>A. Divisibility jumlah Sylow</strong></summary>
-
-**Catatan:** Jangan sekadar menulis n_p membagi card G yang lebih lemah.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menurunkan batas dari indeks pada pembahasan divisibility jumlah sylow.
-- **Poin bahasan:** • Divisibility jumlah Sylow; • n_p=[G:N_G(P)] membagi m. Rujukan: R03-S09.
-- **Definisi & notasi:** n_p=[G:N_G(P)] membagi m.
-- **Rumus & prosedur:** Karena P⊆N_G(P), indeks normalizer membagi indeks P.
-- **Contoh & latihan:** Untuk orde12, n3 membagi4.
-- **Batas & asumsi:** n_p membagi m dan n_p≡1 mod p.
-- **Keterkaitan:** Memakai Bab 12 (Sylow: containment dan konjugasi); hasil divisibility jumlah sylow menyiapkan Bab 13B (Congruence jumlah Sylow).
+  <details>
+  <summary><h3>A. Empat kelompok besar</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Pembacaan dokumentasi bukan pembacaan proof CFSG.</p>
 
-<details>
-<summary><strong>B. Congruence jumlah Sylow</strong></summary>
-
-**Catatan:** Keunikan fixed point perlu argumen, bukan asumsi.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan melalui aksi P pada set Sylow pada pembahasan congruence jumlah sylow.
-- **Poin bahasan:** • Congruence jumlah Sylow; • n_p≡1 mod p. Rujukan: R03-S09.
-- **Definisi & notasi:** n_p≡1 mod p.
-- **Rumus & prosedur:** Tunjukkan hanya P fixed; jika P normalizes Q, product PQ p-subgroup memaksa P=Q.
-- **Contoh & latihan:** Jelaskan mengapa orbit selain fixed mempunyai ukuran kelipatan p.
-- **Batas & asumsi:** n_p membagi m dan n_p≡1 mod p.
-- **Keterkaitan:** Memakai Bab 13A (Divisibility jumlah Sylow); hasil congruence jumlah sylow menyiapkan Bab 13C (Daftar kandidat angka).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca taksonomi finite simple pada pembahasan empat kelompok besar.</p>
 
-<details>
-<summary><strong>C. Daftar kandidat angka</strong></summary>
-
-**Catatan:** Dua kandidat tidak menyatakan keduanya direalisasi otomatis.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyaring semua kemungkinan pada pembahasan daftar kandidat angka.
-- **Poin bahasan:** • Daftar kandidat angka; • D∣m dan D≡1 mod p. Rujukan: R03-S09.
-- **Definisi & notasi:** D∣m dan D≡1 mod p.
-- **Rumus & prosedur:** Enumerasi divisors m lalu uji congruence.
-- **Contoh & latihan:** Untuk orde12, n3∈{1,4}.
-- **Batas & asumsi:** n_p membagi m dan n_p≡1 mod p.
-- **Keterkaitan:** Memakai Bab 13B (Congruence jumlah Sylow); hasil daftar kandidat angka menyiapkan Bab 13D (Normalitas dari singleton kandidat).
+  <h4>Poin bahasan</h4>
+  <p>• Empat kelompok besar; • Cyclic prime, alternating, Lie type, sporadic.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cyclic prime, alternating, Lie type, sporadic.</p>
 
-<details>
-<summary><strong>D. Normalitas dari singleton kandidat</strong></summary>
-
-**Catatan:** Perlu memastikan subgroup bukan identitas atau seluruh G.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menarik kesimpulan struktur pada pembahasan normalitas dari singleton kandidat.
-- **Poin bahasan:** • Normalitas dari singleton kandidat; • Jika daftar hanya {1}, P normal. Rujukan: R03-S09.
-- **Definisi & notasi:** Jika daftar hanya {1}, P normal.
-- **Rumus & prosedur:** Untuk orde20, n5 membagi4 sehingga n5=1.
-- **Contoh & latihan:** Orde20 tidak sederhana karena Sylow5 proper nontrivial.
-- **Batas & asumsi:** n_p membagi m dan n_p≡1 mod p.
-- **Keterkaitan:** Memakai Bab 13C (Daftar kandidat angka); hasil normalitas dari singleton kandidat menyiapkan Bab 13E (Kandidat nontrivial belum simplicity).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelompokkan series GAP Z,A,Chevalley/twisted,Spor.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>klasifikasikan contoh label: C₅ keluarga siklik prima, A₅ keluarga alternating, PSL(2,7) keluarga Lie, M₁₁ keluarga sporadik. Latihan: sebutkan keluarga bagi C₇ dan A₆ beserta alasannya.</p>
 
-<details>
-<summary><strong>E. Kandidat nontrivial belum simplicity</strong></summary>
-
-**Catatan:** Simplicity meniadakan semua normal proper, bukan hanya Sylow.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membatasi kesimpulan angka pada pembahasan kandidat nontrivial belum simplicity.
-- **Poin bahasan:** • Kandidat nontrivial belum simplicity; • Semua n_p&gt;1 belum cukup. Rujukan: R03-S09.
-- **Definisi & notasi:** Semua n_p&gt;1 belum cukup.
-- **Rumus & prosedur:** Cari normal subgroup yang tidak Sylow.
-- **Contoh & latihan:** A4 mempunyai V4 normal walau beberapa hitungan tampak longgar.
-- **Batas & asumsi:** n_p membagi m dan n_p≡1 mod p.
-- **Keterkaitan:** Memakai Bab 13D (Normalitas dari singleton kandidat); hasil kandidat nontrivial belum simplicity menyiapkan Bab 14 (Penerapan Sylow pada orde kecil).
+  <h4>Batas Cakupan</h4>
+  <p>Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 17 (Teorema An sederhana dan batas bukti); hasil empat kelompok besar menyiapkan Bab 18B (Keluarga Lie sebagai nama struktural). Sumber: The GAP Group, GAP — Groups, Algorithms, Programming, Reference Manual, dokumentasi fungsi klasifikasi grup sederhana hingga (docs.gap-system.org); survei, bukan bukti klasifikasi.</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>Bab 14: Penerapan Sylow pada orde kecil</strong></summary>
+  <details>
+  <summary><h3>B. Keluarga Lie sebagai nama struktural</h3></summary>
 
-**Catatan:** Kongruensi menjadi alat eliminasi struktur tanpa mengklaim klasifikasi lengkap.
+  <p><strong>Catatan:</strong> Finite Lie-type groups berbeda dari Lie algebra Buku30.</p>
 
-<details>
-<summary><strong>A. Grup orde pq dengan p&lt;q</strong></summary>
-
-**Catatan:** Normalitas satu faktor tidak otomatis seluruh grup cyclic.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan normalitas Sylow q pada pembahasan grup orde pq dengan p&lt;q.
-- **Poin bahasan:** • Grup orde pq dengan p&lt;q; • n_q membagi p dan ≡1 mod q. Rujukan: R03-S09.
-- **Definisi & notasi:** n_q membagi p dan ≡1 mod q.
-- **Rumus & prosedur:** Satu-satunya pilihan n_q=1.
-- **Contoh & latihan:** Grup orde15 mempunyai normal Sylow5.
-- **Batas & asumsi:** Tidak memakai daftar database sebagai pengganti bukti.
-- **Keterkaitan:** Memakai Bab 13 (Sylow: congruence dan batas jumlah); hasil grup orde pq dengan p&lt;q menyiapkan Bab 14B (Kapan orde pq cyclic).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan dua parameter dasar pada pembahasan keluarga lie sebagai nama struktural.</p>
 
-<details>
-<summary><strong>B. Kapan orde pq cyclic</strong></summary>
-
-**Catatan:** Kasus orde6 tidak memenuhi syarat dan memungkinkan S3.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan dua Sylow normal pada pembahasan kapan orde pq cyclic.
-- **Poin bahasan:** • Kapan orde pq cyclic; • p tidak membagi q−1. Rujukan: R03-S09.
-- **Definisi & notasi:** p tidak membagi q−1.
-- **Rumus & prosedur:** n_p membagi q; opsi q ditolak congruence, lalu dua subgroup normal coprime commute.
-- **Contoh & latihan:** Grup orde15 cyclic.
-- **Batas & asumsi:** Tidak memakai daftar database sebagai pengganti bukti.
-- **Keterkaitan:** Memakai Bab 14A (Grup orde pq dengan p&lt;q); hasil kapan orde pq cyclic menyiapkan Bab 14C (Orde dua puluh).
+  <h4>Poin bahasan</h4>
+  <p>• Keluarga Lie sebagai nama struktural; • L(n,q), tipe klasik dan twisted.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>L(n,q), tipe klasik dan twisted.</p>
 
-<details>
-<summary><strong>C. Orde dua puluh</strong></summary>
-
-**Catatan:** Non-simple berbeda dari abelian.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menolak simplicity dengan witness tepat pada pembahasan orde dua puluh.
-- **Poin bahasan:** • Orde dua puluh; • n5=1. Rujukan: R03-S09.
-- **Definisi & notasi:** n5=1.
-- **Rumus & prosedur:** Gunakan subgroup normal orde5, bukan seluruh grup.
-- **Contoh & latihan:** Tuliskan kernel/proyeksi quotient ukuran4 bila subgroup dipilih.
-- **Batas & asumsi:** Tidak memakai daftar database sebagai pengganti bukti.
-- **Keterkaitan:** Memakai Bab 14B (Kapan orde pq cyclic); hasil orde dua puluh menyiapkan Bab 14D (Orde lima puluh enam).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>q prime power terkait finite field; parameter restrictions harus dirujuk, bukan digeneralisasi.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>PSL(2,7) berorde 168 adalah contoh keluarga Lie sederhana (grup linear khusus projektif atas lapangan 7 unsur). Latihan: jelaskan mengapa nama ini menyebut lapangan dan ukuran matriks, bukan parameter orde semata.</p>
 
-<details>
-<summary><strong>D. Orde lima puluh enam</strong></summary>
-
-**Catatan:** Intersection subgroup orde7 trivial karena prima.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menggunakan penghitungan unsur pada pembahasan orde lima puluh enam.
-- **Poin bahasan:** • Orde lima puluh enam; • n7∈{1,8}. Rujukan: R03-S09.
-- **Definisi & notasi:** n7∈{1,8}.
-- **Rumus & prosedur:** Jika n7=8, ada48 unsur orde7, sisa delapan memaksa Sylow2 unik.
-- **Contoh & latihan:** Buktikan grup orde56 tidak sederhana.
-- **Batas & asumsi:** Tidak memakai daftar database sebagai pengganti bukti.
-- **Keterkaitan:** Memakai Bab 14C (Orde dua puluh); hasil orde lima puluh enam menyiapkan Bab 14E (Orde tiga puluh).
+  <h4>Batas Cakupan</h4>
+  <p>khusus keluarga Lie sebagai nama struktural; konstruksi Chevalley dan twisted tidak dibangun di buku ini.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 18A (Empat kelompok besar); hasil keluarga lie sebagai nama struktural menyiapkan Bab 18C (Pengecualian dan nama ganda). Sumber: The GAP Group, GAP — Groups, Algorithms, Programming, Reference Manual, dokumentasi fungsi klasifikasi grup sederhana hingga (docs.gap-system.org); survei, bukan bukti klasifikasi.</p>
 
-<details>
-<summary><strong>E. Orde tiga puluh</strong></summary>
-
-**Catatan:** Menghitung jenis orde berbeda menghindari overlap.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menggabungkan dua tipe unsur pada pembahasan orde tiga puluh.
-- **Poin bahasan:** • Orde tiga puluh; • n5∈{1,6},n3∈{1,10}. Rujukan: R03-S09.
-- **Definisi & notasi:** n5∈{1,6},n3∈{1,10}.
-- **Rumus & prosedur:** Jika keduanya maksimum, 24+20 unsur nonidentitas melebihi29.
-- **Contoh & latihan:** Salah satu Sylow3 atau5 normal.
-- **Batas & asumsi:** Tidak memakai daftar database sebagai pengganti bukti.
-- **Keterkaitan:** Memakai Bab 14D (Orde lima puluh enam); hasil orde tiga puluh menyiapkan Bab 15 (Kesederhanaan dan normal subgroup).
+  </details>
 
-</details>
+  <details>
+  <summary><h3>C. Pengecualian dan nama ganda</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Label family bukan invariant yang selalu tunggal pada kasus kecil.</p>
 
-<details>
-<summary><strong>Bab 15: Kesederhanaan dan normal subgroup</strong></summary>
+  <p><strong>Brief:</strong></p>
 
-**Catatan:** Simple berarti tidak ada normal proper nontrivial, bukan tidak ada subgrup.
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencegah pencacahan tipe ganda pada pembahasan pengecualian dan nama ganda.</p>
 
-<details>
-<summary><strong>A. Definisi sederhana</strong></summary>
-
-**Catatan:** Grup identitas tidak dimasukkan simple.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan subgroup dan normal subgroup pada pembahasan definisi sederhana.
-- **Poin bahasan:** • Definisi sederhana; • Normal subgroups hanya {e} dan G. Rujukan: R03-S05, R03-S08, R03-S09.
-- **Definisi & notasi:** Normal subgroups hanya {e} dan G.
-- **Rumus & prosedur:** Uji contoh cyclic prime.
-- **Contoh & latihan:** C5 simple meski mempunyai subgrup trivial.
-- **Batas & asumsi:** Grup sederhana didefinisikan nontrivial.
-- **Keterkaitan:** Memakai Bab 14 (Penerapan Sylow pada orde kecil); hasil definisi sederhana menyiapkan Bab 15B (Abelian simple iff orde prima).
+  <h4>Poin bahasan</h4>
+  <p>• Pengecualian dan nama ganda; • Satu grup dapat mempunyai beberapa deskripsi.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu grup dapat mempunyai beberapa deskripsi.</p>
 
-<details>
-<summary><strong>B. Abelian simple iff orde prima</strong></summary>
-
-**Catatan:** Ini berlaku tanpa asumsi finite awal untuk abelian simple.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan klasifikasi abelian simple pada pembahasan abelian simple iff orde prima.
-- **Poin bahasan:** • Abelian simple iff orde prima; • Setiap subgroup abelian normal. Rujukan: R03-S05, R03-S08, R03-S09.
-- **Definisi & notasi:** Setiap subgroup abelian normal.
-- **Rumus & prosedur:** Unsur nonidentitas membangkitkan G, lalu cyclic composite punya subgroup proper.
-- **Contoh & latihan:** Z bukan simple karena 2Z normal proper.
-- **Batas & asumsi:** Grup sederhana didefinisikan nontrivial.
-- **Keterkaitan:** Memakai Bab 15A (Definisi sederhana); hasil abelian simple iff orde prima menyiapkan Bab 15C (Kernel peta dari simple group).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca peringatan GAP series/name dan cocokkan invariant.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>contoh nama ganda: A₅ juga dapat dideskripsikan sebagai PSL(2,4) dan PSL(2,5) — satu grup, tiga deskripsi; jangan cacah tiga kali. Latihan: jelaskan invariant yang dipakai untuk memastikan ketiga nama itu menunjuk grup yang sama.</p>
 
-<details>
-<summary><strong>C. Kernel peta dari simple group</strong></summary>
-
-**Catatan:** Map trivial ke codomain nontrivial tidak surjektif.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menurunkan alternatif injektif atau trivial pada pembahasan kernel peta dari simple group.
-- **Poin bahasan:** • Kernel peta dari simple group; • Kerφ={e} atau G. Rujukan: R03-S05, R03-S08, R03-S09.
-- **Definisi & notasi:** Kerφ={e} atau G.
-- **Rumus & prosedur:** Gunakan normalitas kernel.
-- **Contoh & latihan:** Peta nontrivial dari A5 harus injektif.
-- **Batas & asumsi:** Grup sederhana didefinisikan nontrivial.
-- **Keterkaitan:** Memakai Bab 15B (Abelian simple iff orde prima); hasil kernel peta dari simple group menyiapkan Bab 15D (Normal subgroup sebagai union kelas).
+  <h4>Batas Cakupan</h4>
+  <p>Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 18B (Keluarga Lie sebagai nama struktural); hasil pengecualian dan nama ganda menyiapkan Bab 18D (Dua puluh enam sporadik). Sumber: The GAP Group, GAP — Groups, Algorithms, Programming, Reference Manual, dokumentasi fungsi klasifikasi grup sederhana hingga (docs.gap-system.org); survei, bukan bukti klasifikasi.</p>
 
-<details>
-<summary><strong>D. Normal subgroup sebagai union kelas</strong></summary>
-
-**Catatan:** Union sembarang kelas belum pasti subgroup.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mengembangkan uji class-size pada pembahasan normal subgroup sebagai union kelas.
-- **Poin bahasan:** • Normal subgroup sebagai union kelas; • N◁G memuat seluruh kelas tiap anggotanya. Rujukan: R03-S05, R03-S08, R03-S09.
-- **Definisi & notasi:** N◁G memuat seluruh kelas tiap anggotanya.
-- **Rumus & prosedur:** Gabungkan union kelas dan Lagrange.
-- **Contoh & latihan:** Pada A5 gunakan ukuran kelas untuk membatasi ukuran normal.
-- **Batas & asumsi:** Grup sederhana didefinisikan nontrivial.
-- **Keterkaitan:** Memakai Bab 15C (Kernel peta dari simple group); hasil normal subgroup sebagai union kelas menyiapkan Bab 15E (Simplicity berbeda dari solvability).
+  </details>
 
-</details>
+  <details>
+  <summary><h3>D. Dua puluh enam sporadik</h3></summary>
 
-<details>
-<summary><strong>E. Simplicity berbeda dari solvability</strong></summary>
-
-**Catatan:** Pengantar struktur tidak mengambil alih teori Galois.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menetapkan batas istilah pada pembahasan simplicity berbeda dari solvability.
-- **Poin bahasan:** • Simplicity berbeda dari solvability; • Simple nonabelian sebagai penghalang rangkaian abelian. Rujukan: R03-S05, R03-S08, R03-S09.
-- **Definisi & notasi:** Simple nonabelian sebagai penghalang rangkaian abelian.
-- **Rumus & prosedur:** Cukup sebut normal factors; teori solvable dan Galois penuh milik Buku21.
-- **Contoh & latihan:** Bandingkan C5 dan A5 tanpa membahas solusi polinomial.
-- **Batas & asumsi:** Grup sederhana didefinisikan nontrivial.
-- **Keterkaitan:** Memakai Bab 15D (Normal subgroup sebagai union kelas); hasil simplicity berbeda dari solvability menyiapkan Bab 16 (A4 dan A5 sebagai studi kesederhanaan).
+  <p><strong>Catatan:</strong> Klaim jumlah berasal dokumentasi, tidak dari hitung contoh buatan.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan finite list dari family parameter pada pembahasan dua puluh enam sporadik.</p>
 
-<details>
-<summary><strong>Bab 16: A4 dan A5 sebagai studi kesederhanaan</strong></summary>
+  <h4>Poin bahasan</h4>
+  <p>• Dua puluh enam sporadik; • Daftar IsSporadicSimpleGroup.</p>
 
-**Catatan:** Batas n≥5 pada alternating sederhana harus diuji dengan contoh rendah.
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar IsSporadicSimpleGroup.</p>
 
-<details>
-<summary><strong>A. A4 tanpa subgrup orde enam</strong></summary>
-
-**Catatan:** Normal proper menggugurkan simplicity A4.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan A4 tidak mempunyai subgroup berorde6 dengan memadukan indeks dua dan citra unsur berorde3.
-- **Poin bahasan:** • Mengubah subgroup indeks dua menjadi kernel; • Membatasi orde citra tiap3-siklus; • Memperoleh kontradiksi lewat jumlah anggota kernel. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** A4={σ∈S4:sgnσ=1} berorde12. Jika H≤A4 berorde6, [A4:H]=2 dan π:A4→A4/H mempunyai kernel H; setiap3-siklus berorde3.
-- **Rumus & prosedur:** Andaikan H orde6; buktikan H normal; untuk3-siklus c, ord π(c) membagi3 dan2 sehingga π(c)=e; hitung delapan3-siklus berbeda dan identitas dalam H.
-- **Contoh & latihan:** Ada delapan3-siklus dalam A4. Semuanya dipetakan ke identitas quotient orde2, sehingga H harus memuat setidaknya sembilan unsur bersama e, bertentangan card H=6.
-- **Batas & asumsi:** A4 finite dan H diasumsikan ada hanya untuk kontradiksi. Orde citra membagi orde asal; quotient A4/H berorde2 karena H indeks dua sehingga normal.
-- **Keterkaitan:** Memakai B14-05D normalitas indeks dua, B14-08E orde citra dan B13-16B pencacahan3-siklus. Menuntaskan janji B12-17E; V4 normal cukup dirujuk B14-05E, tidak dibuktikan ulang.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca daftar resmi docs GAP dan jangan menyamakan Monster dengan semua sporadik.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>M₁₁, M₁₂, dan J₁ adalah anggota keluarga sporadik; jumlah seluruh sporadik 26 dan tidak membentuk deret tak hingga berparameter. Latihan: bedakan penamaan sporadik dari keluarga alternating memakai A₅ dan M₁₁.</p>
 
-<details>
-<summary><strong>B. Tipe unsur A5</strong></summary>
-
-**Catatan:** Tipe Sn belum tentu satu kelas di An.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mencacah semua unsur pada pembahasan tipe unsur a5.
-- **Poin bahasan:** • Tipe unsur A5; • Identitas, double transpositions,3-cycles,5-cycles. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Identitas, double transpositions,3-cycles,5-cycles.
-- **Rumus & prosedur:** Gunakan rumus tipe siklus.
-- **Contoh & latihan:** Ukuran tipe1,15,20,24 menjumlah60.
-- **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai B13-16D Rumus &amp; prosedur pencacahan cycle type dan B16-15D normal subgroup sebagai union kelas. Setelah hambatan subgroup pada B16-16A, hitungan tipe menyiapkan pemisahan kelas B16-16C; parity tetap milik Buku13.
+  <h4>Batas Cakupan</h4>
+  <p>khusus 26 grup sporadik sebagai daftar hingga; bukti eksistensi tiap sporadik di luar buku ini.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 18C (Pengecualian dan nama ganda); hasil dua puluh enam sporadik menyiapkan Bab 18E (Status theorem versus konstruksi software). Sumber: The GAP Group, GAP — Groups, Algorithms, Programming, Reference Manual, dokumentasi fungsi klasifikasi grup sederhana hingga (docs.gap-system.org); survei, bukan bukti klasifikasi.</p>
 
-<details>
-<summary><strong>C. Pemisahan kelas 5-siklus</strong></summary>
-
-**Catatan:** Split classes perlu dihitung, bukan disalin dari S5.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menghitung dua kelas ukuran12 pada pembahasan pemisahan kelas 5-siklus.
-- **Poin bahasan:** • Pemisahan kelas 5-siklus; • Centralizer di A5 berorde5. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Centralizer di A5 berorde5.
-- **Rumus & prosedur:** Orbit conjugation A5 memberi12, total tipe24.
-- **Contoh & latihan:** Tulis ukuran kelas A5:1,15,20,12,12.
-- **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai Bab 16B (Tipe unsur A5); hasil pemisahan kelas 5-siklus menyiapkan Bab 16D (Uji normal dengan ukuran kelas).
+  </details>
 
-</details>
+  <details>
+  <summary><h3>E. Status theorem versus konstruksi software</h3></summary>
 
-<details>
-<summary><strong>D. Uji normal dengan ukuran kelas</strong></summary>
-
-**Catatan:** Lagrange dipakai setelah union kelas, bukan menggantikannya.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membuktikan simplicity A5 pada pembahasan uji normal dengan ukuran kelas.
-- **Poin bahasan:** • Uji normal dengan ukuran kelas; • card N=1+jumlah ukuran kelas terpilih. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** card N=1+jumlah ukuran kelas terpilih.
-- **Rumus & prosedur:** Enumerasi subset multiset15,20,12,12 dan syarat membagi60.
-- **Contoh & latihan:** Hanya ukuran1 dan60 memenuhi syarat.
-- **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai B15-11C Rumus &amp; prosedur persamaan kelas dan B12-17A divisibility orde subgroup. Gabungkan kelas dari B16-16C untuk uji normal subgroup A5; proof umum An tetap B16-17.
+  <p><strong>Catatan:</strong> Menyebut perangkat lunak tidak memberi sertifikat theorem otomatis.</p>
 
-</details>
+  <p><strong>Brief:</strong></p>
 
-<details>
-<summary><strong>E. Rangkuman batas alternating</strong></summary>
-
-**Catatan:** Contoh kecil dapat menggugurkan atau mendukung syarat, bukan membuktikan generalisasi.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan hasil tiap n pada pembahasan rangkuman batas alternating.
-- **Poin bahasan:** • Rangkuman batas alternating; • A3 cyclic prime, A4 non-simple, A5 simple. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** A3 cyclic prime, A4 non-simple, A5 simple.
-- **Rumus & prosedur:** Tentukan mana argumen langsung dan mana theorem umum.
-- **Contoh & latihan:** Jangan mengekstrapolasi A4 ke semua An.
-- **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai Bab 16D (Uji normal dengan ukuran kelas); hasil rangkuman batas alternating menyiapkan Bab 17 (Teorema An sederhana dan batas bukti).
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membatasi bukti yang tersedia pada pembahasan status theorem versus konstruksi software.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>• Status theorem versus konstruksi software; • IsomorphismTypeInfoFiniteSimpleGroup.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>IsomorphismTypeInfoFiniteSimpleGroup.</p>
 
-<details>
-<summary><strong>Bab 17: Teorema An sederhana dan batas bukti</strong></summary>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Function taxonomy mengasumsikan input simple dan tidak membuktikan CFSG bagi pembaca.</p>
 
-**Catatan:** Kerangka 3-siklus menjelaskan theorem tanpa menjanjikan proof CFSG.
+  <h4>Contoh &amp; latihan</h4>
+  <p>fungsi GAP IsomorphismTypeInfoFiniteSimpleGroup mengembalikan taksonomi grup yang sudah diasumsikan sederhana; ia tidak membuktikan kesederhanaan maupun CFSG. Latihan: tuliskan kalimat status yang sah untuk hasil fungsi itu pada A₅.</p>
 
-<details>
-<summary><strong>A. An dibangkitkan 3-siklus</strong></summary>
-
-**Catatan:** Formula bergantung konvensi kanan dahulu.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menurunkan generator alternating pada pembahasan an dibangkitkan 3-siklus.
-- **Poin bahasan:** • An dibangkitkan 3-siklus; • Produk genap transposisi dikelompokkan berpasangan. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Produk genap transposisi dikelompokkan berpasangan.
-- **Rumus & prosedur:** Dua transposisi beririsan atau disjoint ditulis sebagai produk 3-siklus.
-- **Contoh & latihan:** Dengan komposisi kanan dahulu verifikasi (12)(34)=(132)(134); lalu ubah pasangan transposisi beririsan menjadi satu3-siklus.
-- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Generator3-siklus diturunkan dari pasangan transposisi, memakai komposisi kanan dahulu.
-- **Keterkaitan:** Memakai Bab 16 (A4 dan A5 sebagai studi kesederhanaan); hasil an dibangkitkan 3-siklus menyiapkan Bab 17B (Normal subgroup berisi satu 3-siklus).
+  <h4>Batas Cakupan</h4>
+  <p>Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 18D (Dua puluh enam sporadik); hasil status theorem versus konstruksi software menyiapkan Bab 19 (Deret komposisi dan arti faktor sederhana). Sumber: The GAP Group, GAP — Groups, Algorithms, Programming, Reference Manual, dokumentasi fungsi klasifikasi grup sederhana hingga (docs.gap-system.org); survei, bukan bukti klasifikasi.</p>
 
-<details>
-<summary><strong>B. Normal subgroup berisi satu 3-siklus</strong></summary>
-
-**Catatan:** Normalitas memasukkan seluruh conjugates pembangkit.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyusun route ke seluruh An pada pembahasan normal subgroup berisi satu 3-siklus.
-- **Poin bahasan:** • Normal subgroup berisi satu 3-siklus; • Semua 3-siklus conjugate dalam An untuk n≥5. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Semua 3-siklus conjugate dalam An untuk n≥5.
-- **Rumus & prosedur:** Bangun konjugator lalu koreksi paritas dengan dua label di luar support bila perlu.
-- **Contoh & latihan:** Mengapa dua label tambahan memberi syarat n≥5?
-- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Ambil N◁An yang memuat satu3-siklus; dua label di luar support memberi koreksi paritas konjugator.
-- **Keterkaitan:** Memakai Bab 17A (An dibangkitkan 3-siklus); hasil normal subgroup berisi satu 3-siklus menyiapkan Bab 17C (Lemma normal nontrivial memuat 3-siklus).
+  </details>
 
 </details>
 
 <details>
-<summary><strong>C. Lemma normal nontrivial memuat 3-siklus</strong></summary>
-
-**Catatan:** Kerangka proof tidak boleh dipasarkan sebagai proof lengkap.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menurunkan3-siklus di dalam normal subgroup nontrivial An dengan memisahkan tipe siklus dan menggunakan label kelima pada kasus double transpositions.
-- **Poin bahasan:** • Memilih σ nonidentitas dalam N; • Menurunkan dukungan komutator lewat kasus siklus; • Menguji langkah label kelima secara eksplisit. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Untuk n≥5 dan {e}≠N◁An, normalitas memastikan σ⁻¹τσ τ⁻¹∈N bagi setiap σ∈N dan τ∈An. Dukungan permutasi ialah set label yang tidak tetap.
-- **Rumus & prosedur:** Pisahkan empat kasus tipe siklus; reduksi lewat komutator ke siklus panjang atau double transposition; untuk dukungan empat gunakan label kelima dan hitung produk kanan dahulu.
-- **Contoh & latihan:** Untuk σ=(12)(34),τ=(123), periksa δ=σ⁻¹τσ τ⁻¹=(13)(24); dengan μ=(135), periksa μ⁻¹δμδ=(135). Jelaskan pemakaian label kelima.
-- **Batas & asumsi:** n≥5; σ dipilih nonidentitas dan τ genap. Kasus siklus panjang, dua3-siklus, satu3-siklus bersama transposisi dan hanya transposisi ditangani terpisah; satu contoh tidak membuktikan seluruh lemma.
-- **Keterkaitan:** Memakai B13-17A Rumus &amp; prosedur relabeling dan B14-05A normalitas. Menyiapkan B16-17D bersama B16-17B; proof CFSG tidak termasuk.
+<summary><h2>Bab 19: Deret komposisi dan arti faktor sederhana</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Faktor sederhana menjelaskan klasifikasi sebagai bahan bangunan, bukan resep unik merekonstruksi grup.</p>
 
-<details>
-<summary><strong>D. Theorem alternating sederhana</strong></summary>
-
-**Catatan:** Kesimpulan memakai lemma umum, bukan pemeriksaan finite contoh saja.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu merangkai lemma bersyarat eksplisit pada pembahasan theorem alternating sederhana.
-- **Poin bahasan:** • Theorem alternating sederhana; • n≥5 ⇒ An simple. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** n≥5 ⇒ An simple.
-- **Rumus & prosedur:** Normal nontrivial memuat 3-siklus lalu memuat seluruh generator.
-- **Contoh & latihan:** A6 berada dalam cakupan theorem walau orde berbeda A5.
-- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Setelah lemma N mengandung3-siklus dan lemma pembangkitan dibuktikan, simpulkan N=An; jangan memakai simplicity sebagai asumsi.
-- **Keterkaitan:** Memakai Bab 17C (Lemma normal nontrivial memuat 3-siklus); hasil theorem alternating sederhana menyiapkan Bab 17E (Alternating dan klasifikasi finite simple).
+  <details>
+  <summary><h3>A. Deret normal subnormal</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Peringatan normalitas tidak transitif tetap berlaku.</p>
 
-<details>
-<summary><strong>E. Alternating dan klasifikasi finite simple</strong></summary>
-
-**Catatan:** Peta klasifikasi lebih luas daripada proof satu keluarga.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membatasi jangkauan theorem pada pembahasan alternating dan klasifikasi finite simple.
-- **Poin bahasan:** • Alternating dan klasifikasi finite simple; • Satu keluarga bukan semua keluarga. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Satu keluarga bukan semua keluarga.
-- **Rumus & prosedur:** Pisahkan An dari cyclic prime dan keluarga lain dalam referensi GAP.
-- **Contoh & latihan:** Tidak semua simple nonabelian adalah alternating.
-- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Simplicity An hanya satu keluarga finite simple; tidak memberi proof klasifikasi seluruh finite simple groups.
-- **Keterkaitan:** Memakai Bab 17D (Theorem alternating sederhana); hasil alternating dan klasifikasi finite simple menyiapkan Bab 18 (Peta klasifikasi grup sederhana hingga).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendefinisikan rantai bertipe benar pada pembahasan deret normal subnormal.</p>
 
-</details>
+  <h4>Poin bahasan</h4>
+  <p>• Deret normal subnormal; • {e}=G0◁G1◁…◁Gr=G.</p>
 
-<details>
-<summary><strong>Bab 18: Peta klasifikasi grup sederhana hingga</strong></summary>
+  <h4>Definisi &amp; notasi</h4>
+  <p>{e}=G0◁G1◁…◁Gr=G.</p>
 
-**Catatan:** Dokumentasi GAP memberi taksonomi, bukan proof teorema klasifikasi.
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Normalitas hanya di tingkat berikut, bukan otomatis di seluruh G.</p>
 
-<details>
-<summary><strong>A. Empat kelompok besar</strong></summary>
-
-**Catatan:** Pembacaan dokumentasi bukan pembacaan proof CFSG.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membaca taksonomi finite simple pada pembahasan empat kelompok besar.
-- **Poin bahasan:** • Empat kelompok besar; • Cyclic prime, alternating, Lie type, sporadic. Rujukan: R03-P01.
-- **Definisi & notasi:** Cyclic prime, alternating, Lie type, sporadic.
-- **Rumus & prosedur:** Kelompokkan series GAP Z,A,Chevalley/twisted,Spor.
-- **Contoh & latihan:** Bedakan family label dari parameter sebuah grup.
-- **Batas & asumsi:** Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.
-- **Keterkaitan:** Memakai Bab 17 (Teorema An sederhana dan batas bukti); hasil empat kelompok besar menyiapkan Bab 18B (Keluarga Lie sebagai nama struktural).
+  <h4>Contoh &amp; latihan</h4>
+  <p>{e}◁C2◁C4.</p>
 
-</details>
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
-<details>
-<summary><strong>B. Keluarga Lie sebagai nama struktural</strong></summary>
-
-**Catatan:** Finite Lie-type groups berbeda dari Lie algebra Buku30.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menafsirkan dua parameter dasar pada pembahasan keluarga lie sebagai nama struktural.
-- **Poin bahasan:** • Keluarga Lie sebagai nama struktural; • L(n,q), tipe klasik dan twisted. Rujukan: R03-P01.
-- **Definisi & notasi:** L(n,q), tipe klasik dan twisted.
-- **Rumus & prosedur:** q prime power terkait finite field; parameter restrictions harus dirujuk, bukan digeneralisasi.
-- **Contoh & latihan:** PSL2(2) tidak simple; hindari klaim semua parameter menghasilkan simple.
-- **Batas & asumsi:** Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.
-- **Keterkaitan:** Memakai Bab 18A (Empat kelompok besar); hasil keluarga lie sebagai nama struktural menyiapkan Bab 18C (Pengecualian dan nama ganda).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 18 (Peta klasifikasi grup sederhana hingga); hasil deret normal subnormal menyiapkan Bab 19B (Deret komposisi). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>C. Pengecualian dan nama ganda</strong></summary>
-
-**Catatan:** Label family bukan invariant yang selalu tunggal pada kasus kecil.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mencegah pencacahan tipe ganda pada pembahasan pengecualian dan nama ganda.
-- **Poin bahasan:** • Pengecualian dan nama ganda; • Satu grup dapat mempunyai beberapa deskripsi. Rujukan: R03-P01.
-- **Definisi & notasi:** Satu grup dapat mempunyai beberapa deskripsi.
-- **Rumus & prosedur:** Baca peringatan GAP series/name dan cocokkan invariant.
-- **Contoh & latihan:** Bandingkan field series dan name pada record IsomorphismTypeInfoFiniteSimpleGroup; identifikasi exceptional isomorphisms tidak dibuktikan.
-- **Batas & asumsi:** Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.
-- **Keterkaitan:** Memakai Bab 18B (Keluarga Lie sebagai nama struktural); hasil pengecualian dan nama ganda menyiapkan Bab 18D (Dua puluh enam sporadik).
+  <details>
+  <summary><h3>B. Deret komposisi</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Faktor quotient berbeda dari anggota rantai.</p>
 
-<details>
-<summary><strong>D. Dua puluh enam sporadik</strong></summary>
-
-**Catatan:** Klaim jumlah berasal dokumentasi, tidak dari hitung contoh buatan.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan finite list dari family parameter pada pembahasan dua puluh enam sporadik.
-- **Poin bahasan:** • Dua puluh enam sporadik; • Daftar IsSporadicSimpleGroup. Rujukan: R03-P01.
-- **Definisi & notasi:** Daftar IsSporadicSimpleGroup.
-- **Rumus & prosedur:** Baca daftar resmi docs GAP dan jangan menyamakan Monster dengan semua sporadik.
-- **Contoh & latihan:** M11, J1 dan Monster adalah anggota daftar, bukan seri tak hingga.
-- **Batas & asumsi:** Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.
-- **Keterkaitan:** Memakai Bab 18C (Pengecualian dan nama ganda); hasil dua puluh enam sporadik menyiapkan Bab 18E (Status theorem versus konstruksi software).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji kapan rantai tidak bisa diperhalus pada pembahasan deret komposisi.</p>
 
-<details>
-<summary><strong>E. Status theorem versus konstruksi software</strong></summary>
-
-**Catatan:** Menyebut perangkat lunak tidak memberi sertifikat theorem otomatis.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membatasi bukti yang tersedia pada pembahasan status theorem versus konstruksi software.
-- **Poin bahasan:** • Status theorem versus konstruksi software; • IsomorphismTypeInfoFiniteSimpleGroup. Rujukan: R03-P01.
-- **Definisi & notasi:** IsomorphismTypeInfoFiniteSimpleGroup.
-- **Rumus & prosedur:** Function taxonomy mengasumsikan input simple dan tidak membuktikan CFSG bagi pembaca.
-- **Contoh & latihan:** Tandai proof CFSG hanya rujukan, bukan tugas ekspansi Brief.
-- **Batas & asumsi:** Survei pernyataan/keluarga saja; detail Lie dan proof CFSG di luar kedalaman S1 buku.
-- **Keterkaitan:** Memakai Bab 18D (Dua puluh enam sporadik); hasil status theorem versus konstruksi software menyiapkan Bab 19 (Deret komposisi dan arti faktor sederhana).
+  <h4>Poin bahasan</h4>
+  <p>• Deret komposisi; • Tiap Gi/G_(i−1) simple nontrivial.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiap Gi/G_(i−1) simple nontrivial.</p>
 
-</details>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari subgroup normal antara dua tingkat.</p>
 
-<details>
-<summary><strong>Bab 19: Deret komposisi dan arti faktor sederhana</strong></summary>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rantai {e}◁C2◁C4 memberi dua faktor C2.</p>
 
-**Catatan:** Faktor sederhana menjelaskan klasifikasi sebagai bahan bangunan, bukan resep unik merekonstruksi grup.
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
-<details>
-<summary><strong>A. Deret normal subnormal</strong></summary>
-
-**Catatan:** Peringatan normalitas tidak transitif tetap berlaku.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu mendefinisikan rantai bertipe benar pada pembahasan deret normal subnormal.
-- **Poin bahasan:** • Deret normal subnormal; • {e}=G0◁G1◁…◁Gr=G. Rujukan: R03-S08.
-- **Definisi & notasi:** {e}=G0◁G1◁…◁Gr=G.
-- **Rumus & prosedur:** Normalitas hanya di tingkat berikut, bukan otomatis di seluruh G.
-- **Contoh & latihan:** {e}◁C2◁C4.
-- **Batas & asumsi:** Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.
-- **Keterkaitan:** Memakai Bab 18 (Peta klasifikasi grup sederhana hingga); hasil deret normal subnormal menyiapkan Bab 19B (Deret komposisi).
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 19A (Deret normal subnormal); hasil deret komposisi menyiapkan Bab 19C (Existence pada grup finite). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
 
-</details>
+  </details>
 
-<details>
-<summary><strong>B. Deret komposisi</strong></summary>
-
-**Catatan:** Faktor quotient berbeda dari anggota rantai.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menguji kapan rantai tidak bisa diperhalus pada pembahasan deret komposisi.
-- **Poin bahasan:** • Deret komposisi; • Tiap Gi/G_(i−1) simple nontrivial. Rujukan: R03-S08.
-- **Definisi & notasi:** Tiap Gi/G_(i−1) simple nontrivial.
-- **Rumus & prosedur:** Cari subgroup normal antara dua tingkat.
-- **Contoh & latihan:** Rantai {e}◁C2◁C4 memberi dua faktor C2.
-- **Batas & asumsi:** Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.
-- **Keterkaitan:** Memakai Bab 19A (Deret normal subnormal); hasil deret komposisi menyiapkan Bab 19C (Existence pada grup finite).
+  <details>
+  <summary><h3>C. Existence pada grup finite</h3></summary>
 
-</details>
+  <p><strong>Catatan:</strong> Grup infinite tidak otomatis memiliki deret finite.</p>
 
-<details>
-<summary><strong>C. Existence pada grup finite</strong></summary>
-
-**Catatan:** Grup infinite tidak otomatis memiliki deret finite.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membangun rantai hingga berhenti pada pembahasan existence pada grup finite.
-- **Poin bahasan:** • Existence pada grup finite; • Pilih normal proper maksimal lalu induksi. Rujukan: R03-S08.
-- **Definisi & notasi:** Pilih normal proper maksimal lalu induksi.
-- **Rumus & prosedur:** Kardinalitas turun pada setiap langkah.
-- **Contoh & latihan:** Susun deret untuk S3 melalui A3.
-- **Batas & asumsi:** Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.
-- **Keterkaitan:** Memakai Bab 19B (Deret komposisi); hasil existence pada grup finite menyiapkan Bab 19D (Pernyataan Jordan–Hölder).
+  <p><strong>Brief:</strong></p>
 
-</details>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun rantai hingga berhenti pada pembahasan existence pada grup finite.</p>
 
-<details>
-<summary><strong>D. Pernyataan Jordan–Hölder</strong></summary>
-
-**Catatan:** Tidak mengklaim proof penuh Jordan–Hölder telah terbaca.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu membedakan urutan rantai dan multiset faktor pada pembahasan pernyataan jordan–hölder.
-- **Poin bahasan:** • Pernyataan Jordan–Hölder; • Multiset tipe faktor komposisi invariant. Rujukan: R03-S08.
-- **Definisi & notasi:** Multiset tipe faktor komposisi invariant.
-- **Rumus & prosedur:** Nyatakan uniqueness sampai urutan dan isomorfisme.
-- **Contoh & latihan:** C6 memberi faktor C2,C3 dalam urutan berbeda.
-- **Batas & asumsi:** Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.
-- **Keterkaitan:** Memakai Bab 19C (Existence pada grup finite); hasil pernyataan jordan–hölder menyiapkan Bab 19E (Faktor sama belum grup sama).
+  <h4>Poin bahasan</h4>
+  <p>• Existence pada grup finite; • Pilih normal proper maksimal lalu induksi.</p>
 
-</details>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilih normal proper maksimal lalu induksi.</p>
 
-<details>
-<summary><strong>E. Faktor sama belum grup sama</strong></summary>
-
-**Catatan:** Klasifikasi simple factors tidak mengklasifikasi seluruh finite groups sendirian.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menolak rekonstruksi terlalu kuat pada pembahasan faktor sama belum grup sama.
-- **Poin bahasan:** • Faktor sama belum grup sama; • C4 dan C2×C2. Rujukan: R03-S08.
-- **Definisi & notasi:** C4 dan C2×C2.
-- **Rumus & prosedur:** Tulis composition factors keduanya lalu bedakan orde unsur.
-- **Contoh & latihan:** Keduanya mempunyai dua faktor C2 tetapi tidak isomorfik.
-- **Batas & asumsi:** Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.
-- **Keterkaitan:** Memakai Bab 19D (Pernyataan Jordan–Hölder); hasil faktor sama belum grup sama menyiapkan Bab 19F (Sertifikat klasifikasi abelian akhir).
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kardinalitas turun pada setiap langkah.</p>
 
-</details>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun deret untuk S3 melalui A3.</p>
 
-<details>
-<summary><strong>F. Sertifikat klasifikasi abelian akhir</strong></summary>
-
-**Catatan:** Keberhasilan kasus tidak menjadi klaim audit seluruh theorem.
-
-**Brief:**
-- **Tujuan:** Pembaca mampu menyelesaikan kasus lengkap bersumber pada pembahasan sertifikat klasifikasi abelian akhir.
-- **Poin bahasan:** • Sertifikat klasifikasi abelian akhir; • Orde, primary parts, factors, invariants. Rujukan: R03-S08.
-- **Definisi & notasi:** Orde, primary parts, factors, invariants.
-- **Rumus & prosedur:** Normalisasi daftar produk dan periksa kernel scalar untuk tiap prima.
-- **Contoh & latihan:** Untuk orde72 tulis enam tipe, lalu pilih invariant pembeda pasangan.
-- **Batas & asumsi:** Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.
-- **Keterkaitan:** Memakai Bab 19E (Faktor sama belum grup sama); hasil sertifikat klasifikasi abelian akhir menyiapkan Buku 17 untuk struktur dua operasi; representasi tetap Buku 31.
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
 
-</details>
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 19B (Deret komposisi); hasil existence pada grup finite menyiapkan Bab 19D (Pernyataan Jordan–Hölder). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pernyataan Jordan–Hölder</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak mengklaim proof penuh Jordan–Hölder telah terbaca.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan urutan rantai dan multiset faktor pada pembahasan pernyataan jordan–hölder.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Pernyataan Jordan–Hölder; • Multiset tipe faktor komposisi invariant.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Multiset tipe faktor komposisi invariant.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Nyatakan uniqueness sampai urutan dan isomorfisme.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>C6 memberi faktor C2,C3 dalam urutan berbeda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 19C (Existence pada grup finite); hasil pernyataan jordan–hölder menyiapkan Bab 19E (Faktor sama belum grup sama). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Faktor sama belum grup sama</h3></summary>
+
+  <p><strong>Catatan:</strong> Klasifikasi simple factors tidak mengklasifikasi seluruh finite groups sendirian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak rekonstruksi terlalu kuat pada pembahasan faktor sama belum grup sama.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Faktor sama belum grup sama; • C4 dan C2×C2.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>C4 dan C2×C2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis composition factors keduanya lalu bedakan orde unsur.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Keduanya mempunyai dua faktor C2 tetapi tidak isomorfik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 19D (Pernyataan Jordan–Hölder); hasil faktor sama belum grup sama menyiapkan Bab 19F (Sertifikat klasifikasi abelian akhir). Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sertifikat klasifikasi abelian akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Keberhasilan kasus tidak menjadi klaim audit seluruh theorem.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan kasus lengkap bersumber pada pembahasan sertifikat klasifikasi abelian akhir.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>• Sertifikat klasifikasi abelian akhir; • Orde, primary parts, factors, invariants.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Orde, primary parts, factors, invariants.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Normalisasi daftar produk dan periksa kernel scalar untuk tiap prima.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk orde72 tulis enam tipe, lalu pilih invariant pembeda pasangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pernyataan Jordan–Hölder dirujuk; tanpa proof panjang atau teori ekstensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memakai Bab 19E (Faktor sama belum grup sama); hasil sertifikat klasifikasi abelian akhir menyiapkan Buku 17 untuk struktur dua operasi; representasi tetap Buku 31. Sumber: Thomas W. Judson, Abstract Algebra, Edisi 2024, bab "The Structure of Groups", §13.1 "Finite Abelian Groups".</p>
+
+  </details>
 
 </details>

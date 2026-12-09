@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Arti pecahan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui pembilang dan penyebut; Bagian dari benda utuh; Bagian dari kumpulan benda; Pecahan nol dan pecahan satu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pecahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui pembilang dan penyebut; Bagian dari benda utuh; Bagian dari kumpulan benda; Pecahan nol dan pecahan satu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pecahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pembilang dan penyebut</h3></summary>
@@ -15,41 +15,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembilang dan penyebut secara tepat dalam rangkaian arti pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembilang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pembilang dan penyebut secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembilang dalam arti pecahan</li>
-    <li>Pokok penyebut pada subbab ini</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama arti pecahan dibedah dari sisi pembilang dan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 7 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembilang dan penyebut dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — pembilang; penyebut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada a/b dengan b tidak nol, a adalah pembilang dan b penyebut; dalam model bagian dari satu utuh, b menyatakan jumlah bagian sama besar dan a jumlah yang dipilih. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 3/5 berarti 3 bagian dari 5 bagian sama besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 6/7 berarti 6 bagian dari 7 bagian sama besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembilang dan penyebut bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembilang dan penyebut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pembilang dan penyebut berjalan runtut: diawali penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti pecahan diambil kasus yang memuat pembilang, lalu pembilang dan penyebut dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembilang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembilang dan penyebut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada 3/4, pembilang 3 menyatakan bagian dipilih dan penyebut 4 menyatakan banyak bagian sama besar dari satu utuh. Latihan: Pada 2/5, sebut pembilang dan penyebut. Kunci: 2 dan 5. Sebagai variasi, bayangkan Rina di taman dekat rumah menghadapi keadaan ini: sebuah kue dibagi menjadi 5 bagian sama besar dan diambil 2 bagian. Pengerjaan: penyebut 5 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/5 kue. Keadaan keseharian semacam itu sengaja dipilih agar pembilang dan penyebut terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bagian dari benda utuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pembilang dan penyebut. Materi "Bagian dari benda utuh" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembilang dan penyebut meletakkan bekal bagi seluruh rangkaian arti pecahan. Ke depan, hasilnya diteruskan ke "Bagian dari benda utuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti pecahan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Bagian dari benda utuh". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -59,40 +42,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian dari benda utuh secara tepat dalam rangkaian arti pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bagian dari benda utuh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu bagian dari benda utuh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bagian dari benda utuh dalam arti pecahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama arti pecahan dibedah dari sisi bagian dari benda utuh</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 7/12, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 7 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bagian dari benda utuh, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (bagian dari benda utuh) diurai lebih dulu, sebab kekeliruan pada arti pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Dalam subbab ini pengertian tersebut difokuskan pada bagian dari benda utuh: Ilustrasinya, 3/6 berarti 3 bagian dari 6 bagian sama besar. Catatan pembeda subbab ini: 6/8 berarti 6 bagian dari 8 bagian sama besar; gambaran itu menegaskan sisi bagian dari benda utuh yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bagian dari benda utuh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bagian dari benda utuh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk bagian dari benda utuh, langkah yang dilatih ialah: penyebut 5 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/5 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti pecahan yang memuat bagian dari benda utuh: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada bagian dari benda utuh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bagian dari benda utuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bagian dari benda utuh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bagi satu benda menjadi 4 bagian sama besar dan ambil 2 bagian: yang diambil adalah 2/4 dari benda. Latihan: Ambil 3 dari 5 bagian sama besar. Kunci: 3/5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti pecahan. Ruang subbab sebelumnya ("Pembilang dan penyebut") dan subbab berikutnya ("Bagian dari kumpulan benda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada bagian dari benda utuh; pokok "Bagian dari kumpulan benda" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembilang dan penyebut" sebagai bekal masuk; tanpa bekal itu, bagian dari benda utuh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bagian dari kumpulan benda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Pembilang dan penyebut" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Bagian dari kumpulan benda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -102,43 +69,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian dari kumpulan benda secara tepat dalam rangkaian arti pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bagian dari kumpulan benda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup bagian dari kumpulan benda sebagai bekal menguasai arti pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bagian dari kumpulan benda dalam arti pecahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama arti pecahan dibedah dari sisi bagian dari kumpulan benda</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/9 dari 27" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bagian dari kumpulan benda sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (bagian dari kumpulan benda) diurai lebih dulu, sebab kekeliruan pada arti pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada bagian dari kumpulan benda: Ilustrasinya, 5/8 berarti 5 bagian dari 8 bagian sama besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bagian dari kumpulan benda diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bagian dari kumpulan benda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur bagian dari kumpulan benda mengikuti alur pengerjaan contohnya sendiri: mula-mula bagi kumpulan menjadi 9 kelompok sama besar, tiap kelompok 3; sesudah itu ambil 4 kelompok menjadi 12; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bagian dari kumpulan benda dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada bagian dari kumpulan benda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bagian dari kumpulan benda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bagian dari kumpulan benda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 4/9 dari 27 apel. Pengerjaan: bagi kumpulan menjadi 9 kelompok sama besar, tiap kelompok 3; ambil 4 kelompok menjadi 12. Latihan: hitung 1/9 dari 27. Kunci: 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti pecahan. Ruang subbab sebelumnya ("Bagian dari benda utuh") dan subbab berikutnya ("Pecahan nol dan pecahan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas bagian dari kumpulan benda; kelanjutannya pada "Pecahan nol dan pecahan satu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian dari benda utuh" sebagai bekal masuk; tanpa bekal itu, bagian dari kumpulan benda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pecahan nol dan pecahan satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bagian dari kumpulan benda sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Bagian dari benda utuh" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Pecahan nol dan pecahan satu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bagian dari kumpulan benda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti pecahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat bagian dari kumpulan benda karena menganggap satu benda sebagai satu utuh padahal utuhnya adalah seluruh kumpulan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -148,41 +98,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan nol dan pecahan satu secara tepat dalam rangkaian arti pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pecahan nol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pecahan nol dan pecahan satu tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan nol dalam arti pecahan</li>
-    <li>Pokok pecahan satu pada subbab ini</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti arti pecahan yang menjadi perhatian di sini ialah pecahan nol dan pecahan satu</li>
+    <li>Keterampilan menyelesaikan soal "tentukan nilai 11/11" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pecahan nol dan pecahan satu, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — pecahan nol; pecahan satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada pecahan nol dan pecahan satu: Ilustrasinya, 6/5 berarti 6 bagian dari 5 bagian sama besar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 5/9 berarti 5 bagian dari 9 bagian sama besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pecahan nol dan pecahan satu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pecahan nol dan pecahan satu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pecahan nol dan pecahan satu dapat dibaca dari contoh: pertama pembilang nol memberi nilai 0, sebab tidak ada bagian yang diambil; berikutnya pembilang sama dengan penyebut memberi 7 dari 7 bagian, yaitu 1 utuh; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti pecahan yang memuat pecahan nol: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada pecahan nol dan pecahan satu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pecahan nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pecahan nol dan pecahan satu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan nilai 0/7 dan 7/7. Pengerjaan: pembilang nol memberi nilai 0, sebab tidak ada bagian yang diambil; pembilang sama dengan penyebut memberi 7 dari 7 bagian, yaitu 1 utuh. Latihan: tentukan nilai 11/11. Kunci: 1. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bagian dari kumpulan benda") dan subbab berikutnya ("Membaca lambang pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pecahan nol dan pecahan satu. Materi "Membaca lambang pecahan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian dari kumpulan benda" sebagai bekal masuk; tanpa bekal itu, pecahan nol dan pecahan satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca lambang pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Bagian dari kumpulan benda" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membaca lambang pecahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -192,43 +125,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca lambang pecahan secara tepat dalam rangkaian arti pecahan. Pada akhir subbab, pembaca sanggup membedakan membaca lambang pecahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti pecahan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membaca lambang pecahan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca lambang pecahan dalam arti pecahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti arti pecahan yang menjadi perhatian di sini ialah membaca lambang pecahan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/3, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca lambang pecahan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — membaca lambang pecahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membaca lambang pecahan dilakukan dengan menyebut pembilang lebih dulu, lalu kata "per", lalu penyebutnya: 5/8 dibaca "lima per delapan". Pembacaan yang benar menjaga urutan kedua bilangan agar tidak tertukar artinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca lambang pecahan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca lambang pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lihat bilangan di atas garis, sebutkan; ucapkan "per"; sebutkan bilangan di bawah garis; ulangi sekali untuk memastikan urutannya tidak terbalik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti pecahan diambil kasus yang memuat membaca lambang pecahan, lalu membaca lambang pecahan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca lambang pecahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca lambang pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 5/8. Pengerjaan: pembilang 5 dan penyebut 8, dibaca "lima per delapan". Latihan: bacalah 7/10. Kunci: "tujuh per sepuluh".</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti pecahan. Ruang subbab sebelumnya ("Pecahan nol dan pecahan satu") dan subbab berikutnya ("penerapan Pembilang dan penyebut pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca lambang pecahan; kelanjutannya pada "penerapan Pembilang dan penyebut pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan nol dan pecahan satu" sebagai bekal masuk; tanpa bekal itu, membaca lambang pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Pembilang dan penyebut pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti pecahan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Pecahan nol dan pecahan satu" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "penerapan Pembilang dan penyebut pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membaca lambang pecahan, kekeliruan khas pembaca adalah tertukar antara membaca lambang pecahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membaca lambang pecahan ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -238,44 +154,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Pembilang dan penyebut pada soal sehari-hari secara tepat dalam rangkaian arti pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Pembilang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Pembilang dan penyebut pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Pembilang dalam arti pecahan</li>
-    <li>Pokok penyebut pada soal sehari-hari pada subbab ini</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok arti pecahan ditinjau khusus lewat penerapan Pembilang dan penyebut pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 2/7, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Pembilang dan penyebut pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penerapan Pembilang; penyebut pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Tekanan subbab ini ada pada penerapan Pembilang dan penyebut pada soal sehari-hari: Ilustrasinya, 3/7 berarti 3 bagian dari 7 bagian sama besar. Sisi khas penerapan Pembilang dan penyebut pada soal sehari-hari tampak ketika 6/9 berarti 6 bagian dari 9 bagian sama besar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Pembilang dan penyebut pada soal sehari-hari diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Pembilang dan penyebut pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penerapan Pembilang dan penyebut pada soal sehari-hari mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebut 4 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/4 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Pembilang dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada penerapan Pembilang dan penyebut pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Pembilang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Pembilang dan penyebut pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 4 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 4 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/4 kue. Latihan: pada pecahan 2/7, sebutkan pembilang dan penyebutnya. Kunci: 4 dan 14. Angka 4 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti pecahan. Ruang subbab sebelumnya ("Membaca lambang pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Pembilang dan penyebut pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pecahan pada gambar".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca lambang pecahan" sebagai bekal masuk; tanpa bekal itu, penerapan Pembilang dan penyebut pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti pecahan untuk dipakai pada bab berikutnya, "Pecahan pada gambar". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Pembilang dan penyebut pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membaca lambang pecahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan pada gambar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Pembilang dan penyebut pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti pecahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Pembilang dan penyebut pada soal sehari-hari ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -284,7 +182,7 @@
 <details>
 <summary><h2>Bab 2: Pecahan pada gambar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi menjadi bagian sama besar; Mengarsir bagian yang dimaksud; Memilih gambar yang benar; Membandingkan dua arsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada gambar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi menjadi bagian sama besar; Mengarsir bagian yang dimaksud; Memilih gambar yang benar; Membandingkan dua arsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada gambar sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi menjadi bagian sama besar</h3></summary>
@@ -292,43 +190,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi menjadi bagian sama besar secara tepat dalam rangkaian pecahan pada gambar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membagi menjadi bagian sama besar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membagi menjadi bagian sama besar tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi menjadi bagian sama besar dalam pecahan pada gambar</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pecahan pada gambar ditinjau khusus lewat membagi menjadi bagian sama besar</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 7 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membagi menjadi bagian sama besar sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (membagi menjadi bagian sama besar) diurai lebih dulu, sebab kekeliruan pada pecahan pada gambar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Tekanan membagi menjadi bagian sama besar menjadi jelas lewat keadaan ini: 3/8 berarti 3 bagian dari 8 bagian sama besar. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab pecahan pada gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membagi menjadi bagian sama besar diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membagi menjadi bagian sama besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur membagi menjadi bagian sama besar mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membagi menjadi bagian sama besar dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada membagi menjadi bagian sama besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membagi menjadi bagian sama besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membagi menjadi bagian sama besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Maya di lapangan kampung menghadapi soal sebuah kue dibagi menjadi 10 bagian sama besar dan diambil 3 bagian. Penyelesaiannya berjalan sebagai berikut: penyebut 10 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/10 kue. Soal latihan yang sejajar dengannya ialah pada pecahan 1/3, sebutkan pembilang dan penyebutnya. Kunci: 4 dan 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada gambar. Ruang subbab berikutnya ("Mengarsir bagian yang dimaksud") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membagi menjadi bagian sama besar. Materi "Mengarsir bagian yang dimaksud" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membagi menjadi bagian sama besar meletakkan bekal bagi seluruh rangkaian pecahan pada gambar. Ke depan, hasilnya diteruskan ke "Mengarsir bagian yang dimaksud", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membagi menjadi bagian sama besar sebagai bahan mentahnya.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengarsir bagian yang dimaksud". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membagi menjadi bagian sama besar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan pada gambar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab membagi menjadi bagian sama besar adalah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -338,40 +219,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengarsir bagian yang dimaksud secara tepat dalam rangkaian pecahan pada gambar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengarsir bagian yang dimaksud — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengarsir bagian yang dimaksud sebagai bekal menguasai pecahan pada gambar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengarsir bagian yang dimaksud dalam pecahan pada gambar</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pecahan pada gambar dibedah dari sisi mengarsir bagian yang dimaksud</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/12, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengarsir bagian yang dimaksud sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — mengarsir bagian yang dimaksud — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada gambar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada mengarsir bagian yang dimaksud: Ilustrasinya, 6/7 berarti 6 bagian dari 7 bagian sama besar. Satu gambaran yang hanya dibahas di sini: 4/6 berarti 4 bagian dari 6 bagian sama besar. Dari gambaran itu pembaca melihat wujud nyata mengarsir bagian yang dimaksud dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengarsir bagian yang dimaksud diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengarsir bagian yang dimaksud pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk mengarsir bagian yang dimaksud, langkah yang dilatih ialah: penyebut 5 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/5 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengarsir bagian yang dimaksud dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada mengarsir bagian yang dimaksud, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengarsir bagian yang dimaksud yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengarsir bagian yang dimaksud dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 5 bagian sama besar dan diambil 2 bagian. Pengerjaan: penyebut 5 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/5 kue. Latihan: pada pecahan 5/12, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 12. Angka 9 dan 5 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada gambar. Ruang subbab sebelumnya ("Membagi menjadi bagian sama besar") dan subbab berikutnya ("Memilih gambar yang benar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengarsir bagian yang dimaksud. Materi "Memilih gambar yang benar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi menjadi bagian sama besar" sebagai bekal masuk; tanpa bekal itu, mengarsir bagian yang dimaksud kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih gambar yang benar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengarsir bagian yang dimaksud sebagai bahan mentahnya.</p>
+  <p>Sesudah "Membagi menjadi bagian sama besar", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memilih gambar yang benar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -381,43 +246,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih gambar yang benar secara tepat dalam rangkaian pecahan pada gambar. Pada akhir subbab, pembaca sanggup membedakan memilih gambar yang benar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada gambar.</p>
-
+  <p>Di akhir subbab, pembaca mampu memilih gambar yang benar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih gambar yang benar dalam pecahan pada gambar</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pecahan pada gambar dibedah dari sisi memilih gambar yang benar</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 2/5, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih gambar yang benar sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — memilih gambar yang benar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada gambar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Tekanan subbab ini ada pada memilih gambar yang benar: Ilustrasinya, 6/6 berarti 6 bagian dari 6 bagian sama besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih gambar yang benar diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih gambar yang benar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur memilih gambar yang benar mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebut 8 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/8 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih gambar yang benar dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada memilih gambar yang benar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih gambar yang benar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih gambar yang benar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 8 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 8 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/8 kue. Latihan: pada pecahan 2/5, sebutkan pembilang dan penyebutnya. Kunci: 4 dan 10. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada gambar. Ruang subbab sebelumnya ("Mengarsir bagian yang dimaksud") dan subbab berikutnya ("Membandingkan dua arsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih gambar yang benar; pokok "Membandingkan dua arsiran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengarsir bagian yang dimaksud" sebagai bekal masuk; tanpa bekal itu, memilih gambar yang benar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua arsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih gambar yang benar sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Mengarsir bagian yang dimaksud", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membandingkan dua arsiran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih gambar yang benar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan pada gambar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memilih gambar yang benar ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -427,43 +275,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua arsiran secara tepat dalam rangkaian pecahan pada gambar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan dua arsiran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dua arsiran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua arsiran dalam pecahan pada gambar</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pecahan pada gambar dibedah dari sisi membandingkan dua arsiran</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 1/2 dan 6/13" sampai memperoleh kunci 1/2 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan dua arsiran sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — membandingkan dua arsiran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada gambar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada membandingkan dua arsiran: Ilustrasinya, 5/8 berarti 5 bagian dari 8 bagian sama besar. Satu gambaran yang hanya dibahas di sini: 6/10 lebih besar daripada 6/11 sebab penyebutnya lebih kecil. Dari gambaran itu pembaca melihat wujud nyata membandingkan dua arsiran dalam bab ini. Satu gambaran yang hanya dibahas di sini: 2/11 lebih besar daripada 2/12 sebab penyebutnya lebih kecil. Dari gambaran itu pembaca melihat wujud nyata membandingkan dua arsiran dalam bab ini. Sisi khas membandingkan dua arsiran tampak ketika 3/12 lebih besar daripada 3/13 sebab penyebutnya lebih kecil. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan dua arsiran diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan dua arsiran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membandingkan dua arsiran dapat dibaca dari contoh: pertama penyebutnya sama, jadi bandingkan pembilangnya; berikutnya 1 melawan 7, sehingga 7/12 lebih besar; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dua arsiran dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membandingkan dua arsiran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan dua arsiran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dua arsiran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 1/2 dan 7/12. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 7, sehingga 7/12 lebih besar. Latihan: bandingkan 1/2 dan 6/13. Kunci: 1/2 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 5 menuntut pengerjaan baru dari awal. Satu lagi keadaan dari pasar pagi yang melibatkan Andi: bandingkan 4/11 dan 5/11. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 4 melawan 5, sehingga 5/11 lebih besar. Keadaan tambahan ini memperlihatkan bahwa membandingkan dua arsiran bekerja juga di luar soal bersimbol. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Nina: bandingkan 1/3 dan 4/9. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 4, sehingga 4/9 lebih besar. Keadaan tambahan ini memperlihatkan bahwa membandingkan dua arsiran bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada gambar. Ruang subbab sebelumnya ("Memilih gambar yang benar") dan subbab berikutnya ("Menjelaskan alasan pilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membandingkan dua arsiran. Materi "Menjelaskan alasan pilihan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih gambar yang benar" sebagai bekal masuk; tanpa bekal itu, membandingkan dua arsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan alasan pilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan dua arsiran sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memilih gambar yang benar", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan alasan pilihan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan dua arsiran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan pada gambar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membandingkan dua arsiran ialah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -473,40 +304,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan alasan pilihan secara tepat dalam rangkaian pecahan pada gambar. Pada akhir subbab, pembaca sanggup membedakan menjelaskan alasan pilihan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada gambar.</p>
-
+  <p>Di akhir subbab, pembaca mampu menjelaskan alasan pilihan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan alasan pilihan dalam pecahan pada gambar</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pecahan pada gambar dibedah dari sisi menjelaskan alasan pilihan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/7, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 6 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjelaskan alasan pilihan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — menjelaskan alasan pilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada gambar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Dalam subbab ini pengertian tersebut difokuskan pada menjelaskan alasan pilihan: Ilustrasinya, 4/6 berarti 4 bagian dari 6 bagian sama besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjelaskan alasan pilihan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjelaskan alasan pilihan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada menjelaskan alasan pilihan dapat dibaca dari contoh: pertama penyebut 12 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/12 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada gambar yang memuat menjelaskan alasan pilihan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada menjelaskan alasan pilihan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjelaskan alasan pilihan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjelaskan alasan pilihan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 12 bagian sama besar dan diambil 5 bagian. Pengerjaan: penyebut 12 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/12 kue. Latihan: pada pecahan 3/7, sebutkan pembilang dan penyebutnya. Kunci: 6 dan 14. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 8 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada gambar. Ruang subbab sebelumnya ("Membandingkan dua arsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjelaskan alasan pilihan; sambungan materinya diteruskan pada bab berikutnya, "Pecahan pada kumpulan benda".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua arsiran" sebagai bekal masuk; tanpa bekal itu, menjelaskan alasan pilihan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan pada gambar untuk dipakai pada bab berikutnya, "Pecahan pada kumpulan benda". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Membandingkan dua arsiran" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan pada kumpulan benda". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -515,7 +330,7 @@
 <details>
 <summary><h2>Bab 3: Pecahan pada kumpulan benda</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui setengah dari kumpulan; Sepertiga dari kumpulan; Seperempat dari kumpulan; Sisa yang belum diambil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada kumpulan benda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui setengah dari kumpulan; Sepertiga dari kumpulan; Seperempat dari kumpulan; Sisa yang belum diambil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada kumpulan benda sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Setengah dari kumpulan</h3></summary>
@@ -523,40 +338,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah dari kumpulan secara tepat dalam rangkaian pecahan pada kumpulan benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil setengah dari kumpulan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil setengah dari kumpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok setengah dari kumpulan dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama pecahan pada kumpulan benda dibedah dari sisi setengah dari kumpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/10 dari 50" sampai memperoleh kunci 5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setengah dari kumpulan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — setengah dari kumpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada kumpulan benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami setengah dari kumpulan, pengertian pokok pecahan pada kumpulan benda perlu ditegaskan lebih dulu. Satu utuh pada pecahan kumpulan adalah seluruh kumpulan benda, bukan satu benda. Ilustrasinya, 1/4 dari 32 benda adalah 8 benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setengah dari kumpulan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setengah dari kumpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk setengah dari kumpulan, langkah yang dilatih ialah: bagi kumpulan menjadi 10 kelompok sama besar, tiap kelompok 5; dilanjutkan ambil 6 kelompok menjadi 30; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setengah dari kumpulan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada setengah dari kumpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setengah dari kumpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setengah dari kumpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 6/10 dari 50 stiker. Pengerjaan: bagi kumpulan menjadi 10 kelompok sama besar, tiap kelompok 5; ambil 6 kelompok menjadi 30. Latihan: hitung 1/10 dari 50. Kunci: 5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada kumpulan benda. Ruang subbab berikutnya ("Sepertiga dari kumpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas setengah dari kumpulan; kelanjutannya pada "Sepertiga dari kumpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah dari kumpulan meletakkan bekal bagi seluruh rangkaian pecahan pada kumpulan benda. Ke depan, hasilnya diteruskan ke "Sepertiga dari kumpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setengah dari kumpulan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Sepertiga dari kumpulan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -566,40 +365,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sepertiga dari kumpulan secara tepat dalam rangkaian pecahan pada kumpulan benda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sepertiga dari kumpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa sepertiga dari kumpulan dengan tepat, sebagai bagian dari penguasaan pecahan pada kumpulan benda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sepertiga dari kumpulan dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan pada kumpulan benda dibedah dari sisi sepertiga dari kumpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/6 dari 24" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sepertiga dari kumpulan dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Istilah penyusunnya — sepertiga dari kumpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada kumpulan benda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satu utuh pada pecahan kumpulan adalah seluruh kumpulan benda, bukan satu benda. Pada subbab ini tekanan diberikan pada sepertiga dari kumpulan: Ilustrasinya, 1/3 dari 21 benda adalah 7 benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sepertiga dari kumpulan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sepertiga dari kumpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan sepertiga dari kumpulan berjalan runtut: diawali bagi kumpulan menjadi 6 kelompok sama besar, tiap kelompok 4; diteruskan ambil 4 kelompok menjadi 16; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada kumpulan benda diambil kasus yang memuat sepertiga dari kumpulan, lalu sepertiga dari kumpulan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sepertiga dari kumpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sepertiga dari kumpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 4/6 dari 24 jeruk. Pengerjaan: bagi kumpulan menjadi 6 kelompok sama besar, tiap kelompok 4; ambil 4 kelompok menjadi 16. Latihan: hitung 1/6 dari 24. Kunci: 4. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada kumpulan benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Setengah dari kumpulan") dan subbab berikutnya ("Seperempat dari kumpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya sepertiga dari kumpulan. Materi "Seperempat dari kumpulan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah dari kumpulan" sebagai bekal masuk; tanpa bekal itu, sepertiga dari kumpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Seperempat dari kumpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada kumpulan benda dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Setengah dari kumpulan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Seperempat dari kumpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -609,43 +392,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seperempat dari kumpulan secara tepat dalam rangkaian pecahan pada kumpulan benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seperempat dari kumpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil seperempat dari kumpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok seperempat dari kumpulan dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok pecahan pada kumpulan benda ditinjau khusus lewat seperempat dari kumpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/5 dari 10" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: seperempat dari kumpulan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — seperempat dari kumpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada kumpulan benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu utuh pada pecahan kumpulan adalah seluruh kumpulan benda, bukan satu benda. Tekanan subbab ini ada pada seperempat dari kumpulan: Ilustrasinya, 1/4 dari 24 benda adalah 6 benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada seperempat dari kumpulan bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal seperempat dari kumpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur seperempat dari kumpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula bagi kumpulan menjadi 5 kelompok sama besar, tiap kelompok 2; sesudah itu ambil 6 kelompok menjadi 12; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada kumpulan benda diambil kasus yang memuat seperempat dari kumpulan, lalu seperempat dari kumpulan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data seperempat dari kumpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga seperempat dari kumpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 6/5 dari 10 jeruk. Pengerjaan: bagi kumpulan menjadi 5 kelompok sama besar, tiap kelompok 2; ambil 6 kelompok menjadi 12. Latihan: hitung 1/5 dari 10. Kunci: 2. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada kumpulan benda. Ruang subbab sebelumnya ("Sepertiga dari kumpulan") dan subbab berikutnya ("Sisa yang belum diambil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada seperempat dari kumpulan; pokok "Sisa yang belum diambil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sepertiga dari kumpulan" sebagai bekal masuk; tanpa bekal itu, seperempat dari kumpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa yang belum diambil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada kumpulan benda dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Sepertiga dari kumpulan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Sisa yang belum diambil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada seperempat dari kumpulan, kekeliruan khas pembaca adalah tertukar antara seperempat dari kumpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada seperempat dari kumpulan ialah menganggap satu benda sebagai satu utuh padahal utuhnya adalah seluruh kumpulan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -655,40 +421,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa yang belum diambil secara tepat dalam rangkaian pecahan pada kumpulan benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisa yang belum diambil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil sisa yang belum diambil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sisa yang belum diambil dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pecahan pada kumpulan benda yang menjadi perhatian di sini ialah sisa yang belum diambil</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/6 dari 18" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisa yang belum diambil, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — sisa yang belum diambil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada kumpulan benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami sisa yang belum diambil, pengertian pokok pecahan pada kumpulan benda perlu ditegaskan lebih dulu. Pecahan dari kumpulan menyatakan sebagian dari banyak benda: a/b dari n benda adalah a dari tiap b benda dalam kumpulan itu. Ilustrasinya, 1/3 dari 15 benda adalah 5 benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisa yang belum diambil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisa yang belum diambil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan sisa yang belum diambil berjalan runtut: diawali bagi kumpulan menjadi 6 kelompok sama besar, tiap kelompok 3; diteruskan ambil 5 kelompok menjadi 15; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada kumpulan benda yang memuat sisa yang belum diambil: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada sisa yang belum diambil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisa yang belum diambil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisa yang belum diambil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 5/6 dari 18 permen. Pengerjaan: bagi kumpulan menjadi 6 kelompok sama besar, tiap kelompok 3; ambil 5 kelompok menjadi 15. Latihan: hitung 1/6 dari 18. Kunci: 3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada kumpulan benda. Ruang subbab sebelumnya ("Seperempat dari kumpulan") dan subbab berikutnya ("Contoh dalam kehidupan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya sisa yang belum diambil. Materi "Contoh dalam kehidupan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Seperempat dari kumpulan" sebagai bekal masuk; tanpa bekal itu, sisa yang belum diambil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dalam kehidupan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Seperempat dari kumpulan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Contoh dalam kehidupan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -698,40 +448,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dalam kehidupan secara tepat dalam rangkaian pecahan pada kumpulan benda. Pada akhir subbab, pembaca sanggup membedakan contoh dalam kehidupan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada kumpulan benda.</p>
-
+  <p>Pembaca diharapkan bisa contoh dalam kehidupan dengan tepat, sebagai bagian dari penguasaan pecahan pada kumpulan benda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam kehidupan dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan pada kumpulan benda dibedah dari sisi contoh dalam kehidupan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/11 dari 44" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dalam kehidupan, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — contoh dalam kehidupan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada kumpulan benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Contoh dalam kehidupan pecahan kumpulan memperlihatkan pecahan mengambil sebagian dari sekumpulan benda nyata, seperti pensil dalam kotak atau buah dalam keranjang. Satu utuhnya adalah seluruh kumpulan, dan pecahan memilih beberapa kelompok sama besar darinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dalam kehidupan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dalam kehidupan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung banyak seluruh benda, bagi menjadi kelompok sama besar sesuai penyebut, ambil kelompok sebanyak pembilang, dan sebutkan hasilnya dalam benda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada kumpulan benda yang memuat contoh dalam kehidupan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada contoh dalam kehidupan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dalam kehidupan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dalam kehidupan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ambil 1/3 dari 12 pensil di kotak. Pengerjaan: 12 pensil dibagi 3 kelompok berisi 4; diambil satu kelompok, yaitu 4 pensil. Latihan: ambil 1/4 dari 20 jeruk. Kunci: 5 jeruk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada kumpulan benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sisa yang belum diambil") dan subbab berikutnya ("penerapan Setengah dari kumpulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas contoh dalam kehidupan; kelanjutannya pada "penerapan Setengah dari kumpulan pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa yang belum diambil" sebagai bekal masuk; tanpa bekal itu, contoh dalam kehidupan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Setengah dari kumpulan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Sisa yang belum diambil" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Setengah dari kumpulan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -741,43 +475,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Setengah dari kumpulan pada soal sehari-hari secara tepat dalam rangkaian pecahan pada kumpulan benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Setengah dari kumpulan pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Setengah dari kumpulan pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Setengah dari kumpulan pada soal sehari-hari dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama pecahan pada kumpulan benda dibedah dari sisi penerapan Setengah dari kumpulan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/11 dari 44" sampai memperoleh kunci 4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Setengah dari kumpulan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (penerapan Setengah dari kumpulan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada pecahan pada kumpulan benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setengah dari kumpulan dalam soal sehari-hari berarti membagi kumpulan menjadi dua kelompok sama banyak dan mengambil satu kelompok. Hasilnya selalu separuh dari banyak benda, dan kumpulan berbilang ganjil tidak dapat dibagi dua secara utuh tanpa membelah benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Setengah dari kumpulan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Setengah dari kumpulan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung banyak benda, bagi dua sama banyak, ambil satu bagian sebagai setengahnya, dan periksa dengan menggandakan hasil itu kembali ke banyak awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada kumpulan benda yang memuat penerapan Setengah dari kumpulan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Setengah dari kumpulan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Setengah dari kumpulan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Setengah dari kumpulan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sari membawa 14 kelereng dan memberikan setengahnya kepada adiknya. Pengerjaan: 14 dibagi dua sama banyak menjadi 7 dan 7; yang diberikan 7 kelereng. Latihan: setengah dari 18 permen adalah berapa? Kunci: 9 permen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada kumpulan benda. Ruang subbab sebelumnya ("Contoh dalam kehidupan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Setengah dari kumpulan pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dalam kehidupan" sebagai bekal masuk; tanpa bekal itu, penerapan Setengah dari kumpulan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Contoh dalam kehidupan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Setengah dari kumpulan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Setengah dari kumpulan pada soal sehari-hari ialah menganggap satu benda sebagai satu utuh padahal utuhnya adalah seluruh kumpulan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -787,43 +504,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan secara tepat dalam rangkaian pecahan pada kumpulan benda. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada kumpulan benda.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dengan tepat, sebagai bagian dari penguasaan pecahan pada kumpulan benda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dalam pecahan pada kumpulan benda</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pecahan pada kumpulan benda ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan</li>
+    <li>Keterampilan menyelesaikan soal "hitung 1/9 dari 18" sampai memperoleh kunci 2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada kumpulan benda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Satu utuh pada pecahan kumpulan adalah seluruh kumpulan benda, bukan satu benda. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan: Ilustrasinya, 1/6 dari 18 benda adalah 3 benda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan mengikuti alur pengerjaan contohnya sendiri: mula-mula bagi kumpulan menjadi 9 kelompok sama besar, tiap kelompok 2; sesudah itu ambil 6 kelompok menjadi 12; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada kumpulan benda diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan, lalu pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 6/9 dari 18 jeruk. Pengerjaan: bagi kumpulan menjadi 9 kelompok sama besar, tiap kelompok 2; ambil 6 kelompok menjadi 12. Latihan: hitung 1/9 dari 18. Kunci: 2. Latihan memakai bilangan lain, antara lain 6 dan 6, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada kumpulan benda. Ruang subbab sebelumnya ("penerapan Setengah dari kumpulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan; sambungan materinya diteruskan pada bab berikutnya, "Pecahan pada garis bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Setengah dari kumpulan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan pada kumpulan benda untuk dipakai pada bab berikutnya, "Pecahan pada garis bilangan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada kumpulan benda dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "penerapan Setengah dari kumpulan pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan pada garis bilangan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat pemeriksaan hasil pekerjaan tentang Setengah dari kumpulan karena menganggap satu benda sebagai satu utuh padahal utuhnya adalah seluruh kumpulan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -832,7 +532,7 @@
 <details>
 <summary><h2>Bab 4: Pecahan pada garis bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi satuan menjadi bagian; Menempatkan pecahan; Pecahan lebih dari satu; Jarak antar pecahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada garis bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi satuan menjadi bagian; Menempatkan pecahan; Pecahan lebih dari satu; Jarak antar pecahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada garis bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi satuan menjadi bagian</h3></summary>
@@ -840,43 +540,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi satuan menjadi bagian secara tepat dalam rangkaian pecahan pada garis bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membagi satuan menjadi bagian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membagi satuan menjadi bagian tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi satuan menjadi bagian dalam pecahan pada garis bilangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pecahan pada garis bilangan yang menjadi perhatian di sini ialah membagi satuan menjadi bagian</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membagi satuan menjadi bagian sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — membagi satuan menjadi bagian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada garis bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Membagi satuan menjadi bagian berarti memotong ruas 0 sampai 1 pada garis bilangan menjadi beberapa bagian sama panjang. Banyak bagian menentukan nama tiap bagian: dibagi 5 memberi perlimaan, dibagi 6 memberi perenaman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membagi satuan menjadi bagian diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membagi satuan menjadi bagian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tarik ruas dari 0 ke 1, tandai titik bagi sama jarak sebanyak penyebut yang diminta, dan beri nama tiap ruas kecil dengan pecahan satu per penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membagi satuan menjadi bagian dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada membagi satuan menjadi bagian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membagi satuan menjadi bagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membagi satuan menjadi bagian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bagi satuan menjadi 5 bagian sama besar. Pengerjaan: ruas 0–1 dipotong pada 1/5, 2/5, 3/5, 4/5; tiap potong panjangnya 1/5 satuan. Latihan: bila satuan dibagi 6, berapa panjang tiap bagian? Kunci: 1/6 satuan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada garis bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menempatkan pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membagi satuan menjadi bagian; pokok "Menempatkan pecahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membagi satuan menjadi bagian meletakkan bekal bagi seluruh rangkaian pecahan pada garis bilangan. Ke depan, hasilnya diteruskan ke "Menempatkan pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membagi satuan menjadi bagian sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menempatkan pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membagi satuan menjadi bagian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan pada garis bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab membagi satuan menjadi bagian adalah menempatkan pecahan melewati satu padahal pembilangnya masih lebih kecil dari penyebut. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -886,40 +569,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menempatkan pecahan secara tepat dalam rangkaian pecahan pada garis bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menempatkan pecahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menempatkan pecahan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menempatkan pecahan dalam pecahan pada garis bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok pecahan pada garis bilangan ditinjau khusus lewat menempatkan pecahan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menempatkan pecahan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menempatkan pecahan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada garis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menempatkan pecahan pada garis bilangan berarti berjalan dari nol sejauh banyak bagian yang ditunjuk pembilang pada satuan yang sudah dibagi menurut penyebut. Letak pecahan murni selalu di antara 0 dan 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menempatkan pecahan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menempatkan pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bagi satuan menurut penyebut, hitung langkah dari nol sebanyak pembilang, tandai titiknya, dan periksa titik itu belum melewati satu bila pecahannya murni.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada garis bilangan diambil kasus yang memuat menempatkan pecahan, lalu menempatkan pecahan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menempatkan pecahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menempatkan pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 3/5 pada garis bilangan. Pengerjaan: satuan dibagi 5; berjalan 3 langkah dari nol berhenti pada titik 3/5. Latihan: pada pembagian perenaman, pecahan apa yang terletak 5 langkah dari nol? Kunci: 5/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada garis bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi satuan menjadi bagian") dan subbab berikutnya ("Pecahan lebih dari satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menempatkan pecahan; pokok "Pecahan lebih dari satu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi satuan menjadi bagian" sebagai bekal masuk; tanpa bekal itu, menempatkan pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pecahan lebih dari satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada garis bilangan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Membagi satuan menjadi bagian" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pecahan lebih dari satu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -929,40 +596,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan lebih dari satu secara tepat dalam rangkaian pecahan pada garis bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pecahan lebih dari satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pecahan lebih dari satu sebagai bekal menguasai pecahan pada garis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan lebih dari satu dalam pecahan pada garis bilangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pecahan pada garis bilangan yang menjadi perhatian di sini ialah pecahan lebih dari satu</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pecahan lebih dari satu dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — pecahan lebih dari satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada garis bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam rangkaian pecahan pada garis bilangan, subbab pecahan lebih dari satu bertumpu pada pengertian berikut. Jarak dari nol ke pecahan pada garis bilangan ditentukan oleh banyak bagian satuan yang ditempuh. Wujudnya terlihat ketika 2/4 terletak 2 langkah dari nol pada satuan yang dibagi 4; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pecahan lebih dari satu bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pecahan lebih dari satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pecahan lebih dari satu berjalan runtut: diawali satuan 0 sampai 1 dibagi menjadi 3 bagian sama besar; diteruskan 2/3 terletak 2 langkah dari nol, di antara 0 dan 1; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada garis bilangan diambil kasus yang memuat pecahan lebih dari satu, lalu pecahan lebih dari satu dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pecahan lebih dari satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pecahan lebih dari satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Rina tengah beraktivitas di pasar pagi ketika muncul soal tempatkan 2/7 pada garis bilangan. Ia menulis langkahnya dengan teliti: satuan 0 sampai 1 dibagi menjadi 7 bagian sama besar; 2/7 terletak 2 langkah dari nol, di antara 0 dan 1. Latihan penutup untuknya berbunyi pecahan berapa yang terletak 3 langkah dari nol pada pembagian yang sama? Kunci: 3/7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada garis bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menempatkan pecahan") dan subbab berikutnya ("Jarak antar pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pecahan lebih dari satu; kelanjutannya pada "Jarak antar pecahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menempatkan pecahan" sebagai bekal masuk; tanpa bekal itu, pecahan lebih dari satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jarak antar pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada garis bilangan dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Menempatkan pecahan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Jarak antar pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -972,40 +623,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak antar pecahan secara tepat dalam rangkaian pecahan pada garis bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jarak antar pecahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa jarak antar pecahan dengan tepat, sebagai bagian dari penguasaan pecahan pada garis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak antar pecahan dalam pecahan pada garis bilangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pecahan pada garis bilangan ditinjau khusus lewat jarak antar pecahan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jarak antar pecahan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (jarak antar pecahan) diurai lebih dulu, sebab kekeliruan pada pecahan pada garis bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada garis bilangan, pecahan menempati titik di antara dua bilangan bulat yang diperoleh dengan membagi satuan menjadi bagian sama besar. Dalam subbab ini pengertian tersebut difokuskan pada jarak antar pecahan: Ilustrasinya, 4/9 terletak 4 langkah dari nol pada satuan yang dibagi 9.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jarak antar pecahan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jarak antar pecahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada jarak antar pecahan dapat dibaca dari contoh: pertama satuan 0 sampai 1 dibagi menjadi 7 bagian sama besar; berikutnya 2/7 terletak 2 langkah dari nol, di antara 0 dan 1; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jarak antar pecahan dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada jarak antar pecahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jarak antar pecahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jarak antar pecahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 2/7 pada garis bilangan. Pengerjaan: satuan 0 sampai 1 dibagi menjadi 7 bagian sama besar; 2/7 terletak 2 langkah dari nol, di antara 0 dan 1. Latihan: pecahan berapa yang terletak 3 langkah dari nol pada pembagian yang sama? Kunci: 3/7. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada garis bilangan. Ruang subbab sebelumnya ("Pecahan lebih dari satu") dan subbab berikutnya ("Membandingkan lewat posisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas jarak antar pecahan; kelanjutannya pada "Membandingkan lewat posisi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan lebih dari satu" sebagai bekal masuk; tanpa bekal itu, jarak antar pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan lewat posisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jarak antar pecahan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Pecahan lebih dari satu" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan lewat posisi". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1015,43 +650,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan lewat posisi secara tepat dalam rangkaian pecahan pada garis bilangan. Pada akhir subbab, pembaca sanggup membedakan membandingkan lewat posisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada garis bilangan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan lewat posisi sebagai bekal menguasai pecahan pada garis bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan lewat posisi dalam pecahan pada garis bilangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pecahan pada garis bilangan dibedah dari sisi membandingkan lewat posisi</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan lewat posisi, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — membandingkan lewat posisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada garis bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Jarak dari nol ke pecahan pada garis bilangan ditentukan oleh banyak bagian satuan yang ditempuh. Tekanan subbab ini ada pada membandingkan lewat posisi: Ilustrasinya, 4/9 terletak 4 langkah dari nol pada satuan yang dibagi 9. Satu gambaran yang hanya dibahas di sini: 2/7 terletak 2 langkah dari nol pada satuan yang dibagi 7. Dari gambaran itu pembaca melihat wujud nyata membandingkan lewat posisi dalam bab ini. Catatan pembeda subbab ini: 2/9 terletak 2 langkah dari nol pada satuan yang dibagi 9; gambaran itu menegaskan sisi membandingkan lewat posisi yang tidak ditekankan subbab lain. Satu gambaran yang hanya dibahas di sini: 6/9 terletak 6 langkah dari nol pada satuan yang dibagi 9. Dari gambaran itu pembaca melihat wujud nyata membandingkan lewat posisi dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan lewat posisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan lewat posisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk membandingkan lewat posisi, langkah yang dilatih ialah: satuan 0 sampai 1 dibagi menjadi 5 bagian sama besar; dilanjutkan 3/5 terletak 3 langkah dari nol, di antara 0 dan 1; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada garis bilangan yang memuat membandingkan lewat posisi: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada membandingkan lewat posisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan lewat posisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan lewat posisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 3/5 pada garis bilangan. Pengerjaan: satuan 0 sampai 1 dibagi menjadi 5 bagian sama besar; 3/5 terletak 3 langkah dari nol, di antara 0 dan 1. Latihan: pecahan berapa yang terletak 4 langkah dari nol pada pembagian yang sama? Kunci: 4/5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 4, agar ketepatan langkah pembaca teruji. Sebagai variasi, bayangkan Tuti di taman dekat rumah menghadapi keadaan ini: tempatkan 3/4 pada garis bilangan. Pengerjaan: satuan 0 sampai 1 dibagi menjadi 4 bagian sama besar; 3/4 terletak 3 langkah dari nol, di antara 0 dan 1. Keadaan keseharian semacam itu sengaja dipilih agar membandingkan lewat posisi terasa dekat dengan pengalaman pembaca. Satu lagi keadaan dari warung ibu yang melibatkan Maya: tempatkan 5/8 pada garis bilangan. Pengerjaan: satuan 0 sampai 1 dibagi menjadi 8 bagian sama besar; 5/8 terletak 5 langkah dari nol, di antara 0 dan 1. Keadaan tambahan ini memperlihatkan bahwa membandingkan lewat posisi bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada garis bilangan. Ruang subbab sebelumnya ("Jarak antar pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan lewat posisi; sambungan materinya diteruskan pada bab berikutnya, "Mengenali pecahan senilai".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak antar pecahan" sebagai bekal masuk; tanpa bekal itu, membandingkan lewat posisi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan pada garis bilangan untuk dipakai pada bab berikutnya, "Mengenali pecahan senilai". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Jarak antar pecahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Mengenali pecahan senilai". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan lewat posisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab membandingkan lewat posisi adalah menempatkan pecahan melewati satu padahal pembilangnya masih lebih kecil dari penyebut. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1060,7 +678,7 @@
 <details>
 <summary><h2>Bab 5: Mengenali pecahan senilai</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui senilai lewat gambar; Memperbanyak pembilang dan penyebut; Pasangan senilai; Bukan senilai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenali pecahan senilai sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui senilai lewat gambar; Memperbanyak pembilang dan penyebut; Pasangan senilai; Bukan senilai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenali pecahan senilai sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Senilai lewat gambar</h3></summary>
@@ -1068,43 +686,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan senilai lewat gambar secara tepat dalam rangkaian mengenali pecahan senilai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok senilai lewat gambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil senilai lewat gambar tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok senilai lewat gambar dalam mengenali pecahan senilai</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama mengenali pecahan senilai dibedah dari sisi senilai lewat gambar</li>
+    <li>Keterampilan menyelesaikan soal "lengkapi 3/5 = …/20" sampai memperoleh kunci 3/5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: senilai lewat gambar dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (senilai lewat gambar) diurai lebih dulu, sebab kekeliruan pada mengenali pecahan senilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan senilai menyatakan nilai yang sama dengan lambang berbeda; diperoleh dengan mengali atau membagi pembilang dan penyebut dengan bilangan bukan nol yang sama. Pada subbab ini tekanan diberikan pada senilai lewat gambar: Ilustrasinya, 4/9 senilai dengan 8/18 karena keduanya dikali 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada senilai lewat gambar bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal senilai lewat gambar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada senilai lewat gambar dapat dibaca dari contoh: pertama pembilang dan penyebut dikali 3, 3×3 = 9 dan 5×3 = 15, diperoleh 3/5 yang nilainya sama; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenali pecahan senilai diambil kasus yang memuat senilai lewat gambar, lalu senilai lewat gambar dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data senilai lewat gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga senilai lewat gambar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: buatlah pecahan senilai dari 3/5 dengan mengali 3. Pengerjaan: pembilang dan penyebut dikali 3, 3×3 = 9 dan 5×3 = 15, diperoleh 3/5 yang nilainya sama. Latihan: lengkapi 3/5 = …/20. Kunci: 3/5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenali pecahan senilai. Ruang subbab berikutnya ("Memperbanyak pembilang dan penyebut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya senilai lewat gambar. Materi "Memperbanyak pembilang dan penyebut" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, senilai lewat gambar meletakkan bekal bagi seluruh rangkaian mengenali pecahan senilai. Ke depan, hasilnya diteruskan ke "Memperbanyak pembilang dan penyebut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenali pecahan senilai dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Memperbanyak pembilang dan penyebut". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada senilai lewat gambar, kekeliruan khas pembaca adalah tertukar antara senilai lewat gambar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat senilai lewat gambar karena mengali pembilang saja tanpa mengali penyebut saat membuat pecahan senilai. Pada pengerjaan 3×3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1114,41 +715,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memperbanyak pembilang dan penyebut secara tepat dalam rangkaian mengenali pecahan senilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memperbanyak pembilang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memperbanyak pembilang dan penyebut secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memperbanyak pembilang dalam mengenali pecahan senilai</li>
-    <li>Pokok penyebut pada subbab ini</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti mengenali pecahan senilai yang menjadi perhatian di sini ialah memperbanyak pembilang dan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "lengkapi 5/11 = …/66" sampai memperoleh kunci 5/11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memperbanyak pembilang dan penyebut sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — memperbanyak pembilang; penyebut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenali pecahan senilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memperbanyak pembilang dan penyebut, pengertian pokok mengenali pecahan senilai perlu ditegaskan lebih dulu. Pecahan senilai menyatakan nilai yang sama dengan lambang berbeda; diperoleh dengan mengali atau membagi pembilang dan penyebut dengan bilangan bukan nol yang sama. Ilustrasinya, 6/9 senilai dengan 12/18 karena keduanya dikali 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memperbanyak pembilang dan penyebut diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memperbanyak pembilang dan penyebut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memperbanyak pembilang dan penyebut, langkah yang dilatih ialah: pembilang dan penyebut dikali 5, 5×5 = 25 dan 11×5 = 55, diperoleh 5/11 yang nilainya sama; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memperbanyak pembilang dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memperbanyak pembilang dan penyebut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memperbanyak pembilang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memperbanyak pembilang dan penyebut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: buatlah pecahan senilai dari 5/11 dengan mengali 5. Pengerjaan: pembilang dan penyebut dikali 5, 5×5 = 25 dan 11×5 = 55, diperoleh 5/11 yang nilainya sama. Latihan: lengkapi 5/11 = …/66. Kunci: 5/11. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 5 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenali pecahan senilai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Senilai lewat gambar") dan subbab berikutnya ("Pasangan senilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memperbanyak pembilang dan penyebut. Materi "Pasangan senilai" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Senilai lewat gambar" sebagai bekal masuk; tanpa bekal itu, memperbanyak pembilang dan penyebut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pasangan senilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memperbanyak pembilang dan penyebut sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Senilai lewat gambar" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Pasangan senilai". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1158,40 +742,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasangan senilai secara tepat dalam rangkaian mengenali pecahan senilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pasangan senilai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pasangan senilai secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pasangan senilai dalam mengenali pecahan senilai</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok mengenali pecahan senilai ditinjau khusus lewat pasangan senilai</li>
+    <li>Keterampilan menyelesaikan soal "lengkapi 3/5 = …/25" sampai memperoleh kunci 3/5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pasangan senilai sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — pasangan senilai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenali pecahan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pasangan senilai, pengertian pokok mengenali pecahan senilai perlu ditegaskan lebih dulu. Pecahan senilai menyatakan nilai yang sama dengan lambang berbeda; diperoleh dengan mengali atau membagi pembilang dan penyebut dengan bilangan bukan nol yang sama. Ilustrasinya, 4/12 senilai dengan 8/24 karena keduanya dikali 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pasangan senilai diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pasangan senilai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan pasangan senilai berjalan runtut: diawali pembilang dan penyebut dikali 4, 3×4 = 12 dan 5×4 = 20, diperoleh 3/5 yang nilainya sama; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pasangan senilai dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada pasangan senilai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pasangan senilai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pasangan senilai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: buatlah pecahan senilai dari 3/5 dengan mengali 4. Pengerjaan: pembilang dan penyebut dikali 4, 3×4 = 12 dan 5×4 = 20, diperoleh 3/5 yang nilainya sama. Latihan: lengkapi 3/5 = …/25. Kunci: 3/5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenali pecahan senilai. Ruang subbab sebelumnya ("Memperbanyak pembilang dan penyebut") dan subbab berikutnya ("Bukan senilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pasangan senilai; pokok "Bukan senilai" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memperbanyak pembilang dan penyebut" sebagai bekal masuk; tanpa bekal itu, pasangan senilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukan senilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pasangan senilai sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Memperbanyak pembilang dan penyebut" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Bukan senilai". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1201,40 +769,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukan senilai secara tepat dalam rangkaian mengenali pecahan senilai. Pada akhir subbab, pembaca sanggup membedakan bukan senilai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenali pecahan senilai.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat bukan senilai secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukan senilai dalam mengenali pecahan senilai</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok mengenali pecahan senilai ditinjau khusus lewat bukan senilai</li>
+    <li>Keterampilan menyelesaikan soal "lengkapi 4/13 = …/65" sampai memperoleh kunci 4/13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bukan senilai, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — bukan senilai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenali pecahan senilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan senilai menyatakan nilai yang sama dengan lambang berbeda; diperoleh dengan mengali atau membagi pembilang dan penyebut dengan bilangan bukan nol yang sama. Pada subbab ini tekanan diberikan pada bukan senilai: Ilustrasinya, 4/13 senilai dengan 8/26 karena keduanya dikali 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bukan senilai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bukan senilai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada bukan senilai dapat dibaca dari contoh: pertama pembilang dan penyebut dikali 4, 4×4 = 16 dan 13×4 = 52, diperoleh 4/13 yang nilainya sama; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali pecahan senilai yang memuat bukan senilai: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada bukan senilai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bukan senilai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bukan senilai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: buatlah pecahan senilai dari 4/13 dengan mengali 4. Pengerjaan: pembilang dan penyebut dikali 4, 4×4 = 16 dan 13×4 = 52, diperoleh 4/13 yang nilainya sama. Latihan: lengkapi 4/13 = …/65. Kunci: 4/13. Latihan memakai bilangan lain, antara lain 7 dan 8, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali pecahan senilai. Ruang subbab sebelumnya ("Pasangan senilai") dan subbab berikutnya ("Memeriksa dengan arsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas bukan senilai; kelanjutannya pada "Memeriksa dengan arsiran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasangan senilai" sebagai bekal masuk; tanpa bekal itu, bukan senilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan arsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Pasangan senilai", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan arsiran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1244,43 +796,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan arsiran secara tepat dalam rangkaian mengenali pecahan senilai. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan arsiran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenali pecahan senilai.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan arsiran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan arsiran dalam mengenali pecahan senilai</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok mengenali pecahan senilai ditinjau khusus lewat memeriksa dengan arsiran</li>
+    <li>Keterampilan menyelesaikan soal "lengkapi 1/2 = …/12" sampai memperoleh kunci 1/2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan arsiran dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (memeriksa dengan arsiran) diurai lebih dulu, sebab kekeliruan pada mengenali pecahan senilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami memeriksa dengan arsiran, pengertian pokok mengenali pecahan senilai perlu ditegaskan lebih dulu. Mengali pembilang dan penyebut dengan bilangan yang sama tidak mengubah nilai pecahan. Ilustrasinya, 4/7 senilai dengan 8/14 karena keduanya dikali 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan arsiran bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan arsiran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memeriksa dengan arsiran, langkah yang dilatih ialah: pembilang dan penyebut dikali 5, 1×5 = 5 dan 2×5 = 10, diperoleh 1/2 yang nilainya sama; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenali pecahan senilai diambil kasus yang memuat memeriksa dengan arsiran, lalu memeriksa dengan arsiran dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan arsiran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan arsiran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: buatlah pecahan senilai dari 1/2 dengan mengali 5. Pengerjaan: pembilang dan penyebut dikali 5, 1×5 = 5 dan 2×5 = 10, diperoleh 1/2 yang nilainya sama. Latihan: lengkapi 1/2 = …/12. Kunci: 1/2. Angka 9 dan 3 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenali pecahan senilai. Ruang subbab sebelumnya ("Bukan senilai") dan subbab berikutnya ("penerapan Senilai lewat gambar pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan arsiran. Materi "penerapan Senilai lewat gambar pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukan senilai" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan arsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Senilai lewat gambar pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenali pecahan senilai dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Bukan senilai" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Senilai lewat gambar pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan arsiran, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan arsiran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan arsiran ialah mengali pembilang saja tanpa mengali penyebut saat membuat pecahan senilai. Obatnya, pengerjaan 1×5 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1290,43 +825,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Senilai lewat gambar pada soal sehari-hari secara tepat dalam rangkaian mengenali pecahan senilai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penerapan Senilai lewat gambar pada soal sehari-hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Senilai lewat gambar pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan mengenali pecahan senilai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Senilai lewat gambar pada soal sehari-hari dalam mengenali pecahan senilai</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok mengenali pecahan senilai ditinjau khusus lewat penerapan Senilai lewat gambar pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "lengkapi 2/3 = …/12" sampai memperoleh kunci 2/3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Senilai lewat gambar pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (penerapan Senilai lewat gambar pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada mengenali pecahan senilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan senilai menyatakan nilai yang sama dengan lambang berbeda; diperoleh dengan mengali atau membagi pembilang dan penyebut dengan bilangan bukan nol yang sama. Dalam subbab ini pengertian tersebut difokuskan pada penerapan Senilai lewat gambar pada soal sehari-hari: Ilustrasinya, 5/9 senilai dengan 10/18 karena keduanya dikali 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Senilai lewat gambar pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Senilai lewat gambar pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Senilai lewat gambar pada soal sehari-hari berjalan runtut: diawali pembilang dan penyebut dikali 3, 2×3 = 6 dan 3×3 = 9, diperoleh 2/3 yang nilainya sama; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali pecahan senilai yang memuat penerapan Senilai lewat gambar pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada penerapan Senilai lewat gambar pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Senilai lewat gambar pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Senilai lewat gambar pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: buatlah pecahan senilai dari 2/3 dengan mengali 3. Pengerjaan: pembilang dan penyebut dikali 3, 2×3 = 6 dan 3×3 = 9, diperoleh 2/3 yang nilainya sama. Latihan: lengkapi 2/3 = …/12. Kunci: 2/3. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali pecahan senilai. Ruang subbab sebelumnya ("Memeriksa dengan arsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Senilai lewat gambar pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan pecahan sederhana".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan arsiran" sebagai bekal masuk; tanpa bekal itu, penerapan Senilai lewat gambar pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengenali pecahan senilai untuk dipakai pada bab berikutnya, "Membandingkan pecahan sederhana". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Memeriksa dengan arsiran", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan pecahan sederhana". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Senilai lewat gambar pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab penerapan Senilai lewat gambar pada soal sehari-hari adalah mengali pembilang saja tanpa mengali penyebut saat membuat pecahan senilai. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 2×3 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1335,7 +853,7 @@
 <details>
 <summary><h2>Bab 6: Membandingkan pecahan sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui penyebut sama; Pembilang sama; Membandingkan dengan gambar; Membandingkan dengan satu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan pecahan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui penyebut sama; Pembilang sama; Membandingkan dengan gambar; Membandingkan dengan satu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan pecahan sederhana sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Penyebut sama</h3></summary>
@@ -1343,40 +861,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyebut sama secara tepat dalam rangkaian membandingkan pecahan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyebut sama tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu penyebut sama sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penyebut sama dalam membandingkan pecahan sederhana</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membandingkan pecahan sederhana dibedah dari sisi penyebut sama</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 2/7 dan 1/4" sampai memperoleh kunci 2/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyebut sama, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — penyebut sama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan pecahan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Pada subbab ini tekanan diberikan pada penyebut sama: Ilustrasinya, 5/11 lebih besar daripada 5/12 sebab penyebutnya lebih kecil. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 6/10 lebih besar daripada 6/11 sebab penyebutnya lebih kecil, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyebut sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyebut sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk penyebut sama, langkah yang dilatih ialah: penyebutnya sama, jadi bandingkan pembilangnya; dilanjutkan 2 melawan 3, sehingga 3/7 lebih besar; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan pecahan sederhana yang memuat penyebut sama: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada penyebut sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyebut sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyebut sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 2/7 dan 3/7. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 2 melawan 3, sehingga 3/7 lebih besar. Latihan: bandingkan 2/7 dan 1/4. Kunci: 2/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Angka 5 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan pecahan sederhana. Ruang subbab berikutnya ("Pembilang sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penyebut sama; kelanjutannya pada "Pembilang sama" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyebut sama meletakkan bekal bagi seluruh rangkaian membandingkan pecahan sederhana. Ke depan, hasilnya diteruskan ke "Pembilang sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Pembilang sama". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1386,40 +888,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembilang sama secara tepat dalam rangkaian membandingkan pecahan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembilang sama dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa pembilang sama dengan tepat, sebagai bagian dari penguasaan membandingkan pecahan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembilang sama dalam membandingkan pecahan sederhana</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti membandingkan pecahan sederhana yang menjadi perhatian di sini ialah pembilang sama</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 5/8 dan 5/9" sampai memperoleh kunci 5/8 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembilang sama dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pembilang sama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan pecahan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pembilang sama, pengertian pokok membandingkan pecahan sederhana perlu ditegaskan lebih dulu. Pecahan berpenyebut sama dibandingkan dari pembilangnya; pecahan berpembilang sama yang penyebutnya lebih kecil justru lebih besar. Ilustrasinya, 5/13 lebih besar daripada 5/14 sebab penyebutnya lebih kecil. Catatan pembeda subbab ini: 3/8 lebih besar daripada 3/9 sebab penyebutnya lebih kecil; gambaran itu menegaskan sisi pembilang sama yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembilang sama bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembilang sama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan pembilang sama berjalan runtut: diawali penyebutnya sama, jadi bandingkan pembilangnya; diteruskan 5 melawan 3, sehingga 3/4 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan pecahan sederhana diambil kasus yang memuat pembilang sama, lalu pembilang sama dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembilang sama dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembilang sama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 5/8 dan 3/4. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 5 melawan 3, sehingga 3/4 lebih besar. Latihan: bandingkan 5/8 dan 5/9. Kunci: 5/8 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan pecahan sederhana. Ruang subbab sebelumnya ("Penyebut sama") dan subbab berikutnya ("Membandingkan dengan gambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pembilang sama. Materi "Membandingkan dengan gambar" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyebut sama" sebagai bekal masuk; tanpa bekal itu, pembilang sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dengan gambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan pecahan sederhana dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Penyebut sama" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membandingkan dengan gambar". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1429,43 +915,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dengan gambar secara tepat dalam rangkaian membandingkan pecahan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membandingkan dengan gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membandingkan dengan gambar sebagai bekal menguasai membandingkan pecahan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dengan gambar dalam membandingkan pecahan sederhana</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama membandingkan pecahan sederhana dibedah dari sisi membandingkan dengan gambar</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 1/3 dan 4/13" sampai memperoleh kunci 1/3 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dengan gambar, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — membandingkan dengan gambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan pecahan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Tekanan subbab ini ada pada membandingkan dengan gambar: Ilustrasinya, 2/8 lebih besar daripada 2/9 sebab penyebutnya lebih kecil. Sisi khas membandingkan dengan gambar tampak ketika 2/6 lebih besar daripada 2/7 sebab penyebutnya lebih kecil. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dengan gambar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dengan gambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan membandingkan dengan gambar berjalan runtut: diawali penyebutnya sama, jadi bandingkan pembilangnya; diteruskan 1 melawan 5, sehingga 5/12 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan pecahan sederhana yang memuat membandingkan dengan gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada membandingkan dengan gambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dengan gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dengan gambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 1/3 dan 5/12. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 5, sehingga 5/12 lebih besar. Latihan: bandingkan 1/3 dan 4/13. Kunci: 1/3 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Latihan memakai bilangan lain, antara lain 9 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di halaman sekolah, Nina menjumpai persoalan berikut: bandingkan 1/3 dan 5/12. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 5, sehingga 5/12 lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan pecahan sederhana. Ruang subbab sebelumnya ("Pembilang sama") dan subbab berikutnya ("Membandingkan dengan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan dengan gambar; pokok "Membandingkan dengan satu" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembilang sama" sebagai bekal masuk; tanpa bekal itu, membandingkan dengan gambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dengan satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Pembilang sama" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dengan satu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan gambar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab membandingkan dengan gambar adalah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1475,43 +944,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dengan satu secara tepat dalam rangkaian membandingkan pecahan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dengan satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa membandingkan dengan satu dengan tepat, sebagai bagian dari penguasaan membandingkan pecahan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dengan satu dalam membandingkan pecahan sederhana</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membandingkan pecahan sederhana yang menjadi perhatian di sini ialah membandingkan dengan satu</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 1/2 dan 4/9" sampai memperoleh kunci 1/2 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dengan satu dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — membandingkan dengan satu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan pecahan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan berpenyebut sama dibandingkan dari pembilangnya; pecahan berpembilang sama yang penyebutnya lebih kecil justru lebih besar. Dalam subbab ini pengertian tersebut difokuskan pada membandingkan dengan satu: Ilustrasinya, 6/11 lebih besar daripada 6/12 sebab penyebutnya lebih kecil. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 3/6 lebih besar daripada 3/7 sebab penyebutnya lebih kecil, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dengan satu bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dengan satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membandingkan dengan satu berjalan runtut: diawali penyebutnya sama, jadi bandingkan pembilangnya; diteruskan 1 melawan 5, sehingga 5/8 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan pecahan sederhana diambil kasus yang memuat membandingkan dengan satu, lalu membandingkan dengan satu dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dengan satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dengan satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 1/2 dan 5/8. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 5, sehingga 5/8 lebih besar. Latihan: bandingkan 1/2 dan 4/9. Kunci: 1/2 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan pecahan sederhana. Ruang subbab sebelumnya ("Membandingkan dengan gambar") dan subbab berikutnya ("Mengurutkan tiga pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membandingkan dengan satu; kelanjutannya pada "Mengurutkan tiga pecahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dengan gambar" sebagai bekal masuk; tanpa bekal itu, membandingkan dengan satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan tiga pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan pecahan sederhana dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Membandingkan dengan gambar" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengurutkan tiga pecahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dengan satu, kekeliruan khas pembaca adalah tertukar antara membandingkan dengan satu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan satu ialah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1521,43 +973,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan tiga pecahan secara tepat dalam rangkaian membandingkan pecahan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengurutkan tiga pecahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup mengurutkan tiga pecahan sebagai bekal menguasai membandingkan pecahan sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan tiga pecahan dalam membandingkan pecahan sederhana</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membandingkan pecahan sederhana ditinjau khusus lewat mengurutkan tiga pecahan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 1/5 dan 2/11" sampai memperoleh kunci 1/5 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurutkan tiga pecahan dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — mengurutkan tiga pecahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan pecahan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Pada subbab ini tekanan diberikan pada mengurutkan tiga pecahan: Ilustrasinya, 4/10 lebih besar daripada 4/11 sebab penyebutnya lebih kecil. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2/7 lebih besar daripada 2/8 sebab penyebutnya lebih kecil, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurutkan tiga pecahan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurutkan tiga pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mengurutkan tiga pecahan, langkah yang dilatih ialah: penyebutnya sama, jadi bandingkan pembilangnya; dilanjutkan 1 melawan 3, sehingga 3/10 lebih besar; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan pecahan sederhana diambil kasus yang memuat mengurutkan tiga pecahan, lalu mengurutkan tiga pecahan dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurutkan tiga pecahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurutkan tiga pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 1/5 dan 3/10. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 3, sehingga 3/10 lebih besar. Latihan: bandingkan 1/5 dan 2/11. Kunci: 1/5 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Latihan memakai bilangan lain, antara lain 6 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Bima di warung ibu menghadapi keadaan ini: bandingkan 1/2 dan 7/12. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 7, sehingga 7/12 lebih besar. Keadaan keseharian semacam itu sengaja dipilih agar mengurutkan tiga pecahan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan pecahan sederhana. Ruang subbab sebelumnya ("Membandingkan dengan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengurutkan tiga pecahan; sambungan materinya diteruskan pada bab berikutnya, "Mengenal pecahan campuran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dengan satu" sebagai bekal masuk; tanpa bekal itu, mengurutkan tiga pecahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan pecahan sederhana untuk dipakai pada bab berikutnya, "Mengenal pecahan campuran". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan pecahan sederhana dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Membandingkan dengan satu" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Mengenal pecahan campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurutkan tiga pecahan, kekeliruan khas pembaca adalah tertukar antara mengurutkan tiga pecahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab mengurutkan tiga pecahan adalah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1566,7 +1001,7 @@
 <details>
 <summary><h2>Bab 7: Mengenal pecahan campuran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui arti pecahan campuran; Mengubah ke pecahan biasa; Mengubah ke campuran; Letak pada garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenal pecahan campuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui arti pecahan campuran; Mengubah ke pecahan biasa; Mengubah ke campuran; Letak pada garis bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenal pecahan campuran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Arti pecahan campuran</h3></summary>
@@ -1574,43 +1009,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arti pecahan campuran secara tepat dalam rangkaian mengenal pecahan campuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok arti pecahan campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat arti pecahan campuran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok arti pecahan campuran dalam mengenal pecahan campuran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok mengenal pecahan campuran ditinjau khusus lewat arti pecahan campuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 5/2 menjadi campuran" sampai memperoleh kunci 2 1/2</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: arti pecahan campuran dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — arti pecahan campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenal pecahan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami arti pecahan campuran, pengertian pokok mengenal pecahan campuran perlu ditegaskan lebih dulu. Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Ilustrasinya, 7/3 sama dengan 2 1/3 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada arti pecahan campuran bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal arti pecahan campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan arti pecahan campuran berjalan runtut: diawali 3÷2 = 1 sisa 1, jadi 3/2 = 1 1/2; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenal pecahan campuran diambil kasus yang memuat arti pecahan campuran, lalu arti pecahan campuran dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data arti pecahan campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga arti pecahan campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 3/2 menjadi pecahan campuran. Pengerjaan: 3÷2 = 1 sisa 1, jadi 3/2 = 1 1/2. Latihan: ubah 5/2 menjadi campuran. Kunci: 2 1/2. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenal pecahan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mengubah ke pecahan biasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya arti pecahan campuran. Materi "Mengubah ke pecahan biasa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arti pecahan campuran meletakkan bekal bagi seluruh rangkaian mengenal pecahan campuran. Ke depan, hasilnya diteruskan ke "Mengubah ke pecahan biasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenal pecahan campuran dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengubah ke pecahan biasa". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada arti pecahan campuran, kekeliruan khas pembaca adalah tertukar antara arti pecahan campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat arti pecahan campuran karena mengubah pecahan campuran dengan menambah pembilang dan penyebut begitu saja. Pada pengerjaan 3÷2 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1620,43 +1038,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ke pecahan biasa secara tepat dalam rangkaian mengenal pecahan campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah ke pecahan biasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengubah ke pecahan biasa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah ke pecahan biasa dalam mengenal pecahan campuran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama mengenal pecahan campuran dibedah dari sisi mengubah ke pecahan biasa</li>
+    <li>Keterampilan menyelesaikan soal "ubah 17/6 menjadi campuran" sampai memperoleh kunci 2 5/6</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah ke pecahan biasa dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (mengubah ke pecahan biasa) diurai lebih dulu, sebab kekeliruan pada mengenal pecahan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan campuran menggabungkan bilangan bulat dan pecahan murni; pecahan yang pembilangnya melebihi penyebut dapat diubah menjadi campuran. Tekanan subbab ini ada pada mengubah ke pecahan biasa: Ilustrasinya, 13/8 sama dengan 1 5/8 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah ke pecahan biasa bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah ke pecahan biasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur mengubah ke pecahan biasa mengikuti alur pengerjaan contohnya sendiri: mula-mula 11÷6 = 1 sisa 5, jadi 11/6 = 1 5/6; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenal pecahan campuran diambil kasus yang memuat mengubah ke pecahan biasa, lalu mengubah ke pecahan biasa dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah ke pecahan biasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah ke pecahan biasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 11/6 menjadi pecahan campuran. Pengerjaan: 11÷6 = 1 sisa 5, jadi 11/6 = 1 5/6. Latihan: ubah 17/6 menjadi campuran. Kunci: 2 5/6. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenal pecahan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arti pecahan campuran") dan subbab berikutnya ("Mengubah ke campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengubah ke pecahan biasa. Materi "Mengubah ke campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arti pecahan campuran" sebagai bekal masuk; tanpa bekal itu, mengubah ke pecahan biasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah ke campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenal pecahan campuran dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Arti pecahan campuran", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Mengubah ke campuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengubah ke pecahan biasa, kekeliruan khas pembaca adalah tertukar antara mengubah ke pecahan biasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengubah ke pecahan biasa ialah mengubah pecahan campuran dengan menambah pembilang dan penyebut begitu saja. Obatnya, pengerjaan 11÷6 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1666,43 +1067,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ke campuran secara tepat dalam rangkaian mengenal pecahan campuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengubah ke campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengubah ke campuran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah ke campuran dalam mengenal pecahan campuran</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok mengenal pecahan campuran ditinjau khusus lewat mengubah ke campuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 12/5 menjadi campuran" sampai memperoleh kunci 2 2/5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah ke campuran, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — mengubah ke campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenal pecahan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan campuran menggabungkan bilangan bulat dan pecahan murni; pecahan yang pembilangnya melebihi penyebut dapat diubah menjadi campuran. Pada subbab ini tekanan diberikan pada mengubah ke campuran: Ilustrasinya, 9/7 sama dengan 1 2/7 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah ke campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah ke campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada mengubah ke campuran dapat dibaca dari contoh: pertama 7÷5 = 1 sisa 2, jadi 7/5 = 1 2/5; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenal pecahan campuran yang memuat mengubah ke campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada mengubah ke campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah ke campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah ke campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 7/5 menjadi pecahan campuran. Pengerjaan: 7÷5 = 1 sisa 2, jadi 7/5 = 1 2/5. Latihan: ubah 12/5 menjadi campuran. Kunci: 2 2/5. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenal pecahan campuran. Ruang subbab sebelumnya ("Mengubah ke pecahan biasa") dan subbab berikutnya ("Letak pada garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengubah ke campuran. Materi "Letak pada garis bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ke pecahan biasa" sebagai bekal masuk; tanpa bekal itu, mengubah ke campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Letak pada garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Mengubah ke pecahan biasa", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Letak pada garis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah ke campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (takaran bruto = neto + tara dan Diskon bertingkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab mengubah ke campuran adalah mengubah pecahan campuran dengan menambah pembilang dan penyebut begitu saja. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7÷5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1712,43 +1096,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan letak pada garis bilangan secara tepat dalam rangkaian mengenal pecahan campuran. Pada akhir subbab, pembaca sanggup membedakan letak pada garis bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenal pecahan campuran.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup letak pada garis bilangan sebagai bekal menguasai mengenal pecahan campuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok letak pada garis bilangan dalam mengenal pecahan campuran</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok mengenal pecahan campuran ditinjau khusus lewat letak pada garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah letak pada garis bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — letak pada garis bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenal pecahan campuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami letak pada garis bilangan, pengertian pokok mengenal pecahan campuran perlu ditegaskan lebih dulu. Pecahan campuran menggabungkan bilangan bulat dan pecahan murni; pecahan yang pembilangnya melebihi penyebut dapat diubah menjadi campuran. Ilustrasinya, 13/9 sama dengan 1 4/9 sesudah dibagi. Satu gambaran yang hanya dibahas di sini: 2/4 terletak 2 langkah dari nol pada satuan yang dibagi 4. Dari gambaran itu pembaca melihat wujud nyata letak pada garis bilangan dalam bab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 3/7 terletak 3 langkah dari nol pada satuan yang dibagi 7; keadaan tersebut menjadi ciri letak pada garis bilangan pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks letak pada garis bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada letak pada garis bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur letak pada garis bilangan mengikuti alur pengerjaan contohnya sendiri: mula-mula satuan 0 sampai 1 dibagi menjadi 4 bagian sama besar; sesudah itu 3/4 terletak 3 langkah dari nol, di antara 0 dan 1; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenal pecahan campuran yang memuat letak pada garis bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada letak pada garis bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada letak pada garis bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada letak pada garis bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tempatkan 3/4 pada garis bilangan. Pengerjaan: satuan 0 sampai 1 dibagi menjadi 4 bagian sama besar; 3/4 terletak 3 langkah dari nol, di antara 0 dan 1. Latihan: pecahan berapa yang terletak 3 langkah dari nol pada pembagian yang sama? Kunci: 3/4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 3 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenal pecahan campuran. Ruang subbab sebelumnya ("Mengubah ke campuran") dan subbab berikutnya ("Contoh pengukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya letak pada garis bilangan. Materi "Contoh pengukuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ke campuran" sebagai bekal masuk; tanpa bekal itu, letak pada garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Mengubah ke campuran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Contoh pengukuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada letak pada garis bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab letak pada garis bilangan adalah menempatkan pecahan melewati satu padahal pembilangnya masih lebih kecil dari penyebut. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1758,40 +1125,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengukuran secara tepat dalam rangkaian mengenal pecahan campuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil contoh pengukuran tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengukuran dalam mengenal pecahan campuran</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti mengenal pecahan campuran yang menjadi perhatian di sini ialah contoh pengukuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 11/3 menjadi campuran" sampai memperoleh kunci 3 2/3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengukuran, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (contoh pengukuran) diurai lebih dulu, sebab kekeliruan pada mengenal pecahan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami contoh pengukuran, pengertian pokok mengenal pecahan campuran perlu ditegaskan lebih dulu. Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Ilustrasinya, 7/5 sama dengan 1 2/5 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengukuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengukuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk contoh pengukuran, langkah yang dilatih ialah: 8÷3 = 2 sisa 2, jadi 8/3 = 2 2/3; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenal pecahan campuran yang memuat contoh pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada contoh pengukuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengukuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 8/3 menjadi pecahan campuran. Pengerjaan: 8÷3 = 2 sisa 2, jadi 8/3 = 2 2/3. Latihan: ubah 11/3 menjadi campuran. Kunci: 3 2/3. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenal pecahan campuran. Ruang subbab sebelumnya ("Letak pada garis bilangan") dan subbab berikutnya ("penerapan Arti pecahan campuran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya contoh pengukuran. Materi "penerapan Arti pecahan campuran pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Letak pada garis bilangan" sebagai bekal masuk; tanpa bekal itu, contoh pengukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Arti pecahan campuran pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Letak pada garis bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Arti pecahan campuran pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1801,43 +1152,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Arti pecahan campuran pada soal sehari-hari secara tepat dalam rangkaian mengenal pecahan campuran. Pada akhir subbab, pembaca sanggup membedakan penerapan Arti pecahan campuran pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenal pecahan campuran.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Arti pecahan campuran pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Arti pecahan campuran pada soal sehari-hari dalam mengenal pecahan campuran</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok mengenal pecahan campuran ditinjau khusus lewat penerapan Arti pecahan campuran pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 14/5 menjadi campuran" sampai memperoleh kunci 2 4/5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Arti pecahan campuran pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — penerapan Arti pecahan campuran pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenal pecahan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Pada subbab ini tekanan diberikan pada penerapan Arti pecahan campuran pada soal sehari-hari: Ilustrasinya, 12/6 sama dengan 2 sesudah dibagi. Catatan pembeda subbab ini: 15/9 sama dengan 1 2/3 sesudah dibagi; gambaran itu menegaskan sisi penerapan Arti pecahan campuran pada soal sehari-hari yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Arti pecahan campuran pada soal sehari-hari bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Arti pecahan campuran pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada penerapan Arti pecahan campuran pada soal sehari-hari dapat dibaca dari contoh: pertama 9÷5 = 1 sisa 4, jadi 9/5 = 1 4/5; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenal pecahan campuran diambil kasus yang memuat penerapan Arti pecahan campuran pada soal sehari-hari, lalu penerapan Arti pecahan campuran pada soal sehari-hari dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Arti pecahan campuran pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Arti pecahan campuran pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9/5 menjadi pecahan campuran. Pengerjaan: 9÷5 = 1 sisa 4, jadi 9/5 = 1 4/5. Latihan: ubah 14/5 menjadi campuran. Kunci: 2 4/5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 6 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Sari di lapangan kampung menghadapi keadaan ini: ubah 5/4 menjadi pecahan campuran. Pengerjaan: 5÷4 = 1 sisa 1, jadi 5/4 = 1 1/4. Keadaan keseharian semacam itu sengaja dipilih agar penerapan Arti pecahan campuran pada soal sehari-hari terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenal pecahan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengukuran") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Arti pecahan campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Arti pecahan campuran pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Arti pecahan campuran" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengukuran" sebagai bekal masuk; tanpa bekal itu, penerapan Arti pecahan campuran pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Arti pecahan campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan mengenal pecahan campuran dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Contoh pengukuran" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Arti pecahan campuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Arti pecahan campuran pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Arti pecahan campuran pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab penerapan Arti pecahan campuran pada soal sehari-hari adalah mengubah pecahan campuran dengan menambah pembilang dan penyebut begitu saja. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 9÷5 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1847,40 +1181,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Arti pecahan campuran secara tepat dalam rangkaian mengenal pecahan campuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Arti pecahan campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Arti pecahan campuran sebagai bekal menguasai mengenal pecahan campuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Arti pecahan campuran dalam mengenal pecahan campuran</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti mengenal pecahan campuran yang menjadi perhatian di sini ialah pemeriksaan hasil pekerjaan tentang Arti pecahan campuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 3 menjadi campuran" sampai memperoleh kunci 3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Arti pecahan campuran sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Arti pecahan campuran) diurai lebih dulu, sebab kekeliruan pada mengenal pecahan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan campuran menggabungkan bilangan bulat dan pecahan murni; pecahan yang pembilangnya melebihi penyebut dapat diubah menjadi campuran. Tekanan subbab ini ada pada pemeriksaan hasil pekerjaan tentang Arti pecahan campuran: Ilustrasinya, 10/6 sama dengan 1 2/3 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Arti pecahan campuran diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Arti pecahan campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pemeriksaan hasil pekerjaan tentang Arti pecahan campuran dapat dibaca dari contoh: pertama 2÷1 = 2 sisa 0, jadi 2 = 2; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Arti pecahan campuran dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada pemeriksaan hasil pekerjaan tentang Arti pecahan campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Arti pecahan campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Arti pecahan campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 2 menjadi pecahan campuran. Pengerjaan: 2÷1 = 2 sisa 0, jadi 2 = 2. Latihan: ubah 3 menjadi campuran. Kunci: 3. Angka 6 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mengenal pecahan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Arti pecahan campuran pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Arti pecahan campuran; sambungan materinya diteruskan pada bab berikutnya, "Pecahan pada ukuran".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Arti pecahan campuran pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Arti pecahan campuran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengenal pecahan campuran untuk dipakai pada bab berikutnya, "Pecahan pada ukuran". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Arti pecahan campuran sebagai bahan mentahnya.</p>
+  <p>Bekal dari "penerapan Arti pecahan campuran pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan pada ukuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1889,7 +1207,7 @@
 <details>
 <summary><h2>Bab 8: Pecahan pada ukuran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui setengah meter; Seperempat kilogram; Sepertiga jam; Membaca label ukuran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada ukuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui setengah meter; Seperempat kilogram; Sepertiga jam; Membaca label ukuran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada ukuran sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Setengah meter</h3></summary>
@@ -1897,40 +1215,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah meter secara tepat dalam rangkaian pecahan pada ukuran. Pada akhir subbab, pembaca sanggup membedakan setengah meter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada ukuran.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup setengah meter sebagai bekal menguasai pecahan pada ukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok setengah meter dalam pecahan pada ukuran</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama pecahan pada ukuran dibedah dari sisi setengah meter</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 3/10 dan 3/11" sampai memperoleh kunci 3/10 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setengah meter sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — setengah meter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada ukuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pecahan pada ukuran menyatakan bagian dari satuan, misalnya setengah meter adalah 50 sentimeter. Dalam subbab ini pengertian tersebut difokuskan pada setengah meter: Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Sisi khas setengah meter tampak ketika 2/5 lebih besar daripada 2/6 sebab penyebutnya lebih kecil. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Catatan pembeda subbab ini: 6/9 lebih besar daripada 6/10 sebab penyebutnya lebih kecil; gambaran itu menegaskan sisi setengah meter yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setengah meter diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setengah meter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur setengah meter mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebutnya sama, jadi bandingkan pembilangnya; sesudah itu 3 melawan 2, sehingga 2/5 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setengah meter dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada setengah meter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setengah meter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setengah meter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 3/10 dan 2/5. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 3 melawan 2, sehingga 2/5 lebih besar. Latihan: bandingkan 3/10 dan 3/11. Kunci: 3/10 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 5 dan 6 menuntut pengerjaan baru dari awal. Wujud lain persoalan yang sama dialami Sinta di kelas seusai pelajaran: bandingkan 3/8 dan 1/2. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 3 melawan 1, sehingga 1/2 lebih besar. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang setengah meter tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada ukuran. Ruang subbab berikutnya ("Seperempat kilogram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya setengah meter. Materi "Seperempat kilogram" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah meter meletakkan bekal bagi seluruh rangkaian pecahan pada ukuran. Ke depan, hasilnya diteruskan ke "Seperempat kilogram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setengah meter sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Seperempat kilogram". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1940,40 +1242,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seperempat kilogram secara tepat dalam rangkaian pecahan pada ukuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seperempat kilogram tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup seperempat kilogram sebagai bekal menguasai pecahan pada ukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok seperempat kilogram dalam pecahan pada ukuran</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan pada ukuran dibedah dari sisi seperempat kilogram</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 5/4 kilogram dalam gram" sampai memperoleh kunci 1250 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti seperempat kilogram sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (seperempat kilogram) diurai lebih dulu, sebab kekeliruan pada pecahan pada ukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Seperempat kilogram adalah 250 gram dan sepertiga jam adalah 20 menit. Dalam subbab ini pengertian tersebut difokuskan pada seperempat kilogram: Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur seperempat kilogram diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi seperempat kilogram pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk seperempat kilogram, langkah yang dilatih ialah: satu kilogram memuat 1000 gram; dilanjutkan 1/4 dari banyak itu ialah 250 gram; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus seperempat kilogram dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada seperempat kilogram, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data seperempat kilogram yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang seperempat kilogram dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 1/4 kilogram dalam gram. Pengerjaan: satu kilogram memuat 1000 gram; 1/4 dari banyak itu ialah 250 gram. Latihan: nyatakan 5/4 kilogram dalam gram. Kunci: 1250 gram. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada ukuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Setengah meter") dan subbab berikutnya ("Sepertiga jam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada seperempat kilogram; pokok "Sepertiga jam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah meter" sebagai bekal masuk; tanpa bekal itu, seperempat kilogram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sepertiga jam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil seperempat kilogram sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Setengah meter" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Sepertiga jam". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -1983,40 +1269,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sepertiga jam secara tepat dalam rangkaian pecahan pada ukuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sepertiga jam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa sepertiga jam dengan tepat, sebagai bagian dari penguasaan pecahan pada ukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sepertiga jam dalam pecahan pada ukuran</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan pada ukuran dibedah dari sisi sepertiga jam</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 4/3 jam dalam menit" sampai memperoleh kunci 80 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sepertiga jam sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — sepertiga jam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada ukuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pecahan pada ukuran menyatakan bagian dari satuan, misalnya setengah meter adalah 50 sentimeter. Dalam subbab ini pengertian tersebut difokuskan pada sepertiga jam: Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Sisi khas sepertiga jam tampak ketika 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sepertiga jam diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sepertiga jam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan sepertiga jam berjalan runtut: diawali satu jam memuat 60 menit; diteruskan 1/3 dari banyak itu ialah 20 menit; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sepertiga jam dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada sepertiga jam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sepertiga jam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sepertiga jam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 1/3 jam dalam menit. Pengerjaan: satu jam memuat 60 menit; 1/3 dari banyak itu ialah 20 menit. Latihan: nyatakan 4/3 jam dalam menit. Kunci: 80 menit. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 5 dan 5, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Bagas di halaman sekolah: nyatakan 1/2 meter dalam sentimeter. Pengerjaan: satu meter memuat 100 sentimeter; 1/2 dari banyak itu ialah 50 sentimeter. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang sepertiga jam tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada ukuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Seperempat kilogram") dan subbab berikutnya ("Membaca label ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya sepertiga jam. Materi "Membaca label ukuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Seperempat kilogram" sebagai bekal masuk; tanpa bekal itu, sepertiga jam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca label ukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sepertiga jam sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Seperempat kilogram" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Membaca label ukuran". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2026,40 +1296,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca label ukuran secara tepat dalam rangkaian pecahan pada ukuran. Pada akhir subbab, pembaca sanggup membedakan membaca label ukuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada ukuran.</p>
-
+  <p>Di akhir subbab, pembaca mampu membaca label ukuran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca label ukuran dalam pecahan pada ukuran</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pecahan pada ukuran dibedah dari sisi membaca label ukuran</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 1/4 kilogram dalam gram" sampai memperoleh kunci 250 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca label ukuran, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (membaca label ukuran) diurai lebih dulu, sebab kekeliruan pada pecahan pada ukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membaca label ukuran berarti menerjemahkan pecahan pada kemasan, misalnya 1/2 kg atau 3/4 liter, menjadi banyak sebenarnya dalam gram atau mililiter. Terjemahan itu dipakai untuk membandingkan isi kemasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca label ukuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca label ukuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca pecahan dan satuan pada label, kalikan pecahan dengan isi satu satuan penuh dalam satuan kecil, dan tuliskan hasil dalam gram atau mililiter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada ukuran yang memuat membaca label ukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada membaca label ukuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca label ukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca label ukuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: label kantong beras bertuliskan 1/2 kg. Pengerjaan: 1/2 × 1.000 gram = 500 gram. Latihan: label 1/4 kg pada kantong gula berarti berapa gram? Kunci: 250 gram.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada ukuran. Ruang subbab sebelumnya ("Sepertiga jam") dan subbab berikutnya ("Menaksir ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membaca label ukuran; kelanjutannya pada "Menaksir ukuran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sepertiga jam" sebagai bekal masuk; tanpa bekal itu, membaca label ukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir ukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Sepertiga jam" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menaksir ukuran". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2069,43 +1323,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir ukuran secara tepat dalam rangkaian pecahan pada ukuran. Pada akhir subbab, pembaca sanggup membedakan menaksir ukuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan pada ukuran.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menaksir ukuran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir ukuran dalam pecahan pada ukuran</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama pecahan pada ukuran dibedah dari sisi menaksir ukuran</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 1/4 kilogram dalam gram" sampai memperoleh kunci 250 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir ukuran dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menaksir ukuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada ukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menaksir ukuran pecahan berarti memperkirakan letak pecahan terhadap ukuran bulat terdekat, misalnya 7/8 meter hampir mencapai 1 meter. Taksiran dipakai untuk memilih alat atau wadah tanpa hitungan persis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir ukuran bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir ukuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan pecahan dengan setengah dan satu, hitung nilai persisnya secara kasar dalam satuan kecil, dan nyatakan taksiran beserta arah kurang atau lebihnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada ukuran diambil kasus yang memuat menaksir ukuran, lalu menaksir ukuran dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir ukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir ukuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: taksirlah panjang 7/8 meter. Pengerjaan: 7/8 × 100 = 87,5 sentimeter, jadi taksirannya hampir 1 meter, kurang sekitar 12 sentimeter. Latihan: taksir 5/8 liter dalam mililiter. Kunci: sekitar 625 mililiter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan pada ukuran. Ruang subbab sebelumnya ("Membaca label ukuran") dan subbab berikutnya ("penerapan Setengah meter pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir ukuran; pokok "penerapan Setengah meter pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca label ukuran" sebagai bekal masuk; tanpa bekal itu, menaksir ukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Setengah meter pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada ukuran dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Membaca label ukuran", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Setengah meter pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir ukuran, kekeliruan khas pembaca adalah tertukar antara menaksir ukuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat menaksir ukuran karena menyatakan setengah meter sama dengan 5 sentimeter, kurang satu nol. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2115,43 +1352,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Setengah meter pada soal sehari-hari secara tepat dalam rangkaian pecahan pada ukuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Setengah meter pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Setengah meter pada soal sehari-hari sebagai bekal menguasai pecahan pada ukuran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Setengah meter pada soal sehari-hari dalam pecahan pada ukuran</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan pada ukuran dibedah dari sisi penerapan Setengah meter pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 3/10 dan 3/11" sampai memperoleh kunci 3/10 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Setengah meter pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (penerapan Setengah meter pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada pecahan pada ukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan pada ukuran menyatakan bagian dari satuan, misalnya setengah meter adalah 50 sentimeter. Tekanan subbab ini ada pada penerapan Setengah meter pada soal sehari-hari: Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Sisi khas penerapan Setengah meter pada soal sehari-hari tampak ketika 3/11 lebih besar daripada 3/12 sebab penyebutnya lebih kecil. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 3/10 lebih besar daripada 3/11 sebab penyebutnya lebih kecil; keadaan tersebut menjadi ciri penerapan Setengah meter pada soal sehari-hari pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Setengah meter pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Setengah meter pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Setengah meter pada soal sehari-hari berjalan runtut: diawali penyebutnya sama, jadi bandingkan pembilangnya; diteruskan 3 melawan 2, sehingga 2/5 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada ukuran yang memuat penerapan Setengah meter pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada penerapan Setengah meter pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Setengah meter pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Setengah meter pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 3/10 dan 2/5. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 3 melawan 2, sehingga 2/5 lebih besar. Latihan: bandingkan 3/10 dan 3/11. Kunci: 3/10 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 6 menuntut pengerjaan baru dari awal. Di lapangan kampung, Putri menjumpai persoalan berikut: bandingkan 2/11 dan 3/11. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 2 melawan 3, sehingga 3/11 lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada ukuran. Ruang subbab sebelumnya ("Menaksir ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Setengah meter pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pecahan pada resep".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir ukuran" sebagai bekal masuk; tanpa bekal itu, penerapan Setengah meter pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan pada ukuran untuk dipakai pada bab berikutnya, "Pecahan pada resep". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menaksir ukuran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan pada resep". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Setengah meter pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab penerapan Setengah meter pada soal sehari-hari adalah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2160,7 +1380,7 @@
 <details>
 <summary><h2>Bab 9: Pecahan pada resep</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui setengah sendok; Seperempat gelas; Menggandakan bahan; Memperkecil porsi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada resep sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui setengah sendok; Seperempat gelas; Menggandakan bahan; Memperkecil porsi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan pada resep sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Setengah sendok</h3></summary>
@@ -2168,40 +1388,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah sendok secara tepat dalam rangkaian pecahan pada resep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setengah sendok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil setengah sendok tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok setengah sendok dalam pecahan pada resep</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok pecahan pada resep ditinjau khusus lewat setengah sendok</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 2/7 dan 1/4" sampai memperoleh kunci 2/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setengah sendok, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (setengah sendok) diurai lebih dulu, sebab kekeliruan pada pecahan pada resep umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan pada ukuran menyatakan bagian dari satuan, misalnya setengah meter adalah 50 sentimeter. Tekanan subbab ini ada pada setengah sendok: Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Sisi khas setengah sendok tampak ketika 3/11 lebih besar daripada 3/12 sebab penyebutnya lebih kecil. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setengah sendok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setengah sendok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan setengah sendok berjalan runtut: diawali penyebutnya sama, jadi bandingkan pembilangnya; diteruskan 2 melawan 3, sehingga 3/7 lebih besar; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada resep yang memuat setengah sendok: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada setengah sendok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setengah sendok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setengah sendok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 2/7 dan 3/7. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 2 melawan 3, sehingga 3/7 lebih besar. Latihan: bandingkan 2/7 dan 1/4. Kunci: 2/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada resep. Ruang subbab berikutnya ("Seperempat gelas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas setengah sendok; kelanjutannya pada "Seperempat gelas" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah sendok meletakkan bekal bagi seluruh rangkaian pecahan pada resep. Ke depan, hasilnya diteruskan ke "Seperempat gelas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Seperempat gelas". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2211,40 +1415,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seperempat gelas secara tepat dalam rangkaian pecahan pada resep. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok seperempat gelas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil seperempat gelas tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok seperempat gelas dalam pecahan pada resep</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti pecahan pada resep yang menjadi perhatian di sini ialah seperempat gelas</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 1/3 jam dalam menit" sampai memperoleh kunci 20 menit</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seperempat gelas, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — seperempat gelas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan pada resep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Seperempat kilogram adalah 250 gram dan sepertiga jam adalah 20 menit. Pada subbab seperempat gelas, pengertian bab pecahan pada resep itu dipakai dalam keadaan khusus: 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seperempat gelas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seperempat gelas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur seperempat gelas mengikuti alur pengerjaan contohnya sendiri: mula-mula satu jam memuat 60 menit; sesudah itu 1/3 dari banyak itu ialah 20 menit; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan pada resep yang memuat seperempat gelas: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada seperempat gelas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seperempat gelas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seperempat gelas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sinta di taman dekat rumah menghadapi soal nyatakan 1/3 jam dalam menit. Penyelesaiannya berjalan sebagai berikut: satu jam memuat 60 menit; 1/3 dari banyak itu ialah 20 menit. Soal latihan yang sejajar dengannya ialah nyatakan 2/3 jam dalam menit. Kunci: 40 menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada resep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Setengah sendok") dan subbab berikutnya ("Menggandakan bahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas seperempat gelas; kelanjutannya pada "Menggandakan bahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah sendok" sebagai bekal masuk; tanpa bekal itu, seperempat gelas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggandakan bahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Setengah sendok" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menggandakan bahan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2254,40 +1442,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggandakan bahan secara tepat dalam rangkaian pecahan pada resep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggandakan bahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menggandakan bahan dengan tepat, sebagai bagian dari penguasaan pecahan pada resep.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggandakan bahan dalam pecahan pada resep</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama pecahan pada resep dibedah dari sisi menggandakan bahan</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 1/2 kilogram dalam gram" sampai memperoleh kunci 500 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggandakan bahan sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menggandakan bahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada resep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menggandakan bahan resep berarti mengali tiap takaran dengan dua karena porsi dibuat dua kali. Takaran pecahan digandakan dengan mengali pembilangnya, lalu disajikan sebagai pecahan campuran bila melebihi satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggandakan bahan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggandakan bahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis takaran awal, kalikan pembilang dengan 2 pada penyebut tetap, sederhanakan atau ubah ke campuran, dan periksa dengan menjumlahkan takaran awal kepada dirinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggandakan bahan dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada menggandakan bahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggandakan bahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggandakan bahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: resep memakai 3/4 gelas tepung dan akan digandakan. Pengerjaan: 2 × 3/4 = 6/4 = 1 1/2 gelas. Latihan: gandakan takaran 2/3 gelas. Kunci: 4/3 = 1 1/3 gelas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada resep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Seperempat gelas") dan subbab berikutnya ("Memperkecil porsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menggandakan bahan; kelanjutannya pada "Memperkecil porsi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Seperempat gelas" sebagai bekal masuk; tanpa bekal itu, menggandakan bahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memperkecil porsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggandakan bahan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Seperempat gelas", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memperkecil porsi". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2297,40 +1469,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memperkecil porsi secara tepat dalam rangkaian pecahan pada resep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memperkecil porsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memperkecil porsi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memperkecil porsi dalam pecahan pada resep</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pecahan pada resep ditinjau khusus lewat memperkecil porsi</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 1/2 kilogram dalam gram" sampai memperoleh kunci 500 gram</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memperkecil porsi dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memperkecil porsi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan pada resep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami memperkecil porsi, pengertian pokok pecahan pada resep perlu ditegaskan lebih dulu. Seperempat kilogram adalah 250 gram dan sepertiga jam adalah 20 menit. Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram; keadaan tersebut menjadi ciri memperkecil porsi pada bab ini. Catatan pembeda subbab ini: 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram; gambaran itu menegaskan sisi memperkecil porsi yang tidak ditekankan subbab lain. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memperkecil porsi bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memperkecil porsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memperkecil porsi dapat dibaca dari contoh: pertama satu kilogram memuat 1000 gram; berikutnya 1/4 dari banyak itu ialah 250 gram; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan pada resep diambil kasus yang memuat memperkecil porsi, lalu memperkecil porsi dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memperkecil porsi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memperkecil porsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 1/4 kilogram dalam gram. Pengerjaan: satu kilogram memuat 1000 gram; 1/4 dari banyak itu ialah 250 gram. Latihan: nyatakan 1/2 kilogram dalam gram. Kunci: 500 gram. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 3 menuntut pengerjaan baru dari awal. Di warung ibu, Bagas menjumpai persoalan berikut: nyatakan 1/3 jam dalam menit. Pengerjaan: satu jam memuat 60 menit; 1/3 dari banyak itu ialah 20 menit. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Dedi di warung ibu: nyatakan 1/4 kilogram dalam gram. Pengerjaan: satu kilogram memuat 1000 gram; 1/4 dari banyak itu ialah 250 gram. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang memperkecil porsi tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan pada resep. Ruang subbab sebelumnya ("Menggandakan bahan") dan subbab berikutnya ("Memeriksa takaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memperkecil porsi; kelanjutannya pada "Memeriksa takaran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggandakan bahan" sebagai bekal masuk; tanpa bekal itu, memperkecil porsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa takaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan pada resep dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menggandakan bahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa takaran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2340,43 +1496,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa takaran secara tepat dalam rangkaian pecahan pada resep. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa takaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa takaran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa takaran dalam pecahan pada resep</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pecahan pada resep yang menjadi perhatian di sini ialah memeriksa takaran</li>
+    <li>Keterampilan menyelesaikan soal "nyatakan 1/2 meter dalam sentimeter" sampai memperoleh kunci 50 sentimeter</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa takaran sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (memeriksa takaran) diurai lebih dulu, sebab kekeliruan pada pecahan pada resep umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan pada ukuran menyatakan bagian dari satuan, misalnya setengah meter adalah 50 sentimeter. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa takaran: Ilustrasinya, 1/2 meter adalah 50 sentimeter dan 1/4 kilogram adalah 250 gram.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa takaran diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa takaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa takaran dapat dibaca dari contoh: pertama satu meter memuat 100 sentimeter; berikutnya 1/2 dari banyak itu ialah 50 sentimeter; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa takaran dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada memeriksa takaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa takaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa takaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: nyatakan 1/2 meter dalam sentimeter. Pengerjaan: satu meter memuat 100 sentimeter; 1/2 dari banyak itu ialah 50 sentimeter. Latihan: nyatakan 1/2 meter dalam sentimeter. Kunci: 50 sentimeter. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 6 dan 3, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan pada resep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memperkecil porsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa takaran; sambungan materinya diteruskan pada bab berikutnya, "Pecahan dalam cerita".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memperkecil porsi" sebagai bekal masuk; tanpa bekal itu, memeriksa takaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan pada resep untuk dipakai pada bab berikutnya, "Pecahan dalam cerita". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa takaran sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memperkecil porsi" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan dalam cerita". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa takaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan pada resep. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa takaran ialah menyatakan setengah meter sama dengan 5 sentimeter, kurang satu nol. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2385,7 +1524,7 @@
 <details>
 <summary><h2>Bab 10: Pecahan dalam cerita</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui bagian yang dimakan; Bagian yang tersisa; Bagian dari kelompok; Memilih informasi penting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan dalam cerita sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui bagian yang dimakan; Bagian yang tersisa; Bagian dari kelompok; Memilih informasi penting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan dalam cerita sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Bagian yang dimakan</h3></summary>
@@ -2393,40 +1532,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang dimakan secara tepat dalam rangkaian pecahan dalam cerita. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bagian yang dimakan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu bagian yang dimakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bagian yang dimakan dalam pecahan dalam cerita</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pecahan dalam cerita ditinjau khusus lewat bagian yang dimakan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/8, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bagian yang dimakan, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — bagian yang dimakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan dalam cerita, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami bagian yang dimakan, pengertian pokok pecahan dalam cerita perlu ditegaskan lebih dulu. Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Ilustrasinya, 6/8 berarti 6 bagian dari 8 bagian sama besar. Catatan pembeda subbab ini: 6/6 berarti 6 bagian dari 6 bagian sama besar; gambaran itu menegaskan sisi bagian yang dimakan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bagian yang dimakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bagian yang dimakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur bagian yang dimakan mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan dalam cerita yang memuat bagian yang dimakan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada bagian yang dimakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bagian yang dimakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bagian yang dimakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 3 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue. Latihan: pada pecahan 3/8, sebutkan pembilang dan penyebutnya. Kunci: 3 dan 8. Latihan memakai bilangan lain, antara lain 3 dan 3, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan dalam cerita. Ruang subbab berikutnya ("Bagian yang tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya bagian yang dimakan. Materi "Bagian yang tersisa" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bagian yang dimakan meletakkan bekal bagi seluruh rangkaian pecahan dalam cerita. Ke depan, hasilnya diteruskan ke "Bagian yang tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Bagian yang tersisa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2436,40 +1559,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian yang tersisa secara tepat dalam rangkaian pecahan dalam cerita. Pada akhir subbab, pembaca sanggup membedakan bagian yang tersisa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan dalam cerita.</p>
-
+  <p>Di akhir subbab, pembaca mampu bagian yang tersisa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bagian yang tersisa dalam pecahan dalam cerita</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pecahan dalam cerita dibedah dari sisi bagian yang tersisa</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/14, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bagian yang tersisa, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (bagian yang tersisa) diurai lebih dulu, sebab kekeliruan pada pecahan dalam cerita umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Dalam subbab ini pengertian tersebut difokuskan pada bagian yang tersisa: Ilustrasinya, 5/4 berarti 5 bagian dari 4 bagian sama besar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 3/3 berarti 3 bagian dari 3 bagian sama besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Pembeda nyatanya terletak pada keadaan berikut: 4/3 berarti 4 bagian dari 3 bagian sama besar. Keadaan itu dipakai untuk menunjukkan maksud bagian yang tersisa secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bagian yang tersisa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bagian yang tersisa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk bagian yang tersisa, langkah yang dilatih ialah: penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan dalam cerita yang memuat bagian yang tersisa: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada bagian yang tersisa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bagian yang tersisa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bagian yang tersisa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 3 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue. Latihan: pada pecahan 5/14, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji. Wujud lain persoalan yang sama dialami Rudi di perpustakaan kecil: sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 2 bagian. Pengerjaan: penyebut 7 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/7 kue. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang bagian yang tersisa tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan dalam cerita. Ruang subbab sebelumnya ("Bagian yang dimakan") dan subbab berikutnya ("Bagian dari kelompok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada bagian yang tersisa; pokok "Bagian dari kelompok" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian yang dimakan" sebagai bekal masuk; tanpa bekal itu, bagian yang tersisa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bagian dari kelompok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Bagian yang dimakan", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Bagian dari kelompok". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2479,40 +1586,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian dari kelompok secara tepat dalam rangkaian pecahan dalam cerita. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bagian dari kelompok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat bagian dari kelompok secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bagian dari kelompok dalam pecahan dalam cerita</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pecahan dalam cerita ditinjau khusus lewat bagian dari kelompok</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/11, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bagian dari kelompok, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (bagian dari kelompok) diurai lebih dulu, sebab kekeliruan pada pecahan dalam cerita umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bagian dari kelompok menyatakan sebagian anggota kelompok sebagai pecahan dari seluruh anggota, misalnya anak berkacamata dari seluruh siswa kelas. Pembilang menghitung anggota berkategori dan penyebut menghitung seluruh anggota.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bagian dari kelompok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bagian dari kelompok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung seluruh anggota kelompok, hitung anggota yang berkategori ditanyakan, tuliskan pecahannya, dan sederhanakan dengan FPB kedua bilangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan dalam cerita yang memuat bagian dari kelompok: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada bagian dari kelompok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bagian dari kelompok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bagian dari kelompok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dari 24 siswa, 6 memakai kacamata. Pengerjaan: pecahannya 6/24, disederhanakan dengan FPB 6 menjadi 1/4 siswa. Latihan: 8 dari 20 siswa membawa bekal; berapa pecahannya? Kunci: 8/20 = 2/5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan dalam cerita. Ruang subbab sebelumnya ("Bagian yang tersisa") dan subbab berikutnya ("Memilih informasi penting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada bagian dari kelompok; pokok "Memilih informasi penting" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian yang tersisa" sebagai bekal masuk; tanpa bekal itu, bagian dari kelompok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih informasi penting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Bagian yang tersisa", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Memilih informasi penting". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2522,40 +1613,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih informasi penting secara tepat dalam rangkaian pecahan dalam cerita. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih informasi penting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memilih informasi penting tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih informasi penting dalam pecahan dalam cerita</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pecahan dalam cerita ditinjau khusus lewat memilih informasi penting</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 7/13, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 7 dan 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih informasi penting dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memilih informasi penting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan dalam cerita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memilih informasi penting, pengertian pokok pecahan dalam cerita perlu ditegaskan lebih dulu. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Ilustrasinya, 2/8 berarti 2 bagian dari 8 bagian sama besar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 2/3 berarti 2 bagian dari 3 bagian sama besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih informasi penting bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih informasi penting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memilih informasi penting dapat dibaca dari contoh: pertama penyebut 11 menyatakan banyak bagian sama besar, pembilang 6 menyatakan yang diambil, jadi yang diambil 6/11 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan dalam cerita diambil kasus yang memuat memilih informasi penting, lalu memilih informasi penting dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih informasi penting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih informasi penting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 11 bagian sama besar dan diambil 6 bagian. Pengerjaan: penyebut 11 menyatakan banyak bagian sama besar, pembilang 6 menyatakan yang diambil, jadi yang diambil 6/11 kue. Latihan: pada pecahan 7/13, sebutkan pembilang dan penyebutnya. Kunci: 7 dan 13. Latihan memakai bilangan lain, antara lain 4 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari perpustakaan kecil yang melibatkan Bagas: sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 4 bagian. Pengerjaan: penyebut 7 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/7 kue. Keadaan tambahan ini memperlihatkan bahwa memilih informasi penting bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan dalam cerita. Ruang subbab sebelumnya ("Bagian dari kelompok") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memilih informasi penting; kelanjutannya pada "Menulis kesimpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian dari kelompok" sebagai bekal masuk; tanpa bekal itu, memilih informasi penting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan dalam cerita dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Bagian dari kelompok", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2565,43 +1640,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian pecahan dalam cerita. Pada akhir subbab, pembaca sanggup membedakan menulis kesimpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan dalam cerita.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menulis kesimpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam pecahan dalam cerita</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok pecahan dalam cerita ditinjau khusus lewat menulis kesimpulan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 6 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab jawaban akhir dirumuskan kembali dalam kalimat yang utuh dan jelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kesimpulan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan dalam cerita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Pada subbab menulis kesimpulan, pengertian bab pecahan dalam cerita itu dipakai dalam keadaan khusus: 6/4 berarti 6 bagian dari 4 bagian sama besar. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kesimpulan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kesimpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan menulis kesimpulan berjalan runtut: diawali penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kesimpulan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menulis kesimpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kesimpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kesimpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Di lapangan kampung, Tuti diminta menyelesaikan persoalan sebuah kue dibagi menjadi 11 bagian sama besar dan diambil 6 bagian. Cara ia menyelesaikannya tertulis runtut: penyebut 11 menyatakan banyak bagian sama besar, pembilang 6 menyatakan yang diambil, jadi yang diambil 6/11 kue. Sebagai latihan mandiri ia kemudian mengerjakan pada pecahan 7/13, sebutkan pembilang dan penyebutnya. Kunci: 7 dan 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan dalam cerita. Ruang subbab sebelumnya ("Memilih informasi penting") dan subbab berikutnya ("penerapan Bagian yang dimakan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menulis kesimpulan; pokok "penerapan Bagian yang dimakan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih informasi penting" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Bagian yang dimakan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kesimpulan sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memilih informasi penting", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Bagian yang dimakan pada soal sehari-hari". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis kesimpulan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan dalam cerita. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat menulis kesimpulan karena menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2611,43 +1669,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Bagian yang dimakan pada soal sehari-hari secara tepat dalam rangkaian pecahan dalam cerita. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Bagian yang dimakan pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Bagian yang dimakan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pecahan dalam cerita.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Bagian yang dimakan pada soal sehari-hari dalam pecahan dalam cerita</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pecahan dalam cerita ditinjau khusus lewat penerapan Bagian yang dimakan pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 7/12, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 7 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Bagian yang dimakan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — penerapan Bagian yang dimakan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan dalam cerita. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bagian yang dimakan dalam soal sehari-hari dinyatakan sebagai pecahan dari seluruh potong benda: banyak potong yang dimakan menjadi pembilang dan seluruh potong menjadi penyebut. Pecahan itu dapat disederhanakan sesudah ditulis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Bagian yang dimakan pada soal sehari-hari bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Bagian yang dimakan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung seluruh potong dan potong yang dimakan, tuliskan pecahannya, sederhanakan bila mungkin, dan periksa dengan menambahkan pecahan sisa sampai menjadi satu utuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan dalam cerita diambil kasus yang memuat penerapan Bagian yang dimakan pada soal sehari-hari, lalu penerapan Bagian yang dimakan pada soal sehari-hari dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Bagian yang dimakan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Bagian yang dimakan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: roti dipotong 10 sama besar dan dimakan 4 potong. Pengerjaan: yang dimakan 4/10, disederhanakan menjadi 2/5 roti. Latihan: 3 potong dimakan dari 9 potong sama besar. Kunci: 3/9 = 1/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan dalam cerita. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Bagian yang dimakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Bagian yang dimakan pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Bagian yang dimakan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Bagian yang dimakan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Bagian yang dimakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan dalam cerita dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menulis kesimpulan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Bagian yang dimakan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Bagian yang dimakan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Bagian yang dimakan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat penerapan Bagian yang dimakan pada soal sehari-hari karena menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2657,40 +1698,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Bagian yang dimakan secara tepat dalam rangkaian pecahan dalam cerita. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Bagian yang dimakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pemeriksaan hasil pekerjaan tentang Bagian yang dimakan sebagai bekal menguasai pecahan dalam cerita.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Bagian yang dimakan dalam pecahan dalam cerita</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan dalam cerita dibedah dari sisi pemeriksaan hasil pekerjaan tentang Bagian yang dimakan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/10, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Bagian yang dimakan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Bagian yang dimakan) diurai lebih dulu, sebab kekeliruan pada pecahan dalam cerita umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pemeriksaan hasil pekerjaan tentang bagian yang dimakan berarti membuktikan pecahan yang dimakan dan yang tersisa berjumlah satu utuh. Kedua pecahan berpenyebut sama, jadi pemeriksaannya adalah penjumlahan balik sederhana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Bagian yang dimakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Bagian yang dimakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis pecahan yang dimakan dan pecahan sisa dari soal, jumlahkan keduanya, dan nyatakan pemeriksaan berhasil bila hasilnya tepat satu utuh benda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan dalam cerita yang memuat pemeriksaan hasil pekerjaan tentang Bagian yang dimakan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada pemeriksaan hasil pekerjaan tentang Bagian yang dimakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Bagian yang dimakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Bagian yang dimakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa pekerjaan tentang kue 8 potong yang dimakan 3 potong. Pengerjaan: yang dimakan 3/8 dan sisanya 5/8; 3/8 + 5/8 = 8/8 = 1, jadi pekerjaan benar. Latihan: periksa bagian dimakan 2/6 dari 6 potong. Kunci: sisanya 4/6, dan 2/6 + 4/6 = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan dalam cerita dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("penerapan Bagian yang dimakan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Bagian yang dimakan; sambungan materinya diteruskan pada bab berikutnya, "Pecahan sebagai hasil bagi".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Bagian yang dimakan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Bagian yang dimakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan dalam cerita untuk dipakai pada bab berikutnya, "Pecahan sebagai hasil bagi". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "penerapan Bagian yang dimakan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan sebagai hasil bagi". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2699,7 +1724,7 @@
 <details>
 <summary><h2>Bab 11: Pecahan sebagai hasil bagi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi kue sama banyak; Hasil bagi sebagai pecahan; Pecahan dari sisa; Hubungan bagi dan pecahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan sebagai hasil bagi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi kue sama banyak; Hasil bagi sebagai pecahan; Pecahan dari sisa; Hubungan bagi dan pecahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan sebagai hasil bagi sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi kue sama banyak</h3></summary>
@@ -2707,43 +1732,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi kue sama banyak secara tepat dalam rangkaian pecahan sebagai hasil bagi. Pada akhir subbab, pembaca sanggup membedakan membagi kue sama banyak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan sebagai hasil bagi.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membagi kue sama banyak tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi kue sama banyak dalam pecahan sebagai hasil bagi</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pecahan sebagai hasil bagi yang menjadi perhatian di sini ialah membagi kue sama banyak</li>
+    <li>Keterampilan menyelesaikan soal "bagikan 5 kue kepada 6 anak" sampai memperoleh kunci 5/6 kue per anak</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membagi kue sama banyak dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (membagi kue sama banyak) diurai lebih dulu, sebab kekeliruan pada pecahan sebagai hasil bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Hasil bagi a÷b yang tidak habis ditulis sebagai pecahan a/b. Tekanan subbab ini ada pada membagi kue sama banyak: Ilustrasinya, 2÷6 ditulis 2/6 sebagai hasil bagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membagi kue sama banyak bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membagi kue sama banyak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pengerjaan membagi kue sama banyak berjalan runtut: diawali tiap anak menerima 4÷6 = 2/3 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan sebagai hasil bagi diambil kasus yang memuat membagi kue sama banyak, lalu membagi kue sama banyak dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membagi kue sama banyak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membagi kue sama banyak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bagikan 4 kue sama banyak kepada 6 anak dan tulis hasilnya sebagai pecahan. Pengerjaan: tiap anak menerima 4÷6 = 2/3 kue. Latihan: bagikan 5 kue kepada 6 anak. Kunci: 5/6 kue per anak. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 5, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan sebagai hasil bagi. Ruang subbab berikutnya ("Hasil bagi sebagai pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membagi kue sama banyak; kelanjutannya pada "Hasil bagi sebagai pecahan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membagi kue sama banyak meletakkan bekal bagi seluruh rangkaian pecahan sebagai hasil bagi. Ke depan, hasilnya diteruskan ke "Hasil bagi sebagai pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan sebagai hasil bagi dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Hasil bagi sebagai pecahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membagi kue sama banyak, kekeliruan khas pembaca adalah tertukar antara membagi kue sama banyak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab membagi kue sama banyak adalah menulis hasil bagi 3÷4 sebagai 4/3, tertukar pembilang dan penyebutnya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 4÷6 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2753,40 +1761,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil bagi sebagai pecahan secara tepat dalam rangkaian pecahan sebagai hasil bagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hasil bagi sebagai pecahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil hasil bagi sebagai pecahan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hasil bagi sebagai pecahan dalam pecahan sebagai hasil bagi</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pecahan sebagai hasil bagi yang menjadi perhatian di sini ialah hasil bagi sebagai pecahan</li>
+    <li>Keterampilan menyelesaikan soal "bagikan 3 kue kepada 5 anak" sampai memperoleh kunci 3/5 kue per anak</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hasil bagi sebagai pecahan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — hasil bagi sebagai pecahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan sebagai hasil bagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hasil bagi sebagai pecahan menyatakan pembagian yang tidak habis sebagai satu lambang: a dibagi b ditulis a/b. Pembilang adalah bilangan yang dibagi dan penyebut adalah pembaginya, sehingga 3 kue dibagi kepada 4 anak tertulis 3/4 kue tiap anak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hasil bagi sebagai pecahan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hasil bagi sebagai pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis bilangan yang dibagi sebagai pembilang dan pembagi sebagai penyebut, sederhanakan bila keduanya mempunyai pembagi bersama, dan baca hasilnya sebagai banyak tiap bagian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan sebagai hasil bagi diambil kasus yang memuat hasil bagi sebagai pecahan, lalu hasil bagi sebagai pecahan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hasil bagi sebagai pecahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hasil bagi sebagai pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 5 roti dibagi rata kepada 6 anak; berapa roti tiap anak? Pengerjaan: 5÷6 tidak habis, ditulis 5/6 roti tiap anak. Latihan: tuliskan 2÷3 sebagai pecahan. Kunci: 2/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan sebagai hasil bagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi kue sama banyak") dan subbab berikutnya ("Pecahan dari sisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas hasil bagi sebagai pecahan; kelanjutannya pada "Pecahan dari sisa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi kue sama banyak" sebagai bekal masuk; tanpa bekal itu, hasil bagi sebagai pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pecahan dari sisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan sebagai hasil bagi dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Membagi kue sama banyak", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Pecahan dari sisa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2796,40 +1788,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan dari sisa secara tepat dalam rangkaian pecahan sebagai hasil bagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pecahan dari sisa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pecahan dari sisa sebagai bekal menguasai pecahan sebagai hasil bagi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan dari sisa dalam pecahan sebagai hasil bagi</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pecahan sebagai hasil bagi yang menjadi perhatian di sini ialah pecahan dari sisa</li>
+    <li>Keterampilan menyelesaikan soal "bagikan 6 kue kepada 3 anak" sampai memperoleh kunci 2 kue per anak</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pecahan dari sisa dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — pecahan dari sisa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan sebagai hasil bagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hasil bagi a÷b yang tidak habis ditulis sebagai pecahan a/b. Pada subbab ini tekanan diberikan pada pecahan dari sisa: Ilustrasinya, 4÷3 ditulis 4/3 sebagai hasil bagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pecahan dari sisa bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pecahan dari sisa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pecahan dari sisa dapat dibaca dari contoh: pertama tiap anak menerima 5÷3 = 5/3 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan sebagai hasil bagi diambil kasus yang memuat pecahan dari sisa, lalu pecahan dari sisa dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pecahan dari sisa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pecahan dari sisa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bagikan 5 kue sama banyak kepada 3 anak dan tulis hasilnya sebagai pecahan. Pengerjaan: tiap anak menerima 5÷3 = 5/3 kue. Latihan: bagikan 6 kue kepada 3 anak. Kunci: 2 kue per anak. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 2, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan sebagai hasil bagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Hasil bagi sebagai pecahan") dan subbab berikutnya ("Hubungan bagi dan pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pecahan dari sisa. Materi "Hubungan bagi dan pecahan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil bagi sebagai pecahan" sebagai bekal masuk; tanpa bekal itu, pecahan dari sisa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan bagi dan pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan sebagai hasil bagi dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Hasil bagi sebagai pecahan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Hubungan bagi dan pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2839,41 +1815,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan bagi dan pecahan secara tepat dalam rangkaian pecahan sebagai hasil bagi. Pada akhir subbab, pembaca sanggup membedakan hubungan bagi dari pecahan dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan sebagai hasil bagi.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil hubungan bagi dan pecahan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan bagi dalam pecahan sebagai hasil bagi</li>
-    <li>Pokok pecahan pada subbab ini</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti pecahan sebagai hasil bagi yang menjadi perhatian di sini ialah hubungan bagi dan pecahan</li>
+    <li>Keterampilan menyelesaikan soal "bagikan 3 kue kepada 3 anak" sampai memperoleh kunci 1 kue per anak</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan bagi dan pecahan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (hubungan bagi; pecahan) diurai lebih dulu, sebab kekeliruan pada pecahan sebagai hasil bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hubungan bagi dan pecahan bersifat dua arah: setiap pecahan a/b dapat dibaca sebagai pembagian a÷b, dan setiap pembagian dapat ditulis sebagai pecahan. Garis miring pecahan adalah lambang pembagian yang ditulis mendatar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan bagi dan pecahan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan bagi dan pecahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk mengubah pembagian menjadi pecahan, letakkan yang dibagi di atas dan pembagi di bawah; untuk arah sebaliknya, baca pembilang dibagi penyebut, dan sederhanakan hasil akhirnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan sebagai hasil bagi diambil kasus yang memuat hubungan bagi, lalu hubungan bagi dan pecahan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan bagi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan bagi dan pecahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 9/4 menjadi pembagian dan nilainya. Pengerjaan: 9/4 berarti 9÷4 = 2 sisa 1, yaitu 2 1/4. Latihan: ubah 11/5 menjadi pembagian. Kunci: 11÷5, bernilai 2 1/5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan sebagai hasil bagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pecahan dari sisa") dan subbab berikutnya ("Memilih bentuk jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya hubungan bagi dan pecahan. Materi "Memilih bentuk jawaban" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan dari sisa" sebagai bekal masuk; tanpa bekal itu, hubungan bagi dan pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih bentuk jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan sebagai hasil bagi dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Pecahan dari sisa" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih bentuk jawaban". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2883,43 +1842,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih bentuk jawaban secara tepat dalam rangkaian pecahan sebagai hasil bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih bentuk jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memilih bentuk jawaban sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih bentuk jawaban dalam pecahan sebagai hasil bagi</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pecahan sebagai hasil bagi yang menjadi perhatian di sini ialah memilih bentuk jawaban</li>
+    <li>Keterampilan menyelesaikan soal "bagikan 7 kue kepada 5 anak" sampai memperoleh kunci 7/5 kue per anak</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih bentuk jawaban dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — memilih bentuk jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan sebagai hasil bagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam rangkaian pecahan sebagai hasil bagi, subbab memilih bentuk jawaban bertumpu pada pengertian berikut. Membagi 3 kue kepada 4 anak memberi tiap anak 3/4 kue. Wujudnya terlihat ketika 5÷9 ditulis 5/9 sebagai hasil bagi; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih bentuk jawaban bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih bentuk jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memilih bentuk jawaban mengikuti alur pengerjaan contohnya sendiri: mula-mula tiap anak menerima 6÷5 = 6/5 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan sebagai hasil bagi diambil kasus yang memuat memilih bentuk jawaban, lalu memilih bentuk jawaban dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih bentuk jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih bentuk jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Bayangkan Sinta di lapangan kampung menghadapi soal bagikan 4 kue sama banyak kepada 3 anak dan tulis hasilnya sebagai pecahan. Penyelesaiannya berjalan sebagai berikut: tiap anak menerima 4÷3 = 4/3 kue. Soal latihan yang sejajar dengannya ialah bagikan 5 kue kepada 3 anak. Kunci: 5/3 kue per anak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan sebagai hasil bagi. Ruang subbab sebelumnya ("Hubungan bagi dan pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih bentuk jawaban; sambungan materinya diteruskan pada bab berikutnya, "Pecahan lebih dari satu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan bagi dan pecahan" sebagai bekal masuk; tanpa bekal itu, memilih bentuk jawaban kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan sebagai hasil bagi untuk dipakai pada bab berikutnya, "Pecahan lebih dari satu". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan sebagai hasil bagi dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Hubungan bagi dan pecahan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan lebih dari satu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memilih bentuk jawaban, kekeliruan khas pembaca adalah tertukar antara memilih bentuk jawaban dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memilih bentuk jawaban ialah menulis hasil bagi 3÷4 sebagai 4/3, tertukar pembilang dan penyebutnya. Karena itu hasil pengerjaan 6÷5 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2928,7 +1870,7 @@
 <details>
 <summary><h2>Bab 12: Pecahan lebih dari satu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui pecahan tak sebenarnya; Letak pada garis bilangan; Mengubah ke campuran; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan lebih dari satu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui pecahan tak sebenarnya; Letak pada garis bilangan; Mengubah ke campuran; Contoh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan lebih dari satu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pecahan tak sebenarnya</h3></summary>
@@ -2936,40 +1878,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan tak sebenarnya secara tepat dalam rangkaian pecahan lebih dari satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pecahan tak sebenarnya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa pecahan tak sebenarnya dengan tepat, sebagai bagian dari penguasaan pecahan lebih dari satu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan tak sebenarnya dalam pecahan lebih dari satu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pecahan lebih dari satu ditinjau khusus lewat pecahan tak sebenarnya</li>
+    <li>Keterampilan menyelesaikan soal "ubah 8/3 menjadi campuran" sampai memperoleh kunci 2 2/3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pecahan tak sebenarnya, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — pecahan tak sebenarnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan lebih dari satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Pada subbab ini tekanan diberikan pada pecahan tak sebenarnya: Ilustrasinya, 10/7 sama dengan 1 3/7 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pecahan tak sebenarnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pecahan tak sebenarnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pecahan tak sebenarnya berjalan runtut: diawali 5÷3 = 1 sisa 2, jadi 5/3 = 1 2/3; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan lebih dari satu yang memuat pecahan tak sebenarnya: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada pecahan tak sebenarnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pecahan tak sebenarnya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pecahan tak sebenarnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 5/3 menjadi pecahan campuran. Pengerjaan: 5÷3 = 1 sisa 2, jadi 5/3 = 1 2/3. Latihan: ubah 8/3 menjadi campuran. Kunci: 2 2/3. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan lebih dari satu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Letak pada garis bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pecahan tak sebenarnya; pokok "Letak pada garis bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pecahan tak sebenarnya meletakkan bekal bagi seluruh rangkaian pecahan lebih dari satu. Ke depan, hasilnya diteruskan ke "Letak pada garis bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Letak pada garis bilangan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -2979,40 +1905,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan letak pada garis bilangan secara tepat dalam rangkaian pecahan lebih dari satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil letak pada garis bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil letak pada garis bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok letak pada garis bilangan dalam pecahan lebih dari satu</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok pecahan lebih dari satu ditinjau khusus lewat letak pada garis bilangan</li>
+    <li>Keterampilan menyelesaikan soal "soal latihan yang tersedia" sampai memperoleh kunci jawaban yang benar</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti letak pada garis bilangan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (letak pada garis bilangan) diurai lebih dulu, sebab kekeliruan pada pecahan lebih dari satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Pada subbab letak pada garis bilangan, pengertian bab pecahan lebih dari satu itu dipakai dalam keadaan khusus: 11/9 sama dengan 1 2/9 sesudah dibagi. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur letak pada garis bilangan diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi letak pada garis bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk letak pada garis bilangan, langkah yang dilatih ialah: satuan 0 sampai 1 dibagi menjadi 2 bagian sama besar; dilanjutkan 1/2 terletak 1 langkah dari nol, di antara 0 dan 1; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus letak pada garis bilangan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada letak pada garis bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data letak pada garis bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang letak pada garis bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Di taman dekat rumah, Bagas diminta menyelesaikan persoalan tempatkan 5/6 pada garis bilangan. Cara ia menyelesaikannya tertulis runtut: satuan 0 sampai 1 dibagi menjadi 6 bagian sama besar; 5/6 terletak 5 langkah dari nol, di antara 0 dan 1. Sebagai latihan mandiri ia kemudian mengerjakan pecahan berapa yang terletak 5 langkah dari nol pada pembagian yang sama? Kunci: 5/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan lebih dari satu. Ruang subbab sebelumnya ("Pecahan tak sebenarnya") dan subbab berikutnya ("Mengubah ke campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya letak pada garis bilangan. Materi "Mengubah ke campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan tak sebenarnya" sebagai bekal masuk; tanpa bekal itu, letak pada garis bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah ke campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil letak pada garis bilangan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Pecahan tak sebenarnya", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Mengubah ke campuran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3022,43 +1932,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ke campuran secara tepat dalam rangkaian pecahan lebih dari satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengubah ke campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengubah ke campuran sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah ke campuran dalam pecahan lebih dari satu</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pecahan lebih dari satu ditinjau khusus lewat mengubah ke campuran</li>
+    <li>Keterampilan menyelesaikan soal "ubah 7/3 menjadi campuran" sampai memperoleh kunci 2 1/3</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah ke campuran dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (mengubah ke campuran) diurai lebih dulu, sebab kekeliruan pada pecahan lebih dari satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Tekanan subbab ini ada pada mengubah ke campuran: Ilustrasinya, 6/3 sama dengan 2 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah ke campuran bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah ke campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur mengubah ke campuran mengikuti alur pengerjaan contohnya sendiri: mula-mula 4÷3 = 1 sisa 1, jadi 4/3 = 1 1/3; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan lebih dari satu diambil kasus yang memuat mengubah ke campuran, lalu mengubah ke campuran dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah ke campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah ke campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ubah 4/3 menjadi pecahan campuran. Pengerjaan: 4÷3 = 1 sisa 1, jadi 4/3 = 1 1/3. Latihan: ubah 7/3 menjadi campuran. Kunci: 2 1/3. Angka 7 dan 8 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan lebih dari satu. Ruang subbab sebelumnya ("Letak pada garis bilangan") dan subbab berikutnya ("Contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengubah ke campuran; pokok "Contoh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Letak pada garis bilangan" sebagai bekal masuk; tanpa bekal itu, mengubah ke campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan lebih dari satu dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Letak pada garis bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Contoh". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengubah ke campuran, kekeliruan khas pembaca adalah tertukar antara mengubah ke campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat mengubah ke campuran karena mengubah pecahan campuran dengan menambah pembilang dan penyebut begitu saja. Pada pengerjaan 4÷3 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3068,40 +1961,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh secara tepat dalam rangkaian pecahan lebih dari satu. Pada akhir subbab, pembaca sanggup membedakan contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan lebih dari satu.</p>
-
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dalam pecahan lebih dari satu</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti pecahan lebih dari satu yang menjadi perhatian di sini ialah contoh</li>
+    <li>Keterampilan menyelesaikan soal "ubah 14/5 menjadi campuran" sampai memperoleh kunci 2 4/5</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan lebih dari satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami contoh, pengertian pokok pecahan lebih dari satu perlu ditegaskan lebih dulu. Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Ilustrasinya, 5/3 sama dengan 1 2/3 sesudah dibagi. Catatan pembeda subbab ini: 10/6 sama dengan 1 2/3 sesudah dibagi; gambaran itu menegaskan sisi contoh yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur contoh mengikuti alur pengerjaan contohnya sendiri: mula-mula 9÷5 = 1 sisa 4, jadi 9/5 = 1 4/5; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 9/5 menjadi pecahan campuran. Pengerjaan: 9÷5 = 1 sisa 4, jadi 9/5 = 1 4/5. Latihan: ubah 14/5 menjadi campuran. Kunci: 2 4/5. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 7 dan 4 menuntut pengerjaan baru dari awal. Sebagai variasi, bayangkan Tuti di warung ibu menghadapi keadaan ini: ubah 3/2 menjadi pecahan campuran. Pengerjaan: 3÷2 = 1 sisa 1, jadi 3/2 = 1 1/2. Keadaan keseharian semacam itu sengaja dipilih agar contoh terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pecahan lebih dari satu. Ruang subbab sebelumnya ("Mengubah ke campuran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada contoh; pokok "Memeriksa hasil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ke campuran" sebagai bekal masuk; tanpa bekal itu, contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Mengubah ke campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3111,40 +1988,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pecahan lebih dari satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pecahan lebih dari satu</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok pecahan lebih dari satu ditinjau khusus lewat memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "ubah 11/4 menjadi campuran" sampai memperoleh kunci 2 3/4</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pecahan lebih dari satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan campuran menggabungkan bilangan bulat dan pecahan murni; pecahan yang pembilangnya melebihi penyebut dapat diubah menjadi campuran. Pada subbab ini tekanan diberikan pada memeriksa hasil: Ilustrasinya, 9/7 sama dengan 1 2/7 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk memeriksa hasil, langkah yang dilatih ialah: 7÷4 = 1 sisa 3, jadi 7/4 = 1 3/4; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan lebih dari satu yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ubah 7/4 menjadi pecahan campuran. Pengerjaan: 7÷4 = 1 sisa 3, jadi 7/4 = 1 3/4. Latihan: ubah 11/4 menjadi campuran. Kunci: 2 3/4. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 4 dan 7 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan lebih dari satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh") dan subbab berikutnya ("penerapan Pecahan tak sebenarnya pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "penerapan Pecahan tak sebenarnya pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Pecahan tak sebenarnya pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Contoh" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Pecahan tak sebenarnya pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3154,43 +2015,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Pecahan tak sebenarnya pada soal sehari-hari secara tepat dalam rangkaian pecahan lebih dari satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Pecahan tak sebenarnya pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Pecahan tak sebenarnya pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Pecahan tak sebenarnya pada soal sehari-hari dalam pecahan lebih dari satu</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok pecahan lebih dari satu ditinjau khusus lewat penerapan Pecahan tak sebenarnya pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "ubah 20/7 menjadi campuran" sampai memperoleh kunci 2 6/7</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Pecahan tak sebenarnya pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Pecahan tak sebenarnya pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan lebih dari satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Pecahan tak sebenarnya pada soal sehari-hari, pengertian pokok pecahan lebih dari satu perlu ditegaskan lebih dulu. Pecahan tak sebenarnya bernilai lebih dari satu dan letaknya melewati bilangan bulat di kirinya. Ilustrasinya, 7/3 sama dengan 2 1/3 sesudah dibagi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Pecahan tak sebenarnya pada soal sehari-hari diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Pecahan tak sebenarnya pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk penerapan Pecahan tak sebenarnya pada soal sehari-hari, langkah yang dilatih ialah: 13÷7 = 1 sisa 6, jadi 13/7 = 1 6/7; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Pecahan tak sebenarnya pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada penerapan Pecahan tak sebenarnya pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Pecahan tak sebenarnya pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Pecahan tak sebenarnya pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ubah 13/7 menjadi pecahan campuran. Pengerjaan: 13÷7 = 1 sisa 6, jadi 13/7 = 1 6/7. Latihan: ubah 20/7 menjadi campuran. Kunci: 2 6/7. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 3 dan 6 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan lebih dari satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Pecahan tak sebenarnya pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pecahan nol dan mendekati satu".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Pecahan tak sebenarnya pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan lebih dari satu untuk dipakai pada bab berikutnya, "Pecahan nol dan mendekati satu". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Pecahan tak sebenarnya pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memeriksa hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pecahan nol dan mendekati satu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Pecahan tak sebenarnya pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan lebih dari satu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab penerapan Pecahan tak sebenarnya pada soal sehari-hari adalah mengubah pecahan campuran dengan menambah pembilang dan penyebut begitu saja. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 13÷7 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3199,7 +2043,7 @@
 <details>
 <summary><h2>Bab 13: Pecahan nol dan mendekati satu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui pecahan bernilai nol; Pecahan bernilai satu; Pecahan mendekati nol; Pecahan mendekati satu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan nol dan mendekati satu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui pecahan bernilai nol; Pecahan bernilai satu; Pecahan mendekati nol; Pecahan mendekati satu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pecahan nol dan mendekati satu sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pecahan bernilai nol</h3></summary>
@@ -3207,43 +2051,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan bernilai nol secara tepat dalam rangkaian pecahan nol dan mendekati satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pecahan bernilai nol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa pecahan bernilai nol dengan tepat, sebagai bagian dari penguasaan pecahan nol dan mendekati satu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan bernilai nol dalam pecahan nol dan mendekati satu</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pecahan nol dan mendekati satu yang menjadi perhatian di sini ialah pecahan bernilai nol</li>
+    <li>Keterampilan menyelesaikan soal "tentukan nilai 12/12" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pecahan bernilai nol dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — pecahan bernilai nol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan nol dan mendekati satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam rangkaian pecahan nol dan mendekati satu, subbab pecahan bernilai nol bertumpu pada pengertian berikut. Pecahan yang pembilangnya mendekati penyebut bernilai mendekati satu. Wujudnya terlihat ketika 4/4 berarti 4 bagian dari 4 bagian sama besar; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pecahan bernilai nol bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pecahan bernilai nol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pecahan bernilai nol dapat dibaca dari contoh: pertama pembilang nol memberi nilai 0, sebab tidak ada bagian yang diambil; berikutnya pembilang sama dengan penyebut memberi 9 dari 9 bagian, yaitu 1 utuh; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan nol dan mendekati satu diambil kasus yang memuat pecahan bernilai nol, lalu pecahan bernilai nol dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pecahan bernilai nol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pecahan bernilai nol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Rina tengah beraktivitas di pasar pagi ketika muncul soal tentukan nilai 0/7 dan 7/7. Ia menulis langkahnya dengan teliti: pembilang nol memberi nilai 0, sebab tidak ada bagian yang diambil; pembilang sama dengan penyebut memberi 7 dari 7 bagian, yaitu 1 utuh. Latihan penutup untuknya berbunyi tentukan nilai 10/10. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan nol dan mendekati satu. Ruang subbab berikutnya ("Pecahan bernilai satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pecahan bernilai nol; kelanjutannya pada "Pecahan bernilai satu" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pecahan bernilai nol meletakkan bekal bagi seluruh rangkaian pecahan nol dan mendekati satu. Ke depan, hasilnya diteruskan ke "Pecahan bernilai satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan nol dan mendekati satu dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Pecahan bernilai satu". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pecahan bernilai nol, kekeliruan khas pembaca adalah tertukar antara pecahan bernilai nol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pecahan bernilai nol ialah menganggap pecahan berpembilang nol bernilai satu. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3253,40 +2080,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan bernilai satu secara tepat dalam rangkaian pecahan nol dan mendekati satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pecahan bernilai satu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu pecahan bernilai satu sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan bernilai satu dalam pecahan nol dan mendekati satu</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Gagasan utama pecahan nol dan mendekati satu dibedah dari sisi pecahan bernilai satu</li>
+    <li>Keterampilan menyelesaikan soal "tentukan nilai 14/14" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pecahan bernilai satu, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — pecahan bernilai satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pecahan nol dan mendekati satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pecahan bernilai satu adalah pecahan yang pembilangnya sama dengan penyebutnya: seluruh bagian sama besar diambil, membentuk satu utuh. Lambangnya bermacam-macam, misalnya 4/4 dan 7/7, tetapi nilainya sama, yaitu 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pecahan bernilai satu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pecahan bernilai satu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan pembilang dengan penyebut; bila sama persis, nyatakan nilainya 1, dan tunjukkan pada garis bilangan di titik bilangan bulat 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan nol dan mendekati satu yang memuat pecahan bernilai satu: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada pecahan bernilai satu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pecahan bernilai satu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pecahan bernilai satu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan nilai 7/7. Pengerjaan: 7 bagian diambil dari 7 bagian sama besar, yaitu satu utuh, jadi 7/7 = 1. Latihan: tentukan nilai 9/9. Kunci: 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan nol dan mendekati satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pecahan bernilai nol") dan subbab berikutnya ("Pecahan mendekati nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pecahan bernilai satu; pokok "Pecahan mendekati nol" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan bernilai nol" sebagai bekal masuk; tanpa bekal itu, pecahan bernilai satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pecahan mendekati nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Pecahan bernilai nol" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Pecahan mendekati nol". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3296,40 +2107,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan mendekati nol secara tepat dalam rangkaian pecahan nol dan mendekati satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pecahan mendekati nol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup pecahan mendekati nol sebagai bekal menguasai pecahan nol dan mendekati satu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan mendekati nol dalam pecahan nol dan mendekati satu</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pecahan nol dan mendekati satu yang menjadi perhatian di sini ialah pecahan mendekati nol</li>
+    <li>Keterampilan menyelesaikan soal "tentukan nilai 9/9" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pecahan mendekati nol, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (pecahan mendekati nol) diurai lebih dulu, sebab kekeliruan pada pecahan nol dan mendekati satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami pecahan mendekati nol, pengertian pokok pecahan nol dan mendekati satu perlu ditegaskan lebih dulu. Pecahan bernilai nol bila pembilangnya nol, dan bernilai satu bila pembilang sama dengan penyebut. Ilustrasinya, 6/5 berarti 6 bagian dari 5 bagian sama besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pecahan mendekati nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pecahan mendekati nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan pecahan mendekati nol berjalan runtut: diawali pembilang nol memberi nilai 0, sebab tidak ada bagian yang diambil; diteruskan pembilang sama dengan penyebut memberi 5 dari 5 bagian, yaitu 1 utuh; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pecahan nol dan mendekati satu yang memuat pecahan mendekati nol: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada pecahan mendekati nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pecahan mendekati nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pecahan mendekati nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tentukan nilai 0/5 dan 5/5. Pengerjaan: pembilang nol memberi nilai 0, sebab tidak ada bagian yang diambil; pembilang sama dengan penyebut memberi 5 dari 5 bagian, yaitu 1 utuh. Latihan: tentukan nilai 9/9. Kunci: 1. Latihan memakai bilangan lain, antara lain 5 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan nol dan mendekati satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pecahan bernilai satu") dan subbab berikutnya ("Pecahan mendekati satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pecahan mendekati nol. Materi "Pecahan mendekati satu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan bernilai satu" sebagai bekal masuk; tanpa bekal itu, pecahan mendekati nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pecahan mendekati satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Pecahan bernilai satu" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Pecahan mendekati satu". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3339,40 +2134,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pecahan mendekati satu secara tepat dalam rangkaian pecahan nol dan mendekati satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pecahan mendekati satu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pecahan mendekati satu secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pecahan mendekati satu dalam pecahan nol dan mendekati satu</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pecahan nol dan mendekati satu ditinjau khusus lewat pecahan mendekati satu</li>
+    <li>Keterampilan menyelesaikan soal "tentukan nilai 6/6" sampai memperoleh kunci 1</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pecahan mendekati satu dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — pecahan mendekati satu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pecahan nol dan mendekati satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan mendekati satu adalah pecahan murni yang pembilangnya hanya sedikit lebih kecil dari penyebutnya, misalnya 9/10 yang kurang 1/10 dari satu. Kedekatannya diukur dari selisih terhadap satu, yaitu (penyebut − pembilang) per penyebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pecahan mendekati satu bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pecahan mendekati satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung kekurangan tiap pecahan dari satu, ubah ke penyebut yang sama bila membandingkan, dan putuskan yang kekurangannya terkecil sebagai yang paling dekat ke satu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pecahan nol dan mendekati satu diambil kasus yang memuat pecahan mendekati satu, lalu pecahan mendekati satu dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pecahan mendekati satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pecahan mendekati satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: mana yang lebih dekat ke satu, 5/6 atau 9/10? Pengerjaan: 5/6 kurang 1/6 dari satu dan 9/10 kurang 1/10; 1/10 lebih kecil dari 1/6, jadi 9/10 lebih dekat ke satu. Latihan: mana yang lebih dekat ke satu, 3/4 atau 7/8? Kunci: 7/8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pecahan nol dan mendekati satu. Ruang subbab sebelumnya ("Pecahan mendekati nol") dan subbab berikutnya ("Membandingkan dua pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pecahan mendekati satu. Materi "Membandingkan dua pecahan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan mendekati nol" sebagai bekal masuk; tanpa bekal itu, pecahan mendekati satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pecahan nol dan mendekati satu dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Pecahan mendekati nol" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Membandingkan dua pecahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3382,43 +2161,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua pecahan secara tepat dalam rangkaian pecahan nol dan mendekati satu. Pada akhir subbab, pembaca sanggup membedakan membandingkan dua pecahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pecahan nol dan mendekati satu.</p>
-
+  <p>Di akhir subbab, pembaca mampu membandingkan dua pecahan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua pecahan dalam pecahan nol dan mendekati satu</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pecahan nol dan mendekati satu yang menjadi perhatian di sini ialah membandingkan dua pecahan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 1/2 dan 6/13" sampai memperoleh kunci 1/2 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan dua pecahan sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (membandingkan dua pecahan) diurai lebih dulu, sebab kekeliruan pada pecahan nol dan mendekati satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan yang pembilangnya mendekati penyebut bernilai mendekati satu. Tekanan subbab ini ada pada membandingkan dua pecahan: Ilustrasinya, 4/6 berarti 4 bagian dari 6 bagian sama besar. Satu gambaran yang hanya dibahas di sini: 4/13 lebih besar daripada 4/14 sebab penyebutnya lebih kecil. Dari gambaran itu pembaca melihat wujud nyata membandingkan dua pecahan dalam bab ini. Satu gambaran yang hanya dibahas di sini: 4/7 lebih besar daripada 4/8 sebab penyebutnya lebih kecil. Dari gambaran itu pembaca melihat wujud nyata membandingkan dua pecahan dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 2/7 lebih besar daripada 2/8 sebab penyebutnya lebih kecil. Keadaan itu dipakai untuk menunjukkan maksud membandingkan dua pecahan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan dua pecahan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan dua pecahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membandingkan dua pecahan dapat dibaca dari contoh: pertama penyebutnya sama, jadi bandingkan pembilangnya; berikutnya 1 melawan 7, sehingga 7/12 lebih besar; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dua pecahan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada membandingkan dua pecahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan dua pecahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dua pecahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 1/2 dan 7/12. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 1 melawan 7, sehingga 7/12 lebih besar. Latihan: bandingkan 1/2 dan 6/13. Kunci: 1/2 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Latihan memakai bilangan lain, antara lain 9 dan 5, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di halaman sekolah, Bagas menjumpai persoalan berikut: bandingkan 2/7 dan 3/7. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 2 melawan 3, sehingga 3/7 lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Di taman dekat rumah, Dedi menjumpai persoalan berikut: bandingkan 5/9 dan 2/3. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 5 melawan 2, sehingga 2/3 lebih besar. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pecahan nol dan mendekati satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pecahan mendekati satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan dua pecahan; sambungan materinya diteruskan pada bab berikutnya, "Kesalahan lazim pada pecahan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pecahan mendekati satu" sebagai bekal masuk; tanpa bekal itu, membandingkan dua pecahan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pecahan nol dan mendekati satu untuk dipakai pada bab berikutnya, "Kesalahan lazim pada pecahan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan dua pecahan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Pecahan mendekati satu" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Kesalahan lazim pada pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan dua pecahan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pecahan nol dan mendekati satu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat membandingkan dua pecahan karena menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3427,7 +2189,7 @@
 <details>
 <summary><h2>Bab 14: Kesalahan lazim pada pecahan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui menjumlahkan penyebut; Tertukar pembilang dan penyebut; Bagian tidak sama besar; Salah membaca lambang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim pada pecahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui menjumlahkan penyebut; Tertukar pembilang dan penyebut; Bagian tidak sama besar; Salah membaca lambang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim pada pecahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlahkan penyebut</h3></summary>
@@ -3435,43 +2197,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlahkan penyebut secara tepat dalam rangkaian kesalahan lazim pada pecahan. Pada akhir subbab, pembaca sanggup membedakan menjumlahkan penyebut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim pada pecahan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjumlahkan penyebut sebagai bekal menguasai kesalahan lazim pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlahkan penyebut dalam kesalahan lazim pada pecahan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok kesalahan lazim pada pecahan ditinjau khusus lewat menjumlahkan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/11, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjumlahkan penyebut, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Unsur istilah yang menyusunnya (menjumlahkan penyebut) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim pada pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menjumlahkan penyebut, pengertian pokok kesalahan lazim pada pecahan perlu ditegaskan lebih dulu. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Ilustrasinya, 5/4 berarti 5 bagian dari 4 bagian sama besar. Sisi khas menjumlahkan penyebut tampak ketika 3/7 berarti 3 bagian dari 7 bagian sama besar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: 6/6 berarti 6 bagian dari 6 bagian sama besar. Dari gambaran itu pembaca melihat wujud nyata menjumlahkan penyebut dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjumlahkan penyebut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjumlahkan penyebut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk menjumlahkan penyebut, langkah yang dilatih ialah: penyebut 9 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/9 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim pada pecahan yang memuat menjumlahkan penyebut: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada menjumlahkan penyebut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjumlahkan penyebut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjumlahkan penyebut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 9 bagian sama besar dan diambil 2 bagian. Pengerjaan: penyebut 9 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/9 kue. Latihan: pada pecahan 3/11, sebutkan pembilang dan penyebutnya. Kunci: 3 dan 11. Angka 9 dan 6 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Wujud lain persoalan yang sama dialami Eko di warung ibu: sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 2 bagian. Pengerjaan: penyebut 7 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/7 kue. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menjumlahkan penyebut tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim pada pecahan. Ruang subbab berikutnya ("Tertukar pembilang dan penyebut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjumlahkan penyebut; pokok "Tertukar pembilang dan penyebut" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlahkan penyebut meletakkan bekal bagi seluruh rangkaian kesalahan lazim pada pecahan. Ke depan, hasilnya diteruskan ke "Tertukar pembilang dan penyebut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Tertukar pembilang dan penyebut". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlahkan penyebut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembaca kerap tergelincir saat menjumlahkan penyebut karena menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3481,44 +2226,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tertukar pembilang dan penyebut secara tepat dalam rangkaian kesalahan lazim pada pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tertukar pembilang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu tertukar pembilang dan penyebut sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tertukar pembilang dalam kesalahan lazim pada pecahan</li>
-    <li>Pokok penyebut pada subbab ini</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kesalahan lazim pada pecahan yang menjadi perhatian di sini ialah tertukar pembilang dan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/3, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tertukar pembilang dan penyebut sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — tertukar pembilang; penyebut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim pada pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tertukar pembilang dan penyebut adalah kesalahan membaca atau menulis pecahan yang membalik kedudukan kedua bilangan, misalnya 3/5 tertulis 5/3. Akibatnya nilai berubah sama sekali: pecahan murni dapat berubah menjadi pecahan lebih dari satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tertukar pembilang dan penyebut diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tertukar pembilang dan penyebut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa bilangan di atas dan di bawah garis terhadap soal, baca keras-keras dengan kata "per", dan betulkan kedudukan yang terbalik sebelum menghitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tertukar pembilang dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada tertukar pembilang dan penyebut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tertukar pembilang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tertukar pembilang dan penyebut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dodi menulis 3/5 sebagai 5/3 untuk menyatakan 3 dari 5 bagian. Pemeriksaan: 5/3 berarti 5 dari 3 bagian dan nilainya lebih dari satu, jadi tertukar; yang benar 3/5. Latihan: tuliskan pecahan untuk 2 dari 7 bagian. Kunci: 2/7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim pada pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjumlahkan penyebut") dan subbab berikutnya ("Bagian tidak sama besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas tertukar pembilang dan penyebut; kelanjutannya pada "Bagian tidak sama besar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlahkan penyebut" sebagai bekal masuk; tanpa bekal itu, tertukar pembilang dan penyebut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bagian tidak sama besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tertukar pembilang dan penyebut sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menjumlahkan penyebut" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Bagian tidak sama besar". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tertukar pembilang dan penyebut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim pada pecahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat tertukar pembilang dan penyebut ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -3528,40 +2255,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bagian tidak sama besar secara tepat dalam rangkaian kesalahan lazim pada pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bagian tidak sama besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup bagian tidak sama besar sebagai bekal menguasai kesalahan lazim pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bagian tidak sama besar dalam kesalahan lazim pada pecahan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti kesalahan lazim pada pecahan yang menjadi perhatian di sini ialah bagian tidak sama besar</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/4, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bagian tidak sama besar, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (bagian tidak sama besar) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim pada pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami bagian tidak sama besar, pengertian pokok kesalahan lazim pada pecahan perlu ditegaskan lebih dulu. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Ilustrasinya, 6/3 berarti 6 bagian dari 3 bagian sama besar. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 3/5 berarti 3 bagian dari 5 bagian sama besar; keadaan tersebut menjadi ciri bagian tidak sama besar pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bagian tidak sama besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bagian tidak sama besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk bagian tidak sama besar, langkah yang dilatih ialah: penyebut 5 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/5 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim pada pecahan yang memuat bagian tidak sama besar: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada bagian tidak sama besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bagian tidak sama besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bagian tidak sama besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 5 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 5 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/5 kue. Latihan: pada pecahan 1/4, sebutkan pembilang dan penyebutnya. Kunci: 3 dan 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 3 dan 7, agar ketepatan langkah pembaca teruji. Di halaman sekolah, Maya menjumpai persoalan berikut: sebuah kue dibagi menjadi 5 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 5 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/5 kue. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Wujud lain persoalan yang sama dialami Maya di taman dekat rumah: sebuah kue dibagi menjadi 2 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang bagian tidak sama besar tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim pada pecahan. Ruang subbab sebelumnya ("Tertukar pembilang dan penyebut") dan subbab berikutnya ("Salah membaca lambang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada bagian tidak sama besar; pokok "Salah membaca lambang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tertukar pembilang dan penyebut" sebagai bekal masuk; tanpa bekal itu, bagian tidak sama besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah membaca lambang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Tertukar pembilang dan penyebut" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Salah membaca lambang". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3571,40 +2282,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah membaca lambang secara tepat dalam rangkaian kesalahan lazim pada pecahan. Pada akhir subbab, pembaca sanggup membedakan salah membaca lambang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim pada pecahan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat salah membaca lambang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah membaca lambang dalam kesalahan lazim pada pecahan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kesalahan lazim pada pecahan ditinjau khusus lewat salah membaca lambang</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 2/7, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah membaca lambang dipahami mengikuti pakem cabang Aritmatika — urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Istilah penyusunnya — salah membaca lambang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim pada pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Tekanan salah membaca lambang menjadi jelas lewat keadaan ini: 5/9 berarti 5 bagian dari 9 bagian sama besar. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab kesalahan lazim pada pecahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah membaca lambang bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah membaca lambang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada salah membaca lambang dapat dibaca dari contoh: pertama penyebut 4 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/4 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim pada pecahan diambil kasus yang memuat salah membaca lambang, lalu salah membaca lambang dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah membaca lambang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah membaca lambang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Di lapangan kampung, Andi diminta menyelesaikan persoalan sebuah kue dibagi menjadi 9 bagian sama besar dan diambil 5 bagian. Cara ia menyelesaikannya tertulis runtut: penyebut 9 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/9 kue. Sebagai latihan mandiri ia kemudian mengerjakan pada pecahan 6/11, sebutkan pembilang dan penyebutnya. Kunci: 6 dan 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim pada pecahan. Ruang subbab sebelumnya ("Bagian tidak sama besar") dan subbab berikutnya ("Cara memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah membaca lambang; kelanjutannya pada "Cara memeriksa" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bagian tidak sama besar" sebagai bekal masuk; tanpa bekal itu, salah membaca lambang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim pada pecahan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Bagian tidak sama besar", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Cara memeriksa". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3614,40 +2309,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa secara tepat dalam rangkaian kesalahan lazim pada pecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat cara memeriksa secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa dalam kesalahan lazim pada pecahan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti kesalahan lazim pada pecahan yang menjadi perhatian di sini ialah cara memeriksa</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memeriksa sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (cara memeriksa) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim pada pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Pada subbab ini tekanan diberikan pada cara memeriksa: Ilustrasinya, 3/9 berarti 3 bagian dari 9 bagian sama besar. Yang membuat subbab ini berdiri sendiri ialah contoh keadaannya: 6/7 berarti 6 bagian dari 7 bagian sama besar, dan keadaan semacam itu tidak muncul pada subbab tetangganya. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 5/5 berarti 5 bagian dari 5 bagian sama besar; keadaan tersebut menjadi ciri cara memeriksa pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memeriksa diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan cara memeriksa berjalan runtut: diawali penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada cara memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 2 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue. Latihan: pada pecahan 1/2, sebutkan pembilang dan penyebutnya. Kunci: 4 dan 8. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 2, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Rudi: sebuah kue dibagi menjadi 11 bagian sama besar dan diambil 5 bagian. Pengerjaan: penyebut 11 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/11 kue. Keadaan tambahan ini memperlihatkan bahwa cara memeriksa bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim pada pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah membaca lambang") dan subbab berikutnya ("penerapan Menjumlahkan penyebut pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cara memeriksa; kelanjutannya pada "penerapan Menjumlahkan penyebut pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah membaca lambang" sebagai bekal masuk; tanpa bekal itu, cara memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menjumlahkan penyebut pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memeriksa sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Salah membaca lambang" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Menjumlahkan penyebut pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3657,43 +2336,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menjumlahkan penyebut pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim pada pecahan. Pada akhir subbab, pembaca sanggup membedakan penerapan Menjumlahkan penyebut pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim pada pecahan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Menjumlahkan penyebut pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan kesalahan lazim pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menjumlahkan penyebut pada soal sehari-hari dalam kesalahan lazim pada pecahan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti kesalahan lazim pada pecahan yang menjadi perhatian di sini ialah penerapan Menjumlahkan penyebut pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/8, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Menjumlahkan penyebut pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — penerapan Menjumlahkan penyebut pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim pada pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam rangkaian kesalahan lazim pada pecahan, subbab penerapan Menjumlahkan penyebut pada soal sehari-hari bertumpu pada pengertian berikut. Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Wujudnya terlihat ketika 5/6 berarti 5 bagian dari 6 bagian sama besar; dari wujud itu pembaca menangkap tekanan khas subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Menjumlahkan penyebut pada soal sehari-hari diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Menjumlahkan penyebut pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengerjaan penerapan Menjumlahkan penyebut pada soal sehari-hari berjalan runtut: diawali penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Menjumlahkan penyebut pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada penerapan Menjumlahkan penyebut pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Menjumlahkan penyebut pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Menjumlahkan penyebut pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Nina berada di pasar pagi dan menjumpai persoalan sebuah kue dibagi menjadi 2 bagian sama besar dan diambil 1 bagian. Ia menanganinya selangkah demi selangkah: penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue. Sesudah berhasil, ia berlatih sendiri dengan soal pada pecahan 1/2, sebutkan pembilang dan penyebutnya. Jawaban yang benar: 4 dan 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim pada pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memeriksa") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menjumlahkan penyebut pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memeriksa" sebagai bekal masuk; tanpa bekal itu, penerapan Menjumlahkan penyebut pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Menjumlahkan penyebut pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Cara memeriksa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Menjumlahkan penyebut pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan lazim pada pecahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem garis bilangan bulat: suhu, utang, dan kedalaman, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Menjumlahkan penyebut pada soal sehari-hari ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3703,43 +2365,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut secara tepat dalam rangkaian kesalahan lazim pada pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dengan tepat, sebagai bagian dari penguasaan kesalahan lazim pada pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dalam kesalahan lazim pada pecahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama kesalahan lazim pada pecahan dibedah dari sisi pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim pada pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pemeriksaan hasil pekerjaan tentang menjumlahkan penyebut membuktikan bahwa menjumlahkan penyebut adalah kesalahan: penyebut menyatakan ukuran potong dan tidak bertambah ketika potong digabungkan. Pemeriksaan memakai gambar atau penjumlahan pembilang yang benar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis pengerjaan yang diperiksa, hitung ulang dengan menjumlahkan pembilang saja pada penyebut yang sama, dan tunjukkan letak kesalahan pada penyebut yang ikut dijumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim pada pecahan diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut, lalu pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 1/4 + 1/4 = 2/8. Pengerjaan: hasil itu salah karena penyebut ikut dijumlahkan; yang benar 1/4 + 1/4 = 2/4 = 1/2, dua potong seperempat membentuk setengah. Latihan: periksa 1/3 + 1/3 = 2/6. Kunci: salah, yang benar 2/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim pada pecahan. Ruang subbab sebelumnya ("penerapan Menjumlahkan penyebut pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut; sambungan materinya diteruskan pada bab berikutnya, "Membaca diagram pecahan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Menjumlahkan penyebut pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim pada pecahan untuk dipakai pada bab berikutnya, "Membaca diagram pecahan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim pada pecahan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "penerapan Menjumlahkan penyebut pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Membaca diagram pecahan". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Menjumlahkan penyebut ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3748,7 +2393,7 @@
 <details>
 <summary><h2>Bab 15: Membaca diagram pecahan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui diagram lingkaran sederhana; Mengarsir sesuai perintah; Memilih jawaban benar; Memeriksa arsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca diagram pecahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui diagram lingkaran sederhana; Mengarsir sesuai perintah; Memilih jawaban benar; Memeriksa arsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca diagram pecahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Diagram lingkaran sederhana</h3></summary>
@@ -3756,40 +2401,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram lingkaran sederhana secara tepat dalam rangkaian membaca diagram pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram lingkaran sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat diagram lingkaran sederhana secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok diagram lingkaran sederhana dalam membaca diagram pecahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti membaca diagram pecahan yang menjadi perhatian di sini ialah diagram lingkaran sederhana</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 6 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram lingkaran sederhana, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (diagram lingkaran sederhana) diurai lebih dulu, sebab kekeliruan pada membaca diagram pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Diagram lingkaran sederhana membagi lingkaran menjadi beberapa bagian sama besar; tiap bagian mewakili satu kelompok. Pecahan kelompok dibaca sebagai banyak bagian kelompok dibagi banyak seluruh bagian lingkaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram lingkaran sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram lingkaran sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung banyak seluruh potong lingkaran, hitung potong kelompok yang ditanyakan, tuliskan pecahannya, dan sederhanakan bila pembilang dan penyebut mempunyai pembagi bersama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca diagram pecahan yang memuat diagram lingkaran sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada diagram lingkaran sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram lingkaran sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram lingkaran sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: diagram lingkaran 8 bagian menunjukkan 3 bagian untuk penggemar sepak bola. Pengerjaan: pecahannya 3/8 dari seluruh penggemar. Latihan: berapa pecahan untuk 2 bagian dari 8? Kunci: 2/8 = 1/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca diagram pecahan. Ruang subbab berikutnya ("Mengarsir sesuai perintah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya diagram lingkaran sederhana. Materi "Mengarsir sesuai perintah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram lingkaran sederhana meletakkan bekal bagi seluruh rangkaian membaca diagram pecahan. Ke depan, hasilnya diteruskan ke "Mengarsir sesuai perintah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mengarsir sesuai perintah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3799,43 +2428,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengarsir sesuai perintah secara tepat dalam rangkaian membaca diagram pecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengarsir sesuai perintah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mengarsir sesuai perintah dengan tepat, sebagai bagian dari penguasaan membaca diagram pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengarsir sesuai perintah dalam membaca diagram pecahan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama membaca diagram pecahan dibedah dari sisi mengarsir sesuai perintah</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengarsir sesuai perintah, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (mengarsir sesuai perintah) diurai lebih dulu, sebab kekeliruan pada membaca diagram pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengarsir sesuai perintah berarti mewarnai banyak bagian yang sama dengan pembilang pecahan yang diminta dari seluruh bagian gambar. Banyak bagian gambar harus sama dengan penyebut atau kelipatannya agar arsiran tepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengarsir sesuai perintah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengarsir sesuai perintah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Baca pecahan perintah, hitung seluruh bagian gambar, tentukan banyak bagian yang diarsir dari pembilang (disesuaikan kelipatannya), arsir, dan hitung ulang bagian terarsir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca diagram pecahan yang memuat mengarsir sesuai perintah: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada mengarsir sesuai perintah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengarsir sesuai perintah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengarsir sesuai perintah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: arsirlah 5/6 pada persegi yang terbagi 6 kotak sama besar. Pengerjaan: penyebut 6 sesuai banyak kotak; arsir 5 kotak dan biarkan 1 kosong. Latihan: berapa kotak yang diarsir untuk 3/4 pada gambar 8 kotak? Kunci: 6 kotak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca diagram pecahan. Ruang subbab sebelumnya ("Diagram lingkaran sederhana") dan subbab berikutnya ("Memilih jawaban benar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengarsir sesuai perintah; kelanjutannya pada "Memilih jawaban benar" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram lingkaran sederhana" sebagai bekal masuk; tanpa bekal itu, mengarsir sesuai perintah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih jawaban benar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Diagram lingkaran sederhana" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memilih jawaban benar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengarsir sesuai perintah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengarsir sesuai perintah ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3845,40 +2457,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih jawaban benar secara tepat dalam rangkaian membaca diagram pecahan. Pada akhir subbab, pembaca sanggup membedakan memilih jawaban benar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca diagram pecahan.</p>
-
+  <p>Di akhir subbab, pembaca mampu memilih jawaban benar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih jawaban benar dalam membaca diagram pecahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok membaca diagram pecahan ditinjau khusus lewat memilih jawaban benar</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 6/13, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 6 dan 13</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih jawaban benar dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — memilih jawaban benar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca diagram pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami memilih jawaban benar, pengertian pokok membaca diagram pecahan perlu ditegaskan lebih dulu. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Ilustrasinya, 5/4 berarti 5 bagian dari 4 bagian sama besar. Pembeda nyatanya terletak pada keadaan berikut: 4/5 berarti 4 bagian dari 5 bagian sama besar. Keadaan itu dipakai untuk menunjukkan maksud memilih jawaban benar secara khusus. Catatan pembeda subbab ini: 2/8 berarti 2 bagian dari 8 bagian sama besar; gambaran itu menegaskan sisi memilih jawaban benar yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih jawaban benar bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih jawaban benar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memilih jawaban benar dapat dibaca dari contoh: pertama penyebut 11 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/11 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca diagram pecahan diambil kasus yang memuat memilih jawaban benar, lalu memilih jawaban benar dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih jawaban benar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih jawaban benar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 11 bagian sama besar dan diambil 5 bagian. Pengerjaan: penyebut 11 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/11 kue. Latihan: pada pecahan 6/13, sebutkan pembilang dan penyebutnya. Kunci: 6 dan 13. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 9 dan 5, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari pasar pagi yang melibatkan Putri: sebuah kue dibagi menjadi 3 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue. Keadaan tambahan ini memperlihatkan bahwa memilih jawaban benar bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca diagram pecahan. Ruang subbab sebelumnya ("Mengarsir sesuai perintah") dan subbab berikutnya ("Memeriksa arsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memilih jawaban benar. Materi "Memeriksa arsiran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengarsir sesuai perintah" sebagai bekal masuk; tanpa bekal itu, memilih jawaban benar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membaca diagram pecahan dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Mengarsir sesuai perintah", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa arsiran". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3888,43 +2484,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arsiran secara tepat dalam rangkaian membaca diagram pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arsiran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa arsiran sebagai bekal menguasai membaca diagram pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa arsiran dalam membaca diagram pecahan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok membaca diagram pecahan ditinjau khusus lewat memeriksa arsiran</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/2, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 6 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arsiran sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — memeriksa arsiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca diagram pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada memeriksa arsiran: Ilustrasinya, 5/4 berarti 5 bagian dari 4 bagian sama besar. Satu gambaran yang hanya dibahas di sini: 4/9 berarti 4 bagian dari 9 bagian sama besar. Dari gambaran itu pembaca melihat wujud nyata memeriksa arsiran dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arsiran diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arsiran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memeriksa arsiran, langkah yang dilatih ialah: penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arsiran dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada memeriksa arsiran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arsiran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arsiran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 2 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue. Latihan: pada pecahan 1/2, sebutkan pembilang dan penyebutnya. Kunci: 6 dan 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 4, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membaca diagram pecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih jawaban benar") dan subbab berikutnya ("Menjelaskan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa arsiran. Materi "Menjelaskan hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih jawaban benar" sebagai bekal masuk; tanpa bekal itu, memeriksa arsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arsiran sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memilih jawaban benar" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menjelaskan hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa arsiran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca diagram pecahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir saat memeriksa arsiran karena menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -3934,40 +2513,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan hasil secara tepat dalam rangkaian membaca diagram pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjelaskan hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjelaskan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan hasil dalam membaca diagram pecahan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama membaca diagram pecahan dibedah dari sisi menjelaskan hasil</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/9, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjelaskan hasil, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menjelaskan hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca diagram pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Pada subbab ini tekanan diberikan pada menjelaskan hasil: Ilustrasinya, 4/4 berarti 4 bagian dari 4 bagian sama besar. Catatan pembeda subbab ini: 5/3 berarti 5 bagian dari 3 bagian sama besar; gambaran itu menegaskan sisi menjelaskan hasil yang tidak ditekankan subbab lain. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 2/7 berarti 2 bagian dari 7 bagian sama besar; keadaan tersebut menjadi ciri menjelaskan hasil pada bab ini. Catatan pembeda subbab ini: 6/7 berarti 6 bagian dari 7 bagian sama besar; gambaran itu menegaskan sisi menjelaskan hasil yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjelaskan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjelaskan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur menjelaskan hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebut 7 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/7 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca diagram pecahan yang memuat menjelaskan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menjelaskan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjelaskan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjelaskan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 4 bagian. Pengerjaan: penyebut 7 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/7 kue. Latihan: pada pecahan 5/9, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 9. Angka 8 dan 2 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin. Di warung ibu, Eko menjumpai persoalan berikut: sebuah kue dibagi menjadi 5 bagian sama besar dan diambil 2 bagian. Pengerjaan: penyebut 5 menyatakan banyak bagian sama besar, pembilang 2 menyatakan yang diambil, jadi yang diambil 2/5 kue. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari warung ibu yang melibatkan Joko: sebuah kue dibagi menjadi 13 bagian sama besar dan diambil 6 bagian. Pengerjaan: penyebut 13 menyatakan banyak bagian sama besar, pembilang 6 menyatakan yang diambil, jadi yang diambil 6/13 kue. Keadaan tambahan ini memperlihatkan bahwa menjelaskan hasil bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca diagram pecahan. Ruang subbab sebelumnya ("Memeriksa arsiran") dan subbab berikutnya ("penerapan Diagram lingkaran sederhana pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan hasil; kelanjutannya pada "penerapan Diagram lingkaran sederhana pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arsiran" sebagai bekal masuk; tanpa bekal itu, menjelaskan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Diagram lingkaran sederhana pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memeriksa arsiran", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Diagram lingkaran sederhana pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -3977,43 +2540,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Diagram lingkaran sederhana pada soal sehari-hari secara tepat dalam rangkaian membaca diagram pecahan. Pada akhir subbab, pembaca sanggup membedakan penerapan Diagram lingkaran sederhana pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca diagram pecahan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Diagram lingkaran sederhana pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Diagram lingkaran sederhana pada soal sehari-hari dalam membaca diagram pecahan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pecahan kegemaran membaca pada diagram lingkaran serta banyak siswanya dari 24 anak</li>
+    <li>Keterampilan mengalikan pecahan bagian diagram dengan banyak seluruh data</li>
+    <li>Kebiasaan menyederhanakan pecahan diagram sebelum menghitung banyak anggota kelompoknya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Diagram lingkaran sederhana pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (penerapan Diagram lingkaran sederhana pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada membaca diagram pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Diagram lingkaran dalam soal sehari-hari membagi lingkaran menjadi bagian sama besar yang mewakili kelompok data, misalnya kegemaran siswa. Pecahan tiap kelompok dibaca dari banyak bagian kelompok terhadap seluruh bagian lingkaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Diagram lingkaran sederhana pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Diagram lingkaran sederhana pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung seluruh bagian lingkaran dan bagian kelompok yang ditanyakan, tuliskan pecahannya, lalu kalikan dengan banyak seluruh data bila yang ditanya banyak orangnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Diagram lingkaran sederhana pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada penerapan Diagram lingkaran sederhana pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Diagram lingkaran sederhana pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Diagram lingkaran sederhana pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: diagram 4 bagian sama besar menunjukkan 1 bagian untuk kegemaran membaca dari 24 siswa. Pengerjaan: pecahannya 1/4; banyak siswa 1/4 × 24 = 6 anak. Latihan: berapa siswa untuk 1/3 bagian dari 24 siswa? Kunci: 8 anak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca diagram pecahan. Ruang subbab sebelumnya ("Menjelaskan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Diagram lingkaran sederhana pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Membandingkan dengan setengah".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Diagram lingkaran sederhana pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca diagram pecahan untuk dipakai pada bab berikutnya, "Membandingkan dengan setengah". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Diagram lingkaran sederhana pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menjelaskan hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Membandingkan dengan setengah". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Diagram lingkaran sederhana pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca diagram pecahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas diagram lingkaran ini ialah membaca banyak bagian terarsir sebagai banyak siswa tanpa mengalikannya ke total data. Pada diagram membaca, pecahannya 1/4 dan totalnya 24, jadi jawabannya 6 anak, bukan 1 anak.</p>
+  
+  
 
   </details>
 
@@ -4022,7 +2569,7 @@
 <details>
 <summary><h2>Bab 16: Membandingkan dengan setengah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui lebih dari setengah; Kurang dari setengah; Pembanding cepat; Mengurutkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dengan setengah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui lebih dari setengah; Kurang dari setengah; Pembanding cepat; Mengurutkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dengan setengah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Lebih dari setengah</h3></summary>
@@ -4030,40 +2577,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lebih dari setengah secara tepat dalam rangkaian membandingkan dengan setengah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lebih dari setengah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil lebih dari setengah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lebih dari setengah dalam membandingkan dengan setengah</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok membandingkan dengan setengah ditinjau khusus lewat lebih dari setengah</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 2/5 dan 1/3" sampai memperoleh kunci 2/5 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lebih dari setengah dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — lebih dari setengah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan setengah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Tekanan subbab ini ada pada lebih dari setengah: Ilustrasinya, 4/13 lebih besar daripada 4/14 sebab penyebutnya lebih kecil. Pembeda nyatanya terletak pada keadaan berikut: 4/9 lebih besar daripada 4/10 sebab penyebutnya lebih kecil. Keadaan itu dipakai untuk menunjukkan maksud lebih dari setengah secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lebih dari setengah bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lebih dari setengah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk lebih dari setengah, langkah yang dilatih ialah: penyebutnya sama, jadi bandingkan pembilangnya; dilanjutkan 2 melawan 3, sehingga 3/5 lebih besar; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan setengah diambil kasus yang memuat lebih dari setengah, lalu lebih dari setengah dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lebih dari setengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lebih dari setengah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 2/5 dan 3/5. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 2 melawan 3, sehingga 3/5 lebih besar. Latihan: bandingkan 2/5 dan 1/3. Kunci: 2/5 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Latihan memakai bilangan lain, antara lain 9 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan setengah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kurang dari setengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada lebih dari setengah; pokok "Kurang dari setengah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lebih dari setengah meletakkan bekal bagi seluruh rangkaian membandingkan dengan setengah. Ke depan, hasilnya diteruskan ke "Kurang dari setengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dengan setengah dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Kurang dari setengah". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4073,43 +2604,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurang dari setengah secara tepat dalam rangkaian membandingkan dengan setengah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kurang dari setengah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil kurang dari setengah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kurang dari setengah dalam membandingkan dengan setengah</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti membandingkan dengan setengah yang menjadi perhatian di sini ialah kurang dari setengah</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 3/7 dan 2/5" sampai memperoleh kunci 3/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kurang dari setengah dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — kurang dari setengah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dengan setengah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Dalam subbab ini pengertian tersebut difokuskan pada kurang dari setengah: Ilustrasinya, 4/11 lebih besar daripada 4/12 sebab penyebutnya lebih kecil. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 6/9 lebih besar daripada 6/10 sebab penyebutnya lebih kecil; keadaan tersebut menjadi ciri kurang dari setengah pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kurang dari setengah bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kurang dari setengah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur kurang dari setengah mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebutnya sama, jadi bandingkan pembilangnya; sesudah itu 3 melawan 1, sehingga 1/2 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan setengah diambil kasus yang memuat kurang dari setengah, lalu kurang dari setengah dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kurang dari setengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kurang dari setengah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 3/7 dan 1/2. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 3 melawan 1, sehingga 1/2 lebih besar. Latihan: bandingkan 3/7 dan 2/5. Kunci: 3/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Latihan memakai bilangan lain, antara lain 7 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan setengah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lebih dari setengah") dan subbab berikutnya ("Pembanding cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas kurang dari setengah; kelanjutannya pada "Pembanding cepat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lebih dari setengah" sebagai bekal masuk; tanpa bekal itu, kurang dari setengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembanding cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dengan setengah dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Lebih dari setengah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Pembanding cepat". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kurang dari setengah, kekeliruan khas pembaca adalah tertukar antara kurang dari setengah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat kurang dari setengah ialah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4119,40 +2633,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembanding cepat secara tepat dalam rangkaian membandingkan dengan setengah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembanding cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pembanding cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembanding cepat dalam membandingkan dengan setengah</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti membandingkan dengan setengah yang menjadi perhatian di sini ialah pembanding cepat</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 5/12 dan 5/13" sampai memperoleh kunci 5/12 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembanding cepat, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — pembanding cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan setengah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami pembanding cepat, pengertian pokok membandingkan dengan setengah perlu ditegaskan lebih dulu. Pecahan berpenyebut sama dibandingkan dari pembilangnya; pecahan berpembilang sama yang penyebutnya lebih kecil justru lebih besar. Ilustrasinya, 5/11 lebih besar daripada 5/12 sebab penyebutnya lebih kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembanding cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembanding cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada pembanding cepat dapat dibaca dari contoh: pertama penyebutnya sama, jadi bandingkan pembilangnya; berikutnya 5 melawan 1, sehingga 1/2 lebih besar; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan setengah yang memuat pembanding cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada pembanding cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembanding cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembanding cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 5/12 dan 1/2. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 5 melawan 1, sehingga 1/2 lebih besar. Latihan: bandingkan 5/12 dan 5/13. Kunci: 5/12 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan setengah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kurang dari setengah") dan subbab berikutnya ("Mengurutkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya pembanding cepat. Materi "Mengurutkan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurang dari setengah" sebagai bekal masuk; tanpa bekal itu, pembanding cepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurutkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Kurang dari setengah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengurutkan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4162,43 +2660,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurutkan secara tepat dalam rangkaian membandingkan dengan setengah. Pada akhir subbab, pembaca sanggup membedakan mengurutkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dengan setengah.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengurutkan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurutkan dalam membandingkan dengan setengah</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok membandingkan dengan setengah ditinjau khusus lewat mengurutkan</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 4/13 dan 2/7" sampai memperoleh kunci 4/13 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengurutkan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — mengurutkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan setengah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Tekanan subbab ini ada pada mengurutkan: Ilustrasinya, 5/8 lebih besar daripada 5/9 sebab penyebutnya lebih kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengurutkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengurutkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur mengurutkan mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebutnya sama, jadi bandingkan pembilangnya; sesudah itu 4 melawan 5, sehingga 5/13 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan setengah yang memuat mengurutkan: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada mengurutkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengurutkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengurutkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 4/13 dan 5/13. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 4 melawan 5, sehingga 5/13 lebih besar. Latihan: bandingkan 4/13 dan 2/7. Kunci: 4/13 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Perhatikan bahwa latihan tidak memakai bilangan contoh; angka seperti 9 dan 8 menuntut pengerjaan baru dari awal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dengan setengah. Ruang subbab sebelumnya ("Pembanding cepat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengurutkan. Materi "Memeriksa hasil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembanding cepat" sebagai bekal masuk; tanpa bekal itu, mengurutkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Pembanding cepat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa hasil". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurutkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengurutkan ialah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4208,43 +2689,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan dengan setengah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan dengan setengah</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti membandingkan dengan setengah yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Keterampilan menyelesaikan soal "bandingkan 2/7 dan 1/4" sampai memperoleh kunci 2/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada membandingkan dengan setengah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Setengah adalah pembanding cepat: pecahan di atas atau di bawah setengah terlihat dari dua kali pembilang terhadap penyebut. Tekanan subbab ini ada pada memeriksa hasil: Ilustrasinya, 6/14 lebih besar daripada 6/15 sebab penyebutnya lebih kecil. Satu gambaran yang hanya dibahas di sini: 3/6 lebih besar daripada 3/7 sebab penyebutnya lebih kecil. Dari gambaran itu pembaca melihat wujud nyata memeriksa hasil dalam bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur memeriksa hasil mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebutnya sama, jadi bandingkan pembilangnya; sesudah itu 2 melawan 3, sehingga 3/7 lebih besar; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan setengah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 2/7 dan 3/7. Pengerjaan: penyebutnya sama, jadi bandingkan pembilangnya; 2 melawan 3, sehingga 3/7 lebih besar. Latihan: bandingkan 2/7 dan 1/4. Kunci: 2/7 lebih besar, sebab pembilang sama dan penyebutnya lebih kecil. Angka 6 dan 4 pada latihan sengaja dipilih berbeda dari contoh, jadi jawaban harus dihitung sendiri dan tidak cukup disalin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dengan setengah. Ruang subbab sebelumnya ("Mengurutkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa hasil; sambungan materinya diteruskan pada bab berikutnya, "Proyek membagi benda".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurutkan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dengan setengah untuk dipakai pada bab berikutnya, "Proyek membagi benda". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan membandingkan dengan setengah dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Mengurutkan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Proyek membagi benda". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat memeriksa hasil ialah menyatakan 1/4 lebih besar dari 1/3 karena 4 lebih besar dari 3. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4253,7 +2717,7 @@
 <details>
 <summary><h2>Bab 17: Proyek membagi benda</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi kertas; Membagi tali; Membagi air; Menyajikan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek membagi benda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui membagi kertas; Membagi tali; Membagi air; Menyajikan hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proyek membagi benda sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membagi kertas</h3></summary>
@@ -4261,43 +2725,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi kertas secara tepat dalam rangkaian proyek membagi benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membagi kertas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membagi kertas secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi kertas dalam proyek membagi benda</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok proyek membagi benda ditinjau khusus lewat membagi kertas</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/11, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membagi kertas dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — membagi kertas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek membagi benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membagi kertas, pengertian pokok proyek membagi benda perlu ditegaskan lebih dulu. Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Ilustrasinya, 2/3 berarti 2 bagian dari 3 bagian sama besar. Catatan pembeda subbab ini: 5/6 berarti 5 bagian dari 6 bagian sama besar; gambaran itu menegaskan sisi membagi kertas yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membagi kertas bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membagi kertas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada membagi kertas dapat dibaca dari contoh: pertama penyebut 9 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/9 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek membagi benda diambil kasus yang memuat membagi kertas, lalu membagi kertas dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membagi kertas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membagi kertas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 9 bagian sama besar dan diambil 4 bagian. Pengerjaan: penyebut 9 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/9 kue. Latihan: pada pecahan 5/11, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 11. Latihan memakai bilangan lain, antara lain 3 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Sebagai variasi, bayangkan Putri di halaman sekolah menghadapi keadaan ini: sebuah kue dibagi menjadi 2 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 2 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/2 kue. Keadaan keseharian semacam itu sengaja dipilih agar membagi kertas terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek membagi benda dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Membagi tali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membagi kertas. Materi "Membagi tali" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membagi kertas meletakkan bekal bagi seluruh rangkaian proyek membagi benda. Ke depan, hasilnya diteruskan ke "Membagi tali", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek membagi benda dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Membagi tali". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membagi kertas, kekeliruan khas pembaca adalah tertukar antara membagi kertas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada membagi kertas ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4307,43 +2754,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi tali secara tepat dalam rangkaian proyek membagi benda. Pada akhir subbab, pembaca sanggup membedakan membagi tali dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek membagi benda.</p>
-
+  <p>Di akhir subbab, pembaca mampu membagi tali sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi tali dalam proyek membagi benda</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti proyek membagi benda yang menjadi perhatian di sini ialah membagi tali</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 4/11, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membagi tali sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Istilah penyusunnya — membagi tali — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proyek membagi benda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Membagi tali berarti memotong tali menjadi beberapa potong sama panjang; tiap potong adalah pecahan dari panjang tali semula. Panjang tiap potong diperoleh dengan membagi panjang tali dengan banyak potongan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membagi tali diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membagi tali pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tentukan panjang tali dan banyak potongan yang diinginkan, bagi panjang itu rata, nyatakan tiap potong sebagai pecahan dan dalam sentimeter, lalu periksa dengan menggabungkan kembali seluruh potong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membagi tali dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada membagi tali, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membagi tali yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membagi tali dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tali 1 meter dibagi 4 potong sama panjang. Pengerjaan: tiap potong 1/4 meter, yaitu 25 sentimeter; empat potong digabung 4 × 25 = 100 sentimeter kembali 1 meter. Latihan: tali 2 meter dibagi 4 potong sama panjang; berapa panjang tiap potong? Kunci: 1/2 meter atau 50 sentimeter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek membagi benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi kertas") dan subbab berikutnya ("Membagi air") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membagi tali; kelanjutannya pada "Membagi air" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi kertas" sebagai bekal masuk; tanpa bekal itu, membagi tali kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membagi air", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membagi tali sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Membagi kertas", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Membagi air". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membagi tali rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek membagi benda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada membagi tali ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Obatnya, pengerjaan pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -4353,43 +2783,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi air secara tepat dalam rangkaian proyek membagi benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membagi air dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membagi air secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membagi air dalam proyek membagi benda</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok proyek membagi benda ditinjau khusus lewat membagi air</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 7/16, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 7 dan 16</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membagi air sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — membagi air — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek membagi benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Dalam subbab ini pengertian tersebut difokuskan pada membagi air: Ilustrasinya, 5/8 berarti 5 bagian dari 8 bagian sama besar. Pembeda nyatanya terletak pada keadaan berikut: 5/6 berarti 5 bagian dari 6 bagian sama besar. Keadaan itu dipakai untuk menunjukkan maksud membagi air secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membagi air diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membagi air pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membagi air, langkah yang dilatih ialah: penyebut 7 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/7 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membagi air dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada membagi air, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membagi air yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membagi air dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 7 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/7 kue. Latihan: pada pecahan 7/16, sebutkan pembilang dan penyebutnya. Kunci: 7 dan 16. Latihan memakai bilangan lain, antara lain 4 dan 7, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari kelas seusai pelajaran yang melibatkan Nina: sebuah kue dibagi menjadi 11 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 11 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/11 kue. Keadaan tambahan ini memperlihatkan bahwa membagi air bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek membagi benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi tali") dan subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membagi air; kelanjutannya pada "Menyajikan hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi tali" sebagai bekal masuk; tanpa bekal itu, membagi air kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membagi air sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membagi tali" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menyajikan hasil". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membagi air rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek membagi benda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat membagi air ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4399,40 +2812,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian proyek membagi benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyajikan hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menyajikan hasil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyajikan hasil dalam proyek membagi benda</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok proyek membagi benda ditinjau khusus lewat menyajikan hasil</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/11, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyajikan hasil, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menyajikan hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek membagi benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Dalam subbab ini pengertian tersebut difokuskan pada menyajikan hasil: Ilustrasinya, 5/9 berarti 5 bagian dari 9 bagian sama besar. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 2/8 berarti 2 bagian dari 8 bagian sama besar; keadaan tersebut menjadi ciri menyajikan hasil pada bab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyajikan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyajikan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan menyajikan hasil berjalan runtut: diawali penyebut 9 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/9 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proyek membagi benda yang memuat menyajikan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyajikan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyajikan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyajikan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 9 bagian sama besar dan diambil 4 bagian. Pengerjaan: penyebut 9 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/9 kue. Latihan: pada pecahan 5/11, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 11. Latihan memakai bilangan lain, antara lain 9 dan 4, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Satu lagi keadaan dari halaman sekolah yang melibatkan Bagas: sebuah kue dibagi menjadi 13 bagian sama besar dan diambil 4 bagian. Pengerjaan: penyebut 13 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/13 kue. Keadaan tambahan ini memperlihatkan bahwa menyajikan hasil bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek membagi benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membagi air") dan subbab berikutnya ("Memeriksa ketepatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menyajikan hasil; kelanjutannya pada "Memeriksa ketepatan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi air" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketepatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Membagi air" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa ketepatan". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4442,40 +2839,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketepatan secara tepat dalam rangkaian proyek membagi benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa ketepatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa ketepatan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa ketepatan dalam proyek membagi benda</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti proyek membagi benda yang menjadi perhatian di sini ialah memeriksa ketepatan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 2/7, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketepatan dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa ketepatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proyek membagi benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Pada subbab memeriksa ketepatan, pengertian bab proyek membagi benda itu dipakai dalam keadaan khusus: 3/4 berarti 3 bagian dari 4 bagian sama besar. Keadaan tersebut menunjukkan sisi yang menjadi tekanan subbab ini dan tidak dibahas oleh subbab tetangganya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketepatan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketepatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada memeriksa ketepatan dapat dibaca dari contoh: pertama penyebut 4 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/4 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proyek membagi benda diambil kasus yang memuat memeriksa ketepatan, lalu memeriksa ketepatan dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketepatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketepatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh dalam kisah: Rudi berada di perpustakaan kecil dan menjumpai persoalan sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 4 bagian. Ia menanganinya selangkah demi selangkah: penyebut 7 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/7 kue. Sesudah berhasil, ia berlatih sendiri dengan soal pada pecahan 5/9, sebutkan pembilang dan penyebutnya. Jawaban yang benar: 5 dan 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proyek membagi benda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("penerapan Membagi kertas pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa ketepatan; pokok "penerapan Membagi kertas pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa ketepatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Membagi kertas pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan proyek membagi benda dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menyajikan hasil", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "penerapan Membagi kertas pada soal sehari-hari". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4485,43 +2866,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Membagi kertas pada soal sehari-hari secara tepat dalam rangkaian proyek membagi benda. Pada akhir subbab, pembaca sanggup membedakan penerapan Membagi kertas pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proyek membagi benda.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Membagi kertas pada soal sehari-hari sebagai bekal menguasai proyek membagi benda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Membagi kertas pada soal sehari-hari dalam proyek membagi benda</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Lipatan kertas yang dipotong untuk rantai hiasan dan pecahannya dari seluruh lipatan</li>
+    <li>Keterampilan menyatakan sisa lipatan yang tidak terpakai sebagai pelengkap menuju satu lembar</li>
+    <li>Kebiasaan memeriksa lipatan sama besar sebelum pecahannya dihitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Membagi kertas pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (penerapan Membagi kertas pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada proyek membagi benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada penerapannya di kelas, membagi kertas tampak ketika selembar kertas dilipat untuk rantai hiasan: sebagian lipatan dipotong menjadi rantai dan sisanya disimpan. Pecahan yang terpakai dibaca dari lipatan yang dibuka untuk dipotong.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Membagi kertas pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Membagi kertas pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lipat kertas menjadi bagian sama besar, tandai lipatan yang akan dipotong, hitung pecahannya terhadap seluruh lipatan, dan sebutkan sisa lipatan yang tidak terpakai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Membagi kertas pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada penerapan Membagi kertas pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Membagi kertas pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Membagi kertas pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: kertas dilipat menjadi 4 bagian sama besar dan 3 bagian dipotong untuk rantai. Pengerjaan: yang terpakai 3/4 kertas, tersisa 1/4. Latihan: 5 lipatan dipotong dari 6 lipatan sama besar. Kunci: 5/6 kertas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proyek membagi benda. Ruang subbab sebelumnya ("Memeriksa ketepatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Membagi kertas pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji pemahaman arti pecahan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketepatan" sebagai bekal masuk; tanpa bekal itu, penerapan Membagi kertas pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proyek membagi benda untuk dipakai pada bab berikutnya, "Menguji pemahaman arti pecahan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Membagi kertas pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa ketepatan" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji pemahaman arti pecahan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Membagi kertas pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proyek membagi benda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas melipat kertas ini ialah menghitung lipatan yang terlipat tidak sama besar seolah pecahan, padahal pecahan menuntut lipatan persis berimpit. Lipatan 3 dari 4 yang sama besar barulah sah disebut 3/4 kertas.</p>
+  
+  
 
   </details>
 
@@ -4530,7 +2895,7 @@
 <details>
 <summary><h2>Bab 18: Menguji pemahaman arti pecahan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui soal cepat; Soal bergambar; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pemahaman arti pecahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Pecahan sebagai Bagian dari Keseluruhan" (Bidang Matematika, cabang Aritmatika, kelompok 04. Pecahan). Isi bab bergerak melalui soal cepat; Soal bergambar; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji pemahaman arti pecahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Soal cepat</h3></summary>
@@ -4538,40 +2903,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cepat secara tepat dalam rangkaian menguji pemahaman arti pecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cepat dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti menguji pemahaman arti pecahan yang menjadi perhatian di sini ialah soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 1/3, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 4 dan 12</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cepat, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Unsur istilah yang menyusunnya (soal cepat) diurai lebih dulu, sebab kekeliruan pada menguji pemahaman arti pecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada soal cepat: Ilustrasinya, 5/5 berarti 5 bagian dari 5 bagian sama besar. Catatan pembeda subbab ini: 4/4 berarti 4 bagian dari 4 bagian sama besar; gambaran itu menegaskan sisi soal cepat yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk soal cepat, langkah yang dilatih ialah: penyebut 10 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/10 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji pemahaman arti pecahan yang memuat soal cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada soal cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 10 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 10 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/10 kue. Latihan: pada pecahan 1/3, sebutkan pembilang dan penyebutnya. Kunci: 4 dan 12. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 4 dan 6, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji pemahaman arti pecahan. Ruang subbab berikutnya ("Soal bergambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal cepat; pokok "Soal bergambar" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cepat meletakkan bekal bagi seluruh rangkaian menguji pemahaman arti pecahan. Ke depan, hasilnya diteruskan ke "Soal bergambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Soal bergambar". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4581,40 +2930,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bergambar secara tepat dalam rangkaian menguji pemahaman arti pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal bergambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu soal bergambar sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal bergambar dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti menguji pemahaman arti pecahan yang menjadi perhatian di sini ialah soal bergambar</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/11, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 11</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal bergambar sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — soal bergambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji pemahaman arti pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Soal bergambar menyajikan pecahan lewat arsiran atau benda pada gambar; pembaca menghitung bagian yang ditandai terhadap seluruh bagian sama besar pada gambar itu. Jawaban ditulis sebagai lambang pecahan sesudah penghitungan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal bergambar diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal bergambar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung seluruh bagian sama besar pada gambar, hitung bagian yang terarsir atau ditandai, tuliskan pecahannya, dan periksa tidak ada bagian tidak sama besar yang ikut dihitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal bergambar dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada soal bergambar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal bergambar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal bergambar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: gambar menunjukkan 5 kotak sejajar dengan 2 kotak terarsir. Pengerjaan: yang terarsir 2 dari 5 bagian sama besar, yaitu 2/5. Latihan: gambar 4 lingkaran kecil dengan 3 terarsir menyatakan pecahan berapa? Kunci: 3/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji pemahaman arti pecahan. Ruang subbab sebelumnya ("Soal cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal bergambar; kelanjutannya pada "Soal cerita" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cepat" sebagai bekal masuk; tanpa bekal itu, soal bergambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal bergambar sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Soal cepat" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4624,43 +2957,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji pemahaman arti pecahan. Pada akhir subbab, pembaca sanggup membedakan soal cerita dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji pemahaman arti pecahan.</p>
-
+  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji pemahaman arti pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menguji pemahaman arti pecahan dibedah dari sisi soal cerita</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 2/5, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 6 dan 15</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal cerita dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — soal cerita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji pemahaman arti pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Dalam subbab ini pengertian tersebut difokuskan pada soal cerita: Ilustrasinya, 5/3 berarti 5 bagian dari 3 bagian sama besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal cerita bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal cerita dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan pengerjaan pada soal cerita dapat dibaca dari contoh: pertama penyebut 13 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/13 kue; berikutnya kerjakan latihan dengan bilangan berbeda; penutupnya ialah pemeriksaan ulang dengan cara lain agar jawaban tidak diterima mentah-mentah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji pemahaman arti pecahan diambil kasus yang memuat soal cerita, lalu soal cerita dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal cerita dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal cerita harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 13 bagian sama besar dan diambil 5 bagian. Pengerjaan: penyebut 13 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/13 kue. Latihan: pada pecahan 2/5, sebutkan pembilang dan penyebutnya. Kunci: 6 dan 15. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 7 dan 7, agar ketepatan langkah pembaca teruji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji pemahaman arti pecahan. Ruang subbab sebelumnya ("Soal bergambar") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bergambar" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji pemahaman arti pecahan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Soal bergambar" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa jawaban". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal cerita, kekeliruan khas pembaca adalah tertukar antara soal cerita dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir saat soal cerita karena menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Pada pengerjaan pengerjaan pada contoh subbab ini kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -4670,40 +2986,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji pemahaman arti pecahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa jawaban sebagai bekal menguasai menguji pemahaman arti pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama menguji pemahaman arti pecahan dibedah dari sisi memeriksa jawaban</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/9, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 9</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jawaban, dibaca persis dalam pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji pemahaman arti pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa jawaban: Ilustrasinya, 5/7 berarti 5 bagian dari 7 bagian sama besar. Sisi khas memeriksa jawaban tampak ketika 3/5 berarti 3 bagian dari 5 bagian sama besar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Sisi khas memeriksa jawaban tampak ketika 5/5 berarti 5 bagian dari 5 bagian sama besar. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jawaban.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jawaban, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pengerjaan memeriksa jawaban berjalan runtut: diawali penyebut 7 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/7 kue; diteruskan kerjakan latihan dengan bilangan berbeda; diakhiri pemeriksaan kewajaran hasil sebelum jawaban ditulis final.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji pemahaman arti pecahan yang memuat memeriksa jawaban: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada memeriksa jawaban baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jawaban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jawaban, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 7 bagian sama besar dan diambil 4 bagian. Pengerjaan: penyebut 7 menyatakan banyak bagian sama besar, pembilang 4 menyatakan yang diambil, jadi yang diambil 4/7 kue. Latihan: pada pecahan 5/9, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 9. Latihan memakai bilangan lain, antara lain 8 dan 2, supaya pembaca benar-benar menghitung, bukan meniru hasil contoh. Di perpustakaan kecil, Bima menjumpai persoalan berikut: sebuah kue dibagi menjadi 11 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 11 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/11 kue. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian. Satu lagi keadaan dari warung ibu yang melibatkan Rudi: sebuah kue dibagi menjadi 12 bagian sama besar dan diambil 5 bagian. Pengerjaan: penyebut 12 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/12 kue. Keadaan tambahan ini memperlihatkan bahwa memeriksa jawaban bekerja juga di luar soal bersimbol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji pemahaman arti pecahan. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa jawaban; kelanjutannya pada "Menjelaskan alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Soal cerita" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menjelaskan alasan". Materi ini sejalan dengan Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4713,40 +3013,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan alasan secara tepat dalam rangkaian menguji pemahaman arti pecahan. Pada akhir subbab, pembaca sanggup membedakan menjelaskan alasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji pemahaman arti pecahan.</p>
-
+  <p>Pembaca diharapkan bisa menjelaskan alasan dengan tepat, sebagai bagian dari penguasaan menguji pemahaman arti pecahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan alasan dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok menguji pemahaman arti pecahan ditinjau khusus lewat menjelaskan alasan</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 5/14, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 5 dan 14</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjelaskan alasan dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — menjelaskan alasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji pemahaman arti pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pecahan a/b (b tidak nol) menyatakan a bagian dari satu utuh yang dibagi menjadi b bagian sama besar; a pembilang dan b penyebut. Tekanan subbab ini ada pada menjelaskan alasan: Ilustrasinya, 2/9 berarti 2 bagian dari 9 bagian sama besar. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu 3/8 berarti 3 bagian dari 8 bagian sama besar; keadaan tersebut menjadi ciri menjelaskan alasan pada bab ini. Pembeda nyatanya terletak pada keadaan berikut: 3/9 berarti 3 bagian dari 9 bagian sama besar. Keadaan itu dipakai untuk menunjukkan maksud menjelaskan alasan secara khusus. Catatan pembeda subbab ini: 6/9 berarti 6 bagian dari 9 bagian sama besar; gambaran itu menegaskan sisi menjelaskan alasan yang tidak ditekankan subbab lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjelaskan alasan bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjelaskan alasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menjelaskan alasan mengikuti alur pengerjaan contohnya sendiri: mula-mula penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue; sesudah itu kerjakan latihan dengan bilangan berbeda; akhirnya hasil diperiksa dengan pengerjaan balik sebelum dinyatakan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji pemahaman arti pecahan diambil kasus yang memuat menjelaskan alasan, lalu menjelaskan alasan dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjelaskan alasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjelaskan alasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah kue dibagi menjadi 3 bagian sama besar dan diambil 1 bagian. Pengerjaan: penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue. Latihan: pada pecahan 5/14, sebutkan pembilang dan penyebutnya. Kunci: 5 dan 14. Soal latihan mengganti bilangan contoh dengan angka baru, misalnya 8 dan 7, agar ketepatan langkah pembaca teruji. Satu lagi keadaan dari taman dekat rumah yang melibatkan Sinta: sebuah kue dibagi menjadi 13 bagian sama besar dan diambil 5 bagian. Pengerjaan: penyebut 13 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/13 kue. Keadaan tambahan ini memperlihatkan bahwa menjelaskan alasan bekerja juga di luar soal bersimbol. Sebagai variasi, bayangkan Rina di warung ibu menghadapi keadaan ini: sebuah kue dibagi menjadi 8 bagian sama besar dan diambil 3 bagian. Pengerjaan: penyebut 8 menyatakan banyak bagian sama besar, pembilang 3 menyatakan yang diambil, jadi yang diambil 3/8 kue. Keadaan keseharian semacam itu sengaja dipilih agar menjelaskan alasan terasa dekat dengan pengalaman pembaca.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji pemahaman arti pecahan. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan alasan; kelanjutannya pada "penerapan Soal cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Soal cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji pemahaman arti pecahan dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Memeriksa jawaban", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Soal cepat pada soal sehari-hari". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 
@@ -4756,43 +3040,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Soal cepat pada soal sehari-hari secara tepat dalam rangkaian menguji pemahaman arti pecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Soal cepat pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Soal cepat pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Soal cepat pada soal sehari-hari dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok menguji pemahaman arti pecahan ditinjau khusus lewat penerapan Soal cepat pada soal sehari-hari</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/8, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 8</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Soal cepat pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — trik kilat: kali 11 dan kuadrat berakhiran 5. Istilah penyusunnya — penerapan Soal cepat pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji pemahaman arti pecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penyebut menghitung banyak potong sama besar satu utuh, pembilang menghitung potong yang diambil. Tekanan penerapan Soal cepat pada soal sehari-hari menjadi jelas lewat keadaan ini: 3/6 berarti 3 bagian dari 6 bagian sama besar. Keadaan khas tersebut membedakan subbab ini dari subbab lain dalam bab menguji pemahaman arti pecahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Soal cepat pada soal sehari-hari bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Soal cepat pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk penerapan Soal cepat pada soal sehari-hari, langkah yang dilatih ialah: penyebut 3 menyatakan banyak bagian sama besar, pembilang 1 menyatakan yang diambil, jadi yang diambil 1/3 kue; dilanjutkan kerjakan latihan dengan bilangan berbeda; lalu jawaban dibandingkan dengan hasil pengerjaan balik sebagai bukti ketepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji pemahaman arti pecahan diambil kasus yang memuat penerapan Soal cepat pada soal sehari-hari, lalu penerapan Soal cepat pada soal sehari-hari dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Soal cepat pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Soal cepat pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh berbentuk cerita: Rina tengah beraktivitas di warung ibu ketika muncul soal sebuah kue dibagi menjadi 8 bagian sama besar dan diambil 5 bagian. Ia menulis langkahnya dengan teliti: penyebut 8 menyatakan banyak bagian sama besar, pembilang 5 menyatakan yang diambil, jadi yang diambil 5/8 kue. Latihan penutup untuknya berbunyi pada pecahan 3/5, sebutkan pembilang dan penyebutnya. Kunci: 6 dan 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji pemahaman arti pecahan. Ruang subbab sebelumnya ("Menjelaskan alasan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Soal cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Soal cepat pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Soal cepat" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan alasan" sebagai bekal masuk; tanpa bekal itu, penerapan Soal cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Soal cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menguji pemahaman arti pecahan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Menjelaskan alasan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Soal cepat". Sumber belajar yang sejalan: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Soal cepat pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Soal cepat pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat penerapan Soal cepat pada soal sehari-hari ialah menganggap potongan yang tidak sama besar tetap dapat dihitung sebagai pecahan. Karena itu hasil pengerjaan pengerjaan pada contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4802,40 +3069,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Soal cepat secara tepat dalam rangkaian menguji pemahaman arti pecahan. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan hasil pekerjaan tentang Soal cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji pemahaman arti pecahan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Soal cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Soal cepat dalam menguji pemahaman arti pecahan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok menguji pemahaman arti pecahan ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Soal cepat</li>
+    <li>Keterampilan menyelesaikan soal "pada pecahan 3/10, sebutkan pembilang dan penyebutnya" sampai memperoleh kunci 3 dan 10</li>
+    <li>Kebiasaan memeriksa jawaban dengan pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Soal cepat sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Soal cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji pemahaman arti pecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pemeriksaan pada soal cepat arti pecahan membuktikan jawaban kilat dengan satu perbandingan atau penjumlahan singkat. Pemeriksaan tidak mengulang seluruh soal, cukup menguji klaim jawaban terhadap pengertian pembilang dan penyebut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Soal cepat diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Soal cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil jawaban cepat yang tertulis, uji dengan membandingkan pembilang pada penyebut yang sama atau menjumlahkan bagian dan sisa, lalu cocokkan dengan soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Soal cepat dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada pemeriksaan hasil pekerjaan tentang Soal cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Soal cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Soal cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa jawaban cepat "3/4 lebih besar dari 2/4". Pengerjaan: penyebutnya sama-sama 4 dan 3 potong lebih banyak daripada 2 potong, jadi jawaban benar. Latihan: periksa klaim "1/5 lebih besar dari 1/3". Kunci: salah, sebab potong kelima lebih kecil daripada potong ketiga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji pemahaman arti pecahan. Ruang subbab sebelumnya ("penerapan Soal cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Soal cepat; sambungan materinya diteruskan pada bab berikutnya, "bab penutup buku berikutnya".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Soal cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Soal cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Pecahan. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Soal cepat sebagai bahan mentahnya.</p>
+  <p>Sesudah "penerapan Soal cepat pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "bab penutup buku berikutnya". Rujukan pendamping: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §4.1.</p>
+  
 
   </details>
 

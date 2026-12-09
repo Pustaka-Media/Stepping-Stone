@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku "Penjumlahan dan Pengurangan Bersusun" menguraikan rangkaian bab berikut: arti penjumlahan; arti pengurangan; fakta dasar sampai sepuluh; penjumlahan tanpa menyimpan; penjumlahan dengan menyimpan; pengurangan tanpa meminjam; pengurangan dengan meminjam; hubungan tambah dan kurang — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang") — membahas pokoknya masing-masing dan tidak diulang di sini. Pembahasan di luar rangkaian itu tetap berada di luar cakupan buku ini.</p>
+<p><strong>Batas Cakupan:</strong> Buku "Penjumlahan dan Pengurangan Bersusun" menguraikan 18 bab berikut: Bab 1 Arti penjumlahan; Bab 2 Arti pengurangan; Bab 3 Fakta dasar sampai sepuluh; Bab 4 Penjumlahan tanpa menyimpan; Bab 5 Penjumlahan dengan menyimpan; Bab 6 Pengurangan tanpa meminjam; Bab 7 Pengurangan dengan meminjam; Bab 8 Hubungan tambah dan kurang; Bab 9 Penjumlahan bersusun tiga angka; Bab 10 Pengurangan bersusun tiga angka; Bab 11 Sifat pertukaran dan pengelompokan; Bab 12 Menjumlah banyak bilangan; Bab 13 Taksiran hasil penjumlahan; Bab 14 Soal cerita satu langkah; Bab 15 Soal cerita dua langkah; Bab 16 Uang dan kembalian; Bab 17 Kesalahan lazim bersusun; Bab 18 Menguji penjumlahan dan pengurangan — seluruhnya dibatasi pada judul bab tersebut. Buku-buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar yang sama — Buku 01 ("Bilangan Cacah dan Membilang"); Buku 03 ("Perkalian sebagai Penjumlahan Berulang"); Buku 04 ("Pembagian dan Kebalikan Perkalian"); Buku 05 ("Operasi Campuran dan Urutannya") — membahas pokoknya masing-masing dan tidak diulang di sini. Ke-18 bab tersebut seluruhnya merupakan cakupan buku ini.</p>
 
 <details>
 <summary><h2>Bab 1: Arti penjumlahan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menggabungkan dua kumpulan; Menambah sebagai melangkah maju; Lambang tambah; Jumlah lebih banyak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti penjumlahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menggabungkan dua kumpulan; Menambah sebagai melangkah maju; Lambang tambah; Jumlah lebih banyak; Cerita penggabungan; penerapan Menggabungkan dua kumpulan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti penjumlahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menggabungkan dua kumpulan</h3></summary>
@@ -15,40 +15,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggabungkan dua kumpulan secara tepat dalam rangkaian arti penjumlahan. Pada akhir subbab, pembaca sanggup membedakan menggabungkan dua kumpulan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti penjumlahan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menggabungkan dua kumpulan sebagai bekal menguasai arti penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggabungkan dua kumpulan dalam arti penjumlahan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok arti penjumlahan ditinjau khusus lewat menggabungkan dua kumpulan</li>
+    <li>Pengerjaan 3+2 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggabungkan dua kumpulan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (menggabungkan dua kumpulan) diurai lebih dulu, sebab kekeliruan pada arti penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada menggabungkan dua kumpulan: Ilustrasinya, kumpulan 4 jeruk digabung dengan 8 jeruk menghasilkan 12 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggabungkan dua kumpulan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggabungkan dua kumpulan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 3+2. Sesudah langkah itu dikuasai, terapkan pada latihan "Gabungkan 4 kelereng dan 3 kelereng" dan cocokkan hasilnya dengan kunci 4+3=7 kelereng.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggabungkan dua kumpulan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menggabungkan dua kumpulan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggabungkan dua kumpulan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggabungkan dua kumpulan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Gabungkan 3 apel dan 2 apel: 3+2=5 apel. Latihan: Gabungkan 4 kelereng dan 3 kelereng. Kunci: 4+3=7 kelereng.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti penjumlahan. Ruang subbab berikutnya ("Menambah sebagai melangkah maju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menggabungkan dua kumpulan; kelanjutannya pada "Menambah sebagai melangkah maju" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggabungkan dua kumpulan meletakkan bekal bagi seluruh rangkaian arti penjumlahan. Ke depan, hasilnya diteruskan ke "Menambah sebagai melangkah maju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggabungkan dua kumpulan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menambah sebagai melangkah maju". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab menggabungkan dua kumpulan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -58,43 +49,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah sebagai melangkah maju secara tepat dalam rangkaian arti penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menambah sebagai melangkah maju dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menambah sebagai melangkah maju sebagai bekal menguasai arti penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambah sebagai melangkah maju dalam arti penjumlahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama arti penjumlahan dibedah dari sisi menambah sebagai melangkah maju</li>
+    <li>Latihan berjenjang memakai pengerjaan 83 + 24 dan soal-soal setara dengannya</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambah sebagai melangkah maju sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menambah sebagai melangkah maju — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menambah sebagai melangkah maju: Ilustrasinya, kumpulan 4 stiker digabung dengan 8 stiker menghasilkan 12 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambah sebagai melangkah maju diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menambah sebagai melangkah maju pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 83 + 24. Pengerjaan: satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107. — lalu mengulangi langkah yang sama pada latihan "hitung 96 + 20" dan memeriksa jawaban akhir terhadap kunci 116.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambah sebagai melangkah maju dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menambah sebagai melangkah maju, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambah sebagai melangkah maju yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambah sebagai melangkah maju dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 83 + 24. Pengerjaan: satuan 3 + 4 = 7; puluhan 8 + 2 = 10; gabungkan menjadi 107. Latihan: hitung 96 + 20. Kunci: 116.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti penjumlahan. Ruang subbab sebelumnya ("Menggabungkan dua kumpulan") dan subbab berikutnya ("Lambang tambah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menambah sebagai melangkah maju. Materi "Lambang tambah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggabungkan dua kumpulan" sebagai bekal masuk; tanpa bekal itu, menambah sebagai melangkah maju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lambang tambah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambah sebagai melangkah maju sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menggabungkan dua kumpulan" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Lambang tambah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab menambah sebagai melangkah maju., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menambah sebagai melangkah maju rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti penjumlahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem keterbagian lewat uji angka terakhir dan jumlah angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pembaca kerap tergelincir karena menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Pada pengerjaan 83 + 24 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -104,40 +78,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lambang tambah secara tepat dalam rangkaian arti penjumlahan. Pada akhir subbab, pembaca sanggup membedakan lambang tambah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti penjumlahan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup lambang tambah sebagai bekal menguasai arti penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lambang tambah dalam arti penjumlahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama arti penjumlahan dibedah dari sisi lambang tambah</li>
+    <li>Keterampilan menuntaskan "tuliskan "seratus satu" sebagai lambang." dalam konteks arti penjumlahan sampai memperoleh kunci 101</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lambang tambah dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — lambang tambah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami lambang tambah, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 4 jeruk digabung dengan 6 jeruk menghasilkan 10 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lambang tambah bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lambang tambah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: bacalah lambang 84 lalu tuliskan sebutan "sembilan puluh satu" menjadi lambang. Pengerjaan: 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan "seratus satu" sebagai lambang" dan cocokkan hasilnya dengan kunci 101.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti penjumlahan diambil kasus yang memuat lambang tambah, lalu lambang tambah dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lambang tambah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lambang tambah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 84 lalu tuliskan sebutan "sembilan puluh satu" menjadi lambang. Pengerjaan: 84 dibaca "delapan puluh empat" karena angka 8 menempati puluhan dan 4 menempati satuan; sebutan "sembilan puluh satu" ditulis 91. Latihan: tuliskan "seratus satu" sebagai lambang. Kunci: 101.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti penjumlahan. Ruang subbab sebelumnya ("Menambah sebagai melangkah maju") dan subbab berikutnya ("Jumlah lebih banyak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas lambang tambah; kelanjutannya pada "Jumlah lebih banyak" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah sebagai melangkah maju" sebagai bekal masuk; tanpa bekal itu, lambang tambah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jumlah lebih banyak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti penjumlahan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menambah sebagai melangkah maju", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Jumlah lebih banyak". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab lambang tambah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -147,43 +112,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah lebih banyak secara tepat dalam rangkaian arti penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jumlah lebih banyak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa jumlah lebih banyak dengan tepat, sebagai bagian dari penguasaan arti penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jumlah lebih banyak dalam arti penjumlahan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama arti penjumlahan dibedah dari sisi jumlah lebih banyak</li>
+    <li>Keterampilan menuntaskan "bandingkan 68 dengan 61." dalam konteks arti penjumlahan sampai memperoleh kunci 68 lebih besar</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jumlah lebih banyak dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — jumlah lebih banyak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti penjumlahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami jumlah lebih banyak, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 7 permen digabung dengan 3 permen menghasilkan 10 permen seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jumlah lebih banyak bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jumlah lebih banyak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 68 dengan 61" dan memeriksa jawaban akhir terhadap kunci 68 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti penjumlahan diambil kasus yang memuat jumlah lebih banyak, lalu jumlah lebih banyak dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jumlah lebih banyak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jumlah lebih banyak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 58 dengan 51. Pengerjaan: angka puluhan keduanya sama-sama 5, jadi penentunya angka satuan; 8 melawan 1, sehingga 58 yang lebih besar. Latihan: bandingkan 68 dengan 61. Kunci: 68 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti penjumlahan. Ruang subbab sebelumnya ("Lambang tambah") dan subbab berikutnya ("Cerita penggabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas jumlah lebih banyak; kelanjutannya pada "Cerita penggabungan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lambang tambah" sebagai bekal masuk; tanpa bekal itu, jumlah lebih banyak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita penggabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti penjumlahan dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Lambang tambah" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Cerita penggabungan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab jumlah lebih banyak., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jumlah lebih banyak, kekeliruan khas pembaca adalah tertukar antara jumlah lebih banyak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab ini adalah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -193,40 +141,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita penggabungan secara tepat dalam rangkaian arti penjumlahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerita penggabungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu cerita penggabungan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita penggabungan dalam arti penjumlahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok arti penjumlahan ditinjau khusus lewat cerita penggabungan</li>
+    <li>Kemampuan menerapkan langkah pada 44 + 21 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerita penggabungan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — cerita penggabungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arti penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Pada subbab ini tekanan diberikan pada cerita penggabungan: Ilustrasinya, kumpulan 9 apel digabung dengan 8 apel menghasilkan 17 apel seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerita penggabungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerita penggabungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 44 + 21. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 57 + 17" dan cocokkan hasilnya dengan kunci 74.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti penjumlahan yang memuat cerita penggabungan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada cerita penggabungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerita penggabungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerita penggabungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 44 + 21. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Latihan: hitung 57 + 17. Kunci: 74.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti penjumlahan. Ruang subbab sebelumnya ("Jumlah lebih banyak") dan subbab berikutnya ("penerapan Menggabungkan dua kumpulan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya cerita penggabungan. Materi "penerapan Menggabungkan dua kumpulan pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah lebih banyak" sebagai bekal masuk; tanpa bekal itu, cerita penggabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menggabungkan dua kumpulan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Jumlah lebih banyak" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Menggabungkan dua kumpulan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab cerita penggabungan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -236,43 +175,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menggabungkan dua kumpulan pada soal sehari-hari secara tepat dalam rangkaian arti penjumlahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Menggabungkan dua kumpulan pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Menggabungkan dua kumpulan pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menggabungkan dua kumpulan pada soal sehari-hari dalam arti penjumlahan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok arti penjumlahan ditinjau khusus lewat penerapan Menggabungkan dua kumpulan pada soal sehari-hari</li>
+    <li>Latihan berjenjang memakai pengerjaan 124 + 62 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menggabungkan dua kumpulan pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (penerapan Menggabungkan dua kumpulan pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada arti penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami penerapan Menggabungkan dua kumpulan pada soal sehari-hari, pengertian pokok arti penjumlahan perlu ditegaskan lebih dulu. Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Ilustrasinya, kumpulan 4 kelereng digabung dengan 6 kelereng menghasilkan 10 kelereng seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menggabungkan dua kumpulan pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Sari mempunyai 124 buku cerita. Ia membeli lagi 62 buku cerita di warung dekat rumah. Pengerjaan: 124 + 62 = 186; jadi buku cerita Sari sekarang 186. — lalu mengulangi langkah yang sama pada latihan "Sari mempunyai 129 buku cerita, lalu membeli lagi 62. Berapa sekarang?" dan memeriksa jawaban akhir terhadap kunci 191.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti penjumlahan yang memuat penerapan Menggabungkan dua kumpulan pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sari mempunyai 124 buku cerita. Ia membeli lagi 62 buku cerita di warung dekat rumah. Pengerjaan: 124 + 62 = 186; jadi buku cerita Sari sekarang 186. Latihan: Sari mempunyai 129 buku cerita, lalu membeli lagi 62. Berapa sekarang? Kunci: 191.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti penjumlahan. Ruang subbab sebelumnya ("Cerita penggabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Arti pengurangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cerita penggabungan" sebagai bekal masuk; tanpa bekal itu, penerapan Menggabungkan dua kumpulan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti penjumlahan untuk dipakai pada bab berikutnya, "Arti pengurangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Cerita penggabungan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Arti pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti penjumlahan pada subbab penerapan menggabungkan dua kumpulan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menggabungkan dua kumpulan pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab ini adalah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 124 + 62 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -281,7 +203,7 @@
 <details>
 <summary><h2>Bab 2: Arti pengurangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengambil sebagian; Mencari selisih; Lambang kurang; Sisa setelah diambil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pengurangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengambil sebagian; Mencari selisih; Lambang kurang; Sisa setelah diambil; Membandingkan dua kumpulan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arti pengurangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengambil sebagian</h3></summary>
@@ -289,43 +211,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengambil sebagian secara tepat dalam rangkaian arti pengurangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengambil sebagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengambil sebagian secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengambil sebagian dalam arti pengurangan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembahasan berangkat dari pengertian arti pengurangan, lalu menyempit ke mengambil sebagian</li>
+    <li>Kemampuan menerapkan langkah pada 36÷6 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengambil sebagian, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (mengambil sebagian) diurai lebih dulu, sebab kekeliruan pada arti pengurangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Dalam subbab ini pengertian tersebut difokuskan pada mengambil sebagian: Ilustrasinya, dari 13 telur diambil 6, maka yang tersisa tinggal 7 telur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengambil sebagian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengambil sebagian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 36÷6. — lalu mengulangi langkah yang sama pada latihan "hitung 42÷6" dan memeriksa jawaban akhir terhadap kunci 7.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti pengurangan yang memuat mengambil sebagian: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada mengambil sebagian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengambil sebagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengambil sebagian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 36÷6 dengan pengurangan berulang: 36 − 6 − 6 − 6 − 6 − 6 − 6 berhenti setelah 6 kali pengurangan, jadi 36÷6 = 6. Latihan: hitung 42÷6. Kunci: 7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arti pengurangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mencari selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengambil sebagian. Materi "Mencari selisih" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengambil sebagian meletakkan bekal bagi seluruh rangkaian arti pengurangan. Ke depan, hasilnya diteruskan ke "Mencari selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Mencari selisih". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab mengambil sebagian., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengambil sebagian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab ini adalah membagi ke kelompok yang tidak sama besar lalu menganggap hasilnya sudah rata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 36÷6 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -335,43 +240,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari selisih secara tepat dalam rangkaian arti pengurangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencari selisih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa mencari selisih dengan tepat, sebagai bagian dari penguasaan arti pengurangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencari selisih dalam arti pengurangan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama arti pengurangan dibedah dari sisi mencari selisih</li>
+    <li>Kemampuan menerapkan langkah pada 98 − 64 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencari selisih sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (mencari selisih) diurai lebih dulu, sebab kekeliruan pada arti pengurangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Pada subbab ini tekanan diberikan pada mencari selisih: Ilustrasinya, dari 12 pensil diambil 4, maka yang tersisa tinggal 8 pensil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencari selisih diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencari selisih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 98 − 64. Pengerjaan: satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 113 − 66" dan cocokkan hasilnya dengan kunci 47.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencari selisih dari awal sampai akhir: rumusan soal, penerapan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang pada mencari selisih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencari selisih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencari selisih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 98 − 64. Pengerjaan: satuan 8 − 4 = 4; puluhan 9 − 6 = 3; hasilnya 34. Latihan: hitung 113 − 66. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti pengurangan. Ruang subbab sebelumnya ("Mengambil sebagian") dan subbab berikutnya ("Lambang kurang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mencari selisih. Materi "Lambang kurang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengambil sebagian" sebagai bekal masuk; tanpa bekal itu, mencari selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lambang kurang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencari selisih sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Mengambil sebagian", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Lambang kurang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab mencari selisih., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencari selisih rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arti pengurangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 98 − 64 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -381,43 +269,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lambang kurang secara tepat dalam rangkaian arti pengurangan. Pada akhir subbab, pembaca sanggup membedakan lambang kurang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arti pengurangan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat lambang kurang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lambang kurang dalam arti pengurangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti arti pengurangan yang menjadi perhatian di sini ialah lambang kurang</li>
+    <li>Keterampilan menuntaskan "tuliskan "delapan puluh tiga" sebagai lambang." dalam konteks arti pengurangan sampai memperoleh kunci 83</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lambang kurang, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (lambang kurang) diurai lebih dulu, sebab kekeliruan pada arti pengurangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Tekanan subbab ini ada pada lambang kurang: Ilustrasinya, dari 14 apel diambil 6, maka yang tersisa tinggal 8 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lambang kurang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lambang kurang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bacalah lambang 66 lalu tuliskan sebutan "tujuh puluh tiga" menjadi lambang. Pengerjaan: 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73. — lalu mengulangi langkah yang sama pada latihan "tuliskan "delapan puluh tiga" sebagai lambang" dan memeriksa jawaban akhir terhadap kunci 83.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti pengurangan yang memuat lambang kurang: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada lambang kurang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lambang kurang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lambang kurang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bacalah lambang 66 lalu tuliskan sebutan "tujuh puluh tiga" menjadi lambang. Pengerjaan: 66 dibaca "enam puluh enam" karena angka 6 menempati puluhan dan 6 menempati satuan; sebutan "tujuh puluh tiga" ditulis 73. Latihan: tuliskan "delapan puluh tiga" sebagai lambang. Kunci: 83.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arti pengurangan. Ruang subbab sebelumnya ("Mencari selisih") dan subbab berikutnya ("Sisa setelah diambil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya lambang kurang. Materi "Sisa setelah diambil" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari selisih" sebagai bekal masuk; tanpa bekal itu, lambang kurang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa setelah diambil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Mencari selisih", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Sisa setelah diambil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab lambang kurang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lambang kurang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab ini adalah tertukar antara membaca lambang dengan menuliskan namanya dalam kata. Cara menghindarinya ialah memperlambat langkah pada pengerjaan pada contoh subbab ini dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -427,40 +298,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa setelah diambil secara tepat dalam rangkaian arti pengurangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisa setelah diambil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil sisa setelah diambil tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sisa setelah diambil dalam arti pengurangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok arti pengurangan ditinjau khusus lewat sisa setelah diambil</li>
+    <li>Pengerjaan 55÷6 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sisa setelah diambil dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (sisa setelah diambil) diurai lebih dulu, sebab kekeliruan pada arti pengurangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Dalam subbab ini pengertian tersebut difokuskan pada sisa setelah diambil: Ilustrasinya, dari 11 kelereng diambil 3, maka yang tersisa tinggal 8 kelereng.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sisa setelah diambil bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sisa setelah diambil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 55÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 61÷6" dan cocokkan hasilnya dengan kunci hasil bagi 10 sisa 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arti pengurangan diambil kasus yang memuat sisa setelah diambil, lalu sisa setelah diambil dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sisa setelah diambil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sisa setelah diambil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 55÷6. Pengerjaan: kelipatan 6 yang paling dekat tanpa melebihi 55 ialah 6×9 = 54; sisanya 55 − 54 = 1; jadi hasil bagi 9 sisa 1. Latihan: hitung 61÷6. Kunci: hasil bagi 10 sisa 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti pengurangan. Ruang subbab sebelumnya ("Lambang kurang") dan subbab berikutnya ("Membandingkan dua kumpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas sisa setelah diambil; kelanjutannya pada "Membandingkan dua kumpulan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lambang kurang" sebagai bekal masuk; tanpa bekal itu, sisa setelah diambil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua kumpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan arti pengurangan dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Lambang kurang" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membandingkan dua kumpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab sisa setelah diambil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -470,43 +332,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua kumpulan secara tepat dalam rangkaian arti pengurangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan dua kumpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membandingkan dua kumpulan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dua kumpulan dalam arti pengurangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok arti pengurangan ditinjau khusus lewat membandingkan dua kumpulan</li>
+    <li>Keterampilan menuntaskan "bandingkan 58 dengan 53." dalam konteks arti pengurangan sampai memperoleh kunci 58 lebih besar</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dua kumpulan, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — membandingkan dua kumpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arti pengurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami membandingkan dua kumpulan, pengertian pokok arti pengurangan perlu ditegaskan lebih dulu. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Ilustrasinya, dari 15 buku gambar diambil 6, maka yang tersisa tinggal 9 buku gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dua kumpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dua kumpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: bandingkan 48 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar. — lalu mengulangi langkah yang sama pada latihan "bandingkan 58 dengan 53" dan memeriksa jawaban akhir terhadap kunci 58 lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arti pengurangan yang memuat membandingkan dua kumpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada membandingkan dua kumpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dua kumpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dua kumpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bandingkan 48 dengan 43. Pengerjaan: angka puluhan keduanya sama-sama 4, jadi penentunya angka satuan; 8 melawan 3, sehingga 48 yang lebih besar. Latihan: bandingkan 58 dengan 53. Kunci: 58 lebih besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arti pengurangan. Ruang subbab sebelumnya ("Sisa setelah diambil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada membandingkan dua kumpulan; sambungan materinya diteruskan pada bab berikutnya, "Fakta dasar sampai sepuluh".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa setelah diambil" sebagai bekal masuk; tanpa bekal itu, membandingkan dua kumpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arti pengurangan untuk dipakai pada bab berikutnya, "Fakta dasar sampai sepuluh". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Sisa setelah diambil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Fakta dasar sampai sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok arti pengurangan pada subbab membandingkan dua kumpulan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua kumpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada membandingkan dua kumpulan ialah langsung membandingkan angka satuan tanpa memeriksa angka puluhannya lebih dulu. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -515,7 +360,7 @@
 <details>
 <summary><h2>Bab 3: Fakta dasar sampai sepuluh</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui pasangan bilangan sepuluh; Penjumlahan cepat; Pengurangan cepat; Keluarga fakta. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fakta dasar sampai sepuluh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Pasangan bilangan sepuluh; Penjumlahan cepat; Pengurangan cepat; Keluarga fakta; Latihan bermakna; penerapan Pasangan bilangan sepuluh pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fakta dasar sampai sepuluh sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Pasangan bilangan sepuluh</h3></summary>
@@ -523,40 +368,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasangan bilangan sepuluh secara tepat dalam rangkaian fakta dasar sampai sepuluh. Pada akhir subbab, pembaca sanggup membedakan pasangan bilangan sepuluh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fakta dasar sampai sepuluh.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pasangan bilangan sepuluh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pasangan bilangan sepuluh dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok fakta dasar sampai sepuluh ditinjau khusus lewat pasangan bilangan sepuluh</li>
+    <li>Pengerjaan 72 + 34 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pasangan bilangan sepuluh sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — pasangan bilangan sepuluh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fakta dasar sampai sepuluh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok pasangan bilangan sepuluh tampak pada pengerjaan contoh subbab ini: hitung cepat 4 + 6. Pengerjaan: 4 dan 6 berpasangan menjadi sepuluh, jadi 4 + 6 = 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pasangan bilangan sepuluh diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pasangan bilangan sepuluh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung cepat 4 + 6. Pengerjaan: 4 dan 6 berpasangan menjadi sepuluh, jadi 4 + 6 = 10. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung cepat 5 + 5" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pasangan bilangan sepuluh dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada pasangan bilangan sepuluh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pasangan bilangan sepuluh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pasangan bilangan sepuluh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung cepat 4 + 6. Pengerjaan: 4 dan 6 berpasangan menjadi sepuluh, jadi 4 + 6 = 10. Latihan: hitung cepat 5 + 5. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fakta dasar sampai sepuluh. Ruang subbab berikutnya ("Penjumlahan cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pasangan bilangan sepuluh; pokok "Penjumlahan cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pasangan bilangan sepuluh meletakkan bekal bagi seluruh rangkaian fakta dasar sampai sepuluh. Ke depan, hasilnya diteruskan ke "Penjumlahan cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pasangan bilangan sepuluh sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Penjumlahan cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab pasangan bilangan sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -566,40 +402,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penjumlahan cepat secara tepat dalam rangkaian fakta dasar sampai sepuluh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penjumlahan cepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penjumlahan cepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penjumlahan cepat dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok fakta dasar sampai sepuluh ditinjau khusus lewat penjumlahan cepat</li>
+    <li>Latihan berjenjang memakai pengerjaan 63 + 44 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penjumlahan cepat dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — penjumlahan cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fakta dasar sampai sepuluh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok penjumlahan cepat tampak pada pengerjaan contoh subbab ini: hitung cepat 5 + 5. Pengerjaan: 5 dan 5 berpasangan menjadi sepuluh, jadi 5 + 5 = 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penjumlahan cepat bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penjumlahan cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung cepat 5 + 5. Pengerjaan: 5 dan 5 berpasangan menjadi sepuluh, jadi 5 + 5 = 10. — lalu mengulangi langkah yang sama pada latihan "hitung cepat 6 + 4" dan memeriksa jawaban akhir terhadap kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fakta dasar sampai sepuluh diambil kasus yang memuat penjumlahan cepat, lalu penjumlahan cepat dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penjumlahan cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penjumlahan cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung cepat 5 + 5. Pengerjaan: 5 dan 5 berpasangan menjadi sepuluh, jadi 5 + 5 = 10. Latihan: hitung cepat 6 + 4. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fakta dasar sampai sepuluh. Ruang subbab sebelumnya ("Pasangan bilangan sepuluh") dan subbab berikutnya ("Pengurangan cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penjumlahan cepat; pokok "Pengurangan cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasangan bilangan sepuluh" sebagai bekal masuk; tanpa bekal itu, penjumlahan cepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengurangan cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan fakta dasar sampai sepuluh dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Pasangan bilangan sepuluh", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Pengurangan cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab penjumlahan cepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -609,43 +436,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengurangan cepat secara tepat dalam rangkaian fakta dasar sampai sepuluh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengurangan cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu pengurangan cepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengurangan cepat dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian fakta dasar sampai sepuluh, lalu menyempit ke pengurangan cepat</li>
+    <li>Latihan berjenjang memakai pengerjaan 56 − 21 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengurangan cepat, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (pengurangan cepat) diurai lebih dulu, sebab kekeliruan pada fakta dasar sampai sepuluh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok pengurangan cepat tampak pada pengerjaan contoh subbab ini: hitung cepat 7 + 3. Pengerjaan: 7 dan 3 berpasangan menjadi sepuluh, jadi 7 + 3 = 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengurangan cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengurangan cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung cepat 7 + 3. Pengerjaan: 7 dan 3 berpasangan menjadi sepuluh, jadi 7 + 3 = 10. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung cepat 8 + 2" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fakta dasar sampai sepuluh yang memuat pengurangan cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) diterapkan pada pengurangan cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengurangan cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengurangan cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung cepat 7 + 3. Pengerjaan: 7 dan 3 berpasangan menjadi sepuluh, jadi 7 + 3 = 10. Latihan: hitung cepat 8 + 2. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini fakta dasar sampai sepuluh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penjumlahan cepat") dan subbab berikutnya ("Keluarga fakta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas pengurangan cepat; kelanjutannya pada "Keluarga fakta" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penjumlahan cepat" sebagai bekal masuk; tanpa bekal itu, pengurangan cepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keluarga fakta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Penjumlahan cepat" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Keluarga fakta". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab pengurangan cepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengurangan cepat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat pengurangan cepat ialah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Karena itu hasil pengerjaan 56 − 21 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -655,40 +465,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga fakta secara tepat dalam rangkaian fakta dasar sampai sepuluh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keluarga fakta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup keluarga fakta sebagai bekal menguasai fakta dasar sampai sepuluh.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok keluarga fakta dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembahasan berangkat dari pengertian fakta dasar sampai sepuluh, lalu menyempit ke keluarga fakta</li>
+    <li>Latihan berjenjang memakai pengerjaan 102 + 53 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keluarga fakta dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (keluarga fakta) diurai lebih dulu, sebab kekeliruan pada fakta dasar sampai sepuluh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok keluarga fakta tampak pada pengerjaan contoh subbab ini: hitung cepat 7 + 3. Pengerjaan: 7 dan 3 berpasangan menjadi sepuluh, jadi 7 + 3 = 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keluarga fakta bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keluarga fakta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung cepat 7 + 3. Pengerjaan: 7 dan 3 berpasangan menjadi sepuluh, jadi 7 + 3 = 10. — lalu mengulangi langkah yang sama pada latihan "hitung cepat 8 + 2" dan memeriksa jawaban akhir terhadap kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fakta dasar sampai sepuluh diambil kasus yang memuat keluarga fakta, lalu keluarga fakta dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keluarga fakta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keluarga fakta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung cepat 7 + 3. Pengerjaan: 7 dan 3 berpasangan menjadi sepuluh, jadi 7 + 3 = 10. Latihan: hitung cepat 8 + 2. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini fakta dasar sampai sepuluh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengurangan cepat") dan subbab berikutnya ("Latihan bermakna") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada keluarga fakta; pokok "Latihan bermakna" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengurangan cepat" sebagai bekal masuk; tanpa bekal itu, keluarga fakta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan bermakna", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan fakta dasar sampai sepuluh dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Pengurangan cepat" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Latihan bermakna". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab keluarga fakta., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -698,40 +499,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan bermakna secara tepat dalam rangkaian fakta dasar sampai sepuluh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan bermakna tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat latihan bermakna secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan bermakna dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti fakta dasar sampai sepuluh yang menjadi perhatian di sini ialah latihan bermakna</li>
+    <li>Latihan berjenjang memakai pengerjaan 101 + 33 dan soal-soal setara dengannya</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan bermakna, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — latihan bermakna — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fakta dasar sampai sepuluh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok latihan bermakna tampak pada pengerjaan contoh subbab ini: hitung cepat 5 + 5. Pengerjaan: 5 dan 5 berpasangan menjadi sepuluh, jadi 5 + 5 = 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan bermakna.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan bermakna, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung cepat 5 + 5. Pengerjaan: 5 dan 5 berpasangan menjadi sepuluh, jadi 5 + 5 = 10. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung cepat 6 + 4" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fakta dasar sampai sepuluh yang memuat latihan bermakna: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada latihan bermakna baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan bermakna diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan bermakna, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung cepat 5 + 5. Pengerjaan: 5 dan 5 berpasangan menjadi sepuluh, jadi 5 + 5 = 10. Latihan: hitung cepat 6 + 4. Kunci: 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fakta dasar sampai sepuluh. Ruang subbab sebelumnya ("Keluarga fakta") dan subbab berikutnya ("penerapan Pasangan bilangan sepuluh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas latihan bermakna; kelanjutannya pada "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga fakta" sebagai bekal masuk; tanpa bekal itu, latihan bermakna kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Pasangan bilangan sepuluh pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Keluarga fakta" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Pasangan bilangan sepuluh pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab latihan bermakna., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -741,44 +533,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Pasangan bilangan sepuluh pada soal sehari-hari secara tepat dalam rangkaian fakta dasar sampai sepuluh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Pasangan bilangan sepuluh pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Pasangan bilangan sepuluh pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Pasangan bilangan sepuluh pada soal sehari-hari dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama fakta dasar sampai sepuluh dibedah dari sisi penerapan Pasangan bilangan sepuluh pada soal sehari-hari</li>
+    <li>Pengerjaan 112 + 63 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Pasangan bilangan sepuluh pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Pasangan bilangan sepuluh pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fakta dasar sampai sepuluh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok penerapan pasangan bilangan sepuluh pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Rina mempunyai 6 telur. Ia membeli lagi 4 telur. Pengerjaan: 6 + 4 = 10, jadi telur Rina sekarang 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Pasangan bilangan sepuluh pada soal sehari-hari diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Pasangan bilangan sepuluh pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Rina mempunyai 6 telur. Ia membeli lagi 4 telur. Pengerjaan: 6 + 4 = 10, jadi telur Rina sekarang 10. — lalu mengulangi langkah yang sama pada latihan "Rina mempunyai 9 telur, lalu membeli lagi 4" dan memeriksa jawaban akhir terhadap kunci 13.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Pasangan bilangan sepuluh pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada penerapan Pasangan bilangan sepuluh pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Pasangan bilangan sepuluh pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Pasangan bilangan sepuluh pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Rina mempunyai 6 telur. Ia membeli lagi 4 telur. Pengerjaan: 6 + 4 = 10, jadi telur Rina sekarang 10. Latihan: Rina mempunyai 9 telur, lalu membeli lagi 4. Kunci: 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini fakta dasar sampai sepuluh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan bermakna") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Pasangan bilangan sepuluh pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan bermakna" sebagai bekal masuk; tanpa bekal itu, penerapan Pasangan bilangan sepuluh pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Pasangan bilangan sepuluh pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Latihan bermakna", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab penerapan pasangan bilangan sepuluh pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Pasangan bilangan sepuluh pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fakta dasar sampai sepuluh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Pada pengerjaan 6 + 4 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -787,40 +560,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh secara tepat dalam rangkaian fakta dasar sampai sepuluh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh dalam fakta dasar sampai sepuluh</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok fakta dasar sampai sepuluh ditinjau khusus lewat pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh</li>
+    <li>Latihan berjenjang memakai pengerjaan 104 + 55 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fakta dasar sampai sepuluh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada fakta dasar sampai sepuluh, pokok pemeriksaan hasil pekerjaan tentang pasangan bilangan sepuluh tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 3 + 7 tentang pasangan bilangan sepuluh. Pengerjaan: 3 dan 7 berpasangan menjadi sepuluh, jadi 3 + 7 = 10; 10 - 7 = 3, jadi pengerjaan benar. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 3 + 7 tentang pasangan bilangan sepuluh. Pengerjaan: 3 dan 7 berpasangan menjadi sepuluh, jadi 3 + 7 = 10; 10 - 7 = 3, jadi pengerjaan benar. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 4 + 6" dan cocokkan hasilnya dengan kunci 10.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fakta dasar sampai sepuluh yang memuat pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 3 + 7 tentang pasangan bilangan sepuluh. Pengerjaan: 3 dan 7 berpasangan menjadi sepuluh, jadi 3 + 7 = 10; 10 - 7 = 3, jadi pengerjaan benar. Latihan: periksa 4 + 6. Kunci: 10, dan cek baliknya memberi 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fakta dasar sampai sepuluh. Ruang subbab sebelumnya ("penerapan Pasangan bilangan sepuluh pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan tanpa menyimpan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Pasangan bilangan sepuluh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fakta dasar sampai sepuluh untuk dipakai pada bab berikutnya, "Penjumlahan tanpa menyimpan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "penerapan Pasangan bilangan sepuluh pada soal sehari-hari" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan tanpa menyimpan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok fakta dasar sampai sepuluh pada subbab pemeriksaan hasil pekerjaan tentang pasangan bilangan sepuluh., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -829,7 +593,7 @@
 <details>
 <summary><h2>Bab 4: Penjumlahan tanpa menyimpan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah satuan dengan satuan; Menjumlah puluhan dengan puluhan; Menulis bersusun rapi; Menjumlah tiga bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan tanpa menyimpan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah satuan dengan satuan; Menjumlah puluhan dengan puluhan; Menulis bersusun rapi; Menjumlah tiga bilangan; Peran angka nol — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan tanpa menyimpan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah satuan dengan satuan</h3></summary>
@@ -837,44 +601,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah satuan dengan satuan secara tepat dalam rangkaian penjumlahan tanpa menyimpan. Pada akhir subbab, pembaca sanggup membedakan menjumlah satuan dengan satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan tanpa menyimpan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjumlah satuan dengan satuan sebagai bekal menguasai penjumlahan tanpa menyimpan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah satuan dengan satuan dalam penjumlahan tanpa menyimpan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembahasan berangkat dari pengertian penjumlahan tanpa menyimpan, lalu menyempit ke menjumlah satuan dengan satuan</li>
+    <li>Pengerjaan 86 + 66 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah satuan dengan satuan dipahami mengikuti pakem cabang Aritmatika — konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — menjumlah satuan dengan satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan tanpa menyimpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada penjumlahan tanpa menyimpan, pokok menjumlah satuan dengan satuan tampak pada pengerjaan contoh subbab ini: hitung 30 + 37 bersusun. Pengerjaan: satuan 0 + 7 = 7; puluhan 3 + 3 = 6; gabungkan menjadi 67. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah satuan dengan satuan bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah satuan dengan satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 30 + 37 bersusun. Pengerjaan: satuan 0 + 7 = 7; puluhan 3 + 3 = 6; gabungkan menjadi 67. — lalu mengulangi langkah yang sama pada latihan "hitung 33 + 37" dan memeriksa jawaban akhir terhadap kunci 70.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan tanpa menyimpan diambil kasus yang memuat menjumlah satuan dengan satuan, lalu menjumlah satuan dengan satuan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah satuan dengan satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah satuan dengan satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 30 + 37 bersusun. Pengerjaan: satuan 0 + 7 = 7; puluhan 3 + 3 = 6; gabungkan menjadi 67. Latihan: hitung 33 + 37. Kunci: 70.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan tanpa menyimpan. Ruang subbab berikutnya ("Menjumlah puluhan dengan puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah satuan dengan satuan; kelanjutannya pada "Menjumlah puluhan dengan puluhan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlah satuan dengan satuan meletakkan bekal bagi seluruh rangkaian penjumlahan tanpa menyimpan. Ke depan, hasilnya diteruskan ke "Menjumlah puluhan dengan puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan tanpa menyimpan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menjumlah puluhan dengan puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menjumlah satuan dengan satuan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah satuan dengan satuan, kekeliruan khas pembaca adalah tertukar antara menjumlah satuan dengan satuan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat menjumlah satuan dengan satuan ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Karena itu hasil pengerjaan 30 + 37 bersusun selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -883,44 +628,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah puluhan dengan puluhan secara tepat dalam rangkaian penjumlahan tanpa menyimpan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjumlah puluhan dengan puluhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menjumlah puluhan dengan puluhan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah puluhan dengan puluhan dalam penjumlahan tanpa menyimpan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama penjumlahan tanpa menyimpan dibedah dari sisi menjumlah puluhan dengan puluhan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 47 + 26 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah puluhan dengan puluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — menjumlah puluhan dengan puluhan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan tanpa menyimpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada penjumlahan tanpa menyimpan, pokok menjumlah puluhan dengan puluhan tampak pada pengerjaan contoh subbab ini: hitung 41 + 18 bersusun. Pengerjaan: satuan 1 + 8 = 9; puluhan 4 + 1 = 5; gabungkan menjadi 59. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah puluhan dengan puluhan bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah puluhan dengan puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 41 + 18 bersusun. Pengerjaan: satuan 1 + 8 = 9; puluhan 4 + 1 = 5; gabungkan menjadi 59. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 48 + 18" dan cocokkan hasilnya dengan kunci 66.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan tanpa menyimpan diambil kasus yang memuat menjumlah puluhan dengan puluhan, lalu menjumlah puluhan dengan puluhan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah puluhan dengan puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah puluhan dengan puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 41 + 18 bersusun. Pengerjaan: satuan 1 + 8 = 9; puluhan 4 + 1 = 5; gabungkan menjadi 59. Latihan: hitung 48 + 18. Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan tanpa menyimpan. Ruang subbab sebelumnya ("Menjumlah satuan dengan satuan") dan subbab berikutnya ("Menulis bersusun rapi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menjumlah puluhan dengan puluhan. Materi "Menulis bersusun rapi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah satuan dengan satuan" sebagai bekal masuk; tanpa bekal itu, menjumlah puluhan dengan puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis bersusun rapi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan tanpa menyimpan dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menjumlah satuan dengan satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis bersusun rapi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menjumlah puluhan dengan puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah puluhan dengan puluhan, kekeliruan khas pembaca adalah tertukar antara menjumlah puluhan dengan puluhan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat menjumlah puluhan dengan puluhan ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Karena itu hasil pengerjaan 41 + 18 bersusun selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -929,40 +655,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis bersusun rapi secara tepat dalam rangkaian penjumlahan tanpa menyimpan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis bersusun rapi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa menulis bersusun rapi dengan tepat, sebagai bagian dari penguasaan penjumlahan tanpa menyimpan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis bersusun rapi dalam penjumlahan tanpa menyimpan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama penjumlahan tanpa menyimpan dibedah dari sisi menulis bersusun rapi</li>
+    <li>Pengerjaan 98 + 58 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis bersusun rapi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menulis bersusun rapi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan tanpa menyimpan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada penjumlahan tanpa menyimpan, pokok menulis bersusun rapi tampak pada pengerjaan contoh subbab ini: hitung 44 + 21 bersusun. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis bersusun rapi diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis bersusun rapi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 44 + 21 bersusun. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. — lalu mengulangi langkah yang sama pada latihan "hitung 52 + 21" dan memeriksa jawaban akhir terhadap kunci 73.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis bersusun rapi dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menulis bersusun rapi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis bersusun rapi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis bersusun rapi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 44 + 21 bersusun. Pengerjaan: satuan 4 + 1 = 5; puluhan 4 + 2 = 6; gabungkan menjadi 65. Latihan: hitung 52 + 21. Kunci: 73.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan tanpa menyimpan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjumlah puluhan dengan puluhan") dan subbab berikutnya ("Menjumlah tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis bersusun rapi. Materi "Menjumlah tiga bilangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah puluhan dengan puluhan" sebagai bekal masuk; tanpa bekal itu, menulis bersusun rapi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjumlah tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis bersusun rapi sebagai bahan mentahnya.</p>
+  <p>Sesudah "Menjumlah puluhan dengan puluhan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjumlah tiga bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menulis bersusun rapi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -972,44 +689,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah tiga bilangan secara tepat dalam rangkaian penjumlahan tanpa menyimpan. Pada akhir subbab, pembaca sanggup membedakan menjumlah tiga bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan tanpa menyimpan.</p>
-
+  <p>Pembaca yang menuntaskan menjumlah tiga bilangan diharapkan sanggup bekerja sendiri pada penjumlahan tanpa menyimpan: ia menyelesaikan "hitung 46 + 33" dan mencocokkannya dengan kunci 79.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah tiga bilangan dalam penjumlahan tanpa menyimpan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah menjumlah tiga bilangan pada penjumlahan tanpa menyimpan, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Latihan berjenjang memakai pengerjaan 66 + 48 dan soal-soal setara dengannya</li>
+    <li>Ketelitian membedakan contoh dan latihan pada menjumlah tiga bilangan: contoh memberi jalan, sedangkan "hitung 46 + 33" menuntut hitungan baru berkunci 79.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjumlah tiga bilangan, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menjumlah tiga bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan tanpa menyimpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Yang dimaksud menjumlah tiga bilangan di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 41 + 33 bersusun. Pengerjaan: satuan 1 + 3 = 4; puluhan 4 + 3 = 7; gabungkan menjadi 74. Latihan: hitung 46 + 33. Kunci: 79. — dan pengertian itu tidak dicampur dengan pokok peran angka nol maupun menulis bersusun rapi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjumlah tiga bilangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjumlah tiga bilangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok menjumlah tiga bilangan ialah membaca contohnya sampai tuntas (Contoh: hitung 41 + 33 bersusun. Pengerjaan: satuan 1 + 3 = 4; puluhan 4 + 3 = 7; gabungkan menjadi 74. Latihan: hitung 46 + 33. Kunci: 79.), mengulangi langkah yang sama pada "hitung 46 + 33", dan memeriksa jawaban akhir terhadap kunci 79.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan tanpa menyimpan yang memuat menjumlah tiga bilangan: diketahui dan ditanyakan ditulis lebih dulu, pakem konversi satuan tangga km sampai mm serta kubus-satuan volume diterapkan pada menjumlah tiga bilangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjumlah tiga bilangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjumlah tiga bilangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 41 + 33 bersusun. Pengerjaan: satuan 1 + 3 = 4; puluhan 4 + 3 = 7; gabungkan menjadi 74. Latihan: hitung 46 + 33. Kunci: 79.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan tanpa menyimpan. Ruang subbab sebelumnya ("Menulis bersusun rapi") dan subbab berikutnya ("Peran angka nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup menjumlah tiga bilangan pada penjumlahan tanpa menyimpan dibatasi sampai latihan berkunci 79; bahasan peran angka nol dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis bersusun rapi" sebagai bekal masuk; tanpa bekal itu, menjumlah tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran angka nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Hasil menjumlah tiga bilangan dipakai lagi pada peran angka nol dan berdiri di atas bekal menulis bersusun rapi. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab menjumlah tiga bilangan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah tiga bilangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jebakan khas menjumlah tiga bilangan adalah menyalin pola pengerjaan contoh mentah-mentah; pengerjaan latihan "hitung 46 + 33" harus disesuaikan dengan bilangannya sendiri sampai bertemu kunci 79.</p>
   </details>
 
   <details>
@@ -1018,40 +718,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran angka nol secara tepat dalam rangkaian penjumlahan tanpa menyimpan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran angka nol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat peran angka nol secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peran angka nol dalam penjumlahan tanpa menyimpan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembahasan berangkat dari pengertian penjumlahan tanpa menyimpan, lalu menyempit ke peran angka nol</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 129 + 27 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran angka nol sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — peran angka nol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan tanpa menyimpan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada penjumlahan tanpa menyimpan, pokok peran angka nol tampak pada pengerjaan contoh subbab ini: hitung 26 + 13 bersusun. Pengerjaan: satuan 6 + 3 = 9; puluhan 2 + 1 = 3; gabungkan menjadi 39. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran angka nol diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran angka nol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 26 + 13 bersusun. Pengerjaan: satuan 6 + 3 = 9; puluhan 2 + 1 = 3; gabungkan menjadi 39. — lalu mengulangi langkah yang sama pada latihan "hitung 34 + 13" dan memeriksa jawaban akhir terhadap kunci 47.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran angka nol dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada peran angka nol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran angka nol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran angka nol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 26 + 13 bersusun. Pengerjaan: satuan 6 + 3 = 9; puluhan 2 + 1 = 3; gabungkan menjadi 39. Latihan: hitung 34 + 13. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan tanpa menyimpan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjumlah tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada peran angka nol; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan dengan menyimpan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah tiga bilangan" sebagai bekal masuk; tanpa bekal itu, peran angka nol kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan tanpa menyimpan untuk dipakai pada bab berikutnya, "Penjumlahan dengan menyimpan". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran angka nol sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Menjumlah tiga bilangan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan dengan menyimpan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan tanpa menyimpan pada subbab peran angka nol., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1060,7 +751,7 @@
 <details>
 <summary><h2>Bab 5: Penjumlahan dengan menyimpan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui satuan yang melampaui sembilan; Menyimpan satu ke puluhan; Menjumlah dua baris; Memeriksa dengan menukar urutan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan dengan menyimpan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Satuan yang melampaui sembilan; Menyimpan satu ke puluhan; Menjumlah dua baris; Memeriksa dengan menukar urutan; Penjumlahan tiga angka; penerapan Satuan yang melampaui sembilan pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan dengan menyimpan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Satuan yang melampaui sembilan</h3></summary>
@@ -1068,40 +759,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan yang melampaui sembilan secara tepat dalam rangkaian penjumlahan dengan menyimpan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satuan yang melampaui sembilan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup satuan yang melampaui sembilan sebagai bekal menguasai penjumlahan dengan menyimpan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok satuan yang melampaui sembilan dalam penjumlahan dengan menyimpan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama penjumlahan dengan menyimpan dibedah dari sisi satuan yang melampaui sembilan</li>
+    <li>Latihan berjenjang memakai pengerjaan 107 + 47 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: satuan yang melampaui sembilan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — satuan yang melampaui sembilan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan dengan menyimpan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Saat jumlah satuan mencapai sepuluh, satu puluhan diselipkan ke tempat puluhan sebagai simpanan. Pada subbab ini tekanan diberikan pada satuan yang melampaui sembilan: Ilustrasinya, kumpulan 4 apel digabung dengan 6 apel menghasilkan 10 apel seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada satuan yang melampaui sembilan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal satuan yang melampaui sembilan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 107 + 47 bersusun. Pengerjaan: satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 127 + 42" dan cocokkan hasilnya dengan kunci 169.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan dengan menyimpan diambil kasus yang memuat satuan yang melampaui sembilan, lalu satuan yang melampaui sembilan dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data satuan yang melampaui sembilan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga satuan yang melampaui sembilan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 107 + 47 bersusun. Pengerjaan: satuan 7 + 7 = 14, tulis 4 simpan 1; puluhan 10 + 4 + 1 simpanan = 15; hasilnya 154. Latihan: hitung 127 + 42. Kunci: 169.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan dengan menyimpan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyimpan satu ke puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya satuan yang melampaui sembilan. Materi "Menyimpan satu ke puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satuan yang melampaui sembilan meletakkan bekal bagi seluruh rangkaian penjumlahan dengan menyimpan. Ke depan, hasilnya diteruskan ke "Menyimpan satu ke puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan dengan menyimpan dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menyimpan satu ke puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab satuan yang melampaui sembilan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1111,40 +793,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpan satu ke puluhan secara tepat dalam rangkaian penjumlahan dengan menyimpan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpan satu ke puluhan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menyimpan satu ke puluhan sebagai bekal menguasai penjumlahan dengan menyimpan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpan satu ke puluhan dalam penjumlahan dengan menyimpan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti penjumlahan dengan menyimpan yang menjadi perhatian di sini ialah menyimpan satu ke puluhan</li>
+    <li>Pengerjaan 45 + 29 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpan satu ke puluhan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menyimpan satu ke puluhan) diurai lebih dulu, sebab kekeliruan pada penjumlahan dengan menyimpan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Tekanan subbab ini ada pada menyimpan satu ke puluhan: Ilustrasinya, kumpulan 6 stiker digabung dengan 4 stiker menghasilkan 10 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpan satu ke puluhan diringkas oleh pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpan satu ke puluhan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 45 + 29 bersusun. Pengerjaan: satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74. — lalu mengulangi langkah yang sama pada latihan "hitung 65 + 24" dan memeriksa jawaban akhir terhadap kunci 89.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpan satu ke puluhan dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menyimpan satu ke puluhan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpan satu ke puluhan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpan satu ke puluhan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 45 + 29 bersusun. Pengerjaan: satuan 5 + 9 = 14, tulis 4 simpan 1; puluhan 4 + 2 + 1 simpanan = 7; hasilnya 74. Latihan: hitung 65 + 24. Kunci: 89.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan dengan menyimpan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Satuan yang melampaui sembilan") dan subbab berikutnya ("Menjumlah dua baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyimpan satu ke puluhan; pokok "Menjumlah dua baris" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan yang melampaui sembilan" sebagai bekal masuk; tanpa bekal itu, menyimpan satu ke puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjumlah dua baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem strategi simpan dan pinjam pada operasi bersusun; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpan satu ke puluhan sebagai bahan mentahnya.</p>
+  <p>Sesudah "Satuan yang melampaui sembilan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Menjumlah dua baris". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab menyimpan satu ke puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1154,43 +827,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah dua baris secara tepat dalam rangkaian penjumlahan dengan menyimpan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah dua baris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjumlah dua baris sebagai bekal menguasai penjumlahan dengan menyimpan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah dua baris dalam penjumlahan dengan menyimpan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti penjumlahan dengan menyimpan yang menjadi perhatian di sini ialah menjumlah dua baris</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 69 + 26 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjumlah dua baris sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (menjumlah dua baris) diurai lebih dulu, sebab kekeliruan pada penjumlahan dengan menyimpan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami menjumlah dua baris, pengertian pokok penjumlahan dengan menyimpan perlu ditegaskan lebih dulu. Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Ilustrasinya, kumpulan 8 jeruk digabung dengan 6 jeruk menghasilkan 14 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjumlah dua baris diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjumlah dua baris pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 69 + 26 bersusun. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 89 + 21" dan cocokkan hasilnya dengan kunci 110.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjumlah dua baris dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada menjumlah dua baris, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjumlah dua baris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjumlah dua baris dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 69 + 26 bersusun. Pengerjaan: satuan 9 + 6 = 15, tulis 5 simpan 1; puluhan 6 + 2 + 1 simpanan = 9; hasilnya 95. Latihan: hitung 89 + 21. Kunci: 110.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan dengan menyimpan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpan satu ke puluhan") dan subbab berikutnya ("Memeriksa dengan menukar urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah dua baris; kelanjutannya pada "Memeriksa dengan menukar urutan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpan satu ke puluhan" sebagai bekal masuk; tanpa bekal itu, menjumlah dua baris kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan menukar urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjumlah dua baris sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Menyimpan satu ke puluhan", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Memeriksa dengan menukar urutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab menjumlah dua baris., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menjumlah dua baris rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penjumlahan dengan menyimpan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menjumlah dua baris ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Obatnya, pengerjaan 69 + 26 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1200,40 +856,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan menukar urutan secara tepat dalam rangkaian penjumlahan dengan menyimpan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dengan menukar urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa dengan menukar urutan dengan tepat, sebagai bagian dari penguasaan penjumlahan dengan menyimpan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan menukar urutan dalam penjumlahan dengan menyimpan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian penjumlahan dengan menyimpan, lalu menyempit ke memeriksa dengan menukar urutan</li>
+    <li>Kemampuan menerapkan langkah pada 48 + 66 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan menukar urutan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan menukar urutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan dengan menyimpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan menukar urutan: Ilustrasinya, kumpulan 8 telur digabung dengan 5 telur menghasilkan 13 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan menukar urutan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan menukar urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 48 + 66 bersusun. Pengerjaan: satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114. — lalu mengulangi langkah yang sama pada latihan "hitung 68 + 61" dan memeriksa jawaban akhir terhadap kunci 129.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan menukar urutan dari awal sampai akhir: rumusan soal, penerapan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) pada memeriksa dengan menukar urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan menukar urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan menukar urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 48 + 66 bersusun. Pengerjaan: satuan 8 + 6 = 14, tulis 4 simpan 1; puluhan 4 + 6 + 1 simpanan = 11; hasilnya 114. Latihan: hitung 68 + 61. Kunci: 129.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan dengan menyimpan. Ruang subbab sebelumnya ("Menjumlah dua baris") dan subbab berikutnya ("Penjumlahan tiga angka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan menukar urutan; pokok "Penjumlahan tiga angka" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah dua baris" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan menukar urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penjumlahan tiga angka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan menukar urutan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Menjumlah dua baris" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Penjumlahan tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab memeriksa dengan menukar urutan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1243,44 +890,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penjumlahan tiga angka secara tepat dalam rangkaian penjumlahan dengan menyimpan. Pada akhir subbab, pembaca sanggup membedakan penjumlahan tiga angka dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan dengan menyimpan.</p>
-
+  <p>Di akhir subbab penjumlahan tiga angka pada penjumlahan dengan menyimpan, pembaca mampu menangani pokok penjumlahan tiga angka secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 67 + 41" sampai memperoleh kunci 108.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penjumlahan tiga angka dalam penjumlahan dengan menyimpan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah penjumlahan tiga angka sebagaimana dipakai dalam penjumlahan dengan menyimpan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Kemampuan menerapkan langkah pada 47 + 46 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada penjumlahan tiga angka — latihan "hitung 67 + 41" wajib dihitung sendiri sebelum dicocokkan dengan kunci 108.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penjumlahan tiga angka dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penjumlahan tiga angka — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan dengan menyimpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada penjumlahan dengan menyimpan, penjumlahan tiga angka dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108. Angka 3 dan 4 pada latihan sengaja d</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penjumlahan tiga angka bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penjumlahan tiga angka dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan penjumlahan tiga angka mengikuti alur contoh subbab ini: Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan dengan menyimpan diambil kasus yang memuat penjumlahan tiga angka, lalu penjumlahan tiga angka dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penjumlahan tiga angka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penjumlahan tiga angka harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 47 + 46 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 4 + 4 + 1 simpanan = 9; hasilnya 93. Latihan: hitung 67 + 41. Kunci: 108.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan dengan menyimpan. Ruang subbab sebelumnya ("Memeriksa dengan menukar urutan") dan subbab berikutnya ("penerapan Satuan yang melampaui sembilan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada penjumlahan tiga angka dalam penjumlahan dengan menyimpan; pokok penerapan satuan yang melampaui sembilan pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan menukar urutan" sebagai bekal masuk; tanpa bekal itu, penjumlahan tiga angka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Satuan yang melampaui sembilan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan dengan menyimpan dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung memeriksa dengan menukar urutan yang sudah dikuasai pembaca, lalu mengarah pada penerapan satuan yang melampaui sembilan pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab penjumlahan tiga angka.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penjumlahan tiga angka, kekeliruan khas pembaca adalah tertukar antara penjumlahan tiga angka dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan yang kerap muncul pada penjumlahan tiga angka ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 67 + 41" dari syaratnya, lalu cocokkan dengan kunci 108.</p>
   </details>
 
   <details>
@@ -1289,43 +919,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Satuan yang melampaui sembilan pada soal sehari-hari secara tepat dalam rangkaian penjumlahan dengan menyimpan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Satuan yang melampaui sembilan pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Satuan yang melampaui sembilan pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Satuan yang melampaui sembilan pada soal sehari-hari dalam penjumlahan dengan menyimpan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti penjumlahan dengan menyimpan yang menjadi perhatian di sini ialah penerapan Satuan yang melampaui sembilan pada soal sehari-hari</li>
+    <li>Kemampuan menerapkan langkah pada 77 + 26 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan Satuan yang melampaui sembilan pada soal sehari-hari sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Pembaca dikenalkan pada kosakata pokoknya — penerapan Satuan yang melampaui sembilan pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan dengan menyimpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami penerapan Satuan yang melampaui sembilan pada soal sehari-hari, pengertian pokok penjumlahan dengan menyimpan perlu ditegaskan lebih dulu. Menyimpan pada penjumlahan berarti mengubah sepuluh satuan menjadi satu puluhan untuk tempat berikutnya. Ilustrasinya, kumpulan 3 permen digabung dengan 6 permen menghasilkan 9 permen seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penerapan Satuan yang melampaui sembilan pada soal sehari-hari diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penerapan Satuan yang melampaui sembilan pada soal sehari-hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Andi mempunyai 77 biji saga. Ia membeli lagi 26 biji saga di warung dekat rumah. Pengerjaan: 77 + 26 = 103; jadi biji saga Andi sekarang 103. — lalu mengulangi langkah yang sama pada latihan "Andi mempunyai 82 biji saga, lalu membeli lagi 26. Berapa sekarang?" dan memeriksa jawaban akhir terhadap kunci 108.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan Satuan yang melampaui sembilan pada soal sehari-hari dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penerapan Satuan yang melampaui sembilan pada soal sehari-hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penerapan Satuan yang melampaui sembilan pada soal sehari-hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Andi mempunyai 77 biji saga. Ia membeli lagi 26 biji saga di warung dekat rumah. Pengerjaan: 77 + 26 = 103; jadi biji saga Andi sekarang 103. Latihan: Andi mempunyai 82 biji saga, lalu membeli lagi 26. Berapa sekarang? Kunci: 108.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan dengan menyimpan. Ruang subbab sebelumnya ("Penjumlahan tiga angka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan tanpa meminjam".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penjumlahan tiga angka" sebagai bekal masuk; tanpa bekal itu, penerapan Satuan yang melampaui sembilan pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan dengan menyimpan untuk dipakai pada bab berikutnya, "Pengurangan tanpa meminjam". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penerapan Satuan yang melampaui sembilan pada soal sehari-hari sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Penjumlahan tiga angka", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan tanpa meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan dengan menyimpan pada subbab penerapan satuan yang melampaui sembilan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penjumlahan dengan menyimpan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Satuan yang melampaui sembilan pada soal sehari-hari ialah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Obatnya, pengerjaan 77 + 26 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1334,7 +947,7 @@
 <details>
 <summary><h2>Bab 6: Pengurangan tanpa meminjam</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui mengurangi satuan; Mengurangi puluhan; Menulis pengurangan bersusun; Mengurangi dengan nol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan tanpa meminjam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Mengurangi satuan; Mengurangi puluhan; Menulis pengurangan bersusun; Mengurangi dengan nol; Hasil nol — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan tanpa meminjam sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Mengurangi satuan</h3></summary>
@@ -1342,43 +955,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurangi satuan secara tepat dalam rangkaian pengurangan tanpa meminjam. Pada akhir subbab, pembaca sanggup membedakan mengurangi satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan tanpa meminjam.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat mengurangi satuan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurangi satuan dalam pengurangan tanpa meminjam</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok pengurangan tanpa meminjam ditinjau khusus lewat mengurangi satuan</li>
+    <li>Pengerjaan 114 − 47 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurangi satuan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (mengurangi satuan) diurai lebih dulu, sebab kekeliruan pada pengurangan tanpa meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada pengurangan tanpa meminjam, pokok mengurangi satuan tampak pada pengerjaan contoh subbab ini: hitung 79 - 35. Pengerjaan: satuan 9 - 5 = 4; puluhan 7 - 3 = 4; hasilnya 44. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurangi satuan bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurangi satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 79 - 35. Pengerjaan: satuan 9 - 5 = 4; puluhan 7 - 3 = 4; hasilnya 44. — lalu mengulangi langkah yang sama pada latihan "hitung 87 - 35" dan memeriksa jawaban akhir terhadap kunci 52.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan tanpa meminjam diambil kasus yang memuat mengurangi satuan, lalu mengurangi satuan dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurangi satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurangi satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 79 - 35. Pengerjaan: satuan 9 - 5 = 4; puluhan 7 - 3 = 4; hasilnya 44. Latihan: hitung 87 - 35. Kunci: 52.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengurangan tanpa meminjam dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mengurangi puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengurangi satuan. Materi "Mengurangi puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengurangi satuan meletakkan bekal bagi seluruh rangkaian pengurangan tanpa meminjam. Ke depan, hasilnya diteruskan ke "Mengurangi puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan tanpa meminjam dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Mengurangi puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi satuan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurangi satuan, kekeliruan khas pembaca adalah tertukar antara mengurangi satuan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada mengurangi satuan ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Obatnya, pengerjaan 114 − 47 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1388,43 +984,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurangi puluhan secara tepat dalam rangkaian pengurangan tanpa meminjam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengurangi puluhan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu mengurangi puluhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurangi puluhan dalam pengurangan tanpa meminjam</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pengurangan tanpa meminjam ditinjau khusus lewat mengurangi puluhan</li>
+    <li>Pengerjaan 83 − 58 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengurangi puluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — mengurangi puluhan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan tanpa meminjam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada pengurangan tanpa meminjam, pokok mengurangi puluhan tampak pada pengerjaan contoh subbab ini: hitung 77 - 17. Pengerjaan: satuan 7 - 7 = 0; puluhan 7 - 1 = 6; hasilnya 60. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengurangi puluhan bertumpu pada pakem cabang ini: garis bilangan bulat: suhu, utang, dan kedalaman. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengurangi puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 77 - 17. Pengerjaan: satuan 7 - 7 = 0; puluhan 7 - 1 = 6; hasilnya 60. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 85 - 17" dan cocokkan hasilnya dengan kunci 68.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan tanpa meminjam diambil kasus yang memuat mengurangi puluhan, lalu mengurangi puluhan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengurangi puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengurangi puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 77 - 17. Pengerjaan: satuan 7 - 7 = 0; puluhan 7 - 1 = 6; hasilnya 60. Latihan: hitung 85 - 17. Kunci: 68.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan tanpa meminjam. Ruang subbab sebelumnya ("Mengurangi satuan") dan subbab berikutnya ("Menulis pengurangan bersusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas mengurangi puluhan; kelanjutannya pada "Menulis pengurangan bersusun" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurangi satuan" sebagai bekal masuk; tanpa bekal itu, mengurangi puluhan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis pengurangan bersusun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan tanpa meminjam dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Mengurangi satuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis pengurangan bersusun". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengurangi puluhan, kekeliruan khas pembaca adalah tertukar antara mengurangi puluhan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat mengurangi puluhan ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Karena itu hasil pengerjaan 83 − 58 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -1434,40 +1013,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis pengurangan bersusun secara tepat dalam rangkaian pengurangan tanpa meminjam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menulis pengurangan bersusun dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menulis pengurangan bersusun dengan tepat, sebagai bagian dari penguasaan pengurangan tanpa meminjam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis pengurangan bersusun dalam pengurangan tanpa meminjam</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian pengurangan tanpa meminjam, lalu menyempit ke menulis pengurangan bersusun</li>
+    <li>Pengerjaan 84 − 46 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis pengurangan bersusun sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menulis pengurangan bersusun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan tanpa meminjam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada pengurangan tanpa meminjam, pokok menulis pengurangan bersusun tampak pada pengerjaan contoh subbab ini: hitung 87 - 61. Pengerjaan: satuan 7 - 1 = 6; puluhan 8 - 6 = 2; hasilnya 26. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis pengurangan bersusun diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis pengurangan bersusun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 87 - 61. Pengerjaan: satuan 7 - 1 = 6; puluhan 8 - 6 = 2; hasilnya 26. — lalu mengulangi langkah yang sama pada latihan "hitung 89 - 61" dan memeriksa jawaban akhir terhadap kunci 28.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis pengurangan bersusun dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menulis pengurangan bersusun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis pengurangan bersusun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis pengurangan bersusun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 87 - 61. Pengerjaan: satuan 7 - 1 = 6; puluhan 8 - 6 = 2; hasilnya 26. Latihan: hitung 89 - 61. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan tanpa meminjam. Ruang subbab sebelumnya ("Mengurangi puluhan") dan subbab berikutnya ("Mengurangi dengan nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya menulis pengurangan bersusun. Materi "Mengurangi dengan nol" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurangi puluhan" sebagai bekal masuk; tanpa bekal itu, menulis pengurangan bersusun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengurangi dengan nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis pengurangan bersusun sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Mengurangi puluhan" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengurangi dengan nol". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab menulis pengurangan bersusun., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1477,44 +1047,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengurangi dengan nol secara tepat dalam rangkaian pengurangan tanpa meminjam. Pada akhir subbab, pembaca sanggup membedakan mengurangi dengan nol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan tanpa meminjam.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengurangi dengan nol dalam rangkaian pengurangan tanpa meminjam tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 93 − 26" berkunci 67 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengurangi dengan nol dalam pengurangan tanpa meminjam</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah mengurangi dengan nol: pengertian, pengerjaan, dan pemeriksaannya di dalam pengurangan tanpa meminjam.</li>
+    <li>Latihan berjenjang memakai pengerjaan 83 − 26 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban mengurangi dengan nol dengan jalan balik, terutama sesudah mengerjakan "hitung 93 − 26" yang berkunci 67.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengurangi dengan nol, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (mengurangi dengan nol) diurai lebih dulu, sebab kekeliruan pada pengurangan tanpa meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada pengurangan tanpa meminjam, pokok mengurangi dengan nol tampak pada pengerjaan contoh subbab ini: hitung 72 - 62. Pengerjaan: satuan 2 - 2 = 0; puluhan 7 - 6 = 1; hasilnya 10. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengurangi dengan nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengurangi dengan nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 72 - 62. Pengerjaan: satuan 2 - 2 = 0; puluhan 7 - 6 = 1; hasilnya 10. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 79 - 62" dan cocokkan hasilnya dengan kunci 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan tanpa meminjam yang memuat mengurangi dengan nol: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada mengurangi dengan nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengurangi dengan nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengurangi dengan nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 72 - 62. Pengerjaan: satuan 2 - 2 = 0; puluhan 7 - 6 = 1; hasilnya 10. Latihan: hitung 79 - 62. Kunci: 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengurangan tanpa meminjam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis pengurangan bersusun") dan subbab berikutnya ("Hasil nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah mengurangi dengan nol saja; begitu pembahasan menyentuh hasil nol, wilayahnya berpindah ke subbab berikutnya dalam pengurangan tanpa meminjam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis pengurangan bersusun" sebagai bekal masuk; tanpa bekal itu, mengurangi dengan nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hasil nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem porogapit (pembagian bersusun) langkah demi langkah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah menulis pengurangan bersusun, pembahasan bergerak ke mengurangi dengan nol dan hasilnya menjadi modal memasuki hasil nol. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab mengurangi dengan nol.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengurangi dengan nol ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pembaca kerap tergelincir pada mengurangi dengan nol karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 93 − 26" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 67.</p>
   </details>
 
   <details>
@@ -1523,41 +1076,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil nol secara tepat dalam rangkaian pengurangan tanpa meminjam. Pada akhir subbab, pembaca sanggup membedakan hasil nol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan tanpa meminjam.</p>
-
+  <p>Di akhir subbab hasil nol pada pengurangan tanpa meminjam, pembaca mampu menangani pokok hasil nol secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 90 - 62" sampai memperoleh kunci 28.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hasil nol dalam pengurangan tanpa meminjam</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah hasil nol sebagaimana dipakai dalam pengurangan tanpa meminjam, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan 43 − 36 dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada hasil nol — latihan "hitung 90 - 62" wajib dihitung sendiri sebelum dicocokkan dengan kunci 28.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hasil nol sebagaimana dirumuskan pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (hasil nol) diurai lebih dulu, sebab kekeliruan pada pengurangan tanpa meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada pengurangan tanpa meminjam, hasil nol dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 88 - 62. Pengerjaan: satuan 8 - 2 = 6; puluhan 8 - 6 = 2; hasilnya 26. Latihan: hitung 90 - 62. Kunci: 28.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hasil nol diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hasil nol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan hasil nol mengikuti alur contoh subbab ini: Contoh: hitung 88 - 62. Pengerjaan: satuan 8 - 2 = 6; puluhan 8 - 6 = 2; hasilnya 26. Latihan: hitung 90 - 62. Kunci: 28. Sesudah langkah itu dikuasai, uji diri pada latihan "hitung 90 - 62" dan berhenti hanya bila kunci 28 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hasil nol dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada hasil nol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hasil nol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hasil nol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 88 - 62. Pengerjaan: satuan 8 - 2 = 6; puluhan 8 - 6 = 2; hasilnya 26. Latihan: hitung 90 - 62. Kunci: 28.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan tanpa meminjam. Ruang subbab sebelumnya ("Mengurangi dengan nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada hasil nol dalam pengurangan tanpa meminjam; pokok meminjam satu puluhan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengurangi dengan nol" sebagai bekal masuk; tanpa bekal itu, hasil nol kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengurangan tanpa meminjam untuk dipakai pada bab berikutnya, "Pengurangan dengan meminjam". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hasil nol sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung mengurangi dengan nol yang sudah dikuasai pembaca, lalu mengarah pada meminjam satu puluhan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan tanpa meminjam pada subbab hasil nol.</p>
   </details>
 
 </details>
@@ -1565,7 +1102,7 @@
 <details>
 <summary><h2>Bab 7: Pengurangan dengan meminjam</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui meminjam satu puluhan; Ketika satuan lebih kecil; Meminjam berantai; Memeriksa dengan penjumlahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan dengan meminjam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Meminjam satu puluhan; Ketika satuan lebih kecil; Meminjam berantai; Memeriksa dengan penjumlahan; Cerita pengurangan; penerapan Meminjam satu puluhan pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan dengan meminjam sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Meminjam satu puluhan</h3></summary>
@@ -1573,40 +1110,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu meminjam satu puluhan secara tepat dalam rangkaian pengurangan dengan meminjam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil meminjam satu puluhan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu meminjam satu puluhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok meminjam satu puluhan dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti pengurangan dengan meminjam yang menjadi perhatian di sini ialah meminjam satu puluhan</li>
+    <li>Pengerjaan 124 − 68 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: meminjam satu puluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (meminjam satu puluhan) diurai lebih dulu, sebab kekeliruan pada pengurangan dengan meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Pada subbab ini tekanan diberikan pada meminjam satu puluhan: Ilustrasinya, pengerjaan pada bilangan 88 memperlihatkan pengertian itu secara nyata. Sisi khas meminjam satu puluhan tampak ketika pengerjaan pada bilangan 55 memperlihatkan pengertian itu secara nyata. Penekanan seperti ini sengaja hanya diberikan pada subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada meminjam satu puluhan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal meminjam satu puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 124 − 68 bersusun. Pengerjaan: satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 134 − 68" dan cocokkan hasilnya dengan kunci 66.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan dengan meminjam diambil kasus yang memuat meminjam satu puluhan, lalu meminjam satu puluhan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data meminjam satu puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga meminjam satu puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 124 − 68 bersusun. Pengerjaan: satuan 4 lebih kecil dari 8, pinjam satu puluhan: 14 − 8 = 6; puluhan tersisa 11 − 6 = 5; hasilnya 56. Latihan: hitung 134 − 68. Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengurangan dengan meminjam dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Ketika satuan lebih kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada meminjam satu puluhan; pokok "Ketika satuan lebih kecil" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, meminjam satu puluhan meletakkan bekal bagi seluruh rangkaian pengurangan dengan meminjam. Ke depan, hasilnya diteruskan ke "Ketika satuan lebih kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan dengan meminjam dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Penguasaan di sini memperlancar jalan menuju "Ketika satuan lebih kecil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab meminjam satu puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1616,41 +1144,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketika satuan lebih kecil secara tepat dalam rangkaian pengurangan dengan meminjam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketika satuan lebih kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca yang menuntaskan ketika satuan lebih kecil diharapkan sanggup bekerja sendiri pada pengurangan dengan meminjam: ia menyelesaikan "hitung 104 − 37" dan mencocokkannya dengan kunci 67.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ketika satuan lebih kecil dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah ketika satuan lebih kecil pada pengurangan dengan meminjam, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Latihan berjenjang memakai pengerjaan 94 − 37 dan soal-soal setara dengannya</li>
+    <li>Ketelitian membedakan contoh dan latihan pada ketika satuan lebih kecil: contoh memberi jalan, sedangkan "hitung 104 − 37" menuntut hitungan baru berkunci 67.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketika satuan lebih kecil dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (ketika satuan lebih kecil) diurai lebih dulu, sebab kekeliruan pada pengurangan dengan meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang dimaksud ketika satuan lebih kecil di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: 67. — dan pengertian itu tidak dicampur dengan pokok meminjam berantai maupun meminjam satu puluhan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketika satuan lebih kecil bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketika satuan lebih kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok ketika satuan lebih kecil ialah membaca contohnya sampai tuntas (Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: ), mengulangi langkah yang sama pada "hitung 104 − 37", dan memeriksa jawaban akhir terhadap kunci 67.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan dengan meminjam diambil kasus yang memuat ketika satuan lebih kecil, lalu ketika satuan lebih kecil dikerjakan mengikuti pakem garis bilangan bulat: suhu, utang, dan kedalaman sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketika satuan lebih kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketika satuan lebih kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 94 − 37 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 8 − 3 = 5; hasilnya 57. Latihan: hitung 104 − 37. Kunci: 67.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengurangan dengan meminjam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Meminjam satu puluhan") dan subbab berikutnya ("Meminjam berantai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup ketika satuan lebih kecil pada pengurangan dengan meminjam dibatasi sampai latihan berkunci 67; bahasan meminjam berantai dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Meminjam satu puluhan" sebagai bekal masuk; tanpa bekal itu, ketika satuan lebih kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Meminjam berantai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan dengan meminjam dengan pakem strategi simpan dan pinjam pada operasi bersusun; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Hasil ketika satuan lebih kecil dipakai lagi pada meminjam berantai dan berdiri di atas bekal meminjam satu puluhan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab ketika satuan lebih kecil.</p>
   </details>
 
   <details>
@@ -1659,86 +1171,50 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu meminjam berantai secara tepat dalam rangkaian pengurangan dengan meminjam. Pada akhir subbab, pembaca sanggup membedakan meminjam berantai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan dengan meminjam.</p>
-
+  <p>Di akhir subbab meminjam berantai pada pengurangan dengan meminjam, pembaca mampu menangani pokok meminjam berantai secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 84 − 57" sampai memperoleh kunci 27.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok meminjam berantai dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah meminjam berantai sebagaimana dipakai dalam pengurangan dengan meminjam, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan 74 − 57 dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada meminjam berantai — latihan "hitung 84 − 57" wajib dihitung sendiri sebelum dicocokkan dengan kunci 27.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti meminjam berantai sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — meminjam berantai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan dengan meminjam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada pengurangan dengan meminjam, meminjam berantai dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27. Angka 7 dan 8 pad</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur meminjam berantai diringkas oleh pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi meminjam berantai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan meminjam berantai mengikuti alur contoh subbab ini: Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus meminjam berantai dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada meminjam berantai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data meminjam berantai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang meminjam berantai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 74 − 57 bersusun. Pengerjaan: satuan 4 lebih kecil dari 7, pinjam satu puluhan: 14 − 7 = 7; puluhan tersisa 6 − 5 = 1; hasilnya 17. Latihan: hitung 84 − 57. Kunci: 27.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan dengan meminjam. Ruang subbab sebelumnya ("Ketika satuan lebih kecil") dan subbab berikutnya ("Memeriksa dengan penjumlahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada meminjam berantai dalam pengurangan dengan meminjam; pokok memeriksa dengan penjumlahan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketika satuan lebih kecil" sebagai bekal masuk; tanpa bekal itu, meminjam berantai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan penjumlahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil meminjam berantai sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
+  <p>Subbab ini menyambung ketika satuan lebih kecil yang sudah dikuasai pembaca, lalu mengarah pada memeriksa dengan penjumlahan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab meminjam berantai.</p>
   <summary><h3>D. Memeriksa dengan penjumlahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan penjumlahan secara tepat dalam rangkaian pengurangan dengan meminjam. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan penjumlahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan dengan meminjam.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa dengan penjumlahan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan penjumlahan dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian pengurangan dengan meminjam, lalu menyempit ke memeriksa dengan penjumlahan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 91 − 66 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dengan penjumlahan dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dengan penjumlahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan dengan meminjam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa dengan penjumlahan: Ilustrasinya, pengerjaan pada bilangan 97 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dengan penjumlahan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan penjumlahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 91 − 66 bersusun. Pengerjaan: satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25. — lalu mengulangi langkah yang sama pada latihan "hitung 101 − 66" dan memeriksa jawaban akhir terhadap kunci 35.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan dengan meminjam diambil kasus yang memuat memeriksa dengan penjumlahan, lalu memeriksa dengan penjumlahan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dengan penjumlahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dengan penjumlahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 91 − 66 bersusun. Pengerjaan: satuan 1 lebih kecil dari 6, pinjam satu puluhan: 11 − 6 = 5; puluhan tersisa 8 − 6 = 2; hasilnya 25. Latihan: hitung 101 − 66. Kunci: 35.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan dengan meminjam. Ruang subbab sebelumnya ("Meminjam berantai") dan subbab berikutnya ("Cerita pengurangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan penjumlahan. Materi "Cerita pengurangan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Meminjam berantai" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan penjumlahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cerita pengurangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan dengan meminjam dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Meminjam berantai", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cerita pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab memeriksa dengan penjumlahan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dengan penjumlahan, kekeliruan khas pembaca adalah tertukar antara memeriksa dengan penjumlahan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab ini adalah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 91 − 66 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1748,40 +1224,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerita pengurangan secara tepat dalam rangkaian pengurangan dengan meminjam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cerita pengurangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil cerita pengurangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cerita pengurangan dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok pengurangan dengan meminjam ditinjau khusus lewat cerita pengurangan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 71 − 38 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerita pengurangan sebagaimana dirumuskan pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (cerita pengurangan) diurai lebih dulu, sebab kekeliruan pada pengurangan dengan meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ketika satuan tidak cukup dikurangi, satu puluhan dipecah menjadi sepuluh satuan terlebih dahulu. Pada subbab ini tekanan diberikan pada cerita pengurangan: Ilustrasinya, pengerjaan pada bilangan 65 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerita pengurangan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerita pengurangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 71 − 38 bersusun. Pengerjaan: satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 81 − 38" dan cocokkan hasilnya dengan kunci 43.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerita pengurangan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada cerita pengurangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerita pengurangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerita pengurangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 71 − 38 bersusun. Pengerjaan: satuan 1 lebih kecil dari 8, pinjam satu puluhan: 11 − 8 = 3; puluhan tersisa 6 − 3 = 3; hasilnya 33. Latihan: hitung 81 − 38. Kunci: 43.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan dengan meminjam. Ruang subbab sebelumnya ("Memeriksa dengan penjumlahan") dan subbab berikutnya ("penerapan Meminjam satu puluhan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada cerita pengurangan; pokok "penerapan Meminjam satu puluhan pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan penjumlahan" sebagai bekal masuk; tanpa bekal itu, cerita pengurangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Meminjam satu puluhan pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerita pengurangan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "penerapan Meminjam satu puluhan pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab cerita pengurangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -1791,43 +1258,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Meminjam satu puluhan pada soal sehari-hari secara tepat dalam rangkaian pengurangan dengan meminjam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Meminjam satu puluhan pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Meminjam satu puluhan pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pengurangan dengan meminjam.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Meminjam satu puluhan pada soal sehari-hari dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti pengurangan dengan meminjam yang menjadi perhatian di sini ialah penerapan Meminjam satu puluhan pada soal sehari-hari</li>
+    <li>Latihan berjenjang memakai pengerjaan 63 − 28 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Meminjam satu puluhan pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — penerapan Meminjam satu puluhan pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan dengan meminjam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ketika satuan tidak cukup dikurangi, satu puluhan dipecah menjadi sepuluh satuan terlebih dahulu. Pada subbab ini tekanan diberikan pada penerapan Meminjam satu puluhan pada soal sehari-hari: Ilustrasinya, pengerjaan pada bilangan 125 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Meminjam satu puluhan pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Meminjam satu puluhan pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Raka mempunyai 63 buku cerita. Sebanyak 28 buku cerita diberikan kepada adiknya. Pengerjaan: 63 - 28 = 35; sisa buku cerita Raka adalah 35. — lalu mengulangi langkah yang sama pada latihan "Raka mempunyai 69 buku cerita, lalu memberikan 28. Berapa sisanya?" dan memeriksa jawaban akhir terhadap kunci 41.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan dengan meminjam diambil kasus yang memuat penerapan Meminjam satu puluhan pada soal sehari-hari, lalu penerapan Meminjam satu puluhan pada soal sehari-hari dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Meminjam satu puluhan pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Meminjam satu puluhan pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 63 buku cerita. Sebanyak 28 buku cerita diberikan kepada adiknya. Pengerjaan: 63 - 28 = 35; sisa buku cerita Raka adalah 35. Latihan: Raka mempunyai 69 buku cerita, lalu memberikan 28. Berapa sisanya? Kunci: 41.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan dengan meminjam. Ruang subbab sebelumnya ("Cerita pengurangan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya penerapan Meminjam satu puluhan pada soal sehari-hari. Materi "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cerita pengurangan" sebagai bekal masuk; tanpa bekal itu, penerapan Meminjam satu puluhan pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan dengan meminjam dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Cerita pengurangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab penerapan meminjam satu puluhan pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Meminjam satu puluhan pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Meminjam satu puluhan pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Meminjam satu puluhan pada soal sehari-hari ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Obatnya, pengerjaan 63 − 28 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1837,43 +1287,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan secara tepat dalam rangkaian pengurangan dengan meminjam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dalam pengurangan dengan meminjam</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama pengurangan dengan meminjam dibedah dari sisi pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan</li>
+    <li>Pengerjaan 45 + 36 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan) diurai lebih dulu, sebab kekeliruan pada pengurangan dengan meminjam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan, pengertian pokok pengurangan dengan meminjam perlu ditegaskan lebih dulu. Meminjam pada pengurangan berarti mengubah satu puluhan menjadi sepuluh satuan sebelum mengurangkan. Ilustrasinya, pengerjaan pada bilangan 126 memperlihatkan pengertian itu secara nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 45 + 36 tentang meminjam satu puluhan. Pengerjaan: satuan 5 + 6 = 11, tulis 1 simpan 1; puluhan 4 + 3 + simpanan 1 = 8; gabungkan menjadi 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaa Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 54 + 36" dan cocokkan hasilnya dengan kunci 90.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan dengan meminjam diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan, lalu pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 45 + 36 tentang meminjam satu puluhan. Pengerjaan: satuan 5 + 6 = 11, tulis 1 simpan 1; puluhan 4 + 3 + simpanan 1 = 8; gabungkan menjadi 81; pengerjaan balik 81 − 36 = 45 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 54 + 36. Kunci: 90, dan cek baliknya memberi 54.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan dengan meminjam. Ruang subbab sebelumnya ("penerapan Meminjam satu puluhan pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan; sambungan materinya diteruskan pada bab berikutnya, "Hubungan tambah dan kurang".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Meminjam satu puluhan pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengurangan dengan meminjam untuk dipakai pada bab berikutnya, "Hubungan tambah dan kurang". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan dengan meminjam dengan pakem porogapit (pembagian bersusun) langkah demi langkah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "penerapan Meminjam satu puluhan pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Hubungan tambah dan kurang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan dengan meminjam pada subbab pemeriksaan hasil pekerjaan tentang meminjam satu puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan, kekeliruan khas pembaca adalah tertukar antara pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 45 + 36 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -1882,7 +1315,7 @@
 <details>
 <summary><h2>Bab 8: Hubungan tambah dan kurang</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui keluarga fakta dua operasi; Memeriksa hasil dengan kebalikannya; Mengisi bilangan yang hilang; Memilih operasi yang tepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan tambah dan kurang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Keluarga fakta dua operasi; Memeriksa hasil dengan kebalikannya; Mengisi bilangan yang hilang; Memilih operasi yang tepat; Soal dua arah; penerapan Keluarga fakta dua operasi pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan tambah dan kurang sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Keluarga fakta dua operasi</h3></summary>
@@ -1890,43 +1323,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keluarga fakta dua operasi secara tepat dalam rangkaian hubungan tambah dan kurang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keluarga fakta dua operasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu keluarga fakta dua operasi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok keluarga fakta dua operasi dalam hubungan tambah dan kurang</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama hubungan tambah dan kurang dibedah dari sisi keluarga fakta dua operasi</li>
+    <li>Kemampuan menerapkan langkah pada 119 − 44 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keluarga fakta dua operasi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — keluarga fakta dua operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan tambah dan kurang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada hubungan tambah dan kurang, pokok keluarga fakta dua operasi tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 13, 36, dan 49. Pengerjaan: 13 + 36 = 49 dan 36 + 13 = 49; kebalikannya 49 - 13 = 36 dan 49 - 36 = 13. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keluarga fakta dua operasi diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keluarga fakta dua operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan keluarga fakta untuk 13, 36, dan 49. Pengerjaan: 13 + 36 = 49 dan 36 + 13 = 49; kebalikannya 49 - 13 = 36 dan 49 - 36 = 13. — lalu mengulangi langkah yang sama pada latihan "tuliskan keluarga fakta untuk 16, 36, dan 52" dan memeriksa jawaban akhir terhadap kunci 16 + 36 = 52.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keluarga fakta dua operasi dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada keluarga fakta dua operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keluarga fakta dua operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keluarga fakta dua operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan keluarga fakta untuk 13, 36, dan 49. Pengerjaan: 13 + 36 = 49 dan 36 + 13 = 49; kebalikannya 49 - 13 = 36 dan 49 - 36 = 13. Latihan: tuliskan keluarga fakta untuk 16, 36, dan 52. Kunci: 16 + 36 = 52; 52 - 16 = 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan tambah dan kurang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil dengan kebalikannya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada keluarga fakta dua operasi; pokok "Memeriksa hasil dengan kebalikannya" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keluarga fakta dua operasi meletakkan bekal bagi seluruh rangkaian hubungan tambah dan kurang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dengan kebalikannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keluarga fakta dua operasi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Memeriksa hasil dengan kebalikannya". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab keluarga fakta dua operasi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keluarga fakta dua operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan tambah dan kurang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 119 − 44 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -1936,43 +1352,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dengan kebalikannya secara tepat dalam rangkaian hubungan tambah dan kurang. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dengan kebalikannya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan tambah dan kurang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa hasil dengan kebalikannya tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dengan kebalikannya dalam hubungan tambah dan kurang</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti hubungan tambah dan kurang yang menjadi perhatian di sini ialah memeriksa hasil dengan kebalikannya</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 105 − 31 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dengan kebalikannya dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil dengan kebalikannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan tambah dan kurang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada hubungan tambah dan kurang, pokok memeriksa hasil dengan kebalikannya tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 34, 13, dan 47. Pengerjaan: 34 + 13 = 47 dan 13 + 34 = 47; kebalikannya 47 - 34 = 13 dan 47 - 13 = 34. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil dengan kebalikannya bertumpu pada pakem cabang ini: takaran bruto = neto + tara dan Diskon bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kebalikannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 34, 13, dan 47. Pengerjaan: 34 + 13 = 47 dan 13 + 34 = 47; kebalikannya 47 - 34 = 13 dan 47 - 13 = 34. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan keluarga fakta untuk 37, 13, dan 50" dan cocokkan hasilnya dengan kunci 37 + 13 = 50.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan tambah dan kurang diambil kasus yang memuat memeriksa hasil dengan kebalikannya, lalu memeriksa hasil dengan kebalikannya dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dengan kebalikannya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil dengan kebalikannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan keluarga fakta untuk 34, 13, dan 47. Pengerjaan: 34 + 13 = 47 dan 13 + 34 = 47; kebalikannya 47 - 34 = 13 dan 47 - 13 = 34. Latihan: tuliskan keluarga fakta untuk 37, 13, dan 50. Kunci: 37 + 13 = 50; 50 - 37 = 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan tambah dan kurang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Keluarga fakta dua operasi") dan subbab berikutnya ("Mengisi bilangan yang hilang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa hasil dengan kebalikannya. Materi "Mengisi bilangan yang hilang" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keluarga fakta dua operasi" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dengan kebalikannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengisi bilangan yang hilang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan hubungan tambah dan kurang dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Keluarga fakta dua operasi" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Mengisi bilangan yang hilang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab memeriksa hasil dengan kebalikannya., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil dengan kebalikannya, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dengan kebalikannya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir karena mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Pada pengerjaan 105 − 31 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -1982,40 +1381,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengisi bilangan yang hilang secara tepat dalam rangkaian hubungan tambah dan kurang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengisi bilangan yang hilang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengisi bilangan yang hilang tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengisi bilangan yang hilang dalam hubungan tambah dan kurang</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama hubungan tambah dan kurang dibedah dari sisi mengisi bilangan yang hilang</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 65 − 62 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengisi bilangan yang hilang sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mengisi bilangan yang hilang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan tambah dan kurang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada hubungan tambah dan kurang, pokok mengisi bilangan yang hilang tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 24, 20, dan 44. Pengerjaan: 24 + 20 = 44 dan 20 + 24 = 44; kebalikannya 44 - 24 = 20 dan 44 - 20 = 24. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengisi bilangan yang hilang diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengisi bilangan yang hilang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: tuliskan keluarga fakta untuk 24, 20, dan 44. Pengerjaan: 24 + 20 = 44 dan 20 + 24 = 44; kebalikannya 44 - 24 = 20 dan 44 - 20 = 24. — lalu mengulangi langkah yang sama pada latihan "tuliskan keluarga fakta untuk 27, 20, dan 47" dan memeriksa jawaban akhir terhadap kunci 27 + 20 = 47.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengisi bilangan yang hilang dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada mengisi bilangan yang hilang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengisi bilangan yang hilang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengisi bilangan yang hilang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tuliskan keluarga fakta untuk 24, 20, dan 44. Pengerjaan: 24 + 20 = 44 dan 20 + 24 = 44; kebalikannya 44 - 24 = 20 dan 44 - 20 = 24. Latihan: tuliskan keluarga fakta untuk 27, 20, dan 47. Kunci: 27 + 20 = 47; 47 - 27 = 20.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan tambah dan kurang. Ruang subbab sebelumnya ("Memeriksa hasil dengan kebalikannya") dan subbab berikutnya ("Memilih operasi yang tepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya mengisi bilangan yang hilang. Materi "Memilih operasi yang tepat" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil dengan kebalikannya" sebagai bekal masuk; tanpa bekal itu, mengisi bilangan yang hilang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih operasi yang tepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengisi bilangan yang hilang sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Memeriksa hasil dengan kebalikannya" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memilih operasi yang tepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab mengisi bilangan yang hilang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2025,43 +1415,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih operasi yang tepat secara tepat dalam rangkaian hubungan tambah dan kurang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih operasi yang tepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat memilih operasi yang tepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih operasi yang tepat dalam hubungan tambah dan kurang</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti hubungan tambah dan kurang yang menjadi perhatian di sini ialah memilih operasi yang tepat</li>
+    <li>Latihan berjenjang memakai pengerjaan 48 − 32 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih operasi yang tepat dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — memilih operasi yang tepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan tambah dan kurang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada hubungan tambah dan kurang, pokok memilih operasi yang tepat tampak pada pengerjaan contoh subbab ini: tuliskan keluarga fakta untuk 39, 14, dan 53. Pengerjaan: 39 + 14 = 53 dan 14 + 39 = 53; kebalikannya 53 - 39 = 14 dan 53 - 14 = 39. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih operasi yang tepat bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih operasi yang tepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 39, 14, dan 53. Pengerjaan: 39 + 14 = 53 dan 14 + 39 = 53; kebalikannya 53 - 39 = 14 dan 53 - 14 = 39. Sesudah langkah itu dikuasai, terapkan pada latihan "tuliskan keluarga fakta untuk 42, 14, dan 56" dan cocokkan hasilnya dengan kunci 42 + 14 = 56.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan tambah dan kurang diambil kasus yang memuat memilih operasi yang tepat, lalu memilih operasi yang tepat dikerjakan mengikuti pakem konversi satuan tangga km sampai mm serta kubus-satuan volume sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih operasi yang tepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih operasi yang tepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan keluarga fakta untuk 39, 14, dan 53. Pengerjaan: 39 + 14 = 53 dan 14 + 39 = 53; kebalikannya 53 - 39 = 14 dan 53 - 14 = 39. Latihan: tuliskan keluarga fakta untuk 42, 14, dan 56. Kunci: 42 + 14 = 56; 56 - 42 = 14.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hubungan tambah dan kurang. Ruang subbab sebelumnya ("Mengisi bilangan yang hilang") dan subbab berikutnya ("Soal dua arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memilih operasi yang tepat; kelanjutannya pada "Soal dua arah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengisi bilangan yang hilang" sebagai bekal masuk; tanpa bekal itu, memilih operasi yang tepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal dua arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan hubungan tambah dan kurang dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah "Mengisi bilangan yang hilang", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal untuk masuk ke "Soal dua arah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab memilih operasi yang tepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memilih operasi yang tepat, kekeliruan khas pembaca adalah tertukar antara memilih operasi yang tepat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab ini adalah mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 48 − 32 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2071,41 +1444,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua arah secara tepat dalam rangkaian hubungan tambah dan kurang. Pada akhir subbab, pembaca sanggup membedakan soal dua arah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan tambah dan kurang.</p>
-
+  <p>Di akhir subbab soal dua arah pada hubungan tambah dan kurang, pembaca mampu menangani pokok soal dua arah secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan keluarga fakta untuk 27, 38, dan 65" sampai memperoleh kunci 27 + 38 = 65; 65 - 27 = 38.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua arah dalam hubungan tambah dan kurang</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah soal dua arah sebagaimana dipakai dalam hubungan tambah dan kurang, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan 59 − 23 dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada soal dua arah — latihan "tuliskan keluarga fakta untuk 27, 38, dan 65" wajib dihitung sendiri sebelum dicocokkan dengan kunci 27 + 38 = 65; 65 - 27 = 38.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua arah dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (soal dua arah) diurai lebih dulu, sebab kekeliruan pada hubungan tambah dan kurang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada hubungan tambah dan kurang, soal dua arah dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 24, 38, dan 62. Pengerjaan: 24 + 38 = 62 dan 38 + 24 = 62; kebalikannya 62 - 24 = 38 dan 62 - 38 = 24. Latihan: tuliskan keluarga fakta untuk 27, 38, dan 65. Kunc</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua arah bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua arah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan soal dua arah mengikuti alur contoh subbab ini: Contoh: tuliskan keluarga fakta untuk 24, 38, dan 62. Pengerjaan: 24 + 38 = 62 dan 38 + 24 = 62; kebalikannya 62 - 24 = 38 dan 62 - 38 = 24. Latihan: tuliskan keluarga fakta untuk 27, 38, dan 65. Kunci: 27 + 38 = 65; 65  Sesudah langkah itu dikuasai, uji diri pada latihan "tuliskan keluarga fakta untuk 27, 38, dan 65" dan berhenti hanya bila kunci 27 + 38 = 65; 65 - 27 = 38 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan tambah dan kurang diambil kasus yang memuat soal dua arah, lalu soal dua arah dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua arah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua arah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tuliskan keluarga fakta untuk 24, 38, dan 62. Pengerjaan: 24 + 38 = 62 dan 38 + 24 = 62; kebalikannya 62 - 24 = 38 dan 62 - 38 = 24. Latihan: tuliskan keluarga fakta untuk 27, 38, dan 65. Kunci: 27 + 38 = 65; 65 - 27 = 38.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hubungan tambah dan kurang. Ruang subbab sebelumnya ("Memilih operasi yang tepat") dan subbab berikutnya ("penerapan Keluarga fakta dua operasi pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada soal dua arah dalam hubungan tambah dan kurang; pokok penerapan keluarga fakta dua operasi pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih operasi yang tepat" sebagai bekal masuk; tanpa bekal itu, soal dua arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Keluarga fakta dua operasi pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan hubungan tambah dan kurang dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung memilih operasi yang tepat yang sudah dikuasai pembaca, lalu mengarah pada penerapan keluarga fakta dua operasi pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab soal dua arah.</p>
   </details>
 
   <details>
@@ -2114,43 +1471,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Keluarga fakta dua operasi pada soal sehari-hari secara tepat dalam rangkaian hubungan tambah dan kurang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Keluarga fakta dua operasi pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil penerapan Keluarga fakta dua operasi pada soal sehari-hari tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Keluarga fakta dua operasi pada soal sehari-hari dalam hubungan tambah dan kurang</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama hubungan tambah dan kurang dibedah dari sisi penerapan Keluarga fakta dua operasi pada soal sehari-hari</li>
+    <li>Pengerjaan 97 − 42 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan Keluarga fakta dua operasi pada soal sehari-hari dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (penerapan Keluarga fakta dua operasi pada soal sehari-hari) diurai lebih dulu, sebab kekeliruan pada hubungan tambah dan kurang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada hubungan tambah dan kurang, pokok penerapan keluarga fakta dua operasi pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Rina mempunyai 19 kelereng. Ia membeli lagi 35 kelereng. Pengerjaan: 19 + 35 = 54, jadi kelereng Rina sekarang 54. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan Keluarga fakta dua operasi pada soal sehari-hari bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penerapan Keluarga fakta dua operasi pada soal sehari-hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Rina mempunyai 19 kelereng. Ia membeli lagi 35 kelereng. Pengerjaan: 19 + 35 = 54, jadi kelereng Rina sekarang 54. Sesudah langkah itu dikuasai, terapkan pada latihan "Rina mempunyai 22 kelereng, lalu membeli lagi 35" dan cocokkan hasilnya dengan kunci 57.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan tambah dan kurang diambil kasus yang memuat penerapan Keluarga fakta dua operasi pada soal sehari-hari, lalu penerapan Keluarga fakta dua operasi pada soal sehari-hari dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penerapan Keluarga fakta dua operasi pada soal sehari-hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penerapan Keluarga fakta dua operasi pada soal sehari-hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rina mempunyai 19 kelereng. Ia membeli lagi 35 kelereng. Pengerjaan: 19 + 35 = 54, jadi kelereng Rina sekarang 54. Latihan: Rina mempunyai 22 kelereng, lalu membeli lagi 35. Kunci: 57.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan tambah dan kurang. Ruang subbab sebelumnya ("Soal dua arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Keluarga fakta dua operasi pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Penjumlahan bersusun tiga angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua arah" sebagai bekal masuk; tanpa bekal itu, penerapan Keluarga fakta dua operasi pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan tambah dan kurang untuk dipakai pada bab berikutnya, "Penjumlahan bersusun tiga angka". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan hubungan tambah dan kurang dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Soal dua arah" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Penjumlahan bersusun tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok hubungan tambah dan kurang pada subbab penerapan keluarga fakta dua operasi pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penerapan Keluarga fakta dua operasi pada soal sehari-hari, kekeliruan khas pembaca adalah tertukar antara penerapan Keluarga fakta dua operasi pada soal sehari-hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir karena mengurangkan angka yang lebih kecil dari yang lebih besar tanpa memedulikan posisinya. Pada pengerjaan 97 − 42 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2159,7 +1499,7 @@
 <details>
 <summary><h2>Bab 9: Penjumlahan bersusun tiga angka</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah ratusan; Menyimpan dua kali; Menjumlah tiga baris; Memeriksa dengan taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan bersusun tiga angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah ratusan; Menyimpan dua kali; Menjumlah tiga baris; Memeriksa dengan taksiran; Hasil lebih dari seribu — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penjumlahan bersusun tiga angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah ratusan</h3></summary>
@@ -2167,43 +1507,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah ratusan secara tepat dalam rangkaian penjumlahan bersusun tiga angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menjumlah ratusan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menjumlah ratusan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah ratusan dalam penjumlahan bersusun tiga angka</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama penjumlahan bersusun tiga angka dibedah dari sisi menjumlah ratusan</li>
+    <li>Pengerjaan 200 + 60 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjumlah ratusan, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menjumlah ratusan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan bersusun tiga angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah ratusan: Ilustrasinya, kumpulan 9 buku gambar digabung dengan 3 buku gambar menghasilkan 12 buku gambar seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjumlah ratusan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjumlah ratusan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: uraikan lambang 267 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267. Sesudah langkah itu dikuasai, terapkan pada latihan "uraikan 378" dan cocokkan hasilnya dengan kunci 300 + 70 + 8.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan bersusun tiga angka yang memuat menjumlah ratusan: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada menjumlah ratusan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjumlah ratusan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjumlah ratusan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uraikan lambang 267 menurut nilai tempatnya. Pengerjaan: angka 2 bernilai 200, angka 6 bernilai 60, angka 7 bernilai 7; ketiganya dijumlahkan kembali menjadi 200 + 60 + 7 = 267. Latihan: uraikan 378. Kunci: 300 + 70 + 8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan bersusun tiga angka dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyimpan dua kali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah ratusan; kelanjutannya pada "Menyimpan dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlah ratusan meletakkan bekal bagi seluruh rangkaian penjumlahan bersusun tiga angka. Ke depan, hasilnya diteruskan ke "Menyimpan dua kali", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyimpan dua kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab menjumlah ratusan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah ratusan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai tempat: satuan, puluhan, ratusan, dan seterusnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menjumlah ratusan ialah menukar arti angka puluhan dengan angka satuan saat membaca lambang bilangan. Karena itu hasil pengerjaan 200 + 60 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -2213,43 +1536,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpan dua kali secara tepat dalam rangkaian penjumlahan bersusun tiga angka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpan dua kali dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menyimpan dua kali sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpan dua kali dalam penjumlahan bersusun tiga angka</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian penjumlahan bersusun tiga angka, lalu menyempit ke menyimpan dua kali</li>
+    <li>Latihan berjenjang memakai pengerjaan 56 + 46 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpan dua kali, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menyimpan dua kali — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan bersusun tiga angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada menyimpan dua kali: Ilustrasinya, kumpulan 8 stiker digabung dengan 3 stiker menghasilkan 11 stiker seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpan dua kali.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpan dua kali, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 56 + 46 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102. — lalu mengulangi langkah yang sama pada latihan "hitung 76 + 41" dan memeriksa jawaban akhir terhadap kunci 117.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan bersusun tiga angka yang memuat menyimpan dua kali: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada menyimpan dua kali baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpan dua kali diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpan dua kali, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 56 + 46 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 4 + 1 simpanan = 10; hasilnya 102. Latihan: hitung 76 + 41. Kunci: 117.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penjumlahan bersusun tiga angka. Ruang subbab sebelumnya ("Menjumlah ratusan") dan subbab berikutnya ("Menjumlah tiga baris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyimpan dua kali; pokok "Menjumlah tiga baris" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah ratusan" sebagai bekal masuk; tanpa bekal itu, menyimpan dua kali kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjumlah tiga baris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menjumlah ratusan" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "Menjumlah tiga baris". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab menyimpan dua kali., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpan dua kali ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kesalahan khas subbab ini adalah lupa menambahkan simpanan satu ke tempat puluhan sesudah satuan dijumlahkan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 56 + 46 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -2259,43 +1565,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah tiga baris secara tepat dalam rangkaian penjumlahan bersusun tiga angka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah tiga baris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu menjumlah tiga baris sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah tiga baris dalam penjumlahan bersusun tiga angka</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama penjumlahan bersusun tiga angka dibedah dari sisi menjumlah tiga baris</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 113 + 61 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah tiga baris dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — menjumlah tiga baris — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan bersusun tiga angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Dalam subbab ini pengertian tersebut difokuskan pada menjumlah tiga baris: Ilustrasinya, kumpulan 5 kelereng digabung dengan 4 kelereng menghasilkan 9 kelereng seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah tiga baris bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah tiga baris dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 113 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 126 + 57" dan cocokkan hasilnya dengan kunci 183.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan bersusun tiga angka diambil kasus yang memuat menjumlah tiga baris, lalu menjumlah tiga baris dikerjakan mengikuti pakem porogapit (pembagian bersusun) langkah demi langkah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah tiga baris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah tiga baris harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 113 + 61. Pengerjaan: satuan 3 + 1 = 4; puluhan 11 + 6 = 17; gabungkan menjadi 174. Latihan: hitung 126 + 57. Kunci: 183.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penjumlahan bersusun tiga angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpan dua kali") dan subbab berikutnya ("Memeriksa dengan taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah tiga baris; kelanjutannya pada "Memeriksa dengan taksiran" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpan dua kali" sebagai bekal masuk; tanpa bekal itu, menjumlah tiga baris kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan bersusun tiga angka dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bekal dari "Menyimpan dua kali" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan taksiran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab menjumlah tiga baris., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah tiga baris, kekeliruan khas pembaca adalah tertukar antara menjumlah tiga baris dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kekeliruan yang paling sering muncul pada menjumlah tiga baris ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 113 + 61 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2305,43 +1594,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan taksiran secara tepat dalam rangkaian penjumlahan bersusun tiga angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dengan taksiran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa dengan taksiran sebagai bekal menguasai penjumlahan bersusun tiga angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan taksiran dalam penjumlahan bersusun tiga angka</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian penjumlahan bersusun tiga angka, lalu menyempit ke memeriksa dengan taksiran</li>
+    <li>Latihan berjenjang memakai pengerjaan 55 + 26 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dengan taksiran, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — memeriksa dengan taksiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penjumlahan bersusun tiga angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Penjumlahan menggabungkan dua banyak menjadi satu banyak yang disebut jumlah. Tekanan subbab ini ada pada memeriksa dengan taksiran: Ilustrasinya, kumpulan 9 jeruk digabung dengan 6 jeruk menghasilkan 15 jeruk seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dengan taksiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dengan taksiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah jumlah 55 + 26. Pengerjaan: 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81. — lalu mengulangi langkah yang sama pada latihan "taksirlah 60 + 26" dan memeriksa jawaban akhir terhadap kunci sekitar 90.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penjumlahan bersusun tiga angka yang memuat memeriksa dengan taksiran: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa dengan taksiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dengan taksiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dengan taksiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 55 + 26. Pengerjaan: 55 dibulatkan menjadi 60 dan 26 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 81. Latihan: taksirlah 60 + 26. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan bersusun tiga angka. Ruang subbab sebelumnya ("Menjumlah tiga baris") dan subbab berikutnya ("Hasil lebih dari seribu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa dengan taksiran. Materi "Hasil lebih dari seribu" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah tiga baris" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hasil lebih dari seribu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Menjumlah tiga baris", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Hasil lebih dari seribu". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab memeriksa dengan taksiran., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan taksiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada memeriksa dengan taksiran ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 55 + 26 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2351,40 +1623,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil lebih dari seribu secara tepat dalam rangkaian penjumlahan bersusun tiga angka. Pada akhir subbab, pembaca sanggup membedakan hasil lebih dari seribu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penjumlahan bersusun tiga angka.</p>
-
+  <p>Pembaca diharapkan bisa hasil lebih dari seribu dengan tepat, sebagai bagian dari penguasaan penjumlahan bersusun tiga angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hasil lebih dari seribu dalam penjumlahan bersusun tiga angka</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti penjumlahan bersusun tiga angka yang menjadi perhatian di sini ialah hasil lebih dari seribu</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 104 + 42 beserta variasinya yang sejenis</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hasil lebih dari seribu dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — hasil lebih dari seribu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penjumlahan bersusun tiga angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hasil menggabungkan dua banyak menjadi satu disebut jumlah dari kedua banyak itu. Pada subbab ini tekanan diberikan pada hasil lebih dari seribu: Ilustrasinya, kumpulan 3 telur digabung dengan 2 telur menghasilkan 5 telur seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hasil lebih dari seribu bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hasil lebih dari seribu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 104 + 42. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 117 + 38" dan cocokkan hasilnya dengan kunci 155.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penjumlahan bersusun tiga angka diambil kasus yang memuat hasil lebih dari seribu, lalu hasil lebih dari seribu dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hasil lebih dari seribu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hasil lebih dari seribu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 104 + 42. Pengerjaan: satuan 4 + 2 = 6; puluhan 10 + 4 = 14; gabungkan menjadi 146. Latihan: hitung 117 + 38. Kunci: 155.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penjumlahan bersusun tiga angka. Ruang subbab sebelumnya ("Memeriksa dengan taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada hasil lebih dari seribu; sambungan materinya diteruskan pada bab berikutnya, "Pengurangan bersusun tiga angka".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan taksiran" sebagai bekal masuk; tanpa bekal itu, hasil lebih dari seribu kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penjumlahan bersusun tiga angka untuk dipakai pada bab berikutnya, "Pengurangan bersusun tiga angka". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan penjumlahan bersusun tiga angka dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa dengan taksiran" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Pengurangan bersusun tiga angka". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok penjumlahan bersusun tiga angka pada subbab hasil lebih dari seribu., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2393,7 +1656,7 @@
 <details>
 <summary><h2>Bab 10: Pengurangan bersusun tiga angka</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui meminjam dua kali; Nol di tengah bilangan; Memeriksa dengan penjumlahan; Soal uang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan bersusun tiga angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Meminjam dua kali; Nol di tengah bilangan; Memeriksa dengan penjumlahan; Soal uang; Kesalahan yang sering terjadi; penerapan Meminjam dua kali pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Meminjam dua kali — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengurangan bersusun tiga angka sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Meminjam dua kali</h3></summary>
@@ -2401,43 +1664,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu meminjam dua kali secara tepat dalam rangkaian pengurangan bersusun tiga angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok meminjam dua kali tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil meminjam dua kali tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok meminjam dua kali dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok pengurangan bersusun tiga angka ditinjau khusus lewat meminjam dua kali</li>
+    <li>Kemampuan menerapkan langkah pada 102 − 28 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: meminjam dua kali dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (meminjam dua kali) diurai lebih dulu, sebab kekeliruan pada pengurangan bersusun tiga angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Tekanan subbab ini ada pada meminjam dua kali: Ilustrasinya, dari 15 buku gambar diambil 8, maka yang tersisa tinggal 7 buku gambar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada meminjam dua kali bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal meminjam dua kali dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 102 − 28 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74. — lalu mengulangi langkah yang sama pada latihan "hitung 112 − 28" dan memeriksa jawaban akhir terhadap kunci 84.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan bersusun tiga angka diambil kasus yang memuat meminjam dua kali, lalu meminjam dua kali dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data meminjam dua kali dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga meminjam dua kali harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 102 − 28 bersusun. Pengerjaan: satuan 2 lebih kecil dari 8, pinjam satu puluhan: 12 − 8 = 4; puluhan tersisa 9 − 2 = 7; hasilnya 74. Latihan: hitung 112 − 28. Kunci: 84.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan bersusun tiga angka. Ruang subbab berikutnya ("Nol di tengah bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas meminjam dua kali; kelanjutannya pada "Nol di tengah bilangan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, meminjam dua kali meletakkan bekal bagi seluruh rangkaian pengurangan bersusun tiga angka. Ke depan, hasilnya diteruskan ke "Nol di tengah bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan bersusun tiga angka dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Nol di tengah bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab meminjam dua kali., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada meminjam dua kali, kekeliruan khas pembaca adalah tertukar antara meminjam dua kali dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pembaca kerap tergelincir karena meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Pada pengerjaan 102 − 28 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
+  
 
   </details>
 
@@ -2447,40 +1693,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nol di tengah bilangan secara tepat dalam rangkaian pengurangan bersusun tiga angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nol di tengah bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil nol di tengah bilangan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nol di tengah bilangan dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembahasan berangkat dari pengertian pengurangan bersusun tiga angka, lalu menyempit ke nol di tengah bilangan</li>
+    <li>Kemampuan menerapkan langkah pada 118 − 32 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nol di tengah bilangan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — nol di tengah bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan bersusun tiga angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Dalam subbab ini pengertian tersebut difokuskan pada nol di tengah bilangan: Ilustrasinya, dari 16 telur diambil 8, maka yang tersisa tinggal 8 telur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nol di tengah bilangan diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nol di tengah bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 118 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 133 − 34" dan cocokkan hasilnya dengan kunci 99.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nol di tengah bilangan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada nol di tengah bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nol di tengah bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nol di tengah bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 118 − 32. Pengerjaan: satuan 8 − 2 = 6; puluhan 11 − 3 = 8; hasilnya 86. Latihan: hitung 133 − 34. Kunci: 99.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan bersusun tiga angka. Ruang subbab sebelumnya ("Meminjam dua kali") dan subbab berikutnya ("Memeriksa dengan penjumlahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada nol di tengah bilangan; pokok "Memeriksa dengan penjumlahan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Meminjam dua kali" sebagai bekal masuk; tanpa bekal itu, nol di tengah bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dengan penjumlahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nol di tengah bilangan sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Meminjam dua kali" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Memeriksa dengan penjumlahan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab nol di tengah bilangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2490,40 +1727,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dengan penjumlahan secara tepat dalam rangkaian pengurangan bersusun tiga angka. Pada akhir subbab, pembaca sanggup membedakan memeriksa dengan penjumlahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan bersusun tiga angka.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa dengan penjumlahan dengan tepat, sebagai bagian dari penguasaan pengurangan bersusun tiga angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dengan penjumlahan dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti pengurangan bersusun tiga angka yang menjadi perhatian di sini ialah memeriksa dengan penjumlahan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 56 − 22 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dengan penjumlahan sebagaimana dirumuskan pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Unsur istilah yang menyusunnya (memeriksa dengan penjumlahan) diurai lebih dulu, sebab kekeliruan pada pengurangan bersusun tiga angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Pada subbab ini tekanan diberikan pada memeriksa dengan penjumlahan: Ilustrasinya, dari 8 telur diambil 5, maka yang tersisa tinggal 3 telur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dengan penjumlahan diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dengan penjumlahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 56 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34. — lalu mengulangi langkah yang sama pada latihan "hitung 71 − 24" dan memeriksa jawaban akhir terhadap kunci 47.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dengan penjumlahan dari awal sampai akhir: rumusan soal, penerapan pakem strategi simpan dan pinjam pada operasi bersusun pada memeriksa dengan penjumlahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dengan penjumlahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dengan penjumlahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 56 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 5 − 2 = 3; hasilnya 34. Latihan: hitung 71 − 24. Kunci: 47.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bersusun tiga angka. Ruang subbab sebelumnya ("Nol di tengah bilangan") dan subbab berikutnya ("Soal uang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa dengan penjumlahan; pokok "Soal uang" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nol di tengah bilangan" sebagai bekal masuk; tanpa bekal itu, memeriksa dengan penjumlahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal uang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dengan penjumlahan sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Nol di tengah bilangan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Soal uang". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab memeriksa dengan penjumlahan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2533,40 +1761,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal uang secara tepat dalam rangkaian pengurangan bersusun tiga angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal uang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal uang secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal uang dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti pengurangan bersusun tiga angka yang menjadi perhatian di sini ialah soal uang</li>
+    <li>Kemampuan menerapkan langkah pada 4500 − 3500 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal uang dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — soal uang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan bersusun tiga angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk memahami soal uang, pengertian pokok pengurangan bersusun tiga angka perlu ditegaskan lebih dulu. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Ilustrasinya, dari 5 apel diambil 2, maka yang tersisa tinggal 3 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal uang bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal uang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: harga belanjaan Rp3500, dibayar dengan Rp4500. Pengerjaan: kembalian = 4500 − 3500 = Rp1000. Sesudah langkah itu dikuasai, terapkan pada latihan "harga Rp4500, dibayar Rp5500" dan cocokkan hasilnya dengan kunci Rp1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan bersusun tiga angka diambil kasus yang memuat soal uang, lalu soal uang dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal uang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal uang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: harga belanjaan Rp3500, dibayar dengan Rp4500. Pengerjaan: kembalian = 4500 − 3500 = Rp1000. Latihan: harga Rp4500, dibayar Rp5500. Kunci: Rp1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bersusun tiga angka. Ruang subbab sebelumnya ("Memeriksa dengan penjumlahan") dan subbab berikutnya ("Kesalahan yang sering terjadi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada soal uang; pokok "Kesalahan yang sering terjadi" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dengan penjumlahan" sebagai bekal masuk; tanpa bekal itu, soal uang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan yang sering terjadi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan bersusun tiga angka dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Memeriksa dengan penjumlahan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Kesalahan yang sering terjadi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab soal uang., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2576,40 +1795,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan yang sering terjadi secara tepat dalam rangkaian pengurangan bersusun tiga angka. Pada akhir subbab, pembaca sanggup membedakan kesalahan yang sering terjadi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan bersusun tiga angka.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat kesalahan yang sering terjadi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kesalahan yang sering terjadi dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok pengurangan bersusun tiga angka ditinjau khusus lewat kesalahan yang sering terjadi</li>
+    <li>Kemampuan menerapkan langkah pada 86 − 22 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat kekeliruan yang paling sering muncul dikenali sejak awal lalu dicegah sebelum terjadi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan yang sering terjadi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — kesalahan yang sering terjadi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan bersusun tiga angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Pada subbab ini tekanan diberikan pada kesalahan yang sering terjadi: Ilustrasinya, dari 6 apel diambil 2, maka yang tersisa tinggal 4 apel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan yang sering terjadi diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan yang sering terjadi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 86 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64. — lalu mengulangi langkah yang sama pada latihan "hitung 101 − 24" dan memeriksa jawaban akhir terhadap kunci 77.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan yang sering terjadi dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada kesalahan yang sering terjadi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan yang sering terjadi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan yang sering terjadi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 86 − 22. Pengerjaan: satuan 6 − 2 = 4; puluhan 8 − 2 = 6; hasilnya 64. Latihan: hitung 101 − 24. Kunci: 77.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengurangan bersusun tiga angka. Ruang subbab sebelumnya ("Soal uang") dan subbab berikutnya ("penerapan Meminjam dua kali pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada kesalahan yang sering terjadi; pokok "penerapan Meminjam dua kali pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal uang" sebagai bekal masuk; tanpa bekal itu, kesalahan yang sering terjadi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Meminjam dua kali pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan yang sering terjadi sebagai bahan mentahnya.</p>
+  <p>Bekal dari "Soal uang" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal untuk masuk ke "penerapan Meminjam dua kali pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab kesalahan yang sering terjadi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2619,43 +1829,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Meminjam dua kali pada soal sehari-hari secara tepat dalam rangkaian pengurangan bersusun tiga angka. Pada akhir subbab, pembaca sanggup membedakan penerapan Meminjam dua kali pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengurangan bersusun tiga angka.</p>
-
+  <p>Pembaca diharapkan bisa penerapan Meminjam dua kali pada soal sehari-hari dengan tepat, sebagai bagian dari penguasaan pengurangan bersusun tiga angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Meminjam dua kali pada soal sehari-hari dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama pengurangan bersusun tiga angka dibedah dari sisi penerapan Meminjam dua kali pada soal sehari-hari</li>
+    <li>Latihan berjenjang memakai pengerjaan 72 − 48 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Meminjam dua kali pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — penerapan Meminjam dua kali pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengurangan bersusun tiga angka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Pengurangan mengambil sebagian dari suatu banyak atau mencari selisih antara dua banyak. Tekanan subbab ini ada pada penerapan Meminjam dua kali pada soal sehari-hari: Ilustrasinya, dari 7 kelereng diambil 4, maka yang tersisa tinggal 3 kelereng.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Meminjam dua kali pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Meminjam dua kali pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Rina mempunyai 72 biji saga. Sebanyak 48 biji saga diberikan kepada adiknya. Pengerjaan: 72 - 48 = 24; sisa biji saga Rina adalah 24. Sesudah langkah itu dikuasai, terapkan pada latihan "Rina mempunyai 78 biji saga, lalu memberikan 48. Berapa sisanya?" dan cocokkan hasilnya dengan kunci 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengurangan bersusun tiga angka yang memuat penerapan Meminjam dua kali pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada penerapan Meminjam dua kali pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Meminjam dua kali pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Meminjam dua kali pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Rina mempunyai 72 biji saga. Sebanyak 48 biji saga diberikan kepada adiknya. Pengerjaan: 72 - 48 = 24; sisa biji saga Rina adalah 24. Latihan: Rina mempunyai 78 biji saga, lalu memberikan 48. Berapa sisanya? Kunci: 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bersusun tiga angka. Ruang subbab sebelumnya ("Kesalahan yang sering terjadi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Meminjam dua kali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Meminjam dua kali pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan yang sering terjadi" sebagai bekal masuk; tanpa bekal itu, penerapan Meminjam dua kali pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Meminjam dua kali", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah "Kesalahan yang sering terjadi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Meminjam dua kali". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab penerapan meminjam dua kali pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Meminjam dua kali pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Kekeliruan yang paling sering muncul pada penerapan Meminjam dua kali pada soal sehari-hari ialah meminjam tanpa mengurangi angka puluhan yang dipinjam, sehingga hasilnya kelebihan sepuluh. Obatnya, pengerjaan 72 − 48 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -2665,40 +1858,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Meminjam dua kali secara tepat dalam rangkaian pengurangan bersusun tiga angka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan hasil pekerjaan tentang Meminjam dua kali dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang Meminjam dua kali tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Meminjam dua kali dalam pengurangan bersusun tiga angka</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama pengurangan bersusun tiga angka dibedah dari sisi pemeriksaan hasil pekerjaan tentang Meminjam dua kali</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 124 + 22 beserta variasinya yang sejenis</li>
+    <li>Pada subbab ini ditekankan bahwa setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan hasil pekerjaan tentang Meminjam dua kali dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Meminjam dua kali — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengurangan bersusun tiga angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk memahami pemeriksaan hasil pekerjaan tentang Meminjam dua kali, pengertian pokok pengurangan bersusun tiga angka perlu ditegaskan lebih dulu. Selisih dua banyak diperoleh dengan pengurangan, yaitu mengambil sebagian atau membandingkan keduanya. Ilustrasinya, dari 12 pensil diambil 3, maka yang tersisa tinggal 9 pensil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan hasil pekerjaan tentang Meminjam dua kali bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan hasil pekerjaan tentang Meminjam dua kali dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 124 + 22 tentang meminjam dua kali. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 2 = 14; gabungkan menjadi 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 133 + 22" dan memeriksa jawaban akhir terhadap kunci 155.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengurangan bersusun tiga angka diambil kasus yang memuat pemeriksaan hasil pekerjaan tentang Meminjam dua kali, lalu pemeriksaan hasil pekerjaan tentang Meminjam dua kali dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan hasil pekerjaan tentang Meminjam dua kali dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan hasil pekerjaan tentang Meminjam dua kali harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 124 + 22 tentang meminjam dua kali. Pengerjaan: satuan 4 + 2 = 6; puluhan 12 + 2 = 14; gabungkan menjadi 146; pengerjaan balik 146 − 22 = 124 sama dengan bilangan awal, jadi pengerjaan benar. Latihan: periksa 133 + 22. Kunci: 155, dan cek baliknya memberi 133.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengurangan bersusun tiga angka. Ruang subbab sebelumnya ("penerapan Meminjam dua kali pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Meminjam dua kali; sambungan materinya diteruskan pada bab berikutnya, "Sifat pertukaran dan pengelompokan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Meminjam dua kali pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Meminjam dua kali kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengurangan bersusun tiga angka untuk dipakai pada bab berikutnya, "Sifat pertukaran dan pengelompokan". Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan pengurangan bersusun tiga angka dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "penerapan Meminjam dua kali pada soal sehari-hari", pembahasan bergerak selangkah lebih jauh. Hasilnya menjadi modal memasuki bab berikutnya, "Sifat pertukaran dan pengelompokan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok pengurangan bersusun tiga angka pada subbab pemeriksaan hasil pekerjaan tentang meminjam dua kali., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2707,7 +1891,7 @@
 <details>
 <summary><h2>Bab 11: Sifat pertukaran dan pengelompokan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menukar urutan penjumlahan; Mengelompokkan tiga bilangan; Memilih kelompok yang mudah; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pertukaran dan pengelompokan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menukar urutan penjumlahan; Mengelompokkan tiga bilangan; Memilih kelompok yang mudah; Memeriksa hasil; Menjelaskan alasan — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat pertukaran dan pengelompokan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menukar urutan penjumlahan</h3></summary>
@@ -2715,40 +1899,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar urutan penjumlahan secara tepat dalam rangkaian sifat pertukaran dan pengelompokan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menukar urutan penjumlahan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menukar urutan penjumlahan dengan tepat, sebagai bagian dari penguasaan sifat pertukaran dan pengelompokan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menukar urutan penjumlahan dalam sifat pertukaran dan pengelompokan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok sifat pertukaran dan pengelompokan ditinjau khusus lewat menukar urutan penjumlahan</li>
+    <li>Pengerjaan 8×2 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menukar urutan penjumlahan sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menukar urutan penjumlahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat pertukaran dan pengelompokan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada sifat pertukaran dan pengelompokan, pokok menukar urutan penjumlahan tampak pada pengerjaan contoh subbab ini: hitung (14 + 17) + 8 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 17 + 8 = 25 lebih dulu karena hasilnya mudah, lalu 14 + 25 = 39; urutan ditukar pun sama: 17 + 14 = 31 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menukar urutan penjumlahan diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menukar urutan penjumlahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (14 + 17) + 8 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 17 + 8 = 25 lebih dulu karena hasilnya mudah, lalu 14 + 25 = 39; urutan ditukar pun sama: 17 + 14 = 31. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (16 + 17) + 8 dengan pengelompokan yang mudah" dan cocokkan hasilnya dengan kunci 41.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menukar urutan penjumlahan dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menukar urutan penjumlahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menukar urutan penjumlahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menukar urutan penjumlahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung (14 + 17) + 8 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 17 + 8 = 25 lebih dulu karena hasilnya mudah, lalu 14 + 25 = 39; urutan ditukar pun sama: 17 + 14 = 31. Latihan: hitung (16 + 17) + 8 dengan pengelompokan yang mudah. Kunci: 41.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sifat pertukaran dan pengelompokan. Ruang subbab berikutnya ("Mengelompokkan tiga bilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menukar urutan penjumlahan; pokok "Mengelompokkan tiga bilangan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menukar urutan penjumlahan meletakkan bekal bagi seluruh rangkaian sifat pertukaran dan pengelompokan. Ke depan, hasilnya diteruskan ke "Mengelompokkan tiga bilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem trik kilat: kali 11 dan kuadrat berakhiran 5; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menukar urutan penjumlahan sebagai bahan mentahnya.</p>
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengelompokkan tiga bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab menukar urutan penjumlahan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2758,40 +1933,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengelompokkan tiga bilangan secara tepat dalam rangkaian sifat pertukaran dan pengelompokan. Pada akhir subbab, pembaca sanggup membedakan mengelompokkan tiga bilangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat pertukaran dan pengelompokan.</p>
-
+  <p>Pembaca diharapkan bisa mengelompokkan tiga bilangan dengan tepat, sebagai bagian dari penguasaan sifat pertukaran dan pengelompokan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengelompokkan tiga bilangan dalam sifat pertukaran dan pengelompokan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian pokok sifat pertukaran dan pengelompokan ditinjau khusus lewat mengelompokkan tiga bilangan</li>
+    <li>Latihan berjenjang memakai pengerjaan 4×4 dan soal-soal setara dengannya</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengelompokkan tiga bilangan dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — mengelompokkan tiga bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat pertukaran dan pengelompokan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada sifat pertukaran dan pengelompokan, pokok mengelompokkan tiga bilangan tampak pada pengerjaan contoh subbab ini: hitung (27 + 35) + 7 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 35 + 7 = 42 lebih dulu karena hasilnya mudah, lalu 27 + 42 = 69; urutan ditukar pun sama: 35 + 27 = 62 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengelompokkan tiga bilangan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengelompokkan tiga bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung (27 + 35) + 7 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 35 + 7 = 42 lebih dulu karena hasilnya mudah, lalu 27 + 42 = 69; urutan ditukar pun sama: 35 + 27 = 62. — lalu mengulangi langkah yang sama pada latihan "hitung (29 + 35) + 7 dengan pengelompokan yang mudah" dan memeriksa jawaban akhir terhadap kunci 71.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat pertukaran dan pengelompokan diambil kasus yang memuat mengelompokkan tiga bilangan, lalu mengelompokkan tiga bilangan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengelompokkan tiga bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengelompokkan tiga bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung (27 + 35) + 7 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 35 + 7 = 42 lebih dulu karena hasilnya mudah, lalu 27 + 42 = 69; urutan ditukar pun sama: 35 + 27 = 62. Latihan: hitung (29 + 35) + 7 dengan pengelompokan yang mudah. Kunci: 71.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sifat pertukaran dan pengelompokan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menukar urutan penjumlahan") dan subbab berikutnya ("Memilih kelompok yang mudah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada mengelompokkan tiga bilangan; pokok "Memilih kelompok yang mudah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar urutan penjumlahan" sebagai bekal masuk; tanpa bekal itu, mengelompokkan tiga bilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih kelompok yang mudah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan sifat pertukaran dan pengelompokan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sesudah "Menukar urutan penjumlahan", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Memilih kelompok yang mudah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab mengelompokkan tiga bilangan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -2801,87 +1967,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih kelompok yang mudah secara tepat dalam rangkaian sifat pertukaran dan pengelompokan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih kelompok yang mudah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab memilih kelompok yang mudah pada sifat pertukaran dan pengelompokan, pembaca mampu menangani pokok memilih kelompok yang mudah secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 5×5 dan 5×5" sampai memperoleh kunci keduanya 25.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih kelompok yang mudah dalam sifat pertukaran dan pengelompokan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah memilih kelompok yang mudah sebagaimana dipakai dalam sifat pertukaran dan pengelompokan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Pengerjaan 8×2 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada memilih kelompok yang mudah — latihan "periksa 5×5 dan 5×5" wajib dihitung sendiri sebelum dicocokkan dengan kunci keduanya 25.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih kelompok yang mudah dipahami mengikuti pakem cabang Aritmatika — pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Pembaca dikenalkan pada kosakata pokoknya — memilih kelompok yang mudah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat pertukaran dan pengelompokan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada sifat pertukaran dan pengelompokan, pokok memilih kelompok yang mudah tampak pada pengerjaan contoh subbab ini: hitung (16 + 13) + 6 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 13 + 6 = 19 lebih dulu karena hasilnya mudah, lalu 16 + 19 = 35; urutan ditukar pun sama: 13 + 16 = 29 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih kelompok yang mudah bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih kelompok yang mudah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (16 + 13) + 6 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 13 + 6 = 19 lebih dulu karena hasilnya mudah, lalu 16 + 19 = 35; urutan ditukar pun sama: 13 + 16 = 29. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (18 + 13) + 6 dengan pengelompokan yang mudah" dan cocokkan hasilnya dengan kunci 37.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat pertukaran dan pengelompokan diambil kasus yang memuat memilih kelompok yang mudah, lalu memilih kelompok yang mudah dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih kelompok yang mudah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih kelompok yang mudah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung (16 + 13) + 6 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 13 + 6 = 19 lebih dulu karena hasilnya mudah, lalu 16 + 19 = 35; urutan ditukar pun sama: 13 + 16 = 29. Latihan: hitung (18 + 13) + 6 dengan pengelompokan yang mudah. Kunci: 37.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat pertukaran dan pengelompokan. Ruang subbab sebelumnya ("Mengelompokkan tiga bilangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memilih kelompok yang mudah dalam sifat pertukaran dan pengelompokan; pokok memeriksa hasil sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengelompokkan tiga bilangan" sebagai bekal masuk; tanpa bekal itu, memilih kelompok yang mudah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan sifat pertukaran dan pengelompokan dengan pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
+  <p>Subbab ini menyambung mengelompokkan tiga bilangan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa hasil. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab memilih kelompok yang mudah.</p>
   <summary><h3>D. Memeriksa hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sifat pertukaran dan pengelompokan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup memeriksa hasil sebagai bekal menguasai sifat pertukaran dan pengelompokan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sifat pertukaran dan pengelompokan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Inti sifat pertukaran dan pengelompokan yang menjadi perhatian di sini ialah memeriksa hasil</li>
+    <li>Latihan berjenjang memakai pengerjaan 6×6 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat pertukaran dan pengelompokan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada sifat pertukaran dan pengelompokan, pokok memeriksa hasil tampak pada pengerjaan contoh subbab ini: hitung (43 + 20) + 5 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 20 + 5 = 25 lebih dulu karena hasilnya mudah, lalu 43 + 25 = 68; urutan ditukar pun sama: 20 + 43 = 63 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung (43 + 20) + 5 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 20 + 5 = 25 lebih dulu karena hasilnya mudah, lalu 43 + 25 = 68; urutan ditukar pun sama: 20 + 43 = 63. — lalu mengulangi langkah yang sama pada latihan "hitung (45 + 20) + 5 dengan pengelompokan yang mudah" dan memeriksa jawaban akhir terhadap kunci 70.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem keterbagian lewat uji angka terakhir dan jumlah angka pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung (43 + 20) + 5 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 20 + 5 = 25 lebih dulu karena hasilnya mudah, lalu 43 + 25 = 68; urutan ditukar pun sama: 20 + 43 = 63. Latihan: hitung (45 + 20) + 5 dengan pengelompokan yang mudah. Kunci: 70.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sifat pertukaran dan pengelompokan. Ruang subbab sebelumnya ("Memilih kelompok yang mudah") dan subbab berikutnya ("Menjelaskan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas memeriksa hasil; kelanjutannya pada "Menjelaskan alasan" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih kelompok yang mudah" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memilih kelompok yang mudah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menjelaskan alasan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sifat pertukaran dan pengelompokan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Pada pengerjaan (43 + 20) + 5 dengan pengelompokan yang mudah kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -2890,44 +2018,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan alasan secara tepat dalam rangkaian sifat pertukaran dan pengelompokan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menjelaskan alasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup menjelaskan alasan sebagai bekal menguasai sifat pertukaran dan pengelompokan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan alasan dalam sifat pertukaran dan pengelompokan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti sifat pertukaran dan pengelompokan yang menjadi perhatian di sini ialah menjelaskan alasan</li>
+    <li>Latihan berjenjang memakai pengerjaan 8×2 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjelaskan alasan, dibaca persis dalam pakem cabang Aritmatika: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Unsur istilah yang menyusunnya (menjelaskan alasan) diurai lebih dulu, sebab kekeliruan pada sifat pertukaran dan pengelompokan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada sifat pertukaran dan pengelompokan, pokok menjelaskan alasan tampak pada pengerjaan contoh subbab ini: hitung (33 + 30) + 7 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 30 + 7 = 37 lebih dulu karena hasilnya mudah, lalu 33 + 37 = 70; urutan ditukar pun sama: 30 + 33 = 63 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjelaskan alasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjelaskan alasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung (33 + 30) + 7 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 30 + 7 = 37 lebih dulu karena hasilnya mudah, lalu 33 + 37 = 70; urutan ditukar pun sama: 30 + 33 = 63. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung (35 + 30) + 7 dengan pengelompokan yang mudah" dan cocokkan hasilnya dengan kunci 72.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat pertukaran dan pengelompokan yang memuat menjelaskan alasan: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menjelaskan alasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjelaskan alasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjelaskan alasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung (33 + 30) + 7 dengan pengelompokan yang mudah. Pengerjaan: kelompokkan 30 + 7 = 37 lebih dulu karena hasilnya mudah, lalu 33 + 37 = 70; urutan ditukar pun sama: 30 + 33 = 63. Latihan: hitung (35 + 30) + 7 dengan pengelompokan yang mudah. Kunci: 72.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat pertukaran dan pengelompokan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjelaskan alasan; sambungan materinya diteruskan pada bab berikutnya, "Menjumlah banyak bilangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menjelaskan alasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sifat pertukaran dan pengelompokan untuk dipakai pada bab berikutnya, "Menjumlah banyak bilangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Memeriksa hasil" yang sudah dikuasai pembaca. Hasilnya menjadi modal memasuki bab berikutnya, "Menjumlah banyak bilangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok sifat pertukaran dan pengelompokan pada subbab menjelaskan alasan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjelaskan alasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada menjelaskan alasan ialah mengira sifat pertukaran berlaku juga pada pengurangan dan pembagian. Obatnya, pengerjaan (33 + 30) + 7 dengan pengelompokan yang mudah ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
 </details>
@@ -2935,7 +2044,7 @@
 <details>
 <summary><h2>Bab 12: Menjumlah banyak bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah dalam kolom; Menjumlah berurutan; Mengelompokkan pasangan sepuluh; Memeriksa total. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah banyak bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah dalam kolom; Menjumlah berurutan; Mengelompokkan pasangan sepuluh; Memeriksa total; Membaca tabel jumlah; penerapan Menjumlah dalam kolom pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menjumlah banyak bilangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah dalam kolom</h3></summary>
@@ -2943,44 +2052,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah dalam kolom secara tepat dalam rangkaian menjumlah banyak bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menjumlah dalam kolom tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menjumlah dalam kolom sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah dalam kolom dalam menjumlah banyak bilangan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti menjumlah banyak bilangan yang menjadi perhatian di sini ialah menjumlah dalam kolom</li>
+    <li>Kemampuan menerapkan langkah pada 44 + 54 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjumlah dalam kolom dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menjumlah dalam kolom — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menjumlah banyak bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menjumlah banyak bilangan, pokok menjumlah dalam kolom tampak pada pengerjaan contoh subbab ini: hitung 43 + 20 + 44 + 38. Pengerjaan: jumlahkan dua-dua dari kiri: 43 + 20 = 63; 63 + 44 = 107; 107 + 38 = 145. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjumlah dalam kolom bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjumlah dalam kolom dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 43 + 20 + 44 + 38. Pengerjaan: jumlahkan dua-dua dari kiri: 43 + 20 = 63; 63 + 44 = 107; 107 + 38 = 145. — lalu mengulangi langkah yang sama pada latihan "hitung 45 + 22 + 46 + 40" dan memeriksa jawaban akhir terhadap kunci 153.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah banyak bilangan diambil kasus yang memuat menjumlah dalam kolom, lalu menjumlah dalam kolom dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjumlah dalam kolom dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjumlah dalam kolom harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 43 + 20 + 44 + 38. Pengerjaan: jumlahkan dua-dua dari kiri: 43 + 20 = 63; 63 + 44 = 107; 107 + 38 = 145. Latihan: hitung 45 + 22 + 46 + 40. Kunci: 153.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah banyak bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menjumlah berurutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menjumlah dalam kolom; pokok "Menjumlah berurutan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlah dalam kolom meletakkan bekal bagi seluruh rangkaian menjumlah banyak bilangan. Ke depan, hasilnya diteruskan ke "Menjumlah berurutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah banyak bilangan dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Hasilnya menjadi modal untuk masuk ke "Menjumlah berurutan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab menjumlah dalam kolom., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menjumlah dalam kolom, kekeliruan khas pembaca adalah tertukar antara menjumlah dalam kolom dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada menjumlah dalam kolom ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 43 + 20 + 44 + 38 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -2989,43 +2079,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah berurutan secara tepat dalam rangkaian menjumlah banyak bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menjumlah berurutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menjumlah berurutan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah berurutan dalam menjumlah banyak bilangan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian menjumlah banyak bilangan, lalu menyempit ke menjumlah berurutan</li>
+    <li>Keterampilan menuntaskan "hitung 66 + 35 + 21" dalam konteks menjumlah banyak bilangan sampai memperoleh kunci 122</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjumlah berurutan sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — menjumlah berurutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menjumlah banyak bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menjumlah banyak bilangan, pokok menjumlah berurutan tampak pada pengerjaan contoh subbab ini: hitung 64 + 33 + 19. Pengerjaan: jumlahkan dua-dua dari kiri: 64 + 33 = 97; 97 + 19 = 116. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjumlah berurutan diringkas oleh pakem cabang berikut: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjumlah berurutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 64 + 33 + 19. Pengerjaan: jumlahkan dua-dua dari kiri: 64 + 33 = 97; 97 + 19 = 116. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 66 + 35 + 21" dan cocokkan hasilnya dengan kunci 122.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjumlah berurutan dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menjumlah berurutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjumlah berurutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjumlah berurutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 64 + 33 + 19. Pengerjaan: jumlahkan dua-dua dari kiri: 64 + 33 = 97; 97 + 19 = 116. Latihan: hitung 66 + 35 + 21. Kunci: 122.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah banyak bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjumlah dalam kolom") dan subbab berikutnya ("Mengelompokkan pasangan sepuluh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah berurutan; kelanjutannya pada "Mengelompokkan pasangan sepuluh" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah dalam kolom" sebagai bekal masuk; tanpa bekal itu, menjumlah berurutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengelompokkan pasangan sepuluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem porogapit (pembagian bersusun) langkah demi langkah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjumlah berurutan sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menjumlah dalam kolom" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Mengelompokkan pasangan sepuluh". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab menjumlah berurutan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menjumlah berurutan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menjumlah banyak bilangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada menjumlah berurutan ialah menempatkan bilangan besar di awal saat diminta menyusun urutan naik. Obatnya, pengerjaan pada contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3035,44 +2108,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengelompokkan pasangan sepuluh secara tepat dalam rangkaian menjumlah banyak bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengelompokkan pasangan sepuluh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil mengelompokkan pasangan sepuluh dalam rangkaian menjumlah banyak bilangan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "hitung 23 + 45 + 34 + 58" berkunci 160 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengelompokkan pasangan sepuluh dalam menjumlah banyak bilangan</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <ul>
+    <li>Inti bahasan subbab ini adalah mengelompokkan pasangan sepuluh: pengertian, pengerjaan, dan pemeriksaannya di dalam menjumlah banyak bilangan.</li>
+    <li>Pengerjaan 104 + 22 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan memeriksa kembali jawaban mengelompokkan pasangan sepuluh dengan jalan balik, terutama sesudah mengerjakan "hitung 23 + 45 + 34 + 58" yang berkunci 160.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengelompokkan pasangan sepuluh dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Unsur istilah yang menyusunnya (mengelompokkan pasangan sepuluh) diurai lebih dulu, sebab kekeliruan pada menjumlah banyak bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengelompokkan pasangan sepuluh berarti pokok yang dikerjakan pada contoh berikut dalam menjumlah banyak bilangan: Contoh: hitung 21 + 43 + 32 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 21 + 43 = 64; 64 + 32 = 96; 96 + 56 = 152. Latihan: hitung 23 + 45 + 34 + 58. Kunci: 160. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengelompokkan pasangan sepuluh bertumpu pada pakem cabang ini: trik kilat: kali 11 dan kuadrat berakhiran 5. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengelompokkan pasangan sepuluh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur mengelompokkan pasangan sepuluh: tiru pengerjaan contohnya (Contoh: hitung 21 + 43 + 32 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 21 + 43 = 64; 64 + 32 = 96; 96 + 56 = 152. Latihan: hitung 23 + 45 + 34 + 58. Kunci: 160.), terapkan langkah yang sama pada latihan "hitung 23 + 45 + 34 + 58", lalu cocokkan hasilnya dengan kunci 160.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menjumlah banyak bilangan diambil kasus yang memuat mengelompokkan pasangan sepuluh, lalu mengelompokkan pasangan sepuluh dikerjakan mengikuti pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengelompokkan pasangan sepuluh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengelompokkan pasangan sepuluh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: hitung 21 + 43 + 32 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 21 + 43 = 64; 64 + 32 = 96; 96 + 56 = 152. Latihan: hitung 23 + 45 + 34 + 58. Kunci: 160.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menjumlah banyak bilangan. Ruang subbab sebelumnya ("Menjumlah berurutan") dan subbab berikutnya ("Memeriksa total") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah mengelompokkan pasangan sepuluh saja; begitu pembahasan menyentuh memeriksa total, wilayahnya berpindah ke subbab berikutnya dalam menjumlah banyak bilangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah berurutan" sebagai bekal masuk; tanpa bekal itu, mengelompokkan pasangan sepuluh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa total", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan menjumlah banyak bilangan dengan pakem takaran bruto = neto + tara dan Diskon bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah menjumlah berurutan, pembahasan bergerak ke mengelompokkan pasangan sepuluh dan hasilnya menjadi modal memasuki memeriksa total. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab mengelompokkan pasangan sepuluh.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengelompokkan pasangan sepuluh, kekeliruan khas pembaca adalah tertukar antara mengelompokkan pasangan sepuluh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada mengelompokkan pasangan sepuluh karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "hitung 23 + 45 + 34 + 58" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 160.</p>
   </details>
 
   <details>
@@ -3081,40 +2137,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa total secara tepat dalam rangkaian menjumlah banyak bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa total dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa total tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa total dalam menjumlah banyak bilangan</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gagasan utama menjumlah banyak bilangan dibedah dari sisi memeriksa total</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 103 + 53 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa total sebagaimana dirumuskan pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — memeriksa total — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menjumlah banyak bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menjumlah banyak bilangan, pokok memeriksa total tampak pada pengerjaan contoh subbab ini: hitung 22 + 45 + 45 + 35. Pengerjaan: jumlahkan dua-dua dari kiri: 22 + 45 = 67; 67 + 45 = 112; 112 + 35 = 147. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa total diringkas oleh pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa total pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 22 + 45 + 45 + 35. Pengerjaan: jumlahkan dua-dua dari kiri: 22 + 45 = 67; 67 + 45 = 112; 112 + 35 = 147. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 24 + 47 + 47 + 37" dan cocokkan hasilnya dengan kunci 155.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa total dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada memeriksa total, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa total yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa total dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 22 + 45 + 45 + 35. Pengerjaan: jumlahkan dua-dua dari kiri: 22 + 45 = 67; 67 + 45 = 112; 112 + 35 = 147. Latihan: hitung 24 + 47 + 47 + 37. Kunci: 155.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah banyak bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengelompokkan pasangan sepuluh") dan subbab berikutnya ("Membaca tabel jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa total. Materi "Membaca tabel jumlah" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengelompokkan pasangan sepuluh" sebagai bekal masuk; tanpa bekal itu, memeriksa total kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca tabel jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa total sebagai bahan mentahnya.</p>
+  <p>Subbab ini menyambung "Mengelompokkan pasangan sepuluh" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Membaca tabel jumlah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab memeriksa total., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3124,40 +2171,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tabel jumlah secara tepat dalam rangkaian menjumlah banyak bilangan. Pada akhir subbab, pembaca sanggup membedakan membaca tabel jumlah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menjumlah banyak bilangan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil membaca tabel jumlah tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca tabel jumlah dalam menjumlah banyak bilangan</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembahasan berangkat dari pengertian menjumlah banyak bilangan, lalu menyempit ke membaca tabel jumlah</li>
+    <li>Keterampilan menuntaskan "hitung 52 + 13 + 37"delapan puluh dua" sebagai lambang." dalam konteks menjumlah banyak bilangan sampai memperoleh kunci 102</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pola dibaca dari hubungan baris dan kolom pada tabel yang tersedia</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca tabel jumlah, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — membaca tabel jumlah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menjumlah banyak bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menjumlah banyak bilangan, pokok membaca tabel jumlah tampak pada pengerjaan contoh subbab ini: hitung 50 + 11 + 35. Pengerjaan: jumlahkan dua-dua dari kiri: 50 + 11 = 61; 61 + 35 = 96. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca tabel jumlah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca tabel jumlah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 50 + 11 + 35. Pengerjaan: jumlahkan dua-dua dari kiri: 50 + 11 = 61; 61 + 35 = 96. — lalu mengulangi langkah yang sama pada latihan "hitung 52 + 13 + 37" dan memeriksa jawaban akhir terhadap kunci 102.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah banyak bilangan yang memuat membaca tabel jumlah: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada membaca tabel jumlah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca tabel jumlah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca tabel jumlah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 50 + 11 + 35. Pengerjaan: jumlahkan dua-dua dari kiri: 50 + 11 = 61; 61 + 35 = 96. Latihan: hitung 52 + 13 + 37. Kunci: 102.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menjumlah banyak bilangan. Ruang subbab sebelumnya ("Memeriksa total") dan subbab berikutnya ("penerapan Menjumlah dalam kolom pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membaca tabel jumlah. Materi "penerapan Menjumlah dalam kolom pada soal sehari-hari" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa total" sebagai bekal masuk; tanpa bekal itu, membaca tabel jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Menjumlah dalam kolom pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memeriksa total", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "penerapan Menjumlah dalam kolom pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab membaca tabel jumlah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3167,44 +2205,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Menjumlah dalam kolom pada soal sehari-hari secara tepat dalam rangkaian menjumlah banyak bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penerapan Menjumlah dalam kolom pada soal sehari-hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab penerapan menjumlah dalam kolom pada soal sehari-hari pada menjumlah banyak bilangan, pembaca mampu menangani pokok penerapan menjumlah dalam kolom pada soal sehari-hari secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 114 + 37" sampai memperoleh kunci 151.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Menjumlah dalam kolom pada soal sehari-hari dalam menjumlah banyak bilangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah penerapan menjumlah dalam kolom pada soal sehari-hari sebagaimana dipakai dalam menjumlah banyak bilangan, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 101 + 41 beserta variasinya yang sejenis</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada penerapan menjumlah dalam kolom pada soal sehari-hari — latihan "hitung 114 + 37" wajib dihitung sendiri sebelum dicocokkan dengan kunci 151.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Menjumlah dalam kolom pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: garis bilangan bulat: suhu, utang, dan kedalaman. Istilah penyusunnya — penerapan Menjumlah dalam kolom pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menjumlah banyak bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menjumlah banyak bilangan, pokok penerapan menjumlah dalam kolom pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: hitung 63 + 67 + 53 + 56. Pengerjaan: jumlahkan dua-dua dari kiri: 63 + 67 = 130; 130 + 53 = 183; 183 + 56 = 239. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: keterbagian lewat uji angka terakhir dan jumlah angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Menjumlah dalam kolom pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Menjumlah dalam kolom pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 63 + 67. Sesudah langkah itu dikuasai, terapkan pada latihan "Eko mengumpulkan lagi 66 kelereng dari tempat pertama. Berapa total barunya?" dan cocokkan hasilnya dengan kunci 305.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menjumlah banyak bilangan yang memuat penerapan Menjumlah dalam kolom pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada penerapan Menjumlah dalam kolom pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Menjumlah dalam kolom pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Menjumlah dalam kolom pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Eko mengumpulkan kelereng dari 4 tempat: 63 kelereng, 67 kelereng, 53 kelereng, 56 kelereng. Berapa kelereng seluruhnya? Pengerjaan: jumlahkan dua-dua dari kiri: 63 + 67 = 130; 130 + 53 = 183; 183 + 56 = 239; seluruhnya 239. Latihan: Eko mengumpulkan lagi 66 kelereng dari tempat pertama. Berapa total barunya? Kunci: 305.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menjumlah banyak bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca tabel jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada penerapan menjumlah dalam kolom pada soal sehari-hari dalam menjumlah banyak bilangan; pokok membulatkan ke puluhan sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tabel jumlah" sebagai bekal masuk; tanpa bekal itu, penerapan Menjumlah dalam kolom pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menjumlah banyak bilangan untuk dipakai pada bab berikutnya, "Taksiran hasil penjumlahan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung membaca tabel jumlah yang sudah dikuasai pembaca, lalu mengarah pada membulatkan ke puluhan. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menjumlah banyak bilangan pada subbab penerapan menjumlah dalam kolom pada soal sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Menjumlah dalam kolom pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (keterbagian lewat uji angka terakhir dan jumlah angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kesalahan umum Kesalahan yang kerap muncul pada penerapan menjumlah dalam kolom pada soal sehari-hari ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 63 + 67" dari syaratnya, lalu cocokkan dengan kunci 151.</p>
   </details>
 
 </details>
@@ -3212,7 +2233,7 @@
 <details>
 <summary><h2>Bab 13: Taksiran hasil penjumlahan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui membulatkan ke puluhan; Membulatkan ke ratusan; Menaksir jumlah; Menaksir selisih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil penjumlahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Membulatkan ke puluhan; Membulatkan ke ratusan; Menaksir jumlah; Menaksir selisih; Memutuskan taksiran cukup — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan taksiran hasil penjumlahan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Membulatkan ke puluhan</h3></summary>
@@ -3220,40 +2241,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membulatkan ke puluhan secara tepat dalam rangkaian taksiran hasil penjumlahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membulatkan ke puluhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat membulatkan ke puluhan secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membulatkan ke puluhan dalam taksiran hasil penjumlahan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti taksiran hasil penjumlahan yang menjadi perhatian di sini ialah membulatkan ke puluhan</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 65 + 43 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membulatkan ke puluhan, dibaca persis dalam pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Unsur istilah yang menyusunnya (membulatkan ke puluhan) diurai lebih dulu, sebab kekeliruan pada taksiran hasil penjumlahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Pada subbab ini tekanan diberikan pada membulatkan ke puluhan: Ilustrasinya, 64 dibulatkan menjadi 60 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membulatkan ke puluhan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membulatkan ke puluhan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 65 + 43. Pengerjaan: 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 70 + 43" dan cocokkan hasilnya dengan kunci sekitar 110.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang taksiran hasil penjumlahan yang memuat membulatkan ke puluhan: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada membulatkan ke puluhan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membulatkan ke puluhan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membulatkan ke puluhan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 65 + 43. Pengerjaan: 65 dibulatkan menjadi 70 dan 43 menjadi 40, sehingga taksiran jumlahnya 70 + 40 = 110, dekat dengan hasil tepat 108. Latihan: taksirlah 70 + 43. Kunci: sekitar 110.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam taksiran hasil penjumlahan. Ruang subbab berikutnya ("Membulatkan ke ratusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya membulatkan ke puluhan. Materi "Membulatkan ke ratusan" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membulatkan ke puluhan meletakkan bekal bagi seluruh rangkaian taksiran hasil penjumlahan. Ke depan, hasilnya diteruskan ke "Membulatkan ke ratusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membulatkan ke ratusan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab membulatkan ke puluhan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3263,43 +2275,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membulatkan ke ratusan secara tepat dalam rangkaian taksiran hasil penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membulatkan ke ratusan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup membulatkan ke ratusan sebagai bekal menguasai taksiran hasil penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membulatkan ke ratusan dalam taksiran hasil penjumlahan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Inti taksiran hasil penjumlahan yang menjadi perhatian di sini ialah membulatkan ke ratusan</li>
+    <li>Latihan berjenjang memakai pengerjaan 123 + 54 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membulatkan ke ratusan sebagaimana dirumuskan pakem cabang Aritmatika: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Pembaca dikenalkan pada kosakata pokoknya — membulatkan ke ratusan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran hasil penjumlahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Dalam subbab ini pengertian tersebut difokuskan pada membulatkan ke ratusan: Ilustrasinya, 85 dibulatkan menjadi 90 sebelum hasil akhirnya diperkirakan. Satu gambaran yang hanya dibahas di sini: 79 dibulatkan menjadi 80 sebelum hasil akhirnya diperkirakan. Dari gambaran itu pembaca melihat wujud nyata membulatkan ke ratusan dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: 126 dibulatkan menjadi 130 sebelum hasil akhirnya diperkirakan. Keadaan itu dipakai untuk menunjukkan maksud membulatkan ke ratusan secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membulatkan ke ratusan diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membulatkan ke ratusan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. — lalu mengulangi langkah yang sama pada latihan "taksirlah 128 + 54" dan memeriksa jawaban akhir terhadap kunci sekitar 180.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membulatkan ke ratusan dari awal sampai akhir: rumusan soal, penerapan pakem porogapit (pembagian bersusun) langkah demi langkah pada membulatkan ke ratusan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membulatkan ke ratusan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membulatkan ke ratusan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 123 + 54. Pengerjaan: 123 dibulatkan menjadi 120 dan 54 menjadi 50, sehingga taksiran jumlahnya 120 + 50 = 170, dekat dengan hasil tepat 177. Latihan: taksirlah 128 + 54. Kunci: sekitar 180.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran hasil penjumlahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membulatkan ke puluhan") dan subbab berikutnya ("Menaksir jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas membulatkan ke ratusan; kelanjutannya pada "Menaksir jumlah" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membulatkan ke puluhan" sebagai bekal masuk; tanpa bekal itu, membulatkan ke ratusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem takaran bruto = neto + tara dan Diskon bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membulatkan ke ratusan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Membulatkan ke puluhan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menaksir jumlah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab membulatkan ke ratusan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membulatkan ke ratusan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran hasil penjumlahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 123 + 54 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3309,43 +2304,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir jumlah secara tepat dalam rangkaian taksiran hasil penjumlahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir jumlah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menaksir jumlah secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir jumlah dalam taksiran hasil penjumlahan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gagasan utama taksiran hasil penjumlahan dibedah dari sisi menaksir jumlah</li>
+    <li>Latihan berjenjang memakai pengerjaan 55 + 25 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir jumlah dipahami mengikuti pakem cabang Aritmatika — keterbagian lewat uji angka terakhir dan jumlah angka. Istilah penyusunnya — menaksir jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran hasil penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang menjadi pengertian pokok bab ini ialah sebagai berikut. Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Tekanan subbab ini ada pada menaksir jumlah: Ilustrasinya, 57 dibulatkan menjadi 60 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir jumlah bertumpu pada pakem cabang ini: nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 55 + 25. Pengerjaan: 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 60 + 25" dan cocokkan hasilnya dengan kunci sekitar 90.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran hasil penjumlahan diambil kasus yang memuat menaksir jumlah, lalu menaksir jumlah dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 55 + 25. Pengerjaan: 55 dibulatkan menjadi 60 dan 25 menjadi 30, sehingga taksiran jumlahnya 60 + 30 = 90, dekat dengan hasil tepat 80. Latihan: taksirlah 60 + 25. Kunci: sekitar 90.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini taksiran hasil penjumlahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membulatkan ke ratusan") dan subbab berikutnya ("Menaksir selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membulatkan ke ratusan" sebagai bekal masuk; tanpa bekal itu, menaksir jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran hasil penjumlahan dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Membulatkan ke ratusan" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menaksir selisih". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab menaksir jumlah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir jumlah, kekeliruan khas pembaca adalah tertukar antara menaksir jumlah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesalahan khas subbab ini adalah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 55 + 25 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -3355,44 +2333,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir selisih secara tepat dalam rangkaian taksiran hasil penjumlahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir selisih tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menaksir selisih dalam rangkaian taksiran hasil penjumlahan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "taksirlah 118 + 54" berkunci sekitar 170 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menaksir selisih dalam taksiran hasil penjumlahan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menaksir selisih: pengertian, pengerjaan, dan pemeriksaannya di dalam taksiran hasil penjumlahan.</li>
+    <li>Latihan berjenjang memakai pengerjaan 113 + 54 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan memeriksa kembali jawaban menaksir selisih dengan jalan balik, terutama sesudah mengerjakan "taksirlah 118 + 54" yang berkunci sekitar 170.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir selisih dipahami mengikuti pakem cabang Aritmatika — garis bilangan bulat: suhu, utang, dan kedalaman. Pembaca dikenalkan pada kosakata pokoknya — menaksir selisih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di taksiran hasil penjumlahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menaksir selisih berarti pokok yang dikerjakan pada contoh berikut dalam taksiran hasil penjumlahan: Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunc Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir selisih bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir selisih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur menaksir selisih: tiru pengerjaan contohnya (Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunc), terapkan langkah yang sama pada latihan "taksirlah 118 + 54", lalu cocokkan hasilnya dengan kunci sekitar 170.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi taksiran hasil penjumlahan diambil kasus yang memuat menaksir selisih, lalu menaksir selisih dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir selisih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir selisih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 113 + 54. Pengerjaan: 113 dibulatkan menjadi 110 dan 54 menjadi 50, sehingga taksiran jumlahnya 110 + 50 = 160, dekat dengan hasil tepat 167. Latihan: taksirlah 118 + 54. Kunci: sekitar 170.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran hasil penjumlahan. Ruang subbab sebelumnya ("Menaksir jumlah") dan subbab berikutnya ("Memutuskan taksiran cukup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menaksir selisih saja; begitu pembahasan menyentuh memutuskan taksiran cukup, wilayahnya berpindah ke subbab berikutnya dalam taksiran hasil penjumlahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir jumlah" sebagai bekal masuk; tanpa bekal itu, menaksir selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan taksiran cukup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan taksiran hasil penjumlahan dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah menaksir jumlah, pembahasan bergerak ke menaksir selisih dan hasilnya menjadi modal memasuki memutuskan taksiran cukup. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab menaksir selisih.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir selisih, kekeliruan khas pembaca adalah tertukar antara menaksir selisih dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada menaksir selisih karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "taksirlah 118 + 54" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci sekitar 170.</p>
   </details>
 
   <details>
@@ -3401,43 +2364,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan taksiran cukup secara tepat dalam rangkaian taksiran hasil penjumlahan. Pada akhir subbab, pembaca sanggup membedakan memutuskan taksiran cukup dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam taksiran hasil penjumlahan.</p>
-
+  <p>Pembaca diharapkan bisa memutuskan taksiran cukup dengan tepat, sebagai bagian dari penguasaan taksiran hasil penjumlahan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memutuskan taksiran cukup dalam taksiran hasil penjumlahan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok taksiran hasil penjumlahan ditinjau khusus lewat memutuskan taksiran cukup</li>
+    <li>Kemampuan menerapkan langkah pada 69 + 56 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memutuskan taksiran cukup sebagaimana dirumuskan pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Istilah penyusunnya — memutuskan taksiran cukup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam taksiran hasil penjumlahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Taksiran adalah perkiraan yang cukup dekat, diperoleh tanpa pengerjaan yang persis. Dalam subbab ini pengertian tersebut difokuskan pada memutuskan taksiran cukup: Ilustrasinya, 114 dibulatkan menjadi 110 sebelum hasil akhirnya diperkirakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memutuskan taksiran cukup diringkas oleh pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memutuskan taksiran cukup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: taksirlah jumlah 69 + 56. Pengerjaan: 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125. Sesudah langkah itu dikuasai, terapkan pada latihan "taksirlah 74 + 56" dan cocokkan hasilnya dengan kunci sekitar 130.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memutuskan taksiran cukup dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada memutuskan taksiran cukup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memutuskan taksiran cukup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memutuskan taksiran cukup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: taksirlah jumlah 69 + 56. Pengerjaan: 69 dibulatkan menjadi 70 dan 56 menjadi 60, sehingga taksiran jumlahnya 70 + 60 = 130, dekat dengan hasil tepat 125. Latihan: taksirlah 74 + 56. Kunci: sekitar 130.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam taksiran hasil penjumlahan. Ruang subbab sebelumnya ("Menaksir selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memutuskan taksiran cukup; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita satu langkah".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menaksir selisih" sebagai bekal masuk; tanpa bekal itu, memutuskan taksiran cukup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal taksiran hasil penjumlahan untuk dipakai pada bab berikutnya, "Soal cerita satu langkah". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memutuskan taksiran cukup sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Menaksir selisih" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita satu langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok taksiran hasil penjumlahan pada subbab memutuskan taksiran cukup., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memutuskan taksiran cukup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam taksiran hasil penjumlahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kekeliruan yang paling sering muncul pada memutuskan taksiran cukup ialah menaksir terlalu jauh dari nilai sebenarnya karena membulatkan ke arah yang keliru. Obatnya, pengerjaan 69 + 56 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
+  
 
   </details>
 
@@ -3446,7 +2392,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita satu langkah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memilih operasi; Kata kunci yang menyesatkan; Menulis kalimat matematika; Memeriksa kewajaran jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita satu langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memilih operasi; Kata kunci yang menyesatkan; Menulis kalimat matematika; Memeriksa kewajaran jawaban; Menulis kesimpulan; penerapan Memilih operasi pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Memilih operasi — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita satu langkah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memilih operasi</h3></summary>
@@ -3454,44 +2400,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih operasi secara tepat dalam rangkaian soal cerita satu langkah. Pada akhir subbab, pembaca sanggup membedakan memilih operasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita satu langkah.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memilih operasi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih operasi dalam soal cerita satu langkah</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok soal cerita satu langkah ditinjau khusus lewat memilih operasi</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 93 + 22 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih operasi sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memilih operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita satu langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal cerita satu langkah, pokok memilih operasi tampak pada pengerjaan contoh subbab ini: ubbab ini: . Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih operasi diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Raka mempunyai 59 telur, lalu membeli lagi 31. Berapa telur Raka sekarang?" dan memeriksa jawaban akhir terhadap kunci 90.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih operasi dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada memilih operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 55 telur. Ia membeli lagi 31 telur. Berapa telur Raka sekarang? Pengerjaan: kalimat matematikanya 55 + 31; satuan dan puluhan dijumlahkan memberi 86. Latihan: Raka mempunyai 59 telur, lalu membeli lagi 31. Berapa telur Raka sekarang? Kunci: 90.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita satu langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kata kunci yang menyesatkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memilih operasi; pokok "Kata kunci yang menyesatkan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih operasi meletakkan bekal bagi seluruh rangkaian soal cerita satu langkah. Ke depan, hasilnya diteruskan ke "Kata kunci yang menyesatkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih operasi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Kata kunci yang menyesatkan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab memilih operasi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita satu langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat memilih operasi ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan contoh subbab ini selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -3500,40 +2427,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kata kunci yang menyesatkan secara tepat dalam rangkaian soal cerita satu langkah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kata kunci yang menyesatkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca diharapkan bisa kata kunci yang menyesatkan dengan tepat, sebagai bagian dari penguasaan soal cerita satu langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kata kunci yang menyesatkan dalam soal cerita satu langkah</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Inti soal cerita satu langkah yang menjadi perhatian di sini ialah kata kunci yang menyesatkan</li>
+    <li>Kemampuan menerapkan langkah pada 121 + 51 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kata kunci yang menyesatkan, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — kata kunci yang menyesatkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita satu langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal cerita satu langkah, pokok kata kunci yang menyesatkan tampak pada pengerjaan contoh subbab ini: ubbab ini: . Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kata kunci yang menyesatkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kata kunci yang menyesatkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: . Sesudah langkah itu dikuasai, terapkan pada latihan "Dodi mempunyai 52 buku cerita, lalu membeli lagi 36. Berapa buku cerita Dodi sekarang?" dan cocokkan hasilnya dengan kunci 88.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita satu langkah yang memuat kata kunci yang menyesatkan: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada kata kunci yang menyesatkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kata kunci yang menyesatkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kata kunci yang menyesatkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dodi mempunyai 48 buku cerita. Ia membeli lagi 36 buku cerita. Berapa buku cerita Dodi sekarang? Pengerjaan: kalimat matematikanya 48 + 36; satuan dan puluhan dijumlahkan memberi 84. Latihan: Dodi mempunyai 52 buku cerita, lalu membeli lagi 36. Berapa buku cerita Dodi sekarang? Kunci: 88.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita satu langkah. Ruang subbab sebelumnya ("Memilih operasi") dan subbab berikutnya ("Menulis kalimat matematika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas kata kunci yang menyesatkan; kelanjutannya pada "Menulis kalimat matematika" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih operasi" sebagai bekal masuk; tanpa bekal itu, kata kunci yang menyesatkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kalimat matematika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sesudah "Memilih operasi", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kalimat matematika". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab kata kunci yang menyesatkan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3543,87 +2461,49 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kalimat matematika secara tepat dalam rangkaian soal cerita satu langkah. Pada akhir subbab, pembaca sanggup membedakan menulis kalimat matematika dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita satu langkah.</p>
-
+  <p>Di akhir subbab menulis kalimat matematika pada soal cerita satu langkah, pembaca mampu menangani pokok menulis kalimat matematika secara mandiri, dibuktikan dengan menuntaskan latihan "tuliskan "enam puluh satu" sebagai lambang" sampai memperoleh kunci 61.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kalimat matematika dalam soal cerita satu langkah</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menulis kalimat matematika sebagaimana dipakai dalam soal cerita satu langkah, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "Raka mempunyai 82 kartu gambar, lalu membeli lagi 37. Berapa kartu gambar Raka sekarang?"enam puluh satu" sebagai lambang." dalam konteks soal cerita satu langkah sampai memperoleh kunci 119</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menulis kalimat matematika — latihan "tuliskan "enam puluh satu" sebagai lambang" wajib dihitung sendiri sebelum dicocokkan dengan kunci 61.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis kalimat matematika sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menulis kalimat matematika — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita satu langkah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal cerita satu langkah, pokok menulis kalimat matematika tampak pada pengerjaan contoh subbab ini: ubbab ini: . Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis kalimat matematika diringkas oleh pakem cabang berikut: garis bilangan bulat: suhu, utang, dan kedalaman. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis kalimat matematika pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: . — lalu mengulangi langkah yang sama pada latihan "Raka mempunyai 82 kartu gambar, lalu membeli lagi 37. Berapa kartu gambar Raka sekarang?" dan memeriksa jawaban akhir terhadap kunci 119.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis kalimat matematika dari awal sampai akhir: rumusan soal, penerapan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya pada menulis kalimat matematika, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis kalimat matematika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis kalimat matematika dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 78 kartu gambar. Ia membeli lagi 37 kartu gambar. Berapa kartu gambar Raka sekarang? Pengerjaan: kalimat matematikanya 78 + 37; satuan dan puluhan dijumlahkan memberi 115. Latihan: Raka mempunyai 82 kartu gambar, lalu membeli lagi 37. Berapa kartu gambar Raka sekarang? Kunci: 119.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita satu langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kata kunci yang menyesatkan") dan subbab berikutnya ("Memeriksa kewajaran jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menulis kalimat matematika dalam soal cerita satu langkah; pokok memeriksa kewajaran jawaban sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kata kunci yang menyesatkan" sebagai bekal masuk; tanpa bekal itu, menulis kalimat matematika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis kalimat matematika sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
+  <p>Subbab ini menyambung kata kunci yang menyesatkan yang sudah dikuasai pembaca, lalu mengarah pada memeriksa kewajaran jawaban. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab menulis kalimat matematika.</p>
   <summary><h3>D. Memeriksa kewajaran jawaban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran jawaban secara tepat dalam rangkaian soal cerita satu langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kewajaran jawaban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa memeriksa kewajaran jawaban dengan tepat, sebagai bagian dari penguasaan soal cerita satu langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran jawaban dalam soal cerita satu langkah</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembahasan berangkat dari pengertian soal cerita satu langkah, lalu menyempit ke memeriksa kewajaran jawaban</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 111 + 33 beserta variasinya yang sejenis</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran jawaban, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita satu langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal cerita satu langkah, pokok memeriksa kewajaran jawaban tampak pada pengerjaan contoh subbab ini: ubbab ini: . Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran jawaban.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran jawaban, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: . Sesudah langkah itu dikuasai, terapkan pada latihan "Putri mempunyai 38 apel, lalu membeli lagi 16. Berapa apel Putri sekarang?" dan cocokkan hasilnya dengan kunci 54.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita satu langkah yang memuat memeriksa kewajaran jawaban: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada memeriksa kewajaran jawaban baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran jawaban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran jawaban, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Putri mempunyai 34 apel. Ia membeli lagi 16 apel. Berapa apel Putri sekarang? Pengerjaan: kalimat matematikanya 34 + 16; satuan dan puluhan dijumlahkan memberi 50. Latihan: Putri mempunyai 38 apel, lalu membeli lagi 16. Berapa apel Putri sekarang? Kunci: 54.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita satu langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis kalimat matematika") dan subbab berikutnya ("Menulis kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa kewajaran jawaban; pokok "Menulis kesimpulan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kalimat matematika" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menulis kalimat matematika" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis kesimpulan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab memeriksa kewajaran jawaban., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kewajaran jawaban ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trik kilat: kali 11 dan kuadrat berakhiran 5); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada memeriksa kewajaran jawaban ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan contoh subbab ini ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -3632,41 +2512,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis kesimpulan secara tepat dalam rangkaian soal cerita satu langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menulis kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab menulis kesimpulan pada soal cerita satu langkah, pembaca mampu menangani pokok menulis kesimpulan secara mandiri, dibuktikan dengan menuntaskan latihan "Raka mempunyai 72 telur, lalu membeli lagi 15. Berapa telur Raka sekarang?" sampai memperoleh kunci 87.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menulis kesimpulan dalam soal cerita satu langkah</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: nilai tempat: satuan, puluhan, ratusan, dan seterusnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah menulis kesimpulan sebagaimana dipakai dalam soal cerita satu langkah, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Keterampilan menuntaskan "Raka mempunyai 72 telur, lalu membeli lagi 15. Berapa telur Raka sekarang?"sembilan puluh satu" sebagai lambang." dalam konteks soal cerita satu langkah sampai memperoleh kunci 87</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada menulis kesimpulan — latihan "Raka mempunyai 72 telur, lalu membeli lagi 15. Berapa telur Raka sekarang?" wajib dihitung sendiri sebelum dicocokkan dengan kunci 87.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis kesimpulan dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — menulis kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita satu langkah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal cerita satu langkah, menulis kesimpulan dibahas sebagai pokok tersendiri yang tidak ditukar dengan subbab tetangganya. Penanda khasnya terlihat pada pengerjaan contoh subbab ini: Contoh: Raka mempunyai 68 telur. Ia membeli lagi 15 telur. Berapa telur Raka sekarang? Pengerjaan: kalimat matematikanya 68 + 15; satuan dan puluhan dijumlahkan memberi 83. Latihan: Raka mempunyai 72 </p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis kesimpulan bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan menulis kesimpulan mengikuti alur contoh subbab ini: Contoh: Raka mempunyai 68 telur. Ia membeli lagi 15 telur. Berapa telur Raka sekarang? Pengerjaan: kalimat matematikanya 68 + 15; satuan dan puluhan dijumlahkan memberi 83. Latihan: Raka mempunyai 72 telur, lalu membeli  Sesudah langkah itu dikuasai, uji diri pada latihan "Raka mempunyai 72 telur, lalu membeli lagi 15. Berapa telur Raka sekarang?" dan berhenti hanya bila kunci 87 tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita satu langkah diambil kasus yang memuat menulis kesimpulan, lalu menulis kesimpulan dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 68 telur. Ia membeli lagi 15 telur. Berapa telur Raka sekarang? Pengerjaan: kalimat matematikanya 68 + 15; satuan dan puluhan dijumlahkan memberi 83. Latihan: Raka mempunyai 72 telur, lalu membeli lagi 15. Berapa telur Raka sekarang? Kunci: 87.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita satu langkah. Ruang subbab sebelumnya ("Memeriksa kewajaran jawaban") dan subbab berikutnya ("penerapan Memilih operasi pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada menulis kesimpulan dalam soal cerita satu langkah; pokok penerapan memilih operasi pada soal sehari-hari sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran jawaban" sebagai bekal masuk; tanpa bekal itu, menulis kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Memilih operasi pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita satu langkah dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung memeriksa kewajaran jawaban yang sudah dikuasai pembaca, lalu mengarah pada penerapan memilih operasi pada soal sehari-hari. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab menulis kesimpulan.</p>
   </details>
 
   <details>
@@ -3675,44 +2539,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Memilih operasi pada soal sehari-hari secara tepat dalam rangkaian soal cerita satu langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Memilih operasi pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat penerapan Memilih operasi pada soal sehari-hari secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Memilih operasi pada soal sehari-hari dalam soal cerita satu langkah</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembahasan berangkat dari pengertian soal cerita satu langkah, lalu menyempit ke penerapan Memilih operasi pada soal sehari-hari</li>
+    <li>Kemampuan menerapkan langkah pada 52 + 51 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Memilih operasi pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Pembaca dikenalkan pada kosakata pokoknya — penerapan Memilih operasi pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita satu langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal cerita satu langkah, pokok penerapan memilih operasi pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Dewi mempunyai 75 kerang. Ia membeli lagi 34 kerang. Pengerjaan: 75 + 34 = 109, jadi kerang Dewi sekarang 109. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Memilih operasi pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Memilih operasi pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Dewi mempunyai 75 kerang. Ia membeli lagi 34 kerang. Pengerjaan: 75 + 34 = 109, jadi kerang Dewi sekarang 109. Sesudah langkah itu dikuasai, terapkan pada latihan "Dewi mempunyai 78 kerang, lalu membeli lagi 34" dan cocokkan hasilnya dengan kunci 112.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita satu langkah yang memuat penerapan Memilih operasi pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada penerapan Memilih operasi pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Memilih operasi pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Memilih operasi pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dewi mempunyai 75 kerang. Ia membeli lagi 34 kerang. Pengerjaan: 75 + 34 = 109, jadi kerang Dewi sekarang 109. Latihan: Dewi mempunyai 78 kerang, lalu membeli lagi 34. Kunci: 112.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita satu langkah. Ruang subbab sebelumnya ("Menulis kesimpulan") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Memilih operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas penerapan Memilih operasi pada soal sehari-hari; kelanjutannya pada "pemeriksaan hasil pekerjaan tentang Memilih operasi" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis kesimpulan" sebagai bekal masuk; tanpa bekal itu, penerapan Memilih operasi pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Memilih operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menulis kesimpulan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "pemeriksaan hasil pekerjaan tentang Memilih operasi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab penerapan memilih operasi pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Memilih operasi pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porogapit (pembagian bersusun) langkah demi langkah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat penerapan Memilih operasi pada soal sehari-hari ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan 75 + 34 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -3721,44 +2566,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Memilih operasi secara tepat dalam rangkaian soal cerita satu langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Memilih operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat pemeriksaan hasil pekerjaan tentang Memilih operasi secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Memilih operasi dalam soal cerita satu langkah</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian soal cerita satu langkah, lalu menyempit ke pemeriksaan hasil pekerjaan tentang Memilih operasi</li>
+    <li>Latihan berjenjang memakai pengerjaan 95 + 37 dan soal-soal setara dengannya</li>
+    <li>Pada subbab ini ditekankan bahwa setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan hasil pekerjaan tentang Memilih operasi sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Memilih operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita satu langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal cerita satu langkah, pokok pemeriksaan hasil pekerjaan tentang memilih operasi tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 44 + 22 tentang memilih operasi. Pengerjaan: kalimat matematikanya 44 + 22; satuan dan puluhan dijumlahkan memberi 66; 66 - 22 = 44, jadi pengerjaan benar. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan hasil pekerjaan tentang Memilih operasi diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan hasil pekerjaan tentang Memilih operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 44 + 22 tentang memilih operasi. Pengerjaan: kalimat matematikanya 44 + 22; satuan dan puluhan dijumlahkan memberi 66; 66 - 22 = 44, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 48 + 22" dan memeriksa jawaban akhir terhadap kunci 70.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan hasil pekerjaan tentang Memilih operasi dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada pemeriksaan hasil pekerjaan tentang Memilih operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan hasil pekerjaan tentang Memilih operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan hasil pekerjaan tentang Memilih operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 44 + 22 tentang memilih operasi. Pengerjaan: kalimat matematikanya 44 + 22; satuan dan puluhan dijumlahkan memberi 66; 66 - 22 = 44, jadi pengerjaan benar. Latihan: periksa 48 + 22. Kunci: 70, dan cek baliknya memberi 48.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita satu langkah. Ruang subbab sebelumnya ("penerapan Memilih operasi pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada pemeriksaan hasil pekerjaan tentang Memilih operasi; sambungan materinya diteruskan pada bab berikutnya, "Soal cerita dua langkah".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Memilih operasi pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Memilih operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita satu langkah untuk dipakai pada bab berikutnya, "Soal cerita dua langkah". Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan hasil pekerjaan tentang Memilih operasi sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "penerapan Memilih operasi pada soal sehari-hari" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Soal cerita dua langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita satu langkah pada subbab pemeriksaan hasil pekerjaan tentang memilih operasi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan hasil pekerjaan tentang Memilih operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita satu langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 44 + 22 tentang memilih operasi kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -3766,7 +2592,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita dua langkah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui memecah masalah menjadi dua langkah; Menentukan urutan langkah; Menyimpan hasil antara; Memeriksa setiap langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita dua langkah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Memecah masalah menjadi dua langkah; Menentukan urutan langkah; Menyimpan hasil antara; Memeriksa setiap langkah; Menyusun soal serupa; penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita dua langkah sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Memecah masalah menjadi dua langkah</h3></summary>
@@ -3774,44 +2600,27 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memecah masalah menjadi dua langkah secara tepat dalam rangkaian soal cerita dua langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memecah masalah menjadi dua langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab memecah masalah menjadi dua langkah pada soal cerita dua langkah, pembaca mampu menangani pokok memecah masalah menjadi dua langkah secara mandiri, dibuktikan dengan menuntaskan latihan "hitung 115 + 20" sampai memperoleh kunci 135.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memecah masalah menjadi dua langkah dalam soal cerita dua langkah</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: strategi simpan dan pinjam pada operasi bersusun</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah memecah masalah menjadi dua langkah sebagaimana dipakai dalam soal cerita dua langkah, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Latihan berjenjang memakai pengerjaan 102 + 24 dan soal-soal setara dengannya</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada memecah masalah menjadi dua langkah — latihan "hitung 115 + 20" wajib dihitung sendiri sebelum dicocokkan dengan kunci 135.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memecah masalah menjadi dua langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memecah masalah menjadi dua langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita dua langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal cerita dua langkah, pokok memecah masalah menjadi dua langkah tampak pada pengerjaan contoh subbab ini: ubbab ini: 59 + 23. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memecah masalah menjadi dua langkah bertumpu pada pakem cabang ini: konversi satuan tangga km sampai mm serta kubus-satuan volume. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memecah masalah menjadi dua langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 59 + 23. Sesudah langkah itu dikuasai, terapkan pada latihan "Eko mempunyai 62 biji saga, membeli lagi 23, lalu memberikan 13. Berapa sisanya?" dan cocokkan hasilnya dengan kunci 72.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua langkah diambil kasus yang memuat memecah masalah menjadi dua langkah, lalu memecah masalah menjadi dua langkah dikerjakan mengikuti pakem trik kilat: kali 11 dan kuadrat berakhiran 5 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memecah masalah menjadi dua langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memecah masalah menjadi dua langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Eko mempunyai 59 biji saga. Ia membeli lagi 23 biji saga, kemudian memberikan 13 kepada temannya. Berapa biji saga Eko sekarang? Pengerjaan: langkah pertama 59 + 23 = 82; langkah kedua 82 - 13 = 69. Latihan: Eko mempunyai 62 biji saga, membeli lagi 23, lalu memberikan 13. Berapa sisanya? Kunci: 72.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita dua langkah. Ruang subbab berikutnya ("Menentukan urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada memecah masalah menjadi dua langkah dalam soal cerita dua langkah; pokok menentukan urutan langkah sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memecah masalah menjadi dua langkah meletakkan bekal bagi seluruh rangkaian soal cerita dua langkah. Ke depan, hasilnya diteruskan ke "Menentukan urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita dua langkah dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung pemeriksaan hasil pekerjaan tentang memilih operasi yang sudah dikuasai pembaca, lalu mengarah pada menentukan urutan langkah. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab memecah masalah menjadi dua langkah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memecah masalah menjadi dua langkah, kekeliruan khas pembaca adalah tertukar antara memecah masalah menjadi dua langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Kesalahan yang kerap muncul pada memecah masalah menjadi dua langkah ialah meniru hasil contoh tanpa menghitung sendiri; obatnya, kerjakan latihan "hitung 59 + 23" dari syaratnya, lalu cocokkan dengan kunci 135.</p>
   </details>
 
   <details>
@@ -3820,44 +2629,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menentukan urutan langkah secara tepat dalam rangkaian soal cerita dua langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menentukan urutan langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil menentukan urutan langkah dalam rangkaian soal cerita dua langkah tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "urutkan 19, 8, 15 dari yang terbesar" berkunci 19 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menentukan urutan langkah dalam soal cerita dua langkah</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah menentukan urutan langkah: pengertian, pengerjaan, dan pemeriksaannya di dalam soal cerita dua langkah.</li>
+    <li>Keterampilan menuntaskan "Rina mempunyai 81 telur, membeli lagi 34, lalu memberikan 21. Berapa sisanya?" dalam konteks soal cerita dua langkah sampai memperoleh kunci 94</li>
+    <li>Kebiasaan memeriksa kembali jawaban menentukan urutan langkah dengan jalan balik, terutama sesudah mengerjakan "urutkan 19, 8, 15 dari yang terbesar" yang berkunci 19.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menentukan urutan langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — menentukan urutan langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada soal cerita dua langkah, pokok menentukan urutan langkah tampak pada pengerjaan contoh subbab ini: ubbab ini: 78 + 34. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menentukan urutan langkah bertumpu pada pakem cabang ini: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menentukan urutan langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 78 + 34. — lalu mengulangi langkah yang sama pada latihan "Rina mempunyai 81 telur, membeli lagi 34, lalu memberikan 21. Berapa sisanya?" dan memeriksa jawaban akhir terhadap kunci 94.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua langkah diambil kasus yang memuat menentukan urutan langkah, lalu menentukan urutan langkah dikerjakan mengikuti pakem strategi simpan dan pinjam pada operasi bersusun sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menentukan urutan langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menentukan urutan langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Rina mempunyai 78 telur. Ia membeli lagi 34 telur, kemudian memberikan 21 kepada temannya. Berapa telur Rina sekarang? Pengerjaan: langkah pertama 78 + 34 = 112; langkah kedua 112 - 21 = 91. Latihan: Rina mempunyai 81 telur, membeli lagi 34, lalu memberikan 21. Berapa sisanya? Kunci: 94.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita dua langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memecah masalah menjadi dua langkah") dan subbab berikutnya ("Menyimpan hasil antara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah menentukan urutan langkah saja; begitu pembahasan menyentuh menyimpan hasil antara, wilayahnya berpindah ke subbab berikutnya dalam soal cerita dua langkah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memecah masalah menjadi dua langkah" sebagai bekal masuk; tanpa bekal itu, menentukan urutan langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpan hasil antara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita dua langkah dengan pakem keterbagian lewat uji angka terakhir dan jumlah angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sesudah memecah masalah menjadi dua langkah, pembahasan bergerak ke menentukan urutan langkah dan hasilnya menjadi modal memasuki menyimpan hasil antara. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab menentukan urutan langkah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menentukan urutan langkah, kekeliruan khas pembaca adalah tertukar antara menentukan urutan langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pembaca kerap tergelincir pada menentukan urutan langkah karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "urutkan 19, 8, 15 dari yang terbesar" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 19.</p>
   </details>
 
   <details>
@@ -3866,40 +2660,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpan hasil antara secara tepat dalam rangkaian soal cerita dua langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpan hasil antara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca diharapkan bisa menyimpan hasil antara dengan tepat, sebagai bagian dari penguasaan soal cerita dua langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpan hasil antara dalam soal cerita dua langkah</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dimensi hitung terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama soal cerita dua langkah dibedah dari sisi menyimpan hasil antara</li>
+    <li>Kemampuan menerapkan langkah pada 77 + 59 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpan hasil antara, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menyimpan hasil antara) diurai lebih dulu, sebab kekeliruan pada soal cerita dua langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal cerita dua langkah, pokok menyimpan hasil antara tampak pada pengerjaan contoh subbab ini: ubbab ini: 77 + 29. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpan hasil antara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpan hasil antara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 77 + 29. Sesudah langkah itu dikuasai, terapkan pada latihan "Dodi mempunyai 80 permen, membeli lagi 29, lalu memberikan 29. Berapa sisanya?" dan cocokkan hasilnya dengan kunci 80.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita dua langkah yang memuat menyimpan hasil antara: diketahui dan ditanyakan ditulis lebih dulu, pakem strategi simpan dan pinjam pada operasi bersusun diterapkan pada menyimpan hasil antara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpan hasil antara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpan hasil antara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dodi mempunyai 77 permen. Ia membeli lagi 29 permen, kemudian memberikan 29 kepada temannya. Berapa permen Dodi sekarang? Pengerjaan: langkah pertama 77 + 29 = 106; langkah kedua 106 - 29 = 77. Latihan: Dodi mempunyai 80 permen, membeli lagi 29, lalu memberikan 29. Berapa sisanya? Kunci: 80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita dua langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menentukan urutan langkah") dan subbab berikutnya ("Memeriksa setiap langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyimpan hasil antara; pokok "Memeriksa setiap langkah" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menentukan urutan langkah" sebagai bekal masuk; tanpa bekal itu, menyimpan hasil antara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa setiap langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Menentukan urutan langkah" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa setiap langkah". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab menyimpan hasil antara., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -3909,44 +2694,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa setiap langkah secara tepat dalam rangkaian soal cerita dua langkah. Pada akhir subbab, pembaca sanggup membedakan memeriksa setiap langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita dua langkah.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa setiap langkah sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa setiap langkah dalam soal cerita dua langkah</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; kerangka kerja terkait: porogapit (pembagian bersusun) langkah demi langkah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti soal cerita dua langkah yang menjadi perhatian di sini ialah memeriksa setiap langkah</li>
+    <li>Kemampuan menerapkan langkah pada 53 + 61 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa setiap langkah dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (memeriksa setiap langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita dua langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal cerita dua langkah, pokok memeriksa setiap langkah tampak pada pengerjaan contoh subbab ini: ubbab ini: 30 + 23. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa setiap langkah bertumpu pada pakem cabang ini: keterbagian lewat uji angka terakhir dan jumlah angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa setiap langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 30 + 23. — lalu mengulangi langkah yang sama pada latihan "Raka mempunyai 33 permen, membeli lagi 23, lalu memberikan 29. Berapa sisanya?" dan memeriksa jawaban akhir terhadap kunci 27.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua langkah diambil kasus yang memuat memeriksa setiap langkah, lalu memeriksa setiap langkah dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa setiap langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa setiap langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Raka mempunyai 30 permen. Ia membeli lagi 23 permen, kemudian memberikan 29 kepada temannya. Berapa permen Raka sekarang? Pengerjaan: langkah pertama 30 + 23 = 53; langkah kedua 53 - 29 = 24. Latihan: Raka mempunyai 33 permen, membeli lagi 23, lalu memberikan 29. Berapa sisanya? Kunci: 27.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua langkah. Ruang subbab sebelumnya ("Menyimpan hasil antara") dan subbab berikutnya ("Menyusun soal serupa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada memeriksa setiap langkah; pokok "Menyusun soal serupa" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpan hasil antara" sebagai bekal masuk; tanpa bekal itu, memeriksa setiap langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun soal serupa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan soal cerita dua langkah dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini menyambung "Menyimpan hasil antara" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Menyusun soal serupa". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab memeriksa setiap langkah., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa setiap langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa setiap langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat memeriksa setiap langkah ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Karena itu hasil pengerjaan 30 + 23 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -3955,44 +2721,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun soal serupa secara tepat dalam rangkaian soal cerita dua langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun soal serupa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa menyusun soal serupa dengan tepat, sebagai bagian dari penguasaan soal cerita dua langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun soal serupa dalam soal cerita dua langkah</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pembahasan berangkat dari pengertian soal cerita dua langkah, lalu menyempit ke menyusun soal serupa</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 63 + 52 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun soal serupa sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (menyusun soal serupa) diurai lebih dulu, sebab kekeliruan pada soal cerita dua langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada soal cerita dua langkah, pokok menyusun soal serupa tampak pada pengerjaan contoh subbab ini: ubbab ini: 71 + 44. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun soal serupa diringkas oleh pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun soal serupa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh subbab ini: 71 + 44. Sesudah langkah itu dikuasai, terapkan pada latihan "Sari mempunyai 74 kelereng, membeli lagi 44, lalu memberikan 24. Berapa sisanya?" dan cocokkan hasilnya dengan kunci 94.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun soal serupa dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada menyusun soal serupa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun soal serupa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun soal serupa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sari mempunyai 71 kelereng. Ia membeli lagi 44 kelereng, kemudian memberikan 24 kepada temannya. Berapa kelereng Sari sekarang? Pengerjaan: langkah pertama 71 + 44 = 115; langkah kedua 115 - 24 = 91. Latihan: Sari mempunyai 74 kelereng, membeli lagi 44, lalu memberikan 24. Berapa sisanya? Kunci: 94.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua langkah. Ruang subbab sebelumnya ("Memeriksa setiap langkah") dan subbab berikutnya ("penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada menyusun soal serupa; pokok "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa setiap langkah" sebagai bekal masuk; tanpa bekal itu, menyusun soal serupa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun soal serupa sebagai bahan mentahnya.</p>
-
+  <p>Sesudah "Memeriksa setiap langkah", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab menyusun soal serupa., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun soal serupa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita dua langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Kesalahan khas subbab ini adalah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 71 + 44 dan memeriksa kewajaran hasil akhirnya.</p>
   </details>
 
   <details>
@@ -4001,44 +2748,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari secara tepat dalam rangkaian soal cerita dua langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari dalam soal cerita dua langkah</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; kerangka kerja terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembahasan berangkat dari pengertian soal cerita dua langkah, lalu menyempit ke penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari</li>
+    <li>Latihan berjenjang memakai pengerjaan 71 + 33 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita dua langkah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada soal cerita dua langkah, pokok penerapan memecah masalah menjadi dua langkah pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: ubbab ini: 39 + 36. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh subbab ini: 39 + 36. — lalu mengulangi langkah yang sama pada latihan "Sari mempunyai 42 kerang, membeli lagi 36, lalu memberikan 12. Berapa sisanya?" dan memeriksa jawaban akhir terhadap kunci 66.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita dua langkah yang memuat penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sari mempunyai 39 kerang. Ia membeli lagi 36 kerang, kemudian memberikan 12 kepada temannya. Berapa kerang Sari sekarang? Pengerjaan: langkah pertama 39 + 36 = 75; langkah kedua 75 - 12 = 63. Latihan: Sari mempunyai 42 kerang, membeli lagi 36, lalu memberikan 12. Berapa sisanya? Kunci: 66.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita dua langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun soal serupa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Uang dan kembalian".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun soal serupa" sebagai bekal masuk; tanpa bekal itu, penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita dua langkah untuk dipakai pada bab berikutnya, "Uang dan kembalian". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem garis bilangan bulat: suhu, utang, dan kedalaman dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menyusun soal serupa" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Uang dan kembalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok soal cerita dua langkah pada subbab penerapan memecah masalah menjadi dua langkah pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari ialah menjajarkan bilangan dari sebelah kiri sehingga satuan tidak bertemu satuan. Obatnya, pengerjaan 39 + 36 ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
 </details>
@@ -4046,7 +2774,7 @@
 <details>
 <summary><h2>Bab 16: Uang dan kembalian</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui menjumlah belanja; Menghitung kembalian; Memeriksa uang cukup; Selisih harga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uang dan kembalian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Menjumlah belanja; Menghitung kembalian; Memeriksa uang cukup; Selisih harga; Membaca struk belanja — 5 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uang dan kembalian sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Menjumlah belanja</h3></summary>
@@ -4054,43 +2782,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah belanja secara tepat dalam rangkaian uang dan kembalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah belanja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menjumlah belanja secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjumlah belanja dalam uang dan kembalian</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; dimensi hitung terkait: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Inti uang dan kembalian yang menjadi perhatian di sini ialah menjumlah belanja</li>
+    <li>Latihan berjenjang memakai pengerjaan 7500 − 4500 dan soal-soal setara dengannya</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjumlah belanja sebagaimana dirumuskan pakem cabang Aritmatika: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Pembaca dikenalkan pada kosakata pokoknya — menjumlah belanja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uang dan kembalian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Pada subbab ini tekanan diberikan pada menjumlah belanja: Ilustrasinya, membayar Rp4000 dengan uang Rp6500 menyisakan kembalian Rp2500.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjumlah belanja diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjumlah belanja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: harga belanjaan Rp4500, dibayar dengan Rp7500. Pengerjaan: kembalian = 7500 − 4500 = Rp3000. — lalu mengulangi langkah yang sama pada latihan "harga Rp5500, dibayar Rp8500" dan memeriksa jawaban akhir terhadap kunci Rp3000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjumlah belanja dari awal sampai akhir: rumusan soal, penerapan pakem takaran bruto = neto + tara dan Diskon bertingkat pada menjumlah belanja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjumlah belanja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjumlah belanja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp7500. Pengerjaan: kembalian = 7500 − 4500 = Rp3000. Latihan: harga Rp5500, dibayar Rp8500. Kunci: Rp3000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uang dan kembalian. Ruang subbab berikutnya ("Menghitung kembalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjumlah belanja; kelanjutannya pada "Menghitung kembalian" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlah belanja meletakkan bekal bagi seluruh rangkaian uang dan kembalian. Ke depan, hasilnya diteruskan ke "Menghitung kembalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjumlah belanja sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menghitung kembalian". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab menjumlah belanja., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menjumlah belanja rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uang dan kembalian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem strategi simpan dan pinjam pada operasi bersusun, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Kesalahan khas subbab ini adalah mengurangkan uang bayar dari harga, kebalikan dari urutan kembalian yang benar. Cara menghindarinya ialah memperlambat langkah pada pengerjaan 7500 − 4500 dan memeriksa kewajaran hasil akhirnya.</p>
+  
 
   </details>
 
@@ -4100,43 +2811,26 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kembalian secara tepat dalam rangkaian uang dan kembalian. Pada akhir subbab, pembaca sanggup membedakan menghitung kembalian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uang dan kembalian.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat menghitung kembalian secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung kembalian dalam uang dan kembalian</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian pokok uang dan kembalian ditinjau khusus lewat menghitung kembalian</li>
+    <li>Kemampuan menerapkan langkah pada 10000 − 7500 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung kembalian, dibaca persis dalam pakem cabang Aritmatika: konversi satuan tangga km sampai mm serta kubus-satuan volume. Unsur istilah yang menyusunnya (menghitung kembalian) diurai lebih dulu, sebab kekeliruan pada uang dan kembalian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Pada subbab ini tekanan diberikan pada menghitung kembalian: Ilustrasinya, membayar Rp7500 dengan uang Rp8500 menyisakan kembalian Rp1000. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp6500 dengan uang Rp9500 menyisakan kembalian Rp3000. Keadaan itu dipakai untuk menunjukkan maksud menghitung kembalian secara khusus. Sisi khas menghitung kembalian tampak ketika membayar Rp5000 dengan uang Rp6000 menyisakan kembalian Rp1000. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Di luar contoh utama, subbab ini masih menyimpan satu keadaan khas, yaitu membayar Rp3500 dengan uang Rp5000 menyisakan kembalian Rp1500; keadaan tersebut menjadi ciri menghitung kembalian pada bab ini. Satu gambaran yang hanya dibahas di sini: membayar Rp4500 dengan uang Rp7000 menyisakan kembalian Rp2500. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Sisi khas menghitung kembalian tampak ketika membayar Rp3500 dengan uang Rp5500 menyisakan kembalian Rp2000. Penekanan seperti ini sengaja hanya diberikan pada subbab ini. Satu gambaran yang hanya dibahas di sini: membayar Rp6000 dengan uang Rp8500 menyisakan kembalian Rp2500. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Satu gambaran yang hanya dibahas di sini: membayar Rp6000 dengan uang Rp8500 menyisakan kembalian Rp2500. Dari gambaran itu pembaca melihat wujud nyata menghitung kembalian dalam bab ini. Pembeda nyatanya terletak pada keadaan berikut: membayar Rp5500 dengan uang Rp8000 menyisakan kembalian Rp2500. Keadaan itu dipakai untuk menunjukkan maksud menghitung kembalian secara khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung kembalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung kembalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Sesudah langkah itu dikuasai, terapkan pada latihan "harga Rp8500, dibayar Rp11000" dan cocokkan hasilnya dengan kunci Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uang dan kembalian yang memuat menghitung kembalian: diketahui dan ditanyakan ditulis lebih dulu, pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang diterapkan pada menghitung kembalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung kembalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung kembalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Wujud lain persoalan yang sama dialami Eko di warung ibu: harga belanjaan Rp7000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 7000 = Rp1500. Lewat keadaan nyata tersebut, pembaca menguji pemahamannya tentang menghitung kembalian tanpa bantuan lambang contoh utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uang dan kembalian. Ruang subbab sebelumnya ("Menjumlah belanja") dan subbab berikutnya ("Memeriksa uang cukup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menghitung kembalian; kelanjutannya pada "Memeriksa uang cukup" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah belanja" sebagai bekal masuk; tanpa bekal itu, menghitung kembalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa uang cukup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem strategi simpan dan pinjam pada operasi bersusun dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini menyambung "Menjumlah belanja" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Memeriksa uang cukup". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab menghitung kembalian., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung kembalian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Satu jebakan yang perlu diwaspadai saat menghitung kembalian ialah mengurangkan uang bayar dari harga, kebalikan dari urutan kembalian yang benar. Karena itu hasil pengerjaan 10000 − 7500 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
+  
 
   </details>
 
@@ -4146,40 +2840,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa uang cukup secara tepat dalam rangkaian uang dan kembalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa uang cukup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu memeriksa uang cukup sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa uang cukup dalam uang dan kembalian</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; dimensi hitung terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok uang dan kembalian ditinjau khusus lewat memeriksa uang cukup</li>
+    <li>Latihan berjenjang memakai pengerjaan 6500 − 4000 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa uang cukup dipahami mengikuti pakem cabang Aritmatika — takaran bruto = neto + tara dan Diskon bertingkat. Unsur istilah yang menyusunnya (memeriksa uang cukup) diurai lebih dulu, sebab kekeliruan pada uang dan kembalian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Dalam subbab ini pengertian tersebut difokuskan pada memeriksa uang cukup: Ilustrasinya, membayar Rp4500 dengan uang Rp6500 menyisakan kembalian Rp2000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa uang cukup bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa uang cukup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: harga belanjaan Rp4000, dibayar dengan Rp6500. Pengerjaan: kembalian = 6500 − 4000 = Rp2500. — lalu mengulangi langkah yang sama pada latihan "harga Rp5000, dibayar Rp7500" dan memeriksa jawaban akhir terhadap kunci Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uang dan kembalian diambil kasus yang memuat memeriksa uang cukup, lalu memeriksa uang cukup dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa uang cukup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa uang cukup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: harga belanjaan Rp4000, dibayar dengan Rp6500. Pengerjaan: kembalian = 6500 − 4000 = Rp2500. Latihan: harga Rp5000, dibayar Rp7500. Kunci: Rp2500.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uang dan kembalian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung kembalian") dan subbab berikutnya ("Selisih harga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa uang cukup. Materi "Selisih harga" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kembalian" sebagai bekal masuk; tanpa bekal itu, memeriksa uang cukup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Selisih harga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan uang dan kembalian dengan pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Menghitung kembalian" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Selisih harga". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab memeriksa uang cukup., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4189,40 +2874,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih harga secara tepat dalam rangkaian uang dan kembalian. Pada akhir subbab, pembaca sanggup membedakan selisih harga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uang dan kembalian.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat selisih harga secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih harga dalam uang dan kembalian</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; kerangka kerja terkait: keterbagian lewat uji angka terakhir dan jumlah angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Gagasan utama uang dan kembalian dibedah dari sisi selisih harga</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 5500 − 4500 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih harga dipahami mengikuti pakem cabang Aritmatika — nilai tempat: satuan, puluhan, ratusan, dan seterusnya. Istilah penyusunnya — selisih harga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uang dan kembalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam jual beli, kembalian adalah uang yang dibayarkan dikurangi harga barang yang dibeli. Dalam subbab ini pengertian tersebut difokuskan pada selisih harga: Ilustrasinya, membayar Rp6500 dengan uang Rp7500 menyisakan kembalian Rp1000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih harga bertumpu pada pakem cabang ini: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal selisih harga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: harga belanjaan Rp4500, dibayar dengan Rp5500. Pengerjaan: kembalian = 5500 − 4500 = Rp1000. Sesudah langkah itu dikuasai, terapkan pada latihan "harga Rp5500, dibayar Rp6500" dan cocokkan hasilnya dengan kunci Rp1000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uang dan kembalian diambil kasus yang memuat selisih harga, lalu selisih harga dikerjakan mengikuti pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih harga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih harga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: harga belanjaan Rp4500, dibayar dengan Rp5500. Pengerjaan: kembalian = 5500 − 4500 = Rp1000. Latihan: harga Rp5500, dibayar Rp6500. Kunci: Rp1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uang dan kembalian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa uang cukup") dan subbab berikutnya ("Membaca struk belanja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada selisih harga; pokok "Membaca struk belanja" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa uang cukup" sebagai bekal masuk; tanpa bekal itu, selisih harga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca struk belanja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan uang dan kembalian dengan pakem trik kilat: kali 11 dan kuadrat berakhiran 5; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bekal dari "Memeriksa uang cukup" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Membaca struk belanja". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab selisih harga., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4232,41 +2908,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca struk belanja secara tepat dalam rangkaian uang dan kembalian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca struk belanja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca yang menuntaskan membaca struk belanja diharapkan sanggup bekerja sendiri pada uang dan kembalian: ia menyelesaikan "harga Rp8500, dibayar Rp11000" dan mencocokkannya dengan kunci Rp2500.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca struk belanja dalam uang dan kembalian</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <ul>
+    <li>Yang menjadi perhatian utama ialah membaca struk belanja pada uang dan kembalian, dibedah dari pengerjaan contohnya sendiri.</li>
+    <li>Kemampuan menerapkan langkah pada 10000 − 7500 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Ketelitian membedakan contoh dan latihan pada membaca struk belanja: contoh memberi jalan, sedangkan "harga Rp8500, dibayar Rp11000" menuntut hitungan baru berkunci Rp2500.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca struk belanja, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — membaca struk belanja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uang dan kembalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Yang dimaksud membaca struk belanja di sini ialah pokok yang tampak pada contoh subbab ini — Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Di kelas seusai pelajaran, Andi menjumpai  — dan pengertian itu tidak dicampur dengan pokok salah menjajarkan angka maupun selisih harga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca struk belanja.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca struk belanja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok membaca struk belanja ialah membaca contohnya sampai tuntas (Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Di kelas seusai pelaja), mengulangi langkah yang sama pada "harga Rp8500, dibayar Rp11000", dan memeriksa jawaban akhir terhadap kunci Rp2500.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uang dan kembalian yang memuat membaca struk belanja: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada membaca struk belanja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca struk belanja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca struk belanja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: harga belanjaan Rp7500, dibayar dengan Rp10000. Pengerjaan: kembalian = 10000 − 7500 = Rp2500. Latihan: harga Rp8500, dibayar Rp11000. Kunci: Rp2500. Di kelas seusai pelajaran, Andi menjumpai persoalan berikut: harga belanjaan Rp6000, dibayar dengan Rp8500. Pengerjaan: kembalian = 8500 − 6000 = Rp2500. Persoalan itu menuntut cara pikir yang sama dengan contoh utama, hanya kemasannya yang diganti menjadi kisah keseharian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uang dan kembalian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih harga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ruang lingkup membaca struk belanja pada uang dan kembalian dibatasi sampai latihan berkunci Rp2500; bahasan salah menjajarkan angka dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih harga" sebagai bekal masuk; tanpa bekal itu, membaca struk belanja kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uang dan kembalian untuk dipakai pada bab berikutnya, "Kesalahan lazim bersusun". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem takaran bruto = neto + tara dan Diskon bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Hasil membaca struk belanja dipakai lagi pada salah menjajarkan angka dan berdiri di atas bekal selisih harga. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok uang dan kembalian pada subbab membaca struk belanja.</p>
   </details>
 
 </details>
@@ -4274,7 +2934,7 @@
 <details>
 <summary><h2>Bab 17: Kesalahan lazim bersusun</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui salah menjajarkan angka; Lupa menyimpan; Salah meminjam; Salah tanda. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bersusun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Salah menjajarkan angka; Lupa menyimpan; Salah meminjam; Salah tanda; Cara memeriksa hasil; penerapan Salah menjajarkan angka pada soal sehari-hari — 6 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan lazim bersusun sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Salah menjajarkan angka</h3></summary>
@@ -4282,40 +2942,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menjajarkan angka secara tepat dalam rangkaian kesalahan lazim bersusun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menjajarkan angka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Di akhir subbab, pembaca mampu salah menjajarkan angka sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menjajarkan angka dalam kesalahan lazim bersusun</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Inti kesalahan lazim bersusun yang menjadi perhatian di sini ialah salah menjajarkan angka</li>
+    <li>Keterampilan mengerjakan pengerjaan seperti 88 + 32 beserta variasinya yang sejenis</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah menjajarkan angka dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Unsur istilah yang menyusunnya (salah menjajarkan angka) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim bersusun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim bersusun, pokok salah menjajarkan angka tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 92 + 34 = 136. Pengerjaan: hasil itu keliru. satuan 2 + 4 = 6; puluhan 9 + 3 = 12; gabungkan menjadi 126; jadi hasil yang benar 126, bukan 136. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menjajarkan angka bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah menjajarkan angka dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 92 + 34 = 136. Pengerjaan: hasil itu keliru. satuan 2 + 4 = 6; puluhan 9 + 3 = 12; gabungkan menjadi 126; jadi hasil yang benar 126, bukan 136. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 96 + 34 = 140" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim bersusun diambil kasus yang memuat salah menjajarkan angka, lalu salah menjajarkan angka dikerjakan mengikuti pakem keterbagian lewat uji angka terakhir dan jumlah angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah menjajarkan angka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah menjajarkan angka harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 92 + 34 = 136. Pengerjaan: hasil itu keliru. satuan 2 + 4 = 6; puluhan 9 + 3 = 12; gabungkan menjadi 126; jadi hasil yang benar 126, bukan 136. Latihan: periksa 96 + 34 = 140. Kunci: keliru; yang benar 130.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bersusun dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa menyimpan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada salah menjajarkan angka; pokok "Lupa menyimpan" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menjajarkan angka meletakkan bekal bagi seluruh rangkaian kesalahan lazim bersusun. Ke depan, hasilnya diteruskan ke "Lupa menyimpan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim bersusun dengan pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Lupa menyimpan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab salah menjajarkan angka., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4325,40 +2976,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menyimpan secara tepat dalam rangkaian kesalahan lazim bersusun. Pada akhir subbab, pembaca sanggup membedakan lupa menyimpan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim bersusun.</p>
-
+  <p>Pembaca diharapkan bisa lupa menyimpan dengan tepat, sebagai bagian dari penguasaan kesalahan lazim bersusun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa menyimpan dalam kesalahan lazim bersusun</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gagasan utama kesalahan lazim bersusun dibedah dari sisi lupa menyimpan</li>
+    <li>Pengerjaan 69 + 32 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa menyimpan dipahami mengikuti pakem cabang Aritmatika — porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — lupa menyimpan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim bersusun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada kesalahan lazim bersusun, pokok lupa menyimpan tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 58 + 74 = 142. Pengerjaan: hasil itu keliru. satuan 8 + 4 = 12, tulis 2 simpan 1; puluhan 5 + 7 + simpanan 1 = 13; gabungkan menjadi 132; jadi hasil yang benar 1 Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa menyimpan bertumpu pada pakem cabang ini: strategi simpan dan pinjam pada operasi bersusun. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa menyimpan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 58 + 74 = 142. Pengerjaan: hasil itu keliru. satuan 8 + 4 = 12, tulis 2 simpan 1; puluhan 5 + 7 + simpanan 1 = 13; gabungkan menjadi 132; jadi hasil yang benar 132, bukan 142. — lalu mengulangi langkah yang sama pada latihan "periksa 61 + 74 = 145" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim bersusun diambil kasus yang memuat lupa menyimpan, lalu lupa menyimpan dikerjakan mengikuti pakem pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa menyimpan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa menyimpan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 58 + 74 = 142. Pengerjaan: hasil itu keliru. satuan 8 + 4 = 12, tulis 2 simpan 1; puluhan 5 + 7 + simpanan 1 = 13; gabungkan menjadi 132; jadi hasil yang benar 132, bukan 142. Latihan: periksa 61 + 74 = 145. Kunci: keliru; yang benar 135.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bersusun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menjajarkan angka") dan subbab berikutnya ("Salah meminjam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada lupa menyimpan; pokok "Salah meminjam" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menjajarkan angka" sebagai bekal masuk; tanpa bekal itu, lupa menyimpan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah meminjam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim bersusun dengan pakem garis bilangan bulat: suhu, utang, dan kedalaman; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini menyambung "Salah menjajarkan angka" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "Salah meminjam". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab lupa menyimpan., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4368,83 +3010,55 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah meminjam secara tepat dalam rangkaian kesalahan lazim bersusun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah meminjam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Di akhir subbab salah meminjam pada kesalahan lazim bersusun, pembaca mampu menangani pokok salah meminjam secara mandiri, dibuktikan dengan menuntaskan latihan "periksa 104 + 33" sampai memperoleh kunci 137.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah meminjam dalam kesalahan lazim bersusun</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <ul>
+    <li>Pokok yang dibahas di sini ialah salah meminjam sebagaimana dipakai dalam kesalahan lazim bersusun, bukan kedudukan subbab ini di antara tetangganya.</li>
+    <li>Kemampuan menerapkan langkah pada 95 + 33 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kewaspadaan terhadap meniru hasil contoh pada salah meminjam — latihan "periksa 104 + 33" wajib dihitung sendiri sebelum dicocokkan dengan kunci 137.</li>
   </ul>
-
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah meminjam dipahami mengikuti pakem cabang Aritmatika — strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — salah meminjam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim bersusun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada kesalahan lazim bersusun, pokok salah meminjam tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 57 - 40 = 27. Pengerjaan: hasil itu keliru. satuan 7 - 0 = 7; puluhan 5 - 4 = 1; hasilnya 17; jadi hasil yang benar 17, bukan 27. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah meminjam bertumpu pada pakem cabang ini: porogapit (pembagian bersusun) langkah demi langkah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah meminjam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 57 - 40 = 27. Pengerjaan: hasil itu keliru. satuan 7 - 0 = 7; puluhan 5 - 4 = 1; hasilnya 17; jadi hasil yang benar 17, bukan 27. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 65 - 40 = 35" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan lazim bersusun diambil kasus yang memuat salah meminjam, lalu salah meminjam dikerjakan mengikuti pakem takaran bruto = neto + tara dan Diskon bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah meminjam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah meminjam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 57 - 40 = 27. Pengerjaan: hasil itu keliru. satuan 7 - 0 = 7; puluhan 5 - 4 = 1; hasilnya 17; jadi hasil yang benar 17, bukan 27. Latihan: periksa 65 - 40 = 35. Kunci: keliru; yang benar 25.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan lazim bersusun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa menyimpan") dan subbab berikutnya ("Salah tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan subbab ini berhenti pada salah meminjam dalam kesalahan lazim bersusun; pokok salah tanda sengaja tidak dibahas di sini dan mempunyai tempatnya sendiri sesudah subbab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menyimpan" sebagai bekal masuk; tanpa bekal itu, salah meminjam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Aritmatika, subbab ini menempati simpul yang menghubungkan kesalahan lazim bersusun dengan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
+  <p>Subbab ini menyambung lupa menyimpan yang sudah dikuasai pembaca, lalu mengarah pada salah tanda. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab salah meminjam.</p>
   <summary><h3>D. Salah tanda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda secara tepat dalam rangkaian kesalahan lazim bersusun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil salah tanda tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tanda dalam kesalahan lazim bersusun</li>
-    <li>Kerangka: takaran bruto = neto + tara dan Diskon bertingkat; kerangka kerja terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok kesalahan lazim bersusun ditinjau khusus lewat salah tanda</li>
+    <li>Pengerjaan 128 + 52 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pada subbab ini ditekankan bahwa pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tanda sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Unsur istilah yang menyusunnya (salah tanda) diurai lebih dulu, sebab kekeliruan pada kesalahan lazim bersusun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kesalahan lazim bersusun, pokok salah tanda tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 98 - 47 = 61. Pengerjaan: hasil itu keliru. satuan 8 - 7 = 1; puluhan 9 - 4 = 5; hasilnya 51; jadi hasil yang benar 51, bukan 61. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah tanda diringkas oleh pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 98 - 47 = 61. Pengerjaan: hasil itu keliru. satuan 8 - 7 = 1; puluhan 9 - 4 = 5; hasilnya 51; jadi hasil yang benar 51, bukan 61. — lalu mengulangi langkah yang sama pada latihan "periksa 104 - 47 = 67" dan memeriksa jawaban akhir terhadap kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tanda dari awal sampai akhir: rumusan soal, penerapan pakem garis bilangan bulat: suhu, utang, dan kedalaman pada salah tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 98 - 47 = 61. Pengerjaan: hasil itu keliru. satuan 8 - 7 = 1; puluhan 9 - 4 = 5; hasilnya 51; jadi hasil yang benar 51, bukan 61. Latihan: periksa 104 - 47 = 67. Kunci: keliru; yang benar 57.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim bersusun. Ruang subbab sebelumnya ("Salah meminjam") dan subbab berikutnya ("Cara memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas salah tanda; kelanjutannya pada "Cara memeriksa hasil" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah meminjam" sebagai bekal masuk; tanpa bekal itu, salah tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem keterbagian lewat uji angka terakhir dan jumlah angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah tanda sebagai bahan mentahnya.</p>
+  <p>Sesudah "Salah meminjam", pembahasan bergerak selangkah lebih jauh. Penguasaan di sini memperlancar jalan menuju "Cara memeriksa hasil". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab salah tanda., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4454,40 +3068,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memeriksa hasil secara tepat dalam rangkaian kesalahan lazim bersusun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup cara memeriksa hasil sebagai bekal menguasai kesalahan lazim bersusun.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memeriksa hasil dalam kesalahan lazim bersusun</li>
-    <li>Kerangka: konversi satuan tangga km sampai mm serta kubus-satuan volume; dimensi hitung terkait: garis bilangan bulat: suhu, utang, dan kedalaman</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian pokok kesalahan lazim bersusun ditinjau khusus lewat cara memeriksa hasil</li>
+    <li>Pengerjaan 63 + 58 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memeriksa hasil, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — cara memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan lazim bersusun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada kesalahan lazim bersusun, pokok cara memeriksa hasil tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 44 + 16 = 70. Pengerjaan: hasil itu keliru. satuan 4 + 6 = 10, tulis 0 simpan 1; puluhan 4 + 1 + simpanan 1 = 6; gabungkan menjadi 60; jadi hasil yang benar 60,  Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: porogapit (pembagian bersusun) langkah demi langkah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: periksa pengerjaan 44 + 16 = 70. Pengerjaan: hasil itu keliru. satuan 4 + 6 = 10, tulis 0 simpan 1; puluhan 4 + 1 + simpanan 1 = 6; gabungkan menjadi 60; jadi hasil yang benar 60, bukan 70. Sesudah langkah itu dikuasai, terapkan pada latihan "periksa 52 + 16 = 78" dan cocokkan hasilnya dengan kunci keliru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bersusun yang memuat cara memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem takaran bruto = neto + tara dan Diskon bertingkat diterapkan pada cara memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 44 + 16 = 70. Pengerjaan: hasil itu keliru. satuan 4 + 6 = 10, tulis 0 simpan 1; puluhan 4 + 1 + simpanan 1 = 6; gabungkan menjadi 60; jadi hasil yang benar 60, bukan 70. Latihan: periksa 52 + 16 = 78. Kunci: keliru; yang benar 68.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan lazim bersusun. Ruang subbab sebelumnya ("Salah tanda") dan subbab berikutnya ("penerapan Salah menjajarkan angka pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas cara memeriksa hasil; kelanjutannya pada "penerapan Salah menjajarkan angka pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda" sebagai bekal masuk; tanpa bekal itu, cara memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Salah menjajarkan angka pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Salah tanda" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "penerapan Salah menjajarkan angka pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab cara memeriksa hasil., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4497,44 +3102,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Salah menjajarkan angka pada soal sehari-hari secara tepat dalam rangkaian kesalahan lazim bersusun. Pada akhir subbab, pembaca sanggup membedakan penerapan Salah menjajarkan angka pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan lazim bersusun.</p>
-
+  <p>Di akhir subbab, pembaca mampu penerapan Salah menjajarkan angka pada soal sehari-hari sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Salah menjajarkan angka pada soal sehari-hari dalam kesalahan lazim bersusun</li>
-    <li>Kerangka: trik kilat: kali 11 dan kuadrat berakhiran 5; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gagasan utama kesalahan lazim bersusun dibedah dari sisi penerapan Salah menjajarkan angka pada soal sehari-hari</li>
+    <li>Latihan berjenjang memakai pengerjaan 126 + 48 dan soal-soal setara dengannya</li>
+    <li>Pada subbab ini ditekankan bahwa kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Salah menjajarkan angka pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — penerapan Salah menjajarkan angka pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan lazim bersusun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada kesalahan lazim bersusun, pokok penerapan salah menjajarkan angka pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Budi mempunyai 92 telur. Ia membeli lagi 21 telur. Pengerjaan: 92 + 21 = 113, jadi telur Budi sekarang 113. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: strategi simpan dan pinjam pada operasi bersusun. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Salah menjajarkan angka pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Salah menjajarkan angka pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: Budi mempunyai 92 telur. Ia membeli lagi 21 telur. Pengerjaan: 92 + 21 = 113, jadi telur Budi sekarang 113. — lalu mengulangi langkah yang sama pada latihan "Budi mempunyai 95 telur, lalu membeli lagi 21" dan memeriksa jawaban akhir terhadap kunci 116.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan lazim bersusun yang memuat penerapan Salah menjajarkan angka pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem keterbagian lewat uji angka terakhir dan jumlah angka diterapkan pada penerapan Salah menjajarkan angka pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Salah menjajarkan angka pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Salah menjajarkan angka pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Budi mempunyai 92 telur. Ia membeli lagi 21 telur. Pengerjaan: 92 + 21 = 113, jadi telur Budi sekarang 113. Latihan: Budi mempunyai 95 telur, lalu membeli lagi 21. Kunci: 116.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan lazim bersusun. Ruang subbab sebelumnya ("Cara memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Salah menjajarkan angka pada soal sehari-hari; sambungan materinya diteruskan pada bab berikutnya, "Menguji penjumlahan dan pengurangan".</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, penerapan Salah menjajarkan angka pada soal sehari-hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan lazim bersusun untuk dipakai pada bab berikutnya, "Menguji penjumlahan dan pengurangan". Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem konversi satuan tangga km sampai mm serta kubus-satuan volume dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Cara memeriksa hasil" dipakai lagi dan dikembangkan di sini. Hasilnya menjadi modal memasuki bab berikutnya, "Menguji penjumlahan dan pengurangan". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok kesalahan lazim bersusun pada subbab penerapan salah menjajarkan angka pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Salah menjajarkan angka pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (strategi simpan dan pinjam pada operasi bersusun); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 92 + 21 kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
 </details>
@@ -4542,7 +3128,7 @@
 <details>
 <summary><h2>Bab 18: Menguji penjumlahan dan pengurangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penjumlahan dan pengurangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjumlahan dan Pengurangan Bersusun" (Bidang Matematika, cabang Aritmatika, kelompok 01. Fondasi Bilangan &amp; Operasi Dasar). Isi bab bergerak melalui Hitung cepat; Soal campuran; Soal cerita; Memeriksa jawaban; Menjelaskan strategi; penerapan Hitung cepat pada soal sehari-hari; pemeriksaan hasil pekerjaan tentang Hitung cepat — 7 subbab seluruhnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji penjumlahan dan pengurangan sebagai benang merah bahasannya.</p>
 
   <details>
   <summary><h3>A. Hitung cepat</h3></summary>
@@ -4550,44 +3136,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hitung cepat secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hitung cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat hitung cepat secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hitung cepat dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: nilai tempat: satuan, puluhan, ratusan, dan seterusnya; dimensi hitung terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian pokok menguji penjumlahan dan pengurangan ditinjau khusus lewat hitung cepat</li>
+    <li>Latihan berjenjang memakai pengerjaan 108 + 35 dan soal-soal setara dengannya</li>
+    <li>Bagian penutup melatih pembaca menilai kewajaran jawaban, karena kecepatan menjawab dijaga tanpa mengorbankan ketepatan setiap langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hitung cepat, dibaca persis dalam pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Istilah penyusunnya — hitung cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji penjumlahan dan pengurangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok hitung cepat tampak pada pengerjaan contoh subbab ini: hitung 27 + 86 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 2 + 8 + simpanan 1 = 11; gabungkan menjadi 113. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hitung cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hitung cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 27 + 86 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 2 + 8 + simpanan 1 = 11; gabungkan menjadi 113. — lalu mengulangi langkah yang sama pada latihan "hitung 35 + 86" dan memeriksa jawaban akhir terhadap kunci 121.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penjumlahan dan pengurangan yang memuat hitung cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada hitung cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hitung cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hitung cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 27 + 86 bersusun. Pengerjaan: satuan 7 + 6 = 13, tulis 3 simpan 1; puluhan 2 + 8 + simpanan 1 = 11; gabungkan menjadi 113. Latihan: hitung 35 + 86. Kunci: 121.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji penjumlahan dan pengurangan. Ruang subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya hitung cepat. Materi "Soal campuran" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hitung cepat meletakkan bekal bagi seluruh rangkaian menguji penjumlahan dan pengurangan. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Soal campuran". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab hitung cepat., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hitung cepat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada hitung cepat ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 27 + 86 bersusun ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -4596,44 +3163,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Subbab ini melatih pembaca agar dapat soal campuran secara berurutan dan tidak melompat langkah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: strategi simpan dan pinjam pada operasi bersusun; kerangka kerja terkait: takaran bruto = neto + tara dan Diskon bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengertian pokok menguji penjumlahan dan pengurangan ditinjau khusus lewat soal campuran</li>
+    <li>Pengerjaan 55 + 28 dijadikan tolok ukur keterampilan yang dilatih</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab pengertian itu dilatih berulang sampai menjadi kebiasaan hitung yang mantap dan tidak ragu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Aritmatika: porogapit (pembagian bersusun) langkah demi langkah. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji penjumlahan dan pengurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok soal campuran tampak pada pengerjaan contoh subbab ini: hitung 67 - 48 bersusun. Pengerjaan: satuan 7 lebih kecil dari 8, pinjam satu puluhan menjadi 17; 17 - 8 = 9; puluhan tersisa 5 - 4 = 1; hasilnya 19. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: takaran bruto = neto + tara dan Diskon bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 67 - 48 bersusun. Pengerjaan: satuan 7 lebih kecil dari 8, pinjam satu puluhan menjadi 17; 17 - 8 = 9; puluhan tersisa 5 - 4 = 1; hasilnya 19. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 70 - 48" dan cocokkan hasilnya dengan kunci 22.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem trik kilat: kali 11 dan kuadrat berakhiran 5 pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 67 - 48 bersusun. Pengerjaan: satuan 7 lebih kecil dari 8, pinjam satu puluhan menjadi 17; 17 - 8 = 9; puluhan tersisa 5 - 4 = 1; hasilnya 19. Latihan: hitung 70 - 48. Kunci: 22.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penjumlahan dan pengurangan. Ruang subbab sebelumnya ("Hitung cepat") dan subbab berikutnya ("Soal cerita") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya soal campuran. Materi "Soal cerita" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hitung cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal cerita", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem garis bilangan bulat: suhu, utang, dan kedalaman; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Bekal dari "Hitung cepat" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Soal cerita". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab soal campuran., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji penjumlahan dan pengurangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem takaran bruto = neto + tara dan Diskon bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir karena memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Pada pengerjaan 67 - 48 bersusun kekeliruan semacam itu dicegah dengan menuliskan setiap langkah secara terpisah, bukan melompat langsung ke jawaban.</p>
   </details>
 
   <details>
@@ -4642,40 +3190,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cerita secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal cerita — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca diharapkan bisa soal cerita dengan tepat, sebagai bagian dari penguasaan menguji penjumlahan dan pengurangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal cerita dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: porogapit (pembagian bersusun) langkah demi langkah; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok menguji penjumlahan dan pengurangan ditinjau khusus lewat soal cerita</li>
+    <li>Kemampuan menerapkan langkah pada 66 + 68 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan yang dibangun ialah bekerja teliti, mengingat persoalan dikemas sebagai kisah singkat yang harus diterjemahkan lebih dulu ke lambang hitung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal cerita, dibaca persis dalam pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — soal cerita — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji penjumlahan dan pengurangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok soal cerita tampak pada pengerjaan contoh subbab ini: hitung 56 + 76 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 7 + simpanan 1 = 13; gabungkan menjadi 132. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal cerita.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal cerita, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 56 + 76 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 7 + simpanan 1 = 13; gabungkan menjadi 132. — lalu mengulangi langkah yang sama pada latihan "hitung 61 + 76" dan memeriksa jawaban akhir terhadap kunci 137.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penjumlahan dan pengurangan yang memuat soal cerita: diketahui dan ditanyakan ditulis lebih dulu, pakem garis bilangan bulat: suhu, utang, dan kedalaman diterapkan pada soal cerita baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal cerita diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal cerita, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 56 + 76 bersusun. Pengerjaan: satuan 6 + 6 = 12, tulis 2 simpan 1; puluhan 5 + 7 + simpanan 1 = 13; gabungkan menjadi 132. Latihan: hitung 61 + 76. Kunci: 137.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji penjumlahan dan pengurangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas soal cerita; kelanjutannya pada "Memeriksa jawaban" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, soal cerita kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekal dari "Soal campuran" dipakai lagi dan dikembangkan di sini. Penguasaan di sini memperlancar jalan menuju "Memeriksa jawaban". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab soal cerita., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4685,40 +3224,31 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jawaban secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jawaban — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa jawaban tanpa bergantung pada contoh yang sudah dikerjakan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jawaban dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; kerangka kerja terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian pokok menguji penjumlahan dan pengurangan ditinjau khusus lewat memeriksa jawaban</li>
+    <li>Latihan berjenjang memakai pengerjaan 123 + 26 dan soal-soal setara dengannya</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab setiap jawaban wajib dibuktikan kembali lewat pengerjaan balik, bukan sekadar dipercaya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jawaban, dibaca persis dalam pakem cabang Aritmatika: takaran bruto = neto + tara dan Diskon bertingkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji penjumlahan dan pengurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok memeriksa jawaban tampak pada pengerjaan contoh subbab ini: hitung 66 - 32 bersusun. Pengerjaan: satuan 6 - 2 = 4; puluhan 6 - 3 = 3; hasilnya 34. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jawaban.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jawaban, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: hitung 66 - 32 bersusun. Pengerjaan: satuan 6 - 2 = 4; puluhan 6 - 3 = 3; hasilnya 34. Sesudah langkah itu dikuasai, terapkan pada latihan "hitung 68 - 32" dan cocokkan hasilnya dengan kunci 36.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penjumlahan dan pengurangan yang memuat memeriksa jawaban: diketahui dan ditanyakan ditulis lebih dulu, pakem porogapit (pembagian bersusun) langkah demi langkah diterapkan pada memeriksa jawaban baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jawaban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jawaban, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: hitung 66 - 32 bersusun. Pengerjaan: satuan 6 - 2 = 4; puluhan 6 - 3 = 3; hasilnya 34. Latihan: hitung 68 - 32. Kunci: 36.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji penjumlahan dan pengurangan. Ruang subbab sebelumnya ("Soal cerita") dan subbab berikutnya ("Menjelaskan strategi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wilayah subbab ini hanya memeriksa jawaban. Materi "Menjelaskan strategi" sengaja ditunda ke subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cerita" sebagai bekal masuk; tanpa bekal itu, memeriksa jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menjelaskan strategi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem trik kilat: kali 11 dan kuadrat berakhiran 5 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini menyambung "Soal cerita" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Menjelaskan strategi". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab memeriksa jawaban., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
+  
+  
+  
+  
+  
+  
+  
+  
 
   </details>
 
@@ -4728,44 +3258,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan strategi secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menjelaskan strategi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Di akhir subbab, pembaca mampu menjelaskan strategi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menjelaskan strategi dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: keterbagian lewat uji angka terakhir dan jumlah angka; dimensi hitung terkait: konversi satuan tangga km sampai mm serta kubus-satuan volume</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pembahasan berangkat dari pengertian menguji penjumlahan dan pengurangan, lalu menyempit ke menjelaskan strategi</li>
+    <li>Latihan berjenjang memakai pengerjaan 109 + 66 dan soal-soal setara dengannya</li>
+    <li>Pada subbab ini ditekankan bahwa alasan di balik setiap langkah diucapkan dengan bahasa pembaca sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menjelaskan strategi sebagaimana dirumuskan pakem cabang Aritmatika: strategi simpan dan pinjam pada operasi bersusun. Istilah penyusunnya — menjelaskan strategi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji penjumlahan dan pengurangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok menjelaskan strategi tampak pada pengerjaan contoh subbab ini: hitung 69 + 15 bersusun. Pengerjaan: satuan 9 + 5 = 14, tulis 4 simpan 1; puluhan 6 + 1 + simpanan 1 = 8; gabungkan menjadi 84. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menjelaskan strategi diringkas oleh pakem cabang berikut: trik kilat: kali 11 dan kuadrat berakhiran 5. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menjelaskan strategi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: hitung 69 + 15 bersusun. Pengerjaan: satuan 9 + 5 = 14, tulis 4 simpan 1; puluhan 6 + 1 + simpanan 1 = 8; gabungkan menjadi 84. — lalu mengulangi langkah yang sama pada latihan "hitung 74 + 15" dan memeriksa jawaban akhir terhadap kunci 89.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menjelaskan strategi dari awal sampai akhir: rumusan soal, penerapan pakem konversi satuan tangga km sampai mm serta kubus-satuan volume pada menjelaskan strategi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menjelaskan strategi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menjelaskan strategi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: hitung 69 + 15 bersusun. Pengerjaan: satuan 9 + 5 = 14, tulis 4 simpan 1; puluhan 6 + 1 + simpanan 1 = 8; gabungkan menjadi 84. Latihan: hitung 74 + 15. Kunci: 89.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menguji penjumlahan dan pengurangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jawaban") dan subbab berikutnya ("penerapan Hitung cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang dibahas tuntas di sini sebatas menjelaskan strategi; kelanjutannya pada "penerapan Hitung cepat pada soal sehari-hari" dibiarkan untuk subbab sesudahnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jawaban" sebagai bekal masuk; tanpa bekal itu, menjelaskan strategi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "penerapan Hitung cepat pada soal sehari-hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Aritmatika ditopang oleh pakem urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menjelaskan strategi sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini menyambung "Memeriksa jawaban" yang sudah dikuasai pembaca. Sesudah ini pembaca akan memakai bekal tersebut pada "penerapan Hitung cepat pada soal sehari-hari". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab menjelaskan strategi., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menjelaskan strategi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji penjumlahan dan pengurangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trik kilat: kali 11 dan kuadrat berakhiran 5, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesalahan umum Kekeliruan yang paling sering muncul pada menjelaskan strategi ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Obatnya, pengerjaan 69 + 15 bersusun ditulis langkah demi langkah dan hasilnya dibuktikan kembali sebelum jawaban dinyatakan selesai.</p>
   </details>
 
   <details>
@@ -4774,44 +3285,25 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan Hitung cepat pada soal sehari-hari secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Pada akhir subbab, pembaca sanggup membedakan penerapan Hitung cepat pada soal sehari-hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji penjumlahan dan pengurangan.</p>
-
+  <p>Setelah menuntaskan subbab ini, pembaca sanggup penerapan Hitung cepat pada soal sehari-hari sebagai bekal menguasai menguji penjumlahan dan pengurangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan Hitung cepat pada soal sehari-hari dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: pohon faktor untuk KPK (jadwal bersama) dan FPB (bagi rata); kerangka kerja terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Inti menguji penjumlahan dan pengurangan yang menjadi perhatian di sini ialah penerapan Hitung cepat pada soal sehari-hari</li>
+    <li>Kemampuan menerapkan langkah pada 95 + 66 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Pemeriksaan jawaban dilakukan lewat pengerjaan balik, sebab kemampuan itu dipakai menyelesaikan persoalan nyata, misalnya urusan belanja dan kegiatan di rumah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan Hitung cepat pada soal sehari-hari, dibaca persis dalam pakem cabang Aritmatika: keterbagian lewat uji angka terakhir dan jumlah angka. Pembaca dikenalkan pada kosakata pokoknya — penerapan Hitung cepat pada soal sehari-hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji penjumlahan dan pengurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok penerapan hitung cepat pada soal sehari-hari tampak pada pengerjaan contoh subbab ini: Sari mempunyai 32 kartu gambar. Ia membeli lagi 30 kartu gambar. Pengerjaan: 32 + 30 = 62, jadi kartu gambar Sari sekarang 62. Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penerapan Hitung cepat pada soal sehari-hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penerapan Hitung cepat pada soal sehari-hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kerjakan mengikuti pengerjaan contoh subbab ini: Contoh: Sari mempunyai 32 kartu gambar. Ia membeli lagi 30 kartu gambar. Pengerjaan: 32 + 30 = 62, jadi kartu gambar Sari sekarang 62. Sesudah langkah itu dikuasai, terapkan pada latihan "Sari mempunyai 35 kartu gambar, lalu membeli lagi 30" dan cocokkan hasilnya dengan kunci 65.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penjumlahan dan pengurangan yang memuat penerapan Hitung cepat pada soal sehari-hari: diketahui dan ditanyakan ditulis lebih dulu, pakem trik kilat: kali 11 dan kuadrat berakhiran 5 diterapkan pada penerapan Hitung cepat pada soal sehari-hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penerapan Hitung cepat pada soal sehari-hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penerapan Hitung cepat pada soal sehari-hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sari mempunyai 32 kartu gambar. Ia membeli lagi 30 kartu gambar. Pengerjaan: 32 + 30 = 62, jadi kartu gambar Sari sekarang 62. Latihan: Sari mempunyai 35 kartu gambar, lalu membeli lagi 30. Kunci: 65.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penjumlahan dan pengurangan. Ruang subbab sebelumnya ("Menjelaskan strategi") dan subbab berikutnya ("pemeriksaan hasil pekerjaan tentang Hitung cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan berhenti pada penerapan Hitung cepat pada soal sehari-hari; pokok "pemeriksaan hasil pekerjaan tentang Hitung cepat" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjelaskan strategi" sebagai bekal masuk; tanpa bekal itu, penerapan Hitung cepat pada soal sehari-hari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "pemeriksaan hasil pekerjaan tentang Hitung cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bekal dari "Menjelaskan strategi" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "pemeriksaan hasil pekerjaan tentang Hitung cepat". Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab penerapan hitung cepat pada soal sehari-hari., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penerapan Hitung cepat pada soal sehari-hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (urutan pengerjaan Kabataku: kali-bagi sebelum tambah-kurang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Satu jebakan yang perlu diwaspadai saat penerapan Hitung cepat pada soal sehari-hari ialah memeriksa dengan mengulang pengerjaan yang sama persis, sehingga kekeliruan yang sama ikut terulang. Karena itu hasil pengerjaan 32 + 30 selalu dicek ulang dengan pengerjaan balik atau taksiran kasar.</p>
   </details>
 
   <details>
@@ -4820,44 +3312,29 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan hasil pekerjaan tentang Hitung cepat secara tepat dalam rangkaian menguji penjumlahan dan pengurangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan hasil pekerjaan tentang Hitung cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Sasaran subbab ini ialah pembaca terampil pemeriksaan hasil pekerjaan tentang hitung cepat dalam rangkaian menguji penjumlahan dan pengurangan tanpa bergantung pada contoh yang sudah dikerjakan, dengan latihan "periksa 133 + 58" berkunci 191 sebagai ukurannya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pemeriksaan hasil pekerjaan tentang Hitung cepat dalam menguji penjumlahan dan pengurangan</li>
-    <li>Kerangka: garis bilangan bulat: suhu, utang, dan kedalaman; dimensi hitung terkait: trik kilat: kali 11 dan kuadrat berakhiran 5</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <ul>
+    <ul>
+    <li>Inti bahasan subbab ini adalah pemeriksaan hasil pekerjaan tentang hitung cepat: pengertian, pengerjaan, dan pemeriksaannya di dalam menguji penjumlahan dan pengurangan.</li>
+    <li>Kemampuan menerapkan langkah pada 124 + 58 tanpa menyalin mentah-mentah dari contoh</li>
+    <li>Kebiasaan memeriksa kembali jawaban pemeriksaan hasil pekerjaan tentang hitung cepat dengan jalan balik, terutama sesudah mengerjakan "periksa 133 + 58" yang berkunci 191.</li>
   </ul>
-
+  </ul>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan hasil pekerjaan tentang Hitung cepat, dibaca persis dalam pakem cabang Aritmatika: trik kilat: kali 11 dan kuadrat berakhiran 5. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan hasil pekerjaan tentang Hitung cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji penjumlahan dan pengurangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada menguji penjumlahan dan pengurangan, pokok pemeriksaan hasil pekerjaan tentang hitung cepat tampak pada pengerjaan contoh subbab ini: periksa pengerjaan 57 + 39 tentang hitung cepat. Pengerjaan: satuan 7 + 9 = 16, tulis 6 simpan 1; puluhan 5 + 3 + simpanan 1 = 9; gabungkan menjadi 96; 96 - 39 = 57, jadi pengerjaa Pengertian itu dipakai apa adanya pada latihan subbab ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: konversi satuan tangga km sampai mm serta kubus-satuan volume. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan hasil pekerjaan tentang Hitung cepat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Hitung cepat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pokok subbab ini ialah menuntaskan contohnya — Contoh: periksa pengerjaan 57 + 39 tentang hitung cepat. Pengerjaan: satuan 7 + 9 = 16, tulis 6 simpan 1; puluhan 5 + 3 + simpanan 1 = 9; gabungkan menjadi 96; 96 - 39 = 57, jadi pengerjaan benar. — lalu mengulangi langkah yang sama pada latihan "periksa 64 + 39" dan memeriksa jawaban akhir terhadap kunci 103.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji penjumlahan dan pengurangan yang memuat pemeriksaan hasil pekerjaan tentang Hitung cepat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai tempat: satuan, puluhan, ratusan, dan seterusnya diterapkan pada pemeriksaan hasil pekerjaan tentang Hitung cepat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan hasil pekerjaan tentang Hitung cepat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan hasil pekerjaan tentang Hitung cepat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: periksa pengerjaan 57 + 39 tentang hitung cepat. Pengerjaan: satuan 7 + 9 = 16, tulis 6 simpan 1; puluhan 5 + 3 + simpanan 1 = 9; gabungkan menjadi 96; 96 - 39 = 57, jadi pengerjaan benar. Latihan: periksa 64 + 39. Kunci: 103, dan cek baliknya memberi 64.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menguji penjumlahan dan pengurangan. Ruang subbab sebelumnya ("penerapan Hitung cepat pada soal sehari-hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Yang diselesaikan di sini ialah pemeriksaan hasil pekerjaan tentang hitung cepat saja; begitu pembahasan menyentuh bab berikutnya, wilayahnya berpindah ke subbab berikutnya dalam menguji penjumlahan dan pengurangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "penerapan Hitung cepat pada soal sehari-hari" sebagai bekal masuk; tanpa bekal itu, pemeriksaan hasil pekerjaan tentang Hitung cepat kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Fondasi Bilangan &amp; Operasi Dasar. Pada peta cabang Aritmatika, pokok ini bertumpu pada pakem keterbagian lewat uji angka terakhir dan jumlah angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sesudah penerapan hitung cepat pada soal sehari-hari, pembahasan bergerak ke pemeriksaan hasil pekerjaan tentang hitung cepat dan hasilnya menjadi modal memasuki bab berikutnya. Sumber: Marecek dkk., *Prealgebra 2e*, OpenStax (2020), §1.2–1.3, untuk pokok menguji penjumlahan dan pengurangan pada subbab pemeriksaan hasil pekerjaan tentang hitung cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan hasil pekerjaan tentang Hitung cepat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (konversi satuan tangga km sampai mm serta kubus-satuan volume); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesalahan umum Pembaca kerap tergelincir pada pemeriksaan hasil pekerjaan tentang hitung cepat karena melompat ke jawaban sebelum langkah contoh dipahami; karena itu latihan "periksa 57 + 39 tentang hitung cepat" selalu dikerjakan langkah demi langkah dan dicocokkan dengan kunci 191.</p>
   </details>
 
 </details>
