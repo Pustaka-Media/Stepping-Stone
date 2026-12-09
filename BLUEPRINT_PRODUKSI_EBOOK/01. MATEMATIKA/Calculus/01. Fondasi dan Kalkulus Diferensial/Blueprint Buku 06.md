@@ -2210,3 +2210,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 16: Nilai Ekstrem Global dan Batas Fungsi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan apakah sebuah nilai ekstrem berlaku hanya di sekitar titiknya atau di seluruh domain. Perbedaannya ditentukan oleh perilaku di kejauhan dan oleh titik ujung domain, sehingga kesimpulan lokal dari Bab 3 dan Bab 4 belum cukup tanpa pemeriksaan tambahan.</p>
+
+  <details>
+  <summary><h3>A. Ekstrem lokal dan ekstrem global</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan ekstrem lokal dari ekstrem global dan menjelaskan mengapa satu kesimpulan tidak dengan sendirinya memberi kesimpulan yang lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi ekstrem global yang menuntut perbandingan dengan semua nilai fungsi</li>
+    <li>Definisi ekstrem lokal yang hanya membandingkan lingkungan sekitar titik</li>
+    <li>Contoh kurva bergelombang yang puncak tertingginya bukan puncak dengan kemiringan nol pertama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekstrem global adalah nilai terbesar atau terkecil fungsi pada seluruh domainnya, sedangkan ekstrem lokal hanya terbesar atau terkecil pada lingkungan sekitar titiknya. Setiap ekstrem global yang berada di dalam domain sekaligus ekstrem lokal, tetapi sebaliknya tidak berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari semua ekstrem lokal, lalu hitung nilai fungsi di titik ujung dan bandingkan dengan nilai di kejauhan, kemudian tetapkan yang terbesar atau terkecil, misalnya f(x) = x³ − 3x mempunyai maksimum lokal di x = −1 dan minimum lokal di x = 1 tanpa ekstrem global.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ − 3x mempunyai maksimum lokal 2 di x = −1 dan minimum lokal −2 di x = 1, tetapi tidak mempunyai ekstrem global karena nilainya menembus kedua batas. Latihan: tentukan ekstrem lokal dan global f(x) = x⁴ − 4x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada pembedaan kedua jenis ekstrem; pencarian nilai terbaik secara kuantitatif sudah dibahas pada Buku 05 Bab 4, dan di sini yang ditambah adalah pemeriksaan kejauhan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hasil uji turunan pertama Bab 3 dan menjadi bahan Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.1 ekstrem lokal dan ekstrem absolut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut puncak tertinggi pada gambar sebagai maksimum global padahal gambar hanya memuat sebagian domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pemeriksaan perilaku kejauhan sebagai syarat ekstrem global</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa perilaku fungsi di kedua ujung tak hingga, lalu menyimpulkan apakah sebuah ekstrem lokal sekaligus ekstrem global.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan limit di ∞ dan −∞ untuk fungsi tanpa batas domain</li>
+    <li>Pembedaan tiga keadaan: menuju ∞, menuju −∞, dan menuju nilai berhingga</li>
+    <li>Contoh f(x) = x² e^{−x} yang maksimum lokalnya sekaligus maksimum global</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat kejauhan adalah syarat yang harus dipenuhi agar ekstrem lokal dapat dinaikkan menjadi ekstrem global. Bila fungsi menuju ∞ di salah satu ujung, maksimum global tidak ada; bila menuju nilai berhingga, maksimum global mungkin ada di titik lokal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limit di kedua ujung, lalu tentukan apakah fungsi terbatas di atas atau di bawah, kemudian bandingkan nilai ekstrem lokal dengan nilai batas itu, misalnya f(x) = x² e^{−x} menuju nol di kedua ujung sehingga maksimum lokalnya menjadi maksimum global.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² e^{−x} mempunyai maksimum global 4e^{−2} ≈ 0,541 di x = 2 karena fungsinya menuju nol di kedua ujung. Latihan: tentukan apakah f(x) = x e^{−x²} mempunyai maksimum global.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi yang limit ujungnya dapat dihitung langsung; fungsi yang berosilasi di kejauhan memerlukan pemeriksaan tambahan seperti pada Bab 13 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai limit di tak hingga Bab 6 dan hierarki pertumbuhan Bab 13. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.3 syarat keberadaan ekstrem global.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan maksimum global ada hanya karena ada maksimum lokal, tanpa memeriksa apakah fungsinya menjulang lebih tinggi di kejauhan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Domain terbuka dan tertutup serta akibatnya pada keberadaan ekstrem</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa domain terbuka dapat kehilangan nilai terbesar walaupun fungsinya terbatas, lalu membandingkannya dengan domain tertutup.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = x pada (0, 1) yang tidak mencapai nilai terbesar maupun terkecil</li>
+    <li>Jaminan keberadaan nilai ekstrem pada domain tertutup terbatas</li>
+    <li>Penanganan domain setengah terbuka seperti (0, 1] atau [0, 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Domain terbuka tidak memuat titik ujungnya, sehingga nilai yang seharusnya menjadi ekstrem di ujung tidak pernah tercapai. Domain tertutup terbatas menjamin keberadaan nilai terbesar dan terkecil asalkan fungsinya kontinu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah domainnya tertutup dan terbatas, lalu bila tidak periksa nilai batas di titik ujung yang hilang, kemudian simpulkan ada atau tidaknya ekstrem, misalnya f(x) = x pada (0, 1) tidak pernah mencapai 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x pada (0, 1) tidak mempunyai nilai terbesar maupun terkecil, sedangkan pada [0, 1] keduanya ada di titik ujung, dan f(x) = 1/x pada (0, ∞) tidak terbatas di atas. Latihan: periksa keberadaan nilai ekstrem f(x) = x² pada (−1, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membahas akibat domain pada keberadaan ekstrem; teorema nilai ekstrem secara formal dibuktikan pada Buku 08 Bab 9 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai prosedur selang tertutup Buku 05 Bab 4 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.3 domain terbuka dan ekstrem global.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan nilai terbesar tidak ada hanya karena turunannya tidak pernah nol, tanpa memeriksa titik ujung domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menaikkan ekstrem lokal menjadi ekstrem global</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun pemeriksaan tiga langkah untuk menaikkan ekstrem lokal menjadi ekstrem global, lalu menuliskannya sebagai kesimpulan yang dapat diperiksa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah satu: pastikan fungsi kontinu pada domain yang dibahas</li>
+    <li>Langkah dua: bandingkan nilai semua ekstrem lokal dan nilai batas ujung</li>
+    <li>Contoh f(x) = 2x³ − 9x² + 12x pada [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menaikkan ekstrem lokal adalah pekerjaan membuktikan bahwa nilai lokal itu juga terbesar atau terkecil pada seluruh domain. Pekerjaan itu selesai bila semua calon, yaitu titik kritis, titik ujung, dan nilai batas kejauhan, sudah dibandingkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kumpulkan semua calon nilai, lalu hitung nilai fungsi di setiap calon, kemudian pilih yang terbesar dan terkecil, misalnya f(x) = 2x³ − 9x² + 12x pada [0, 3] memberi nilai 0, 5, dan 9 sebagai calon.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 2x³ − 9x² + 12x pada [0, 3] mempunyai nilai terbesar 9 di x = 3 dan terkecil 0 di x = 0, sedangkan nilai di x = 2 hanya 4. Latihan: tentukan nilai terbesar dan terkecil f(x) = x³ − 3x pada [−2, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur ini sama bentuknya dengan Buku 05 Bab 4, tetapi di sini penekanannya pada alasan mengapa perbandingan itu sah, bukan pada penyusunan fungsi sasaran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan Subbab A sampai C dan menjadi contoh baku pada Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.1 metode selang tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan hanya nilai di titik kritis, lalu melupakan nilai di titik ujung, sehingga nilai terbesar sering hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Fungsi yang tidak mempunyai ekstrem global</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan tiga penyebab hilangnya ekstrem global, yaitu fungsi tak terbatas, domain tak terbatas, dan loncatan nilai, lalu memeriksanya satu per satu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x³ yang tak terbatas di kedua arah</li>
+    <li>Contoh 1/x pada (0, ∞) yang terbatas di bawah tetapi tak terbatas ke atas</li>
+    <li>Contoh fungsi sepotong dengan loncatan yang tidak mencapai nilai batasnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekstrem global tidak ada bila fungsi tidak terbatas di salah satu arah, atau bila nilai terbesar hanya didekati tanpa pernah dicapai. Pemeriksaannya memisahkan tiga penyebab itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa ketersediaan nilai di kejauhan, lalu periksa ketersediaan nilai di titik ujung yang hilang, kemudian periksa kesinambungan nilai, misalnya 1/x pada (0, ∞) tidak terbatas di atas sehingga maksimumnya tidak ada.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ tidak mempunyai ekstrem global, f(x) = 1/x pada (0, ∞) terbatas di bawah dengan infimum 0 yang tidak tercapai, dan fungsi sepotong yang meloncat tidak mencapai nilai batas loncatannya. Latihan: tentukan penyebab hilangnya ekstrem global f(x) = x + 1/x pada (0, ∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai istilah infimum dan supremum hanya sebagai sebutan; pengertian formalnya menjadi bahan Buku 08 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup pemeriksaan keberadaan dan menyiapkan pemakaiannya pada model Bab 19. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.3 contoh fungsi tanpa ekstrem global.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut fungsi tidak mempunyai nilai terkecil padahal nilai itu hanya tidak tercapai, bukan tidak ada batasnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: ekstrem global pada fungsi dengan asimtot datar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan ekstrem global fungsi yang mempunyai asimtot datar dengan membandingkan tinggi puncak terhadap tinggi asimtot.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x/(x² + 1) yang puncaknya lebih tinggi daripada asimtotnya</li>
+    <li>Perbandingan nilai puncak dengan nilai batas di kejauhan</li>
+    <li>Kesimpulan bahwa puncak itu maksimum global walaupun asimtotnya tidak pernah dicapai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada fungsi berasimtot datar, nilai di kejauhan hanya didekati dan tidak pernah dicapai. Karena itu puncak yang lebih tinggi daripada tinggi asimtot langsung menjadi maksimum global.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan tinggi asimtot datar, lalu hitung tinggi puncak, kemudian bandingkan keduanya, misalnya x/(x² + 1) berpuncak 1/2 di x = 1 sedangkan asimtotnya y = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x/(x² + 1) mempunyai maksimum global 1/2 di x = 1 dan minimum global −1/2 di x = −1 karena asimtotnya hanya y = 0. Latihan: tentukan ekstrem global f(x) = (x² − 1)/(x² + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi dengan asimtot datar; fungsi dengan asimtot miring tidak mempunyai batas atas atau bawah sehingga tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menyatukan Bab 6 dengan pemeriksaan keberadaan Subbab B. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.3 ekstrem global fungsi berasimtot datar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap asimtot datar sebagai nilai yang dicapai, sehingga puncak yang lebih tinggi daripada asimtot tidak diakui sebagai maksimum global.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Analisis Kualitatif dengan Bantuan Teknologi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menempatkan perangkat hitung dan penggambar grafik sebagai alat bantu, bukan sebagai penentu jawaban. Perangkat dipakai untuk mempercepat hitungan dan menampilkan kurva, sedangkan penetapan ciri tetap berasal dari limit dan turunan, sehingga hasilnya dapat diperiksa kembali tanpa perangkat.</p>
+
+  <details>
+  <summary><h3>A. Peran perangkat hitung dalam analisis kualitatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebutkan pekerjaan yang boleh diserahkan kepada perangkat dan pekerjaan yang harus tetap dikerjakan sendiri, lalu menyusun urutan kerjanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pekerjaan yang diserahkan: perhitungan nilai, penyelesaian persamaan, dan penggambaran kurva</li>
+    <li>Pekerjaan yang tetap manual: penetapan domain, tanda turunan, dan pembacaan ciri</li>
+    <li>Contoh urutan kerja pada f(x) = (x² + 1)/(x − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perangkat hitung adalah program yang dapat menghitung nilai, menyelesaikan persamaan, dan menggambar kurva, misalnya lembar hitung atau kalkulator grafik. Perangkat itu tidak menetapkan ciri fungsi, melainkan hanya menyajikan bilangan dan gambar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan ciri secara manual, lalu pakai perangkat untuk menghitung nilai di titik penanda, kemudian bandingkan gambar perangkat dengan ciri yang sudah ditetapkan, misalnya f(x) = (x² + 1)/(x − 1) dihitung nilainya di x = −1, 0, 2, dan 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada f(x) = (x² + 1)/(x − 1) ciri seperti asimtot x = 1 dan garis bantu y = x + 1 ditetapkan manual, sedangkan nilai di sepuluh titik dihitung perangkat. Latihan: susun urutan kerja itu untuk f(x) = x e^{−x}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengajarkan pemakaian satu perangkat tertentu; semua contoh ditulis dengan langkah yang sama sehingga dapat dikerjakan pada perangkat apa pun.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 Subbab A dan menjadi bahan Subbab B sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 1 peran perangkat hitung sebagai alat bantu, bukan pengganti analisis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin gambar perangkat tanpa menetapkan cirinya lebih dahulu, sehingga gambar yang jendelanya salah tidak pernah diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memeriksa ketepatan hasil perangkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa ketepatan hasil perangkat dengan membandingkannya terhadap hasil hitungan tangan dan terhadap ciri yang sudah ditetapkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan nilai perangkat pada titik yang dapat dihitung tangan</li>
+    <li>Pembacaan jumlah angka yang layak dipercaya dan pembulatannya</li>
+    <li>Contoh pemeriksaan nilai e^{−2} dan ln 3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketepatan hasil adalah banyaknya angka yang layak dipercaya pada bilangan yang disajikan perangkat. Pemeriksaannya dilakukan dengan membandingkan hasil perangkat terhadap hasil yang dapat dihitung tangan atau terhadap batas galat yang diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai pembanding secara manual, lalu bandingkan selisihnya dengan perkiraan galat, kemudian bulatkan hasil sesuai angka yang layak, misalnya e^{−2} ≈ 0,1353 dengan empat angka di belakang koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^{−2} ≈ 0,135335 dan ln 3 ≈ 1,098612; hasil perangkat yang menyebut 0,1353 sudah memadai untuk sketsa, sedangkan 1,1 untuk ln 3 membulatkan terlalu kasar. Latihan: periksa ketepatan nilai √2 dan π/4 yang ditampilkan perangkat Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada pemeriksaan sederhana; analisis galat yang rinci menjadi bahan Buku 05 Bab 17 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pengertian galat Buku 05 Bab 17 dan menjadi bahan pemeriksaan gambar Subbab C. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 galat dan angka yang layak dipercaya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin semua angka yang ditampilkan perangkat, termasuk angka yang sebenarnya hanya derau pembulatan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memilih jendela gambar yang tepat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih jendela gambar yang memperlihatkan seluruh ciri penting, lalu menjelaskan mengapa jendela yang salah menyembunyikan ciri itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jendela yang menyembunyikan asimtot tegak karena terlalu sempit</li>
+    <li>Jendela yang membuat kurva tampak lurus karena terlalu lebar</li>
+    <li>Contoh pemilihan jendela untuk f(x) = (x² + 1)/(x − 1) dan f(x) = x³ − 3x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jendela gambar adalah selang nilai x dan y yang ditampilkan perangkat. Jendela yang terlalu sempit memotong cabang kurva, sedangkan yang terlalu lebar membuat ciri halus seperti titik belok lenyap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan ciri yang ingin diperlihatkan, lalu pilih jendela yang memuat semua ciri itu, kemudian periksa apakah bentuk halusnya masih terlihat, misalnya f(x) = x³ − 3x paling jelas pada jendela −3 sampai 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/(x − 1) memerlukan jendela yang memuat x = 1 dan garis y = x + 1, sedangkan f(x) = x³ − 3x memerlukan jendela −3 sampai 3 agar lengkuknya terlihat. Latihan: pilih jendela yang tepat untuk f(x) = ln x / x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penskalaan otomatis perangkat tertentu; contohnya ditulis sebagai kaidah pemilihan yang berlaku umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai skala dekat titik terlarang Bab 5 Subbab E dan menjadi bahan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), Bab 1 catatan pemilihan jendela gambar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jendela bawaan perangkat, sehingga asimtot tegak dan titik belok tidak pernah muncul pada gambar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memperkirakan akar dan titik potong dengan bantuan perangkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan akar persamaan dengan perangkat, lalu memastikan perkiraan itu dengan pemeriksaan tanda pada selang kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyempitan selang sampai tanda berubah</li>
+    <li>Pembacaan jumlah angka yang layak pada perkiraan akar</li>
+    <li>Contoh perkiraan akar x³ − x − 1 = 0 di antara 1 dan 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perkiraan akar adalah nilai yang membuat fungsi mendekati nol. Perangkat hanya menyempitkan selang, sedangkan kepastian bahwa akar berada di selang itu berasal dari perubahan tanda fungsi di kedua ujungnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari selang yang tandanya berubah, lalu sempitkan selang itu sampai lebar yang diinginkan, kemudian laporkan akar beserta selangnya, misalnya x³ − x − 1 = 0 berakar di antara 1,3 dan 1,4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³ − x − 1 = 0 berakar sekitar 1,3247 karena f(1,3) ≈ −0,103 dan f(1,4) ≈ 0,344. Latihan: perkirakan akar x³ + x − 3 = 0 beserta selangnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas metode Newton atau sekan yang sudah dibahas pada Buku 05 Bab 17; di sini perangkat dipakai hanya untuk menyempitkan selang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemeriksaan tanda Bab 2 Subbab A dan menyiapkan pemeriksaan sketsa Subbab E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §2.1 metode bagidua dan penyempitan selang akar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan akar dengan enam angka di belakang koma padahal selang pemeriksaannya hanya selebar 0,1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memeriksa sketsa manual terhadap gambar perangkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan sketsa manual dengan gambar perangkat, lalu menjelaskan perbedaan yang muncul sebagai akibat skala atau sebagai kesalahan sketsa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan yang berasal dari skala tidak seragam</li>
+    <li>Perbedaan yang berasal dari kesalahan tanda pada tabel</li>
+    <li>Contoh pemeriksaan sketsa f(x) = x/(x² − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan silang adalah kegiatan membandingkan dua hasil, yaitu sketsa manual dan gambar perangkat. Perbedaan yang muncul harus dijelaskan sumbernya, apakah skala, ketepatan, atau kesalahan tanda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun daftar ciri pada kedua gambar, lalu cocokkan ciri itu satu per satu, kemudian jelaskan setiap perbedaan yang tersisa, misalnya bentuk yang tampak berbeda hanya karena sumbu y diperkecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada f(x) = x/(x² − 1) sketsa manual dan gambar perangkat sama-sama menunjukkan asimtot x = ±1 dan y = 0, tetapi lengkungnya tampak berbeda karena skala sumbu berbeda. Latihan: bandingkan sketsa Anda untuk f(x) = (x² + 1)/(x − 1) dengan gambar perangkat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menjanjikan kedua gambar selalu sama; tujuannya memastikan setiap perbedaan dapat dijelaskan, bukan menyamakan gambar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai sketsa Bab 14 Subbab D dan menutup rangkaian pemeriksaan Bab 17. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 perbandingan sketsa manual dan gambar perangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap gambar perangkat selalu benar, sehingga kesalahan tanda pada tabel manual tidak pernah ditemukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: gambar perangkat yang menyesatkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan tiga keadaan tempat gambar perangkat menyesatkan, yaitu skala tidak seragam, ciri yang lebih halus daripada piksel, dan derau hitungan di dekat titik terlarang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh skala y yang diperkecil sehingga sudut tajam tampak halus</li>
+    <li>Contoh ciri di bawah resolusi gambar yang tidak muncul sama sekali</li>
+    <li>Contoh nilai perangkat di dekat titik terlarang yang tampak sebagai garis sambung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gambar menyesatkan adalah gambar yang secara visual memberi kesan berbeda dari sifat fungsi yang sebenarnya. Penyebabnya tiga, yaitu skala tidak seragam, resolusi gambar yang terbatas, dan pembulatan hitungan di dekat titik terlarang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa perbandingan skala kedua sumbu, lalu periksa apakah ciri yang dicari lebih kecil daripada jarak antar-titik gambar, kemudian periksa nilai di dekat titik terlarang, misalnya |x| yang tampak halus pada skala y yang sangat kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x| tampak halus bila sumbu y diperkecil sepuluh kali, dan f(x) = 1/(x − 1) tampak tersambung di x = 1 bila perangkat menyambung titik yang berjarak sangat kecil. Latihan: cari satu contoh gambar menyesatkan pada perangkat yang Anda pakai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada tiga penyebab itu; teori galat pembulatan yang rinci menjadi bahan Buku 05 Bab 17 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dengan pesan yang sama seperti Bab 1 Subbab A, yaitu gambar bukan bukti. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 catatan ketelitian hitungan dan penyajian gambar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi kontinu di titik terlarang karena gambar perangkat tampak tersambung di sana.</p>
+
+  </details>
+
+</details>
