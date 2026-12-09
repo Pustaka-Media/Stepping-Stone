@@ -124,7 +124,35 @@
   </details>
 
   <details>
-  <summary><h3>E. Kedudukan buku ini terhadap deret dan landasan formal</h3></summary>
+  <summary><h3>E. Satu integral dengan dua kejanggalan sekaligus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah integral yang memuat kejanggalan batas dan kejanggalan integran, lalu memastikan setiap bagiannya konvergen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ∫₀^∞ dx/x² yang meledak di nol</li>
+    <li>Pemecahan di satu titik aman</li>
+    <li>Kewajiban memeriksa kedua bagian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integral memuat kedua jenis kejanggalan sekaligus. Integral semacam itu dipecah di satu titik aman, dan setiap bagian dinilai sebagai integral tak wajar tersendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah integralnya di titik aman, lalu golongkan setiap bagian, kemudian nilai keduanya, misalnya dx/x² pada (0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ dx/x² divergen karena bagian di dekat nol sudah divergen. Latihan: pecah ∫₀^∞ dx/x^{1,5} di titik x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemecahan di lebih dari satu titik; prinsipnya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B serta Bab 3 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 kejanggalan ganda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai integral campuran sebagai satu kesatuan, sehingga bagian yang divergen tidak terlihat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kedudukan buku ini terhadap deret dan landasan formal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -295,6 +323,328 @@
   <p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 4. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 limit berayun.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan konvergen karena antiturunannya terbatas, padahal limitnya tidak memiliki nilai.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Singularitas di Ujung Selang dan Penulisan Limit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani integran yang meledak tepat di ujung selang. Penulisan limit dipakai untuk menggantikan ujung itu, dan nilai integralnya dibaca dari keberadaan limit tersebut.</p>
+
+  <details>
+  <summary><h3>A. Mengenali singularitas di ujung selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan titik tempat integran meledak, lalu memastikan bahwa titik itu berada di ujung selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencarian titik nol penyebut</li>
+    <li>Pembedaan singularitas ujung dan singularitas dalam</li>
+    <li>Contoh 1/√x pada (0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Singularitas di ujung selang muncul ketika integran tidak terbatas pada salah satu batas. Titik itu harus ditemukan lebih dahulu agar penulisan limitnya tepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik yang membuat integran tak terbatas, lalu periksa letaknya terhadap selang, kemudian golongkan, misalnya 1/√x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada ∫₀¹ dx/√x, integran meledak di x = 0 sehingga titik itu menjadi ujung selang. Latihan: periksa titik kejanggalan ∫₀² dx/(x − 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas singularitas yang tidak terlihat dari penyebut; bentuk itu memerlukan pemeriksaan limit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 singularitas ujung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa singularitas hanya dari bentuk tertulis tanpa menghitung letak titiknya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penulisan limit untuk ujung yang meledak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan integral dengan singularitas ujung sebagai limit, lalu menilai antiturunannya pada batas pengganti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian ujung dengan peubah menuju titik itu</li>
+    <li>Arah pendekatan dari dalam selang</li>
+    <li>Contoh ∫₀¹ dx/√x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ujung yang meledak diganti oleh peubah yang menuju titik itu dari dalam selang. Penilaian antiturunan dilakukan pada batas pengganti, lalu limitnya dihitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan limitnya, lalu cari antiturunannya, kemudian nilai dan ambil limitnya, misalnya dx/√x pada (0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/√x = 2, walaupun integrannya tak terbatas di x = 0. Latihan: hitung ∫₀¹ dx/∛x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penulisan limit dua arah; bentuk itu dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 1 Subbab B. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 penulisan limit ujung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil pendekatan dari luar selang, sehingga tanda dan nilainya tidak sesuai definisi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Singularitas yang tetap konvergen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa integran yang meledak dapat menghasilkan nilai berhingga, lalu menjelaskan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peluruhan yang cukup cepat di dekat titik kejanggalan</li>
+    <li>Contoh 1/√x dan 1/x</li>
+    <li>Perbandingan dua perilaku</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meledaknya integran tidak dengan sendirinya membuat integral divergen. Bila peluruhannya cukup cepat, nilai integralnya tetap berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa orde ledakannya, lalu bandingkan dengan batas yang dikenal, kemudian simpulkan, misalnya 1/√x dan 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/√x konvergen ke 2, sedangkan ∫₀¹ dx/x divergen. Latihan: tentukan status ∫₀¹ dx/x^{2/3}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian syarat orde secara formal; syarat itu menjadi bahan Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pengamatan kunci. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 singularitas yang konvergen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergen hanya karena integran tak terbatas di satu titik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan perilaku di dekat titik kejanggalan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan perilaku dua integran di dekat titik kejanggalan, lalu menaksir hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Taksiran melalui perilaku pangkat</li>
+    <li>Nilai yang diperoleh dari perhitungan langsung</li>
+    <li>Contoh 1/√x dan 1/x^{2/3}</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perilaku integran di dekat titik kejanggalan menentukan status integralnya. Perbandingan dua perilaku memperlihatkan mengapa satu bentuk konvergen dan bentuk lain divergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama taksir orde ledakannya, lalu hitung nilai langsung bila mungkin, kemudian bandingkan, misalnya 1/√x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/x^{2/3} = 3, lebih besar dari ∫₀¹ dx/√x = 2 karena ledakannya lebih lambat. Latihan: hitung ∫₀¹ dx/x^{3/4}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas taksiran asimtotik secara formal; taksiran itu menjadi bahan Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi latihan taksiran. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 perilaku dekat kejanggalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaksir besar nilai dari kecuraman grafik tanpa menghitung ordenya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: singularitas yang tersembunyi pada penulisan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan singularitas yang tidak tampak pada penulisan integran, lalu memperbaiki penanganannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ln x pada (0, 1]</li>
+    <li>Perilaku logaritma di dekat nol</li>
+    <li>Penulisan limit yang tetap diperlukan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran tidak berbentuk pecahan tetapi tetap tak terbatas di ujung selang. Logaritma di dekat nol adalah contoh yang paling sering terlewat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa perilaku setiap fungsi di ujung, lalu tuliskan limitnya bila perlu, kemudian nilai, misalnya ln x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ ln x dx = −1 walaupun ln x menuju tak berhingga negatif di x = 0. Latihan: hitung ∫₀¹ √x ln x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penilaian limit logaritma secara rinci; aturan limitnya sudah dipakai pada Buku 04.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 3 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 singularitas tersembunyi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap integran tanpa penyebut selalu terbatas, sehingga penulisan limitnya dilewati.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Uji Pangkat p dan Perilaku di Ujung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan patokan pertama untuk menilai kekonvergenan tanpa menghitung integralnya. Patokan itu dibaca dari orde pangkat integran di dekat ujung selang.</p>
+
+  <details>
+  <summary><h3>A. Uji pangkat p pada batas tak hingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan uji pangkat p pada batas tak berhingga, lalu menyimpulkan status integral dari nilai p.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk ∫₁^∞ dx/x^p</li>
+    <li>Konvergen untuk p lebih besar dari 1</li>
+    <li>Contoh p = 0,5, 1, dan 1,5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada batas tak berhingga, bentuk 1/x^p konvergen tepat ketika p lebih besar dari satu. Nilai p menjadi patokan cepat tanpa mencari antiturunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan integran sebagai pangkat, lalu baca nilai p, kemudian simpulkan statusnya, misalnya dx/x^{1,5}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x^{1,5} = 2, sedangkan ∫₁^∞ dx/x divergen. Latihan: tentukan status ∫₁^∞ dx/x^{0,5}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian uji ini; pembuktiannya memakai penilaian langsung antiturunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi patokan pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 uji pangkat p.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai patokan p lebih besar dari nol, sehingga bentuk divergen dianggap konvergen.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Uji pangkat p pada singularitas ujung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan uji pangkat p pada singularitas ujung, lalu membedakan batas nilai p dari kasus batas tak berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk ∫₀¹ dx/x^p</li>
+    <li>Konvergen untuk p lebih kecil dari 1</li>
+    <li>Contoh p = 0,5, 1, dan 1,5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada singularitas di ujung bawah, bentuk 1/x^p konvergen tepat ketika p lebih kecil dari satu. Arah pertidaksamaannya terbalik dibanding kasus batas tak berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis kejanggalannya, lalu baca nilai p, kemudian simpulkan dengan arah yang benar, misalnya dx/x^{1,5} di dekat nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/x^{0,5} = 2 konvergen, sedangkan ∫₀¹ dx/x^{1,5} divergen. Latihan: tentukan status ∫₀¹ dx/x^{0,8}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas singularitas di ujung atas; bentuk itu setara dengan ujung bawah setelah pencerminan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 uji pangkat pada singularitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai arah pertidaksamaan yang sama untuk kedua jenis kejanggalan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca orde dari bentuk yang tidak tampak berpangkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir orde pangkat integran dari bentuk yang tidak tertulis sebagai pangkat, lalu memakai patokan uji.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan akar sebagai pangkat pecahan</li>
+    <li>Perilaku gabungan pembilang dan penyebut</li>
+    <li>Contoh 1/√(x³ + 1) di dekat nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran tidak tampak berpangkat walaupun perilakunya setara dengan pangkat tertentu. Penulisan akar sebagai pangkat pecahan memperlihatkan ordenya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis ulang bentuknya, lalu taksir orde di ujung, kemudian terapkan patokannya, misalnya 1/√(x³ + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/√(x³ + 1) berperilaku seperti 1 di dekat nol sehingga integralnya konvergen. Latihan: taksir orde 1/√(x + 1) di dekat nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas taksiran melalui deret; deret menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi keterampilan taksiran. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 taksiran orde.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca pangkat tertinggi penyebut tanpa memperhatikan perilaku di titik kejanggalan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pangkat p yang bergantung pada parameter</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai parameter yang membuat integral konvergen, lalu menyatakan batasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pertidaksamaan pada parameter</li>
+    <li>Pemeriksaan kasus batas p = 1</li>
+    <li>Contoh ∫₁^∞ x^{−p} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian soal menanyakan nilai parameter yang membuat integral konvergen. Pertidaksamaan dari uji pangkat langsung memberi jawabannya, termasuk pengecualian pada p = 1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis kejanggalannya, lalu susun pertidaksamaannya, kemudian periksa kasus batasnya, misalnya x^{−p}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ x^{−p} dx konvergen bila p lebih besar dari 1, dan divergen pada p = 1. Latihan: tentukan syarat p untuk ∫₀¹ x^{−p} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas parameter yang muncul pada batas integral; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan parameter. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 parameter pada uji pangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan pemeriksaan kasus batas, sehingga nilai p yang membuat integral divergen ikut diterima.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membandingkan dua uji pangkat pada satu soal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih arah uji pangkat yang sesuai ketika soal memuat kejanggalan di kedua ujung, lalu menyusun dua kesimpulan terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ∫₀^∞ dx/x^p</li>
+    <li>Dua syarat yang harus berlaku bersama</li>
+    <li>Irisan kedua syarat sebagai jawaban</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral pada selang (0, ∞) dinilai dengan dua syarat pangkat yang harus berlaku bersama. Jawabannya adalah irisan kedua syarat itu, bukan salah satunya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan syarat di nol, lalu tentukan syarat di tak hingga, kemudian iriskan keduanya, misalnya dx/x^p pada (0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ dx/x^p konvergen hanya bila p lebih kecil dari 1 dan lebih besar dari 1 sekaligus, sehingga tidak ada nilai p yang memenuhi. Latihan: tentukan syarat untuk ∫₀^∞ x^{−p} e^{−x} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi gamma; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan penggabungan syarat. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 dua ujung kejanggalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil salah satu syarat saja, sehingga integral yang divergen di salah satu ujung dinyatakan konvergen.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: perilaku yang bukan pangkat murni</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali perilaku di ujung yang bukan pangkat murni, lalu menyatakan bahwa uji pangkat tidak langsung berlaku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/(x ln x) dan e^{−x}/x</li>
+    <li>Kebutuhan uji perbandingan</li>
+    <li>Batas berlakunya uji pangkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji pangkat hanya membaca orde pangkat murni. Pada perilaku yang melibatkan logaritma atau eksponen, patokan itu tidak langsung berlaku dan uji perbandingan diperlukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah perilakunya berbentuk pangkat murni, lalu beralih ke uji lain bila tidak, kemudian simpulkan, misalnya 1/(x ln x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₂^∞ dx/(x ln x) divergen walaupun ordenya tampak seperti pangkat satu, karena logaritma memperlambat peluruhannya. Latihan: periksa ∫₂^∞ dx/(x ln²x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji integral untuk deret; bentuk itu menjadi bahan Buku 30.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 4 dan menjadi jembatan ke Bab 5. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas uji pangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji pangkat pada perilaku yang memuat logaritma, sehingga kesimpulannya tidak sah.</p>
 
   </details>
 

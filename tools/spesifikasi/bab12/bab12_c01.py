@@ -93,6 +93,26 @@ BAB = bab(
         "Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 antiturunan dan kekonvergenan.",
     ),
     s(
+        "Satu integral dengan dua kejanggalan sekaligus",
+        "Pembaca mampu memecah integral yang memuat kejanggalan batas dan kejanggalan integran, lalu memastikan setiap "
+        "bagiannya konvergen.",
+        [
+            "Contoh ∫₀^∞ dx/x² yang meledak di nol",
+            "Pemecahan di satu titik aman",
+            "Kewajiban memeriksa kedua bagian",
+        ],
+        "Sebagian integral memuat kedua jenis kejanggalan sekaligus. Integral semacam itu dipecah di satu titik aman, "
+        "dan setiap bagian dinilai sebagai integral tak wajar tersendiri.",
+        "Pertama pecah integralnya di titik aman, lalu golongkan setiap bagian, kemudian nilai keduanya, misalnya dx/x² "
+        "pada (0, ∞).",
+        "Contoh: ∫₀^∞ dx/x² divergen karena bagian di dekat nol sudah divergen. Latihan: pecah ∫₀^∞ dx/x^{1,5} di titik "
+        "x = 1.",
+        "Pembahasan tidak membahas pemecahan di lebih dari satu titik; prinsipnya sama dan diulang.",
+        "Subbab ini memakai Subbab A dan B serta Bab 3 Subbab A.",
+        "Menilai integral campuran sebagai satu kesatuan, sehingga bagian yang divergen tidak terlihat.",
+        "Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 kejanggalan ganda.",
+    ),
+    s(
         "Kedudukan buku ini terhadap deret dan landasan formal",
         "Pembaca mampu menempatkan isi buku ini di antara deret dan landasan formal, lalu menyebutkan batas cakupannya.",
         [
