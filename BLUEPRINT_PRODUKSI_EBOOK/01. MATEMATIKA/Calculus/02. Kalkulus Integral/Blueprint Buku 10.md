@@ -1181,3 +1181,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Teorema Perubahan Total dan Tafsiran Akumulasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membaca integral sebagai jumlah perubahan kecil yang terkumpul. Tafsiran akumulasi inilah yang membuat integral dipakai pada laju, bukan hanya pada luas.</p>
+
+  <details>
+  <summary><h3>A. Perubahan total sebagai integral laju perubahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan perubahan total sebuah besaran sebagai integral lajunya, lalu memakainya pada satu contoh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus perubahan total: F(b) − F(a) = ∫ₐᵇ F′(x) dx</li>
+    <li>Laju sebagai turunan besaran kumulatif</li>
+    <li>Contoh perubahan suhu dari laju 4t</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan total sebuah besaran sama dengan integral laju perubahannya pada selang yang sama. Sifat ini adalah bentuk lain teorema dasar bagian kedua.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali besarannya, lalu kenali lajunya, kemudian integrasikan laju pada selang, misalnya laju 4t memberi perubahan 2t².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila T′(t) = 4t derajat per menit, perubahan suhu dari t = 0 ke t = 3 adalah 18 derajat. Latihan: hitung perubahan bila T′(t) = 6t dari t = 1 ke t = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas besaran yang lajunya berganti tanda; tafsiran itu muncul pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 teorema perubahan total.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan besarannya alih-alih lajunya, sehingga hasilnya bukan perubahan total.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Akumulasi laju positif dan negatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan bagian laju positif dan negatif, lalu menafsirkan hasil bersih dan hasil keseluruhan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil bersih sebagai jumlah bertanda</li>
+    <li>Hasil keseluruhan sebagai jumlah nilai mutlak</li>
+    <li>Contoh laju air masuk dan keluar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akumulasi laju bertanda memberi perubahan bersih, sedangkan akumulasi nilai mutlaknya memberi banyaknya perubahan keseluruhan. Keduanya menjawab pertanyaan yang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan bagian laju yang positif dan negatif, lalu hitung keduanya, kemudian tafsirkan hasilnya, misalnya air masuk dan keluar dari tangki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju bersih 3 liter per menit selama 4 menit memberi perubahan 12 liter, sedangkan bila arahnya berganti, hasil keseluruhan lebih besar. Latihan: hitung hasil bersih laju 2 lalu −1 pada dua selang sama panjang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas model tangki yang lebih rumit; model semacam itu menjadi bahan Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.1 akumulasi bertanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hasil bersih sama dengan hasil keseluruhan, sehingga banyaknya perubahan yang sebenarnya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Akumulasi dari data laju yang terukur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir akumulasi dari data laju pada beberapa waktu, lalu menyatakan ketelitiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penaksiran akumulasi dari tabel laju</li>
+    <li>Jumlah kiri dan kanan sebagai pengapit</li>
+    <li>Contoh laju terukur setiap 2 menit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data laju yang terukur pada beberapa waktu hanya memberi informasi terbatas. Penaksiran akumulasi memakai potongan waktu, dan ketelitiannya dinyatakan melalui pengapit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun data laju, lalu hitung jumlah kiri dan kanan, kemudian apit nilai akumulasinya, misalnya laju terukur tiap 2 menit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila laju terukur 2, 3, dan 4 satuan pada t = 0, 2, 4, jumlah kiri 10 dan kanan 14 mengapit akumulasinya. Latihan: apit akumulasi untuk data empat titik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penaksiran melalui pencocokan kurva; metode itu menjadi bahan Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.4 akumulasi dari data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan satu angka taksiran tanpa pengapit, sehingga ketelitiannya tidak diketahui pembaca.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Satuan akumulasi dan pemeriksaannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan satuan hasil integral dari satuan integran dan satuan peubahnya, lalu memeriksa kewajaran hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan hasil sebagai hasil kali satuan integran dan peubah</li>
+    <li>Pemeriksaan kewajaran melalui perkiraan kasar</li>
+    <li>Contoh laju liter per menit dengan waktu menit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan hasil integral adalah hasil kali satuan integran dengan satuan peubah integrasinya. Pemeriksaan satuan menangkap banyak kesalahan sebelum angkanya diperiksa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan satuan integran, lalu kalikan dengan satuan peubah, kemudian cocokkan dengan besaran yang diminta, misalnya liter per menit dikali menit menghasilkan liter.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran 3 liter per menit pada selang 5 menit menghasilkan akumulasi 15 liter. Latihan: tentukan satuan hasil integral laju meter per detik pada selang detik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas konversi satuan yang rumit; konversi semacam itu menjadi bahan Buku 08 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 20. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 satuan akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan satuan sehingga hasil akumulasi dilaporkan dalam satuan laju, bukan satuan besaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: laju yang tidak terukur pada seluruh selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani data laju yang tidak lengkap, lalu menyatakan bagian yang tidak dapat ditaksir.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selang tanpa data sebagai bagian yang tidak diketahui</li>
+    <li>Pemisahan bagian yang terukur dan tidak terukur</li>
+    <li>Contoh data yang hilang pada satu selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data yang tidak lengkap tidak dapat menghasilkan taksiran untuk bagian yang hilang. Bagian itu harus dinyatakan terpisah agar hasil keseluruhan tidak menyesatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai selang yang memiliki data, lalu taksir bagian itu, kemudian nyatakan bagian lainnya tidak diketahui, misalnya data hilang antara t = 2 dan t = 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila data hanya tersedia pada dua selang dari empat, akumulasi hanya dapat ditaksir pada dua selang itu. Latihan: tentukan bagian yang tidak dapat ditaksir dari tabel yang memuat celah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengisian celah melalui interpolasi; metode itu menjadi bahan Buku 08 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi studi kasus Bab 20. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 data laju yang tidak lengkap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi celah dengan tebakan lalu melaporkan hasilnya seolah terukur, sehingga ketelitiannya menyesatkan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Substitusi pada Integral Tentu dan Penggantian Batas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas satu kesalahan yang paling sering muncul pada integral tentu: batas yang tidak ikut berubah ketika peubahnya diganti. Dua rute yang sah dibandingkan, lalu dipilih menurut keperluan.</p>
+
+  <details>
+  <summary><h3>A. Dua rute yang sah pada integral tentu dengan substitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan integral tentu melalui dua rute, yaitu mengganti batas atau kembali ke peubah asal, lalu menunjukkan bahwa hasilnya sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute satu: ganti batas, selesai dalam peubah baru</li>
+    <li>Rute dua: kembali ke peubah asal, pakai batas asli</li>
+    <li>Contoh ∫₀¹ 2x(x² + 1)³ dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kedua rute sah karena keduanya menghitung bilangan yang sama. Yang tidak sah adalah campuran keduanya, yaitu integran dalam peubah baru dengan batas dalam peubah asal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih rute, lalu kerjakan sampai akhir tanpa berpindah rute, kemudian periksa hasilnya, misalnya u = x² + 1 pada 2x(x² + 1)³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ 2x(x² + 1)³ dx bernilai 15/4 melalui kedua rute. Latihan: kerjakan ∫₀² x(x² + 1)² dx melalui dua rute.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi yang memerlukan penyesuaian faktor; bentuk itu menjadi bahan Buku 11 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Buku 09 Bab 15 dan menjadi inti bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 substitusi pada integral tentu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur kedua rute, sehingga lambang integral tidak lagi konsisten dan hasilnya salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengganti batas melalui peubah baru</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung batas baru dengan menyubstitusi batas lama ke peubah baru, lalu menilai hasilnya tanpa kembali ke x.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas baru: u = g(a) dan u = g(b)</li>
+    <li>Penilaian langsung dalam peubah baru</li>
+    <li>Contoh batas baru pada u = x² + 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas lama dinyatakan dalam peubah asal, sehingga harus diubah ke peubah baru. Setelah diubah, penilaian dilakukan sepenuhnya dalam peubah baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung batas baru, lalu integrasikan dalam peubah baru, kemudian nilai di batas baru itu, misalnya x dari 0 ke 1 menjadi u dari 1 ke 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada u = x² + 1, batas x = 0 dan x = 1 menjadi u = 1 dan u = 2. Latihan: tentukan batas baru untuk u = 3x + 1 pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas baru yang urutannya terbalik; keadaan itu sah dan tandanya menyesuaikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi rute yang paling sering dipakai. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.5 penggantian batas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan batas baru tanpa menghitungnya, sehingga batas lama tetap dipakai pada peubah baru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas baru yang terbalik dan penanganan tandanya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani batas baru yang urutannya terbalik, lalu memilih antara membalik batas atau membiarkannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas baru dapat menurun bila fungsi substitusinya menurun</li>
+    <li>Pilihan: biarkan atau balik dengan tanda negatif</li>
+    <li>Contoh u = 1 − x pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi yang menurun membuat batas atas baru lebih kecil daripada batas bawah baru. Kedua pilihan, yaitu membiarkan urutan itu atau membaliknya dengan tanda negatif, memberi hasil yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung batas baru, lalu periksa urutannya, kemudian pilih penanganan yang konsisten, misalnya u = 1 − x pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan u = 1 − x, batas x = 0 dan x = 1 menjadi u = 1 dan u = 0, dan integralnya dapat dihitung dengan urutan itu. Latihan: tangani batas baru untuk u = 2 − x pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi yang tidak monoton; bentuk itu memerlukan pemecahan selang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 3 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 batas baru terbalik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik batas tanpa menambahkan tanda negatif, sehingga hasilnya berlawanan tanda dengan yang benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih rute menurut bentuk soal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih rute yang lebih murah berdasarkan bentuk integran dan batasnya, lalu menjelaskan alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute kembali ke x cocok bila antiturunannya mudah ditulis dalam x</li>
+    <li>Rute ganti batas cocok bila batasnya sederhana</li>
+    <li>Contoh perbandingan pada dua soal berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan rute bergantung pada bentuk soal. Rute ganti batas lebih cepat bila batas barunya sederhana, sedangkan rute kembali ke x lebih jelas bila antiturunannya mudah dinyatakan dalam peubah asal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama perkirakan bentuk batas baru, lalu perkirakan bentuk antiturunannya, kemudian pilih rute yang lebih sedikit langkahnya, misalnya batas menjadi 1 dan 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: batas 0 dan 1 yang berubah menjadi 1 dan 2 lebih mudah ditangani dengan rute ganti batas. Latihan: pilih rute untuk ∫₁² x√(x² − 1) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memberi patokan mutlak; pilihan bergantung pada kebiasaan pengerjanya juga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan keputusan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 pemilihan rute.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih rute yang lebih panjang pada soal dengan batas sederhana, sehingga pekerjaan bertambah tanpa manfaat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: substitusi yang tidak sah pada seluruh selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan substitusi yang hanya sah pada sebagian selang, lalu memecah integralnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat pembalikan substitusi pada seluruh selang</li>
+    <li>Pemecahan integral di titik perubahan</li>
+    <li>Contoh substitusi yang menuntut tanda berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi yang tidak dapat dibalik secara tunggal pada seluruh selang hanya sah pada bagian-bagiannya. Integralnya dipecah di titik perubahan, lalu setiap bagian dihitung dengan tanda yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kemonotonan substitusi, lalu pecah selang bila perlu, kemudian hitung setiap bagian, misalnya substitusi yang memuat akar kuadrat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: substitusi u = x² pada [−1, 1] tidak dapat dibalik secara tunggal, sehingga selangnya dipecah di nol. Latihan: pecah selang untuk u = x² pada [−2, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi trigonometri; bentuk itu menjadi bahan Buku 11 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.5 syarat substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu tanda pembalikan untuk seluruh selang, sehingga hasil pada separuh selang salah tanda.</p>
+
+  </details>
+
+</details>
