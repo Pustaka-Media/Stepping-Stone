@@ -2357,3 +2357,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 17: Nilai Rata-Rata Fungsi dan Teorema Nilai Rata-Rata Integral</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberi arti pada rata-rata sebuah fungsi, lalu menjamin bahwa nilai rata-rata itu benar-benar dicapai di suatu titik. Kedua gagasan itu dipakai pada banyak tafsiran terapan.</p>
+
+  <details>
+  <summary><h3>A. Nilai rata-rata fungsi dan penulisannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai rata-rata fungsi pada sebuah selang, lalu menafsirkan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus rata-rata: (1/(b − a))∫ₐᵇ f(x) dx</li>
+    <li>Rata-rata sebagai tinggi persegi panjang setara luas</li>
+    <li>Contoh rata-rata x² pada [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai rata-rata fungsi adalah luas daerahnya dibagi panjang selangnya. Secara geometris, nilai itu adalah tinggi persegi panjang yang luasnya sama dengan daerah di bawah kurva.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung integralnya, lalu bagi dengan panjang selang, kemudian tafsirkan hasilnya, misalnya x² pada [0, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata x² pada [0, 3] adalah 3, dan rata-rata sin x pada [0, π] adalah 2/π ≈ 0,6366. Latihan: hitung rata-rata x pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu menjadi bahan Buku 14 Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi definisi pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 nilai rata-rata fungsi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi integral dengan panjang selang yang salah, sehingga rata-ratanya menjadi terlalu besar atau kecil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Teorema nilai rata-rata integral</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan jaminan keberadaan titik dengan nilai fungsi sama dengan rata-ratanya, lalu menemukan titik itu pada contoh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan teorema untuk fungsi kontinu</li>
+    <li>Pencarian titik yang memenuhi f(c) = rata-rata</li>
+    <li>Contoh pada x² di [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada fungsi kontinu, selalu ada titik di dalam selang yang nilai fungsinya sama dengan nilai rata-ratanya. Teorema ini menjamin keberadaannya tanpa memberi cara mencarinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung rata-ratanya, lalu selesaikan persamaan f(c) = rata-rata, kemudian periksa letak c di dalam selang, misalnya x² di [0, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata x² pada [0, 3] adalah 3, dan titik c = √3 memenuhi f(c) = 3. Latihan: cari c untuk x pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan teorema; buktinya memerlukan teorema nilai ekstrem dan menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.3 teorema nilai rata-rata integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik c berada di luar selang tanpa memeriksa, padahal jaminan teorema menuntut c di dalam.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Nilai rata-rata pada laju dan tafsirannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan rata-rata laju sebagai laju tetap yang memberi akumulasi sama, lalu memakainya pada contoh nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rata-rata laju sebagai laju tetap setara</li>
+    <li>Hubungan dengan perubahan total</li>
+    <li>Contoh laju 4t pada [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata laju adalah laju tetap yang, bila dipakai sepanjang selang, memberi perubahan total yang sama. Tafsiran ini memudahkan pembandingan antarselang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung perubahan totalnya, lalu bagi dengan panjang waktu, kemudian tafsirkan hasilnya, misalnya laju 4t pada [0, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 4t pada [0, 3] memberi perubahan total 18, sehingga rata-ratanya 6 satuan per waktu. Latihan: hitung rata-rata laju 6t pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata laju yang berganti tanda; bentuk itu memerlukan pemisahan selang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi tafsiran terapan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.1 rata-rata laju.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi perubahan total dengan panjang waktu yang salah, sehingga rata-ratanya tidak sesuai selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Rata-rata fungsi sepotong dan bernilai mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rata-rata fungsi sepotong atau bernilai mutlak dengan memecah integralnya lebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan integral sebelum pembagian</li>
+    <li>Pengaruh nilai mutlak pada rata-rata</li>
+    <li>Contoh rata-rata |x| pada [−1, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata fungsi sepotong dihitung dari integral yang sudah dipecah. Nilai mutlak membuat semua sumbangan positif, sehingga rata-ratanya tidak dapat nol kecuali fungsinya nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah integralnya, lalu jumlahkan hasilnya, kemudian bagi dengan panjang selang, misalnya |x| pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata |x| pada [−1, 1] adalah ½, sedangkan rata-rata x pada selang itu 0. Latihan: hitung rata-rata |x − 1| pada [0, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi dengan banyak titik ganti; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab A dan B. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §2.2 rata-rata fungsi sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung rata-rata tanpa memecah integral, sehingga bagian yang memakai rumus lain terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: rata-rata yang tidak dicapai pada fungsi tak kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa jaminan teorema nilai rata-rata integral gagal pada fungsi tak kontinu, lalu memberi contohnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat kekontinuan pada teorema</li>
+    <li>Contoh fungsi tangga yang tidak mencapai rata-ratanya</li>
+    <li>Akibat: teorema tidak boleh dipakai tanpa syarat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema nilai rata-rata integral menuntut kekontinuan. Pada fungsi yang meloncat, nilai rata-ratanya dapat berada di antara dua nilai yang diambil fungsi tanpa pernah dicapai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuan, lalu hitung rata-ratanya, kemudian periksa apakah nilai itu dicapai, misalnya fungsi tangga bernilai 0 lalu 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi bernilai 0 pada [0, 1] dan 1 pada (1, 2] memiliki rata-rata ½ yang tidak pernah dicapai. Latihan: periksa fungsi bernilai 1 lalu 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas versi teorema yang lebih longgar; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi pemakaian teorema. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 syarat teorema nilai rata-rata integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan teorema pada fungsi tak kontinu, sehingga titik c yang diklaim ada sebenarnya tidak ada.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Kesalahan Umum Penilaian Integral Tentu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan kesalahan yang paling sering muncul pada penilaian integral tentu, dari yang paling sepele sampai yang membuat hasil salah tanda. Setiap butir disertai cara memperbaikinya.</p>
+
+  <details>
+  <summary><h3>A. Kesalahan notasi dan penulisan batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan penulisan batas dan diferensial, lalu memperbaikinya tanpa mengubah nilai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas yang tidak tertulis atau tertukar letaknya</li>
+    <li>Diferensial yang diganti peubahnya tanpa mengganti batasnya</li>
+    <li>Contoh ∫₀¹ x² dy yang tidak bermakna</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi integral tentu wajib memuat batas dan diferensial yang sesuai dengan peubah integrasinya. Kesalahan notasi membuat nilai integral tidak tertentu atau tidak bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa batasnya, lalu periksa diferensialnya, kemudian cocokkan dengan integrannya, misalnya x² dengan dx pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x² dy bukan integral terhadap x sehingga hasilnya tidak sesuai maksud penulisnya. Latihan: perbaiki penulisan ∫ x² dari nol sampai satu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas notasi integral lipat; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi kesalahan pertama galeri. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 kesalahan notasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti peubah integrasi tanpa mengganti diferensialnya, sehingga lambang integralnya tidak konsisten.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kesalahan menambahkan konstanta pada integral tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa hasil integral tentu berupa bilangan, lalu memperbaiki hasil yang memuat konstanta.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integral tentu tidak memuat konstanta</li>
+    <li>Konstanta saling menghapus pada penilaian batas</li>
+    <li>Contoh hasil 1/3 + C yang keliru</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral tentu menghasilkan bilangan tunggal, sehingga penulisan konstanta pada hasilnya salah. Konstanta memang muncul di antiturunan, tetapi hilang saat batas dinilai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung selisih antiturunan di kedua batas, lalu pastikan tidak ada konstanta tersisa, kemudian tulis hasilnya sebagai bilangan, misalnya 1/3 tanpa C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x² dx = 1/3, bukan 1/3 + C. Latihan: perbaiki hasil ∫₁² x dx = 1,5 + C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penjelasan konstanta pada antiturunan; hal itu ada pada Buku 09 Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab C dan menjadi kesalahan kedua galeri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.3 kesalahan konstanta.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membawa kebiasaan integral tak tentu ke integral tentu, sehingga hasilnya tidak lagi berupa bilangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan menerapkan teorema pada selang yang memuat titik tak kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan penilaian yang melintasi titik tak kontinu, lalu memperbaikinya dengan memecah selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: hasil bertanda berlawanan dengan tanda integran</li>
+    <li>Penyebab: antiturunan tidak kontinu pada selang</li>
+    <li>Contoh 1/x² pada [−1, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penilaian langsung pada selang yang memuat titik tak kontinu memberi hasil menyesatkan. Pemecahan selang atau penanganan sebagai integral tak wajar adalah perbaikannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik tak kontinu, lalu periksa apakah titik itu di dalam selang, kemudian pecah atau tandai tak wajar, misalnya 1/x² di nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penilaian 1/x² pada [−1, 1] memberi −2, padahal integrannya positif sehingga hasil itu pasti salah. Latihan: perbaiki penilaian 1/x pada [−1, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menghitung nilai integral tak wajar; bentuk itu menjadi bahan Buku 12 Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab E dan menjadi kesalahan ketiga galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.4 syarat teorema dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teorema tanpa memeriksa syaratnya, sehingga hasil yang mustahil tetap dilaporkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan pada penggantian batas substitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan campuran batas lama dan peubah baru, lalu memperbaikinya dengan memilih satu rute.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: integran dalam u dengan batas dalam x</li>
+    <li>Dua perbaikan yang sah</li>
+    <li>Contoh ∫₀¹ 2x(x² + 1)³ dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mencampur batas lama dengan peubah baru menghasilkan bilangan yang salah walaupun antiturunannya benar. Perbaikannya adalah memilih satu rute dan menyelesaikannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa peubah integran, lalu periksa peubah batas, kemudian samakan keduanya, misalnya batas 0 dan 1 berubah menjadi 1 dan 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ 2x(x² + 1)³ dx harus dinilai dengan batas u = 1 dan u = 2, bukan 0 dan 1. Latihan: perbaiki penilaian serupa pada u = 3x + 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang kedua rute; keduanya sudah dibahas pada Bab 10 Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 kesalahan batas substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas lama setelah peubah diganti, sehingga hasilnya salah walaupun langkah lainnya benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kesalahan tanda pada penilaian batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan penilaian yang tertukar atau salah tanda, lalu memperbaikinya melalui pemeriksaan tanda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan pengurangan batas atas dan bawah</li>
+    <li>Tanda negatif yang hilang pada antiturunan bertanda negatif</li>
+    <li>Contoh penilaian −cos x di kedua batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan tanda muncul dari dua sumber: urutan pengurangan yang tertukar dan tanda negatif pada antiturunan. Pemeriksaan tanda hasil menangkap keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan antiturunannya beserta tandanya, lalu nilai di batas atas dan bawah, kemudian kurangkan dengan urutan benar, misalnya −cos x di 0 dan π.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^π sin x dx = −cos π + cos 0 = 2, dan hasil negatif menandakan urutan yang tertukar. Latihan: hitung ∫₀^{π/2} cos x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas tanda pada antiturunan sepotong; hal itu ada pada Buku 09 Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab B dan menjadi kesalahan kelima galeri. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.3 kesalahan tanda penilaian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan nilai bawah dari nilai atas secara tertukar, sehingga hasilnya negatif tanpa alasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kesalahan menilai luas geometri sama dengan integral</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan luas geometri dari nilai integral, lalu menghitung keduanya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integral menjumlahkan luas bertanda</li>
+    <li>Luas geometri memakai nilai mutlak bagian</li>
+    <li>Contoh y = x pada [−1, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai integral dan luas geometri hanya sama bila integran tak negatif. Pada integran yang berganti tanda, luas geometri dihitung dari jumlah nilai mutlak bagian-bagiannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol integran, lalu hitung integral setiap bagian, kemudian jumlahkan nilai mutlaknya jika yang diminta luas, misalnya y = x pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₋₁¹ x dx = 0, tetapi luas geometri daerahnya 1. Latihan: hitung keduanya untuk y = x² − 1 pada [−1, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas luas antara dua kurva; bentuk itu menjadi bahan Buku 13 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi kesalahan keenam galeri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.2 luas bertanda dan luas geometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan luas geometri sama dengan nilai integral, sehingga luas yang sebenarnya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Kesalahan memilih aturan numerik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan aturan numerik yang dipakai di luar syaratnya, lalu memilih aturan yang sesuai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan Simpson menuntut banyak potongan genap</li>
+    <li>Lebar tidak sama membatalkan rumus baku</li>
+    <li>Contoh data berjarak tidak sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap aturan numerik memiliki syarat: banyak potongan genap, lebar sama, dan turunan yang diperlukan ada. Pemakaian di luar syarat itu membatalkan jaminan galatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa syaratnya, lalu sesuaikan aturan atau data, kemudian hitung galatnya, misalnya data dengan lebar tidak sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: aturan Simpson pada banyak potongan ganjil tidak dapat diterapkan sampai ujung selang. Latihan: tentukan aturan yang sesuai untuk data berjarak tidak sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas aturan adaptif; bentuk itu menjadi bahan analisis numerik lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi peringatan bagi Bab 20. Sumber: Burden dan Faires, *Numerical Analysis* 10e, Cengage (2016), §4.4 syarat aturan numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus baku pada data yang tidak memenuhi syaratnya, sehingga jaminan galatnya tidak berlaku.</p>
+
+  </details>
+
+</details>
