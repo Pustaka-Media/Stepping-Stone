@@ -1377,3 +1377,325 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Luas Permukaan Benda Putar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memutar kurva, bukan daerah, sehingga yang dijumlahkan adalah luas pita tipis. Pita itu mengikuti panjang busur, dan kelilingnya ditentukan jari-jari terhadap sumbu putar.</p>
+
+  <details>
+  <summary><h3>A. Gagasan pita tipis dan peran panjang busur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan pembentukan pita tipis pada permukaan, lalu membedakannya dari cakram pada volume.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pita dengan lebar ds, bukan dx</li>
+    <li>Keliling pita 2πr</li>
+    <li>Contoh y = x pada [0, 1] terhadap sumbu x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Permukaan benda putar tersusun dari pita tipis yang lebarnya adalah unsur panjang busur. Keliling pita adalah 2πr, dengan r jarak ke sumbu putar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jari-jari pitanya, lalu susun kelilingnya, kemudian kalikan dengan ds, misalnya y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memutar y = x pada [0, 1] terhadap sumbu x memberi pita dengan jari-jari x dan lebar √2 dx. Latihan: tentukan jari-jari pita untuk y = x² terhadap sumbu x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas permukaan tertutup yang dibentuk dua kurva; bentuk itu dijumlahkan dari dua bagian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi gagasan pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §8.2 luas permukaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dx sebagai lebar pita, sehingga permukaan miring terhitung lebih kecil dari seharusnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rumus luas permukaan dan penerapannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rumus luas permukaan, lalu menghitungnya untuk kurva sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>S = 2π∫y√(1 + (y′)²) dx</li>
+    <li>Peran jari-jari terhadap sumbu putar</li>
+    <li>Contoh y = x pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas permukaan dihitung dari integral keliling pita dikali unsur panjang busur. Jari-jarinya diukur terhadap sumbu putar, bukan terhadap titik asal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun jari-jarinya, lalu kalikan dengan unsur panjang busur, kemudian integralkan, misalnya y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: luas permukaan y = x pada [0, 1] terhadap sumbu x adalah π√2. Latihan: hitung luas permukaan y = 2x pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemutaran terhadap garis mendatar lain; bentuk itu memerlukan penyesuaian jari-jari.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 luas permukaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan faktor 2π, sehingga hasilnya menjadi panjang busur dikali jari-jari saja.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pemutaran terhadap sumbu y</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyesuaikan rumus luas permukaan ketika pemutaran terhadap sumbu y, lalu menentukan jari-jari yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jari-jari sebagai absis kurva</li>
+    <li>Peubah integrasi yang menyesuaikan penyajian kurva</li>
+    <li>Contoh x = y² pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemutaran terhadap sumbu y menjadikan absis sebagai jari-jari pita. Integralnya disusun terhadap peubah yang sesuai dengan penyajian kurvanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jari-jarinya, lalu susun unsur panjangnya, kemudian integralkan, misalnya x = y².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memutar x = y² pada [0, 1] terhadap sumbu y memberi permukaan yang dihitung terhadap y. Latihan: susun jari-jari pita untuk x = √y terhadap sumbu y.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kurva yang tidak dapat ditulis sebagai satu fungsi peubah; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 8 Subbab D. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 permukaan terhadap sumbu y.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai ordinat sebagai jari-jari padahal pemutarannya terhadap sumbu y.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Permukaan yang dibentuk dua kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas permukaan yang dibentuk dua kurva berbeda, lalu menjumlahkan kedua bagiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua bagian permukaan yang berbeda jari-jarinya</li>
+    <li>Penjumlahan tanpa pengurangan</li>
+    <li>Contoh daerah antara y = x dan y = x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila benda putar dibentuk dua kurva, permukaannya terdiri atas dua bagian dengan jari-jari berbeda. Kedua bagian dijumlahkan, bukan dikurangkan, karena keduanya permukaan luar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung bagian pertama, lalu hitung bagian kedua, kemudian jumlahkan, misalnya y = x dan y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memutar daerah antara y = x dan y = x² terhadap sumbu x memberi dua permukaan yang dijumlahkan. Latihan: tentukan kedua jari-jari untuk daerah antara y = x² dan y = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bagian permukaan yang saling menutupi; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 3 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.4 permukaan dua kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan kedua bagian permukaan, sehingga hasilnya bukan luas permukaan luar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan hasil melalui uji skala</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil luas permukaan melalui uji skala, lalu menjelaskan mengapa hasilnya berubah sebanding kuadrat faktor skala.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perubahan hasil bila kurva diperbesar</li>
+    <li>Satuan luas dan satuan panjang</li>
+    <li>Contoh y = x pada [0, 1] dan [0, 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila seluruh ukuran diperbesar dengan faktor k, luas permukaan berubah sebanding k². Uji skala menangkap kekeliruan yang membuat hasilnya berubah secara linear.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung hasil pada ukuran asli, lalu hitung pada ukuran yang diperbesar, kemudian bandingkan rasionya, misalnya y = x pada [0, 1] dan [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memperbesar y = x dari [0, 1] ke [0, 2] menggandakan panjang dan jari-jari sehingga permukaannya menjadi empat kali. Latihan: periksa skala untuk y = 2x pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji skala untuk bentuk yang tidak sebangun; bentuk itu tidak memenuhi syarat uji.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §8.2 uji skala permukaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil yang berubah linear terhadap faktor skala, padahal luas seharusnya berubah kuadratik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: kurva yang menyentuh sumbu putar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani kurva yang menyentuh sumbu putar, lalu menjelaskan akibatnya pada bagian permukaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jari-jari nol di satu titik</li>
+    <li>Permukaan yang menutup di titik itu</li>
+    <li>Contoh y = x³ di titik nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva yang menyentuh sumbu putar memiliki jari-jari nol di titik itu. Permukaannya menutup di titik tersebut, dan rumusnya tetap berlaku tanpa penanganan khusus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa titik sentuhnya, lalu tetap pakai rumusnya, kemudian periksa bentuk permukaannya, misalnya y = x³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x³ yang menyentuh sumbu di titik nol menghasilkan permukaan yang menutup di titik itu. Latihan: periksa titik sentuh untuk y = x⁴.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas permukaan yang hanya menyinggung sumbu di sepanjang selang; bentuk itu berarti jari-jarinya nol di seluruh selang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menjadi jembatan ke Bab 10. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 permukaan menyentuh sumbu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap jari-jari nol membuat rumusnya tidak berlaku, sehingga bagian permukaannya dilewati.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Luas Daerah pada Kurva Parametrik dan Polar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung luas daerah yang batasnya bukan grafik fungsi biasa. Bentuk integralnya berubah, tetapi gagasan penjumlahan potongan tetap sama.</p>
+
+  <details>
+  <summary><h3>A. Luas daerah di bawah kurva parametrik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun integral luas untuk kurva parametrik, lalu menjelaskan perubahan diferensialnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perubahan dx menjadi x′(t) dt</li>
+    <li>Tanda hasil dan arah penelusuran</li>
+    <li>Contoh (t, t²) pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas di bawah kurva parametrik dihitung dengan mengganti dx oleh x′(t) dt. Arah penelusuran menentukan tanda hasilnya, sehingga batasnya harus disusun menaik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan parametrisasinya, lalu ganti diferensialnya, kemudian integralkan, misalnya (t, t²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: luas di bawah (t, t²) pada [0, 1] adalah 1/3, sama dengan luas di bawah y = x². Latihan: hitung luas di bawah (t², t) pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas daerah yang batasnya menelusuri kurva tertutup; bentuk itu dibahas pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab A dan Buku 10 Bab 1. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.2 luas parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar arah batas tanpa menyesuaikan tanda, sehingga luasnya menjadi negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Luas daerah pada koordinat polar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun rumus luas daerah polar, lalu menjelaskan asal faktor setengah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>A = ½∫r² dθ</li>
+    <li>Potongan berupa juring kecil</li>
+    <li>Contoh r = 2 pada satu putaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah polar dipecah menjadi juring kecil dengan luas ½r² dθ. Faktor setengah berasal dari rumus luas segitiga juring, bukan dari kesepakatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan r sebagai fungsi θ, lalu susun integrannya, kemudian integralkan pada batas sudutnya, misalnya r = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: luas daerah r = 2 pada satu putaran adalah 4π. Latihan: hitung luas daerah r = 3 pada satu putaran.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas daerah yang dibatasi dua kurva polar; bentuk itu dibahas pada Subbab C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 luas polar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan faktor setengah, sehingga luasnya menjadi dua kali lipat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Daerah yang dibatasi dua kurva polar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas daerah antara dua kurva polar, lalu menentukan batasnya dari titik potong.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selisih dua juring</li>
+    <li>Batas dari titik potong kurva polar</li>
+    <li>Contoh r = 1 dan r = 2 cos θ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas daerah antara dua kurva polar adalah selisih dua integral juring. Batasnya ditentukan oleh titik potong kedua kurva itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik potongnya, lalu susun selisih integrannya, kemudian hitung, misalnya r = 1 dan r = 2 cos θ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah di dalam r = 1 dan di luar r = 2 cos θ memerlukan batas dari titik potong keduanya. Latihan: tentukan titik potong r = 2 dan r = 2 sin θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas daerah yang batasnya berganti kurva lebih dari sekali; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 1 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 luas antara kurva polar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas 0 sampai 2π pada daerah yang hanya menutup di sebagian putaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Luas daerah yang ditelusuri kurva tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas daerah yang ditelusuri kurva tertutup parametrik, lalu memeriksa tandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penelusuran berlawanan arah jarum jam</li>
+    <li>Tanda hasil dan orientasi</li>
+    <li>Contoh elips (2 cos t, sin t)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva tertutup yang ditelusuri berlawanan arah jarum jam memberi luas bertanda positif. Arah sebaliknya memberi tanda negatif dengan besar yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa arah penelusurannya, lalu susun integralnya, kemudian periksa tandanya, misalnya elips.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: elips (2 cos t, sin t) pada satu putaran memiliki luas 2π. Latihan: hitung luas elips (3 cos t, 2 sin t).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rumus luas melalui integral garis; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi pemeriksaan tanda. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §7.4 luas kurva tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan orientasi penelusuran, sehingga luas yang dilaporkan bertanda negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: daerah yang sebagian batasnya bukan kurva polar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani daerah yang batasnya bercampur, lalu memecahnya menjadi bagian polar dan bagian kartesius.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh daerah di dalam lingkaran dan di bawah garis</li>
+    <li>Pemecahan menjadi dua bagian</li>
+    <li>Penjumlahan luas kedua bagian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah dengan batas bercampur tidak dapat dihitung dengan satu rumus. Bagiannya dipecah menurut jenis batasnya, lalu luas setiap bagian dijumlahkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah daerahnya, lalu hitung setiap bagian dengan rumusnya, kemudian jumlahkan, misalnya daerah di dalam lingkaran dan di bawah garis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah di dalam r = 2 dan di bawah y = 1 dipecah menjadi bagian polar dan bagian kartesius. Latihan: tentukan bagian-bagian untuk daerah di dalam r = 1 dan di atas sumbu x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemecahan lebih dari dua bagian; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 16. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.4 batas bercampur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu rumus untuk batas bercampur, sehingga sebagian daerah tidak terhitung.</p>
+
+  </details>
+
+</details>
