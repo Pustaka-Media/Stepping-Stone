@@ -1559,3 +1559,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 11: Substitusi dan Parsial pada Integral Tak Wajar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memindahkan dua teknik utama Buku 11 ke wilayah tak wajar. Yang berubah bukan tekniknya, melainkan kewajiban menuliskan limit pada batas yang terpengaruh.</p>
+
+  <details>
+  <summary><h3>A. Substitusi dengan batas tak berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan substitusi pada integral tak wajar, lalu menyesuaikan batas barunya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian batas tak berhingga ke peubah baru</li>
+    <li>Arah batas setelah substitusi</li>
+    <li>Contoh ∫₁^∞ e^{−√x}/√x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi pada integral tak wajar tetap mengubah batas seperti biasa. Batas tak berhingga dapat berpindah nilai tetapi tetap menjadi batas tak berhingga atau berhingga sesuai pemetaannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan substitusinya, lalu hitung batas barunya, kemudian nilai integralnya, misalnya e^{−√x}/√x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan u = √x, ∫₁^∞ e^{−√x}/√x dx menjadi 2∫₁^∞ e^{−u} du = 2/e. Latihan: hitung ∫₁^∞ dx/(x√x) dengan substitusi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi yang memetakan selang tak berhingga menjadi selang berhingga; bentuk itu dibahas pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab B dan Buku 11 Bab 1. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 substitusi pada integral tak wajar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar batas tanpa menghitung pemetaannya, sehingga batas barunya tidak sesuai dengan selang asli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Parsial dengan batas tak berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan integrasi parsial pada integral tak wajar, lalu menilai suku uv melalui limit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Suku uv dinilai melalui limit</li>
+    <li>Integral sisa tetap tak wajar</li>
+    <li>Contoh ∫₁^∞ ln x/x² dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada integrasi parsial dengan batas tak berhingga, suku uv dinilai melalui limit dan integral sisanya tetap tak wajar. Kedua bagian harus diselesaikan sebelum hasilnya ditulis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan u dan dv, lalu nilai suku uv melalui limit, kemudian selesaikan integral sisanya, misalnya ln x/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ ln x/x² dx = 1. Latihan: hitung ∫₁^∞ ln x/x³ dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan u dan dv; pemilihan itu sudah dibahas pada Buku 11 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 11 Bab 3. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 parsial pada integral tak wajar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai suku uv tanpa limit, seolah-olah tak berhingga dapat disubstitusikan sebagai bilangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Teknik yang mengubah kejanggalan menjadi keteraturan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih substitusi yang menghapus kejanggalan, lalu menilai integralnya tanpa pemecahan selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/√x pada (0, 1]</li>
+    <li>Substitusi menghapus titik kejanggalan</li>
+    <li>Pemeriksaan batas baru</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian substitusi memindahkan titik kejanggalan ke batas baru yang teratur. Bila hal itu terjadi, penulisan limit tetap dipertahankan agar keabsahannya terjaga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih substitusi yang menghapus akar, lalu hitung batas barunya, kemudian nilai integralnya, misalnya 1/√x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan u = √x, ∫₀¹ dx/√x menjadi 2∫₀¹ du = 2. Latihan: hitung ∫₀¹ dx/∛x dengan substitusi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi yang memindahkan kejanggalan ke dalam selang; bentuk itu dipecah lagi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 3 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 substitusi penghapus kejanggalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa titik kejanggalan masih ada setelah substitusi, sehingga limitnya tidak ditulis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas cakupan: teknik yang tidak menolong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integral tak wajar yang tidak tertutup walau teknik sudah dipakai, lalu memilih jalan pendekatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh e^{−x²} pada seluruh garis</li>
+    <li>Teknik tidak menghasilkan antiturunan dasar</li>
+    <li>Pilihan: numerik atau perbandingan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integral tak wajar berhingga nilainya tetapi tidak memiliki antiturunan dasar. Perbandingan atau integrasi numerik menjadi jalan yang jujur untuk menaksir nilainya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan tidak ada antiturunan dasar, lalu pilih jalan pendekatan, kemudian nyatakan batasnya, misalnya e^{−x²}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ e^{−x²} dx berhingga tetapi antiturunannya bukan fungsi dasar. Latihan: tentukan jalan untuk ∫₀^∞ sin(x²) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai eksak integral Gauss; nilai itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi batas jujur. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 teknik yang tidak menolong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan antiturunan yang tidak ada, sehingga hasilnya tidak dapat diperiksa dengan penurunan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: substitusi yang membalik arah selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani substitusi yang membalik arah selang, lalu menyesuaikan tanda hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x = 1/u pada [1, ∞)</li>
+    <li>Pembalikan arah batas</li>
+    <li>Pemeriksaan tanda hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi tertentu membalik arah selang, sehingga batas atas dan bawah bertukar. Penyesuaian tanda harus dilakukan agar hasilnya tetap sah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa arah pemetaan, lalu tukar batasnya, kemudian sesuaikan tandanya, misalnya x = 1/u.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan x = 1/u pada [1, ∞), batas berubah menjadi (0, 1] dengan arah terbalik. Latihan: kerjakan ∫₁^∞ dx/x² dengan substitusi x = 1/u.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi yang tidak monoton pada seluruh selang; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 substitusi pembalik arah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pembalikan arah, sehingga hasilnya menjadi negatif dari nilai yang seharusnya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Integral Tak Wajar yang Bernilai Berhingga meski Integrannya Meledak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menelaah kasus yang paling sering disalahpahami: integran yang menuju tak berhingga, tetapi luas daerahnya tetap berhingga. Nilai berhingga itu tidak datang dari keajaiban, melainkan dari peluruhan yang cukup cepat.</p>
+
+  <details>
+  <summary><h3>A. Luas berhingga di bawah kurva yang meledak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bagaimana luas daerah berhingga terbentuk di bawah kurva yang tingginya menuju tak berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pelebaran daerah yang menyempit dengan cepat</li>
+    <li>Contoh 1/√x pada (0, 1]</li>
+    <li>Peran lebar terhadap tinggi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tinggi kurva yang menuju tak berhingga tidak dengan sendirinya membuat luasnya tak berhingga. Bila lebarnya menyempit lebih cepat daripada pertambahan tingginya, luasnya tetap berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama perhatikan perilaku tinggi dan lebarnya, lalu taksir luas bagian dekat kejanggalan, kemudian bandingkan dengan hasil hitung, misalnya 1/√x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/√x = 2 walaupun tinggi kurvanya menuju tak berhingga di x = 0. Latihan: taksir luas di bawah 1/x^{0,9} pada (0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti formal pertukaran limit dan integral; bukti itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 luas berhingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan luas tak berhingga hanya karena tingginya menuju tak berhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus batas tak berhingga yang bernilai berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan integral pada selang tak berhingga yang bernilai berhingga, lalu menjelaskan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ∫₁^∞ dx/x²</li>
+    <li>Peluruhan yang cukup cepat</li>
+    <li>Perbandingan dengan 1/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selang tak berhingga juga dapat menghasilkan luas berhingga bila integrannya meluruh cukup cepat. Peluruhan itu diukur dengan patokan pangkat pada Bab 4.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa orde peluruhannya, lalu bandingkan dengan patokan, kemudian hitung nilainya, misalnya dx/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x² = 1, sedangkan ∫₁^∞ dx/x divergen. Latihan: hitung ∫₂^∞ dx/x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penerapan pada peluang; bentuk itu menjadi bahan cabang Probabilitas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 selang tak berhingga berhingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergen karena selangnya tak berhingga, tanpa memeriksa peluruhan integrannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bentuk yang meledak di kedua ujung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai integran yang meledak di kedua ujung selang, lalu memastikan kedua ujungnya ditangani sebagai limit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/√(x(1 − x)) pada (0, 1)</li>
+    <li>Dua limit terpisah</li>
+    <li>Nilai hasil sebagai jumlah kedua bagian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran yang meledak di kedua ujung menuntut dua limit terpisah. Nilai integralnya adalah jumlah kedua bagian bila keduanya berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah di titik tengah, lalu tuliskan limit di setiap ujung, kemudian jumlahkan hasilnya, misalnya 1/√(x(1 − x)).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/√(x(1 − x)) = π, yaitu jumlah dua bagian yang masing-masing bernilai π/2. Latihan: periksa ∫₀¹ dx/√(x³(1 − x)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi beta; bentuk umumnya di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 kejanggalan dua ujung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan satu limit untuk dua ujung, sehingga salah satu ujung tidak pernah diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tafsiran nilai berhingga pada model</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan nilai berhingga integral tak wajar pada model sederhana, lalu memeriksa kewajaran satuannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh laju yang meluruh secara eksponen</li>
+    <li>Tafsiran jumlah total sepanjang waktu</li>
+    <li>Pemeriksaan satuan hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral tak wajar yang berhingga sering muncul sebagai jumlah total sepanjang waktu tak berhingga. Tafsiran itu memberi makna praktis pada hasil dan memudahkan pemeriksaan satuannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tafsirkan integrannya sebagai laju, lalu hitung jumlah totalnya, kemudian periksa satuannya, misalnya laju peluruhan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 3e^{−0,5t} liter per tahun menghasilkan total 6 liter sepanjang waktu. Latihan: hitung total laju 5e^{−0,2t}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas model stokastik; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 9. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 tafsiran model.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan hasil tanpa memeriksa satuan, sehingga nilainya tidak bermakna pada model.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: ledakan yang terlalu cepat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali ledakan yang terlalu cepat sehingga luasnya tak berhingga, lalu menyatakan statusnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh 1/x dan 1/x² di dekat nol</li>
+    <li>Orde ledakan menentukan hasil</li>
+    <li>Batas antara berhingga dan tak berhingga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila ledakannya terlalu cepat, luasnya menjadi tak berhingga. Batas antara kedua keadaan ditentukan oleh orde ledakannya, dan batas itu sudah ditetapkan pada Bab 4.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan orde ledakannya, lalu bandingkan dengan batas, kemudian simpulkan, misalnya 1/x dan 1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ dx/x divergen, sedangkan ∫₀¹ dx/√x konvergen. Latihan: tentukan status ∫₀¹ dx/x^{0,99}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas orde yang berimpit dengan batas; kasus p = 1 sudah dibahas pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas orde ledakan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap ledakan menghasilkan luas tak berhingga tanpa memeriksa ordenya.</p>
+
+  </details>
+
+</details>
