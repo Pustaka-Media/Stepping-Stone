@@ -2504,3 +2504,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 18: Optimasi Numerik: Metode Gradien</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara mencari nilai terbaik dengan bergerak ke arah turun atau naik yang paling curam, yaitu metode gradien. Perlakuan di sini berupa pratinjau: rumus langkah, pemilihan besar langkah, dan kondisi penghentian dibahas sampai dapat dijalankan dengan tangan; analisis konvergensi, pemilihan laju belajar yang adaptif, dan penerapan pada jaringan syaraf menjadi milik Ilmu Komputer Buku 33 Bab 19.</p>
+
+  <details>
+  <summary><h3>A. Gagasan langkah menurun berdasarkan tanda turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan logika metode gradien, yaitu bergerak ke arah yang menurunkan nilai fungsi, beserta aturan tanda yang dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan tanda: bila f′ > 0 bergerak ke kiri, bila f′ < 0 bergerak ke kanan</li>
+    <li>Rumus langkah xn+1 = xn − α f′(xn) dengan α besar langkah</li>
+    <li>Penerapan tiga langkah pada f(x) = x² dengan α = 0,1 dari x₀ = 4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode gradien menurun memakai perulangan xn+1 = xn − α f′(xn), dengan α > 0 disebut laju belajar atau besar langkah. Pada fungsi dua peubah, f′ diganti gradien ∇f.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan titik awal dan besar langkah, lalu hitung f′ di titik itu, kemudian terapkan rumus langkah dan ulangi sampai perubahan nilai fungsi kecil, misalnya f(x) = x² memberi f′(x) = 2x sehingga dengan α = 0,1 dari x₀ = 4 diperoleh x₁ = 3,2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² dengan α = 0,1 dari x₀ = 4 memberi x₁ = 3,2, x₂ = 2,56, dan x₃ = 2,048, sehingga nilainya mengecil menuju nol. Latihan: jalankan tiga langkah pada f(x) = x² dari x₀ = 2 dengan α = 0,25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus langkah di sini berlaku untuk fungsi satu peubah; bentuk dua peubah hanya disebut, dan penerapan berskala besar dengan data banyak menjadi bahan Ilmu Komputer Buku 33.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan gagasan uji turunan pertama Bab 2 sebagai penentu arah gerak, dan menyiapkan Subbab B sampai E. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 3 metode penurunan tercuram.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik tanda langkah sehingga gerakannya justru menaikkan nilai fungsi, misalnya memakai xn+1 = xn + αf′(xn) pada pencarian minimum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pengaruh besar langkah terhadap gerak perulangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan beberapa nilai besar langkah pada fungsi yang sama dan menjelaskan akibat besar langkah terlalu kecil, tepat, dan terlalu besar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh α = 0,1 yang menurun perlahan tetapi pasti</li>
+    <li>Contoh α = 1 pada f(x) = x² yang berayun antara dua nilai</li>
+    <li>Contoh α = 1,1 yang menjauh dari titik minimum</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besar langkah adalah bilangan α pada rumus perulangan. Nilai α yang terlalu kecil membuat perulangan lambat, nilai yang terlalu besar membuatnya berayun atau menjauh, dan nilai yang tepat membuatnya menurun cepat menuju titik minimum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih beberapa nilai α, lalu jalankan perulangan tiga langkah untuk tiap nilai, kemudian bandingkan deret hasilnya, misalnya f(x) = x² dari x₀ = 4 memberi deret menurun pada α = 0,1, berayun 4 dan −4 pada α = 1, dan makin besar pada α = 1,1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada f(x) = x² dari x₀ = 4, α = 1 menghasilkan 4, −4, 4, −4 yang tidak pernah menuju nol, sedangkan α = 1,1 menghasilkan 4, −4,8, 5,76 yang makin besar. Latihan: tentukan nilai α terbesar pada f(x) = x² dari x₀ = 4 yang masih membuat perulangannya menuju nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan batas α di sini hanya dicoba secara berangka; penurunan syarat batas α secara analitis dan pemilihan α adaptif menjadi bahan Ilmu Komputer Buku 33 Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menunjukkan bahwa metode gradien tidak otomatis berhasil, pesan yang sama seperti kegagalan Newton pada Bab 17 Subbab E. Sumber: Boyd dan Vandenberghe, *Convex Optimization*, Cambridge University Press (2004), Bab 9 pemilihan besar langkah pada metode gradien.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan besar langkah untuk mempercepat perulangan tanpa memeriksa hasilnya, sehingga perulangannya menjauh dari jawaban.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Metode gradien pada fungsi dua peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan satu langkah metode gradien pada fungsi dua peubah dengan menggerakkan kedua koordinat sekaligus menurut komponen gradiennya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan langkah vektor (x, y) menjadi (x − α fx, y − α fy)</li>
+    <li>Pengerjaan dua langkah pada f(x, y) = x² + y² dari titik (3, 4)</li>
+    <li>Pembacaan arah gerak sebagai tegak lurus garis kontur</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gradien fungsi dua peubah adalah vektor (fx, fy). Metode gradien menurun memakai perulangan (x, y) menjadi (x − α fx, y − α fy), sehingga kedua koordinat bergerak sekaligus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung fx dan fy di titik berjalan, lalu susun titik baru dengan mengurangkan α kali komponen gradien, kemudian ulangi, misalnya f = x² + y² dari (3, 4) dengan α = 0,1 memberi (3 − 0,6; 4 − 0,8) = (2,4; 3,2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x, y) = x² + y² dari (3, 4) dengan α = 0,1 memberi (2,4; 3,2) lalu (1,92; 2,56), dan panjang gradien awalnya 10 karena √(6² + 8²) = 10. Latihan: jalankan dua langkah metode gradien pada f(x, y) = x² + 4y² dari titik (2, 1) dengan α = 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua langkah tangan; penggolongan titik kritis dua peubah tetap memakai pratinjau Bab 16 dan pembahasan tuntasnya menjadi milik Buku 18 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas Subbab A ke dua peubah dan memakai turunan parsial yang dibangun pada Buku 16 Bab 2. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 3 metode gradien pada beberapa peubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggerakkan hanya satu koordinat per langkah, sehingga perulangannya tidak mengikuti arah gradien yang sebenarnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kondisi penghentian dan pemantauan penurunan nilai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan kapan perulangan gradien dihentikan dengan memantau penurunan nilai fungsi dan besar gradien, lalu melaporkan hasilnya dengan jujur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga penanda berhenti: besar gradien, penurunan nilai fungsi, dan jumlah langkah</li>
+    <li>Pencatatan nilai fungsi setiap langkah sebagai bukti penurunan</li>
+    <li>Pelaporan hasil beserta banyaknya langkah dan sisa besar gradien</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kondisi penghentian metode gradien adalah syarat yang dipakai mengakhiri perulangan, misalnya |f′| < ε atau selisih nilai fungsi antar-langkah < ε. Sisa besar gradien menunjukkan seberapa dekat titik berjalan ke titik kritis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan ε, lalu catat besar gradien dan nilai fungsi setiap langkah, kemudian hentikan bila salah satu syarat terpenuhi, misalnya f(x) = x² dengan α = 0,5 dari x₀ = 4 memberi |f′| berturut-turut 8; 4; 2; 1 sehingga syarat |f′| < 0,5 terpenuhi pada langkah keempat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² dengan α = 0,5 dari x₀ = 4 memberi deret 4 → 0 → 0 sehingga berhenti pada langkah kedua dengan sisa besar gradien nol. Latihan: tentukan langkah berhenti bila ε = 0,1 pada f(x) = x² dengan α = 0,25 dari x₀ = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan kondisi berhenti di sini bersifat praktis; syarat yang menjamin galat akhir terbatas dan analisis laju penurunannya menjadi bahan Ilmu Komputer Buku 33 Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai gagasan kriteria berhenti Bab 17 Subbab D dan menutup rangkaian metode numerik pada buku ini. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 2.4 kriteria penghentian dan tafsiran galat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan perulangan setelah jumlah langkah tetap tanpa memeriksa besar gradien, sehingga titik yang dilaporkan belum tentu dekat ke titik kritis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: perulangan yang berhenti di titik pelana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa metode gradien dapat berhenti di titik pelana karena gradiennya nol di sana, lalu menjelaskan mengapa hal itu terjadi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x, y) = x² − y² yang gradiennya nol di (0, 0) padahal titik itu bukan optimum</li>
+    <li>Pergerakan sepanjang arah yang justru menaikkan nilai fungsi</li>
+    <li>Kesimpulan bahwa gradien nol hanya syarat perlu, bukan syarat cukup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik pelana adalah titik dengan gradien nol yang bukan maksimum maupun minimum. Metode gradien berhenti di titik semacam itu karena tidak ada arah menurun yang terdeteksi, walaupun nilainya bukan nilai terbaik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa besar gradien di titik berhenti, lalu bila nol periksa jenis titiknya dengan uji turunan kedua, kemudian bila ternyata titik pelana ubah titik awal, misalnya f(x, y) = x² − y² dari (0,1; 0,1) bergerak menjauh dari sumbu y tetapi tetap mendekati titik pelana pada arah x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x, y) = x² − y² mempunyai gradien nol di (0, 0) sehingga perulangan berhenti di sana, padahal titik itu bukan optimum karena nilainya dapat dibesarkan dengan menambah y. Latihan: jelaskan mengapa titik awal (0, 0) pada fungsi itu membuat metode gradien berhenti seketika.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan berhenti palsu; penggolongan titik kritis secara lengkap dan teknik keluar dari titik pelana menjadi bahan Ilmu Komputer Buku 33 serta Buku 18 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menyatukan pesan Bab 16 Subbab E dengan metode numerik, yaitu gradien nol belum tentu optimum. Sumber: Boyd dan Vandenberghe, *Convex Optimization*, Cambridge University Press (2004), Bab 4 syarat titik stasioner dan perangkap titik pelana.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik berhenti metode gradien sebagai jawaban akhir hanya karena gradiennya nol, tanpa memeriksa jenis titiknya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Kasus Batas dan Analisis Sensitivitas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menguji ketahanan jawaban optimasi: seberapa besar jawaban berubah ketika parameter model bergeser, kapan jawaban berpindah dari titik kritis ke batas, dan kapan jawaban tidak ada sama sekali. Alat yang dipakai tetap turunan; analisis statistik atas ketidakpastian parameter tidak dibahas dan menjadi bahan cabang Statistika.</p>
+
+  <details>
+  <summary><h3>A. Analisis sensitivitas dengan menurunkan jawaban terhadap parameter</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung seberapa cepat jawaban optimum berubah ketika satu parameter model berubah, dengan menurunkan titik optimum terhadap parameter itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan titik optimum sebagai fungsi parameter, misalnya x*(k) untuk kendala bertanda k</li>
+    <li>Penurunan x*(k) terhadap k sebagai ukuran kepekaan</li>
+    <li>Penerapan pada biaya bahan dan pada kendala keliling</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Analisis sensitivitas adalah pemeriksaan perubahan jawaban optimum ketika parameter model bergeser. Kepekaannya diukur oleh turunan titik optimum terhadap parameter, ditulis dx*/dk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis titik optimum sebagai fungsi parameter, lalu turunkan terhadap parameter, kemudian hitung nilainya pada parameter yang berlaku, misalnya meminimumkan A = 2s² + 4V/s memberi s* = V^{1/3} sehingga ds*/dV = (1/3)V^{−2/3}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kemasan bervolume V, titik optimum s* = V^{1/3}; bila V = 1.000 cm³ maka s* = 10 cm dan kenaikan volume sebesar 1 cm³ hanya menaikkan s* sekitar 0,033 cm. Latihan: hitung kepekaan s* terhadap V pada V = 512 cm³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada satu parameter dan fungsi sederhana; kepekaan terhadap beberapa parameter sekaligus dengan matriks dan analisis statistik atas ketidakpastian menjadi bahan cabang Statistika dan Buku 18 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pengali Lagrange Bab 15 Subbab D sebagai pembanding, dan menjadi alat utama pada Bab 19. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 analisis statika komparatif.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan model tidak sensitif karena nilainya hanya berubah sedikit, tanpa menghitung turunannya pada parameter yang sebenarnya berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pergeseran jawaban dari titik kritis ke batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai parameter ambang tempat jawaban berpindah dari titik kritis interior ke batas, lalu menyebutkan ambang itu secara eksplisit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh batas tinggi kemasan yang mulai aktif pada nilai H tertentu</li>
+    <li>Penentuan ambang H tempat jawaban berpindah</li>
+    <li>Pernyataan kesimpulan yang menyebut dua daerah perilaku</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai parameter ambang adalah nilai parameter tempat jawaban optimum berpindah jenis, misalnya dari titik kritis interior ke batas. Di bawah ambang, jawaban interior; di atas ambang, jawaban di batas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari jawaban tanpa batas sebagai fungsi parameter, lalu cari nilai parameter yang membuat jawaban itu tepat menyentuh batas, kemudian bandingkan dengan nilai di batas untuk parameter di atasnya, misalnya kemasan 1.000 cm³ memberi tinggi 10 cm sehingga ambangnya H = 10 cm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kemasan bervolume 1.000 cm³, batas tinggi H mulai aktif pada H = 10 cm; untuk H ≥ 10 cm jawabannya interior dengan s ≈ 10 cm, sedangkan untuk H < 10 cm jawabannya di batas dengan s = √(250/H). Latihan: tentukan ambang batas tinggi untuk volume 512 cm³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada satu batas sederhana; kasus beberapa batas yang aktif bersamaan memerlukan syarat komplementer yang menjadi bahan Buku 18 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menghubungkan pemeriksaan batas pada Bab 7, Bab 9, dan Bab 13 menjadi satu kerangka analisis. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 12 kendala aktif dan pengaruhnya pada penyelesaian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan jawaban di batas sebagai jawaban interior, sehingga pembaca tidak mengetahui bahwa kendalanya aktif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Jawaban yang tidak ada dan daerah layak kosong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika masalah optimasi tidak mempunyai jawaban, membedakan sebabnya, dan menyatakan kesimpulan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga sebab: daerah layak kosong, fungsi tak terbatas, dan nilai terbaik tidak tercapai</li>
+    <li>Contoh tabung bervolume besar dengan bahan terbatas</li>
+    <li>Pernyataan kesimpulan yang menyebut sebab, bukan hanya ketiadaan jawaban</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah tanpa jawaban adalah masalah yang tidak mempunyai titik optimum pada daerah layaknya. Sebabnya dapat berupa daerah layak kosong, fungsi yang membesar tanpa batas di dalam daerah layak, atau nilai terbaik yang hanya didekati.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah ada titik yang memenuhi semua kendala, lalu periksa batas nilai fungsi di daerah layak, kemudian nyatakan sebab ketiadaan jawaban, misalnya tabung bervolume 10.000 cm³ dengan bahan paling banyak 500 cm² tidak mungkin dibuat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung bervolume 10.000 cm³ memerlukan bahan paling sedikit sekitar 2.400 cm² pada keadaan optimum, sehingga batas bahan 500 cm² membuat daerah layaknya kosong. Latihan: periksa apakah kotak bervolume 1.000 cm³ dengan bahan paling banyak 400 cm² dapat dibuat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada penandaan tiga sebab; perlakuan formal daerah layak sebagai himpunan penyelesaian sistem pertidaksamaan menjadi bahan Buku 01 Bab 2 dan Buku 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup rangkaian pemeriksaan atas jawaban, dan menjadi pemeriksaan pertama yang harus dijalankan sebelum optimasi dimulai. Sumber: Boyd dan Vandenberghe, *Convex Optimization*, Cambridge University Press (2004), Bab 4 daerah layak kosong dan ketakterbatasan masalah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan jawaban dari titik kritis walaupun tidak ada titik yang memenuhi semua kendala, sehingga jawaban itu tidak dapat dilaksanakan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ketahanan hasil terhadap galat pembulatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa jawaban optimasi dapat kehilangan ketelitian karena pembulatan, dan memeriksa ketahanannya dengan mengubah angka masukan sedikit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan perilaku fungsi di dekat titik optimum yang umumnya datar</li>
+    <li>Contoh fungsi kuadrat yang nilainya berubah sangat sedikit di sekitar puncak</li>
+    <li>Pemeriksaan ketahanan dengan mengubah masukan sebesar satu persen</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketahanan hasil adalah sifat jawaban yang tidak berubah banyak ketika masukan berubah sedikit. Fungsi yang datar di dekat titik optimum menghasilkan nilai optimum yang tahan, tetapi titik optimumnya sendiri dapat bergeser cukup jauh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah satu angka masukan sebesar satu persen, lalu hitung ulang jawaban, kemudian bandingkan kedua hasilnya, misalnya laba maksimum pada model permintaan linear berubah kurang dari satu persen ketika biaya per unit naik satu persen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada π(q) = −0,5q² + 17q − 10, kenaikan biaya per unit dari 3 menjadi 3,03 menggeser q optimum dari 17 menjadi 16,985 dan menurunkan laba maksimum hanya sekitar 0,255. Latihan: periksa ketahanan q optimum bila biaya per unit turun satu persen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada pemeriksaan berangka; analisis galat yang dibuktikan dan galat pembulatan pada hitungan desimal menjadi bahan Buku 08 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menghubungkan optimasi dengan pembahasan galat Buku 08 dan menutup pemeriksaan ketahanan Bab 19. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 1.2 galat pembulatan dan kepekaan hasil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan jawaban tidak tahan karena nilai fungsinya berubah, padahal yang penting ialah besar perubahannya dibandingkan dengan besar perubahan masukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Laporan sensitivitas: menyusun kesimpulan yang dapat diperiksa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan singkat hasil analisis sensitivitas yang memuat parameter yang diuji, besar pergeseran, dan kesimpulan tindakan yang disarankan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Susunan laporan tiga bagian: parameter yang diuji, hasil pergeseran, dan tindakan</li>
+    <li>Contoh laporan pada model keuntungan Bab 9 dan model kemasan Bab 13</li>
+    <li>Pemeriksaan bahwa setiap angka pada laporan dapat ditelusuri ke perhitungan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan sensitivitas adalah catatan hasil pengujian parameter yang menyebut nilai awal, nilai uji, jawaban pada kedua keadaan, dan kesimpulan yang diambil dari perbandingan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan parameter yang diuji beserta rentangnya, lalu catat jawaban pada setiap nilai uji, kemudian susun kesimpulan berupa tindakan yang masih aman, misalnya biaya per unit boleh naik sampai 4 sebelum laba puncak turun di bawah batas rencana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada π(q) = −0,5q² + (20 − c)q − 10 dengan c biaya per unit, q optimum = 10 − c/2 sehingga kenaikan c sebesar 1 menurunkan q optimum 0,5 unit dan laba maksimum sekitar 0,25. Latihan: susun laporan sensitivitas untuk kemasan bervolume tetap terhadap perubahan volume sebesar lima persen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Laporan di sini bersifat kualitatif dan berangka sederhana; penyajian statistik dan selang kepercayaan atas ketidakpastian parameter menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 19 dan menyiapkan laporan studi kasus terpadu pada Bab 20. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 penafsiran hasil optimasi pada konteks terapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan kesimpulan tindakan tanpa menyebut angka parameter yang diuji, sehingga kesimpulannya tidak dapat diperiksa ulang.</p>
+
+  </details>
+
+</details>
