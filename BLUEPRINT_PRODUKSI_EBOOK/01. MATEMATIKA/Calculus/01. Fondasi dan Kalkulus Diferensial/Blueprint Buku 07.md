@@ -740,3 +740,325 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 6: Titik Singular dan Geometri Kurva Implisit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengenali titik pada kurva implisit yang turunannya tidak ada atau tidak tunggal, beserta bentuk geometrinya seperti simpul dan puncak tajam. Pekerjaannya bertumpu pada satu pemeriksaan, yaitu apakah pembilang dan penyebut hasil turunan sama-sama nol, lalu dilanjutkan dengan membaca bentuk kurva di sekitarnya.</p>
+
+  <details>
+  <summary><h3>A. Mengenali titik singular melalui bentuk 0/0</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan titik singular pada kurva implisit dengan memeriksa titik tempat pembilang dan penyebut hasil turunan sama-sama nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat titik singular: terletak pada kurva sekaligus membuat penyebut turunan nol</li>
+    <li>Contoh y² = x³ di titik asal</li>
+    <li>Pembedaan titik singular dari titik bergaris singgung tegak biasa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik singular adalah titik pada kurva yang membuat hasil turunan implisit berbentuk 0/0. Titik itu harus memenuhi persamaan kurva, tetapi arah kurvanya belum dapat ditetapkan dari rumus turunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung hasil turunan implisit, lalu cari titik yang membuat penyebutnya nol, kemudian periksa apakah titik itu terletak pada kurva, misalnya y² = x³ memberi y′ = 3x²/(2y) yang berbentuk 0/0 di (0, 0).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva y² = x³ mempunyai titik singular di (0, 0), sedangkan lingkaran x² + y² = 25 tidak mempunyai titik singular walaupun ada titik bergaris singgung tegak. Latihan: cari titik singular pada y² = x²(x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menetapkan keberadaan titik singular; penggolongan bentuknya dikerjakan pada Subbab B sampai D, dan pemeriksaan lanjut dengan turunan parsial ditunda ke Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab E dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 titik singular kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut setiap titik dengan penyebut nol sebagai titik singular, padahal pada lingkaran titik itu hanya bergaris singgung tegak dan arahnya tetap jelas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Puncak tajam dan bentuknya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali puncak tajam pada kurva implisit dengan membandingkan arah cabang di kedua sisi titik singular.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri puncak tajam: kedua cabang datang dari arah yang sama lalu berbalik</li>
+    <li>Contoh y² = x³ yang berpuncak tajam di titik asal menghadap ke kanan</li>
+    <li>Pemeriksaan melalui penyelesaian y sebagai akar x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Puncak tajam adalah titik singular tempat kurva membentuk satu ujung runcing, karena kedua cabangnya datang dari arah yang sama lalu berbalik. Bahasanya berasal dari bentuk yang menyerupai paruh burung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan y sebagai akar, lalu periksa tanda kedua cabangnya di satu sisi titik, kemudian simpulkan bentuknya, misalnya y = ±x^{3/2} untuk x ≥ 0 memberi dua cabang yang bertemu di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y² = x³ hanya terdefinisi untuk x ≥ 0 dan kedua cabangnya bertemu tegak lurus sumbu x di (0, 0), membentuk puncak tajam. Latihan: tentukan bentuk titik asal pada y² = x⁵.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai penyelesaian akar sebagai alat pemeriksaan, bukan sebagai cara umum; kurva yang tidak dapat diselesaikan diperiksa dengan uji titik seperti pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan pembanding Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 bentuk puncak tajam kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut puncak tajam sebagai titik belok, padahal titik belok menuntut kurva yang melewati titik itu, bukan berbalik di sana.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Simpul dan perpotongan diri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali simpul pada kurva implisit, yaitu titik tempat kurva melewati dirinya sendiri dengan dua arah berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri simpul: dua cabang datang dan pergi dengan arah berbeda</li>
+    <li>Contoh y² = x²(x + 1) yang bersimpul di titik asal</li>
+    <li>Pembedaan simpul dari puncak tajam melalui jumlah arah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simpul adalah titik singular tempat kurva melewati dirinya sendiri, sehingga di titik itu terdapat dua arah datang yang berbeda. Berbeda dari puncak tajam, kurva di simpul melanjutkan perjalanannya melewati titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan persamaan dalam bentuk y = ±√(…) untuk melihat dua cabang, lalu periksa kemiringan kedua cabang di titik singular, kemudian simpulkan bentuknya, misalnya y² = x²(x + 1) memberi y = ±x√(x + 1) dengan kemiringan ±1 di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y² = x²(x + 1) bersimpul di (0, 0) dengan dua garis singgung y = x dan y = −x, sedangkan y² = x³ berpuncak tajam dengan satu arah saja. Latihan: periksa apakah y² = x²(1 − x) bersimpul di titik asal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penghitungan kemiringan cabang melalui deret; cara yang dipakai hanya penyelesaian akar dan uji titik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B sebagai pembanding dan menyiapkan penggolongan pada Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 simpul pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kurva bersimpul sebagai dua kurva terpisah, sehingga titik potongnya tidak diakui sebagai bagian dari satu kurva.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan bentuk melalui uji titik di sekitar singularitas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa bentuk kurva di sekitar titik singular dengan menguji titik pada beberapa arah, tanpa memerlukan penyelesaian akar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan arah uji: mendatar, tegak, dan dua arah miring</li>
+    <li>Pembacaan hasil uji sebagai peta keberadaan kurva di sekitar titik</li>
+    <li>Contoh uji titik pada x² − y² = 0 dan pada x² + y² = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji titik di sekitar singularitas adalah pemeriksaan keberadaan kurva pada arah tertentu dengan memasukkan nilai x atau y yang sangat dekat ke titik singular. Hasilnya memberi peta kasar bentuk kurva tanpa menyelesaikan persamaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih beberapa arah dari titik singular, lalu uji apakah persamaan mempunyai jawaban nyata pada arah itu, kemudian susun petanya, misalnya x² − y² = 0 memberi dua garis lurus sedangkan x² + y² = 0 hanya memberi satu titik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 0 hanya titik (0, 0) yang memenuhi, sehingga kurvanya berupa titik tunggal, sedangkan pada x² − y² = 0 kurvanya dua garis yang berpotongan. Latihan: uji bentuk x² + 4y² = 0 di sekitar titik asal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai uji titik sederhana; pembacaan bentuk melalui suku berderajat terendah tidak dituntut, dan pemeriksaan dengan turunan parsial menjadi isi Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai uji titik Buku 02 Bab 3 dan menjadi alat Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 pemeriksaan bentuk di sekitar titik singular.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bentuk kurva dari satu arah uji saja, sehingga kurva yang hanya hidup di arah lain dikira tidak ada.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: kurva yang hanya berupa satu titik atau satu garis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan persamaan implisit yang kurvanya bukan lengkung sama sekali, lalu menjelaskan mengapa pemeriksaan turunan tidak bermakna pada kurva semacam itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x² + y² = 0 yang kurvanya satu titik</li>
+    <li>Contoh x² − y² = 0 yang kurvanya dua garis berpotongan</li>
+    <li>Akibatnya pada pemakaian dy/dx: tidak ada lengkung yang dapat disinggung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva merosot adalah persamaan implisit yang himpunan penyelesaiannya bukan lengkung, melainkan titik tunggal, garis, atau gabungan beberapa garis. Pada kurva semacam itu pemeriksaan kemiringan tidak berlaku umum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah persamaan dapat difaktorkan, lalu tentukan himpunan penyelesaiannya, kemudian simpulkan bentuknya, misalnya x² − y² = (x − y)(x + y) = 0 memberi dua garis y = x dan y = −x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² + y² = 0 hanya dipenuhi (0, 0) sehingga kurvanya satu titik, dan x² − y² = 0 memberi dua garis lurus, bukan lengkung. Latihan: tentukan bentuk kurva x² − 4y² = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan kurva merosot; penggolongan lengkap irisan kerucut sudah dibahas pada Buku 02 Bab 11 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menyiapkan audit cabang pada Bab 7. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 kurva merosot pada persamaan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar kurva merosot sebagai elips atau hiperbola karena bentuk persamaannya mirip, padahal himpunan penyelesaiannya hanya titik atau garis.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Audit Cabang Implisit: Titik Uji, Singularitas, dan Keluaran Baru</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengaudit relasi implisit yang cabangnya tidak tunggal, yaitu memilih cabang melalui titik uji, menandai singularitas, dan menyusun keluaran pemeriksaan yang tidak berhenti pada contoh dasar. Bentuk keluarannya tetap, sehingga hasil pekerjaan dapat diperiksa orang lain tanpa bertanya.</p>
+
+  <details>
+  <summary><h3>A. Menyusun daftar cabang dari sebuah relasi implisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daftar cabang sebuah relasi implisit beserta batas keberlakuannya, lalu menuliskannya dalam bentuk tabel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan relasi menjadi cabang melalui penyelesaian akar</li>
+    <li>Batas keberlakuan setiap cabang, misalnya syarat di bawah akar tak negatif</li>
+    <li>Contoh relasi x² + y² = 25 yang menghasilkan dua cabang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar cabang adalah tabel yang memuat setiap cabang sebuah relasi beserta rumusnya dan batas keberlakuannya. Daftar itu menjadi rujukan ketika satu cabang dipilih untuk keperluan tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan relasi untuk y, lalu catat setiap cabang beserta syaratnya, kemudian susun tabelnya, misalnya x² + y² = 25 memberi y = ±√(25 − x²) dengan syarat |x| ≤ 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² + y² = 25 memberi dua cabang dengan batas |x| ≤ 5, sedangkan y² = x³ memberi dua cabang dengan batas x ≥ 0. Latihan: susun daftar cabang untuk relasi y² = x² − 9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas relasi yang tidak dapat diselesaikan menjadi cabang eksplisit; relasi semacam itu diaudit melalui uji titik seperti pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab B dan Bab 3 Subbab C, lalu menjadi rujukan Subbab B sampai F. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 cabang eksplisit dari relasi implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan kedua cabang dengan tanda ± tanpa menyebut syaratnya, sehingga cabang yang tidak sah ikut dipakai pada nilai x tertentu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memilih cabang melalui titik uji</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih cabang yang sesuai dengan sebuah titik uji, lalu menghitung kemiringan di titik itu pada cabang tersebut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemasukan titik uji ke setiap cabang sebagai penentu pilihan</li>
+    <li>Penghitungan kemiringan pada cabang terpilih</li>
+    <li>Contoh titik (3, 4) yang memilih cabang atas lingkaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik uji adalah pasangan (x, y) yang diketahui terletak pada kurva. Cabang yang memuat titik itu dipilih dengan memasukkannya, dan kemiringan di titik itu dihitung dari cabang tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama masukkan titik uji ke setiap cabang, lalu pilih cabang yang memenuhinya, kemudian hitung kemiringannya, misalnya (3, 4) memenuhi cabang atas lingkaran sehingga kemiringannya −x/y = −0,75.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik (3, −4) memilih cabang bawah x² + y² = 25 dengan kemiringan 0,75, berbeda tanda dari titik (3, 4). Latihan: pilih cabang dan hitung kemiringan di titik (4, −3) pada x² + y² = 25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemilihan cabang di sini hanya memakai titik uji tunggal; bila dua titik uji memberi cabang berbeda, berarti keduanya terletak pada cabang yang berbeda dan diperiksa terpisah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan pencatatan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pemilihan cabang melalui titik uji.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih cabang dari tanda pada rumus dy/dx tanpa memasukkan titik uji, sehingga tanda kemiringan dapat terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menandai singularitas pada daftar cabang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menandai titik singular dan titik bergaris singgung tegak pada daftar cabang, lalu menjelaskan akibat penandaan itu pada pemakaian dy/dx.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penandaan titik ujung cabang tempat akar menjadi nol</li>
+    <li>Penandaan titik singular sebagai titik yang rumusnya gagal</li>
+    <li>Contoh penandaan pada lingkaran dan pada y² = x³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penandaan singularitas adalah pencatatan titik pada daftar cabang yang tidak dapat ditangani rumus turunan biasa. Ada dua jenis yang perlu ditandai, yaitu titik ujung cabang dan titik singular.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik ujung dari syarat akar, lalu cari titik singular dari bentuk 0/0, kemudian tandai keduanya dengan keterangan berbeda, misalnya pada lingkaran titik (±5, 0) bertanda ujung dan (0, ±5) bertanda garis singgung tegak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 titik (±5, 0) adalah ujung cabang dengan garis singgung tegak, sedangkan pada y² = x³ titik (0, 0) adalah titik singular berpuncak tajam. Latihan: tandai semua titik khusus pada y² = x²(1 − x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang definisi titik singular yang sudah ditetapkan pada Bab 6; di sini penandaan itu ditempatkan dalam daftar kerja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab A dan Bab 3 Subbab A untuk menandai titik khusus. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 titik khusus pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menandai titik ujung cabang sebagai titik singular, sehingga laporan memuat istilah yang keliru walaupun gambarnya benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Audit relasi yang tidak dapat diselesaikan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit relasi implisit yang tidak dapat diselesaikan menjadi cabang eksplisit dengan memakai titik-titik terpilih pada kurvanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan titik pada kurva melalui pencarian jawaban numerik</li>
+    <li>Penyusunan tabel kemiringan di titik-titik terpilih</li>
+    <li>Contoh audit pada x³ + y³ = 6xy</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit tanpa penyelesaian adalah cara memeriksa relasi yang tidak dapat diubah menjadi y = f(x) dengan memilih beberapa titik pada kurvanya, lalu menghitung kemiringan di titik itu secara implisit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari beberapa titik yang memenuhi relasi, lalu hitung dy/dx di setiap titik, kemudian susun tabelnya, misalnya x³ + y³ = 6xy memberi y′ = (2y − x²)/(y² − 2x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x³ + y³ = 6xy titik (3, 3) memenuhi relasi dan memberi y′ = (6 − 9)/(9 − 6) = −1. Latihan: hitung y′ di titik (0, 0) pada relasi itu dan jelaskan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada beberapa titik terpilih; pemeriksaan menyeluruh seluruh kurva memerlukan alat hitung dan diserahkan ke Bab 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab E dan menjadi bahan penyusunan keluaran pada Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 audit relasi tanpa bentuk eksplisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bentuk seluruh kurva dari satu titik terpilih, padahal titik lain dapat memberi kemiringan yang sama sekali berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keluaran pemeriksaan yang harus diserahkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun keluaran pemeriksaan empat bagian untuk satu relasi implisit, yaitu daftar cabang, penandaan titik khusus, tabel kemiringan, dan kesimpulan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat bagian keluaran: daftar cabang, penandaan, tabel kemiringan, kesimpulan</li>
+    <li>Aturan penulisan kesimpulan yang menyebut cabang dan titiknya</li>
+    <li>Contoh keluaran lengkap untuk x² + y² = 25</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluaran pemeriksaan adalah dokumen ringkas hasil audit relasi implisit. Isinya empat bagian tetap, sehingga hasil kerja dapat diperiksa tanpa melihat prosesnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun daftar cabang, lalu tandai titik khusus, kemudian isi tabel kemiringan di titik-titik terpilih, dan tutup dengan kesimpulan, misalnya untuk lingkaran kesimpulannya menyebut dua cabang dan empat titik khusus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: keluaran untuk x² + y² = 25 memuat dua cabang, empat titik khusus, dan tabel kemiringan di (3, 4), (3, −4), (0, 5), (5, 0). Latihan: susun keluaran lengkap untuk y² = x³ − x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengatur format tipografi keluaran; yang ditetapkan hanya empat bagian dan aturan penyebutan cabang pada kesimpulan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan Subbab A sampai D dan menjadi bentuk kerja Bab 20 serta Bab 21. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 penyajian hasil audit kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan kesimpulan tanpa menyebut cabangnya, sehingga pernyataan tentang kemiringan menjadi ambigu ketika kurvanya bercabang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: relasi dengan cabang yang berpotongan di luar titik singular</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan relasi yang cabangnya berpotongan pada titik teratur, lalu menjelaskan mengapa perpotongan itu bukan titik singular.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh relasi yang terfaktor menjadi dua lengkung berbeda</li>
+    <li>Perpotongan dua cabang pada titik teratur dengan dua kemiringan berbeda</li>
+    <li>Pembedaan perpotongan cabang dari simpul satu kurva</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perpotongan cabang di luar titik singular terjadi ketika relasi implisit terfaktor menjadi dua lengkung yang berbeda. Di titik potongnya, setiap lengkung tetap teratur dengan kemiringannya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan relasi menjadi dua bagian, lalu tentukan titik potong kedua bagian itu, kemudian hitung kemiringan masing-masing di titik itu, misalnya (y − x²)(y + x² − 4) = 0 berpotongan di x = ±√2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: relasi (y − x²)(y + x² − 4) = 0 memuat parabola dan parabola terbalik yang berpotongan di (±√2, 2), dengan kemiringan berbeda di titik itu sehingga bentuknya menyilang. Latihan: tentukan titik potong cabang relasi (y − x)(y − x²) = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua lengkung; relasi hasil kali tiga faktor diperiksa dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menjadi bahan pemeriksaan Bab 21. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 relasi terfaktor dan perpotongan cabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut titik potong dua cabang sebagai titik singular, padahal rumus turunan di titik itu tetap memberi jawaban yang sah untuk setiap cabang.</p>
+
+  </details>
+
+</details>
