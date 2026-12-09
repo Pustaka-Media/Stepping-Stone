@@ -1181,3 +1181,150 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Diferensiasi Logaritmik untuk Fungsi Berpangkat Peubah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani fungsi yang basis dan pangkatnya sama-sama memuat peubah, misalnya x^x. Aturan pangkat dan aturan eksponensial sama-sama tidak berlaku pada fungsi semacam itu, sehingga diperlukan jalan lain, yaitu mengambil logaritma lebih dahulu.</p>
+
+  <details>
+  <summary><h3>A. Fungsi dengan basis dan pangkat sama-sama peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali fungsi yang tidak dapat diturunkan dengan aturan pangkat maupun aturan eksponensial, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri fungsi: peubah muncul di basis dan di pangkat</li>
+    <li>Kegagalan aturan pangkat dan aturan eksponensial pada fungsi semacam itu</li>
+    <li>Contoh x^x, x^{2x}, dan (sin x)^x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi berpangkat peubah adalah fungsi yang basis dan pangkatnya keduanya bergantung pada peubah. Aturan pangkat menuntut pangkat tetap, sedangkan aturan eksponensial menuntut basis tetap, sehingga keduanya tidak berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak peubahnya, lalu bandingkan dengan bentuk baku aturan pangkat dan eksponensial, kemudian tetapkan bahwa fungsi itu memerlukan cara lain, misalnya x^x memuat peubah di kedua tempat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x^x, x^{2x}, dan (sin x)^x semuanya berpangkat peubah, sedangkan x³ dan 3^x masing-masing hanya memuat peubah di satu tempat. Latihan: tandai mana yang berpangkat peubah antara x^π dan π^x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi yang basisnya negatif; domain dibatasi pada basis positif sebagaimana dibangun pada Buku 01.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan pangkat Bab 2 dan aturan eksponensial Bab 6, lalu menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 fungsi berpangkat peubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan pangkat pada x^x sehingga hasilnya x · x^{x−1}, yang mengabaikan peubah pada pangkat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Langkah diferensiasi logaritmik dari pengambilan logaritma sampai turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi berpangkat peubah melalui lima langkah diferensiasi logaritmik, lalu memeriksa hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah: ambil ln, gunakan sifat logaritma, turunkan, kalikan dengan y, tulis hasil</li>
+    <li>Sifat ln(y^n) = n ln y sebagai kunci penyederhanaan</li>
+    <li>Contoh y = x^x yang memberi y′ = x^x(ln x + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diferensiasi logaritmik adalah cara menurunkan fungsi dengan mengambil logaritma natural pada kedua ruas lebih dahulu. Cara ini mengubah pangkat menjadi perkalian sehingga aturan yang biasa dapat dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil ln pada kedua ruas, lalu gunakan sifat logaritma untuk menurunkan pangkat, kemudian turunkan secara implisit dan kalikan dengan y, misalnya x^x memberi ln y = x ln x dan y′/y = ln x + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x^x mempunyai y′ = x^x(ln x + 1) sehingga y′(2) = 4(ln 2 + 1) ≈ 6,7726. Latihan: turunkan y = x^{2x} dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai aturan turunan implisit secara ringan; pembahasan tuntasnya menjadi isi Buku 07 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai sifat logaritma Buku 01 Bab 21 dan menjadi pola Subbab C serta D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.6 diferensiasi logaritmik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan hasil dengan y setelah menurunkan ln y, sehingga jawabannya masih berbentuk y′/y.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hasil kali dan hasil bagi rumit yang diringankan logaritma</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai diferensiasi logaritmik pada hasil kali dan hasil bagi yang rumit, lalu membandingkan usahanya dengan aturan langsung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan hasil kali panjang menjadi penjumlahan logaritma</li>
+    <li>Penyederhanaan hasil bagi menjadi selisih logaritma</li>
+    <li>Contoh y = x²√(x + 1)/(x − 1)³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil kali dan hasil bagi yang rumit dapat diringankan dengan mengambil logaritma, karena perkalian menjadi penjumlahan dan pembagian menjadi pengurangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil ln pada kedua ruas, lalu uraikan menjadi penjumlahan dan pengurangan, kemudian turunkan dan kalikan dengan y, misalnya x²√(x + 1)/(x − 1)³ menjadi 2 ln x + ½ln(x + 1) − 3 ln(x − 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x²√(x + 1)/(x − 1)³ memberi y′/y = 2/x + 1/(2(x + 1)) − 3/(x − 1), sehingga y′ = y kali bentuk itu. Latihan: turunkan y = (x + 1)³(x − 2)² dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menyimpulkan cara mana yang selalu lebih baik; pilihan diserahkan pada bentuk fungsinya, dan aturan langsung tetap sah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan aturan hasil bagi Bab 5. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 diferensiasi logaritmik pada hasil kali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil logaritma pada penjumlahan, sehingga bentuknya tidak dapat diuraikan dan caranya menjadi tidak berguna.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih antara aturan langsung dan diferensiasi logaritmik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih antara aturan langsung dan diferensiasi logaritmik berdasarkan bentuk fungsi, lalu menuliskan alasan pilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kriteria: banyaknya faktor, letak peubah, dan kemudahan penyederhanaan</li>
+    <li>Kasus ketika kedua cara memberi hasil sama</li>
+    <li>Contoh perbandingan pada y = x³ dan y = x^x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan cara adalah keputusan praktis berdasarkan bentuk fungsi. Aturan langsung lebih singkat untuk fungsi sederhana, sedangkan diferensiasi logaritmik lebih ringkas untuk pangkat peubah dan hasil kali panjang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak peubah dan banyaknya faktor, lalu pilih caranya, kemudian periksa hasilnya pada satu titik, misalnya x³ cukup dengan aturan pangkat sedangkan x^x memerlukan logaritma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x³ diturunkan lebih cepat dengan aturan pangkat, sedangkan y = x^x hanya dapat diturunkan dengan diferensiasi logaritmik. Latihan: pilih cara untuk y = (x² + 1)^{x} dan jelaskan alasannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membandingkan panjang pekerjaan secara rinci; kriterianya dinyatakan secara kualitatif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 pemilihan cara penurunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai diferensiasi logaritmik pada fungsi yang tidak berpangkat peubah hanya karena tampak rumit, sehingga pekerjaannya menjadi lebih panjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: basis yang tidak positif pada fungsi berpangkat peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi berpangkat peubah yang tidak dapat diturunkan dengan logaritma karena basisnya tidak selalu positif, lalu menentukan batas domain yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh y = x^x yang hanya sah untuk x > 0 pada cara logaritma</li>
+    <li>Contoh y = (x²)^{x} yang basisnya selalu tak negatif</li>
+    <li>Penetapan batas domain sebagai bagian hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Basis tidak positif membuat logaritma tidak terdefinisi, sehingga diferensiasi logaritmik tidak dapat dipakai. Batas domain itu harus dinyatakan bersama hasil turunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda basisnya, lalu tentukan bagian domain yang membuatnya positif, kemudian nyatakan batasnya pada hasil, misalnya x^x hanya diturunkan dengan cara ini untuk x > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x^x dengan cara logaritma hanya berlaku untuk x > 0, sedangkan y = (x²)^x dapat diturunkan untuk semua x karena basisnya tak negatif. Latihan: tentukan batas domain untuk menurunkan y = (x + 1)^x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perluasan ke bilangan kompleks; seluruh pembahasan dibatasi pada bilangan nyata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menegaskan bahwa hasil turunan selalu disertai batas domainnya. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.6 domain pada diferensiasi logaritmik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hasil turunan x^x untuk x negatif, padahal cara penurunannya hanya sah untuk x positif.</p>
+
+  </details>
+
+</details>
