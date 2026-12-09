@@ -9,6 +9,9 @@ Nocedal-Wright 2e (metode gradien), Rowland-Tozer 4e (Cmax/tmax).
 
 from _umum import bab
 from bab05.bab05_c01 import BAB as C01
+from bab05.bab05_c02 import BAB as C02
+from bab05.bab05_c03 import BAB as C03
+from bab05.bab05_c04 import BAB as C04
 
 BUKU = {
     "nomor": "05",
@@ -46,6 +49,6 @@ BUKU = {
         "analitik, transformasi grafik, serta limit dan kekontinuan."
     ),
     "bab": [
-        C01,
+        C01, C02, C03, C04,
     ],
 }
