@@ -2147,3 +2147,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Substitusi Linear sebagai Jembatan ke Buku 11</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan peubah bantu pada bentuk yang paling aman, yaitu argumen linear. Polanya sama dengan teknik penuh pada Buku 11, tetapi batasnya dijaga agar tidak mendahului buku itu.</p>
+
+  <details>
+  <summary><h3>A. Pola argumen linear: membagi dengan turunan argumen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan f(ax + b) dengan membagi hasilnya dengan a, lalu memeriksa hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan pembagi a berasal dari turunan ax + b</li>
+    <li>Berlaku untuk pangkat, eksponensial, dan trigonometri</li>
+    <li>Contoh ∫(3x + 1)⁴ dx dan ∫e^{2x − 1} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Argumen linear memiliki turunan berupa konstanta, sehingga antiturunan fungsi luarnya cukup dibagi dengan konstanta itu. Pola ini berlaku seragam untuk banyak keluarga fungsi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai a pada argumen, lalu integrasikan fungsi luarnya, kemudian bagi dengan a, misalnya (3x + 1)⁴ menghasilkan (3x + 1)⁵/15.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(3x + 1)⁴ dx = (3x + 1)⁵/15 + C, dan ∫e^{2x − 1} dx = e^{2x − 1}/2 + C. Latihan: hitung ∫cos(4x + 1) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya berlaku untuk argumen linear; argumen kuadrat atau hasil kali diserahkan ke Buku 11 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab D dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 pola argumen linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi dengan konstanta geser alih-alih koefisien peubah, sehingga hasilnya salah walaupun bentuknya mirip.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Substitusi linear dalam penulisan u = ax + b</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan substitusi linear secara formal dengan menuliskan du, lalu mengembalikan hasil ke x.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah: tetapkan u, hitung du, ganti, integrasikan, kembalikan</li>
+    <li>Pemeriksaan bahwa tidak ada x yang tertinggal</li>
+    <li>Contoh ∫2x(x² + 1)³ dx secara formal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi linear menuliskan ulang integran dalam peubah bantu. Langkahnya baku, dan pemeriksaan terpenting adalah memastikan tidak ada peubah asal yang tertinggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan u dan hitung du, lalu ganti seluruh integran, kemudian integrasikan dan kembalikan ke x, misalnya u = x² + 1 pada 2x(x² + 1)³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫2x(x² + 1)³ dx = (x² + 1)⁴/4 + C. Latihan: kerjakan ∫3x²(x³ − 2)⁵ dx dengan langkah yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi yang memerlukan penyesuaian faktor peubah; bentuk itu dibahas pada Buku 11 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pratinjau teknik penuh. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 substitusi linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti peubah tanpa mengganti diferensialnya, sehingga dx tertinggal dan hasilnya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengenali bentuk yang belum siap disubstitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kapan substitusi linear cukup dan kapan sebuah bentuk harus disederhanakan lebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda bahwa bentuk belum siap: peubah tersisa di luar bentuk baku</li>
+    <li>Penyederhanaan sebagai langkah pendahuluan</li>
+    <li>Contoh x(x + 1)⁴ yang memerlukan penulisan ulang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi linear hanya berhasil bila seluruh integran dapat ditulis dalam peubah bantu. Bila masih ada peubah asal yang tidak dapat dinyatakan, bentuknya perlu disederhanakan lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah semua x dapat dinyatakan dengan u, lalu sederhanakan bila tidak, kemudian integrasikan, misalnya x(x + 1)⁴ ditulis dengan u − 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x(x + 1)⁴ ditulis (u − 1)u⁴ dengan u = x + 1 sehingga dapat diintegrasikan suku demi suku. Latihan: tentukan langkah pertama untuk x²(x + 2)³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyelesaian lengkap bentuk semacam itu; penyelesaiannya memerlukan integrasi parsial pada Buku 11 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi batas kejujuran bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 kesiapan bentuk substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa substitusi pada bentuk yang belum siap, lalu menyisakan x di dalam integral tanpa penjelasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih antara pengalian keluar dan substitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan biaya dua jalan pada satu soal, lalu memilih yang lebih murah beserta alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengalian keluar cocok untuk pangkat rendah</li>
+    <li>Substitusi cocok untuk pangkat tinggi</li>
+    <li>Contoh (x + 1)² dan (x + 1)^{12}</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilihan antara pengalian keluar dan substitusi bergantung pada derajat pangkat. Derajat rendah lebih murah dikalikan keluar, sedangkan derajat tinggi lebih murah disubstitusi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama perkirakan panjang kedua jalan, lalu pilih yang lebih pendek, kemudian periksa hasilnya, misalnya (x + 1)^{12} jelas lebih murah disubstitusi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (x + 1)² cukup dikalikan keluar, sedangkan (x + 1)^{12} memakai substitusi. Latihan: pilih jalan untuk (2x − 1)⁶.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memberi patokan angka pasti; batas pilihan bergantung pada bentuk dan kebiasaan pengerjanya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 14 Subbab B dan menjadi latihan keputusan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.5 perbandingan cara.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan keluar pangkat dua belas karena terbiasa, sehingga pekerjaan berlangsung sangat panjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan hasil substitusi melalui penurunan berantai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil substitusi dengan menurunkannya melalui aturan rantai, lalu menunjukkan kesesuaiannya dengan integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan rantai pada hasil substitusi</li>
+    <li>Munculnya kembali turunan argumen sebagai pengali</li>
+    <li>Contoh pemeriksaan (3x + 1)⁵/15</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil substitusi selalu dapat diperiksa dengan aturan rantai, karena substitusi adalah kebalikan aturan itu. Pemeriksaan menampakkan kembali faktor turunan argumen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil dengan aturan rantai, lalu sederhanakan, kemudian bandingkan dengan integran, misalnya (3x + 1)⁵/15 memberi (3x + 1)⁴.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (3x + 1)⁵/15 diturunkan menjadi (3x + 1)⁴ sehingga lulus pemeriksaan. Latihan: periksa hasil ∫e^{2x−1} dx = e^{2x−1}/2 + C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan aturan rantai lagi; aturan itu sudah dibahas pada Buku 04 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menutup rangkaian pemeriksaan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 pemeriksaan hasil substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hasil tanpa aturan rantai, sehingga faktor turunan argumen tidak ikut diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: substitusi yang mengubah batas domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan substitusi yang mempersempit domain, lalu memutuskan apakah hasilnya tetap sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh substitusi yang menuntut syarat tambahan</li>
+    <li>Perubahan domain pada bentuk akar</li>
+    <li>Keputusan: catat syarat atau pilih jalan lain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian substitusi menuntut syarat tambahan agar dapat dibalik. Syarat itu mempersempit domain, sehingga hasilnya tidak berlaku di seluruh domain asli.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan syarat pembalikan, lalu bandingkan domain asli dengan domain hasil, kemudian catat batasnya, misalnya substitusi pada bentuk akar menuntut nilai tak negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: substitusi u = x² menuntut pemilihan tanda akar ketika dikembalikan ke x, sehingga hasilnya hanya sah pada salah satu selang. Latihan: tentukan syarat pada u = √x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembalikan substitusi trigonometri; hal itu menjadi bahan Buku 11 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menegaskan batas teknik yang dipakai. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 syarat pembalikan substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik substitusi tanpa memeriksa tanda, sehingga hasilnya berlaku hanya pada separuh domain.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Peran Konstanta Integrasi pada Keluarga Kurva</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menelaah konstanta integrasi sebagai satu derajat kebebasan pada keluarga fungsi. Pemahaman ini menjadi dasar penentuan konstanta dari data pada bab berikutnya.</p>
+
+  <details>
+  <summary><h3>A. Satu derajat kebebasan pada setiap antiturunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bahwa setiap antiturunan menambah tepat satu derajat kebebasan, lalu menunjukkan akibatnya pada banyaknya data yang diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu konstanta untuk setiap kali integrasi</li>
+    <li>Dua kali integrasi menghasilkan dua konstanta</li>
+    <li>Contoh integrasi x dua kali berturut-turut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap kali integrasi menambahkan satu konstanta sembarang, sehingga jumlah konstanta sama dengan jumlah integrasi. Karena itu, menetapkan antiturunan secara tunggal memerlukan sejumlah data yang sama banyaknya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung berapa kali integrasi dilakukan, lalu tuliskan konstanta sebanyak itu, kemudian periksa perannya masing-masing, misalnya integrasi x dua kali menghasilkan dua konstanta.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integrasi x dua kali memberi x³/6 + C₁x + C₂, dengan dua konstanta berbeda peran. Latihan: sebutkan banyak konstanta pada integrasi tiga kali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas persamaan diferensial orde tinggi; penyelesaiannya menjadi bahan Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi dasar Bab 17. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 konstanta pada integrasi berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu konstanta untuk dua kali integrasi, sehingga satu derajat kebebasan hilang dan hasilnya tidak umum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Keluarga kurva sebagai satu bentuk dengan banyak salinan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambarkan keluarga antiturunan sebagai salinan sejajar, lalu menjelaskan mengapa anggota keluarga tidak berpotongan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak tegak antaranggotakan keluarga tetap</li>
+    <li>Tidak ada perpotongan antaranggotakan</li>
+    <li>Contoh keluarga x³/3 + C</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Anggota keluarga antiturunan berbeda hanya pada geseran tegak, sehingga jarak tegak antaranggota tetap. Akibatnya dua anggota keluarga tidak pernah berpotongan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar satu anggota, lalu geser tegak sebesar selisih konstanta, kemudian periksa jaraknya, misalnya x³/3 dan x³/3 + 2 selalu berjarak 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: keluarga x³/3 + C untuk C = 0, 2, dan −3 menghasilkan tiga kurva sejajar yang tidak berpotongan. Latihan: tentukan jarak tegak antara x²/2 + 1 dan x²/2 − 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membahas geseran tegak; perubahan bentuk kurva tidak termasuk anggota keluarga yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi bekal Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.1 keluarga kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar anggota keluarga sebagai kurva yang berpotongan, sehingga sifat keluarga antiturunan menjadi tidak konsisten.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memilih anggota keluarga yang memenuhi syarat tambahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan konstanta dari satu syarat tambahan, lalu memeriksa bahwa hasilnya memenuhi syarat itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat satu titik sebagai penentu konstanta</li>
+    <li>Substitusi titik ke bentuk umum</li>
+    <li>Contoh antiturunan 2x yang melalui titik (1, 5)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat tambahan berupa satu titik menetapkan nilai konstanta secara tunggal. Langkahnya adalah menyubstitusi titik itu ke bentuk umum, bukan menebak nilainya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan bentuk umum, lalu substitusi titik yang diketahui, kemudian selesaikan konstantanya, misalnya x² + C melalui (1, 5) memberi C = 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan 2x yang melalui (1, 5) adalah x² + 4. Latihan: tentukan antiturunan 6x yang melalui (2, 10).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas syarat berupa nilai kemiringan; syarat semacam itu memerlukan integrasi kedua pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pratinjau Bab 17. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 penentuan konstanta dari satu titik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menebak konstanta dari gambar tanpa menghitung, sehingga titik yang diketahui tidak benar-benar dipenuhi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Konstanta integrasi pada hasil yang memakai nilai mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan konstanta terpisah pada setiap selang antiturunan yang memuat nilai mutlak, lalu menjelaskan alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu konstanta per selang yang bersambung</li>
+    <li>Kebebasan memilih konstanta berbeda pada selang berbeda</li>
+    <li>Contoh antiturunan 1/x pada dua selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan pada domain terputus boleh memakai konstanta berbeda pada setiap selang. Kebebasan itu berasal dari sifat turunan yang hanya ditentukan di dalam selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi domain menjadi selang bersambung, lalu beri konstanta pada setiap selang, kemudian periksa hasilnya, misalnya 1/x pada (−∞, 0) dan (0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan 1/x ditulis ln|x| + C₁ pada selang negatif dan ln|x| + C₂ pada selang positif. Latihan: tuliskan antiturunan 1/x² pada dua selang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyatuan konstanta melalui syarat sambung; hal itu dibahas pada Bab 12 Subbab B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 konstanta per selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu konstanta untuk dua selang terputus, seolah antiturunan melintasi titik nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Konstanta yang hilang saat hasil diturunkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa penurunan selalu menghapus konstanta, lalu menjelaskan akibatnya pada pemeriksaan hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Turunan konstanta sama dengan nol</li>
+    <li>Akibat: pemeriksaan tidak dapat menemukan nilai konstanta</li>
+    <li>Contoh pemeriksaan pada x² + C</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penurunan menghapus konstanta, sehingga pemeriksaan balik tidak dapat menetapkan nilainya. Konstanta hanya dapat ditentukan melalui syarat tambahan di luar turunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil beserta konstantanya, lalu amati bahwa konstanta hilang, kemudian tetapkan konstanta melalui syarat lain, misalnya x² + C diturunkan menjadi 2x untuk semua C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² + 4 dan x² − 7 sama-sama berturunan 2x, sehingga pemeriksaan balik tidak dapat memilih di antara keduanya. Latihan: jelaskan mengapa C pada x³/3 + C tidak dapat diperiksa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penentuan konstanta dari data terukur; hal itu dibahas pada Bab 17 dan Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menutup rangkaian konstanta. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 konstanta yang hilang pada penurunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pemeriksaan balik dapat membuktikan nilai konstanta, sehingga konstanta yang salah tetap dilaporkan benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: dua antiturunan yang tampak berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa dua hasil yang tampak berbeda dapat sama sampai konstanta, lalu memeriksanya dengan pengurangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selisih dua antiturunan sebagai konstanta</li>
+    <li>Pemeriksaan melalui penurunan selisih</li>
+    <li>Contoh sin²x/2 dan −cos²x/2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua antiturunan fungsi yang sama selalu berbeda dengan konstanta. Pemeriksaan selisihnya menunjukkan hal itu tanpa harus menyamakan bentuk keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kurangkan kedua hasil, lalu turunkan selisihnya, kemudian periksa apakah hasilnya nol, misalnya sin²x/2 ditambah cos²x/2 sama dengan ½.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin²x/2 dan −cos²x/2 berbeda dengan konstanta ½ karena jumlahnya ½. Latihan: periksa kesetaraan −cos 2x/4 dan sin²x/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian identitas trigonometri; identitas yang dipakai ada pada buku trigonometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi latihan penting bagi Bab 20. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 kesetaraan bentuk antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan salah satu hasil pasti salah karena bentuknya berbeda, padahal keduanya sah.</p>
+
+  </details>
+
+</details>
