@@ -1475,3 +1475,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 11: Simetri, Fungsi Ganjil-Genap, dan Integran Bernilai Mutlak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai simetri untuk memotong pekerjaan, lalu menangani nilai mutlak yang menghapus sifat simetri. Keduanya menuntut pembacaan bentuk integran lebih dahulu.</p>
+
+  <details>
+  <summary><h3>A. Fungsi ganjil pada selang simetris</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integran ganjil dan selang simetris, lalu menyimpulkan integralnya nol tanpa menghitung antiturunannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri fungsi ganjil: f(−x) = −f(x)</li>
+    <li>Selang simetris terhadap nol</li>
+    <li>Contoh ∫₋₂² x³ dx dan ∫₋π^π sin x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi ganjil memiliki nilai berlawanan tanda pada titik yang berseberangan terhadap nol. Pada selang simetris, bagian positif dan negatifnya saling menghapus sehingga integralnya nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa paritas fungsinya, lalu periksa keseimbangan selangnya, kemudian simpulkan hasilnya, misalnya x³ pada [−2, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₋₂² x³ dx = 0 dan ∫₋π^π sin x dx = 0. Latihan: hitung ∫₋₃³ x⁵ dx tanpa antiturunan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi yang ganjil hanya pada sebagian selang; fungsi semacam itu tidak memenuhi syarat simetri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi pola bagi Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 integran ganjil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sifat ganjil pada selang tidak simetris, sehingga hasil nolnya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Fungsi genap dan penggandaan separuh selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai sifat fungsi genap untuk menghitung integral pada selang simetris sebagai dua kali integral pada separuh selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri fungsi genap: f(−x) = f(x)</li>
+    <li>Penggandaan integral pada [0, a]</li>
+    <li>Contoh ∫₋₁¹ x² dx dan ∫₋₂² cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi genap memiliki nilai sama pada titik yang berseberangan, sehingga kedua separuh selang memberi sumbangan sama. Integralnya cukup dihitung pada separuh selang lalu digandakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa paritasnya, lalu hitung integral pada separuh selang, kemudian gandakan hasilnya, misalnya x² pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₋₁¹ x² dx = 2∫₀¹ x² dx = 2/3. Latihan: hitung ∫₋₂² x⁴ dx dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi yang bukan ganjil maupun genap; fungsi semacam itu dihitung langsung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pola penghematan kerja. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.2 integran genap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggandakan integral pada selang sembarang, padahal sifat itu hanya berlaku pada selang simetris.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Nilai mutlak yang menghapus simetri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kapan nilai mutlak membatalkan sifat ganjil, lalu memilih cara penanganan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>|f| menjadi genap bila f ganjil</li>
+    <li>Akibat: integral |f| pada selang simetris tidak nol</li>
+    <li>Contoh |x³| dan |sin x|</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai mutlak mengubah tanda negatif menjadi positif, sehingga fungsi ganjil yang diberi nilai mutlak menjadi genap. Sifat ganjil tidak lagi dapat dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama buka nilai mutlaknya, lalu tentukan paritas bentuk hasilnya, kemudian hitung integralnya, misalnya |x³| pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₋₁¹ x³ dx = 0, tetapi ∫₋₁¹ |x³| dx = 1/2. Latihan: hitung ∫₋π^π |sin x| dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai mutlak yang membungkus fungsi bertanda campuran; fungsi semacam itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 12. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.3 nilai mutlak pada integral tentu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan integral nol karena integrannya ganjil, padahal nilai mutlaknya membuatnya genap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memakai simetri untuk memeriksa hasil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil integral dengan membandingkan nilai pada dua selang simetris, lalu menunjukkan ketidaksesuaian bila ada.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan tanda hasil pada selang simetris</li>
+    <li>Kesalahan yang tertangkap oleh pemeriksaan simetri</li>
+    <li>Contoh pemeriksaan pada integran genap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simetri memberi pemeriksaan murah: integran genap harus memberi hasil positif pada selang simetris, sedangkan integran ganjil harus memberi nol. Hasil yang menyimpang menandakan kekeliruan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan paritas integran, lalu tentukan nilai yang seharusnya, kemudian bandingkan dengan hasil hitung, misalnya x² harus positif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil negatif untuk ∫₋₂² x² dx pasti salah karena integrannya genap dan positif. Latihan: periksa hasil ∫₋₁¹ (x³ + x) dx yang dilaporkan 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan pada integran yang tidak simetris; integran semacam itu diperiksa melalui apitan pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan cepat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.2 pemeriksaan melalui simetri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pemeriksaan tanda, sehingga hasil yang mustahil tetap dilaporkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: simetri terhadap titik selain nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggeser peubah agar simetri terhadap titik lain dapat dipakai, lalu menghitung integralnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggeseran untuk memusatkan selang di nol</li>
+    <li>Syarat simetri setelah penggeseran</li>
+    <li>Contoh selang [2, 4] yang dipusatkan di x = 3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simetri dapat dipakai pada selang yang tidak berpusat di nol setelah peubahnya digeser. Setelah penggeseran, sifat ganjil dan genap berlaku seperti biasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik pusat selang, lalu geser peubahnya, kemudian periksa paritas bentuk hasilnya, misalnya selang [2, 4] dipusatkan di 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada selang [2, 4], peubah u = x − 3 memusatkan selang menjadi [−1, 1]. Latihan: pusatkan selang [5, 9] dan tentukan peubah barunya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggeseran yang mengubah bentuk integran secara rumit; bentuk semacam itu dihitung langsung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menjadi latihan penggeseran. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 simetri setelah penggeseran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sifat simetri pada selang yang belum dipusatkan, sehingga kesimpulannya tidak sah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Integran Sepotong dan Titik Pemecah Selang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap integran yang rumusnya berganti di dalam selang. Integralnya dipecah di titik ganti, lalu setiap bagian dihitung dengan rumusnya sendiri.</p>
+
+  <details>
+  <summary><h3>A. Memecah integral di titik ganti rumus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah integral integran sepotong di titik ganti, lalu menghitung setiap bagian secara terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik ganti sebagai batas pemecahan</li>
+    <li>Penjumlahan hasil kedua bagian</li>
+    <li>Contoh integran bernilai x lalu 2x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran sepotong memiliki rumus berbeda pada setiap bagian selang. Integralnya dipecah di titik ganti agar setiap bagian memakai rumus yang berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik ganti, lalu pecah integralnya, kemudian hitung setiap bagian, misalnya integran bernilai x pada [0, 1] dan 2x pada [1, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀² f(x) dx dengan f(x) = x pada [0, 1] dan 2x pada (1, 2] bernilai ½ + 3 = 3,5. Latihan: hitung integral serupa dengan f(x) = x² lalu 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integran sepotong yang memiliki lebih dari dua bagian; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 integran sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu rumus untuk seluruh selang, sehingga bagian yang memakai rumus lain dihitung salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Nilai mutlak sebagai integran sepotong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuka nilai mutlak menjadi rumus sepotong, lalu menghitung integralnya pada selang yang melintasi titik ganti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik nol fungsi dalam sebagai titik ganti</li>
+    <li>Pembukaan nilai mutlak pada dua atau tiga selang</li>
+    <li>Contoh ∫₀³ |x − 1| dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai mutlak setara dengan fungsi sepotong yang berganti tanda di titik nol fungsi dalamnya. Setelah dibuka, integralnya dipecah dengan pola yang sama seperti Subbab A.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol fungsi dalamnya, lalu buka nilai mutlaknya, kemudian pecah integralnya, misalnya |x − 1| berganti di x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀³ |x − 1| dx = ½ + 2 = 2,5. Latihan: hitung ∫₋₁² |x| dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk itu dibuka dari dalam ke luar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.2 nilai mutlak pada integral tentu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuka nilai mutlak tanpa mencari titik nolnya, sehingga batas pemecahan salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Fungsi tangga dan penjumlahan bagian tetap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung integral fungsi tangga sebagai jumlah luas persegi panjang, lalu memeriksanya dengan pemecahan selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi tangga bernilai tetap per bagian</li>
+    <li>Luas persegi panjang sebagai hasil kali nilai dan lebar</li>
+    <li>Contoh fungsi tangga tiga nilai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi tangga tidak berubah di dalam setiap bagian, sehingga integralnya adalah jumlah luas persegi panjang. Cara ini sama dengan pemecahan selang, tetapi lebih cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan nilai dan lebar setiap bagian, lalu hitung luasnya, kemudian jumlahkan, misalnya fungsi bernilai 1, 2, dan 3 pada tiga bagian sama lebar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi bernilai 1, 2, dan 3 pada tiga bagian selebar 1 memberi integral 6. Latihan: hitung integral fungsi tangga dengan lebar bagian berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi tangga dengan tak hingga banyak loncatan; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan silang. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.1 fungsi tangga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan nilai fungsi tanpa mengalikannya dengan lebar bagian, sehingga hasilnya bukan integral.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Titik ganti yang berada di luar selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan bahwa titik ganti di luar selang tidak memerlukan pemecahan, lalu memilih rumus yang berlaku pada seluruh selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan letak titik ganti terhadap selang</li>
+    <li>Satu rumus berlaku bila titik ganti di luar selang</li>
+    <li>Contoh titik ganti di x = 5 pada selang [0, 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila titik ganti berada di luar selang integrasi, seluruh selang memakai satu rumus. Pemecahan yang tidak perlu hanya menambah pekerjaan tanpa mengubah hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan letak titik ganti dengan batas selang, lalu pilih rumus yang berlaku, kemudian hitung tanpa memecah, misalnya titik ganti di x = 5 pada [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada selang [0, 2] dengan titik ganti x = 5, integran memakai rumus cabang pertama sepanjang selang. Latihan: tentukan rumus yang berlaku pada [3, 4] bila titik ganti di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas titik ganti yang tepat berimpit dengan batas; keadaan itu tetap memerlukan pemeriksaan rumus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penghematan kerja. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.2 integran sepotong pada selang terbatas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memecah integral di titik yang berada di luar selang, sehingga muncul batas yang tidak berurutan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan hasil integral sepotong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil integral sepotong melalui apitan dan perbandingan bagian, lalu menunjukkan kekeliruan yang tertangkap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apitan per bagian sebagai pemeriksaan</li>
+    <li>Perbandingan besar sumbangan setiap bagian</li>
+    <li>Contoh pemeriksaan pada integran nilai mutlak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap bagian integral sepotong dapat diapit secara terpisah, sehingga hasil akhirnya mudah diperiksa. Cara ini menangkap kesalahan pada bagian yang sumbangannya kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama apit setiap bagian, lalu jumlahkan apitannya, kemudian bandingkan dengan hasil hitung, misalnya |x − 1| pada [0, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bagian [0, 1] pada ∫₀³ |x − 1| dx paling besar 1, dan hasil totalnya 2,5 sesuai apitan. Latihan: apit ∫₀² f(x) dx untuk f bernilai x lalu x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas apitan yang lebih tajam per bagian; pemecahan lebih halus dapat dipakai bila perlu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi penutup bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 pemeriksaan integral sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil yang berada di luar apitan, sehingga kesalahan pada salah satu bagian tidak terdeteksi.</p>
+
+  </details>
+
+</details>
