@@ -25,3 +25,8 @@ def s(judul, tujuan, poin, definisi, prosedur, contoh, batas, kait, salah, sumbe
 
 def bab(judul, catatan, *subbab):
     return (judul, catatan, list(subbab))
+
+
+def bab_batas(judul, catatan, batas, *subbab):
+    """Bab dengan paragraf "Batas bab" tersendiri (dipakai Buku 15 ke atas)."""
+    return (judul, catatan, batas, list(subbab))

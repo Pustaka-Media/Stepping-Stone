@@ -76,6 +76,9 @@ def render(buku: dict) -> str:
         tulis("<details>")
         tulis(f"<summary><h2>Bab {no}: {esc(bab['judul'])}</h2></summary>")
         tulis("")
+        if bab.get("batas"):
+            tulis(f"<p><strong>Batas bab:</strong> {esc(bab['batas'])}</p>")
+            tulis("")
         tulis(f"<p><strong>Catatan:</strong> {esc(bab['catatan'])}</p>")
         tulis("")
         for pos, sb in enumerate(subbab):
@@ -149,8 +152,10 @@ def main() -> int:
             "catatan_berkas": mentah["catatan_berkas"],
             "daftar_bab_catatan": mentah["daftar_bab_catatan"],
             "bab": [
-                {"judul": j, "catatan": c, "subbab": sb}
-                for (j, c, sb) in mentah["bab"]
+                {"judul": x[0], "catatan": x[1],
+                 "batas": (x[2] if len(x) == 4 else ""),
+                 "subbab": x[-1]}
+                for x in mentah["bab"]
             ],
         }
         masalah = []
