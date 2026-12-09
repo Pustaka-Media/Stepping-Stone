@@ -1181,3 +1181,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Kemonotonan Fungsi Non-Polinomial (Nilai Mutlak dan Pangkat Pecah)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membaca arah kurva fungsi yang turunannya tidak selalu ada: nilai mutlak, pangkat pecah, dan gabungannya. Kerjanya memecah domain pada titik tak terturunkan, lalu menetapkan arah pada setiap penggal tanpa menghapus titik itu dari gambar.</p>
+
+  <details>
+  <summary><h3>A. Memecah domain pada titik nol nilai mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah domain fungsi bermuatan nilai mutlak pada titik nolnya, lalu menuliskan rumus tanpa tanda mutlak pada setiap penggal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan nilai mutlak sebagai dua aturan tanpa tanda mutlak</li>
+    <li>Penetapan titik nol sebagai titik pemecah selang</li>
+    <li>Contoh f(x) = |x − 2| yang terpecah di x = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik nol nilai mutlak adalah bilangan yang membuat isi nilai mutlak sama dengan nol. Di kiri titik itu isinya negatif sehingga tanda mutlak diganti tanda kurang, dan di kanan isinya positif sehingga tanda mutlak dapat dihilangkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol isi nilai mutlak, lalu tulis rumus fungsi tanpa tanda mutlak pada tiap sisi titik itu, kemudian turunkan setiap rumus penggal, misalnya f(x) = |x − 2| menjadi −x + 2 untuk x < 2 dan x − 2 untuk x ≥ 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x² − 4| terpecah di x = −2 dan x = 2 sehingga menjadi x² − 4 di luar selang itu dan −x² + 4 di dalamnya. Latihan: tulis f(x) = |2x + 6| tanpa tanda mutlak pada kedua penggalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemecahan ini hanya menyiapkan penurunan; penggolongan tuntas titik tak terturunkan sudah dibahas pada Buku 04 Bab 12 dan penggambaran bentuk sudutnya pada Buku 02 Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penulisan sepotong dari Buku 01 Bab 18 dan menjadi bahan Subbab B sampai D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), lampiran nilai mutlak dan penggunaannya pada turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan fungsi tanpa memecah tanda mutlak lebih dahulu, sehingga tanda turunannya hilang dan arah kurva di salah satu penggal terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kemonotonan fungsi berpangkat pecah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan selang naik dan turun fungsi berpangkat pecah, termasuk penggal tempat turunannya tidak terdefinisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan fungsi berpangkat pecah seperti x^{2/3} dan x^{3/2}</li>
+    <li>Titik ujung domain yang menjadi titik pemecah selang</li>
+    <li>Contoh f(x) = x^{2/3} yang turun di kiri nol dan naik di kanannya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pangkat pecah adalah pangkat berbentuk p/q. Turunannya memuat pangkat negatif, sehingga di titik nol fungsi itu turunannya tidak terdefinisi walaupun fungsinya tetap kontinu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan domain fungsi, lalu turunkan dan tulis titik tempat turunannya tidak terdefinisi, kemudian tentukan tanda turunan pada tiap penggal, misalnya f(x) = x^{2/3} memberi f′(x) = (2/3)x^{−1/3} yang negatif untuk x < 0 dan positif untuk x > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x^{2/3} turun pada (−∞, 0] dan naik pada [0, ∞) sehingga titik nolnya adalah minimum, sedangkan f(x) = x^{1/3} naik di kedua penggal. Latihan: tentukan selang naik dan turun f(x) = (x − 1)^{2/3}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada pangkat pecah dengan penyebut kecil; penggolongan titik tak terturunkan sudah dibahas pada Buku 04 Bab 12, dan titik beloknya pada Bab 4 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan pangkat dari Buku 04 Bab 2 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 kemonotonan fungsi berpangkat pecah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus titik nol dari domain karena turunannya tidak ada di sana, sehingga minimumnya hilang dari gambar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Gabungan nilai mutlak dengan fungsi lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan arah kurva fungsi yang memuat nilai mutlak dikali, dibagi, atau ditambah fungsi lain, dengan memecah dan memeriksa tiap penggal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = |x| + x² dan f(x) = |x| e^x</li>
+    <li>Penurunan tiap penggal secara terpisah beserta pemeriksaan titik sambungnya</li>
+    <li>Kesimpulan arah kurva yang dapat berbeda di kedua penggal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gabungan nilai mutlak adalah fungsi yang memuat tanda mutlak bersama fungsi lain. Arahnya ditetapkan per penggal, dan titik sambungnya diperiksa secara sepihak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah fungsi pada titik nol isi nilai mutlak, lalu turunkan setiap penggal dengan aturan yang sesuai, kemudian bandingkan kemiringan sepihak di titik sambung, misalnya f(x) = |x| + x² menurun di kiri nol dan menaik di kanannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x| + x² mempunyai minimum di x = 0 dengan kedua penggal naik menjauh dari titik itu; f(x) = |x| e^x mempunyai kemiringan −1 dari kiri dan 1 dari kanan di x = 0. Latihan: tentukan arah f(x) = |x − 1| (x + 2) pada kedua penggalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua penggal; gabungan dengan lebih dari satu tanda mutlak dipecah berulang dengan pola yang sama, dan bentuk grafiknya dipinjamkan ke Buku 02 Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A dan B dan menjadi bahan pemeriksaan titik sambung pada Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 fungsi dengan titik sambung tajam pada sketsa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan gabungan tanpa memecah tanda mutlak, sehingga hanya satu penggal yang terwakili dan kesimpulannya salah untuk penggal lain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan titik sambung tanpa turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa perilaku fungsi di titik sambung yang tidak terturunkan dengan membandingkan kemiringan sepihak dan nilai fungsi di sekitarnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perhitungan kemiringan sepihak kiri dan kanan di titik sambung</li>
+    <li>Pembedaan sudut tajam dari sambungan halus dan dari loncatan</li>
+    <li>Contoh f(x) = |x| yang bersambung tetapi bersudut tajam</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik sambung adalah titik tempat rumus fungsi berganti. Di titik itu fungsi dapat bersambung tetapi bersudut tajam, sehingga turunannya tidak ada dan pemeriksaan memakai kemiringan sepihak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai fungsi dari kedua rumus di titik sambung untuk memeriksa kesambungan, lalu hitung kemiringan sepihak kiri dan kanan, kemudian bandingkan hasilnya, misalnya f(x) = |x| bersambung di x = 0 dengan kemiringan −1 dan 1 sehingga membentuk sudut tajam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x| bersambung di x = 0 tetapi kemiringan sepihaknya berbeda, sedangkan f(x) = x² bersambung dan halus karena kedua kemiringan sepihaknya nol. Latihan: periksa kesambungan dan kemiringan sepihak f(x) = |x| + x di x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya menetapkan sifat di titik sambung; penggolongan tuntas ketakterturunan menjadi isi Buku 04 Bab 12, dan pemeriksaan kekontinuan secara umum pada Buku 03 Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup pemeriksaan titik tak terturunkan dan menyiapkan gambar ruas pada Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 titik tempat turunan tidak ada.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak kontinu hanya karena turunannya tidak ada di titik sambung, padahal fungsi seperti nilai mutlak tetap kontinu di sana.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang naik di kedua penggal tetapi tidak naik di seluruh domainnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang naik pada setiap penggal namun tetap tidak naik pada gabungan penggalnya karena ada loncatan turun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi sepotong dengan loncatan turun di titik sambung</li>
+    <li>Perbandingan nilai fungsi di sekitar titik sambung</li>
+    <li>Kesimpulan bahwa kesimpulan kemonotonan berlaku per penggal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Naik per penggal berarti pada setiap penggal fungsi naik, sedangkan kesimpulan seluruh domain menuntut perbandingan semua pasangan titik, termasuk pasangan yang terpisah titik sambung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan penggal dan arahnya masing-masing, lalu bandingkan nilai fungsi tepat di kiri dan kanan titik sambung, kemudian simpulkan keseluruhan, misalnya fungsi yang naik landai lalu meloncat turun pada x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi yang bernilai x untuk x < 1 dan x + 2 untuk x ≥ 1 naik pada setiap penggal dan juga naik pada seluruh domain, berbeda dari fungsi dengan loncatan turun yang bernilai x untuk x < 1 dan x − 3 untuk x ≥ 1. Latihan: susun satu contoh yang naik per penggal tetapi tidak naik pada seluruh domainnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada contoh penyangkal; perlakuan fungsi sepotong secara umum sudah dibahas pada Buku 02 Bab 5, dan pembuktian teorema kemonotonan menjadi bahan Buku 08 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dengan pesan Bab 3 Subbab E dalam bentuk yang lebih konkret. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 kemonotonan pada fungsi sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan kesimpulan dua penggal menjadi satu, sehingga fungsi dengan loncatan turun disebut naik pada seluruh domainnya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Ekstrem Fungsi Trigonometri dan Periodik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan letak puncak dan lembah kurva berosilasi beserta jumlahnya yang umumnya tak berhingga. Karena itu pertanyaan yang dijawab bukan “berapa nilai terbaik” seperti pada Buku 05 Bab 6, melainkan “bagaimana pola puncak dan lembahnya tersebar” sepanjang domain.</p>
+
+  <details>
+  <summary><h3>A. Pola titik kritis berulang fungsi sinus dan kosinus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan seluruh titik kritis fungsi sinus dan kosinus dalam satu rumus berindeks, lalu menyebutkan pola jaraknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan x = π/2 + kπ sebagai seluruh titik kritis sin x</li>
+    <li>Jarak tetap antar-titik kritis sebesar π</li>
+    <li>Pergantian jenis ekstrem secara teratur sepanjang domain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik kritis berulang adalah titik kritis yang muncul kembali setiap satu periode atau setiap setengah periode. Pada sin x titik kritisnya x = π/2 + kπ dengan k bilangan bulat, sehingga jaraknya tetap π.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsinya dan selesaikan f′(x) = 0 secara umum dengan penanda k, lalu tentukan jarak antar-jawabannya, kemudian periksa pergantian jenisnya, misalnya sin x memberi cos x = 0 pada x = π/2 + kπ dengan maksimum pada k genap dan minimum pada k ganjil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik kritis sin x berada di π/2, 3π/2, 5π/2, dan seterusnya, dengan maksimum di π/2 + 2kπ dan minimum di 3π/2 + 2kπ. Latihan: tuliskan seluruh titik kritis cos x beserta jenisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penulisan pola ini hanya untuk fungsi dengan sudut tunggal tanpa geseran; fungsi bersudut ganda atau bergeser diselesaikan pada Subbab B, dan pembatasan ke satu periode untuk keperluan optimasi sudah dibahas pada Buku 05 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan trigonometri Buku 04 Bab 6 dan menjadi bahan Subbab B sampai D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 ekstrem fungsi trigonometri sepanjang domain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan satu titik kritis saja lalu menganggapnya satu-satunya, sehingga pola puncak dan lembahnya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Periode, geseran, dan sudut ganda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan periode dan titik kritis fungsi trigonometri bersudut ganda atau bergeser dengan menyesuaikan rumus pola titik kritisnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Periode fungsi sin(bx) sebesar 2π/b</li>
+    <li>Penyesuaian titik kritis menjadi x = (π/2 + kπ)/b</li>
+    <li>Pengaruh geseran fasa terhadap letak puncak tanpa mengubah jumlahnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode adalah panjang selang terkecil tempat pola fungsi berulang. Untuk sin(bx) periodenya 2π/b, sehingga jarak antar-titik kritisnya menjadi π/b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan b pada sudut bx, lalu hitung periode 2π/b, kemudian sesuaikan rumus titik kritis dengan membagi seluruh jawaban oleh b, misalnya sin(2x) mempunyai titik kritis x = π/4 + kπ/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = sin(2x) mempunyai titik kritis di π/4, 3π/4, 5π/4, dan seterusnya dengan jarak π/2, sedangkan f(x) = sin(x − π/3) berpuncak di 5π/6 + 2kπ. Latihan: tentukan seluruh titik kritis f(x) = cos(3x) beserta periodenya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada sudut linear dalam x; sudut yang memuat x² atau fungsi lain tidak lagi periodik sederhana dan tidak dibahas di sini, sedangkan penggambaran gelombangnya sudah dibangun pada Buku 02 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai bahan periode Buku 02 Bab 14 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.3 ekstrem fungsi trigonometri bersudut ganda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi titik kritis dengan b dua kali, sehingga letak puncaknya menjadi dua kali lebih rapat daripada yang seharusnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Nilai ekstrem fungsi trigonometri gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai terbesar dan terkecil fungsi trigonometri gabungan beserta letaknya, lalu memeriksa hasilnya dengan amplitudo gabungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan fungsi gabungan seperti a sin bx + c cos bx</li>
+    <li>Penyelesaian tan(bx) = a/c untuk titik kritisnya</li>
+    <li>Pemeriksaan hasil dengan amplitudo √(a² + c²)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi gabungan a sin bx + c cos bx mempunyai nilai terbesar √(a² + c²) dan terkecil −√(a² + c²), dengan titik puncaknya memenuhi tan(bx) = a/c.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsi gabungan, lalu selesaikan persamaan titik kritisnya, kemudian hitung nilai fungsi di titik itu dan bandingkan dengan amplitudo gabungan, misalnya 3 sin x + 4 cos x memberi amplitudo 5 dengan puncak di tan x = 3/4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 3 sin x + 4 cos x mempunyai nilai terbesar 5 dan terkecil −5, dengan titik puncaknya x ≈ 0,6435 + 2kπ. Latihan: tentukan nilai terbesar dan terkecil f(x) = 5 sin(2x) − 12 cos(2x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada dua suku bersudut sama; penjumlahan tiga suku atau sudut berbeda memerlukan alat lain dan tidak dibahas di sini, sedangkan amplitudo gabungan yang sama dipakai pada Buku 05 Bab 6 Subbab C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas Subbab A dan B ke fungsi gabungan dan menyiapkan gambar gelombangnya. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 nilai ekstrem fungsi trigonometri gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan amplitudo kedua suku sehingga nilai terbesar dikira 7, padahal amplitudo gabungannya 5.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menggambar satu periode lengkap dengan penandanya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar satu periode lengkap fungsi trigonometri beserta seluruh titik penandanya, lalu menyatakan bahwa pola itu berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penandaan lima titik penting dalam satu periode: titik potong, puncak, dan lembah</li>
+    <li>Pemeriksaan simetri gelombang terhadap titik tengahnya</li>
+    <li>Pernyataan pengulangan pola pada periode berikutnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu periode lengkap adalah potongan grafik sepanjang satu periode dasar. Lima titik penting di dalamnya cukup untuk menggambar bentuk gelombang dengan benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai titik potong sumbu, puncak, dan lembah dalam satu periode, lalu gambar gelombang yang menghubungkan titik itu, kemudian ulangi pola yang sama pada periode berikutnya, misalnya sin x pada [0, 2π] melalui 0 di 0, π, dan 2π serta puncak di π/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu periode f(x) = 2 sin x tercapai dari 0 sampai 2π dengan puncak 2 di π/2 dan lembah −2 di 3π/2. Latihan: gambar satu periode f(x) = cos(2x) beserta lima titik pentingnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggambaran transformasi lengkap beserta amplitudo dan fasa sudah dibangun pada Buku 02 Bab 14; bab ini hanya menambahkan penanda titik kritis yang diperoleh dari turunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penanda titik kritis Subbab A dan menjadi bahan gambar gelombang pada Bab 5. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 sketsa fungsi trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar lebih dari satu periode pada satu skala rapat, sehingga bentuk gelombangnya tampak sebagai garis tebal tanpa puncak yang jelas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang hampir periodik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang tampak berulang tetapi tidak benar-benar periodik, lalu menjelaskan cara membedakannya dari fungsi periodik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = sin x + sin(1,1x) yang polanya bergeser terus</li>
+    <li>Contoh f(x) = x + sin x yang naik tanpa berulang</li>
+    <li>Pemeriksaan periodisitas melalui syarat f(x + T) = f(x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi hampir periodik adalah fungsi yang tampak berosilasi seperti fungsi periodik, tetapi tidak memenuhi syarat f(x + T) = f(x) untuk satu T tetap. Contohnya penjumlahan dua fungsi sinus dengan perbandingan periode yang bukan bilangan bulat sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah ada T tetap yang memenuhi syarat periodisitas untuk semua x, lalu bila tidak ada periksa apakah fungsi naik secara keseluruhan, kemudian simpulkan sifatnya, misalnya x + sin x naik tegas karena turunannya 1 + cos x tidak pernah negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x + sin x naik tegas pada seluruh garis bilangan walaupun turunannya nol di setiap x = π + 2kπ, sehingga tidak periodik; f(x) = sin x + sin(1,1x) bergeser terus tanpa mengulang pola. Latihan: periksa apakah f(x) = sin²x periodik dan tentukan periodenya bila ada.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua contoh; teori fungsi hampir periodik berada di luar cakupan rumpun ini, dan pemeriksaan naik tegas memakai bahan Bab 3 Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dengan membedakan pola berulang dari pola yang hanya tampak berulang, pesan yang dipakai pada Bab 17. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 catatan tentang fungsi berosilasi yang tidak periodik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi periodik dari gambar yang memuat dua atau tiga gelombang, padahal polanya dapat bergeser sedikit demi sedikit.</p>
+
+  </details>
+
+</details>
