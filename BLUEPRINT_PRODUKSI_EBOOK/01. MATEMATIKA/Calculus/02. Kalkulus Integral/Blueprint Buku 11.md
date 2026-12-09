@@ -1916,3 +1916,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 14: Strategi Memilih Teknik Integrasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun hierarki pemilihan teknik. Teknik yang sudah dibahas tidak dipakai sembarang, melainkan dipilih berdasarkan bentuk integran dan biaya pekerjaannya.</p>
+
+  <details>
+  <summary><h3>A. Hierarki: sederhanakan, substitusi, parsial, baru khusus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan hierarki pemilihan teknik pada integran yang belum dikenal, lalu menjelaskan alasan setiap langkah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan empat tingkat pemilihan</li>
+    <li>Alasan menunda teknik khusus</li>
+    <li>Contoh 2x/(x² + 1) dan x eˣ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hierarki pemilihan menyusun teknik dari yang paling murah ke yang paling mahal. Teknik khusus baru dipakai setelah tingkat sebelumnya gagal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sederhanakan integrannya, lalu coba substitusi, kemudian parsial, baru teknik khusus, misalnya 2x/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2x/(x² + 1) selesai dengan substitusi, sedangkan x eˣ memerlukan parsial. Latihan: pilih tingkat pertama untuk x²/(x³ + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan melalui perangkat lunak; hierarki ini dipakai untuk perhitungan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 13. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 hierarki pemilihan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat ke teknik khusus, sehingga pekerjaan menjadi panjang padahal substitusi biasa sudah cukup.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengenali bentuk dasar yang sudah selesai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilah integran yang langsung termasuk bentuk dasar, lalu menyelesaikannya tanpa teknik tambahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk pangkat, eksponen, dan trigonometri dasar</li>
+    <li>Bahaya mencari teknik pada bentuk yang sudah selesai</li>
+    <li>Contoh ∫x³ dx dan ∫cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran sudah termasuk bentuk dasar dan tidak memerlukan teknik khusus. Menambahkan teknik pada bentuk semacam itu hanya memperpanjang pekerjaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bentuk dasarnya, lalu integrasikan langsung, kemudian periksa hasilnya, misalnya x³ dan cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³ selesai dengan aturan pangkat, dan cos x selesai dengan bentuk dasar trigonometri. Latihan: tentukan bentuk dasar untuk 1/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integran yang tampak rumit tetapi sebenarnya bentuk dasar setelah disederhanakan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan pertama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 pemeriksaan bentuk dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai parsial pada bentuk dasar, sehingga hasilnya benar tetapi jalannya tidak efisien.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membedakan integran yang menuntut beberapa teknik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integran yang menuntut lebih dari satu teknik, lalu menyusun urutan pemakaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x arctan x dan ln x/x²</li>
+    <li>Urutan teknik pada satu integran</li>
+    <li>Pemeriksaan di antara langkah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran menuntut dua teknik berurutan. Urutan pemakaiannya menentukan panjang pekerjaan, dan pemeriksaan di antara langkah mencegah kesalahan menumpuk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan teknik pertama, lalu periksa hasil antara, kemudian terapkan teknik kedua, misalnya x arctan x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x arctan x diselesaikan dengan parsial lebih dahulu, lalu sisa integrannya memerlukan pecahan parsial. Latihan: susun urutan untuk ln x/x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas urutan yang lebih dari tiga teknik; prinsipnya sama, yaitu periksa di setiap langkah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan urutan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 beberapa teknik berurutan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunda pemeriksaan hasil antara, sehingga kesalahan pada langkah pertama terbawa ke hasil akhir.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tabel keputusan berdasarkan bentuk integran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai tabel keputusan untuk memilih teknik, lalu mencatat alasan pemilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk integran sebagai pintu masuk tabel</li>
+    <li>Alasan pencatatan pilihan teknik</li>
+    <li>Contoh empat integran yang berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel keputusan memetakan bentuk integran ke teknik yang paling mungkin berhasil. Pencatatan alasan pilihan membantu pembaca meninjau kembali keputusannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama golongkan bentuk integrannya, lalu pilih teknik dari tabel, kemudian catat alasannya, misalnya empat integran berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil kali polinomial dan eksponen masuk parsial, sedangkan hasil bagi polinomial masuk pecahan parsial. Latihan: golongkan sin x/x dan x sin x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memuat tabel sebagai hafalan; tabel dipakai sebagai alat bantu berpikir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi ringkasan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 tabel keputusan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tabel tanpa memeriksa bentuk integrannya, sehingga pilihan tekniknya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: integran yang tidak tertutup sama sekali</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integran yang tidak memiliki antiturunan dasar, lalu memilih jalan pendekatan atau menyatakan batasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh e^{−x²} dan sin x/x</li>
+    <li>Perbedaan tidak tertutup dan tidak terintegralkan</li>
+    <li>Pilihan: deret, numerik, atau fungsi khusus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran tidak memiliki antiturunan dalam fungsi dasar. Pengenalan dini terhadap keadaan itu mencegah pekerjaan tanpa akhir, dan jalan pendekatan menjadi pilihan yang jujur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah bentuknya termasuk yang dikenal tidak tertutup, lalu pilih jalan pendekatan, kemudian nyatakan batasnya, misalnya e^{−x²}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^{−x²} dan sin x/x tidak tertutup, tetapi tetap dapat dihitung secara numerik. Latihan: tentukan status ∫e^{−x}² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret pangkat secara rinci; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 integran tak tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap integran yang tidak tertutup sebagai salah hitung, sehingga pekerjaan diulang tanpa hasil.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Integral Tabel dan Pencocokan Bentuk Baku</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan penggunaan tabel integral secara bertanggung jawab. Pencocokan bentuk baku menuntut penyesuaian peubah, bukan sekadar menyalin rumus.</p>
+
+  <details>
+  <summary><h3>A. Membaca tabel integral dengan benar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca entri tabel beserta syarat berlakunya, lalu memeriksa kesesuaiannya dengan integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat yang menyertai setiap entri</li>
+    <li>Pemeriksaan kesesuaian bentuk</li>
+    <li>Contoh entri untuk bentuk kuadrat di penyebut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap entri tabel integral berlaku dengan syarat tertentu. Membaca syarat itu sama pentingnya dengan membaca rumusnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca rumus dan syaratnya, lalu periksa kesesuaian dengan integran, kemudian terapkan, misalnya bentuk kuadrat di penyebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: entri ∫dx/(x² + a²) = (1/a) arctan(x/a) + C mensyaratkan a tidak nol. Latihan: sebutkan syarat entri ∫dx/√(a² − x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memuat tabel lengkap; tabel dipakai sebagai rujukan di luar buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.6 tabel integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai entri tanpa memeriksa syaratnya, sehingga hasilnya tidak berlaku pada nilai parameter tertentu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penyesuaian peubah sebelum mencocokkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyesuaikan integran agar cocok dengan entri tabel, lalu menyelesaikan integrasinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penskalaan dan penggeseran peubah</li>
+    <li>Penyusunan bentuk baku</li>
+    <li>Contoh ∫dx/(4x² + 9)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian besar integran tidak langsung cocok dengan tabel. Penskalaan atau penggeseran peubah menyusunnya menjadi bentuk baku entri yang tersedia.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan integrannya dalam bentuk baku, lalu cocokkan dengan entri, kemudian terapkan, misalnya 4x² + 9.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(4x² + 9) = (1/6) arctan(2x/3) + C setelah penyusunan bentuk baku. Latihan: kerjakan ∫dx/(9x² + 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pencocokan dengan bantuan perangkat lunak; pencocokan tangan menjadi tujuan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi keterampilan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.6 penyesuaian peubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencocokkan tanpa penyesuaian peubah, sehingga faktor skala pada hasilnya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menggabungkan tabel dengan substitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai substitusi lebih dahulu, lalu mencocokkan hasilnya dengan entri tabel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi untuk menghasilkan bentuk baku</li>
+    <li>Pencocokan setelah substitusi</li>
+    <li>Contoh ∫x dx/√(1 − x⁴)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran mencapai bentuk baku hanya setelah substitusi. Tabel dipakai pada tahap akhir, bukan pada bentuk aslinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama substitusikan bagian yang sesuai, lalu cocokkan hasilnya dengan tabel, kemudian kembalikan, misalnya x dx/√(1 − x⁴).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x dx/√(1 − x⁴) = ½ arcsin(x²) + C setelah substitusi u = x². Latihan: kerjakan ∫x dx/(1 + x⁴).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas substitusi ganda; bentuk itu diselesaikan bertahap dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 1 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 tabel dengan substitusi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencocokkan bentuk asli dengan tabel, padahal bentuk bakunya baru muncul setelah substitusi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa hasil pencocokan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil pencocokan tabel melalui penurunan, lalu menunjukkan kesesuaiannya dengan integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan hasil dengan aturan rantai</li>
+    <li>Pemeriksaan faktor skala</li>
+    <li>Contoh pemeriksaan pada Subbab B</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil pencocokan tabel mudah kehilangan faktor skala. Penurunan hasilnya memperlihatkan apakah faktor itu sudah benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasilnya, lalu sederhanakan, kemudian bandingkan dengan integran, misalnya hasil Subbab B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil (1/6) arctan(2x/3) diturunkan menghasilkan 1/(4x² + 9). Latihan: periksa hasil ∫dx/(9x² + 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui nilai numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi pemeriksaan wajib. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemeriksaan hasil tabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hasil tanpa memperhatikan faktor skala, sehingga hasil yang keliru tetap lolos.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: entri tabel yang tidak berlaku pada selang tertentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan selang berlaku suatu entri, lalu menyesuaikan hasilnya bila diperlukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat selang pada entri berakar</li>
+    <li>Akibat pemakaian di luar selang</li>
+    <li>Contoh ∫dx/√(x² − 4)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian entri tabel hanya berlaku pada selang tertentu, misalnya bentuk berakar dengan argumen positif. Di luar selang itu, hasilnya harus ditulis dengan tanda atau bentuk lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa selang berlakunya, lalu sesuaikan hasilnya, kemudian catat batasnya, misalnya x² − 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/√(x² − 4) = ln|x + √(x² − 4)| + C berlaku untuk |x| lebih dari 2. Latihan: tentukan selang berlakunya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyesuaian melalui bilangan kompleks; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.6 selang berlaku entri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai entri di luar selang berlakunya, sehingga hasilnya tidak sah untuk sebagian nilai x.</p>
+
+  </details>
+
+</details>
