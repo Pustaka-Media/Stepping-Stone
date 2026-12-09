@@ -28,7 +28,7 @@ BAB = bab(
         "sedangkan kurva yang benar tetapi disimpulkan salah berasal dari kesalahan penyimpulan. Latihan: "
         "tentukan sumber kesalahan pada sebuah sketsa yang memuat cabang di daerah terlarang.",
         "Pembahasan hanya memetakan kesalahan pada tingkat analisis kualitatif; kesalahan pada aturan "
-        "diferensiasi itu sendiri sudah dibahas pada Buku 04 Bab 19.",
+        "diferensiasi itu sendiri sudah dibahas pada Buku 04 Bab 17.",
         "Subbab ini merangkum Bab 1 sampai Bab 17 dan menjadi peta bagi Subbab B sampai G.",
         "Memperbaiki gambar tanpa melacak sumber kesalahannya, sehingga kesalahan yang sama muncul lagi "
         "pada soal berikutnya.",

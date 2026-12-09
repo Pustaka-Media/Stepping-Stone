@@ -26,7 +26,7 @@ BAB = bab(
         "sedangkan nilai sebenarnya 2,02485. Latihan: hampiri √(9,2) dengan cara yang sama.",
         "Pembahasan hanya sampai hampiran orde satu; hampiran kuadrat dan kubik menjadi isi Bab 11, dan deret "
         "umum beserta sisanya menjadi milik Buku 32.",
-        "Subbab ini memakai garis singgung Buku 04 Bab 13 dan menjadi dasar Subbab B sampai E.",
+        "Subbab ini memakai garis singgung Buku 04 Bab 4 dan menjadi dasar Subbab B sampai E.",
         "Memakai titik sentuh yang jauh dari titik hitung, sehingga selisihnya besar dan hampirannya tidak "
         "lagi memadai.",
         "Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 hampiran "

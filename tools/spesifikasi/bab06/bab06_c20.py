@@ -155,7 +155,7 @@ BAB = bab(
         "karena titik itu hanya lubang, dan perbaikannya cukup mengganti garis itu dengan bulatan kosong. "
         "Latihan: perbaiki sketsa yang menempatkan maksimum x e^{−x²} di x = −1/√2.",
         "Pembahasan berhenti pada tiga jenis kegagalan; kegagalan yang berasal dari kesalahan aturan "
-        "diferensiasi sudah dibahas pada Buku 04 Bab 19.",
+        "diferensiasi sudah dibahas pada Buku 04 Bab 17.",
         "Subbab ini menutup buku dengan menegaskan bahwa verifikasi adalah bagian pekerjaan, bukan "
         "tambahan di akhir.",
         "Mengulang seluruh analisis setiap kali menemukan satu kegagalan, sehingga waktunya habis dan "

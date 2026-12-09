@@ -180,7 +180,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai hampiran orde satu; hampiran kuadrat dan kubik menjadi isi Bab 11, dan deret umum beserta sisanya menjadi milik Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai garis singgung Buku 04 Bab 13 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 hampiran linear.</p>
+  <p>Subbab ini memakai garis singgung Buku 04 Bab 4 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai titik sentuh yang jauh dari titik hitung, sehingga selisihnya besar dan hampirannya tidak lagi memadai.</p>
 

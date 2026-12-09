@@ -2586,7 +2586,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: kurva yang naik di tempat yang seharusnya turun berasal dari kesalahan penurunan, sedangkan kurva yang benar tetapi disimpulkan salah berasal dari kesalahan penyimpulan. Latihan: tentukan sumber kesalahan pada sebuah sketsa yang memuat cabang di daerah terlarang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan hanya memetakan kesalahan pada tingkat analisis kualitatif; kesalahan pada aturan diferensiasi itu sendiri sudah dibahas pada Buku 04 Bab 19.</p>
+  <p>Pembahasan hanya memetakan kesalahan pada tingkat analisis kualitatif; kesalahan pada aturan diferensiasi itu sendiri sudah dibahas pada Buku 04 Bab 17.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini merangkum Bab 1 sampai Bab 17 dan menjadi peta bagi Subbab B sampai G. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 daftar kekeliruan lazim pada penggambaran kurva.</p>
   <h4>Kesalahan umum</h4>
@@ -3104,7 +3104,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: sketsa (x² − 4)/(x² − x − 2) yang menggambar asimtot tegak di x = 2 gagal verifikasi karena titik itu hanya lubang, dan perbaikannya cukup mengganti garis itu dengan bulatan kosong. Latihan: perbaiki sketsa yang menempatkan maksimum x e^{−x²} di x = −1/√2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan berhenti pada tiga jenis kegagalan; kegagalan yang berasal dari kesalahan aturan diferensiasi sudah dibahas pada Buku 04 Bab 19.</p>
+  <p>Pembahasan berhenti pada tiga jenis kegagalan; kegagalan yang berasal dari kesalahan aturan diferensiasi sudah dibahas pada Buku 04 Bab 17.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menutup buku dengan menegaskan bahwa verifikasi adalah bagian pekerjaan, bukan tambahan di akhir. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 pemeriksaan hasil terhadap asal hitungannya.</p>
   <h4>Kesalahan umum</h4>
