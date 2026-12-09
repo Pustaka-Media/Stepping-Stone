@@ -1475,3 +1475,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 11: Aplikasi Optimasi dalam Fisika: Waktu dan Lintasan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengoptimalkan waktu tempuh, bukan jarak, sehingga lintasan terpendek belum tentu tercepat. Prinsip Fermat dari Bab 8 dipakai kembali di sini untuk dua medium, dan masalah brakistokron diperkenalkan sebagai batas kemampuan alat turunan biasa. Mekanika gerak itu sendiri, yaitu hubungan posisi, kecepatan, dan percepatan, sudah dibangun pada cabang Fisika dan tidak diulang.</p>
+
+  <details>
+  <summary><h3>A. Waktu tempuh sebagai fungsi posisi titik persinggahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun waktu tempuh sebuah perjalanan dua tahap sebagai fungsi satu peubah dan menentukan posisi persinggahan yang membuat total waktunya paling singkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan t(x) = jarak dibagi kecepatan untuk tiap tahap perjalanan</li>
+    <li>Contoh perahu yang menyeberang sungai lalu berjalan di tepian</li>
+    <li>Penyelesaian t′(x) = 0 beserta pemeriksaan titik ujung rute</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu tempuh satu tahap adalah panjang lintasan dibagi kecepatan pada tahap itu. Total waktu tempuh adalah jumlah waktu seluruh tahap, dan bila rute melalui satu titik persinggahan berjarak x, total waktu itu menjadi fungsi t(x).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar rute dan beri lambang x pada posisi persinggahan, lalu tulis panjang tiap tahap dengan rumus Pythagoras, kemudian bagi dengan kecepatan masing-masing dan jumlahkan, misalnya perahu 3 km dari tepian dengan kecepatan 5 km/jam dan jalan kaki 4 km/jam sepanjang 8 km memberi t(x) = √(9 + x²)/5 + (8 − x)/4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: t(x) = √(9 + x²)/5 + (8 − x)/4 memberi t′(x) = x/(5√(9 + x²)) − 1/4 sehingga x = 1 km, dengan t(1) = 2,061 jam; bandingkan t(0) = 2,600 jam dan t(8) = 2,475 jam. Latihan: tentukan x terbaik bila kecepatan perahu 4 km/jam dan kecepatan jalan kaki 5 km/jam pada rute yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada kecepatan tetap di tiap tahap dan rute dengan satu titik persinggahan; kecepatan yang berubah dan persinggahan lebih dari satu tidak diselesaikan dengan turunan biasa, dan perilaku gerak yang melahirkan kecepatan itu menjadi bahan cabang Fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai prinsip Fermat dari Bab 8 Subbab C dan rumus jarak dari Buku 01 Bab 8, lalu hasilnya dipakai Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh perjalanan dua tahap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meminimumkan panjang lintasan total padahal yang dioptimalkan adalah waktu, sehingga rute yang lebih pendek tetapi lebih lambat justru terpilih.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Hukum Snellius sebagai hasil optimasi waktu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hubungan sinus sudut datang dan sudut bias dari syarat waktu tempuh minimum, lalu menyatakan bentuk hukum Snellius yang diperoleh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan waktu tempuh lintasan cahaya melalui dua medium dengan kecepatan berbeda</li>
+    <li>Penurunan syarat sin θ₁/v₁ = sin θ₂/v₂ dari turunan waktu terhadap posisi</li>
+    <li>Pembacaan indeks bias n = c/v sebagai bentuk baku hukum Snellius</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hukum Snellius menyatakan sin θ₁/sin θ₂ = v₁/v₂ = n₂/n₁, dengan θ sudut terhadap garis normal bidang batas. Hukum ini merupakan akibat prinsip Fermat ketika kecepatan cahaya berbeda di kedua medium.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis waktu tempuh sebagai jumlah dua panjang dibagi kecepatan masing-masing, lalu turunkan terhadap posisi titik pada bidang batas, kemudian susun hasilnya sebagai perbandingan sinus, misalnya v₁ = 3×10⁸ m/det dan v₂ = 2×10⁸ m/det memberi sin θ₁/sin θ₂ = 1,5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cahaya yang masuk air dengan v₂ = 2,25×10⁸ m/det dari udara v₁ = 3×10⁸ m/det dengan sudut datang 40° dibiaskan pada sin θ₂ = sin 40° × 2,25/3 ≈ 0,482 sehingga θ₂ ≈ 28,8°. Latihan: hitung sudut bias bila sudut datangnya 30° dan perbandingan kecepatannya 1,5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua medium dengan bidang batas datar; medium berlapis dan pembiasan pada permukaan lengkung tidak dibahas, sedangkan gejala optiknya menjadi bahan cabang Fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyempurnakan prinsip Fermat Bab 8 Subbab C dengan kecepatan berbeda, dan bahan trigonometri yang dipakai sudah dibangun pada Buku 01 Bab 15. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.7 penerapan prinsip Fermat pada dua medium.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai perbandingan sudut secara langsung, yaitu θ₁/θ₂ = v₁/v₂, padahal yang sebanding adalah sinus sudutnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Jarak tempuh dan waktu pada gerak dengan laju tetap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengoptimalkan waktu tempuh perjalanan yang terdiri atas beberapa tahap dengan laju tetap, termasuk saat tahap yang lebih cepat dan lebih lambat disusun berurutan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan waktu total sebagai jumlah panjang dibagi laju tiap tahap</li>
+    <li>Pengaruh urutan tahap terhadap waktu total pada rute dengan laju berbeda</li>
+    <li>Contoh perjalanan tiga tahap dengan satu tahap berkecepatan paling rendah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju tetap berarti kecepatan tidak berubah selama satu tahap, sehingga waktu tahap itu sama dengan panjangnya dibagi lajunya. Waktu total bersifat menambah, bukan merata-ratakan laju.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah rute menjadi tahap dengan laju masing-masing, lalu hitung waktu tiap tahap, kemudian jumlahkan dan bandingkan dengan rute alternatif, misalnya 6 km pada 60 km/jam ditambah 2 km pada 20 km/jam memberi 0,1 + 0,1 = 0,2 jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rute A sepanjang 8 km seluruhnya pada 40 km/jam memerlukan 0,2 jam, sedangkan rute B 6 km pada 60 km/jam ditambah 2 km pada 20 km/jam juga 0,2 jam, sehingga kedua rute setara walaupun panjangnya berbeda. Latihan: bandingkan waktu rute 10 km pada 50 km/jam dengan rute 8 km pada 40 km/jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada laju tetap per tahap; laju yang berubah terhadap waktu memerlukan integral yang belum dibahas pada rumpun ini dan menjadi bahan kalkulus integral.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi pandangan waktu tempuh Subbab A dan memakai aritmetika laju dari Buku 01 Bab 23. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.5 masalah laju dan waktu tempuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merata-ratakan laju kedua tahap, padahal waktu total dihitung dari jumlah panjang dibagi laju masing-masing tahap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Masalah brakistokron sebagai batas alat turunan biasa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa lintasan tercepat antara dua titik bukan garis lurus dan menyatakan bahwa penentuan bentuk lintasannya memerlukan alat di luar turunan biasa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan masalah: lintasan mana yang memberi waktu terpendek bagi benda yang meluncur tanpa gesekan</li>
+    <li>Alasan garis lurus bukan jawaban karena laju bertambah ketika benda turun</li>
+    <li>Kurva siklois sebagai jawaban yang dikenal, disebut tanpa diturunkan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Masalah brakistokron adalah masalah mencari kurva yang menghubungkan dua titik sehingga waktu luncur benda di bawah gaya berat paling singkat. Kata brakistokron berasal dari bahasa Yunani untuk waktu terpendek.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan waktu pada garis lurus dan pada lintasan yang turun lebih dahulu, lalu tunjukkan bahwa lintasan yang turun dahulu membuat laju benda bertambah lebih awal, kemudian sebutkan bahwa penentuan bentuk pastinya memerlukan kalkulus variasi, misalnya lintasan turun tajam lebih dahulu mencapai titik akhir lebih cepat daripada garis lurus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dua titik berjarak mendatar 1 m dan beda tinggi 1 m; lintasan lurus memerlukan waktu yang lebih panjang daripada kurva yang turun tajam lebih dahulu, dan bentuk pastinya adalah siklois. Latihan: jelaskan dengan kata sendiri mengapa garis lurus tidak mungkin menjadi lintasan tercepat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk kurva jawaban hanya disebut, tidak diturunkan; penurunannya memerlukan kalkulus variasi yang berada di luar rumpun ini dan tidak dibahas di buku mana pun pada rumpun 01.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup pembahasan waktu tempuh dengan menyatakan batas alat, dan menjadi pengingat akan prinsip Fermat pada Bab 8 Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.7 catatan sejarah masalah brakistokron.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan garis lurus selalu tercepat karena jaraknya terpendek, padahal yang dioptimalkan adalah waktu, bukan jarak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik persinggahan yang terpaksa jatuh di luar rute</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan masalah waktu tempuh ketika titik optimum hasil turunan tidak terletak pada rute yang diperbolehkan, sehingga jawabannya berpindah ke ujung rute.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh titik optimum bernilai negatif padahal rute dimulai di x = 0</li>
+    <li>Perbandingan waktu di ujung rute sebagai penentu jawaban</li>
+    <li>Kesimpulan bahwa batas rute harus diperiksa sebelum melaporkan jawaban</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik persinggahan di luar rute adalah nilai x hasil turunan yang tidak terletak pada selang rute. Pada keadaan itu waktu terpendek diambil di salah satu ujung rute yang masih diperbolehkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan t′(x) = 0 tanpa memperhatikan batas, lalu periksa apakah hasilnya terletak di dalam selang rute, kemudian bila tidak, bandingkan waktu di kedua ujung, misalnya t(x) = √(9 + x²)/3 + (2 − x)/5 memberi x = 2,25 yang di luar rute 0 ≤ x ≤ 2 sehingga jawabannya di x = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada t(x) = √(9 + x²)/3 + (2 − x)/5 dengan rute 0 ≤ x ≤ 2, titik kritis x = 2,25 jatuh di luar sehingga waktu terpendek ada di ujung x = 2 dengan t = 1,803 jam. Latihan: tentukan x terbaik bila rutenya dibatasi 0 ≤ x ≤ 1 pada fungsi yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan ujung rute; cara menyatakan kendala secara sistematis dengan fungsi bantu menjadi isi Bab 14 dan Bab 15 buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dengan pesan yang sama seperti Bab 7 dan Bab 9: kendala dapat memindahkan jawaban dari titik kritis ke batas. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 pemeriksaan batas pada masalah waktu tempuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan titik kritis yang berada di luar rute, sehingga rute yang disarankan tidak dapat ditempuh.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Aplikasi Optimasi dalam Fisika: Daya dan Efisiensi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengoptimalkan daya yang dipindahkan dan efisiensi sebuah sistem dengan menurunkan rumus terhadap satu parameter rangkaian atau mesin, lalu memeriksa hasilnya dengan satuan dan dengan batas fisis yang wajar. Hukum rangkaian yang dipakai, yaitu hukum Ohm dan hukum daya listrik, diambil dari cabang Kelistrikan dan tidak diturunkan ulang.</p>
+
+  <details>
+  <summary><h3>A. Daya pada beban sebagai fungsi hambatan beban</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daya yang diserap sebuah beban sebagai fungsi hambatan beban, lalu menentukan nilai hambatan yang membuat dayanya terbesar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Susunan arus I = V/(R + r) pada rangkaian sumber V dengan hambatan dalam r</li>
+    <li>Daya beban P(R) = I²R sehingga P(R) = V²R/(R + r)²</li>
+    <li>Penurunan P′(R) = 0 menjadi R = r beserta nilai daya terbesarnya V²/(4r)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daya yang diserap beban berhambatan R pada rangkaian dengan sumber V dan hambatan dalam r adalah P(R) = V²R/(R + r)². Daya itu terbesar ketika R = r, dan keadaan itu disebut kesesuaian hambatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis arus dari hukum Ohm, lalu susun daya beban, kemudian turunkan terhadap R dan selesaikan P′(R) = 0, misalnya V = 12 volt dan r = 2 ohm memberi P′(R) = 0 pada R = 2 ohm dengan daya 18 watt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sumber 12 volt berhambatan dalam 2 ohm memberi daya terbesar 18 watt pada beban 2 ohm, sedangkan beban 6 ohm hanya menerima 13,5 watt. Latihan: tentukan hambatan beban yang menyerap daya terbesar pada sumber 9 volt berhambatan dalam 1,5 ohm beserta dayanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada rangkaian arus searah dengan satu sumber dan beban resistif; rangkaian arus bolak-balik dan beban reaktif tidak dibahas, sedangkan hukum Ohm yang dipakai menjadi bahan cabang Kelistrikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menjadi pola bagi Subbab B sampai E dan memakai bentuk fungsi rasional Bab 5 sebagai pembanding hasil. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh daya listrik pada beban.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan daya terbesar terjadi pada hambatan beban paling besar, padahal setelah R = r daya justru menurun kembali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Efisiensi rangkaian dan trade-off dengan daya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung efisiensi rangkaian sebagai nisbah daya beban terhadap daya total, lalu menunjukkan bahwa efisiensi tertinggi tidak berimpit dengan daya terbesar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus efisiensi η = R/(R + r) pada rangkaian sumber tunggal</li>
+    <li>Perbandingan daya terbesar di R = r dengan efisiensi 50 persen</li>
+    <li>Pembacaan efisiensi ketika R jauh lebih besar daripada r</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi rangkaian adalah nisbah daya yang diserap beban terhadap daya total yang dikeluarkan sumber, yaitu η = R/(R + r). Pada kesesuaian hambatan R = r efisiensinya tepat 50 persen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung daya total V²/(R + r), lalu bagi daya beban dengan daya total, kemudian amati kecenderungannya ketika R membesar, misalnya R = 2 ohm dan r = 2 ohm memberi η = 0,5 sedangkan R = 18 ohm memberi η = 0,9.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada r = 2 ohm, beban 2 ohm memberi daya terbesar 18 watt dengan efisiensi 50 persen, sedangkan beban 18 ohm hanya menerima 6,48 watt tetapi efisiensinya 90 persen. Latihan: tentukan efisiensi beban 8 ohm pada r = 2 ohm dan bandingkan dengan dayanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada rugi daya di hambatan dalam; rugi daya pada saluran panjang dan pada mesin berputar tidak dibahas, sedangkan model saluran transmisi menjadi bahan cabang Kelistrikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menunjukkan bahwa optimasi dua sasaran dapat memberi jawaban berbeda, sehingga sasaran wajib dinyatakan lebih dahulu sebagaimana ditegaskan pada Bab 1 Subbab A. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.7 efisiensi dan rugi daya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap daya terbesar selalu berarti efisiensi terbaik, padahal pada R = r efisiensi baru mencapai 50 persen.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Daya maksimum pada saluran dengan hambatan tetap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengoptimalkan daya yang sampai ke ujung saluran berhambatan tetap dengan memilih tegangan kirim yang sesuai, lalu menyatakan asumsi yang dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Susunan daya terkirim P(V) = V²R/(R + r)² dengan r hambatan saluran yang tetap</li>
+    <li>Penurunan syarat optimum dan pembacaan hasilnya sebagai perbandingan tegangan</li>
+    <li>Pemeriksaan batas tegangan yang diizinkan peralatan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daya terkirim ke beban berhambatan tetap R melalui saluran berhambatan r bergantung pada tegangan kirim V. Fungsi P(V) naik sebanding V², sehingga pada saluran dengan r dan R tetap daya terkirim tidak mempunyai maksimum interior dan dibatasi oleh batas tegangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis P sebagai fungsi V, lalu periksa apakah turunannya pernah nol, kemudian bila tidak, tetapkan jawaban di batas tegangan yang diizinkan, misalnya peralatan berbatas 24 volt memberi daya terbesar pada V = 24 volt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: beban 10 ohm melalui saluran 1 ohm pada tegangan 24 volt menerima daya ≈ 47,6 watt, dan tegangan yang lebih tinggi selalu menaikkan daya itu sehingga batas peralatan yang menentukan. Latihan: hitung daya terkirim pada tegangan 12 volt dan bandingkan dengan 24 volt pada susunan yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada hambatan saluran yang dianggap tetap; saluran yang memanas sehingga hambatannya berubah menjadi persoalan gabungan yang berada di luar rumpun ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memberi contoh masalah tanpa maksimum interior, berbeda dengan Subbab A, dan menyiapkan pemeriksaan batas pada Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.3 optimasi tanpa titik kritis interior.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari titik kritis fungsi yang sebenarnya naik monoton, lalu menyimpulkan tidak ada jawaban padahal jawabannya ada di batas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Optimasi daya angkat dan kecepatan pada mesin sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daya keluaran sebuah mesin sederhana sebagai hasil gaya dan kecepatan, lalu menentukan kecepatan kerja yang memberi daya terbesar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Susunan daya P(v) = F(v)·v dengan gaya yang menurun ketika kecepatan bertambah</li>
+    <li>Contoh gaya dorong F(v) = 200 − 5v yang memberi P(v) = 200v − 5v²</li>
+    <li>Penentuan kecepatan optimum dan pemeriksaan satuannya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daya mekanik adalah hasil gaya dan kecepatan, P = F·v. Bila gaya yang tersedia menurun ketika kecepatan bertambah, daya mencapai puncak pada kecepatan tertentu dan menurun setelahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis gaya sebagai fungsi kecepatan, lalu susun daya sebagai hasil kalinya, kemudian turunkan dan selesaikan P′(v) = 0, misalnya F(v) = 200 − 5v memberi P(v) = 200v − 5v² sehingga v = 20 dan P = 2.000 satuan daya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mesin dengan gaya dorong 200 − 5v satuan menghasilkan daya terbesar 2.000 satuan pada v = 20 satuan kecepatan; pada v = 30 dayanya turun menjadi 1.500. Latihan: tentukan kecepatan yang memberi daya terbesar bila gaya dorongnya 120 − 3v.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada model gaya linear terhadap kecepatan; gaya yang bergantung pada kecepatan pangkat dua seperti hambatan udara ditangani dengan pola penyusunan yang sama pada Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali dan turunan polinomial dari Buku 04 Bab 2, dan menjadi contoh model daya yang paling sederhana pada bab ini. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 1 contoh memaksimumkan besaran hasil kali dua fungsi yang berlawanan arah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung daya pada kecepatan tertinggi karena mengira mesin selalu memberi daya terbesar pada kecepatan maksimum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: efisiensi yang didekati tetapi tidak pernah dicapai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa efisiensi rangkaian mendekati 100 persen tanpa pernah mencapainya, dan menjelaskan akibatnya pada pemilihan hambatan beban.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Limit η = R/(R + r) ketika R menuju tak hingga</li>
+    <li>Penurunan daya beban menuju nol pada limit yang sama</li>
+    <li>Kesimpulan bahwa efisiensi sempurna bukan sasaran yang dapat dicapai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi batas adalah nilai yang didekati η ketika satu parameter menuju tak hingga atau nol, tanpa pernah dicapai oleh nilai berhingga. Pada rangkaian sumber tunggal, efisiensi batasnya 100 persen ketika R menuju tak hingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis η sebagai fungsi R, lalu hitung limitnya ketika R menuju tak hingga, kemudian periksa daya beban pada keadaan yang sama, misalnya R = 1.000 ohm dan r = 2 ohm memberi η ≈ 0,998 tetapi dayanya hanya ≈ 0,14 watt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada r = 2 ohm, beban 1.000 ohm memberi efisiensi 99,8 persen tetapi daya hanya 0,143 watt, sedangkan beban 2 ohm memberi daya 18 watt dengan efisiensi 50 persen. Latihan: tentukan efisiensi dan daya beban 200 ohm pada r = 2 ohm dengan sumber 12 volt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penandaan limit; perhitungan limit di tak hingga secara formal sudah dibahas pada Buku 03 Bab 12 dan bentuk kurvanya dibaca pada Buku 06 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dengan pesan bahwa sasaran optimasi dapat berupa nilai batas yang hanya didekati, berbeda dari jawaban titik kritis pada Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 catatan tentang nilai batas yang tidak tercapai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan efisiensi 100 persen sebagai hasil yang tercapai, padahal nilai itu hanya limit ketika hambatan beban tak berhingga.</p>
+
+  </details>
+
+</details>
