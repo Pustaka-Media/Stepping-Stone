@@ -1328,3 +1328,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 10: Pecahan Parsial: Pembagian Polinomial dan Derajat Pembilang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menuntaskan keluarga integran rasional. Pembagian polinomial lebih dahulu, baru penguraian, dan setiap langkahnya diperiksa melalui derajat.</p>
+
+  <details>
+  <summary><h3>A. Pembagian panjang polinomial sebagai langkah pertama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membagi pembilang oleh penyebut sampai derajat sisanya lebih kecil, lalu menuliskan hasilnya sebagai jumlah polinomial dan sisa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil bagi dan sisa pada pembagian polinomial</li>
+    <li>Penulisan sebagai polinomial ditambah pecahan sisa</li>
+    <li>Contoh (x³ + 1)/(x² + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagian polinomial memisahkan bagian yang dapat diintegrasikan langsung dari bagian yang memerlukan penguraian. Syarat akhirnya adalah derajat sisa lebih kecil daripada derajat penyebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi pembilang oleh penyebut, lalu tuliskan hasil sebagai polinomial ditambah sisa, kemudian uraikan sisanya, misalnya (x³ + 1)/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (x³ + 1)/(x² + 1) = x + (1 − x)/(x² + 1). Latihan: bagi (x³ + x² + 1)/(x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembagian sintetik; cara itu hanya berlaku untuk pembagi linear.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi langkah wajib. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 pembagian panjang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguraikan tanpa membagi lebih dahulu, sehingga derajat pembilang masih terlalu besar dan sistemnya tidak konsisten.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengintegrasikan bagian polinomial dan sisa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan kedua bagian hasil pembagian, lalu menyusun hasil akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian polinomial diintegrasikan dengan aturan pangkat</li>
+    <li>Sisa diintegrasikan setelah penguraian</li>
+    <li>Contoh integrasi hasil Subbab A</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bagian polinomial hasil pembagian diintegrasikan langsung, sedangkan bagian sisa memerlukan penguraian. Hasilnya adalah gabungan kedua cara itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama integrasikan polinomialnya, lalu uraikan sisanya, kemudian gabungkan hasilnya, misalnya x + (1 − x)/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(x³ + 1)/(x² + 1) dx = x²/2 + arctan x − ½ ln(x² + 1) + C. Latihan: kerjakan ∫(x³ + x² + 1)/(x + 1) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas istilah yang muncul dari sisa berderajat nol; bentuk itu sudah termasuk bentuk dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 integrasi hasil pembagian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bagian polinomial setelah menguraikan sisanya, sehingga hasilnya kehilangan sebagian suku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pemeriksaan derajat pada setiap tahap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa derajat pada setiap tahap penguraian, lalu menunjukkan kesalahan yang tertangkap oleh pemeriksaan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Derajat sisa harus lebih kecil daripada penyebut</li>
+    <li>Jumlah konstanta harus sama dengan derajat penyebut</li>
+    <li>Contoh pemeriksaan pada penyebut berderajat tiga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan derajat menangkap banyak kekeliruan pada pecahan parsial. Jumlah konstanta yang diperoleh harus sama dengan derajat penyebutnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung derajat penyebut, lalu hitung jumlah konstanta, kemudian bandingkan keduanya, misalnya penyebut berderajat tiga memerlukan tiga konstanta.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penyebut berderajat tiga yang penguraiannya hanya memuat dua konstanta pasti salah. Latihan: periksa jumlah konstanta pada penguraian berpenyebut derajat empat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui nilai uji; cara itu sudah dipakai pada Bab 8 Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan cepat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 pemeriksaan derajat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan satu konstanta sehingga sistemnya memiliki lebih sedikit persamaan daripada peubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk yang memerlukan dua kali pembagian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani integran yang memerlukan pembagian lebih dari sekali karena penyebutnya berderajat jauh lebih rendah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian berulang sampai derajat sisa memadai</li>
+    <li>Pemeriksaan hasil bagi setiap tahap</li>
+    <li>Contoh (x⁴ + 1)/(x² + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut berderajat jauh lebih rendah menuntut pembagian berulang. Setiap tahap menurunkan derajat sebesar derajat penyebutnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi sekali, lalu periksa derajat sisanya, kemudian ulangi bila perlu, misalnya (x⁴ + 1)/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (x⁴ + 1)/(x² + 1) = x² − 1 + 2/(x² + 1). Latihan: bagi (x⁴ + x)/(x² + 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyebut berderajat satu dengan pembilang berderajat sangat tinggi; polanya sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi perluasan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pembagian berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti setelah satu kali pembagian, padahal derajat sisanya masih terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penyebut yang tidak dapat difaktorkan atas bilangan real</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali penyebut yang tidak dapat difaktorkan, lalu menyatakan bentuk hasil yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebut kuadrat dengan diskriminan negatif</li>
+    <li>Hasil berupa logaritma dan arctangen</li>
+    <li>Contoh x⁴ + 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian penyebut tidak dapat difaktorkan atas bilangan real sama sekali. Pada keadaan itu, hasilnya dinyatakan melalui logaritma dan arctangen, atau diakui di luar jangkauan buku ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kemampuan pemfaktoran, lalu pilih bentuk hasil, kemudian nyatakan batasnya, misalnya x⁴ + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x⁴ + 1 tidak dapat difaktorkan atas bilangan real menjadi faktor linear, sehingga penguraiannya di luar cakupan buku ini. Latihan: tentukan kemampuan pemfaktoran x⁴ + 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemfaktoran atas bilangan kompleks; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi batas jujur keluarga pecahan parsial. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 penyebut tak terfaktorkan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan penguraian pada penyebut yang tidak dapat difaktorkan, sehingga hasilnya tidak sah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Substitusi Trigonometri untuk Bentuk a² − x²</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membuka keluarga substitusi trigonometri dengan bentuk yang paling sering muncul. Identitas Pythagoras menghapus akar, dan segitiga bantu mengembalikan hasil ke peubah asal.</p>
+
+  <details>
+  <summary><h3>A. Gagasan substitusi sinus dan penghapusan akar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa x = a sin θ menghapus akar a² − x², lalu menjalankan penggantiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identitas 1 − sin²θ = cos²θ</li>
+    <li>Batas θ yang membuat kosinus tak negatif</li>
+    <li>Contoh √(4 − x²) dengan x = 2 sin θ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi sinus mengubah a² − x² menjadi a² cos²θ sehingga akarnya hilang. Batas θ dipilih agar kosinusnya tak negatif sehingga akarnya dapat dibuka tanpa nilai mutlak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan x = a sin θ, lalu ganti seluruh integran, kemudian sederhanakan akarnya, misalnya √(4 − x²) menjadi 2 cos θ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan x = 2 sin θ, bentuk √(4 − x²) menjadi 2 cos θ. Latihan: ubah √(9 − x²) dengan substitusi yang sesuai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas θ secara formal; batas itu dipilih agar substitusinya dapat dibalik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab C dan Buku 09 Bab 7 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 substitusi sinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas dengan tanda yang salah, sehingga akarnya tidak hilang atau berubah tanda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengintegrasikan hasil substitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan integran trigonometri hasil substitusi, lalu menyusun hasil antara dalam θ.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran hasil substitusi berupa pangkat trigonometri</li>
+    <li>Penggunaan identitas sudut ganda bila perlu</li>
+    <li>Contoh ∫√(4 − x²) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah akar hilang, integran menjadi bentuk trigonometri yang diselesaikan dengan cara Bab 5. Hasil antara dinyatakan dalam θ sebelum dikembalikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama integrasikan dalam θ, lalu sederhanakan hasilnya, kemudian siapkan pengembalian ke x, misalnya ∫√(4 − x²) dx.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫√(4 − x²) dx = 2θ + sin 2θ + C dalam bentuk antara. Latihan: kerjakan ∫√(9 − x²) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk pangkat ganjil hasil substitusi; polanya sama dengan Bab 5 Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 integrasi hasil substitusi sinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan dalam θ tetapi mencampur peubah x di tengah jalan, sehingga hasilnya tidak konsisten.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengembalikan hasil melalui segitiga bantu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengembalikan hasil dari θ ke x dengan segitiga bantu, lalu menuliskan hasil akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Segitiga bantu dengan sisi a, x, dan akar</li>
+    <li>Pengembalian sin θ, cos θ, dan θ sendiri</li>
+    <li>Contoh pengembalian pada √(4 − x²)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segitiga bantu menampilkan hubungan antara θ dan x sehingga setiap fungsi trigonometri dapat ditulis ulang dalam x. Sudut θ sendiri dikembalikan melalui fungsi inversnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar segitiga dengan sisi yang sesuai, lalu baca nilai setiap fungsi, kemudian ganti ke x, misalnya sin θ = x/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = 2 sin θ, berlaku sin θ = x/2 dan cos θ = √(4 − x²)/2. Latihan: kembalikan hasil untuk substitusi x = 3 sin θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengembalian tanpa segitiga melalui identitas; kedua cara sah dan hasilnya sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi langkah penutup. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 segitiga bantu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengembalikan θ sebagai x tanpa fungsi invers, sehingga hasilnya tidak berdimensi sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk dengan batas pada integral tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengganti batas ke θ pada integral tentu, lalu menilai hasilnya tanpa kembali ke x.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian batas ke nilai θ</li>
+    <li>Penilaian langsung dalam θ</li>
+    <li>Contoh ∫₀² √(4 − x²) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada integral tentu, batas dapat diganti ke θ sehingga penilaian dilakukan tanpa pengembalian. Cara ini menghemat langkah dan mengurangi peluang keliru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan batas θ dari batas x, lalu integrasikan dalam θ, kemudian nilai di batas θ itu, misalnya ∫₀² √(4 − x²) dx.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀² √(4 − x²) dx = π, yaitu luas seperempat lingkaran berjari-jari 2. Latihan: hitung ∫₀¹ √(1 − x²) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penafsiran geometri hasilnya; penafsiran itu menjadi bahan Buku 13 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan Bab 10 Bab 10. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.3 batas pada substitusi trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar batas θ tanpa menghitungnya dari batas x, sehingga hasilnya tidak sesuai selang asli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: batas θ yang membuat substitusi tidak dapat dibalik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan batas θ yang sah, lalu menjelaskan akibat pemilihan batas yang salah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat sinus dapat dibalik pada selang terbatas</li>
+    <li>Akibat tanda akar yang salah</li>
+    <li>Contoh x = 2 sin θ pada selang luas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi sinus hanya dapat dibalik pada selang tempat sinus monoton. Di luar selang itu, tanda akar dapat tertukar dan hasilnya menjadi keliru walaupun langkah aljabarnya benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan batas θ yang membuat sinus monoton, lalu periksa tanda kosinusnya, kemudian integrasikan, misalnya θ pada selang tertutup yang sempit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memilih θ di luar selang monoton membuat √(4 − x²) berubah tanda. Latihan: tentukan batas θ yang sah untuk x = 3 sin θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembalikan melalui fungsi invers pada selang lain; bentuk itu memerlukan pemecahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.3 batas sah substitusi sinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan batas θ, sehingga tanda akar menjadi salah pada sebagian hasil.</p>
+
+  </details>
+
+</details>
