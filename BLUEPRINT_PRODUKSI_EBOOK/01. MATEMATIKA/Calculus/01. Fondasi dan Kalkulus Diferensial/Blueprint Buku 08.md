@@ -1475,3 +1475,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 11: Pendekatan Kuadrat dan Kubik serta Pembatasan Galatnya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membangun pendekatan derajat dua dan tiga serta membatasi sisa galatnya dengan ketaksamaan. Batas cakupannya tegas: pendekatan kuadrat dan kubik beserta batas sisa hanya sampai contoh polinomial, sedangkan teorema Taylor dan bentuk sisa umum menjadi milik Buku 32 dan operasi deret menjadi milik Buku 31.</p>
+
+  <details>
+  <summary><h3>A. Menyusun pendekatan kuadrat di titik sentuh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun pendekatan kuadrat sebuah fungsi di titik sentuh dengan menyamakan nilai, kemiringan, dan kecekungannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk P₂(x) = f(a) + f′(a)(x − a) + f″(a)(x − a)²/2</li>
+    <li>Tiga kesamaan di titik sentuh: nilai, kemiringan, dan kecekungan</li>
+    <li>Contoh √(1 + x) ≈ 1 + x/2 − x²/8</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pendekatan kuadrat adalah polinomial derajat dua yang meniru fungsi di titik sentuh sampai turunan kedua. Bentuknya memuat pembagi 2 karena turunan kedua dari (x − a)² adalah 2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f(a), f′(a), dan f″(a), lalu susun P₂ dengan pembagi yang sesuai, kemudian periksa kesamaannya di titik sentuh, misalnya √(1 + x) memberi 1 + x/2 − x²/8.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: P₂(0,1) = 1 + 0,05 − 0,00125 = 1,04875, sedangkan nilai sebenarnya 1,04881 sehingga galatnya sekitar 6 × 10⁻⁵. Latihan: susun pendekatan kuadrat ln(1 + x) di a = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai orde dua; pembangunan deret umum beserta pembuktian bentuknya menjadi milik Buku 32 dan tidak dibangun di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan kedua Buku 04 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 pendekatan kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan pembagi 2 pada suku kuadrat, sehingga kecekungan hamirannya tidak lagi sama dengan fungsi aslinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menyusun pendekatan kubik dan memeriksa keempat kesamaannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun pendekatan kubik, lalu memeriksa bahwa nilai, kemiringan, kecekungan, dan turunan ketiganya sama di titik sentuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk P₃(x) dengan tambahan suku f‴(a)(x − a)³/6</li>
+    <li>Empat kesamaan di titik sentuh sampai turunan ketiga</li>
+    <li>Contoh (1 + x)^{1/2} dengan pendekatan kubik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pendekatan kubik adalah polinomial derajat tiga yang meniru fungsi sampai turunan ketiga di titik sentuh. Pembaginya 6 karena turunan ketiga dari (x − a)³ adalah 6.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung turunan sampai ketiga, lalu susun P₃ dengan pembagi yang sesuai, kemudian periksa keempat kesamaannya, misalnya √(1 + x) memberi tambahan suku x³/16.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pendekatan kubik √(1 + x) adalah 1 + x/2 − x²/8 + x³/16, yang di x = 0,1 memberi 1,0488125 dengan galat sekitar 2 × 10⁻⁶. Latihan: susun pendekatan kubik sin x di a = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai orde tiga; penambahan suku lebih tinggi menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pendekatan kubik pada titik sentuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan pembagi 6 pada suku kubik, sehingga turunan ketiganya tidak lagi sama di titik sentuh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membatasi galat pendekatan kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membatasi galat pendekatan kuadrat dengan memakai batas turunan ketiga pada selang yang dibahas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk batas: |E₂| ≤ (M/6)|x − a|³ dengan M batas |f‴|</li>
+    <li>Penetapan M pada selang</li>
+    <li>Contoh batas galat √(1 + x) pada |x| ≤ 0,1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas galat pendekatan kuadrat adalah batas atas bagi selisih fungsi dan polinomial kuadratnya. Bentuknya memuat batas turunan ketiga, karena suku pertama yang dihilangkan berderajat tiga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f‴, lalu tentukan batas M pada selang, kemudian susun batas galatnya, misalnya √(1 + x) mempunyai |f‴| ≤ 3/8 pada |x| ≤ 0,1 sehingga batasnya sekitar 5 × 10⁻⁵.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada |x| ≤ 0,1 batas galat pendekatan kuadrat √(1 + x) sekitar 5 × 10⁻⁵, sedangkan galat sebenarnya pada x = 0,1 sekitar 6 × 10⁻⁵ — batas itu masih perlu diperiksa dengan M yang lebih tepat. Latihan: batasi galat pendekatan kuadrat ln(1 + x) pada |x| ≤ 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai bentuk batas ini sebagai jalan pintas; justifikasinya berasal dari teorema nilai rata-rata berulang dan bentuk sisa Taylor pada Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 batas galat pendekatan kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai turunan ketiga di titik sentuh sebagai M, padahal M harus batas pada seluruh selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membatasi galat pendekatan kubik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membatasi galat pendekatan kubik dengan memakai batas turunan keempat, lalu membandingkan batas itu dengan batas pendekatan kuadrat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk batas: |E₃| ≤ (M/24)|x − a|⁴ dengan M batas |f⁗|</li>
+    <li>Perbandingan batas kuadrat dan kubik pada selang yang sama</li>
+    <li>Contoh batas galat sin x dengan pendekatan kubik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas galat pendekatan kubik adalah batas atas bagi selisih fungsi dan polinomial kubiknya. Bentuknya memuat batas turunan keempat dan pembagi 24.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f⁗, lalu tentukan batas M pada selang, kemudian susun batasnya, misalnya sin x mempunyai |f⁗| ≤ 1 sehingga batas galatnya |x|⁴/24.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada |x| ≤ 0,2 batas galat pendekatan kubik sin x sekitar 6,7 × 10⁻⁵, sedangkan galat sebenarnya sekitar 2,6 × 10⁻⁶. Latihan: batasi galat pendekatan kubik cos x pada |x| ≤ 0,2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai orde tiga; bentuk sisa umum untuk sembarang orde menjadi milik Buku 32 dan tidak dibangun di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C sebagai pembanding dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 batas galat pendekatan kubik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pembagi 6 pada batas galat kubik, padahal pembaginya 24 karena turunan keempat dari (x − a)⁴ adalah 24.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: batas galat yang dilampaui karena M ditetapkan terlalu kecil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika batas galat dilampaui, lalu menjelaskan bahwa penyebabnya adalah M yang tidak benar-benar batas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh M yang diambil dari titik ujung saja</li>
+    <li>Perbandingan batas dengan galat sebenarnya yang lebih besar</li>
+    <li>Cara memperbaiki M dengan memeriksa seluruh selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas yang dilampaui adalah keadaan ketika galat sebenarnya melebihi batas yang dilaporkan. Penyebabnya bukan rumus batasnya, melainkan M yang ditetapkan lebih kecil daripada nilai sebenarnya pada selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan batas dengan galat sebenarnya, lalu bila batas dilampaui periksa kembali M pada seluruh selang, kemudian perbaiki batasnya, misalnya turunan ketiga yang membesar di ujung selang harus dipakai sebagai M.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila |f‴| pada √(1 + x) diambil 1/2 padahal nilai terbesarnya 3/8 pada selang sempit, batasnya tetap aman; sebaliknya mengambil 1/8 membuat batas dilampaui. Latihan: periksa apakah M = 1/4 cukup untuk √(1 + x) pada |x| ≤ 0,2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan M; pemilihan selang yang lebih sempit sebagai jalan lain dibahas pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menegaskan bahwa batas galat hanya sah bila M benar-benar batas. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 penetapan batas M pada selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil M dari titik sentuh, sehingga batas galatnya terlalu kecil dan jaminannya tidak sah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Pendekatan Fungsi Eksponensial, Logaritma, dan Trigonometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan aproksimasi linear pada fungsi dasar pada titik-titik yang lazim dipakai perhitungan. Kelima fungsi dasar di sini dipakai berulang pada buku lain, sehingga pola hampirannya perlu dikenal sampai hafal beserta batas galatnya.</p>
+
+  <details>
+  <summary><h3>A. Hampiran e^x ≈ 1 + x dan batas galatnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai hampiran e^x ≈ 1 + x di sekitar nol, lalu membatasi galatnya pada selang kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan hampiran dari titik sentuh a = 0</li>
+    <li>Batas galat melalui turunan kedua e^x yang sama dengan fungsinya</li>
+    <li>Contoh e^{0,1} dengan hampiran 1,1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hampiran eksponensial di sekitar nol adalah e^x ≈ 1 + x, karena e^0 = 1 dan turunannya di nol juga 1. Galatnya dibatasi oleh suku x²/2 kali nilai terbesar e^x pada selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis hampirannya, lalu batasi e^x pada selang, kemudian susun batas galatnya, misalnya pada |x| ≤ 0,1 batas galatnya sekitar 0,0055.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^{0,1} ≈ 1,1 sedangkan nilai sebenarnya 1,10517, sehingga galatnya 0,00517 dan batas x²e^{0,1}/2 = 0,00553 memang aman. Latihan: hampiri e^{−0,05} dan batasi galatnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai hampiran orde satu; hampiran kuadrat dan kubik untuk fungsi yang sama dibahas sebagai contoh pada Bab 11 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 hampiran fungsi eksponensial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hampiran e^x ≈ 1 + x untuk x besar, sehingga hasilnya menyimpang sangat jauh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Hampiran ln(1 + x) ≈ x dan batas galatnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai hampiran ln(1 + x) ≈ x di sekitar nol, lalu membatasi galatnya dan menjelaskan arah penyimpangannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan hampiran dari titik sentuh a = 0</li>
+    <li>Arah penyimpangan: hampiran selalu lebih besar daripada nilai sebenarnya</li>
+    <li>Contoh ln(1,1) dengan hampiran 0,1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hampiran logaritma di sekitar nol adalah ln(1 + x) ≈ x, karena turunan ln(1 + x) di nol sama dengan 1. Hampiran ini selalu melebihkan nilai sebenarnya untuk x > 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis hampirannya, lalu periksa tanda galat melalui fungsi bantu, kemudian batasi besarnya, misalnya |ln(1 + x) − x| ≤ x²/2 pada selang kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ln(1,1) ≈ 0,1 sedangkan nilai sebenarnya 0,09531, sehingga hampirannya melebihkan sekitar 0,00469. Latihan: hampiri ln(0,95) dengan hampiran yang sama dan tentukan arah penyimpangannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai hampiran orde satu; ketaksamaan ln(1 + x) ≤ x sudah dibuktikan pada Bab 8 Subbab C dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sebagai pembanding dan menjadi pola Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 hampiran fungsi logaritma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan tanda negatif pada ln(1 + x) ketika x negatif, sehingga arah penyimpangannya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hampiran sin x ≈ x dan tan x ≈ x</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai hampiran sin x ≈ x dan tan x ≈ x untuk sudut kecil, lalu menjelaskan arah penyimpangan masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hampiran dari titik sentuh a = 0 dengan turunan 1</li>
+    <li>Arah penyimpangan yang berlawanan antara sin dan tan</li>
+    <li>Contoh sin 0,1 dan tan 0,1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hampiran sudut kecil menyatakan bahwa untuk x kecil, sin x dan tan x keduanya mendekati x. Penyimpangannya berlawanan arah: sin x lebih kecil daripada x, sedangkan tan x lebih besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis hampirannya, lalu hitung nilai sebenarnya, kemudian tentukan arah penyimpangannya melalui suku berikutnya, misalnya sin x ≈ x − x³/6 dan tan x ≈ x + x³/3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin 0,1 ≈ 0,099833 sedangkan hampirannya 0,1, dan tan 0,1 ≈ 0,100335 sedangkan hampirannya juga 0,1. Latihan: hampiri sin 0,05 dan tan 0,05 lalu bandingkan dengan nilai sebenarnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hampiran untuk sudut yang tidak kecil; di luar selang kecil hampiran itu tidak lagi memadai, seperti dijelaskan pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 hampiran sudut kecil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hampiran sin x ≈ x dan tan x ≈ x secara bertukar, padahal arah penyimpangan keduanya berlawanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih titik sentuh yang lazim untuk tiap fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih titik sentuh yang lazim untuk setiap fungsi dasar, lalu menjelaskan alasan pemilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik sentuh nol untuk fungsi yang nilainya mudah dihitung di nol</li>
+    <li>Titik sentuh lain untuk fungsi yang tidak terdefinisi di nol, misalnya ln x di a = 1</li>
+    <li>Contoh ln x di sekitar 1 dan √x di sekitar 4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik sentuh lazim adalah titik yang membuat nilai fungsi dan turunannya mudah dihitung. Untuk fungsi yang tidak terdefinisi di nol, titik itu digeser ke bilangan yang mudah, misalnya 1 untuk logaritma.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa domain fungsi, lalu pilih titik yang nilainya mudah dihitung, kemudian susun hampirannya, misalnya ln x di a = 1 memberi ln x ≈ x − 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ln 1,05 ≈ 0,05 dengan titik sentuh 1, dan √4,2 ≈ 2,05 dengan titik sentuh 4. Latihan: pilih titik sentuh untuk hampiran ln 2,1 dan √8,3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi yang tidak mempunyai titik sentuh mudah sama sekali; keadaan itu diselesaikan dengan pendekatan bertingkat dan tidak termasuk cakupan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 pemilihan titik sentuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih titik sentuh nol untuk ln x, sehingga hampirannya tidak dapat disusun karena fungsinya tidak terdefinisi di sana.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: hampiran sudut kecil yang dipakai di luar selangnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan penyimpangan hampiran sudut kecil ketika dipakai pada sudut besar, lalu menetapkan batas pemakaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin 0,5 yang bergalat sekitar 0,0026</li>
+    <li>Contoh sin 1,5 yang bergalat lebih dari 0,1</li>
+    <li>Penetapan batas pemakaian berdasarkan galat yang masih diterima</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemakaian di luar selang adalah keadaan ketika hampiran sudut kecil dipakai pada sudut yang tidak lagi kecil. Penyimpangannya tumbuh secepat pangkat tiga sudut, sehingga cepat menjadi besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung galat pada beberapa sudut, lalu tentukan sudut terbesar yang galatnya masih dapat diterima, kemudian tetapkan batasnya, misalnya galat 1% tercapai di sekitar 0,4 radian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: galat sin x ≈ x sekitar 0,0026 pada x = 0,5 dan sekitar 0,0707 pada x = 1,5, sehingga batas pemakaiannya jauh di bawah 1 radian. Latihan: tentukan sudut terbesar agar galat sin x ≈ x di bawah 0,01.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan batas melalui hitungan; jaminan formalnya memakai batas galat Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menyiapkan Bab 13. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 batas pemakaian hampiran sudut kecil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai hampiran sudut kecil pada sudut satu radian penuh, sehingga hasilnya menyimpang lebih dari 15%.</p>
+
+  </details>
+
+</details>
