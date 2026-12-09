@@ -649,3 +649,325 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Uji Perbandingan Langsung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai pembanding yang sudah diketahui statusnya untuk menyimpulkan status integral baru. Uji ini bekerja pada integran tak negatif, dan arah pertidaksamaannya menentukan arah kesimpulannya.</p>
+
+  <details>
+  <summary><h3>A. Syarat integran tak negatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa syarat tak negatif sebelum memakai uji perbandingan, lalu menjelaskan akibat pelanggarannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketaknegatifan pada seluruh selang</li>
+    <li>Akibat tanda yang berubah-ubah</li>
+    <li>Contoh 1/(x² + 1) dan sin x/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji perbandingan langsung mensyaratkan integran tak negatif pada seluruh selang. Bila tandanya berubah, perbandingan antarnilai tidak lagi memberi kesimpulan tentang kekonvergenan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda integrannya, lalu pilih pembanding yang sah, kemudian simpulkan, misalnya 1/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x² + 1) tak negatif sehingga uji perbandingan dapat dipakai, sedangkan sin x/x pada (0, ∞) tidak. Latihan: periksa tanda 1/(x³ − 1) pada (2, ∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengubahan tanda melalui nilai mutlak; bentuk itu menjadi bahan Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi syarat uji. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 syarat perbandingan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai perbandingan pada integran bertanda berubah, sehingga kesimpulannya tidak berlaku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Perbandingan dengan pembanding yang lebih besar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai pembanding yang lebih besar untuk menyimpulkan konvergensi, lalu memilih pembanding yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah: integran lebih kecil dari pembanding yang konvergen</li>
+    <li>Pemilihan pembanding yang sederhana</li>
+    <li>Contoh 1/(x³ + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila integran lebih kecil daripada pembanding yang konvergen, integralnya juga konvergen. Pembanding dipilih agar bentuknya sederhana dan ordenya diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari batas atas yang sederhana, lalu periksa kekonvergenan pembanding, kemudian simpulkan, misalnya 1/(x³ + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x³ + 1) lebih kecil dari 1/x³ pada [1, ∞), sehingga integralnya konvergen. Latihan: uji ∫₁^∞ dx/(x⁴ + 5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan pembanding yang paling tajam; pembanding sederhana sudah cukup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab A. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 perbandingan batas atas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pembanding yang lebih kecil untuk menyimpulkan konvergensi, sehingga arah kesimpulannya salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Perbandingan dengan pembanding yang lebih kecil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai pembanding yang lebih kecil untuk menyimpulkan divergensi, lalu menjelaskan mengapa arah ini sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah: integran lebih besar dari pembanding yang divergen</li>
+    <li>Contoh 1/(x + 1)</li>
+    <li>Kesimpulan yang hanya satu arah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila integran lebih besar daripada pembanding yang divergen, integralnya juga divergen. Arah ini hanya memberi kesimpulan divergensi, bukan konvergensi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari batas bawah yang sederhana, lalu periksa status pembanding, kemudian simpulkan, misalnya 1/(x + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x + 1) lebih besar dari 1/(2x) pada [1, ∞), sehingga integralnya divergen. Latihan: uji ∫₁^∞ dx/√(x + 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembanding dengan faktor konstanta; faktor itu tidak mengubah status.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pasangan arahnya. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 perbandingan batas bawah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konvergensi dari perbandingan ke bawah, padahal arah itu tidak memberi kesimpulan apa pun.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun pembanding melalui taksiran kasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun pembanding melalui taksiran kasar pada penyebut, lalu memakai uji perbandingan dengan pembanding itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Taksiran dengan membuang suku positif</li>
+    <li>Contoh 1/(x² + x + 1)</li>
+    <li>Pemeriksaan arah pertidaksamaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembanding disusun dengan membuang suku positif pada penyebut sehingga nilainya membesar atau mengecil sesuai keperluan. Arah pertidaksamaannya harus diperiksa setelah penyusunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sederhanakan penyebutnya, lalu periksa arah pertidaksamaannya, kemudian terapkan perbandingan, misalnya x² + x + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x² + x + 1) lebih kecil dari 1/x² pada [1, ∞), sehingga integralnya konvergen. Latihan: susun pembanding untuk 1/(x² − x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembanding yang memerlukan pemecahan selang; bentuk itu dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi keterampilan utama. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 menyusun pembanding.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang suku tanpa memeriksa arahnya, sehingga pembanding yang dipakai justru membalik kesimpulan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: perbandingan yang tidak memberi kesimpulan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali perbandingan yang gagal memberi kesimpulan, lalu memilih uji lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembanding yang salah arah</li>
+    <li>Contoh 1/(x² + 1) dibanding 1/x</li>
+    <li>Peralihan ke uji perbandingan limit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan yang arahnya tidak sesuai tidak memberi kesimpulan apa pun. Pada keadaan itu, uji perbandingan limit menjadi pilihan berikutnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa arah perbandingannya, lalu cari pembanding lain, kemudian beralih ke uji lain bila perlu, misalnya 1/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: membandingkan 1/(x² + 1) dengan 1/x tidak memberi kesimpulan karena arahnya salah. Latihan: pilih pembanding yang tepat untuk 1/(x² + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji perbandingan limit secara rinci; rinciannya ada pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 perbandingan tanpa kesimpulan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima kesimpulan dari perbandingan yang arahnya tidak sesuai, sehingga hasilnya tidak sah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Uji Perbandingan Limit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengganti pertidaksamaan dengan nisbah. Nisbah yang berhingga dan positif menyatakan kedua integran berperilaku sama di ujung, sehingga statusnya sejalan.</p>
+
+  <details>
+  <summary><h3>A. Gagasan nisbah di ujung selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan gagasan perbandingan limit, lalu menuliskan nisbah yang dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nisbah dua integran di ujung</li>
+    <li>Nilai nisbah berhingga dan positif</li>
+    <li>Contoh 1/(x² + 1) dan 1/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji perbandingan limit membandingkan nisbah dua integran ketika mendekati ujung. Nisbah berhingga dan positif menyatakan kedua integral memiliki status yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan nisbahnya, lalu hitung limitnya di ujung, kemudian simpulkan, misalnya 1/(x² + 1) terhadap 1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nisbah (1/(x² + 1))/(1/x²) menuju 1 di tak hingga, sehingga kedua integral konvergen. Latihan: hitung nisbah 1/(x³ + 2) terhadap 1/x³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian uji ini; pembuktiannya memakai pertidaksamaan perbandingan langsung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 perbandingan limit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung nisbah tanpa mengambil limitnya, sehingga kesimpulan tentang perilaku di ujung tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Nisbah positif berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyimpulkan kesamaan status dari nisbah positif berhingga, lalu menyebutkan pembanding yang dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nilai limit antara nol dan tak hingga</li>
+    <li>Status kedua integral sama</li>
+    <li>Contoh 1/(x² + 3x) dan 1/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nisbah dengan limit positif berhingga menyatakan kedua integran seorde di ujung. Status kekonvergenannya sama, sehingga pembanding yang sudah diketahui dapat dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih pembanding, lalu hitung limit nisbahnya, kemudian simpulkan, misalnya 1/(x² + 3x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/(x² + 3x) konvergen karena nisbahnya terhadap 1/x² menuju 1. Latihan: uji ∫₁^∞ dx/(x² + 5x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nisbah yang menuju nol atau tak hingga; kedua kasus itu dibahas pada Subbab C dan D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi kasus utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 nisbah berhingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan status hanya dari pembanding tanpa menghitung nisbahnya, padahal ordenya belum tentu sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Nisbah menuju nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan nisbah yang menuju nol, lalu menyimpulkan konvergensi dari pembanding yang konvergen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran meluruh lebih cepat daripada pembanding</li>
+    <li>Kesimpulan yang tetap sah satu arah</li>
+    <li>Contoh 1/(x³ + 1) dan 1/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nisbah yang menuju nol menyatakan integran meluruh jauh lebih cepat daripada pembanding. Bila pembandingnya konvergen, integral yang diuji juga konvergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nisbahnya, lalu periksa status pembanding, kemudian simpulkan, misalnya 1/(x³ + 1) terhadap 1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nisbah (1/(x³ + 1))/(1/x²) menuju nol, sehingga ∫₁^∞ dx/(x³ + 1) konvergen. Latihan: uji ∫₁^∞ dx/(x⁴ + x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kesimpulan divergensi dari nisbah nol; arah itu tidak berlaku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi kasus arah. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 nisbah menuju nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergensi dari nisbah nol terhadap pembanding divergen, padahal arah itu tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Nisbah menuju tak hingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan nisbah yang menuju tak hingga, lalu menyimpulkan divergensi dari pembanding yang divergen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran meluruh lebih lambat daripada pembanding</li>
+    <li>Kesimpulan yang sah satu arah</li>
+    <li>Contoh 1/√(x² + 1) dan 1/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nisbah yang menuju tak hingga menyatakan integran meluruh lebih lambat daripada pembanding. Bila pembandingnya divergen, integral yang diuji juga divergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nisbahnya, lalu periksa status pembanding, kemudian simpulkan, misalnya 1/√(x² + 1) terhadap 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nisbah (1/√(x² + 1))/(1/x) menuju 1, sehingga ∫₁^∞ dx/√(x² + 1) divergen seperti ∫₁^∞ dx/x. Latihan: uji ∫₁^∞ dx/√(x³ + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nisbah yang berayun; bentuk itu memerlukan nilai mutlak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi pasangan arahnya. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 nisbah menuju tak hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konvergensi dari nisbah tak hingga, padahal arah itu hanya memberi kesimpulan divergensi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memilih pembanding yang paling mudah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih pembanding dari suku dominan, lalu memakai uji perbandingan limit dengan pembanding itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Suku dominan pembilang dan penyebut</li>
+    <li>Pembanding dari hasil bagi suku dominan</li>
+    <li>Contoh (2x + 1)/(x³ + x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembanding disusun dari hasil bagi suku dominan pembilang dan penyebut. Pembanding itu memperlihatkan orde integran tanpa perhitungan panjang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil suku dominan, lalu susun pembandingnya, kemudian hitung nisbahnya, misalnya (2x + 1)/(x³ + x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (2x + 1)/(x³ + x) berperilaku seperti 2/x² sehingga integralnya konvergen. Latihan: uji ∫₁^∞ (3x² + 1)/(x⁴ + 2) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembanding yang memerlukan pengurangan; bentuk itu dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi keterampilan pemilihan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 pembanding suku dominan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil suku dominan dari penyebut saja tanpa memperhatikan pembilangnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: nisbah yang tidak memiliki limit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani nisbah yang limitnya tidak ada, lalu memilih jalan lain yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh nisbah yang berayun</li>
+    <li>Pemakaian nilai mutlak</li>
+    <li>Peralihan ke uji lain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian nisbah tidak memiliki limit karena berayun. Pada keadaan itu, uji perbandingan limit tidak dapat dipakai langsung dan uji lain diperlukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa keberadaan limit nisbahnya, lalu pilih uji lain bila tidak ada, kemudian simpulkan, misalnya integran dengan faktor sinus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nisbah integran yang memuat sin x terhadap pembanding pangkat tidak memiliki limit. Latihan: tentukan uji yang sesuai untuk ∫₁^∞ (2 + sin x)/x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas uji Dirichlet; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menjadi jembatan ke Bab 13. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 nisbah tanpa limit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai limit yang tidak ada sebagai nilai nol, sehingga kesimpulannya menjadi keliru.</p>
+
+  </details>
+
+</details>
