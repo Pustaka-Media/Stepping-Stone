@@ -2826,3 +2826,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 20: Aplikasi Terpadu: Persamaan Implisit dalam Geometri dan Fisika</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merangkum penggunaan diferensiasi implisit pada lingkaran, elips, dan besaran yang saling terikat dalam satu alur penyelesaian. Setiap contoh menuntut satu rangkaian kerja tetap, yaitu menetapkan cabang, menurunkan, menafsirkan, lalu memeriksa hasilnya terhadap gambar.</p>
+
+  <details>
+  <summary><h3>A. Garis singgung dan garis normal lingkaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan garis singgung dan garis normal lingkaran di satu titik melalui penurunan implisit, lalu memeriksa hubungan keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan x² + y² = r² yang memberi kemiringan −x/y</li>
+    <li>Garis normal sebagai garis tegak lurus dengan kemiringan kebalikan berlawanan tanda</li>
+    <li>Contoh x² + y² = 25 di titik (3, 4)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung adalah garis yang menyentuh kurva dengan arah kurva di titik itu, sedangkan garis normal adalah garis yang tegak lurus terhadap garis singgung di titik yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kemiringan melalui penurunan implisit, lalu tuliskan persamaan garis singgungnya, kemudian hitung kemiringan normal sebagai kebalikan berlawanan tanda, misalnya di (3, 4) kemiringan singgungnya −0,75 dan normalnya 4/3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 di (3, 4) garis singgungnya y = −0,75x + 6,25 dan garis normalnya y = (4/3)x. Latihan: tentukan garis singgung dan normal x² + y² = 25 di titik (0, −5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada lingkaran berpusat di titik asal; lingkaran bergeser ditangani dengan pola yang sama setelah persamaannya ditulis dalam bentuk baku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi contoh baku Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 garis normal pada lingkaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan garis normal dengan kemiringan yang sama seperti garis singgung, padahal keduanya saling tegak lurus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Elips: kemiringan, garis singgung, dan luas persegi panjang di dalamnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan persamaan elips secara implisit, lalu memakai hasilnya untuk menetapkan garis singgung di satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan x²/a² + y²/b² = 1 yang memberi kemiringan −(b²x)/(a²y)</li>
+    <li>Penulisan garis singgung di satu titik pada elips</li>
+    <li>Contoh x²/16 + y²/9 = 1 di titik (2, 3√3/2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Elips adalah kurva tertutup dengan dua sumbu simetri, dan kemiringannya di satu titik ditentukan oleh perbandingan kedua sumbunya. Rumus kemiringannya selalu memuat faktor b²/a².</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan persamaannya secara implisit, lalu selesaikan dy/dx, kemudian hitung nilainya di titik yang dibahas, misalnya x²/16 + y²/9 = 1 memberi y′ = −9x/(16y).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x²/16 + y²/9 = 1 di titik (2, 3√3/2) kemiringannya −9(2)/(16 · 3√3/2) = −3/(4√3) ≈ −0,4330. Latihan: tentukan kemiringan elips itu di titik (4, 0) dan jelaskan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menghitung luas persegi panjang terbesar di dalam elips karena soal optimasi semacam itu sudah dibahas pada Buku 05 Bab 7; di sini hanya bentuk kurvanya yang dipakai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pola Subbab A dan menjadi bahan pembanding Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 kemiringan elips melalui diferensiasi implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan faktor b²/a² pada kemiringan, sehingga kemiringan elips dikira sama dengan kemiringan lingkaran berjari-jari sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Besaran terikat pada hukum fisika: gas dan lensa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hubungan antar-besaran pada hukum gas dan rumus lensa secara implisit, lalu menafsirkan hasilnya sebagai laju perubahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hukum gas P V = n R T dengan dua besaran yang berubah</li>
+    <li>Rumus lensa 1/f = 1/s + 1/s′ yang mengikat tiga besaran</li>
+    <li>Contoh penurunan P V = k pada suhu tetap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran terikat pada hukum fisika adalah besaran-besaran yang dihubungkan oleh satu persamaan, sehingga perubahan satu besaran menuntut perubahan besaran lain. Turunan implisit memberi laju perubahan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan besaran mana yang berubah dan mana yang ditahan, lalu turunkan persamaannya secara implisit, kemudian tafsirkan hasilnya, misalnya P V = k memberi P dV + V dP = 0 sehingga dP/dV = −P/V.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada P V = k dengan k = 200 dan P = 20, laju perubahan tekanan terhadap volume adalah −0,1 satuan per satuan volume. Latihan: turunkan rumus lensa terhadap s dengan f tetap dan tafsirkan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas satuan dan ketidakpastian pengukuran; kedua hal itu berada di luar cakupan dan tidak diulang dari buku fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 14 Subbab D dan menjadi contoh tafsiran pada Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 laju terikat pada hukum fisika.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan persamaan tanpa menetapkan besaran mana yang ditahan, sehingga hasilnya memuat lebih dari satu turunan yang tidak diketahui.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Laju terikat dua besaran pada satu persamaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan soal laju terikat dengan menurunkan persamaan pengikat terhadap waktu dan memasukkan nilai yang diketahui.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan persamaan pengikat terhadap waktu, bukan terhadap peubah ruang</li>
+    <li>Pemasukan nilai yang diketahui untuk memperoleh laju yang ditanyakan</li>
+    <li>Contoh bola mengembang dengan V = (4/3)π r³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju terikat adalah laju perubahan satu besaran yang dihitung dari laju perubahan besaran lain melalui persamaan pengikat. Penurunannya dilakukan terhadap waktu, sehingga setiap besaran berubah terhadap waktu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan pengikat, lalu turunkan terhadap waktu, kemudian masukkan nilai yang diketahui dan selesaikan laju yang ditanyakan, misalnya V = (4/3)π r³ memberi dV/dt = 4π r² dr/dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila jari-jari bola bertambah 0,5 cm per detik pada r = 10 cm, maka volumenya bertambah 4π(100)(0,5) = 200π ≈ 628,3 cm³ per detik. Latihan: tentukan laju perubahan sisi persegi bila luasnya bertambah 12 cm² per detik pada sisi 6 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal laju terikat yang menuntut geometri rumit seperti segitiga bergerak; polanya sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 14 Subbab D dan menjadi bahan pemeriksaan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.9 laju terikat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan terhadap x, bukan terhadap waktu, sehingga hasilnya bukan laju perubahan terhadap waktu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Laporan penyelesaian terpadu satu halaman</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan penyelesaian satu halaman yang memuat identitas persamaan, cabang, turunan, tafsiran, dan pemeriksaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lima bagian laporan: persamaan, cabang, turunan, tafsiran, pemeriksaan</li>
+    <li>Aturan penulisan tafsiran yang menyebut besaran dan satuannya</li>
+    <li>Contoh laporan ringkas untuk soal laju terikat bola</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan penyelesaian terpadu adalah dokumen ringkas yang memuat seluruh langkah satu soal implisit. Panjangnya satu halaman dengan lima bagian tetap, sehingga hasilnya dapat diperiksa tanpa melihat proses kerja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan beserta cabangnya, lalu turunkan, kemudian tafsirkan hasilnya dengan satuan, dan tutup dengan pemeriksaan, misalnya laporan bola mengembang memuat V = (4/3)π r³, dV/dt = 4π r² dr/dt, dan nilai 628,3 cm³ per detik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan untuk x² + y² = 25 memuat dua cabang, kemiringan di empat titik, dan pemeriksaan terhadap gambar lingkaran. Latihan: susun laporan satu halaman untuk soal elips Subbab B.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengatur format tipografi; yang ditetapkan hanya lima bagian dan aturan penyebutan satuan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan Subbab A sampai D dan menjadi bentuk kerja Bab 21. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 penyajian hasil soal implisit secara utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan tafsiran tanpa satuan, sehingga angkanya tidak dapat dibaca sebagai laju perubahan yang bermakna.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: soal terpadu yang menuntut dua cabang sekaligus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani soal terpadu yang jawabannya berbeda pada dua cabang, lalu menyusun laporan yang memuat kedua jawaban beserta syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh soal yang menanyakan kemiringan pada satu nilai x dengan dua titik</li>
+    <li>Penyusunan dua laporan cabang dalam satu dokumen</li>
+    <li>Contoh lingkaran dan elips pada satu nilai x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal dua cabang adalah soal yang pada satu nilai peubah bebas mempunyai dua jawaban berbeda. Penyelesaiannya menuntut kedua cabang ditulis terpisah beserta syarat pemakaiannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari kedua titik pada nilai x yang diberikan, lalu hitung kemiringan di masing-masing titik, kemudian tuliskan keduanya secara terpisah, misalnya pada x = 3 lingkaran memberi titik (3, 4) dan (3, −4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 di x = 3 kemiringannya −0,75 di (3, 4) dan 0,75 di (3, −4), dan keduanya harus dilaporkan. Latihan: tentukan kemiringan x²/16 + y²/9 = 1 di x = 2 pada kedua titiknya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada dua cabang; soal dengan tiga cabang atau lebih diperiksa dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 20 dan menyiapkan verifikasi grafik pada Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 soal implisit dengan dua cabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hanya satu cabang karena gambarnya hanya menampilkan bagian atas, sehingga jawaban menjadi tidak lengkap.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 21: Studi Kasus: Memverifikasi Hasil Implisit dan Invers dengan Grafik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memeriksa hasil turunan implisit dan invers terhadap tampilan grafik untuk memastikan kebenaran tiap langkah. Spesifikasi kasusnya ditetapkan lebih dahulu, yaitu satu kurva implisit tertentu beserta titik uji dan hasil periksa yang harus diserahkan, sehingga penutup buku ini berakhir pada satu dokumen yang dapat diperiksa butir demi butir.</p>
+
+  <details>
+  <summary><h3>A. Spesifikasi kasus: kurva x² + 4y² = 16</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan spesifikasi kasus verifikasi untuk x² + 4y² = 16, yaitu daftar titik uji dan keluaran yang harus diserahkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan empat titik uji: dua pada cabang atas dan dua pada cabang bawah</li>
+    <li>Daftar keluaran: turunan, kemiringan, garis singgung, dan gambar</li>
+    <li>Pemeriksaan bahwa setiap titik uji benar-benar terletak pada kurva</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spesifikasi kasus adalah penetapan lebih dahulu apa yang akan diperiksa dan apa yang akan diserahkan. Tanpa spesifikasi, verifikasi mudah menyimpang menjadi pemeriksaan gambar secara umum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik uji yang memenuhi persamaan, lalu tetapkan keluaran yang diminta, kemudian periksa kelengkapan titiknya, misalnya (2, √3) dan (0, 2) pada cabang atas serta (2, −√3) dan (0, −2) pada cabang bawah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik (2, √3) memenuhi x² + 4y² = 4 + 12 = 16, dan titik (0, 2) memenuhi 0 + 16 = 16 sehingga keduanya sah sebagai titik uji. Latihan: periksa apakah (3, 1) terletak pada kurva itu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya pada satu kurva; kurva lain diperiksa dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab E dan menjadi dasar Subbab B sampai F. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 verifikasi hasil pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih titik uji tanpa memasukkannya ke persamaan, sehingga titik yang tidak terletak pada kurva ikut diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menurunkan dan menghitung kemiringan di titik uji</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan x² + 4y² = 16, lalu menghitung kemiringan di keempat titik uji beserta tandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan y′ = −x/(4y)</li>
+    <li>Kemiringan di empat titik uji beserta tandanya</li>
+    <li>Pemeriksaan tanda terhadap arah cabang pada gambar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan di titik uji adalah nilai dy/dx pada titik itu. Tandanya harus sesuai dengan arah cabang, yaitu negatif pada cabang atas di kuadran pertama dan positif pada cabang bawah di kuadran yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan persamaannya secara implisit, lalu masukkan koordinat setiap titik uji, kemudian periksa tandanya, misalnya y′ = −x/(4y) memberi −1/(2√3) ≈ −0,2887 di (2, √3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di (2, √3) kemiringannya ≈ −0,2887, di (0, 2) kemiringannya 0, di (2, −√3) kemiringannya ≈ 0,2887, dan di (0, −2) kemiringannya 0. Latihan: hitung kemiringan di titik (4, 0) dan jelaskan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penurunan implisit yang sudah dibahas pada Bab 1; di sini hasilnya dipakai sebagai bahan verifikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 kemiringan pada titik uji kurva elips.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kemiringan tanpa memperhatikan tanda y, sehingga kemiringan di cabang bawah bertanda salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menuliskan garis singgung dan memeriksanya pada gambar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan garis singgung di setiap titik uji, lalu memeriksanya terhadap gambar kurva dan garis bantunya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan persamaan garis singgung di empat titik uji</li>
+    <li>Pemeriksaan bahwa garis singgung menyentuh kurva hanya di titik itu secara lokal</li>
+    <li>Contoh garis singgung tegak di titik (4, 0)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan garis singgung adalah kegiatan mencocokkan persamaan garis dengan gambar kurva di sekitar titik singgung. Garis yang benar akan tampak menyinggung kurva dan tidak memotongnya di sekitar titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan garis singgung dengan kemiringan hasil Subbab B, lalu gambar garis itu bersama kurvanya, kemudian periksa persentuhannya, misalnya di (2, √3) garisnya y − √3 = −0,2887(x − 2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di (4, 0) garis singgungnya x = 4 karena kemiringannya tidak berhingga, dan garis itu tegak menyinggung ujung kanan elips. Latihan: tuliskan garis singgung di (0, 2) dan periksa gambarnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menuntut ketepatan gambar; yang diperiksa hanya kesesuaian arah garis dengan arah kurva di titik itu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 3 Subbab D, lalu menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pemeriksaan garis singgung pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar garis singgung yang memotong kurva di titik lain, sehingga arahnya tidak sesuai dengan kemiringan yang dihitung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa hasil invers melalui pencerminan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi hasil turunan invers dengan mencerminkan gambar dan membandingkan kemiringannya pada titik pasangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencerminan kurva terhadap garis y = x sebagai pemeriksaan</li>
+    <li>Perbandingan kemiringan pada titik pasangan yang saling berkebalikan</li>
+    <li>Contoh pemeriksaan pada f(x) = √(4 − x²) dan inversnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan pencerminan adalah cara memastikan hasil turunan invers dengan melihat gambar cerminnya. Kemiringan pada titik pasangan harus saling berkebalikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih satu cabang yang satu-satu, lalu cerminkan kurvanya terhadap y = x, kemudian bandingkan kemiringan di titik pasangan, misalnya cabang atas elips yang dibatasi pada [0, 4] memberi fungsi y = 2√(1 − x²/16).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi y = 2√(1 − x²/16) pada [0, 4] mempunyai invers yang berkemiringan kebalikan di setiap titik pasangan. Latihan: periksa kemiringan invers di titik pasangan (2, √3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada satu cabang; pencerminan seluruh elips tidak menghasilkan fungsi sehingga tidak dipakai sebagai pemeriksaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 19 Subbab D dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 pemeriksaan invers melalui pencerminan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencerminkan seluruh kurva tertutup, sehingga hasilnya bukan grafik fungsi dan tidak dapat dibandingkan kemiringannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keluaran periksa yang harus diserahkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun keluaran periksa lima bagian untuk kasus ini, yaitu titik uji, turunan, kemiringan, garis singgung, dan catatan pemeriksaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lima bagian keluaran beserta isi setiap bagian</li>
+    <li>Aturan penulisan catatan pemeriksaan yang menyebut sumber setiap ciri</li>
+    <li>Contoh keluaran lengkap untuk kasus x² + 4y² = 16</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluaran periksa adalah dokumen hasil verifikasi yang memuat lima bagian tetap. Setiap bagian merujuk satu langkah kerja yang sudah dibahas pada subbab sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun tabel titik uji, lalu tulis turunan dan kemiringannya, kemudian garis singgung, dan tutup dengan catatan pemeriksaan, misalnya catatan yang menyebut bahwa tanda kemiringan sesuai dengan arah cabang pada gambar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: keluaran kasus ini memuat empat titik uji, turunan y′ = −x/(4y), empat kemiringan, empat garis singgung, dan catatan kesesuaian dengan gambar. Latihan: susun keluaran untuk kurva x² − y² = 4 dengan pola yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengatur format tipografi; yang ditetapkan hanya lima bagian dan aturan penyebutan sumber ciri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan Subbab A sampai D dan menjadi bentuk akhir pekerjaan buku ini. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 pemeriksaan hasil terhadap asal hitungannya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan catatan pemeriksaan tanpa menyebut sumber ciri, sehingga kesesuaiannya tidak dapat diperiksa ulang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: hasil periksa yang gagal dan perbaikannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kegagalan pada hasil periksa, lalu memperbaikinya dengan mengulang hanya langkah yang salah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga kegagalan lazim: titik uji tidak sah, tanda kemiringan salah, dan garis singgung salah tempat</li>
+    <li>Perbaikan terarah tanpa mengulang seluruh pekerjaan</li>
+    <li>Contoh perbaikan pada kasus x² + 4y² = 16</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan hasil periksa adalah keadaan ketika satu bagian keluaran tidak sesuai dengan gambar atau dengan hitungan lain. Perbaikannya terarah, yaitu mengulang hanya langkah yang menghasilkan bagian itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat bagian yang gagal, lalu lacak ke subbab penghasilnya, kemudian ulangi langkah itu, misalnya tanda kemiringan yang salah diperbaiki dengan memeriksa tanda y pada Subbab B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: keluaran yang menempatkan garis singgung tegak di (0, 2) gagal karena di titik itu kemiringannya 0, bukan tegak, dan perbaikannya cukup memindahkan garis tegak ke (4, 0). Latihan: perbaiki keluaran yang memakai titik (3, 1) sebagai titik uji.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada tiga jenis kegagalan; kegagalan yang berasal dari kesalahan aturan turunan sudah dibahas pada Bab 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup buku dengan menegaskan bahwa verifikasi adalah bagian pekerjaan, bukan tambahan di akhir. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 1 pemeriksaan hasil dan perbaikan terarah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang seluruh keluaran setiap kali satu bagian gagal, sehingga waktunya habis dan kesalahan yang sama mudah muncul lagi.</p>
+
+  </details>
+
+</details>
