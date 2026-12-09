@@ -593,3 +593,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Aturan Hasil Bagi dan Turunan Fungsi Rasional</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menambahkan aturan terakhir yang diperlukan sebelum seluruh aturan dasar lengkap, yaitu aturan hasil bagi. Kesulitan utamanya bukan pada bentuk aturannya, melainkan pada penandaan pembilang dan penyebut serta tanda kurang yang mudah tertukar.</p>
+
+  <details>
+  <summary><h3>A. Aturan hasil bagi dua fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hasil bagi dua fungsi dengan aturan hasil bagi, lalu memeriksa urutan sukunya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk (f/g)′ = (f′ g − f g′)/g²</li>
+    <li>Urutan suku yang tidak boleh dibalik karena memengaruhi tanda</li>
+    <li>Contoh y = (3x² + 1)/(x − 2) di x = 3 yang memberi −3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan hasil bagi menyatakan bahwa turunan hasil bagi memuat pembilang f′g − fg′ dan penyebut g². Urutan suku pada pembilang menentukan tanda hasilnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai pembilang dan penyebut, lalu hitung turunan masing-masing, kemudian susun pembilang barunya, misalnya (3x² + 1)/(x − 2) memberi ((6x)(x − 2) − (3x² + 1)(1))/(x − 2)².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (3x² + 1)/(x − 2) mempunyai y′(3) = (18 · 1 − 28)/1 = −3. Latihan: turunkan y = (x + 1)/(x − 1) dan hitung nilainya di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai aturan hasil bagi sebagai aturan hafalan; pembuktiannya melalui definisi limit tidak dituntut dan menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali Bab 3 Subbab B sebagai pembanding dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.2 aturan hasil bagi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik urutan suku pembilang, sehingga tanda hasil turunannya selalu berlawanan dengan yang seharusnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menurunkan fungsi rasional langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi rasional secara bertahap, mulai dari penandaan bagian sampai penyederhanaan hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan empat langkah: tandai, turunkan, susun, sederhanakan</li>
+    <li>Pemeriksaan tanda dan derajat pembilang hasil</li>
+    <li>Contoh y = (x² + 1)/(x + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi rasional adalah hasil bagi dua polinomial. Penurunannya memakai aturan hasil bagi, lalu hasilnya disederhanakan tanpa mengubah nilainya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai pembilang dan penyebut, lalu turunkan keduanya, kemudian susun pembilang baru dan sederhanakan, misalnya (x² + 1)/(x + 1) memberi (x² + 2x − 1)/(x + 1)².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (x² + 1)/(x + 1) mempunyai y′(1) = (1 + 2 − 1)/4 = 0,5. Latihan: turunkan y = (x² − 4)/(x + 2) dan jelaskan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain fungsi; keadaan itu sudah dibahas pada Buku 06 Bab 14 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.3 turunan fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan hasil dengan membagi pembilang dan penyebut tanpa memfaktorkan lebih dahulu, sehingga bentuknya tidak lagi setara.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyederhanakan fungsi rasional sebelum dan sesudah diturunkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan hasil penurunan sebelum dan sesudah penyederhanaan, lalu menjelaskan kapan urutan itu menguntungkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan lebih dahulu ketika ada faktor sekutu</li>
+    <li>Penyederhanaan sesudah penurunan ketika pembilang atau penyebut berupa hasil kali</li>
+    <li>Contoh y = (x² − 1)/(x − 1) yang menyederhana menjadi x + 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyederhanaan sebelum penurunan menghilangkan faktor sekutu sehingga aturan yang dipakai menjadi lebih sederhana. Penyederhanaan sesudah penurunan dipakai ketika faktor sekutu baru muncul pada hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah ada faktor sekutu, lalu pilih urutan penyederhanaan, kemudian periksa hasilnya pada satu titik, misalnya (x² − 1)/(x − 1) menjadi x + 1 dengan turunan 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (x² − 1)/(x − 1) sama dengan x + 1 untuk x ≠ 1, sehingga turunannya 1 di mana pun kecuali di x = 1. Latihan: bandingkan kedua urutan untuk y = (x² − 9)/(x − 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hilangnya titik terlarang setelah penyederhanaan; keadaan itu sudah dibahas pada Buku 06 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan pemeriksaan Bab 17. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.6 penyederhanaan sebelum penurunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan dengan menghapus faktor sekutu lalu melupakan titik yang hilang dari domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hasil bagi yang pembilang atau penyebutnya berupa komposisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hasil bagi yang salah satu bagiannya berupa komposisi, lalu menyusun urutan aturan yang dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggabungan aturan hasil bagi dengan aturan rantai</li>
+    <li>Urutan kerja: bagian dalam, bagian luar, lalu aturan hasil bagi</li>
+    <li>Contoh y = √(x² + 1)/(x + 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil bagi berkemposisi adalah hasil bagi yang pembilang atau penyebutnya memuat fungsi komposisi. Penurunannya menuntut aturan rantai di dalam aturan hasil bagi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan pembilangnya dengan aturan rantai, lalu turunkan penyebutnya, kemudian susun aturan hasil bagi, misalnya √(x² + 1) memberi x/√(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = √(x² + 1)/(x + 2) mempunyai pembilang baru x(x + 2)/√(x² + 1) − √(x² + 1). Latihan: turunkan y = (x + 1)/√(x − 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada dua lapisan; hasil bagi dengan komposisi tiga lapis dikerjakan dengan pola yang sama pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi bahan Bab 15. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.4 hasil bagi dengan komposisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan pembilang komposisi tanpa aturan rantai, sehingga hasilnya kehilangan faktor turunan bagian dalamnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik lubang terhapuskan pada grafik fungsi rasional</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa penyederhanaan fungsi rasional menghapus satu titik dari domain, lalu menjelaskan akibatnya pada turunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh y = (x² − 1)/(x − 1) yang tidak terdefinisi di x = 1</li>
+    <li>Turunan bentuk sederhana yang tetap berlaku di semua titik kecuali titik itu</li>
+    <li>Perbedaan nilai fungsi dan nilai batas di titik lubang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik lubang adalah titik yang hilang dari domain setelah penyederhanaan, walaupun batas fungsinya di titik itu berhingga. Turunan bentuk sederhana berlaku di semua titik lain, tetapi tidak di titik lubang itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat titik yang membuat penyebut nol sebelum penyederhanaan, lalu sederhanakan, kemudian periksa turunan di titik itu, misalnya (x² − 1)/(x − 1) mempunyai lubang di x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (x² − 1)/(x − 1) berbentuk garis y = x + 1 dengan lubang di (1, 2), sehingga turunannya 1 di semua x ≠ 1. Latihan: periksa titik lubang pada y = (x² − 4)/(x − 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan itu; penggambarannya dibahas pada Buku 06 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menegaskan bahwa penyederhanaan tidak mengubah domain asal. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.6 titik lubang pada fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan turunan berlaku di titik lubang karena bentuk sederhananya terdefinisi di sana.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Turunan Fungsi Trigonometri, Eksponensial, dan Logaritma</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melengkapi aturan turunan untuk keluarga fungsi transenden. Dua hal perlu diperhatikan lebih dari biasa: kewajiban memakai radian pada fungsi trigonometri, dan munculnya faktor tambahan pada turunan logaritma berbasis selain e.</p>
+
+  <details>
+  <summary><h3>A. Turunan sinus dan cosinus serta kewajiban memakai radian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan sinus dan cosinus, lalu menjelaskan mengapa sudut wajib dinyatakan dalam radian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil (sin x)′ = cos x dan (cos x)′ = −sin x</li>
+    <li>Alasan radian: limit sin h/h bernilai 1 hanya dalam radian</li>
+    <li>Contoh y = sin x di x = 0 yang memberi turunan 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan sinus adalah cosinus dan turunan cosinus adalah sinus negatif, asalkan sudutnya dinyatakan dalam radian. Bila sudut dinyatakan dalam derajat, hasilnya memperoleh faktor tambahan π/180.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan sudut dalam radian, lalu turunkan dengan aturan yang sesuai, kemudian kalikan dengan turunan sudutnya bila sudutnya bukan x, misalnya sin(3x) memberi 3 cos(3x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = sin x mempunyai y′(0) = 1, sedangkan y = sin(2x) mempunyai y′(0) = 2. Latihan: turunkan y = cos(5x) dan hitung nilainya di x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang limit trigonometri khusus yang sudah dibahas pada Buku 03 Bab 7; di sini hasil itu dipakai sebagai alasan kewajiban radian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai limit trigonometri Buku 03 Bab 7 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 turunan sinus dan cosinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan sin x sebagai cos x pada sudut derajat tanpa faktor π/180, sehingga hasilnya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan tangen dan fungsi trigonometri lainnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan tangen, sekan, dan kotangen dengan memakai aturan hasil bagi, lalu menyebutkan bentuk bakunya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil (tan x)′ = sec² x</li>
+    <li>Hasil (sec x)′ = sec x tan x</li>
+    <li>Contoh y = tan x di x = π/4 yang memberi turunan 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan tangen dan fungsi trigonometri lainnya diperoleh dari aturan hasil bagi atau aturan rantai. Bentuk bakunya dinyatakan dengan sekan dan tangen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis fungsinya sebagai hasil bagi sinus dan cosinus, lalu turunkan dengan aturan hasil bagi, kemudian sederhanakan ke bentuk baku, misalnya tan x = sin x/cos x memberi sec² x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = tan x mempunyai y′(π/4) = sec²(π/4) = 2, dan y = sec x mempunyai y′ = sec x tan x. Latihan: turunkan y = cot x dan nyatakan dalam cosecan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan setiap fungsi trigonometri dari definisi; bentuk baku dipakai sebagai hasil akhir dan penurunannya lewat aturan hasil bagi cukup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil bagi Bab 5 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.5 turunan tangen dan sekan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan turunan tan x sebagai sec x, sehingga pangkat duanya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Turunan fungsi eksponensial basis e dan basis a</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi eksponensial berbasis e dan berbasis lain, lalu menjelaskan asal faktor tambahan pada basis selain e.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil (e^x)′ = e^x yang tidak berubah bentuk</li>
+    <li>Hasil (a^x)′ = a^x ln a dengan faktor tambahan</li>
+    <li>Contoh y = 2^x di x = 1 yang memberi 2 ln 2 ≈ 1,3863</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan e^x sama dengan fungsinya sendiri. Untuk basis lain, turunannya memperoleh faktor ln a karena basis itu dapat ditulis sebagai e^{x ln a}.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis basisnya sebagai pangkat e bila perlu, lalu turunkan dengan aturan rantai, kemudian periksa faktornya, misalnya 2^x = e^{x ln 2} memberi 2^x ln 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = 2^x mempunyai y′(1) = 2 ln 2 ≈ 1,3863, sedangkan y = e^x mempunyai y′(1) = e ≈ 2,7183. Latihan: turunkan y = 3^x dan hitung nilainya di x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bilangan e sebagai limit; pengertiannya sudah dibahas pada Buku 01 dan hanya dipakai di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 turunan fungsi eksponensial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan a^x sebagai a^x tanpa faktor ln a, sehingga hasilnya hanya benar untuk basis e.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turunan logaritma alami dan logaritma berbasis a</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan logaritma natural dan logaritma berbasis lain, lalu menjelaskan peran nilai mutlak pada hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil (ln x)′ = 1/x untuk x > 0</li>
+    <li>Hasil (log_a x)′ = 1/(x ln a)</li>
+    <li>Contoh y = ln(3x) yang memberi turunan 1/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan logaritma natural adalah 1/x pada domain positifnya. Untuk logaritma berbasis lain, hasilnya memperoleh pembagi ln a.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan domainnya positif, lalu turunkan dengan aturan yang sesuai, kemudian kalikan dengan turunan isinya bila argumennya bukan x, misalnya ln(3x) memberi 3/(3x) = 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = ln(3x) mempunyai y′ = 1/x, sedangkan y = log₁₀ x mempunyai y′ = 1/(x ln 10). Latihan: turunkan y = ln(x² + 1) dan hitung nilainya di x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas logaritma dari bilangan negatif; seluruh pemakaian dibatasi pada domain positif sebagaimana dibangun pada Buku 01.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Bab 9. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 turunan logaritma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan log_a x sebagai 1/x tanpa pembagi ln a, sehingga hasilnya hanya benar untuk logaritma natural.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: turunan fungsi trigonometri yang memuat nilai mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi trigonometri yang dibungkus nilai mutlak, lalu menunjukkan titik tempat turunannya tidak ada.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh y = |sin x| di titik x = 0 dan x = π</li>
+    <li>Titik tempat lapisan luar tidak terturunkan</li>
+    <li>Perbandingan dengan y = sin|x| yang berbeda titik bermasalahnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi trigonometri bermuatan nilai mutlak adalah komposisi dengan lapisan luar berupa nilai mutlak. Turunannya ada di hampir semua titik, kecuali di titik tempat isinya nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik tempat isi nilai mutlak nol, lalu turunkan per penggal, kemudian periksa titik sambungnya, misalnya |sin x| tidak terturunkan di x = kπ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = |sin x| tidak terturunkan di x = 0 dan x = π, sedangkan y = sin|x| tidak terturunkan hanya di x = 0 karena lapisan dalamnya yang bermasalah. Latihan: periksa titik tak terturunkan y = |cos x| pada [0, 2π].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penunjukan titik; penggolongan tuntasnya dibahas pada Bab 11 dan Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menyiapkan Bab 12. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.5 komposisi dengan nilai mutlak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan |sin x| sebagai cos x di semua titik, padahal di titik nol isinya turunannya tidak ada.</p>
+
+  </details>
+
+</details>
