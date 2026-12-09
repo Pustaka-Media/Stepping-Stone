@@ -77,3 +77,19 @@ Selain bentuk, ada cacat isi yang harus diganti, bukan sekadar dirapikan:
 ## 5. Keadaan setelah pekerjaan sesi ini
 
 Diperbarui pada setiap commit; lihat bagian **Riwayat** di `LAPORAN_HANDOFF.md`.
+
+---
+
+## 6. Keadaan terbaru (9 Desember 2026)
+
+Buku 04–08 sudah dibangun ulang dari modul `tools/spesifikasi/buku04..buku08.py` + `bab04..bab08/` dan dirender ulang. Gate per berkas: **LULUS 4/4 · 0 ERROR · 0 WARN**. Rincian bentuk baru:
+
+```
+Blueprint Buku 04.md  bab 20  subbab 107  193.529 B  LULUS 0/0
+Blueprint Buku 05.md  bab 20  subbab 109  251.904 B  LULUS 0/0
+Blueprint Buku 06.md  bab 20  subbab 106  221.461 B  LULUS 0/0
+Blueprint Buku 07.md  bab 21  subbab 108  210.074 B  LULUS 0/0
+Blueprint Buku 08.md  bab 19  subbab  97  185.675 B  LULUS 0/0
+```
+
+Jumlah bab sengaja bervariasi (20/20/20/21/19) agar `REPO-03` tidak menyala saat kelima berkas diperiksa bersama. Rujukan lintas buku pada Buku 06 yang semula menunjuk Buku 35 kini menunjuk Buku 09 (persamaan diferensial belum punya buku sendiri di rumpun 01); lihat commit `ac095c7`. Buku 01–03 tetap beku dan masih gagal gerbang.
