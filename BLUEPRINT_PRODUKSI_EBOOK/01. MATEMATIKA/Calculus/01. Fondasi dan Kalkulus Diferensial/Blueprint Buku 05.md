@@ -1181,3 +1181,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Aplikasi Optimasi dalam Ekonomi: Keuntungan dan Biaya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan turunan pada fungsi biaya, pendapatan, dan keuntungan dengan model yang benar-benar dipakai di buku ekonomi: biaya tetap ditambah biaya berubah, harga yang menurun ketika jumlah yang diminta bertambah, dan keuntungan sebagai selisih keduanya. Pembahasannya berhenti pada penetapan jumlah dan harga yang optimum; elastisitas dan hubungannya dengan penerimaan marginal menjadi isi Bab 10.</p>
+
+  <details>
+  <summary><h3>A. Fungsi biaya, pendapatan, dan keuntungan dalam satu model</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun fungsi biaya total, pendapatan total, dan keuntungan total dari keterangan harga dan biaya, lalu menyatakan domain jumlah yang masuk akal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Susunan biaya total C(q) = biaya tetap + biaya berubah per unit dikali q</li>
+    <li>Pendapatan total R(q) = p(q) dikali q dengan p(q) fungsi permintaan menurun</li>
+    <li>Keuntungan total sebagai selisih, yaitu π(q) = R(q) − C(q)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya total C(q) adalah seluruh pengeluaran untuk memproduksi q unit. Pendapatan total R(q) adalah harga per unit dikali jumlah terjual. Keuntungan π(q) = R(q) − C(q), dan lambang π di sini dipakai untuk keuntungan, bukan untuk bilangan 3,14.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis biaya tetap dan biaya berubah per unit, lalu tulis fungsi permintaan p(q), kemudian susun R(q) = p(q)·q dan π(q) = R(q) − C(q), misalnya p(q) = 20 − 0,5q dan C(q) = 3q + 10 memberi π(q) = −0,5q² + 17q − 10.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan p(q) = 20 − 0,5q dan C(q) = 3q + 10, keuntungannya π(q) = −0,5q² + 17q − 10; pada q = 10 keuntungannya 110 satuan uang. Latihan: susun fungsi keuntungan bila p(q) = 50 − 2q dan C(q) = 5q + 20, lalu hitung keuntungan pada q = 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyusunan berhenti pada fungsi total; penentuan q yang memaksimumkan π dikerjakan pada Subbab B, sedangkan pembahasan biaya rata-rata dan biaya marginal secara rinci menjadi bahan Bab 10 dan Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menjadi bahan baku Bab 9 dan Bab 10, dan fungsi linear serta kuadrat yang dipakai sudah dibangun pada Buku 01 Bab 5 dan Buku 02 Bab 13. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 fungsi pendapatan dan biaya total.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar lambang q sebagai jumlah unit dengan p sebagai harga, sehingga fungsi pendapatan tertulis p + q atau p·q yang tertukar dengan fungsi permintaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Keuntungan maksimum dari pendapatan marginal sama dengan biaya marginal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan jumlah produksi yang memaksimumkan keuntungan dengan menyamakan pendapatan marginal dan biaya marginal, lalu memeriksa syarat keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembedaan pendapatan marginal R′(q) dari biaya marginal C′(q)</li>
+    <li>Penurunan syarat π′(q) = 0 menjadi R′(q) = C′(q)</li>
+    <li>Pemeriksaan π″(q) < 0 untuk memastikan maksimum, bukan minimum</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pendapatan marginal adalah R′(q), yaitu tambahan pendapatan dari satu unit tambahan. Biaya marginal adalah C′(q), yaitu tambahan biaya dari satu unit tambahan. Keuntungan maksimum terjadi ketika R′(q) = C′(q) dan π″(q) < 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan R dan C, lalu selesaikan R′(q) = C′(q) untuk q, kemudian periksa π″(q) < 0 dan hitung π(q), misalnya R′(q) = 20 − q dan C′(q) = 3 memberi q = 17 dan π(17) = 134,5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan p(q) = 20 − 0,5q dan C(q) = 3q + 10, syarat R′(q) = C′(q) memberi 20 − q = 3 sehingga q = 17, dan π(17) = −0,5(289) + 17(17) − 10 = 134,5. Latihan: tentukan jumlah yang memaksimumkan keuntungan bila R(q) = 40q − q² dan C(q) = 4q + 30.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Syarat ini hanya menetapkan maksimum keuntungan jangka pendek tanpa memperhitungkan kapasitas produksi; keuntungan dengan kendala kapasitas menjadi isi Bab 14, dan pembahasan biaya rata-rata sebagai pembanding menjadi bahan Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menjadi pusat Bab 9 dan memakai aturan turunan polinomial dari Buku 04 Bab 2, sementara penafsiran marginalnya disempurnakan pada Bab 10. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 syarat keuntungan maksimum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan R(q) dengan C(q), padahal yang disamakan adalah turunannya; titik temu kedua fungsi itu adalah titik pulang pokok, bukan titik keuntungan maksimum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Biaya rata-rata minimum dan hubungannya dengan biaya marginal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan jumlah yang meminimumkan biaya rata-rata dan menjelaskan mengapa pada titik itu biaya rata-rata sama dengan biaya marginal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi biaya rata-rata AC(q) = C(q)/q</li>
+    <li>Penurunan syarat AC′(q) = 0 menjadi C′(q) = AC(q)</li>
+    <li>Contoh biaya total kuadrat dan titik biaya rata-rata minimumnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya rata-rata adalah biaya per unit, yaitu AC(q) = C(q)/q. Pada titik biaya rata-rata minimum berlaku C′(q) = AC(q), sehingga kurva biaya marginal memotong kurva biaya rata-rata tepat di titik minimumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi C(q) dengan q, lalu turunkan AC(q) dan selesaikan AC′(q) = 0, kemudian periksa bahwa hasilnya minimum, misalnya C(q) = q² + 100 memberi AC(q) = q + 100/q sehingga minimum di q = 10.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: C(q) = q² + 100 memberi AC(q) = q + 100/q dengan minimum AC(10) = 20, dan pada q = 10 biaya marginalnya C′(10) = 20 juga. Latihan: tentukan q yang meminimumkan biaya rata-rata bila C(q) = 2q² + 200, beserta nilai biaya rata-rata dan biaya marginalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada biaya total berbentuk sederhana; biaya rata-rata yang memotong asimtot dan bentuk kurvanya dibaca sebagai grafik pada Buku 06 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sifat pemotongan di titik minimum ini melanjutkan bentuk x + k/x dari Bab 5 Subbab C, dan menjadi bahan perbandingan pada Bab 10. Sumber: Rowland dan Tozer, *Clinical Pharmacokinetics and Pharmacodynamics* 4e, Lippincott Williams &amp; Wilkins (2011), prinsip besaran per satuan waktu dan dosis yang dipakai sebagai analogi biaya per unit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap biaya rata-rata minimum sama dengan keuntungan maksimum, padahal keduanya menjawab pertanyaan yang berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Titik pulang pokok dan batas daerah untung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan batas jumlah produksi tempat usaha mulai untung dan berhenti untung, lalu menyatakan daerah layak produksi yang menguntungkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyelesaian R(q) = C(q) sebagai persamaan kuadrat dalam q</li>
+    <li>Penafsiran dua akar sebagai titik pulang pokok bawah dan atas</li>
+    <li>Penentuan selang q yang memberi keuntungan positif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik pulang pokok adalah jumlah q dengan R(q) = C(q), yaitu keuntungannya nol. Bila modelnya kuadrat, ada dua titik pulang pokok dan keuntungan positif di antaranya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun π(q) = R(q) − C(q), lalu selesaikan π(q) = 0, kemudian tentukan tanda π(q) di antara kedua akar untuk menetapkan daerah untung, misalnya π(q) = −0,5q² + 17q − 10 memberi akar q ≈ 0,6 dan q ≈ 33,4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: π(q) = −0,5q² + 17q − 10 memberi keuntungan positif pada 0,6 < q < 33,4, dengan puncak keuntungan di q = 17. Latihan: tentukan titik pulang pokok dan selang untung untuk R(q) = 30q − q² dan C(q) = 5q + 50.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada model satu produk dengan harga mengikuti fungsi permintaan; model dengan beberapa produk atau dengan pajak per unit menjadi bahan Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penyelesaian persamaan kuadrat dari Buku 01 Bab 6 dan menetapkan daerah layak yang dipakai lagi pada Bab 19 tentang analisis sensitivitas. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh titik pulang pokok.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut titik pulang pokok sebagai titik keuntungan maksimum, padahal di titik itu keuntungannya justru nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: keuntungan maksimum di batas kapasitas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani model keuntungan ketika jumlah optimum hasil turunan melampaui kapasitas produksi, sehingga jawaban berpindah ke batas kapasitas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh kapasitas 12 unit yang lebih kecil daripada q optimum 17</li>
+    <li>Perbandingan keuntungan di q = 12 dan di q = 17</li>
+    <li>Kesimpulan bahwa batas kapasitas mengubah jawaban dari titik kritis menjadi titik ujung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas kapasitas adalah jumlah maksimum yang dapat diproduksi, ditulis q ≤ Q. Bila q optimum tanpa kendala melampaui Q, maka keuntungan terbesar pada daerah layak tercapai di q = Q.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari q optimum tanpa kendala, lalu bandingkan dengan kapasitas Q, kemudian bila melampaui hitung π(Q) dan nyatakan jawabannya di batas, misalnya π(q) = −0,5q² + 17q − 10 dengan q ≤ 12 memberi π(12) = 122.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada model π(q) = −0,5q² + 17q − 10 dengan kapasitas 12 unit, keuntungan terbesar adalah π(12) = 122, lebih kecil daripada π(17) = 134,5 yang tidak dapat dicapai. Latihan: tentukan jumlah produksi terbaik bila kapasitasnya 15 unit pada model yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penanganan di sini memakai pemeriksaan langsung di batas; penanganan kendala secara umum dengan pengali Lagrange menjadi isi Bab 15, dan pengaruh perubahan kapasitas terhadap keuntungan menjadi bahan Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menyiapkan Bab 19 tentang sensitivitas, dengan pesan yang sama seperti Bab 7 Subbab E: batas kendala dapat memindahkan jawaban. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 optimasi dengan batas produksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan q optimum tanpa kendala walaupun kapasitas tidak mencukupi, sehingga jawabannya tidak dapat dilaksanakan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Aplikasi Optimasi dalam Ekonomi: Elastisitas dan Pendapatan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghubungkan perubahan harga dengan perubahan penerimaan melalui elastisitas permintaan, lalu memakainya untuk menentukan harga yang memaksimumkan penerimaan. Model yang dipakai tetap model satu produk dari Bab 9; keuntungan sudah dibahas di sana dan tidak diulang, sedangkan pembahasan elastisitas sebagai nisbah turunan ditekankan di sini.</p>
+
+  <details>
+  <summary><h3>A. Elastisitas permintaan sebagai nisbah perubahan relatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung elastisitas permintaan pada suatu harga dan menafsirkan angkanya sebagai ukuran kepekaan jumlah yang diminta.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus elastisitas titik E = (p/q)(dq/dp) beserta tanda negatifnya</li>
+    <li>Penulisan elastisitas dengan nilai mutlak dan arti elastis, inelastis, dan unit</li>
+    <li>Contoh q = 20 − 2p pada p = 5 yang memberi E = −1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Elastisitas permintaan titik adalah E = (p/q)·(dq/dp), yaitu perubahan relatif jumlah dibagi perubahan relatif harga. Karena permintaan turun ketika harga naik, E bernilai negatif; nilai mutlaknya dipakai untuk menamai keadaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan q sebagai fungsi p, lalu hitung dq/dp, kemudian substitusikan p dan q pada titik yang ditanyakan, misalnya q = 20 − 2p memberi dq/dp = −2 sehingga pada p = 5 dan q = 10 diperoleh E = (5/10)(−2) = −1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: q = 20 − 2p pada p = 5 memberi E = −1, yaitu permintaan berelastisitas unit; pada p = 8 dan q = 4 diperoleh E = −2, yaitu permintaan elastis. Latihan: hitung elastisitas q = 30 − 3p pada p = 4 dan pada p = 9, lalu sebutkan keadaannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Yang digarap hanya elastisitas titik pada fungsi permintaan linear dan sederhana; elastisitas busur dan elastisitas silang antarproduk berada di luar rumpun ini, sedangkan penurunan rumus melalui logaritma menjadi bahan Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan hasil bagi dan aturan rantai dari Buku 04 Bab 3, dan hasilnya dipakai pada Subbab B sampai E. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 8 elastisitas titik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan rumus elastisitas terbalik menjadi (q/p)(dp/dq) lalu menyimpulkan permintaan elastis padahal hasilnya inelastis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerimaan total dan pengaruh harga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan harga yang memaksimumkan penerimaan total dan menjelaskan mengapa titik itu terjadi tepat ketika elastisitasnya satu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan R(p) = p·q(p) sebagai fungsi harga</li>
+    <li>Penurunan syarat R′(p) = 0 dan hubungannya dengan E = −1</li>
+    <li>Contoh R(p) = 20p − 2p² dengan puncak di p = 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerimaan total adalah R(p) = p·q(p). Penerimaan mencapai maksimum ketika elastisitas permintaan bernilai −1, yaitu pada batas antara daerah elastis dan inelastis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun R sebagai fungsi p, lalu turunkan dan selesaikan R′(p) = 0, kemudian periksa bahwa E = −1 di titik itu, misalnya q = 20 − 2p memberi R(p) = 20p − 2p² sehingga R′(p) = 20 − 4p = 0 dan p = 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: q = 20 − 2p memberi penerimaan terbesar R(5) = 50 satuan uang pada p = 5, dan di titik itu E = −1. Latihan: tentukan harga yang memaksimumkan penerimaan bila q = 30 − 3p, beserta penerimaan terbesarnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penerimaan; biaya produksi tidak dimasukkan sehingga harga optimum di sini belum tentu sama dengan harga yang memaksimumkan keuntungan pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan model Bab 9 dan hasilnya dibandingkan dengan keuntungan maksimum pada Subbab C. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 8 penerimaan total dan penerimaan marginal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan harga tertinggi selalu memberi penerimaan terbesar, padahal pada permintaan elastis kenaikan harga justru menurunkan penerimaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membandingkan harga penerimaan maksimum dan harga keuntungan maksimum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa harga yang memaksimumkan penerimaan tidak sama dengan harga yang memaksimumkan keuntungan, dan menghitung selisihnya pada satu model.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan keuntungan sebagai fungsi harga, yaitu π(p) = R(p) − C(q(p))</li>
+    <li>Perbandingan titik optimum kedua sasaran pada model yang sama</li>
+    <li>Penjelasan mengapa biaya membuat harga optimum keuntungan lebih tinggi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Harga penerimaan maksimum adalah p yang memaksimumkan R(p). Harga keuntungan maksimum adalah p yang memaksimumkan π(p). Keduanya berbeda bila biaya produksi bergantung pada jumlah yang terjual.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun R(p) dan C(q(p)), lalu susun π(p), kemudian cari p optimum masing-masing dan bandingkan, misalnya q = 20 − 2p dengan C = 3q + 10 memberi harga penerimaan maksimum 5 dan harga keuntungan maksimum 6,5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada q = 20 − 2p dan C(q) = 3q + 10, penerimaan terbesar di p = 5 sedangkan keuntungan terbesar di p = 6,5 dengan q = 7 dan π = 14,5. Latihan: bandingkan kedua harga optimum bila q = 30 − 3p dan C(q) = 4q + 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan dibatasi pada biaya linear; biaya yang naik tidak sebanding menuntut penyelesaian persamaan yang lebih rumit dan hanya disinggung pada Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyatukan Bab 9 dan Bab 10 dan menjadi contoh bahwa sasaran optimasi wajib dinyatakan lebih dahulu, sebagaimana ditegaskan pada Bab 1 Subbab A. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh penerimaan dan keuntungan pada model harga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap harga optimum selalu sama untuk semua sasaran, sehingga laporan menghitung satu harga saja untuk dua pertanyaan berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Elastisitas dan keputusan harga pada daerah elastis dan inelastis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai tanda elastisitas untuk memutuskan arah perubahan harga yang menaikkan penerimaan, lalu menyatakan syarat berlakunya keputusan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan arah: pada permintaan inelastis kenaikan harga menaikkan penerimaan, pada permintaan elastis penurunan harga menaikkan penerimaan</li>
+    <li>Pembacaan aturan dari tanda turunan R terhadap p</li>
+    <li>Contoh keputusan harga pada q = 20 − 2p di p = 2 dan di p = 8</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah inelastis adalah keadaan dengan |E| < 1, daerah elastis dengan |E| > 1, dan elastisitas unit dengan |E| = 1. Pada daerah inelastis, kenaikan harga menaikkan R; pada daerah elastis, penurunan harga menaikkan R.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung E pada harga yang berlaku, lalu tentukan daerahnya, kemudian putuskan arah perubahan harga, misalnya pada q = 20 − 2p di p = 2 diperoleh E = −0,2 sehingga harga layak dinaikkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada q = 20 − 2p, harga p = 2 memberi |E| = 0,2 sehingga kenaikan harga menaikkan penerimaan dari 32 menjadi lebih besar, sedangkan p = 8 memberi |E| = 4 sehingga penurunan harga justru menaikkan penerimaan. Latihan: tentukan arah perubahan harga yang menaikkan penerimaan pada q = 50 − 5p di p = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan ini hanya berlaku untuk perubahan harga kecil dan fungsi permintaan yang tetap; perubahan besar yang melewati titik elastisitas unit harus dihitung ulang dengan fungsi penerimaan, dan pajak per unit menjadi bahan Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup rangkaian ekonomi Bab 9 dan Bab 10 dan memakai aturan tanda turunan yang sama seperti uji turunan pertama pada Bab 2. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 masalah penerimaan dan kepekaan harga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik aturan, yaitu menaikkan harga pada permintaan elastis dan berharap penerimaan naik, padahal yang terjadi sebaliknya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: elastisitas yang tidak terdefinisi pada harga nol dan jumlah nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan titik tempat rumus elastisitas gagal dipakai, yaitu pada harga nol dan pada jumlah nol, serta menyatakan kesimpulan yang benar untuk titik itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian oleh nol pada rumus E = (p/q)(dq/dp) ketika q = 0</li>
+    <li>Penerimaan nol pada harga nol dan pada jumlah nol tanpa perubahan tanda</li>
+    <li>Kesimpulan bahwa elastisitas titik bukan alat untuk dua titik ujung itu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Elastisitas titik tidak terdefinisi pada q = 0 karena rumusnya memuat pembagian oleh q. Pada harga nol penerimaannya juga nol, sehingga titik itu bukan titik optimum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah q = 0 pada harga yang ditanyakan, lalu bila ya nyatakan elastisitas tidak terdefinisi, kemudian nilai penerimaan langsung dari R(p), misalnya q = 20 − 2p memberi q = 0 pada p = 10 sehingga penerimaannya nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: q = 20 − 2p memberi R(0) = 0 dan R(10) = 0, sedangkan penerimaan terbesar R(5) = 50 berada di antaranya. Latihan: jelaskan mengapa elastisitas q = 30 − 3p tidak terdefinisi pada p = 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penandaan titik gagal; perlakuan formal pembagian oleh nol dan limitnya sudah dibahas pada Buku 03 Bab 5, dan perilaku penerimaan di ujung harga sebagai grafik dibaca pada Buku 06 Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dengan mengingatkan batas keberlakuan rumus, pola yang diulang pada Bab 17 ketika pembagi nol pada metode Newton dibahas. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 8 batas keberlakuan elastisitas titik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai q = 0 ke rumus elastisitas lalu melaporkan hasilnya sebagai bilangan tak hingga yang bermakna, padahal rumusnya tidak terdefinisi di sana.</p>
+
+  </details>
+
+</details>
