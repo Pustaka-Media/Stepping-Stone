@@ -2707,3 +2707,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Tinjauan Terpadu Teorema Dasar Kalkulus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun kembali seluruh isi buku menjadi satu rangkaian kerja: dari jumlah menuju batas, dari batas menuju akumulasi, lalu dari akumulasi menuju penilaian.</p>
+
+  <details>
+  <summary><h3>A. Rantai gagasan dari jumlah menuju penilaian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan rantai gagasan buku ini secara utuh, lalu menunjukkan tempat setiap bab di dalam rantai itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jumlah Riemann sebagai titik tolak</li>
+    <li>Batas jumlah sebagai definisi integral tentu</li>
+    <li>Fungsi akumulasi dan penilaian melalui antiturunan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku ini bergerak dari jumlah berhingga menuju batasnya, lalu menghubungkan batas itu dengan antiturunan melalui teorema dasar. Setiap bab menempati satu mata rantai pada rangkaian itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sebutkan titik tolaknya, lalu sebutkan hasil batasnya, kemudian hubungkan dengan antiturunan, misalnya jumlah Riemann x² menuju 1/3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jumlah Riemann x² pada [0, 1] menuju 1/3, dan teorema dasar memberi 1/3 melalui x³/3. Latihan: jelaskan rantai itu untuk x³ pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah gagasan baru; seluruh isinya sudah dibahas pada Bab 1 sampai Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 9 dan menjadi peta bagi subbab berikutnya. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 ringkasan teorema dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal rumus penilaian tanpa mengetahui asalnya, sehingga tidak dapat memilih alat saat rumus tidak berlaku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memilih alat: penilaian, akumulasi, atau numerik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih alat yang tepat untuk sebuah soal integral tentu, lalu menjelaskan alasan pilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penilaian melalui antiturunan untuk integran bersahaja</li>
+    <li>Akumulasi untuk data laju</li>
+    <li>Numerik untuk integran tanpa antiturunan tertutup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga alat itu menutup tiga keadaan berbeda: antiturunan tersedia, data berupa laju, atau antiturunan tidak tersedia. Pemilihan alat yang tepat menghemat waktu dan menjaga ketelitian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa ketersediaan antiturunan, lalu periksa bentuk datanya, kemudian pilih alat, misalnya e^{−x²} memerlukan numerik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x² dx dinilai melalui antiturunan, akumulasi laju memakai data, dan ∫₀¹ e^{−x²} dx memerlukan numerik. Latihan: pilih alat untuk ∫₀¹ sin(x²) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membandingkan ketelitian ketiga alat secara kuantitatif; batas galat sudah dibahas pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7, Bab 9, dan Bab 15 dan menjadi inti keputusan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.5 pemilihan alat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih penilaian pada integran tanpa antiturunan tertutup, sehingga pekerjaan tidak pernah selesai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pemeriksaan berlapis pada hasil integral tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil integral tentu melalui apitan, tanda, dan satuan, lalu menyimpulkan kelayakannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apitan dari nilai integran</li>
+    <li>Pemeriksaan tanda terhadap grafik</li>
+    <li>Pemeriksaan satuan akumulasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan berlapis menangkap kesalahan yang tidak terlihat oleh satu cara. Apitan menguji besarnya, tanda menguji arah, dan satuan menguji kesesuaian dengan besaran yang diminta.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama apit nilainya, lalu periksa tandanya, kemudian periksa satuannya, misalnya hasil 1/3 untuk x² pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil 1/3 untuk ∫₀¹ x² dx lulus ketiga pemeriksaan. Latihan: periksa hasil 8 untuk ∫₀² x² dx terhadap apitannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah pemeriksaan keempat; tiga lapis itu sudah memadai untuk kasus buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5, Bab 11, dan Bab 9 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.4 pemeriksaan hasil integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hanya besarnya, sehingga kesalahan tanda dan satuan tetap lolos.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan dua jalur pada soal yang sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan satu soal melalui dua jalur, lalu membandingkan panjang pekerjaan dan ketelitiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jalur antiturunan melawan jalur numerik</li>
+    <li>Kesamaan hasil sebagai pemeriksaan silang</li>
+    <li>Contoh ∫₁² dx/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua jalur yang berbeda pada soal yang sama memberi pemeriksaan silang yang kuat. Kesamaan hasilnya menaikkan keyakinan, sedangkan perbedaan menandakan kekeliruan pada salah satu jalur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan dengan satu jalur, lalu selesaikan dengan jalur lain, kemudian bandingkan hasilnya, misalnya ∫₁² dx/x secara analitik dan numerik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁² dx/x bernilai ln 2 ≈ 0,693147 secara analitik dan 0,694444 melalui Simpson dengan n = 2. Latihan: bandingkan kedua jalur untuk ∫₀¹ x³ dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perangkat lunak komputer aljabar; penggunaannya menjadi bahan Buku 11 Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab A dan menjadi pemeriksaan silang. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.6 pemeriksaan silang numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dua jalur yang sesungguhnya sama, sehingga kesalahan yang sama terulang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta jalan ke buku berikutnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan pertanyaan yang belum terjawab ke buku lanjutan, lalu memilih buku yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pertanyaan teknik integrasi dan pemiliknya</li>
+    <li>Pertanyaan selang tak hingga dan pemiliknya</li>
+    <li>Pertanyaan luas dan volume serta pemiliknya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku ini berhenti pada integral tentu pada selang berhingga dengan integran yang bersahaja. Pertanyaan tentang teknik, selang tak hingga, dan ukuran geometri dijawab oleh buku berikutnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kumpulkan pertanyaan yang muncul, lalu golongkan, kemudian cocokkan dengan buku lanjutan, misalnya teknik integrasi masuk Buku 11.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: teknik integrasi masuk Buku 11, integral tak wajar masuk Buku 12, dan luas serta volume masuk Buku 13. Latihan: susun peta tiga pertanyaanmu sendiri.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memetakan isi; tidak ada materi baru yang diperkenalkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai seluruh bab dan menjadi jembatan ke studi kasus Bab 20. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), peta isi Bab 5 sampai Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap buku ini sudah memuat seluruh pemakaian integral, sehingga pembaca berhenti sebelum aplikasinya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Studi Kasus: Menghitung Akumulasi Langkah demi Langkah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab terakhir ini menyatukan seluruh isi buku pada enam kasus. Setiap kasus disusun dengan urutan tetap: memahami besaran, memilih alat, menghitung, memeriksa, lalu melaporkan.</p>
+
+  <details>
+  <summary><h3>A. Kasus satu: akumulasi dari laju yang diketahui rumusnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung akumulasi dari laju berbentuk rumus, lalu memeriksa hasilnya melalui satuan dan apitan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan: besaran, alat, hitung, periksa, laporkan</li>
+    <li>Satuan hasil sebagai hasil kali satuan laju dan waktu</li>
+    <li>Kasus laju 3t² liter per menit pada [0, 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju yang diketahui rumusnya diintegrasikan pada selang yang diminta. Pemeriksaan satuan dan apitan memastikan hasilnya masuk akal sebelum dilaporkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan besarannya, lalu integrasikan lajunya, kemudian periksa satuan dan besarnya, misalnya laju 3t² pada [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 3t² liter per menit pada [0, 2] menghasilkan akumulasi 8 liter. Latihan: hitung akumulasi laju 4t pada [0, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah aturan baru; seluruh alat sudah dibahas pada Bab 7 sampai Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi kasus pembuka. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kasus akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan laju dengan waktu tanpa integrasi, sehingga laju yang berubah diperlakukan sebagai tetap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus dua: akumulasi dari data laju terukur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir akumulasi dari tabel laju, lalu menyatakan ketelitiannya melalui pengapit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penaksiran melalui jumlah kiri dan kanan</li>
+    <li>Pengapit sebagai pernyataan ketelitian</li>
+    <li>Kasus laju terukur setiap menit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data laju yang terukur pada beberapa waktu tidak memberi nilai tepat. Penaksiran jumlah kiri dan kanan mengapit akumulasi sebenarnya, dan pengapit itulah yang dilaporkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun data, lalu hitung jumlah kiri dan kanan, kemudian apit hasilnya, misalnya data setiap menit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: data 2, 3, 5, 4 pada t = 0, 1, 2, 3 memberi jumlah kiri 15 dan kanan 19, sehingga akumulasinya terapit di antaranya. Latihan: hitung pengapit untuk data empat titik lain.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pencocokan kurva; metode itu menjadi bahan Buku 08 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi kasus kedua. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.4 akumulasi dari data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan satu angka tanpa pengapit, sehingga pembaca mengira hasilnya tepat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kasus tiga: perpindahan dan jarak pada gerak bolak-balik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan perpindahan dari jarak tempuh pada satu grafik kecepatan, lalu menghitung keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perpindahan sebagai integral bertanda</li>
+    <li>Jarak tempuh sebagai integral nilai mutlak</li>
+    <li>Kasus kecepatan 4 lalu −2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gerak yang berbalik arah memberi perpindahan yang lebih kecil daripada jarak tempuh. Keduanya dihitung dari kecepatan yang sama dengan perlakuan tanda yang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik balik, lalu hitung kedua besaran, kemudian bandingkan hasilnya, misalnya kecepatan 4 lalu −2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kecepatan 4 m/det selama 2 detik lalu −2 m/det selama 3 detik memberi perpindahan 2 m dan jarak tempuh 14 m. Latihan: hitung keduanya untuk kecepatan 3 lalu −1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas gerak dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 14 Subbab A dan B dan menjadi kasus ketiga. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kasus gerak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perpindahan sama dengan jarak tempuh, sehingga gerak yang berbalik arah tidak terhitung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kasus empat: integran sepotong pada soal nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung akumulasi dari laju yang rumusnya berganti, lalu memeriksa sambungan dan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik ganti rumus sebagai batas pemecahan</li>
+    <li>Pemeriksaan hasil per bagian</li>
+    <li>Kasus laju 2t lalu 6</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju yang rumusnya berganti menuntut pemecahan integral di titik ganti. Pemeriksaan per bagian menjaga agar kedua rumus dipakai pada selang yang benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik ganti, lalu pecah integral, kemudian jumlahkan hasilnya, misalnya laju 2t pada [0, 1] lalu 6 pada [1, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 2t pada [0, 1] lalu 6 pada [1, 3] memberi akumulasi 1 + 12 = 13. Latihan: hitung untuk laju 3t lalu 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas laju dengan lebih dari dua rumus; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab A dan menjadi kasus keempat. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.3 laju sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu rumus untuk seluruh selang, sehingga bagian yang memakai rumus lain dihitung salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus lima: memilih antara penilaian dan numerik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih alat yang tepat pada dua integral berbeda, lalu menjelaskan alasan pilihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penilaian untuk integran dengan antiturunan tersedia</li>
+    <li>Numerik untuk integran tanpa antiturunan tertutup</li>
+    <li>Kasus ∫₀¹ x² dx dan ∫₀¹ e^{−x²} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan alat bergantung pada ketersediaan antiturunan. Alat yang salah membuat pekerjaan tidak selesai atau ketelitiannya tidak diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa antiturunannya, lalu pilih alat, kemudian hitung dan periksa, misalnya e^{−x²} memerlukan numerik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x² dx dinilai tepat sebagai 1/3, sedangkan ∫₀¹ e^{−x²} dx dihampiri secara numerik. Latihan: pilih alat untuk ∫₀¹ e^{x} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menghitung nilai hampiran e^{−x²}; nilai itu menjadi bahan Buku 08 Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 15 dan Bab 16 dan menjadi kasus kelima. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.6 pemilihan alat numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan penilaian pada integran yang antiturunannya tidak tertutup, sehingga pekerjaan tidak pernah selesai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus enam: laporan akumulasi dan daftar periksa</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan akumulasi yang lengkap, lalu memeriksanya dengan daftar periksa sebelum diserahkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Enam butir daftar periksa laporan akumulasi</li>
+    <li>Susunan laporan: besaran, model, hitung, periksa, tafsir</li>
+    <li>Kasus laporan lengkap untuk satu laju</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan akumulasi yang lengkap memuat besaran yang dicari, model lajunya, perhitungan, pemeriksaan, dan tafsiran hasilnya. Daftar periksa menjaga agar tidak ada bagian yang tertinggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan besarannya, lalu model dan perhitungannya, kemudian pemeriksaan dan tafsirannya, misalnya laporan untuk laju 3t².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan untuk laju 3t² pada [0, 2] memuat hasil 8 liter beserta pemeriksaan satuannya. Latihan: susun laporan lengkap untuk laju 4t pada [0, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menetapkan format baku; susunan yang dianjurkan bersifat praktis dan dapat disesuaikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 20 dan menutup Buku 10 secara keseluruhan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.4 pedoman pelaporan akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan laporan tanpa daftar periksa, sehingga satuan dan selang sering tertinggal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Penutup: kesiapan menuju teknik integrasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai kesiapan dirinya untuk Buku 11 berdasarkan daftar kemampuan yang sudah dilatih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tujuh kemampuan hasil belajar Buku 10</li>
+    <li>Tanda kesiapan sebelum masuk Buku 11</li>
+    <li>Latihan mandiri sebagai penutup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku ini melatih tiga hal: membaca integral, menilainya, dan menghampirinya. Pembaca yang menguasai ketiganya siap mempelajari teknik integrasi yang lebih rumit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa daftar kemampuan, lalu tandai yang belum mantap, kemudian kerjakan latihan tambahan pada topik itu, misalnya menilai integral dengan substitusi tanpa bantuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pembaca yang dapat menilai integral dengan substitusi dan memeriksa hasilnya melalui numerik sudah siap masuk Buku 11. Latihan: tandai satu topik yang perlu diulang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memberi ujian akhir; penilaian dilakukan melalui latihan mandiri dan pemeriksaan diri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Buku 10 dan menyerahkan pembaca ke Buku 11 sampai Buku 14. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), penutup Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merasa siap karena pernah membaca, padahal belum pernah menilai integral dengan substitusi tanpa contoh.</p>
+
+  </details>
+
+</details>

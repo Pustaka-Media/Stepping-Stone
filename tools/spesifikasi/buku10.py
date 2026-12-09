@@ -20,6 +20,8 @@ from bab10.bab10_c15 import BAB as C15
 from bab10.bab10_c16 import BAB as C16
 from bab10.bab10_c17 import BAB as C17
 from bab10.bab10_c18 import BAB as C18
+from bab10.bab10_c19 import BAB as C19
+from bab10.bab10_c20 import BAB as C20
 
 BUKU = {
     "nomor": "10",
@@ -56,5 +58,5 @@ BUKU = {
         "Fondasi dan Kalkulus Diferensial memuat prasyarat yang dipakai, yaitu limit, kekontinuan, dan "
         "seluruh aturan diferensiasi."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15, C16, C17, C18],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20],
 }
