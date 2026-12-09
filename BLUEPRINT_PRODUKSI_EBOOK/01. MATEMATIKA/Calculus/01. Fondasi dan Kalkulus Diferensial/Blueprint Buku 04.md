@@ -152,3 +152,444 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 2: Menghitung Turunan dari Definisi: Fungsi Pangkat dan Fungsi Akar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengerjakan definisi limit pada keluarga fungsi yang hasil baginya dapat disederhanakan dengan aljabar. Pekerjaannya sekaligus menjadi latihan aljabar, karena setiap keluarga menuntut cara penyederhanaan yang berbeda sebelum limitnya dapat diambil.</p>
+
+  <details>
+  <summary><h3>A. Turunan fungsi pangkat bulat dari definisi limit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi pangkat bulat dari definisi dengan menguraikan selisih pangkat, lalu membaca pola hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penguraian (x + h)^n − x^n yang memuat suku h pada setiap bagiannya</li>
+    <li>Pola hasil n x^{n−1} yang muncul dari definisi</li>
+    <li>Contoh f(x) = x³ yang memberi f′(x) = 3x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan pangkat menyatakan bahwa turunan x^n adalah n x^{n−1}. Dari definisi, hasil ini muncul karena penguraian selisih pangkat menyisakan satu suku yang memuat h pangkat satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama uraikan (x + h)^n, lalu kurangkan x^n sehingga suku tanpa h hilang, kemudian bagi dengan h dan ambil limitnya, misalnya x³ memberi 3x² + 3xh + h² yang menuju 3x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ mempunyai f′(x) = 3x² sehingga f′(2) = 12, diperoleh langsung dari definisi tanpa memakai aturan pangkat. Latihan: turunkan f(x) = x⁴ dari definisi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai penguraian binomial secara langsung tanpa menurunkan teorema binomial; teorema itu dibahas pada Buku 01 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penguraian aljabar Buku 01 Bab 6 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.1 turunan fungsi pangkat dari definisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus suku-suku yang masih memuat h sebelum membagi dengan h, sehingga hasilnya kehilangan suku yang seharusnya tersisa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan fungsi akar kuadrat lewat perkalian sekawan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi akar kuadrat dari definisi dengan mengalikan pembilang dan penyebut dengan bentuk sekawannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian sekawan √(x + h) + √x sebagai cara menghilangkan bentuk 0/0</li>
+    <li>Hasil 1/(2√x) beserta batas domainnya</li>
+    <li>Contoh f(x) = √x di x = 4 yang memberi turunan 1/4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perkalian sekawan adalah cara mengalikan pembilang dan penyebut hasil bagi dengan bentuk yang sama tetapi berlawanan tanda, sehingga bentuk akar pada pembilang hilang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun hasil bagi, lalu kalikan dengan sekawannya, kemudian sederhanakan dan ambil limitnya, misalnya √x memberi 1/(√(x + h) + √x) yang menuju 1/(2√x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = √x mempunyai f′(x) = 1/(2√x) sehingga f′(4) = 0,25, dan turunannya tidak terdefinisi di x = 0. Latihan: turunkan f(x) = √(x + 1) dari definisi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas turunan fungsi akar berderajat lain dari definisi; pangkat pecahan ditangani pada Subbab C dengan cara yang lebih umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai perkalian sekawan Buku 01 Bab 8 dan menjadi dasar Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.3 turunan akar kuadrat dari definisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan dengan sekawan pembilang tetapi lupa mengalikan penyebutnya, sehingga nilai hasil baginya berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Turunan pangkat pecahan dan pangkat negatif dari definisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi berpangkat pecahan dan berpangkat negatif dari definisi, lalu menjelaskan mengapa hasilnya berlaku pada domain yang lebih sempit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan ulang pangkat pecahan sebagai akar dan pangkat negatif sebagai kebalikan</li>
+    <li>Hasil umum n x^{n−1} yang tetap berlaku untuk pangkat pecahan dan negatif</li>
+    <li>Contoh x^{1/2} dan x^{−1} beserta domain turunannya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pangkat pecahan dan pangkat negatif adalah bentuk lain dari fungsi pangkat, sehingga aturan n x^{n−1} tetap berlaku. Domain turunannya dapat lebih sempit, misalnya pada x = 0 untuk pangkat setengah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis ulang fungsinya dalam bentuk pangkat, lalu terapkan aturan pangkat dengan hati-hati pada batas domain, kemudian periksa titik yang hilang, misalnya x^{1/2} memberi (1/2)x^{−1/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x^{1/3} mempunyai f′(x) = (1/3)x^{−2/3} yang tidak terdefinisi di x = 0, dan f(x) = 1/x mempunyai f′(x) = −1/x². Latihan: turunkan f(x) = x^{3/2} dan sebutkan domain turunannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan aturan pangkat untuk pangkat tak rasional; bukti umumnya memakai logaritma dan dibahas pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan pangkat Subbab A dan menjadi bahan Bab 9. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 aturan pangkat untuk pangkat pecahan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan pangkat tanpa memeriksa domain, sehingga turunan dihitung di titik yang sebenarnya tidak termasuk domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turunan fungsi kebalikan satu per x dari definisi limit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan f(x) = 1/x dari definisi dengan menyatukan penyebut, lalu menjelaskan bentuk hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyatuan penyebut sebagai cara menyederhanakan hasil bagi</li>
+    <li>Hasil −1/x² yang selalu negatif</li>
+    <li>Contoh f(x) = 1/x di x = 2 yang memberi turunan −0,25</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi kebalikan adalah fungsi berbentuk 1/x. Turunannya diperoleh dengan menyatukan penyebut hasil bagi lebih dahulu, sehingga bentuk 0/0 dapat dihilangkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun hasil bagi 1/(x + h) − 1/x, lalu satukan penyebutnya, kemudian sederhanakan dan ambil limitnya, misalnya hasilnya −1/(x(x + h)) yang menuju −1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/x mempunyai f′(x) = −1/x² sehingga f′(2) = −0,25, dan nilainya selalu negatif pada kedua penggal domainnya. Latihan: turunkan f(x) = 1/(x + 1) dari definisi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penggolongan titik terlarang yang sudah dibahas pada Buku 06; di sini yang dibahas hanya bentuk turunannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.1 turunan 1/x dari definisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan penyebut tanpa mengubah pembilangnya, sehingga hasil baginya tidak lagi bernilai sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: pangkat pecahan yang domainnya menyempit di titik nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi berpangkat pecahan yang turunannya tidak terdefinisi di titik asal walaupun fungsinya terdefinisi, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x^{1/3} yang turunannya memuat x^{−2/3}</li>
+    <li>Sebabnya: garis singgung tegak di titik asal</li>
+    <li>Perbandingan dengan x^{2/3} yang turunannya juga bermasalah di nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyempitan domain turunan terjadi ketika pangkat pada turunan menjadi negatif. Pada keadaan itu turunannya tidak terdefinisi di nol, walaupun fungsi aslinya terdefinisi di sana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan dengan aturan pangkat, lalu periksa pangkat pada hasilnya, kemudian tentukan titik yang hilang, misalnya x^{1/3} memberi pangkat −2/3 yang tidak terdefinisi di 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x^{1/3} mempunyai turunan yang tidak terdefinisi di 0 dan grafiknya bergaris singgung tegak di sana, sedangkan f(x) = x² terturunkan di semua titik. Latihan: periksa domain turunan f(x) = x^{1/4}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan penyempitan; penggolongan bentuk titik tak terturunkan dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 2 dan menyambung Bab 1 Subbab E dengan Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 domain turunan pangkat pecahan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak terdefinisi di nol karena turunannya tidak ada, padahal fungsinya tetap terdefinisi di sana.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Aturan Penjumlahan, Aturan Hasil Kali, dan Aturan Rantai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memasang tiga aturan yang mengubah pekerjaan menurunkan dari pengerjaan limit menjadi pengerjaan aljabar. Ketiganya dipakai berulang pada seluruh buku lain, sehingga kesalahan kecil di sini akan menjalar ke banyak tempat.</p>
+
+  <details>
+  <summary><h3>A. Aturan jumlah, selisih, dan kelipatan konstan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan penjumlahan, selisih, dan kelipatan konstan fungsi dengan memakai aturan linearitas, lalu menjelaskan mengapa aturan itu berlaku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan (f + g)′ = f′ + g′ dan (c f)′ = c f′</li>
+    <li>Alasan: limit jumlah sama dengan jumlah limit</li>
+    <li>Contoh y = 3x² − 5x + 7 yang memberi 6x − 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan linearitas menyatakan bahwa turunan penjumlahan adalah penjumlahan turunan, dan turunan kelipatan konstan adalah kelipatan turunannya. Suku tetapan turunannya nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan setiap suku secara terpisah, lalu jumlahkan hasilnya, kemudian periksa suku tetapan, misalnya 3x² − 5x + 7 memberi 6x − 5 + 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = 3x² − 5x + 7 mempunyai y′ = 6x − 5 sehingga di x = 2 nilainya 7. Latihan: turunkan y = 4x³ + 2x − 9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai aturan ini sebagai alat; pembuktiannya melalui hukum limit sudah dibahas pada Buku 03 Bab 11 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan pangkat Bab 2 Subbab A dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.1 aturan jumlah dan kelipatan konstan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan suku tetapan sebagai bilangan yang tetap ada, sehingga hasilnya memuat tetapan yang seharusnya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Aturan hasil kali dua fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hasil kali dua fungsi dengan aturan hasil kali, lalu memeriksa hasilnya pada satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk (f g)′ = f′ g + f g′</li>
+    <li>Pemeriksaan hasil melalui nilai di satu titik</li>
+    <li>Contoh y = x² sin x yang memberi 2x sin x + x² cos x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan hasil kali menyatakan bahwa turunan hasil kali dua fungsi memuat dua suku, yaitu turunan fungsi pertama dikali fungsi kedua ditambah fungsi pertama dikali turunan fungsi kedua.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai kedua faktornya, lalu turunkan masing-masing secara bergantian, kemudian jumlahkan kedua hasilnya, misalnya x² sin x memberi 2x sin x + x² cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x² sin x mempunyai y′(π/2) = 2(π/2)(1) + (π²/4)(0) = π ≈ 3,1416. Latihan: turunkan y = (x + 1)(x² + 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai aturan hasil kali sebagai aturan yang harus dihafal; pembuktiannya melalui definisi limit tidak dituntut di sini, dan asal-usulnya menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.3 aturan hasil kali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan hasil kali sebagai hasil kali turunan, sehingga dua suku silang hilang seluruhnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengapa aturan hasil kali memuat dua suku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan asal dua suku pada aturan hasil kali melalui pembacaan perubahan, lalu memakai penjelasan itu untuk mengingat aturannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan perubahan luas persegi panjang sebagai penjelas dua suku</li>
+    <li>Suku silang yang menjadi sangat kecil sehingga terbuang</li>
+    <li>Contoh luas A(x) = x · x yang memberi 2x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua suku pada aturan hasil kali berasal dari dua cara sebuah perkalian dapat berubah: faktor pertama berubah, atau faktor kedua berubah. Kedua perubahan itu terjadi bersama dan masing-masing menyumbang satu suku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bayangkan hasil kali sebagai luas, lalu periksa perubahan akibat tiap faktor, kemudian jumlahkan kedua sumbangan itu, misalnya x · x memberi x + x = 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada A = x · x perubahan akibat faktor pertama adalah dx · x dan akibat faktor kedua x · dx, sehingga jumlahnya 2x dx. Latihan: jelaskan dua suku pada turunan x³ sin x dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memberi penjelasan pengingat; pembuktian formal melalui limit tidak dituntut di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi penguat hafalan aturan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.4 penjelasan aturan hasil kali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal aturan tanpa memahami asalnya, sehingga salah satu suku sering tertukar urutannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Aturan rantai untuk fungsi komposisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi komposisi dengan aturan rantai, lalu menunjukkan lapisan yang diturunkan secara berurutan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk (f ∘ g)′ = f′(g(x)) · g′(x)</li>
+    <li>Penurunan lapisan luar yang masih memuat fungsi dalam</li>
+    <li>Contoh y = (3x² + 1)^5 yang memberi 30x(3x² + 1)^4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan rantai menyatakan bahwa turunan komposisi adalah turunan lapisan luar yang dihitung pada lapisan dalam, dikalikan turunan lapisan dalamnya. Banyaknya faktor sama dengan banyaknya lapisan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai lapisan luar dan dalamnya, lalu turunkan lapisan luar sambil menahan isinya, kemudian kalikan dengan turunan lapisan dalam, misalnya (3x² + 1)^5 memberi 5(3x² + 1)^4 · 6x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (3x² + 1)^5 mempunyai y′(1) = 30 · 4⁴ = 7680. Latihan: turunkan y = (x³ − 2x)^4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan bukti aturan rantai; bukti itu memerlukan kehati-hatian pada pembagian oleh nol dan menjadi bahan Buku 39, sedangkan di sini aturan dipakai sebagai alat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 15. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.4 aturan rantai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan lapisan luar tanpa mengalikannya dengan turunan lapisan dalam, sehingga hasilnya kehilangan faktor terpenting.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: komposisi yang fungsi luarnya tidak terturunkan pada titik bayangannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan komposisi yang aturan rantainya gagal karena lapisan luarnya tidak terturunkan di titik yang dipakai, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh komposisi dengan lapisan luar berupa nilai mutlak</li>
+    <li>Titik bayangan tempat lapisan luar tidak terturunkan</li>
+    <li>Perbandingan dengan komposisi yang lapisan luarnya terturunkan di semua titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik bayangan adalah nilai yang masuk ke lapisan luar setelah lapisan dalam dihitung. Bila lapisan luar tidak terturunkan di titik itu, aturan rantai tidak dapat dipakai di sana walaupun lapisan dalamnya terturunkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan lapisan luarnya, lalu periksa titik tempat lapisan itu tidak terturunkan, kemudian periksa apakah lapisan dalam menghasilkan titik itu, misalnya |x² − 1| gagal di x = ±1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = |x² − 1| tidak terturunkan di x = ±1 karena lapisan luar |u| tidak terturunkan di u = 0. Latihan: periksa titik tempat y = √(x² − 4) tidak terturunkan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penunjukan titik; penggolongan tuntas titik tak terturunkan dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 3 dan menyiapkan Bab 15. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.4 keterbatasan aturan rantai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan rantai tanpa memeriksa lapisan luar, sehingga turunan dihitung di titik yang sebenarnya tidak ada.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Persamaan Garis Singgung dan Garis Normal Kurva</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai turunan untuk menyusun persamaan garis yang menyentuh kurva di satu titik, beserta garis yang tegak lurus terhadapnya. Kemampuan ini menjadi alat pemeriksaan pada banyak bab lain, karena garis singgung memperlihatkan arah kurva secara tepat di satu titik.</p>
+
+  <details>
+  <summary><h3>A. Menyusun persamaan garis singgung pada satu titik kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun persamaan garis singgung kurva di satu titik dengan memakai turunan sebagai kemiringannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk y − b = m(x − a) dengan m = f′(a)</li>
+    <li>Urutan kerja: titik singgung, kemiringan, persamaan garis</li>
+    <li>Contoh y = x² di titik (2, 4) yang memberi y = 4x − 4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung adalah garis yang menyentuh kurva di satu titik dengan arah yang sama seperti kurva di titik itu. Persamaannya disusun dari titik singgung dan kemiringan yang diberikan turunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan titik singgung terletak pada kurva, lalu hitung kemiringannya dengan turunan, kemudian susun persamaannya, misalnya x² di (2, 4) memberi m = 4 dan y = 4x − 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada y = x² garis singgung di (2, 4) adalah y = 4x − 4, yang memotong sumbu x di x = 1. Latihan: tentukan garis singgung y = x³ di titik (1, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai bentuk persamaan garis lurus yang sudah dibahas pada Buku 01 Bab 19 dan tidak mengulang penurunannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.1 persamaan garis singgung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai titik singgung yang tidak terletak pada kurva, sehingga garis yang diperoleh bukan garis singgung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Garis normal sebagai garis yang tegak lurus garis singgung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun persamaan garis normal dari kemiringan garis singgung, lalu memeriksa ketegaklurusannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan kemiringan: m_normal = −1/m_singgung</li>
+    <li>Pemeriksaan ketegaklurusan melalui hasil kali kemiringan −1</li>
+    <li>Contoh garis normal y = x² di (2, 4)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis normal adalah garis yang tegak lurus terhadap garis singgung di titik singgung. Kemiringannya adalah kebalikan berlawanan tanda dari kemiringan garis singgung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kemiringan garis singgung, lalu ambil kebalikan berlawanan tandanya, kemudian susun persamaannya, misalnya m = 4 memberi m_normal = −0,25.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada y = x² di (2, 4) garis normalnya y = −0,25x + 4,5, dan hasil kali kedua kemiringan 4 · (−0,25) = −1. Latihan: tentukan garis normal y = x³ di (1, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas garis normal di titik dengan garis singgung tegak; keadaan itu dibahas pada Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.5 garis normal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil kebalikan tanpa mengubah tandanya, sehingga garisnya tidak tegak lurus melainkan hanya berbeda kemiringan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Garis singgung mendatar dan titik tempat turunan bernilai nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan titik dengan garis singgung mendatar dengan menyelesaikan f′(x) = 0, lalu menuliskan persamaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat f′(x) = 0 sebagai penanda garis singgung mendatar</li>
+    <li>Penulisan persamaan y = f(a) untuk garis mendatar</li>
+    <li>Contoh y = x² − 4x + 1 yang bergaris singgung mendatar di x = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung mendatar adalah garis singgung yang sejajar sumbu x, sehingga kemiringannya nol. Titiknya diperoleh dari penyelesaian f′(x) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsinya, lalu selesaikan f′(x) = 0, kemudian hitung nilai fungsinya di titik itu, misalnya x² − 4x + 1 memberi x = 2 dan y = −3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x² − 4x + 1 mempunyai garis singgung mendatar y = −3 di titik (2, −3). Latihan: tentukan garis singgung mendatar y = x³ − 3x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menetapkan titik dengan garis singgung mendatar; penggolongan titik itu sebagai puncak atau lembah menjadi isi Buku 06 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan pemeriksaan Bab 17. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 garis singgung mendatar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik dengan f′ = 0 selalu puncak atau lembah, padahal titik itu dapat berupa titik landai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Garis singgung yang ditarik dari satu titik di luar kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik singgung pada kurva bila garis singgungnya harus melalui sebuah titik di luar kurva, lalu menyusun persamaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan titik singgung sebagai bilangan yang dicari</li>
+    <li>Penyusunan persamaan dari syarat bahwa titik luar terletak pada garis</li>
+    <li>Contoh garis singgung y = x² yang melalui titik (0, −1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik singgung dari luar kurva adalah titik pada kurva yang garis singgungnya melewati titik di luar kurva. Titik itu dicari dengan menyusun persamaan garis singgung umum, lalu memasukkan titik luarnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis garis singgung umum di titik a, lalu masukkan koordinat titik luar, kemudian selesaikan persamaan untuk a, misalnya y = x² dengan titik luar (0, −1) memberi a = ±1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: garis singgung y = x² yang melalui (0, −1) menyentuh kurva di (1, 1) dan (−1, 1), dengan persamaan y = 2x − 1 dan y = −2x − 1. Latihan: tentukan garis singgung y = x² yang melalui (3, 5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada kurva yang dapat diturunkan langsung; kurva implisit ditangani dengan cara serupa dan dibahas pada Buku 07.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan latihan Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.1 garis singgung dari titik luar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai titik luar sebagai titik singgung, sehingga garisnya tidak menyinggung kurva di mana pun.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik singgung yang garis singgungnya tidak tunggal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan titik pada kurva yang mempunyai lebih dari satu garis singgung, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh titik pada kurva yang dilewati dua kali</li>
+    <li>Perbedaan garis singgung di satu titik dan garis singgung dari satu titik luar</li>
+    <li>Contoh kurva dengan titik potong diri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung tidak tunggal terjadi pada titik yang dilewati kurva lebih dari sekali, sehingga di titik itu terdapat beberapa arah. Keadaan itu berbeda dari satu titik luar yang hanya menjadi tempat asal beberapa garis singgung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah kurva melewati titik itu lebih dari sekali, lalu hitung kemiringan pada setiap lintasan, kemudian tuliskan semua garis singgungnya, misalnya kurva dengan titik potong diri di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva yang dibentuk dari dua cabang yang berpotongan di satu titik mempunyai dua garis singgung di titik itu, sedangkan parabola hanya mempunyai satu garis singgung di setiap titiknya. Latihan: jelaskan perbedaan kedua keadaan itu dengan satu contoh masing-masing.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada satu contoh; penggolongan bentuk titik potong diri dibahas pada Buku 07 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 20. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.5 garis singgung pada titik potong diri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kurva bukan fungsi karena satu titik mempunyai dua garis singgung, padahal itu hanya menandakan titik potong diri.</p>
+
+  </details>
+
+</details>
