@@ -5,6 +5,8 @@ from _umum import bab
 from bab07.bab07_c01 import BAB as C01
 from bab07.bab07_c02 import BAB as C02
 from bab07.bab07_c03 import BAB as C03
+from bab07.bab07_c04 import BAB as C04
+from bab07.bab07_c05 import BAB as C05
 
 BUKU = {
     "nomor": "07",
@@ -39,5 +41,5 @@ BUKU = {
         "Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 "
         "pada rumpun yang sama memuat prasyarat yang dipakai, yaitu grafik, limit, dan kekontinuan."
     ),
-    "bab": [C01, C02, C03],
+    "bab": [C01, C02, C03, C04, C05],
 }

@@ -446,3 +446,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 4: Turunan Orde Tinggi secara Implisit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung turunan kedua dan seterusnya dari persamaan implisit dengan tetap mengganti turunan orde sebelumnya yang sudah diketahui. Pekerjaannya menuntut disiplin notasi, karena setiap penurunan menambah satu lapis turunan yang harus ditulis dan diganti dengan benar.</p>
+
+  <details>
+  <summary><h3>A. Notasi turunan kedua dan ketiga pada persamaan implisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan turunan kedua dan ketiga hasil implisit dalam notasi yang konsisten, lalu menjelaskan arti setiap lambangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua notasi turunan kedua: d²y/dx² dan y″</li>
+    <li>Penulisan turunan ketiga dan seterusnya beserta batas pemakaiannya</li>
+    <li>Contoh penulisan d²y/dx² dari x² + y² = 25</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan kedua adalah turunan dari turunan pertama, ditulis d²y/dx² atau y″. Turunan ketiga ditulis d³y/dx³ atau y‴, dan seterusnya, walaupun dalam prakteknya jarang melewati orde ketiga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis hasil turunan pertama dengan rapi, lalu turunkan hasil itu terhadap x sambil memperlakukan y sebagai fungsi, kemudian sederhanakan dan ganti dy/dx dengan hasil sebelumnya, misalnya x² + y² = 25 memberi y′ = −x/y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x² + y² = 25 diperoleh y″ = −(y − x y′)/y², yang setelah penggantian y′ = −x/y menjadi −(x² + y²)/y³ = −25/y³. Latihan: tuliskan y″ dari x² + xy = 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai orde ketiga; penurunan orde tinggi untuk keperluan deret tidak termasuk cakupan buku ini dan dibahas pada Buku 08.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai notasi turunan Bab 1 Subbab C dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 notasi turunan orde tinggi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan d²y/dx² sebagai (dy/dx)², sehingga arti lambangnya berubah sama sekali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengganti turunan pertama yang sudah diketahui</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghilangkan dy/dx dari hasil turunan kedua dengan menggantinya memakai hasil turunan pertama, lalu menyederhanakan bentuk akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian dy/dx pada hasil turunan kedua sebagai langkah wajib</li>
+    <li>Penyederhanaan bentuk akhir agar hanya memuat x dan y</li>
+    <li>Contoh penggantian pada x² + y² = 25 yang memberi y″ = −25/y³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggantian adalah langkah memasukkan hasil turunan pertama ke dalam hasil turunan kedua. Tanpa langkah ini, jawaban masih memuat dy/dx dan belum dinyatakan dalam peubah aslinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil pertama untuk memperoleh bentuk yang masih memuat y′, lalu ganti setiap y′ dengan hasil turunan pertama, kemudian sederhanakan, misalnya y″ = −(y − x(−x/y))/y² menjadi −25/y³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 hasil akhirnya y″ = −25/y³, sehingga di titik (3, 4) nilainya −25/64 ≈ −0,391. Latihan: tentukan y″ dari x² + y² = 16 di titik (2, 2√3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada penggantian satu kali; bila hasilnya masih memuat y′, penggantian diulang sampai bersih dan tidak ditambah aturan baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 penurunan kedua secara implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan dy/dx di dalam jawaban akhir, sehingga hasilnya tidak dapat dihitung pada titik tertentu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Turunan kedua tanpa menyelesaikan dy/dx terlebih dahulu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan persamaan dua kali secara langsung, lalu menyelesaikan dy/dx dan d²y/dx² dari sistem yang muncul.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan langsung persamaan asal dua kali berturut-turut</li>
+    <li>Penyelesaian dua persamaan: satu untuk dy/dx dan satu untuk d²y/dx²</li>
+    <li>Contoh x³ + y³ = 9 yang diturunkan dua kali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penurunan langsung adalah cara menurunkan persamaan asal dua kali tanpa memisahkan dy/dx lebih dahulu. Cara ini menghasilkan dua persamaan yang diselesaikan bertahap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan persamaan asal sekali dan tulis hasilnya, lalu turunkan sekali lagi, kemudian selesaikan d²y/dx² setelah dy/dx diketahui, misalnya x³ + y³ = 9 memberi 3x² + 3y²y′ = 0 dan 6x + 6y(y′)² + 3y²y″ = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x³ + y³ = 9 diperoleh y′ = −x²/y² dan y″ = −2x/y² + 2x⁴/y⁵, sehingga di titik (2, 1) nilainya −4. Latihan: tentukan y″ dari x³ + y³ = 16 di titik (2, 2) dengan cara langsung.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membandingkan efisiensi kedua cara secara panjang; keduanya sah, dan pilihan caranya diserahkan pada pembaca sesuai bentuk persamaannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memberi jalan alternatif terhadap Subbab B dan menjadi bahan pemeriksaan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 penurunan berulang persamaan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan persamaan dua kali tetapi lupa menurunkan faktor y′ pada suku hasil kali, sehingga suku y″ hilang dari persamaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil turunan kedua melalui bentuk eksplisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil turunan kedua implisit dengan menurunkannya dari bentuk eksplisit pada persamaan yang mengizinkannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan kedua bentuk eksplisit y = √(25 − x²)</li>
+    <li>Perbandingan hasil dengan bentuk implisit −25/y³</li>
+    <li>Contoh pemeriksaan pada titik (3, 4)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan eksplisit orde kedua adalah cara memastikan hasil implisit orde kedua dengan menurunkan dua kali bentuk eksplisitnya. Hasilnya harus sama dengan bentuk implisit pada cabang yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan y secara eksplisit, lalu turunkan dua kali, kemudian bandingkan nilainya di satu titik dengan hasil implisit, misalnya y = √(25 − x²) memberi y″ = −25/(25 − x²)^{3/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 di titik (3, 4) bentuk implisit memberi −25/64 ≈ −0,391 dan bentuk eksplisit memberi −25/64 pula. Latihan: periksa hasil turunan kedua x² + y² = 16 di titik (2, 2√3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya untuk persamaan yang dapat diselesaikan; pada persamaan lain pemeriksaan dilakukan dengan titik uji pada grafik, seperti pada Bab 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemeriksaan Bab 1 Subbab D dan menjadi bekal verifikasi Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 pemeriksaan turunan kedua implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan bentuk eksplisit satu kali saja, sehingga hasil yang dibandingkan bukan turunan kedua.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: turunan kedua yang tidak terdefinisi di titik tertentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan titik tempat turunan kedua implisit tidak terdefinisi, lalu menjelaskan hubungannya dengan garis singgung tegak dan titik singular.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebut hasil turunan kedua yang nol di titik tertentu</li>
+    <li>Contoh x² + y² = 25 di titik (0, ±5) yang turunan keduanya tidak terdefinisi</li>
+    <li>Pembedaan keadaan tak terdefinisi karena garis singgung tegak dan karena titik singular</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan kedua tidak terdefinisi di titik tempat bentuk hasilnya memuat pembagian oleh nol. Pada kurva implisit keadaan itu biasanya berimpit dengan garis singgung tegak atau dengan titik singular.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa penyebut hasil turunan kedua, lalu cari titik pada kurva yang membuat penyebut itu nol, kemudian simpulkan sifat titik itu berdasarkan Bab 3, misalnya −25/y³ tidak terdefinisi di y = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 turunan keduanya tidak terdefinisi di (0, 5) dan (0, −5) karena di sana garis singgungnya tegak, bukan karena titik singular. Latihan: periksa titik mana pada y² = x³ yang membuat turunan keduanya tidak terdefinisi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan hubungan itu; penggolongan bentuk titik singular menjadi isi Bab 6, dan kecekungan kurva implisit dibahas pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 4 dan menyambung Bab 3 Subbab E dengan Bab 6. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 keterbatasan turunan orde tinggi pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kurva tidak mempunyai turunan kedua di mana pun karena penyebutnya nol di satu titik.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Turunan Implisit pada Ekspresi Majemuk dan Campuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan aturan rantai, hasil kali, dan hasil bagi pada ekspresi yang mengikat dua peubah tanpa bentuk eksplisit. Yang diuji bukan aturan barunya, melainkan ketepatan memilih aturan pada setiap suku dan kerapian mengumpulkan suku yang memuat dy/dx.</p>
+
+  <details>
+  <summary><h3>A. Suku hasil kali yang memuat kedua peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan suku berbentuk xy, x²y, dan xy³ dengan aturan hasil kali, lalu mengumpulkan sukunya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan xy sebesar y + x y′</li>
+    <li>Hasil turunan x²y sebesar 2xy + x² y′</li>
+    <li>Contoh x² + xy = 6 yang memberi y′ = −(2x + y)/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suku hasil kali adalah suku yang memuat kedua peubah dalam bentuk perkalian. Turunannya memakai aturan hasil kali, dan salah satu bagiannya menyumbang faktor dy/dx.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan faktor pertama sambil menahan faktor kedua, lalu turunkan faktor kedua dengan menyertakan dy/dx, kemudian jumlahkan hasilnya, misalnya xy menjadi y + x y′.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x² + xy = 6 diperoleh 2x + y + x y′ = 0 sehingga y′ = −(2x + y)/x, dan di titik (2, 2) nilainya −3. Latihan: tentukan y′ dari x³y + x = 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pembuktian aturan hasil kali yang sudah dibahas pada Buku 04 Bab 5; yang dilatih di sini penerapannya pada suku campuran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali Buku 04 Bab 5 dan menjadi dasar Subbab B sampai D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 suku hasil kali pada diferensiasi implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan xy sebagai y saja, sehingga suku x y′ hilang dan persamaan tidak dapat diselesaikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Suku hasil bagi dan pangkat negatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan suku berbentuk y/x atau x/y dengan aturan hasil bagi, lalu menuliskan hasilnya dalam satu pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan y/x sebesar (x y′ − y)/x²</li>
+    <li>Penulisan ulang sebagai pangkat negatif untuk memeriksa hasil</li>
+    <li>Contoh x² + y/x = 3 yang memberi y′ setelah penyederhanaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suku hasil bagi adalah suku berbentuk pembagian dua ekspresi yang memuat peubah. Turunannya memakai aturan hasil bagi, dan hasilnya paling rapi bila ditulis sebagai satu pecahan dengan penyebut dikuadratkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai pembilang dan penyebut, lalu terapkan aturan hasil bagi dengan menyertakan dy/dx pada turunan pembilang, kemudian sederhanakan menjadi satu pecahan, misalnya y/x menjadi (x y′ − y)/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x² + y/x = 3 diperoleh 2x + (x y′ − y)/x² = 0 sehingga y′ = (y − 2x³)/x. Latihan: tentukan y′ dari x/y + y = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang aturan hasil bagi Buku 04 Bab 5; penulisan ulang sebagai pangkat negatif dipakai hanya sebagai pemeriksaan, bukan sebagai cara utama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A dengan aturan yang berbeda pada suku campuran. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 suku hasil bagi pada persamaan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan pembilang dan penyebut secara terpisah lalu membaginya, sehingga hasilnya kehilangan suku silang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Suku campuran dengan fungsi transenden</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan suku seperti sin(xy), e^{xy}, dan ln(y/x) dengan menggabungkan aturan rantai, hasil kali, dan hasil bagi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan sin(xy) sebesar cos(xy)·(y + x y′)</li>
+    <li>Hasil turunan e^{xy} dan ln(y/x) beserta faktor dalamnya</li>
+    <li>Contoh e^{xy} = x + y yang diturunkan sekali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suku transenden campuran adalah suku yang menggabungkan fungsi transenden dengan perkalian atau pembagian kedua peubah. Penurunannya menuntut aturan rantai pada lapisan luar dan aturan hasil kali atau bagi pada lapisan dalam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsi luarnya, lalu turunkan isi yang memuat kedua peubah dengan aturan yang sesuai, kemudian kumpulkan suku ber-dy/dx, misalnya sin(xy) menjadi cos(xy)·(y + x y′).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari e^{xy} = x + y diperoleh e^{xy}(y + x y′) = 1 + y′ sehingga y′ = (1 − y e^{xy})/(x e^{xy} − 1). Latihan: tentukan y′ dari ln(xy) = x + 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi transenden yang turunannya sudah dikenal; penggabungan tiga lapis dikerjakan dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 suku transenden pada diferensiasi implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan sin(xy) sebagai cos(xy) saja, sehingga faktor dalam (y + x y′) hilang seluruhnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun ulang persamaan untuk mengumpulkan dy/dx</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun ulang persamaan hasil penurunan agar semua suku ber-dy/dx berada di satu ruas, lalu menyelesaikan bentuk akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemindahan suku ber-dy/dx ke satu ruas sebagai langkah baku</li>
+    <li>Pengeluaran faktor dy/dx dari beberapa suku sekaligus</li>
+    <li>Contoh penyelesaian pada persamaan yang memuat tiga suku campuran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengumpulan suku adalah langkah memindahkan semua suku yang memuat dy/dx ke satu ruas dan suku lain ke ruas lainnya. Setelah terkumpul, faktor dy/dx dapat dikeluarkan dan dibagi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai semua suku yang memuat dy/dx, lalu pindahkan ke satu ruas, kemudian keluarkan faktornya dan bagi, misalnya 2x + y + x y′ = 0 menjadi x y′ = −2x − y sehingga y′ = −(2x + y)/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x²y + y³ = 8 diperoleh 2xy + x² y′ + 3y² y′ = 0 sehingga y′ = −2xy/(x² + 3y²). Latihan: tentukan y′ dari x y² + sin y = 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah aturan baru; langkah ini murni penyusunan ulang aljabar yang sudah dibahas pada Buku 01 Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menyatukan Subbab A sampai C dan menyiapkan latihan campuran pada Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 penyelesaian dy/dx pada persamaan campuran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi kedua ruas sebelum mengeluarkan faktor dy/dx, sehingga sebagian suku ber-dy/dx ikut terbuang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: suku yang membuat dy/dx tidak dapat diselesaikan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika penyelesaian dy/dx mustahil, lalu menjelaskan arti geometrinya pada kurva.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keadaan ketika koefisien dy/dx menjadi nol setelah pengumpulan</li>
+    <li>Hubungan keadaan itu dengan garis singgung tegak</li>
+    <li>Contoh x² + y² = 25 di titik (0, 5)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>dy/dx tidak dapat diselesaikan bila koefisiennya nol setelah pengumpulan. Secara geometri keadaan itu berarti garis singgung kurva tegak, sehingga kemiringannya memang tidak berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kumpulkan suku ber-dy/dx, lalu periksa koefisiennya, kemudian bila koefisien itu nol tetapkan garis singgung tegak, misalnya pada x² + y² = 25 koefisien 2y menjadi nol di y = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 di titik (0, 5) koefisien 2y = 10 bukan nol, tetapi pembilang dan penyebut menjadi nol setelah dibagi, sehingga bentuknya 0/0 dan memerlukan pemeriksaan Bab 6. Latihan: periksa titik mana pada x² − y² = 4 yang koefisien dy/dx-nya nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan itu; penggolongan bentuk kurva di titik singular menjadi isi Bab 6, dan penanganan titiknya pada Bab 3 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 keadaan ketika dy/dx tidak dapat diselesaikan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan dy/dx tidak ada di mana pun karena satu titik gagal diselesaikan, padahal hanya titik itu yang bermasalah.</p>
+
+  </details>
+
+</details>
