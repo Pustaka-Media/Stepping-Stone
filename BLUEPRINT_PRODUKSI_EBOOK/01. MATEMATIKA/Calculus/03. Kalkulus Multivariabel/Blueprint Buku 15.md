@@ -1,6 +1,6 @@
 <h1>Fungsi Multivariabel dan Geometri Ruang</h1>
 
-<p><strong>Catatan:</strong> Batas: pengantar fungsi peubah banyak dan geometri ruang — domain, permukaan level, limit, dan kekontinuan — tanpa turunan parsial; turunan parsial menjadi milik Buku 16, gradien serta bidang singgung menjadi milik Buku 17.</p>
+<p><strong>Catatan:</strong> Batas: pengantar fungsi peubah banyak dan geometri ruang — oktan, jarak, bola, permukaan kuadrik, garis, bidang, domain, dan permukaan level — tanpa turunan parsial; limit serta kekontinuan fungsi dua peubah dibuka pada Buku 16 Bab 1, gradien dan bidang singgung menjadi milik Buku 17.</p>
 
 <h2>Daftar Bab Buku 15</h2>
 
@@ -540,7 +540,7 @@
 <details>
 <summary><h2>Bab 4: Domain Fungsi Dua Peubah dan Tanda Ruas</h2></summary>
 
-<p><strong>Batas bab:</strong> Tanpa pembahasan limit dua peubah yang memerlukan pendekatan dari segala arah; limit fungsi dua peubah diserahkan pada bab penutup buku ini.</p>
+<p><strong>Batas bab:</strong> Tanpa pembahasan limit dua peubah yang memerlukan pendekatan dari segala arah; limit dan kekontinuan fungsi dua peubah dibuka pada Buku 16 Bab 1.</p>
 
 <p><strong>Catatan:</strong> Bab ini menentukan himpunan domain fungsi dua peubah dan membaca tanda hasil pada tiap bagian ruang. Domain dibaca dari syarat yang melekat pada bentuk fungsinya, dan hasilnya digambar sebagai daerah pada bidang xy.</p>
 

@@ -7,8 +7,8 @@ BAB = bab(
     "Domain Fungsi Dua Peubah dan Tanda Ruas",
     "Bab ini menentukan himpunan domain fungsi dua peubah dan membaca tanda hasil pada tiap bagian ruang. Domain "
     "dibaca dari syarat yang melekat pada bentuk fungsinya, dan hasilnya digambar sebagai daerah pada bidang xy.",
-    "Tanpa pembahasan limit dua peubah yang memerlukan pendekatan dari segala arah; limit fungsi dua peubah "
-    "diserahkan pada bab penutup buku ini.",
+    "Tanpa pembahasan limit dua peubah yang memerlukan pendekatan dari segala arah; limit dan kekontinuan fungsi dua "
+    "peubah dibuka pada Buku 16 Bab 1.",
     s(
         "Domain fungsi dua peubah dari syarat bentuknya",
         "Pembaca mampu menentukan domain fungsi dua peubah dengan membaca syarat pada setiap bentuk yang muncul.",

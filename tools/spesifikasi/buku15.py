@@ -30,9 +30,9 @@ BUKU = {
     "judul": "Fungsi Multivariabel dan Geometri Ruang",
     "folder": "03. Kalkulus Multivariabel",
     "catatan_berkas": (
-        "Batas: pengantar fungsi peubah banyak dan geometri ruang — domain, permukaan level, limit, dan "
-        "kekontinuan — tanpa turunan parsial; turunan parsial menjadi milik Buku 16, gradien serta bidang "
-        "singgung menjadi milik Buku 17."
+        "Batas: pengantar fungsi peubah banyak dan geometri ruang — oktan, jarak, bola, permukaan kuadrik, "
+        "garis, bidang, domain, dan permukaan level — tanpa turunan parsial; limit serta kekontinuan fungsi dua "
+        "peubah dibuka pada Buku 16 Bab 1, gradien dan bidang singgung menjadi milik Buku 17."
     ),
     "daftar_bab_catatan": (
         "Buku ini menguraikan geometri ruang dan fungsi peubah banyak sebagai persiapan turunan parsial: "
