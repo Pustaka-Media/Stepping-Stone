@@ -2091,3 +2091,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Aturan Rantai Berlapis dan Strategi Memilih Aturan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengubah kumpulan aturan menjadi cara kerja: membaca struktur terluar fungsi, menentukan aturan mana yang dipakai lebih dahulu, lalu menyusun urutan lapisan. Tanpa strategi ini, fungsi majemuk sering diturunkan dengan aturan yang salah walaupun setiap aturan sudah dihafal.</p>
+
+  <details>
+  <summary><h3>A. Membaca struktur terluar sebuah fungsi majemuk</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menandai operasi terluar sebuah fungsi majemuk, lalu menyebutkan aturan yang dipakai lebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Operasi terluar sebagai penentu aturan pertama</li>
+    <li>Urutan lazim: pangkat, hasil kali, hasil bagi, komposisi</li>
+    <li>Contoh y = sin(x²) dan y = sin²x yang struktur terluarnya berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Struktur terluar adalah operasi yang terakhir dikerjakan ketika fungsi dihitung. Operasi itulah yang menentukan aturan pertama, sedangkan bagian dalamnya ditangani kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis fungsi dalam bentuk yang menunjukkan operasi terluarnya, lalu tentukan aturannya, kemudian tandai bagian dalamnya, misalnya sin(x²) berstruktur komposisi sedangkan sin²x berstruktur pangkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = sin(x²) diturunkan dengan aturan rantai menjadi 2x cos(x²), sedangkan y = sin²x diturunkan menjadi 2 sin x cos x. Latihan: tentukan struktur terluar y = e^{x²} dan y = (e^x)².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi dengan struktur yang benar-benar tumpang tindih tanpa bentuk baku; fungsi semacam itu ditulis ulang lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan dasar Bab 3 dan Bab 5 serta menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 strategi memilih aturan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sin(x²) dan sin²x sama, sehingga aturan yang dipakai tertukar dan hasilnya salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Komposisi bersarang tiga lapis dan urutan aturan rantainya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan komposisi tiga lapis dengan mengalikan turunan setiap lapisan menurut urutan dari luar ke dalam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian tiga faktor: turunan lapisan luar, tengah, dan dalam</li>
+    <li>Pemeriksaan jumlah faktor sebagai pemeriksaan kelengkapan</li>
+    <li>Contoh y = √(1 + sin(3x))</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komposisi tiga lapis menuntut aturan rantai yang dipakai dua kali. Hasilnya memuat tiga faktor, satu untuk setiap lapisan, dan jumlah faktor itu menjadi pemeriksaan kelengkapan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai ketiga lapisan, lalu turunkan dari luar ke dalam, kemudian kalikan semuanya, misalnya √(1 + sin 3x) memberi tiga faktor dengan hasil cos(3x) di salah satunya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = √(1 + sin 3x) mempunyai y′ = 3 cos(3x)/(2√(1 + sin 3x)). Latihan: turunkan y = (1 + cos(2x))³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada tiga lapisan; komposisi lebih dalam dikerjakan dengan pola yang sama dan tidak menambah aturan baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.4 aturan rantai berlapis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghasilkan dua faktor untuk komposisi tiga lapis, sehingga turunan lapisan terdalam hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menggabungkan aturan hasil bagi dengan aturan rantai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi yang memuat hasil bagi sekaligus komposisi dengan menyusun urutan aturan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan hasil bagi di luar dan aturan rantai di dalam</li>
+    <li>Penurunan pembilang dan penyebut secara terpisah lebih dahulu</li>
+    <li>Contoh y = (x² + 1)³/(x − 1)²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggabungan aturan terjadi ketika sebuah fungsi memuat hasil bagi yang pembilang atau penyebutnya berupa komposisi. Urutan kerjanya: turunkan bagian dalam lebih dahulu, lalu susun aturan hasil bagi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan pembilang dengan aturan rantai, lalu penyebutnya, kemudian susun aturan hasil bagi, misalnya (x² + 1)³ memberi 6x(x² + 1)².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (x² + 1)³/(x − 1)² memerlukan dua penurunan dengan aturan rantai sebelum aturan hasil bagi disusun. Latihan: turunkan y = √(x)/(x² + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang bentuk aturan hasil bagi yang sudah dibahas pada Bab 5; di sini yang dilatih urutannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab D dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.1 penggabungan aturan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun aturan hasil bagi lebih dahulu lalu lupa menurunkan bagian dalam, sehingga hasilnya kehilangan faktor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyederhanakan bentuk sebelum menurunkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih antara menyederhanakan lebih dahulu atau menurunkan langsung, lalu menjelaskan keuntungan masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan yang menghilangkan kebutuhan aturan hasil bagi</li>
+    <li>Kasus ketika penurunan langsung lebih singkat</li>
+    <li>Contoh y = (x² − 1)/(x − 1) dan y = x²/x³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyederhanaan sebelum penurunan mengubah bentuk fungsi menjadi lebih sederhana tanpa mengubah nilainya di titik yang sah. Keuntungannya berupa lebih sedikit aturan yang harus dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah bentuknya dapat disederhanakan, lalu pilih jalur yang lebih singkat, kemudian periksa hasilnya di satu titik, misalnya x²/x³ disederhanakan menjadi 1/x dengan turunan −1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x²/x³ disederhanakan menjadi 1/x sehingga turunannya −1/x² tanpa aturan hasil bagi. Latihan: sederhanakan lebih dahulu y = (x³ + x)/x lalu turunkan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; titik yang hilang tetap dicatat seperti pada Bab 5 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 penyederhanaan sebelum penurunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan dengan membagi suku per suku pada penjumlahan di penyebut, padahal cara itu tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: bentuk menyamar antara pangkat konstan dan pangkat peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan fungsi berpangkat konstan dari fungsi berpangkat peubah yang bentuknya mirip, lalu memilih aturan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x^π yang berpangkat konstan dan π^x yang berbasis konstan</li>
+    <li>Contoh x^x yang berpangkat peubah sehingga memerlukan logaritma</li>
+    <li>Pemeriksaan cepat melalui letak peubahnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk menyamar adalah fungsi yang tampak serupa tetapi berbeda letak peubahnya. Letak itu menentukan aturan yang dipakai, dan kekeliruannya menghasilkan turunan yang sama sekali salah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak peubahnya, lalu pilih aturannya, kemudian periksa hasilnya pada satu titik, misalnya x^π memakai aturan pangkat sedangkan π^x memakai aturan eksponensial.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x^π diturunkan menjadi πx^{π−1}, π^x menjadi π^x ln π, dan x^x memerlukan diferensiasi logaritmik. Latihan: tentukan aturan untuk x^{√2} dan (√2)^x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemilihan aturan; diferensiasi logaritmik secara rinci sudah dibahas pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menjadi bahan pemeriksaan Bab 18. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 bentuk menyamar fungsi pangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan pangkat pada π^x, sehingga hasilnya kehilangan faktor ln π.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Menyederhanakan Bentuk Sebelum Menurunkan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas penyederhanaan sebagai keputusan strategis, bukan sebagai pekerjaan tambahan. Penyederhanaan yang tepat memangkas setengah pekerjaan, sedangkan penyederhanaan yang salah mengubah fungsi yang sedang diturunkan.</p>
+
+  <details>
+  <summary><h3>A. Menguraikan hasil kali dan membagi suku per suku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih antara memakai aturan hasil kali dan menguraikan lebih dahulu, lalu menjelaskan keuntungan masing-masing pada contoh konkret.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penguraian hasil kali polinomial yang menghilangkan aturan hasil kali</li>
+    <li>Perbandingan panjang pekerjaan kedua cara</li>
+    <li>Contoh y = (x + 1)(x² + 2) dan y = (x + 1)³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguraian hasil kali mengubah perkalian menjadi penjumlahan suku, sehingga aturan hasil kali tidak lagi diperlukan. Cara ini menguntungkan untuk hasil kali polinomial, tetapi tidak untuk pangkat tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah hasil kalinya dapat diuraikan dengan mudah, lalu bandingkan dengan penggunaan aturan hasil kali, kemudian pilih yang lebih singkat, misalnya (x + 1)(x² + 2) menjadi x³ + x² + 2x + 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (x + 1)(x² + 2) lebih singkat diuraikan menjadi x³ + x² + 2x + 2 dengan turunan 3x² + 2x + 2. Latihan: pilih cara tercepat untuk y = (x + 2)(x − 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penguraian pangkat tinggi; untuk (x + 1)^20 aturan rantai jelas lebih singkat dan hal itu sudah dibahas pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 penyederhanaan hasil kali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguraikan pangkat tinggi hanya karena ingin menghindari aturan rantai, sehingga pekerjaannya menjadi jauh lebih panjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memfaktorkan dan membatalkan faktor sekutu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memfaktorkan pembilang dan penyebut lebih dahulu, lalu membatalkan faktor sekutu sebelum menurunkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemfaktoran sebagai cara menghindari aturan hasil bagi yang panjang</li>
+    <li>Pencatatan titik yang hilang setelah pembatalan</li>
+    <li>Contoh y = (x² − 4)/(x − 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembatalan faktor sekutu mengubah hasil bagi menjadi bentuk yang lebih sederhana. Titik yang hilang akibat pembatalan tetap harus dicatat karena domain aslinya tidak berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan kedua bagian, lalu batalkan faktor yang sama, kemudian catat titik yang hilang, misalnya (x² − 4)/(x − 2) menjadi x + 2 dengan catatan x ≠ 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = (x² − 4)/(x − 2) sama dengan x + 2 untuk x ≠ 2 sehingga turunannya 1 di semua titik itu. Latihan: sederhanakan lebih dahulu y = (x² − 9)/(x + 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penggolongan titik lubang yang sudah dibahas pada Bab 5 Subbab E dan Buku 06 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemfaktoran Buku 01 Bab 6 dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.1 pemfaktoran sebelum penurunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membatalkan faktor sekutu tanpa mencatat titik yang hilang, sehingga turunan dilaporkan berlaku di titik yang tidak termasuk domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menulis ulang akar dan pangkat sebagai pangkat pecahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis ulang bentuk akar dan bentuk pecahan bersarang sebagai pangkat, lalu menurunkannya dengan aturan pangkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan √x sebagai x^{1/2} dan 1/√x sebagai x^{−1/2}</li>
+    <li>Keuntungan: aturan pangkat menggantikan aturan hasil bagi dan akar</li>
+    <li>Contoh y = x√x dan y = 1/∛x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penulisan ulang sebagai pangkat mengubah akar dan pecahan menjadi satu bentuk yang ditangani aturan pangkat. Cara ini mengurangi jumlah aturan yang harus dipakai pada satu soal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah setiap akar dan pecahan menjadi pangkat, lalu gabungkan pangkatnya, kemudian turunkan, misalnya x√x menjadi x^{3/2} dengan turunan 1,5x^{1/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x√x diturunkan menjadi 1,5√x, dan y = 1/∛x menjadi −(1/3)x^{−4/3}. Latihan: turunkan y = √x/x² dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat tak rasional yang memerlukan logaritma; keadaan itu sudah dibahas pada Bab 9 dan Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan pangkat Bab 2 Subbab C dan menjadi bahan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 penulisan ulang sebagai pangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah akar menjadi pangkat tetapi lupa mengubah batas domainnya, sehingga hasilnya dipakai di titik yang tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kapan penyederhanaan tidak dianjurkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keadaan ketika penyederhanaan justru memperpanjang pekerjaan, lalu memilih menurunkan langsung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh bentuk yang sudah paling sederhana untuk penurunan</li>
+    <li>Penyederhanaan yang menghilangkan struktur sehingga aturan menjadi tidak jelas</li>
+    <li>Contoh y = ln(x) + ln(x²) yang lebih singkat disederhanakan lebih dahulu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyederhanaan tidak selalu menguntungkan. Pada sebagian bentuk, penurunan langsung lebih singkat dan lebih sedikit berisiko keliru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama perkirakan panjang pekerjaan kedua jalur, lalu pilih yang lebih pendek, kemudian periksa hasilnya pada satu titik, misalnya ln x + ln x² disederhanakan menjadi 3 ln x sehingga turunannya 3/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = ln x + ln x² disederhanakan menjadi 3 ln x sehingga turunannya 3/x, jauh lebih singkat daripada menurunkan dua suku. Latihan: tentukan jalur tercepat untuk y = e^x e^{2x}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memberi patokan praktis; tidak ada aturan mutlak karena pilihan bergantung pada bentuk fungsinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 batas penyederhanaan yang berguna.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan secara berlebihan sampai struktur fungsinya hilang, sehingga aturan yang dipakai tidak lagi sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penyederhanaan yang mengubah domain fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan penyederhanaan yang mengubah domain, lalu menjelaskan cara mencatatnya pada hasil turunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ln(x²) yang disederhanakan menjadi 2 ln x padahal domainnya berbeda</li>
+    <li>Contoh √(x²) yang disederhanakan menjadi x padahal nilainya |x|</li>
+    <li>Pencatatan domain sebagai bagian hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyederhanaan yang mengubah domain adalah penyederhanaan yang sah secara aljabar pada sebagian domain, tetapi tidak pada seluruh domain aslinya. Penyederhanaan semacam itu harus disertai catatan batasnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan domain bentuk asli, lalu tentukan domain bentuk sederhana, kemudian bandingkan keduanya, misalnya ln(x²) berdomain x ≠ 0 sedangkan 2 ln x hanya x > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(x²) sama dengan |x|, bukan x, sehingga penyederhanaan menjadi x hanya sah untuk x ≥ 0. Latihan: periksa penyederhanaan ln(x³) menjadi 3 ln x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pencatatan domain; penggolongan fungsi yang rumit domainnya sudah dibahas pada Buku 01 dan Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi Bab 18. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 penyederhanaan yang mengubah domain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan ln(x²) menjadi 2 ln x tanpa catatan, sehingga hasil turunannya dipakai di luar domain yang sah.</p>
+
+  </details>
+
+</details>
