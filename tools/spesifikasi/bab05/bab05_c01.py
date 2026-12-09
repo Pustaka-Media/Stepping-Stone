@@ -2,6 +2,7 @@
 """bab05_c01.py — Bab 1 Buku 05: Konsep Dasar Optimasi dan Ekstremum."""
 
 from _umum import bab, s
+from bab05.bab05_c01_extra import S6
 
 BAB = bab(
     "Konsep Dasar Optimasi dan Ekstremum",
@@ -182,4 +183,5 @@ BAB = bab(
         "Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 contoh bilangan "
         "kritis yang bukan ekstrem.",
     ),
+    S6,
 )

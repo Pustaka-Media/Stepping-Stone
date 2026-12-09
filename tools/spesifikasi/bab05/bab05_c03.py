@@ -2,6 +2,7 @@
 """bab05_c03.py — Bab 3 Buku 05: Uji Turunan Kedua dan Kekonkavan."""
 
 from _umum import bab, s
+from bab05.bab05_c03_extra import S6
 
 BAB = bab(
     "Uji Turunan Kedua dan Kekonkavan",
@@ -162,4 +163,5 @@ BAB = bab(
         "Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 kasus uji turunan "
         "kedua yang gagal.",
     ),
+    S6,
 )

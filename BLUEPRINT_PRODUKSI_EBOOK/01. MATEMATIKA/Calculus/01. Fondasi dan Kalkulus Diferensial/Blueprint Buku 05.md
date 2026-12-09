@@ -151,6 +151,34 @@
 
   </details>
 
+  <details>
+  <summary><h3>F. Ringkasan kosakata dan peta alat optimasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan setiap pertanyaan optimasi ke alat yang tersedia pada buku ini, lalu menyebutkan bab tempat alat itu dibangun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peta empat pertanyaan: apakah ada kendala, apakah kendalanya dapat diselesaikan, apakah selangnya tertutup, dan apakah selesaian eksaknya tersedia</li>
+    <li>Peta lima alat: prosedur selang tertutup, substitusi, pengali Lagrange, Newton dan sekan, serta metode gradien</li>
+    <li>Peta bab rujukan tiap alat beserta batasnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta alat adalah daftar pertanyaan yang menuntun pemilihan metode: tanpa kendala memakai prosedur selang tertutup Bab 4, dengan kendala yang dapat diselesaikan memakai substitusi Bab 14, kendala yang tidak dapat diselesaikan memakai pengali Lagrange Bab 15, selesaian eksak yang tidak tersedia memakai Newton atau sekan Bab 17, dan masalah berdimensi banyak memakai metode gradien Bab 18.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai ada tidaknya kendala pada soal, lalu periksa apakah kendalanya dapat diselesaikan terhadap satu peubah, kemudian periksa apakah selesaian eksaknya tersedia, dan terakhir pilih alat yang sesuai dengan urutan itu, misalnya memaksimumkan x·y dengan x + y = 10 memakai substitusi Bab 14.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kotak bervolume tetap dengan bahan terbatas memakai prosedur selang tertutup setelah kendalanya dipakai, sedangkan kendala x³ + y³ + xy = 4 memaksa pemakaian pengali Lagrange Bab 15. Latihan: sebutkan alat dan babnya untuk soal memaksimumkan laba dengan kapasitas produksi yang terbatas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Peta ini hanya mencakup alat yang dibangun pada Buku 05; masalah dengan kendala pertidaksamaan banyak dan masalah tak linear berskala besar tidak dibahas di rumpun ini dan menjadi bahan Aljabar Linier Buku 18 serta Ilmu Komputer Buku 33.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 1 dengan pandangan menyeluruh, sehingga pembaca mengetahui bahwa setiap bab berikutnya menempati satu kotak pada peta ini. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 12 peta metode optimasi berkendala.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih alat yang paling baru dipelajari untuk semua soal, tanpa memeriksa bentuk kendalanya lebih dahulu.</p>
+
+  </details>
+
 </details>
 
 <details>
@@ -442,6 +470,34 @@
   <p>Subbab ini menutup Bab 3 dengan menunjukkan batas uji turunan kedua, lalu menyerahkan kasus sisa itu kepada uji turunan pertama Bab 2. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 kasus uji turunan kedua yang gagal.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan bukan ekstrem hanya karena f″(c) = 0, sehingga minimum pada x⁴ terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan terpadu: dua uji pada satu fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengerjakan satu fungsi dari awal sampai akhir, yaitu menentukan titik kritis, menetapkan jenisnya dengan kedua uji, dan memilih nilai ekstrem globalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu fungsi lengkap dengan tiga titik kritis yang harus ditetapkan jenisnya</li>
+    <li>Pengerjaan ganda: uji turunan pertama dan uji turunan kedua pada fungsi yang sama</li>
+    <li>Pembandingan hasil kedua uji sebagai pemeriksaan silang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengerjaan ganda adalah prosedur mengerjakan satu fungsi dengan dua uji berbeda untuk memastikan hasilnya sama. Titik kritis yang jenisnya berbeda antara kedua uji menandakan kesalahan hitung pada salah satu langkah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik kritis dari f′(x) = 0, lalu tetapkan jenisnya dengan perubahan tanda f′, kemudian tetapkan jenisnya sekali lagi dengan tanda f″ di tiap titik, dan terakhir bandingkan hasilnya, misalnya f(x) = x³ − 3x² memberi titik kritis 0 dan 2 dengan f″(0) = −6 serta f″(2) = 6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ − 3x² mempunyai maksimum lokal f(0) = 0 dan minimum lokal f(2) = −4, dan kedua uji memberi jawaban yang sama. Latihan: kerjakan f(x) = x⁴ − 4x² dengan kedua uji dan sebutkan seluruh ekstrem lokalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Latihan gabungan ini tidak memperkenalkan gagasan baru; fungsi dengan titik kritis tempat f″ tidak terdefinisi tetap diselesaikan dengan uji turunan pertama sebagaimana dinyatakan pada Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 3 dengan latihan yang memakai Bab 2 dan Bab 3 sekaligus, dan menyiapkan pemakaiannya pada Bab 4. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 latihan gabungan uji turunan pertama dan kedua.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan pengerjaan setelah satu uji tanpa memeriksa hasilnya dengan uji yang lain, sehingga kesalahan hitung pada satu uji tidak pernah tertangkap.</p>
 
   </details>
 
@@ -2794,6 +2850,156 @@
   <p>Subbab ini merangkum Bab 19 dan menyiapkan laporan studi kasus terpadu pada Bab 20. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 penafsiran hasil optimasi pada konteks terapan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan kesimpulan tindakan tanpa menyebut angka parameter yang diuji, sehingga kesimpulannya tidak dapat diperiksa ulang.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Verifikasi, Kesalahan Umum, dan Studi Kasus Terpadu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh alat buku dalam satu prosedur pemeriksaan jawaban, yaitu memeriksa daerah layak, memeriksa jenis titik, memeriksa kewajaran satuan, dan memeriksa ketahanan hasil. Penutupnya satu studi kasus terpadu yang menuntut tiga alat sekaligus: prosedur selang tertutup, optimasi berkendala, dan analisis sensitivitas.</p>
+
+  <details>
+  <summary><h3>A. Empat pemeriksaan wajib atas setiap jawaban optimasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan empat pemeriksaan berurutan atas sebuah jawaban optimasi dan menyatakan lulus atau tidaknya jawaban itu pada tiap pemeriksaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan daerah layak: apakah titik jawaban memenuhi semua kendala</li>
+    <li>Pemeriksaan jenis titik: apakah benar maksimum atau minimum menurut uji yang dipakai</li>
+    <li>Pemeriksaan satuan dan kewajaran: apakah besaran dan tandanya masuk akal secara fisis</li>
+    <li>Pemeriksaan ketahanan: apakah jawaban bertahan ketika parameter diubah sedikit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi jawaban adalah rangkaian pemeriksaan yang dijalankan setelah sebuah jawaban diperoleh, dengan tujuan menemukan kesalahan sebelum jawaban itu dilaporkan. Empat pemeriksaan pada subbab ini bersifat berurutan dan seluruhnya wajib.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama masukkan titik jawaban ke semua kendala, lalu periksa jenisnya dengan uji turunan yang sesuai, kemudian periksa satuan dan tanda hasilnya, dan terakhir ulangi perhitungan dengan parameter yang digeser sedikit, misalnya jawaban q = 17 pada model Bab 9 lulus keempat pemeriksaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jawaban q = 17 pada π(q) = −0,5q² + 17q − 10 lulus pemeriksaan daerah layak bila kapasitas mencukupi, lulus pemeriksaan jenis karena π″ = −1 < 0, lulus pemeriksaan satuan karena q bersatuan unit, dan lulus pemeriksaan ketahanan karena pergeseran biaya satu persen hanya menggeser q sekitar 0,015 unit. Latihan: jalankan keempat pemeriksaan pada jawaban x = 2 untuk f(x) = x + 4/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur ini hanya memeriksa jawaban yang sudah diperoleh; ia tidak dapat memperbaiki kesalahan pemodelan, dan pemeriksaan statistik atas ketidakpastian parameter tidak termasuk di dalamnya karena menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum alat Bab 1 sampai Bab 19 dan menjadi daftar periksa yang dipakai pada seluruh buku, termasuk studi kasus Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 pemeriksaan kewajaran jawaban.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa satuan lalu melaporkan jawaban sebagai benar, padahal jenis titiknya belum diperiksa dan dapat saja berupa titik belok.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Galeri kesalahan pemodelan yang paling sering terjadi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali lima kesalahan pemodelan yang khas beserta tanda-tandanya, lalu memperbaikinya sebelum perhitungan dimulai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi sasaran masih memuat dua peubah karena kendala belum dipakai</li>
+    <li>Kendala ditulis sebagai fungsi sasaran sehingga yang dioptimalkan justru syaratnya</li>
+    <li>Selang daerah layak terlalu lebar sehingga memuat ukuran yang tidak mungkin</li>
+    <li>Satuan tercampur antara sentimeter dan meter dalam satu fungsi</li>
+    <li>Tanda pertidaksamaan terbalik ketika kendala dipindah ruas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan pemodelan adalah kesalahan yang terjadi sebelum turunan dihitung, yaitu pada penyusunan fungsi sasaran, kendala, atau daerah layak. Kesalahan semacam ini tidak dapat tertangkap oleh uji turunan karena perhitungannya sendiri benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa jumlah peubah pada fungsi sasaran, lalu periksa kedudukan kendala, kemudian periksa satuan seluruh suku, dan terakhir periksa tanda pertidaksamaan, misalnya L(x) = x(20 − x) sudah satu peubah dan bersatuan cm².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menuliskan L(x, y) = xy tanpa memakai kendala 2x + 2y = 40 adalah kesalahan jenis pertama, dan menuliskan A(r) = πr² + 2000/r dengan satuan campuran cm² dan cm adalah kesalahan jenis keempat. Latihan: periksa model V(x) = x(12 − 2x)² dan sebutkan kesalahan yang mungkin muncul bila batas 0 ≤ x ≤ 6 tidak ditulis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Galeri ini memuat kesalahan pemodelan saja; kesalahan aturan turunan sudah dibahas pada Buku 04 Bab 17 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Galeri ini melanjutkan peringatan pada Bab 1 Subbab A dan Bab 7 Subbab E, dan menjadi bahan pemeriksaan pertama pada studi kasus Subbab E. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 pemeriksaan model sebelum optimasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membetulkan hasil hitung tanpa memeriksa modelnya, padahal kesalahannya berasal dari pemodelan sehingga jawaban yang dirapikan tetap salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memilih alat: selang tertutup, substitusi, atau Lagrange</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih alat penyelesaian yang tepat untuk sebuah masalah berdasarkan bentuk kendalanya, lalu mempertanggungjawabkan pilihan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Patokan pemilihan: ada tidaknya kendala, dapat tidaknya kendala diselesaikan, dan bentuk daerah layak</li>
+    <li>Pohon keputusan tiga cabang beserta contoh masalah untuk tiap cabang</li>
+    <li>Pemeriksaan bahwa alat yang dipilih memberi jawaban yang dapat diverifikasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon keputusan alat adalah urutan pertanyaan yang menuntun pemilihan metode: tanpa kendala memakai prosedur selang tertutup Bab 4, dengan kendala yang dapat diselesaikan memakai substitusi Bab 14, dan dengan kendala yang tidak dapat diselesaikan memakai pengali Lagrange Bab 15.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tanyakan apakah ada kendala, lalu bila ada tanyakan apakah kendala dapat diselesaikan terhadap satu peubah, kemudian pilih alat yang sesuai dan jalankan, misalnya kotak bervolume tetap memakai substitusi, sedangkan kendala x³ + y³ + xy = 4 memakai Lagrange.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: masalah kemasan Bab 13 memakai substitusi karena volumenya dapat diselesaikan, sedangkan masalah x²y dengan x + y = 6 dapat diselesaikan dengan keduanya dan memberi jawaban sama. Latihan: tentukan alat untuk memaksimumkan x·y dengan kendala x² + y³ = 9 dan sebutkan alasannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pohon keputusan ini hanya memuat tiga alat pada buku ini; masalah dengan kendala pertidaksamaan dan peubah lebih dari dua tidak diselesaikan di rumpun ini dan menjadi bahan Buku 18 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum jalur Bab 4, Bab 14, dan Bab 15, dan menjadi panduan kerja studi kasus Subbab E. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 12 pemilihan metode menurut bentuk kendala.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Lagrange untuk masalah tanpa kendala, sehingga pengali yang diperkenalkan tidak mempunyai arti apa pun.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca hasil optimasi dengan alat teknologi secara kritis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai tabel atau grafik bantuan sebagai pemeriksa hasil turunan, sekaligus mengenali batas ketelitian alat itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan hasil turunan dengan tabel nilai fungsi di sekitar titik kritis</li>
+    <li>Batas ketelitian tampilan grafik dan risiko kehilangan titik yang berdekatan</li>
+    <li>Contoh titik kritis yang berdekatan pada fungsi berosilasi cepat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alat bantu hitung adalah tabel, lembar hitung, atau grafik yang dipakai memeriksa hasil, bukan menggantikan turunan. Ketelitian tampilannya terbatas pada jarak antartitik yang digambarkan atau antarbaris tabel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung titik kritis secara analitis, lalu periksa nilai fungsi di beberapa titik di sekitarnya melalui tabel, kemudian bandingkan dengan tampilan grafik dan curigai perbedaan yang besar, misalnya f(x) = x + 0,1 sin 20x memuat titik kritis sekitar 7,1 dan 7,4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada f(x) = x² − 4x + 3, tabel nilai di x = 1,9; 2; 2,1 memberi 2,01; 2; 2,01 sehingga x = 2 memang minimum. Latihan: periksa titik kritis f(x) = x³ − 3x dengan tabel nilai di sekitar x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada pemeriksaan berangka sederhana; analisis ketelitian alat dan galat pembulatan lanjut menjadi bahan Buku 08 Bab 14, dan penggambaran grafik terperinci menjadi milik Buku 06 Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan gagasan pemeriksaan silang yang sudah dipakai pada Bab 6 Subbab B dan Bab 17 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 penggunaan teknologi pada analisis fungsi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik kritis tidak ada karena grafiknya tampak datar, padahal dua titik kritis berdekatan dapat menyatu dalam satu piksel tampilan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Studi kasus terpadu: kemasan, keuntungan, dan ketahanan dalam satu soal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan satu kasus yang menuntut tiga alat sekaligus, yaitu optimasi berkendala, optimasi penerimaan atau keuntungan, dan analisis sensitivitas, lalu menyusun laporannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumusan kasus: kemasan bervolume tetap yang juga harus lulus batas bahan dan batas tinggi</li>
+    <li>Tahap kedua: penentuan harga jual yang memaksimumkan keuntungan pada biaya kemasan hasil tahap pertama</li>
+    <li>Tahap ketiga: pengujian ketahanan jawaban terhadap kenaikan biaya bahan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Studi kasus terpadu adalah soal yang jawabannya hanya diperoleh setelah beberapa alat dipakai berurutan, dan setiap tahapnya menjadi masukan bagi tahap berikutnya. Pada kasus ini tahap pertama menetapkan biaya bahan, tahap kedua menetapkan harga, dan tahap ketiga menguji ketahanan keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan optimasi kemasan untuk memperoleh luas bahan minimum, lalu ubah luas itu menjadi biaya dan susun fungsi keuntungan terhadap harga, kemudian cari harga optimum, dan terakhir uji ketahanannya, misalnya volume 1.000 cm³ memberi bahan sekitar 554 cm² pada bentuk silinder dan harga optimum mengikuti model permintaan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kemasan silinder bervolume 1.000 cm³ memerlukan bahan sekitar 554 cm² pada r ≈ 5,42 cm; bila biaya bahan Rp2 per cm², biaya kemasannya sekitar Rp1.108, dan dengan biaya lain Rp4.000 per unit serta permintaan q = 200 − 4p diperoleh harga optimum sekitar Rp27,6 per unit. Latihan: ulangi tahap ketiga dengan biaya bahan naik sepuluh persen dan sebutkan pergeseran harga optimumnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus ini memakai model linear sederhana untuk biaya dan permintaan; model nyata dengan pajak, diskon kuantitas, dan kapasitas gudang menjadi bahan Bab 19 serta cabang ekonomi, dan tidak dikerjakan di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Studi kasus ini merangkum Bab 7, Bab 9, Bab 10, dan Bab 19 sekaligus, dan menutup buku dengan pola kerja yang dapat diulang pada masalah lain. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 masalah terapan gabungan sebagai penutup bab optimasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengerjakan tahap kedua dengan biaya kemasan yang belum dioptimalkan, sehingga harga optimumnya dihitung dari biaya yang lebih tinggi daripada yang seharusnya.</p>
 
   </details>
 

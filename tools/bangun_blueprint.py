@@ -87,6 +87,9 @@ def render(buku: dict) -> str:
             tulis("")
             for nama_label, kunci in LABEL:
                 isi = sb.get(kunci, "")
+                # Label ke-8 (Kesalahan umum) opsional: dilewati bila tidak diisi.
+                if kunci == "kesalahan" and not isi:
+                    continue
                 if kunci == "poin":
                     tulis(f"  <h4>{nama_label}</h4>")
                     tulis("  <ul>")
@@ -107,6 +110,8 @@ def periksa(sb: dict, kode: str) -> list[str]:
     """Kewajaran isi: setiap label wajib terisi, tanpa kalimat pengisi."""
     masalah = []
     for nama, kunci in LABEL:
+        if kunci == "kesalahan":
+            continue  # label opsional
         isi = sb.get(kunci)
         if not isi:
             masalah.append(f"{kode}: label '{nama}' kosong")
