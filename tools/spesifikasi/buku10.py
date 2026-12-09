@@ -5,6 +5,9 @@ from _umum import bab
 from bab10.bab10_c01 import BAB as C01
 from bab10.bab10_c02 import BAB as C02
 from bab10.bab10_c03 import BAB as C03
+from bab10.bab10_c04 import BAB as C04
+from bab10.bab10_c05 import BAB as C05
+from bab10.bab10_c06 import BAB as C06
 
 BUKU = {
     "nomor": "10",
@@ -41,5 +44,5 @@ BUKU = {
         "Fondasi dan Kalkulus Diferensial memuat prasyarat yang dipakai, yaitu limit, kekontinuan, dan "
         "seluruh aturan diferensiasi."
     ),
-    "bab": [C01, C02, C03],
+    "bab": [C01, C02, C03, C04, C05, C06],
 }

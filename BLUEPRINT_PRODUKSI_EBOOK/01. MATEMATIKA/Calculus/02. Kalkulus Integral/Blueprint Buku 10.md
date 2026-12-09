@@ -446,3 +446,444 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 4: Sifat Integral Tentu dan Tafsir Luas Bertanda</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun sifat-sifat integral tentu yang dipakai terus-menerus, lalu menafsirkan hasilnya sebagai luas bertanda. Setiap sifat diturunkan dari definisi jumlah, bukan dihafal.</p>
+
+  <details>
+  <summary><h3>A. Linearitas integral tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai sifat penjumlahan dan pengeluaran konstanta pada integral tentu, lalu memeriksanya pada contoh kecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integral jumlah sebagai jumlah integral</li>
+    <li>Konstanta boleh keluar dari integral tentu</li>
+    <li>Contoh ∫₀¹ (3x² + 2x) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral tentu bersifat linear karena jumlah Riemann juga linear. Penjumlahan fungsi menjadi penjumlahan integral, dan konstanta dapat dikeluarkan tanpa mengubah nilai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah integran menjadi suku, lalu hitung setiap integral, kemudian jumlahkan hasilnya, misalnya 3x² + 2x pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ (3x² + 2x) dx = 1 + 1 = 2. Latihan: hitung ∫₀² (x + 1) dx dengan sifat linearitas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas linearitas pada hasil kali; sifat itu tidak berlaku dan diuji pada Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi alat hitung utama bab ini. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 sifat linearitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengeluarkan faktor yang memuat peubah dari integral, sehingga hasilnya bukan lagi integral yang setara.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penjumlahan selang dan pemecahan batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah integral pada satu titik dalam selang, lalu menyusun kembali hasilnya dari dua bagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat ∫ₐᵇ = ∫ₐᶜ + ∫꜀ᵇ</li>
+    <li>Berlaku juga bila c berada di luar [a, b]</li>
+    <li>Contoh ∫₀² x dx yang dipecah di x = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral pada sebuah selang dapat dipecah di titik mana pun, karena jumlah luas pada dua bagian sama dengan luas keseluruhan. Sifat ini berlaku juga bila titik pemecahnya di luar selang, dengan tanda yang menyesuaikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik pemecah, lalu hitung kedua bagian, kemudian jumlahkan, misalnya ∫₀² x dx dipecah di 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀² x dx = ∫₀¹ x dx + ∫₁² x dx = ½ + 1,5 = 2. Latihan: pecah ∫₀³ x² dx di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemecahan di luar selang secara rinci; tandanya mengikuti sifat batas terbalik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab E dan menjadi dasar penanganan integran sepotong. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.3 sifat penjumlahan selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dua bagian dengan tanda yang sama padahal salah satu batasnya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Perbandingan integral dan penaksiran kasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan dua integral berdasarkan perbandingan integrannya, lalu memakai perbandingan itu untuk menaksir nilai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran lebih besar menghasilkan integral lebih besar</li>
+    <li>Penaksiran melalui batas atas dan bawah integran</li>
+    <li>Contoh penaksiran ∫₀¹ x² dx antara 0 dan 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila integran pertama tidak lebih kecil dari integran kedua di seluruh selang, integralnya juga tidak lebih kecil. Sifat ini memberi penaksiran murah tanpa menghitung nilai tepatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan batas atas dan bawah integran, lalu integralkan batas itu, kemudian apit nilai integralnya, misalnya x² di antara 0 dan x pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena 0 ≤ x² ≤ x pada [0, 1], maka 0 ≤ ∫₀¹ x² dx ≤ ½. Latihan: apit ∫₀¹ sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penaksiran yang lebih tajam; batas galat numerik dibahas pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi bekal pemeriksaan hasil. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.2 sifat perbandingan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik arah pertidaksamaan, sehingga penaksiran yang diperoleh tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Luas bertanda dan pemisahan bagian positif dan negatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan bagian positif dan negatif sebuah integral, lalu menghitung luas geometri daerahnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integral menjumlahkan luas bertanda</li>
+    <li>Luas geometri sebagai jumlah nilai mutlak bagian</li>
+    <li>Contoh y = x pada [−1, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral tentu memberi luas bertanda, sedangkan luas geometri menghitung semua bagian sebagai positif. Pemisahan selang di titik nol fungsi menghubungkan keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol fungsi, lalu hitung integral setiap bagian, kemudian jumlahkan nilai mutlaknya, misalnya y = x pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₋₁¹ x dx = 0, tetapi luas geometri daerahnya 1. Latihan: hitung luas geometri y = x² − 1 pada [−1, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas luas antara dua kurva; bentuk itu menjadi bahan Buku 13 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi jembatan ke Buku 13. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.2 luas bertanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan luas geometri sama dengan nilai integral, padahal keduanya hanya sama bila fungsi tak negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sifat yang tidak berlaku pada hasil kali</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan melalui contoh bahwa integral hasil kali bukan hasil kali integral, lalu menjelaskan akibatnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyangkalan aturan keliru pada hasil kali</li>
+    <li>Contoh angka yang membuktikan penyangkalan</li>
+    <li>Contoh ∫₀¹ x · x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sifat linearitas hanya menjamin perlakuan terhadap jumlah dan konstanta. Pada hasil kali fungsi, integralnya tidak dapat dipecah menjadi hasil kali integral.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung integral hasil kali secara langsung, lalu hitung hasil kali kedua integralnya, kemudian bandingkan, misalnya x · x pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x · x dx = 1/3, sedangkan (∫₀¹ x dx)² = 1/4, sehingga keduanya tidak sama. Latihan: bandingkan ∫₀¹ x(1 − x) dx dengan hasil kali kedua integralnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas cara menghitung integral hasil kali yang sulit; tekniknya ada pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menegaskan batas sifat linearitas. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 batas sifat linearitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sifat hasil kali karena bentuknya menyerupai linearitas, sehingga hasilnya salah tanpa terdeteksi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Penaksiran Nilai Integral dan Sifat Perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih penaksiran integral tanpa menghitungnya. Kemampuan ini dipakai untuk memeriksa hasil, membandingkan dua pilihan, dan menilai kewajaran jawaban.</p>
+
+  <details>
+  <summary><h3>A. Batas bawah dan atas dari batas integran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan batas nilai integral dari nilai terkecil dan terbesar integran pada selang, lalu memeriksa hasil hitungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus apitan: m(b − a) ≤ ∫ ≤ M(b − a)</li>
+    <li>Penentuan m dan M pada selang tertutup</li>
+    <li>Contoh apitan ∫₀² x² dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai integral terletak di antara hasil kali nilai terkecil integran dengan panjang selang dan hasil kali nilai terbesarnya. Apitan ini murah dan cukup untuk memeriksa kewajaran hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan nilai terkecil dan terbesar integran, lalu kalikan dengan panjang selang, kemudian apit nilai integralnya, misalnya x² pada [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, 2] berlaku 0 ≤ x² ≤ 4 sehingga 0 ≤ ∫₀² x² dx ≤ 8, sedangkan nilai tepatnya 8/3. Latihan: apit ∫₀¹ (x + 1)² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas apitan yang lebih tajam; batas galat numerik dibahas pada Bab 15 dan Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi pemeriksaan pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 sifat penaksiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai integran di salah satu ujung saja sebagai batas, padahal nilai terbesar mungkin di tengah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Memakai fungsi pembanding yang lebih sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengganti integran dengan fungsi pembanding yang lebih sederhana, lalu memindahkan hasil perbandingan ke integral aslinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan dengan fungsi yang integralnya diketahui</li>
+    <li>Arah pertidaksamaan yang harus dijaga</li>
+    <li>Contoh ∫₀¹ x³ dx dibandingkan dengan ∫₀¹ x² dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi pembanding yang lebih sederhana memberi nilai integral yang mudah dihitung. Perbandingan nilai integralnya diwarisi dari perbandingan integrannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih fungsi pembanding, lalu pastikan arah pertidaksamaannya, kemudian pindahkan ke integral, misalnya x³ ≤ x² pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena x³ ≤ x² pada [0, 1], maka ∫₀¹ x³ dx ≤ ∫₀¹ x² dx = 1/3. Latihan: bandingkan ∫₀¹ √x dx dengan ∫₀¹ 1 dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perbandingan yang berbalik di tengah selang; fungsi semacam itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.2 fungsi pembanding.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik pertidaksamaan pada sebagian selang, sehingga kesimpulan perbandingannya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menaksir integral dari data terbatas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir integral ketika integran hanya diketahui di beberapa titik, lalu menyebutkan batas ketelitiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penaksiran dari beberapa nilai fungsi</li>
+    <li>Kombinasi jumlah kiri, kanan, dan tengah</li>
+    <li>Contoh penaksiran dari tabel lima titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data terbatas hanya memberi informasi pada titik-titik tertentu. Penaksiran memakai data itu tetap berguna, asalkan ketelitiannya dinyatakan jujur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung jumlah kiri dan kanan dari data, lalu hitung jumlah tengahnya bila memungkinkan, kemudian apit hasilnya, misalnya tabel dengan lima titik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari data pada x = 0; 0,25; 0,5; 0,75; 1 jumlah kiri dan kanan mengapit nilai integralnya. Latihan: taksir integral dari tabel enam titik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penaksiran melalui pencocokan kurva; metode itu menjadi bahan Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi latihan membaca data. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.2 penaksiran dari data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan satu angka taksiran tanpa menyebut rentang ketelitiannya, sehingga pembaca mengira hasilnya tepat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penaksiran melalui simetri dan periode</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai simetri atau periode integran untuk mempersingkat penaksiran, lalu menjelaskan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran ganjil pada selang simetris bernilai nol</li>
+    <li>Integran genap memberi dua kali integral separuh selang</li>
+    <li>Contoh sin x pada [−π, π]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simetri mengubah nilai integral tanpa perlu menghitung antiturunannya. Syaratnya adalah selang yang simetris terhadap nol dan paritas fungsi yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa paritas integran, lalu periksa keseimbangan selangnya, kemudian pakai sifat simetrinya, misalnya sin x pada [−π, π].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₋π^π sin x dx = 0 dan ∫₋₁¹ x² dx = 2∫₀¹ x² dx = 2/3. Latihan: hitung ∫₋₂² x³ dx tanpa antiturunan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas simetri terhadap titik selain nol; bentuk itu memerlukan penggeseran lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi bekal Bab 11. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.2 simetri pada integral tentu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sifat ganjil pada selang yang tidak simetris, sehingga hasil nolnya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penaksiran yang terlalu longgar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai kapan sebuah penaksiran tidak berguna, lalu memilih cara penaksiran yang lebih tajam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apitan lebar yang tidak menyimpulkan apa pun</li>
+    <li>Pemecahan selang untuk mempertajam apitan</li>
+    <li>Contoh apitan pada fungsi yang berubah cepat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Apitan yang terlalu lebar tidak memberi informasi yang berguna. Memecah selang menjadi beberapa bagian membuat apitan lebih tajam karena nilai terkecil dan terbesar dihitung per bagian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung apitan pada selang utuh, lalu pecah selang, kemudian jumlahkan apitan per bagian, misalnya fungsi yang naik cepat di dekat ujung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: apitan pada selang utuh memberi rentang lebar, sedangkan pemecahan menjadi empat bagian menyempitkan rentangnya. Latihan: pecah selang [0, 2] menjadi dua bagian untuk mempertajam apitan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan titik pemecah terbaik; pilihan itu bergantung pada bentuk fungsinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menjadi alasan keberadaan integrasi numerik Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.2 apitan yang dipertajam.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima apitan yang rentangnya lebih lebar daripada hasil hitungnya, sehingga tidak ada yang diperiksa.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Teorema Dasar Kalkulus Bagian Pertama: Fungsi Akumulasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan fungsi yang nilainya berupa integral dengan batas atas berubah. Sifat turunannya menjadi jembatan antara integral dan turunan.</p>
+
+  <details>
+  <summary><h3>A. Fungsi akumulasi dan penulisannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan fungsi akumulasi dari sebuah integran, lalu menghitung nilainya di beberapa titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk F(x) = ∫ₐˣ f(t) dt</li>
+    <li>Peubah boneka t dan batas bawah tetap a</li>
+    <li>Contoh F(x) = ∫₀ˣ t² dt</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi akumulasi mengukur banyaknya kuantitas yang terkumpul dari batas bawah sampai titik berjalan. Peubah di dalam integral hanya boneka, sehingga hasilnya bergantung pada batas atasnya saja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan batas bawah dan integran, lalu hitung nilai di beberapa titik, kemudian gambarkan pertumbuhannya, misalnya ∫₀ˣ t² dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: F(x) = ∫₀ˣ t² dt memberi F(0) = 0, F(1) = 1/3, dan F(2) = 8/3. Latihan: hitung F(3) untuk integran yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi akumulasi yang batas bawahnya berubah; bentuk itu dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 fungsi akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai x sebagai peubah boneka di dalam integral, sehingga batas dan integran bercampur dan hasilnya tidak jelas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan fungsi akumulasi sama dengan integrannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi akumulasi, lalu menjelaskan mengapa hasilnya adalah integran itu sendiri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan teorema dasar bagian pertama</li>
+    <li>Peran kekontinuan integran</li>
+    <li>Contoh turunan ∫₀ˣ t² dt</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan fungsi akumulasi terhadap batas atasnya sama dengan nilai integran di titik itu. Sifat ini berlaku bila integrannya kontinu pada selang yang dibicarakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan fungsi akumulasinya, lalu turunkan terhadap batas atasnya, kemudian periksa hasilnya, misalnya ∫₀ˣ t² dt berturunan x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila F(x) = ∫₀ˣ t² dt, maka F′(x) = x², sehingga F naik di semua x ≠ 0. Latihan: turunkan G(x) = ∫₁ˣ √t dt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan teorema secara formal; bukti lengkap menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi inti teorema dasar bagian pertama. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.3 teorema dasar bagian pertama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan integran terhadap x alih-alih menurunkan fungsi akumulasi, sehingga hasilnya tidak berkaitan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca grafik fungsi akumulasi dari grafik integran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambarkan bentuk grafik fungsi akumulasi dari grafik integrannya, lalu menandai titik stasionernya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tinggi integran sebagai kemiringan fungsi akumulasi</li>
+    <li>Titik nol integran sebagai titik stasioner</li>
+    <li>Contoh fungsi akumulasi dari integran yang berganti tanda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan grafik fungsi akumulasi sama dengan tinggi grafik integran. Karena itu, titik tempat integran bernilai nol menjadi titik stasioner fungsi akumulasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca tanda integran, lalu tentukan arah fungsi akumulasi, kemudian tandai titik nolnya, misalnya integran yang positif lalu negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila integran positif di awal dan negatif setelah x = 2, fungsi akumulasi naik sampai x = 2 lalu turun. Latihan: gambarkan bentuk fungsi akumulasi dari integran yang bernilai tetap negatif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kecekungan fungsi akumulasi; sifat itu muncul dari turunan kedua pada Buku 04.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan tafsiran kemiringan Buku 04 Bab 1. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.4 grafik fungsi akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca tinggi grafik fungsi akumulasi sama dengan tinggi integran, padahal yang sama adalah kemiringannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Fungsi akumulasi dengan integran yang tidak kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik tempat teorema dasar tidak berlaku, lalu menjelaskan akibatnya pada grafik fungsi akumulasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat kekontinuan integran</li>
+    <li>Titik loncatan sebagai titik yang perlu diperiksa terpisah</li>
+    <li>Contoh integran fungsi tangga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema dasar bagian pertama menuntut integran kontinu. Pada titik loncatan, fungsi akumulasi tetap terdefinisi dan kontinu, tetapi tidak terturunkan di titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuan integran, lalu tandai titik loncatan, kemudian periksa turunan fungsi akumulasi di titik itu, misalnya integran fungsi tangga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi akumulasi dari integran tangga tetap kontinu tetapi memiliki sudut di titik loncatan. Latihan: tentukan titik tidak terturunkan fungsi akumulasi dari integran yang meloncat di x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggolongan titik tak terturunkan; hal itu ada pada Buku 04 Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi peringatan bagi Bab 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.4 fungsi akumulasi dan kekontinuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan teorema pada titik loncatan, sehingga fungsi akumulasi dilaporkan memiliki turunan di titik itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi akumulasi yang tidak dapat dihitung tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan bahwa fungsi akumulasi tetap sah walaupun nilainya tidak dapat dihitung dengan fungsi dasar, lalu memakai teorema untuk menurunkannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi akumulasi dari integran tanpa antiturunan elementer</li>
+    <li>Penurunan tetap dapat dilakukan</li>
+    <li>Contoh ∫₀ˣ e^{−t²} dt</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi akumulasi dapat didefinisikan untuk integran yang antiturunannya tidak tertutup. Penurunannya tetap dapat dilakukan karena teorema dasar hanya menuntut kekontinuan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan fungsi akumulasinya, lalu turunkan dengan teorema dasar, kemudian tafsirkan hasilnya, misalnya e^{−t²}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: F(x) = ∫₀ˣ e^{−t²} dt mempunyai F′(x) = e^{−x²} walaupun F tidak memiliki bentuk tertutup. Latihan: turunkan ∫₀ˣ sin(t²) dt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pendekatan numerik fungsi semacam itu; bentuk itu menjadi bahan Bab 15 dan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menegaskan kekuatan teorema dasar. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 fungsi akumulasi tanpa bentuk tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi akumulasi tidak ada karena antiturunannya tidak tertutup, sehingga teorema tidak dipakai.</p>
+
+  </details>
+
+</details>
