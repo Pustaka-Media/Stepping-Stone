@@ -2938,3 +2938,178 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 20: Studi Kasus Terpadu dan Verifikasi Sketsa</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menutup buku dengan tiga studi kasus yang menuntut seluruh alat dari Bab 1 sampai Bab 19 dipakai bersama, yaitu satu fungsi rasional, satu fungsi transenden gabungan, dan satu model terapan. Setiap kasus diakhiri verifikasi yang menyatakan asal setiap ciri pada gambar.</p>
+
+  <details>
+  <summary><h3>A. Kasus satu: fungsi rasional dengan titik lubang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis f(x) = (x² − 4)/(x² − x − 2) secara lengkap, lalu melaporkan seluruh cirinya beserta asalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan yang menyisakan satu titik lubang dan satu asimtot tegak</li>
+    <li>Penetapan asimtot datar dan titik potong dari bentuk sederhananya</li>
+    <li>Pemeriksaan arah dan kecekungan pada dua penggal yang sah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Studi kasus terpadu adalah satu soal yang menuntut semua langkah analisis dijalankan berurutan. Pada kasus ini bentuk sederhananya adalah (x + 2)/(x + 1) dengan titik terlarang x = 2 dan x = −1.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan pembilang dan penyebut, lalu sederhanakan sambil mencatat titik terlarang, kemudian jalankan enam langkah Bab 14 pada bentuk sederhananya, misalnya f(x) = (x² − 4)/(x² − x − 2) menjadi (x + 2)/(x + 1) untuk x ≠ 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bentuk sederhananya (x + 2)/(x + 1) mempunyai asimtot tegak x = −1, asimtot datar y = 1, dan titik potong sumbu x di (−2, 0), sedangkan x = 2 menjadi titik lubang bernilai 4/3. Latihan: analisis f(x) = (x² − 9)/(x² − 2x − 3) dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya pada satu fungsi; kasus dengan dua titik lubang dikerjakan dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab B, Bab 8 Subbab A, dan Bab 14 Subbab C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 studi kasus fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus titik terlarang x = 2 setelah penyederhanaan, sehingga titik lubangnya hilang dari laporan ciri.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus dua: fungsi transenden gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis f(x) = x e^{−x²} secara lengkap, lalu menjelaskan letak puncak, titik belok, dan asimtot datarnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penentuan titik stasioner di x = ±1/√2 dan titik potong di titik asal</li>
+    <li>Penentuan dua titik belok dari turunan kedua</li>
+    <li>Asimtot datar y = 0 yang berlaku di kedua arah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kasus transenden gabungan adalah fungsi yang memuat eksponensial dengan pangkat berupa polinomial. Bentuknya naik tajam, memuncak, lalu turun menuju nol dengan dua titik belok di kedua sisi puncak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan sekali untuk menetapkan titik stasioner, lalu turunkan lagi untuk menetapkan titik belok, kemudian periksa limit ujungnya, misalnya f(x) = x e^{−x²} memberi f′(x) = e^{−x²}(1 − 2x²) sehingga titik stasionernya x = ±1/√2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x e^{−x²} mempunyai maksimum 1/√(2e) ≈ 0,429 di x = 1/√2, minimum −0,429 di x = −1/√2, dan titik belok di x = 0 serta x = ±√(3/2). Latihan: analisis f(x) = x² e^{−x²} dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menuntut penggambaran presisi; yang dinilai hanya kesesuaian setiap ciri dengan hitungannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab C, Bab 12 Subbab D, dan Bab 13 Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 studi kasus fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut dua titik stasioner tanpa memeriksa tanda f″ di keduanya, sehingga maksimum dan minimum tertukar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kasus tiga: model terapan dengan tafsiran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis model C(t) = 40 t e^{−0,4t} sebagai kadar obat, lalu menafsirkan setiap ciri kurvanya dalam bahasa bidang asalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Waktu puncak t = 2,5 jam dan tinggi puncak sebagai kadar tertinggi</li>
+    <li>Titik belok sebagai perubahan laju penurunan kadar</li>
+    <li>Ekor kurva sebagai waktu yang dibutuhkan kadar untuk mendekati nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Studi kasus terapan menuntut setiap ciri matematis diterjemahkan menjadi pernyataan bidang. Puncak menjadi kadar tertinggi, arah turun menjadi kadar yang menurun, dan asimtot menjadi keadaan kadar yang habis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jalankan analisis bentuk seperti pada kasus dua, lalu terjemahkan setiap ciri ke bahasa bidang, kemudian periksa apakah terjemahannya masuk akal, misalnya puncak di t = 1/k berarti waktu puncak tidak bergantung pada besarnya dosis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: C(t) = 40 t e^{−0,4t} memuncak di t = 2,5 jam dengan kadar 100 e^{−1} ≈ 36,8 satuan dan mendekati nol ketika t membesar. Latihan: tafsirkan model C(t) = 25 t e^{−0,25t} dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menaksir parameter dari data dan tidak menghitung luas di bawah kurva; kedua hal itu berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 19 Subbab A dan menjadi jembatan ke verifikasi Subbab D. Sumber: Rowland dan Tozer, *Clinical Pharmacokinetics and Pharmacodynamics* 4e, Lippincott (2011), Bab 2 tafsiran puncak dan ekor kurva kadar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan waktu puncak sebagai waktu kadar habis, sehingga tafsiran terapannya terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Verifikasi empat langkah setiap ciri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi setiap ciri pada sketsa akhir melalui empat langkah, yaitu asal hitungan, pemeriksaan tanda, pemeriksaan nilai, dan pemeriksaan batas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah asal: menyebut bab dan rumus yang menghasilkan ciri itu</li>
+    <li>Langkah tanda: memeriksa ulang tanda f′ dan f″ pada selang yang bersangkutan</li>
+    <li>Contoh verifikasi ciri pada kasus dua dan kasus tiga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi empat langkah adalah pemeriksaan yang menuntut setiap ciri pada gambar memiliki asal hitungan, tanda yang konsisten, nilai yang benar di titik penanda, dan batas yang sesuai di kejauhan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai setiap ciri pada gambar, lalu cari asal hitungannya, kemudian periksa tanda, nilai, dan batasnya satu per satu, misalnya puncak x e^{−x²} di x = 1/√2 diperiksa dari f′(x) = 0, tanda f′ di kedua sisinya, nilainya 0,429, dan batas nol jauh di kanan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ciri titik belok x e^{−x²} di x = √(3/2) lolos verifikasi karena f″ berganti tanda di sana, sedangkan ciri titik belok di x = 1 gagal karena f″ tidak berganti tanda. Latihan: verifikasi tiga ciri pada sketsa kasus satu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Verifikasi ini tidak membuktikan kebenaran analisis secara formal; jaminannya hanya bahwa setiap ciri dapat dilacak ke hitungan, seperti pada Bab 18 Subbab F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai daftar periksa Bab 18 Subbab G dan menjadi penutup rangkaian studi kasus. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 verifikasi ciri grafik terhadap hasil turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memverifikasi gambar hanya dengan memandanginya, sehingga ciri yang asalnya keliru tetap lolos karena tampak wajar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyusun laporan analisis satu halaman</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan analisis satu halaman yang memuat daftar ciri, tabel tanda, sketsa, dan verifikasi dalam urutan tetap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat bagian laporan: identitas fungsi, tabel tanda, sketsa, dan verifikasi</li>
+    <li>Aturan penulisan ciri yang menyebut rumus pendukungnya</li>
+    <li>Contoh laporan ringkas untuk kasus dua</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan analisis adalah dokumen ringkas yang memuat seluruh hasil kerja analisis kualitatif pada satu fungsi. Panjangnya satu halaman dengan empat bagian tetap, sehingga dapat diperiksa orang lain tanpa bertanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis identitas fungsi beserta domainnya, lalu susun tabel tanda, kemudian gambar sketsa dan tutup dengan verifikasi, misalnya laporan untuk x e^{−x²} memuat dua titik stasioner, tiga titik belok, dan satu asimtot datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan x e^{−x²} memuat domain seluruh bilangan, titik potong di (0, 0), maksimum di x = 1/√2, minimum di x = −1/√2, titik belok di 0 dan ±√(3/2), serta asimtot y = 0. Latihan: susun laporan satu halaman untuk kasus satu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengatur format tipografi; yang ditetapkan hanya empat bagian dan aturan penyebutan rumus pendukung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 20 dan menjadi bentuk akhir seluruh pekerjaan analisis kualitatif. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 penyajian hasil penggambaran kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis daftar ciri tanpa menyebut rumus pendukungnya, sehingga pembaca tidak dapat memeriksa asal ciri itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: sketsa yang gagal verifikasi dan perbaikannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kegagalan verifikasi pada satu sketsa, lalu memperbaikinya dengan mengulang hanya langkah yang salah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga kegagalan lazim: tanda terbalik, ciri tanpa asal, dan batas ujung yang keliru</li>
+    <li>Perbaikan terarah tanpa mengulang seluruh analisis</li>
+    <li>Contoh perbaikan sketsa f(x) = (x² − 4)/(x² − x − 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan verifikasi adalah keadaan ketika satu ciri pada sketsa tidak dapat dilacak ke hitungan atau bertentangan dengan hasil hitungan. Perbaikannya terarah, yaitu mengulang hanya langkah yang menghasilkan ciri itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat ciri yang gagal, lalu lacak ke langkah penghasilnya, kemudian ulangi langkah itu saja dan periksa kembali, misalnya tanda f′ yang terbalik diperbaiki dengan uji titik tanpa mengulang penentuan asimtot.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sketsa (x² − 4)/(x² − x − 2) yang menggambar asimtot tegak di x = 2 gagal verifikasi karena titik itu hanya lubang, dan perbaikannya cukup mengganti garis itu dengan bulatan kosong. Latihan: perbaiki sketsa yang menempatkan maksimum x e^{−x²} di x = −1/√2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada tiga jenis kegagalan; kegagalan yang berasal dari kesalahan aturan diferensiasi sudah dibahas pada Buku 04 Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup buku dengan menegaskan bahwa verifikasi adalah bagian pekerjaan, bukan tambahan di akhir. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 pemeriksaan hasil terhadap asal hitungannya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang seluruh analisis setiap kali menemukan satu kegagalan, sehingga waktunya habis dan kesalahan yang sama dapat muncul lagi.</p>
+
+  </details>
+
+</details>
