@@ -2679,3 +2679,150 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Kasus Batas pada Fungsi Invers: Titik Ujung dan Asimtot</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas perilaku invers di batas domainnya, termasuk asimtot yang mewarisi perilaku ujung fungsi asal. Karena invers diperoleh dengan menukar peran masukan dan keluaran, jenis asimtot pun bertukar: asimtot datar menjadi tegak, dan sebaliknya.</p>
+
+  <details>
+  <summary><h3>A. Pertukaran asimtot antara fungsi dan inversnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bahwa asimtot datar fungsi menjadi asimtot tegak pada inversnya, lalu memakainya untuk menentukan asimtot invers tanpa rumus eksplisit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan pertukaran: asimtot datar y = c menjadi asimtot tegak x = c</li>
+    <li>Aturan pertukaran arah sebaliknya: asimtot tegak x = a menjadi asimtot datar y = a</li>
+    <li>Contoh f(x) = e^x dan inversnya ln x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pertukaran asimtot adalah akibat pertukaran peran peubah pada pencerminan terhadap garis y = x. Garis mendatar menjadi garis tegak, dan garis tegak menjadi garis mendatar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat asimtot fungsi asal, lalu tukar jenisnya dan tukar nilai tetapannya, kemudian periksa pada grafik inversnya, misalnya e^x berasimtot datar y = 0 sehingga ln x berasimtot tegak x = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/x berasimtot tegak x = 0 dan datar y = 0, dan inversnya juga 1/x sehingga asimtotnya sama; f(x) = e^x memberi ln x dengan asimtot tegak x = 0. Latihan: tentukan asimtot invers f(x) = 1/(x − 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas asimtot miring secara rinci; asimtot miring fungsi rasional sudah dibahas pada Buku 06 Bab 7 dan pada inversnya hanya bertukar jenis dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai asimtot Buku 06 Bab 6 dan Bab 8, lalu menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 asimtot fungsi invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar nilai asimtot tanpa menukar jenisnya, sehingga invers fungsi eksponensial dikira berasimtot datar juga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Perilaku invers di titik ujung domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan perilaku invers di titik ujung domainnya, lalu menjelaskan mengapa di sana turunannya tidak berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik ujung domain fungsi asal menjadi titik ujung daerah hasil invers</li>
+    <li>Turunan invers yang menuju tak hingga di titik ujung itu</li>
+    <li>Contoh f(x) = x² pada [0, ∞) dan inversnya √x di x = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik ujung domain adalah batas tempat fungsi berhenti terdefinisi. Pada inversnya, titik itu menjadi batas daerah hasil, dan turunannya di sana tidak berhingga karena kemiringan asal bernilai nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik ujung domain fungsi asal, lalu periksa kemiringan fungsi di titik itu, kemudian simpulkan perilaku inversnya, misalnya x² pada [0, ∞) berkemiringan nol di 0 sehingga √x bergaris singgung tegak di 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: invers x² pada [0, ∞), yaitu √x, mempunyai turunan 1/(2√x) yang menuju tak hingga ketika x menuju 0. Latihan: tentukan perilaku invers f(x) = x⁴ pada [0, ∞) di titik asal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan perilaku; penggambaran grafiknya mengikuti kaidah Buku 06 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 9 Subbab D, lalu menjadi bahan pemeriksaan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 perilaku invers di titik ujung domain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan invers tidak terdefinisi di titik ujung karena turunannya tak hingga, padahal nilainya tetap ada di sana.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Invers fungsi yang mempunyai asimtot tegak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan asimtot datar invers dari fungsi yang mempunyai asimtot tegak, lalu memeriksa hasilnya melalui nilai fungsi di sekitar titik itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asimtot tegak x = a pada f menjadi asimtot datar y = a pada f⁻¹</li>
+    <li>Pemeriksaan melalui nilai f di dekat a</li>
+    <li>Contoh f(x) = 1/(x − 2) dan inversnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invers fungsi berasimtot tegak mempunyai asimtot datar pada nilai a yang menjadi letak asimtot tegak itu. Nilai a muncul sebagai batas daerah hasil fungsi asal, sehingga menjadi batas domain inversnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat asimtot tegak fungsi asal, lalu tentukan batas daerah hasilnya, kemudian tuliskan asimtot datar inversnya, misalnya f(x) = 1/(x − 2) berasimtot tegak x = 2 sehingga inversnya berasimtot datar y = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/(x − 2) mempunyai invers f⁻¹(x) = 2 + 1/x yang berasimtot tegak x = 0 dan datar y = 2. Latihan: tentukan asimtot invers f(x) = 3/(x + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penentuan asimtot tegak fungsi rasional yang sudah dibahas pada Buku 06 Bab 8; di sini hanya pertukaran jenisnya yang dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pola Subbab A pada kasus yang konkret dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §0.3 asimtot fungsi invers rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan asimtot datar invers sebagai y = 0, padahal tingginya ditentukan letak asimtot tegak fungsi asal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun sketsa invers dari sketsa fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun sketsa invers hanya dengan mencerminkan sketsa fungsi dan menandai asimtot serta titik ujungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencerminan seluruh ciri: titik potong, asimtot, dan titik ujung</li>
+    <li>Pemeriksaan hasil melalui pertukaran koordinat beberapa titik</li>
+    <li>Contoh sketsa invers f(x) = e^x dan f(x) = x² pada [0, ∞)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sketsa invers adalah gambar yang diperoleh dengan mencerminkan sketsa fungsi terhadap garis y = x. Setiap ciri ikut tercermin, termasuk asimtot yang bertukar jenis dan titik ujung yang bertukar peran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai ciri pada sketsa fungsi, lalu cerminkan setiap ciri terhadap y = x, kemudian periksa beberapa titik dengan menukar koordinatnya, misalnya e^x dengan asimtot y = 0 menjadi ln x dengan asimtot x = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sketsa ln x diperoleh dari sketsa e^x dengan menukar sumbu; titik (0, 1) menjadi (1, 0) dan asimtot y = 0 menjadi x = 0. Latihan: susun sketsa invers f(x) = x² pada [0, ∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pencerminan grafik yang sudah dibahas pada Buku 02; di sini pencerminan dipakai sebagai cara menyusun sketsa invers.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai sifat cermin Bab 2 Subbab C dan menjadi bahan pemeriksaan Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 sketsa invers melalui pencerminan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencerminkan kurva terhadap sumbu yang salah, sehingga sketsa inversnya menjadi gambar fungsi yang berbeda sama sekali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: invers yang domainnya terbatas oleh asimtot</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan invers yang domainnya dibatasi oleh asimtot fungsi asal, lalu menjelaskan akibatnya pada pemakaian rumus turunannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ln x yang berdomain x > 0 karena asimtot tegak f(x) = e^x tidak ada</li>
+    <li>Contoh arctan yang berdomain seluruh bilangan walaupun daerah hasilnya terbatas</li>
+    <li>Pemeriksaan domain sebelum memakai rumus turunan invers</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Domain terbatas oleh asimtot adalah keadaan ketika daerah hasil fungsi asal hanya mencakup sebagian bilangan. Pada keadaan itu inversnya hanya terdefinisi pada bagian itu, dan rumus turunannya pun demikian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan daerah hasil fungsi asal, lalu tetapkan domain inversnya, kemudian periksa pemakaian rumusnya, misalnya e^x berdaerah hasil (0, ∞) sehingga ln x berdomain (0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ln x hanya terdefinisi untuk x > 0, sedangkan arctan terdefinisi untuk semua x walaupun daerah hasilnya terbatas pada (−π/2, π/2). Latihan: tentukan domain invers f(x) = 2^x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan domain; pemakaian rumus di luar domain itu tetap salah dan tidak diberi pengecualian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 19 dan menyiapkan aplikasi terpadu Bab 20. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 domain invers yang dibatasi daerah hasil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus turunan invers di luar domainnya, sehingga hasilnya berupa akar atau logaritma dari bilangan yang tidak sah.</p>
+
+  </details>
+
+</details>
