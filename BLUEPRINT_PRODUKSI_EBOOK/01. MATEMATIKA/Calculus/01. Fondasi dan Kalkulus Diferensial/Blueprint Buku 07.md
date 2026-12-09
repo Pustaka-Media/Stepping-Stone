@@ -2532,3 +2532,150 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 18: Kesalahan Umum Diferensiasi Implisit dan Turunan Invers</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghimpun kesalahan lazim seperti lupa menurunkan faktor peubah kedua dan salah memilih cabang invers. Setiap kesalahan dibahas sebagai kebiasaan kerja yang dapat dicegah dengan satu pemeriksaan tertentu, bukan sebagai kecelakaan yang sulit dilacak.</p>
+
+  <details>
+  <summary><h3>A. Lupa menyertakan faktor dy/dx dan cara mendeteksinya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi kekurangan faktor dy/dx pada hasil penurunan dengan memeriksa jumlah suku yang memuat peubah terikat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: persamaan hasil penurunan tidak memuat dy/dx sama sekali</li>
+    <li>Penyebab: peubah terikat diperlakukan sebagai tetapan</li>
+    <li>Contoh penurunan x² + y² = 25 yang keliru menjadi 2x + 2y = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor yang hilang adalah faktor dy/dx yang seharusnya muncul setiap kali fungsi yang memuat y diturunkan terhadap x. Tanpa faktor itu, persamaan hasilnya tidak dapat diselesaikan untuk kemiringan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung banyaknya suku yang memuat y pada persamaan asal, lalu pastikan setiap suku itu menyumbang satu faktor dy/dx, kemudian periksa hasilnya, misalnya x² + y² = 25 harus memberi 2x + 2y·dy/dx = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penurunan x² + y² = 25 yang menghasilkan 2x + 2y = 0 langsung ketahuan keliru karena tidak ada faktor dy/dx. Latihan: periksa hasil penurunan x³ + xy = 4 dan tandai suku yang kurang faktornya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang alasan aturan rantai yang sudah dibahas pada Buku 04 Bab 3; di sini yang dibahas cara mendeteksi kekurangannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi butir pertama daftar periksa Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 kekeliruan lazim pada diferensiasi implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan persamaan hasil penurunan yang tidak memuat dy/dx, sehingga jawabannya hanya memberi satu titik, bukan kemiringan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Salah memilih cabang invers dan akibatnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan akibat salah memilih cabang invers, lalu memakai pemeriksaan selang untuk mencegahnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: nilai invers berada di luar selang cabang utama</li>
+    <li>Penyebab: rumus dibalik tanpa memeriksa selang</li>
+    <li>Contoh arccos(−0,5) yang dijawab −π/3 padahal seharusnya 2π/3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Salah cabang adalah keadaan ketika nilai invers diambil dari selang yang bukan cabang utamanya. Akibatnya nilainya benar sebagai sudut, tetapi salah sebagai nilai fungsi invers.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai sudut yang mungkin, lalu periksa mana yang berada di selang cabang utama, kemudian ambil nilai itu, misalnya arccos(−0,5) harus 2π/3 karena −π/3 berada di luar [0, π].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arccos(−0,5) = 2π/3 ≈ 2,0944, bukan −π/3, dan arcsin(−0,5) = −π/6, bukan 7π/6. Latihan: tentukan arctan(−1) pada cabang utama dan jelaskan pilihan Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemilihan cabang utama; pemakaian cabang lain yang disengaja tetap sah asal disebutkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai cabang utama Bab 8 dan menjadi butir kedua daftar periksa Subbab E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 kekeliruan pemilihan cabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab nilai invers dari kuadran yang salah, sehingga hasilnya menyimpang sebesar satu periode.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menurunkan peubah terikat sebagai tetapan pada suku campuran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan pada suku campuran yang diturunkan seolah-olah salah satu peubahnya tetapan, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: suku campuran memberi turunan yang jauh lebih sederhana daripada seharusnya</li>
+    <li>Penyebab: aturan hasil kali tidak dipakai</li>
+    <li>Contoh penurunan xy yang keliru menjadi y saja</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan suku campuran terjadi ketika suku berbentuk perkalian dua peubah diturunkan dengan memperlakukan salah satunya sebagai tetapan. Akibatnya satu suku hilang dan hasilnya tidak lengkap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai semua suku campuran pada persamaan, lalu turunkan masing-masing dengan aturan hasil kali, kemudian periksa jumlah sukunya, misalnya xy harus memberi y + x y′.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penurunan x² + xy = 6 yang keliru memberi 2x + y = 0, padahal seharusnya 2x + y + x y′ = 0. Latihan: perbaiki penurunan x y² + y = 3 yang menghasilkan 2xy + 1 = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang aturan hasil kali Buku 04 Bab 5; yang ditambahkan hanya cara mengenali gejalanya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi butir ketiga daftar periksa Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 kekeliruan pada suku campuran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan persamaan yang kehilangan satu suku, sehingga hasilnya tampak rapi tetapi salah seluruhnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menganggap turunan implisit menghasilkan fungsi tunggal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa hasil turunan implisit selalu bergantung pada cabang, lalu memakai titik uji untuk menetapkan tandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: hasil turunan dipakai tanpa menyebut titik atau cabang</li>
+    <li>Penyebab: kurva implisit umumnya bercabang</li>
+    <li>Contoh kemiringan lingkaran di x = 3 yang berbeda tanda pada dua cabang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Anggapan fungsi tunggal adalah kebiasaan memperlakukan hasil turunan implisit sebagai satu rumus yang berlaku sama di seluruh kurva. Pada kurva bercabang rumus yang sama memberi tanda berbeda di cabang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan cabang melalui titik uji, lalu hitung kemiringan pada cabang itu, kemudian sebut cabangnya pada hasil, misalnya di x = 3 kemiringan lingkaran −0,75 pada cabang atas dan 0,75 pada cabang bawah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 di x = 3 terdapat dua kemiringan berbeda, yaitu −0,75 dan 0,75, sehingga jawaban tanpa sebutan cabang tidak lengkap. Latihan: sebutkan kedua kemiringan pada x = 4 untuk kurva x² + y² = 25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan cabang melalui titik uji; pembahasan tuntas cabang menjadi isi Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab B dan menjadi butir keempat daftar periksa Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 kemiringan pada kurva bercabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan satu kemiringan untuk satu nilai x, padahal di x itu kurva dapat mempunyai dua titik dengan kemiringan berlawanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa dan latihan menemukan kesalahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan daftar periksa lima butir sebelum hasil penurunan dipakai, lalu memakainya untuk menemukan kesalahan pada pekerjaan orang lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lima butir periksa: faktor dy/dx, cabang, suku campuran, domain, dan tanda</li>
+    <li>Latihan menemukan kesalahan pada lembar kerja yang sengaja dibuat salah</li>
+    <li>Pencatatan kesalahan yang paling sering muncul pada pekerjaan sendiri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa akhir adalah rangkaian lima pertanyaan yang dijawab sebelum hasil penurunan dipakai. Setiap butir merujuk satu kesalahan lazim yang sudah dibahas pada subbab sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jawab kelima butir secara tertulis, lalu cocokkan dengan hasil penurunan, kemudian perbaiki ketidakcocokan yang ditemukan, misalnya butir domain menuntut penyebutan |x| < 1 pada arcsin.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil turunan arcsin(x²) lolos daftar periksa bila memuat faktor dy/dx yang lengkap, domain |x| < 1, dan tanda yang sesuai. Latihan: temukan tiga kesalahan pada lembar kerja yang memuat penurunan x² + y² = 25 menjadi 2x + 2y = 0 dan arccos(−0,5) = −π/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada kesalahan diferensiasi; kesalahan aritmetika dasar tidak dibahas karena sudah menjadi bahan Buku 01.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi bekal pemeriksaan Bab 21. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 daftar kekeliruan dan pemeriksaan hasil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan daftar periksa secara lisan tanpa menuliskan jawaban, sehingga butir yang terlewat tidak pernah ketahuan.</p>
+
+  </details>
+
+</details>
