@@ -2063,3 +2063,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Pendahuluan Deret Taylor: Dari Linear ke Orde Tinggi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menunjukkan bahwa aproksimasi linear adalah langkah pertama deret Taylor sebagai jembatan menuju Buku 32. Jembatan ini menyatakan arah perkembangan, bukan penggantian: teorema Taylor beserta bentuk sisanya tetap milik Buku 32 Bab 7 dan tidak dibangun di sini.</p>
+
+  <details>
+  <summary><h3>A. Pola suku demi suku dari linear ke orde tinggi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan pola suku deret Taylor dari pengamatan pada orde satu sampai tiga, lalu menjelaskan peran setiap turunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Suku ke-n memuat f^(n)(a)(x − a)^n / n!</li>
+    <li>Pertumbuhan pembagi faktorial yang membuat suku makin kecil</li>
+    <li>Contoh deret e^x di a = 0 sampai orde empat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Deret Taylor adalah penjumlahan suku-suku yang dibangun dari turunan fungsi di titik sentuh. Setiap suku memuat turunan ke-n, pangkat ke-n, dan pembagi faktorial n!.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung turunan di titik sentuh secara berurutan, lalu susun sukunya dengan pembagi faktorial, kemudian tuliskan penjumlahannya, misalnya e^x di a = 0 memberi 1 + x + x²/2 + x³/6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^x di a = 0 sampai orde empat adalah 1 + x + x²/2 + x³/6 + x⁴/24, yang di x = 1 memberi 2,70833 sedangkan nilai sebenarnya 2,71828. Latihan: tuliskan deret sin x di a = 0 sampai orde lima.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membangun teorema Taylor beserta syarat kekonvergenannya; kedua hal itu menjadi milik Buku 32 Bab 7 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pendekatan kuadrat dan kubik Bab 11 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 pendahuluan deret Taylor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan pembagi faktorial pada suku orde tinggi, sehingga penjumlahannya menyimpang jauh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Membaca pola deret dari fungsi yang sudah dikenal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca pola deret e^x, sin x, dan cos x dari beberapa suku pertamanya, lalu menuliskannya dalam bentuk umum.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deret e^x yang memuat semua pangkat dengan pembagi faktorial</li>
+    <li>Deret sin x yang hanya memuat pangkat ganjil dengan tanda berganti</li>
+    <li>Deret cos x yang hanya memuat pangkat genap dengan tanda berganti</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pola deret adalah keteraturan pangkat dan tanda pada suku-sukunya. Pola itu dibaca dari beberapa suku pertama, lalu dinyatakan dalam bentuk umum yang memuat penanda indeks.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan empat suku pertama, lalu tandai pangkat yang muncul dan tanda yang berganti, kemudian nyatakan bentuk umumnya, misalnya sin x hanya memuat pangkat ganjil dengan tanda berganti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x = x − x³/6 + x⁵/120 − … dan cos x = 1 − x²/2 + x⁴/24 − …, sehingga di x = 0,5 keduanya memberi nilai dekat ke nilai sebenarnya. Latihan: tuliskan tiga suku pertama deret ln(1 + x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membaca pola, tidak membuktikan bahwa penjumlahannya sama dengan fungsinya; pembuktian itu menjadi milik Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §6.3 pola deret fungsi dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pola yang terlihat pada empat suku berlaku selamanya tanpa memeriksa turunan berikutnya, sehingga tanda atau pangkatnya keliru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membandingkan hampiran linear, kuadrat, dan deret pada satu titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan hasil hampiran linear, kuadrat, dan deret beberapa suku pada satu titik, lalu menjelaskan pola perbaikannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan galat pada tiga tingkat hampiran</li>
+    <li>Perbaikan yang makin kecil pada setiap penambahan suku</li>
+    <li>Contoh e^{0,5} pada tiga tingkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan tingkat hampiran adalah kegiatan menghitung beberapa hampiran pada satu titik untuk melihat seberapa cepat galatnya menyusut. Setiap penambahan suku biasanya memperbaiki hasil, tetapi perbaikannya makin kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung hampiran linear, lalu kuadrat, kemudian deret beberapa suku, lalu bandingkan galatnya masing-masing, misalnya e^{0,5} memberi 1,5; 1,625; dan 1,6487.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^{0,5} dengan hampiran linear 1,5 bergalat 0,1487, dengan kuadrat 1,625 bergalat 0,0237, dan dengan empat suku 1,64844 bergalat 0,00028. Latihan: bandingkan tiga tingkat hampiran untuk sin 0,5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menetapkan banyak suku yang diperlukan untuk mencapai ketelitian tertentu; penentuan itu memakai bentuk sisa Taylor yang menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab A dan B serta Subbab A bab ini, lalu menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 perbandingan tingkat hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan penambahan suku tidak berguna karena perbaikan pada suku akhir kecil, padahal justru perbaikan itulah yang menurunkan galat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyatakan arah pengembangan tanpa mengklaim teoremanya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan bahwa deret Taylor melanjutkan pola hampiran linear, lalu membatasi diri dari klaim tentang kekonvergenan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan arah: hampiran linear adalah suku pertama deret Taylor</li>
+    <li>Batas klaim: kekonvergenan dan bentuk sisa tidak dibuktikan di sini</li>
+    <li>Contoh penulisan hasil sebagai hampiran bertingkat, bukan sebagai deret tak hingga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arah pengembangan adalah pernyataan bahwa pola hampiran bertingkat berlanjut tanpa batas orde. Menyatakan arah itu berbeda dari mengklaim bahwa penjumlahannya konvergen ke fungsinya, karena klaim kedua menuntut pembuktian tersendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis hampiran sampai orde tertentu, lalu nyatakan bahwa pola itu dapat diteruskan, kemudian hindari pernyataan tentang kekonvergenan, misalnya √(1 + x) ditulis sampai orde tiga dengan tanda elipsis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(1 + x) = 1 + x/2 − x²/8 + x³/16 + … ditulis sebagai arah pengembangan, sedangkan besar galatnya tetap dibatasi dengan cara Bab 11. Latihan: tuliskan arah pengembangan untuk (1 + x)^{1/3} sampai orde tiga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema Taylor beserta bentuk sisanya, syarat kekonvergenan, dan deret pangkat secara umum menjadi milik Buku 32 Bab 7, sedangkan operasi pada deret menjadi milik Buku 31; keduanya tidak dibangun di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup isi bab ini. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 batas antara hampiran dan deret.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan deret tak hingga sama dengan fungsinya hanya dari beberapa suku yang cocok, padahal kesamaan itu menuntut pembuktian kekonvergenan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: pola deret yang berhenti karena turunan menjadi nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang deretnya berhenti pada orde tertentu, lalu menjelaskan mengapa pola umumnya tidak berlanjut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh polinomial yang turunannya nol setelah orde tertentu</li>
+    <li>Kesimpulan bahwa deretnya berhingga dan sama dengan fungsinya</li>
+    <li>Contoh x³ di a = 0 yang berhenti pada orde tiga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Deret yang berhenti adalah deret yang sukunya menjadi nol setelah orde tertentu. Keadaan itu terjadi pada polinomial, karena turunannya lenyap setelah orde yang sama dengan derajatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung turunan berurutan, lalu periksa orde tempat turunannya menjadi nol, kemudian simpulkan deretnya berhingga, misalnya x³ memberi 0 + 0 + 0 + x³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³ di a = 0 hanya memuat satu suku, yaitu x³, sehingga hampirannya tepat sama dengan fungsinya di mana pun. Latihan: tuliskan deret x⁴ − 2x di a = 0 dan tentukan ordenya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada polinomial; fungsi yang deretnya berhenti karena sebab lain tidak dibahas karena memerlukan alat Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menegaskan bahwa deret Taylor adalah kelanjutan pola, bukan rumus baru. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §6.3 deret berhingga pada polinomial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan deret polinomial salah karena banyak sukunya nol, padahal nol itu memang bagian dari polanya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Keterbatasan Aproksimasi Linear dan Titik Gagalnya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menganalisis kapan pendekatan linear kehilangan akurasinya: linearisasi di titik datar atau titik belok tetap sah bagi fungsi terdiferensialkan, sementara yang bisa gagal adalah target akurasi, galat relatif, atau radius pemakaian yang terlalu jauh dari titik sentuh.</p>
+
+  <details>
+  <summary><h3>A. Membedakan keabsahan hampiran dari ketelitiannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan hampiran yang sah tetapi tidak teliti dari hampiran yang tidak sah, lalu memberi contoh masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keabsahan: hampiran linear selalu ada bila turunannya ada</li>
+    <li>Ketelitian: bergantung pada jarak, kelengkungan, dan target akurasi</li>
+    <li>Contoh linearisasi di titik belok yang sah tetapi sangat kasar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keabsahan hampiran adalah sifat bahwa garis singgung memang ada di titik sentuh, sedangkan ketelitiannya adalah seberapa dekat hampiran itu dengan fungsi pada jarak tertentu. Keduanya dinilai terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa keberadaan turunan di titik sentuh untuk menetapkan keabsahan, lalu hitung galat pada jarak yang dipakai, kemudian nilai ketelitiannya, misalnya linearisasi x³ di 0 sah tetapi galatnya x³ pada jarak x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: linearisasi f(x) = x³ di a = 0 sah karena turunannya ada, tetapi galat pada x = 0,5 mencapai 0,125 sehingga tidak teliti. Latihan: periksa keabsahan dan ketelitian linearisasi x⁴ di a = 0 pada x = 0,3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membedakan kedua penilaian itu; pembahasan bentuk kurva di titik belok sudah ada pada Buku 06 Bab 4 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi kerangka Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 keterbatasan hampiran linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hampiran tidak sah karena galatnya besar, padahal yang gagal hanyalah target ketelitiannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Titik datar: hampiran linear tidak memberi arah perubahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa hampiran linear di titik dengan kemiringan nol tidak mampu memperkirakan arah perubahan, lalu menentukan apa yang masih dapat disimpulkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hampiran linear yang berupa tetapan di titik datar</li>
+    <li>Arah perubahan yang ditentukan oleh turunan kedua, bukan turunan pertama</li>
+    <li>Contoh f(x) = x² di a = 0 dan f(x) = x³ di a = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik datar adalah titik dengan f′ = 0, sehingga hampiran linearnya berupa tetapan. Pada keadaan itu arah perubahan tidak terbaca dari hampiran linear, tetapi dapat dibaca dari turunan kedua atau dari bentuk kurvanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f′, lalu periksa apakah nol di titik sentuh, kemudian periksa f″ untuk menetapkan arah, misalnya x² di 0 memberi L(x) = 0 dengan f″ = 2 > 0 sehingga kurvanya naik di kedua sisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² di a = 0 memberi hampiran 0 dan galat x², sedangkan x³ di a = 0 memberi hampiran 0 dan fungsi yang naik di kedua sisi dengan titik belok. Latihan: tentukan hampiran linear x⁴ di a = 0 dan jelaskan bentuk galatnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menuntun pembaca ke hampiran kuadrat secara rinci; hampiran itu sudah dibahas pada Bab 11 dan hanya disebut sebagai jalan keluar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 hampiran linear di titik stasioner.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak berubah karena hampirannya tetapan, padahal fungsinya berubah dengan orde lebih tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Radius pemakaian hampiran dan cara menetapkannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan radius pemakaian sebuah hampiran linear berdasarkan target akurasi, lalu memeriksanya dengan batas galat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti radius pemakaian: jarak terjauh yang masih memenuhi target</li>
+    <li>Penetapan melalui batas galat (M/2)(x − a)²</li>
+    <li>Contoh radius untuk √(1 + x) dengan target galat 10⁻³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Radius pemakaian adalah jarak terjauh dari titik sentuh tempat hampiran masih memenuhi target akurasi. Nilainya ditetapkan dengan menyelesaikan ketaksamaan batas galat terhadap jarak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan target galat, lalu susun batas galat sebagai fungsi jarak, kemudian selesaikan ketaksamaannya, misalnya batas (1/8)x² ≤ 10⁻³ memberi |x| ≤ 0,089.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk √(1 + x) dengan target 10⁻³ radiusnya sekitar 0,089, sehingga x = 0,1 sudah di luar radius itu. Latihan: tentukan radius pemakaian hampiran ln(1 + x) ≈ x dengan target 10⁻².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai batas galat orde dua; penentuan radius untuk hampiran orde tinggi memakai Bab 11 dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai batas galat Bab 3 Subbab B dan menjadi hasil utama bab ini. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 radius pemakaian hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan radius dari selisih yang tampak kecil pada gambar, padahal radius harus berasal dari target akurasi yang dinyatakan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Target akurasi, galat relatif, dan pemilihan ukuran galat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih ukuran galat yang sesuai dengan target akurasi, lalu menjelaskan akibat pemilihan yang keliru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Target akurasi mutlak versus target akurasi relatif</li>
+    <li>Kasus ketika galat absolut kecil tetapi galat relatif besar</li>
+    <li>Contoh nilai fungsi yang sangat kecil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ukuran galat yang dipilih menentukan cara menilai keberhasilan hampiran. Untuk besaran yang nilainya besar, galat absolut lebih bermakna; untuk besaran yang nilainya kecil, galat relatif lebih bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa besarnya nilai yang dihampiri, lalu pilih ukuran galat yang sesuai, kemudian nilai hasilnya, misalnya sin(0,001) dengan galat absolut 10⁻⁹ tetap bergalat relatif 10⁻⁶.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hampiran sin x ≈ x di x = 0,001 memberi galat absolut sekitar 1,7 × 10⁻¹⁰, yaitu galat relatif sekitar 1,7 × 10⁻⁷ yang jauh lebih kecil. Latihan: tentukan ukuran galat yang sesuai untuk menghampiri ln(1,0001).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas target akurasi statistika; yang dipakai hanya ukuran galat absolut dan relatif seperti pada Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 ukuran galat pada hampiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai galat absolut untuk besaran kecil, sehingga hampiran yang sebenarnya sangat teliti dinilai buruk.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: hampiran linear pada fungsi dengan turunan tak terbatas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika hampiran linear tidak dapat disusun karena turunannya tak terbatas, lalu menentukan langkah pengganti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = x^{2/3} di a = 0 yang turunannya tak terbatas</li>
+    <li>Kesimpulan bahwa hampiran linear tidak ada di titik itu</li>
+    <li>Langkah pengganti: memilih titik sentuh lain atau memakai pendekatan berorde pecahan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan tak terbatas di titik sentuh membuat hampiran linear tidak dapat disusun, karena kemiringannya tidak berhingga. Pada keadaan itu titik sentuh harus digeser, atau hampiran diganti dengan bentuk lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah turunan terbatas di titik sentuh, lalu bila tidak geser titiknya, kemudian susun hampirannya, misalnya x^{2/3} harus dihampiri dari a = 1 dan bukan dari 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hampiran x^{2/3} di a = 1 memberi L(x) = 1 + (2/3)(x − 1), yang tidak dapat dipakai untuk x di dekat nol. Latihan: periksa apakah √x dapat dihampiri secara linear di a = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penggeseran titik sentuh; hampiran berorde pecahan tidak dibahas karena berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menegaskan bahwa keabsahan hampiran menuntut keberadaan turunan yang berhingga. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 hampiran di titik dengan turunan tak terbatas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa menyusun hampiran linear di titik dengan turunan tak terbatas, sehingga kemiringannya ditulis sebagai bilangan besar yang tidak bermakna.</p>
+
+  </details>
+
+</details>
