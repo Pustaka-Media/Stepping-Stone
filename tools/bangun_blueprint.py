@@ -44,6 +44,11 @@ def muat(nama_modul: str) -> dict:
     berkas = FOLDER_SPES / f"{nama_modul}.py"
     if not berkas.is_file():
         raise SystemExit(f"Spesifikasi tidak ditemukan: {berkas}")
+    # _umum.py harus dapat diimpor oleh modul spesifikasi mana pun.
+    if str(FOLDER_SPES) not in sys.path:
+        sys.path.insert(0, str(FOLDER_SPES))
+    if str(FOLDER_SPES.parent) not in sys.path:
+        sys.path.insert(0, str(FOLDER_SPES.parent))
     spec = importlib.util.spec_from_file_location(nama_modul, berkas)
     modul = importlib.util.module_from_spec(spec)
     assert spec.loader is not None
@@ -131,7 +136,18 @@ def main() -> int:
 
     total_masalah = 0
     for nama in modul:
-        buku = muat(nama)
+        mentah = muat(nama)
+        buku = {
+            "nomor": mentah["nomor"],
+            "judul": mentah["judul"],
+            "folder": mentah["folder"],
+            "catatan_berkas": mentah["catatan_berkas"],
+            "daftar_bab_catatan": mentah["daftar_bab_catatan"],
+            "bab": [
+                {"judul": j, "catatan": c, "subbab": sb}
+                for (j, c, sb) in mentah["bab"]
+            ],
+        }
         masalah = []
         for no, bab in enumerate(buku["bab"], start=1):
             for pos, sb in enumerate(bab["subbab"]):
