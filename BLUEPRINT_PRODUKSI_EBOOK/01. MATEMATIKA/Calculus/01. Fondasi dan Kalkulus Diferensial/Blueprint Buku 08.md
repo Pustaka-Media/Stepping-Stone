@@ -446,3 +446,444 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 4: Selisih Pangkat dan Galat Orde Tinggi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengenali bahwa galat pendekatan mengecil secepat pangkat selisih, dengan selisih kuadrat dan kubik sebagai pola pembuka. Pengenalan pola itu memungkinkan penaksiran galat tanpa menghitung bentuk sisanya secara penuh.</p>
+
+  <details>
+  <summary><h3>A. Pola penyusutan galat pada pangkat dua dan tiga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa galat hampiran linear menyusut secepat kuadrat selisih, lalu memakai pola itu untuk menaksir galat di titik lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan galat pada selisih yang diperkecil sepuluh kali</li>
+    <li>Faktor penyusutan sekitar seratus kali pada pola kuadrat</li>
+    <li>Contoh galat hampiran √(1 + x) pada x = 0,1 dan x = 0,01</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pola penyusutan galat adalah keteraturan besar galat ketika jarak titik hitung ke titik sentuh diperkecil. Pada hampiran linear galatnya sebanding dengan kuadrat jarak, sehingga jarak yang menjadi sepersepuluh membuat galat menjadi sekitar seperseratus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung galat pada dua jarak berbeda, lalu bandingkan nisbahnya, kemudian periksa apakah nisbah itu mendekati kuadrat nisbah jaraknya, misalnya galat pada x = 0,1 dan 0,01 berbanding sekitar 100.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada √(1 + x) galat di x = 0,1 sekitar 1,19 × 10⁻³ dan di x = 0,01 sekitar 1,25 × 10⁻⁵ dengan nisbah sekitar 95, dekat ke 100. Latihan: periksa pola itu pada hampiran ln(1 + x) ≈ x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menunjukkan pola melalui hitungan; jaminan formalnya berasal dari teorema nilai rata-rata umum dan bentuk sisa, yang dibahas pada Bab 11 dan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab D dan menjadi dasar Subbab B sampai E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 orde galat hampiran linear.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan galat berbanding lurus dengan jarak, sehingga taksiran galatnya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Membaca orde galat dari bentuk hampirannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca orde galat langsung dari suku pertama yang dihilangkan pada bentuk hampiran, lalu menuliskannya dengan notasi O.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Suku pertama yang dihilangkan sebagai penentu orde galat</li>
+    <li>Contoh √(1 + x) = 1 + x/2 + E(x) dengan E berorde x²</li>
+    <li>Penulisan hasil dengan notasi O(x²) atau O(x³)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Orde galat adalah pangkat terkecil dari selisih yang muncul pada suku pertama yang dihilangkan. Orde itu dibaca dari bentuk hampirannya, tanpa perlu menghitung galat sebenarnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama uraikan fungsi sampai beberapa suku, lalu tandai suku pertama yang tidak dipakai, kemudian tetapkan ordenya dari pangkat selisih pada suku itu, misalnya ln(1 + x) ≈ x − x²/2 meninggalkan galat berorde x³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(1 + x) ≈ 1 + x/2 meninggalkan galat berorde x², sedangkan (1 + x)³ ≈ 1 + 3x + 3x² meninggalkan galat berorde x³. Latihan: tentukan orde galat hampiran sin x ≈ x − x³/6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan uraian itu dari teorema Taylor; uraian dipakai sebagai pola yang diperiksa melalui hitungan, dan penurunannya menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 orde galat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil pangkat tertinggi pada bentuk hampiran sebagai orde galat, padahal yang menentukan adalah suku pertama yang dihilangkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menaksir galat melalui satu pengukuran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir galat pada jarak baru dengan memakai satu galat yang sudah diukur dan orde galatnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan penaksiran: galat baru ≈ galat lama × (jarak baru/jarak lama)^p</li>
+    <li>Pemakaian p = 2 untuk hampiran linear dan p = 3 untuk hampiran kuadrat</li>
+    <li>Contoh penaksiran galat √(1 + x) pada x = 0,05 dari galat di x = 0,1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penaksiran galat melalui satu pengukuran adalah cara memperkirakan galat di jarak lain dengan memakai orde galat sebagai patokan. Caranya membandingkan pangkat nisbah jaraknya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat galat pada satu jarak, lalu tentukan orde galatnya, kemudian kalikan dengan pangkat nisbah jarak, misalnya galat 1,19 × 10⁻³ pada x = 0,1 memberi taksiran 2,98 × 10⁻⁴ pada x = 0,05.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: galat hampiran √(1 + x) di x = 0,05 ditaksir 1,19 × 10⁻³ × (0,5)² ≈ 2,98 × 10⁻⁴, sedangkan nilai sebenarnya sekitar 3,09 × 10⁻⁴. Latihan: taksir galat hampiran sin x ≈ x di x = 0,05 dari galat di x = 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penaksiran ini hanya memberi perkiraan; jaminan tetap memakai batas galat Bab 3, dan keduanya dipakai bersama pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan pemeriksaan Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 penaksiran galat melalui orde.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nisbah jarak tanpa pangkat, sehingga taksiran galatnya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Galat orde tinggi pada hampiran kuadrat dan kubik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa penambahan satu suku menurunkan orde galat satu tingkat, lalu memakainya untuk memilih tingkat hampiran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hampiran kuadrat yang meninggalkan galat berorde x³</li>
+    <li>Hampiran kubik yang meninggalkan galat berorde x⁴</li>
+    <li>Contoh perbandingan galat ketiga tingkat pada √(1 + x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat orde tinggi adalah galat yang tersisa setelah beberapa suku dipakai. Setiap penambahan satu suku menurunkan orde galat satu tingkat, sehingga galatnya menyusut lebih cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun hampiran dengan tingkat yang diinginkan, lalu tandai suku pertama yang dihilangkan, kemudian tetapkan orde galatnya, misalnya hampiran kuadrat √(1 + x) ≈ 1 + x/2 − x²/8 meninggalkan galat berorde x³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = 0,1 hampiran linear √(1 + x) bergalat sekitar 1,19 × 10⁻³, hampiran kuadrat sekitar 1,2 × 10⁻⁴, dan hampiran kubik sekitar 1,3 × 10⁻⁵. Latihan: bandingkan ketiga tingkat pada (1 + x)^{1/3} di x = 0,1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai tingkat tiga; teorema Taylor beserta bentuk sisa yang umum menjadi milik Buku 32 dan tidak dibangun di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi landasan Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 galat orde tinggi pada hampiran bertingkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan penambahan suku selalu memperbaiki hasil, padahal pada jarak besar penambahannya dapat memperburuk hampiran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: jarak yang cukup besar sehingga orde galat tidak lagi berlaku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan jarak tempat pola orde galat berhenti berlaku, lalu menjelaskan tandanya pada hitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x = 1 pada hampiran √(1 + x) yang memberi galat jauh lebih besar daripada taksiran</li>
+    <li>Sebabnya: suku berorde tinggi tidak lagi kecil dibandingkan suku utama</li>
+    <li>Kesimpulan bahwa pola orde galat hanya berlaku untuk jarak kecil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas keberlakuan orde galat adalah jarak tempat suku berorde tinggi tidak lagi dapat diabaikan. Di luar jarak itu, pola penyusutan masih cenderung berlaku tetapi taksirannya menjadi jauh dari kenyataan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung galat pada jarak yang cukup besar, lalu bandingkan dengan taksiran berdasarkan orde, kemudian simpulkan batas keberlakuannya, misalnya x = 1 memberi galat 0,086 pada √(1 + x) sedangkan taksiran berorde x² memberi 0,25.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada √(1 + x) di x = 1 nilai sebenarnya 1,41421 dan hampiran linear 1,5, sehingga galatnya 0,0858 — lebih kecil daripada taksiran 0,25 tetapi jauh lebih besar daripada pola di jarak kecil. Latihan: periksa galat hampiran ln(1 + x) ≈ x di x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada satu contoh; pemilihan radius pemakaian hampiran secara menyeluruh dibahas pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 11 serta Bab 16. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 batas keberlakuan taksiran galat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai taksiran orde galat untuk jarak yang jauh, sehingga hasilnya menyesatkan ke arah yang tidak dapat dipastikan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Teorema Rolle</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatakan dan membahas syarat teorema Rolle sebagai fondasi sebelum teorema nilai rata-rata. Teoremanya sederhana, yaitu bila kedua ujung bernilai sama maka ada titik dengan garis singgung mendatar, tetapi syaratnya justru bagian yang paling sering dilanggar dalam pemakaian.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan teorema Rolle dan ketiga syaratnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan teorema Rolle beserta ketiga syaratnya, lalu menjelaskan peran setiap syarat pada kesimpulan teorema.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat kontinu pada selang tertutup [a, b]</li>
+    <li>Syarat terturunkan pada selang terbuka (a, b) dan syarat f(a) = f(b)</li>
+    <li>Kesimpulan: ada c di (a, b) dengan f′(c) = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Rolle menyatakan bahwa bila f kontinu pada [a, b], terturunkan pada (a, b), dan f(a) = f(b), maka terdapat paling sedikit satu titik c di dalam (a, b) dengan f′(c) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa ketiga syaratnya satu per satu, lalu pastikan kedua nilai ujung sama, kemudian cari titik dengan garis singgung mendatar, misalnya f(x) = x² − 4x + 3 pada [1, 3] memberi c = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² − 4x + 3 memenuhi ketiga syarat pada [1, 3] karena f(1) = f(3) = 0, dan titik c = 2 memenuhi f′(2) = 0. Latihan: periksa syarat Rolle untuk f(x) = x³ − x pada [−1, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menuntut pembuktian teorema; pembuktiannya bersandar pada teorema nilai ekstrem dan menjadi bahan Buku 39, sedangkan di sini teorema dipakai sebagai alat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 teorema Rolle.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teorema Rolle hanya dengan syarat f(a) = f(b), padahal kekontinuan dan keterturunan juga diperlukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menunjukkan syarat yang gagal dan akibatnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan contoh fungsi yang melanggar satu syarat Rolle sehingga kesimpulannya tidak berlaku, lalu menunjuk syarat mana yang gagal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pelanggaran kekontinuan di ujung selang</li>
+    <li>Pelanggaran keterturunan di dalam selang, misalnya titik sudut</li>
+    <li>Contoh f(x) = |x| pada [−1, 1] yang gagal karena tidak terturunkan di 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat yang gagal adalah syarat yang tidak dipenuhi fungsi pada selang tertentu. Menunjukkan syarat yang gagal sekaligus menunjukkan mengapa kesimpulan teorema tidak berlaku pada fungsi tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa ketiga syarat berurutan, lalu tandai syarat yang gagal, kemudian tunjukkan bahwa tidak ada titik dengan f′ = 0, misalnya |x| pada [−1, 1] tidak terturunkan di 0 dan tidak pernah mempunyai kemiringan nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x| pada [−1, 1] memenuhi f(−1) = f(1) = 1 dan kontinu, tetapi tidak terturunkan di 0 sehingga kesimpulan Rolle tidak berlaku. Latihan: tunjukkan syarat yang gagal pada f(x) = 1/x pada [−1, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penunjukan syarat; pembahasan tuntas titik tak terturunkan sudah ada pada Buku 04 Bab 12 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 syarat teorema Rolle.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan teorema Rolle salah karena satu contoh gagal, padahal yang gagal adalah syaratnya, bukan teoremanya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menemukan seluruh titik c yang mungkin</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan semua titik c yang memenuhi kesimpulan Rolle pada satu selang, lalu menjelaskan kemungkinan adanya lebih dari satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyelesaian f′(x) = 0 di dalam selang terbuka</li>
+    <li>Kemungkinan lebih dari satu titik c pada fungsi berosilasi</li>
+    <li>Contoh f(x) = sin x pada [0, 2π] yang memberi dua titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik c teorema Rolle adalah titik di dalam selang tempat turunan bernilai nol. Jumlahnya dapat lebih dari satu, dan teorema hanya menjamin adanya paling sedikit satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsinya, lalu selesaikan f′(x) = 0, kemudian saring jawaban yang berada di dalam selang terbuka, misalnya sin x pada [0, 2π] memberi c = π/2 dan 3π/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = sin x pada [0, 2π] memenuhi Rolle dan mempunyai dua titik c, yaitu π/2 dan 3π/2. Latihan: temukan seluruh titik c untuk f(x) = x³ − 3x pada [−2, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi dengan tak hingga titik c; keadaan itu jarang dipakai dan tidak menambah pemahaman baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 penentuan titik c pada teorema Rolle.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti pada satu titik c yang ditemukan, sehingga kemungkinan titik lain tidak pernah dilaporkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca teorema Rolle melalui gambar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan teorema Rolle melalui gambar kurva, lalu memakainya untuk menaksir letak titik dengan garis singgung mendatar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan titik tertinggi atau terendah di antara dua ujung yang sama tinggi</li>
+    <li>Kemungkinan titik itu berupa puncak, lembah, atau keduanya</li>
+    <li>Contoh kurva yang naik lalu turun dan kurva yang berbelok tiga kali</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembacaan melalui gambar adalah cara memahami Rolle secara visual: bila kedua ujung kurva sama tinggi, kurva harus berbalik arah di antaranya, dan di titik pembalikan itu garis singgungnya mendatar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar kurva beserta kedua ujung yang sama tinggi, lalu cari titik pembalikan arahnya, kemudian periksa dengan turunan, misalnya kurva yang naik lalu turun memberi satu puncak di antaranya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kurva f(x) = x² − 4x + 3 antara x = 1 dan x = 3, kurva turun lalu naik sehingga titik pembalikannya di x = 2. Latihan: gambar f(x) = x³ − 3x pada [−1, 1] dan tandai titik Rolle-nya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai gambar sebagai penjelas, bukan bukti; kesimpulan tetap dinyatakan dari hitungan turunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 tafsiran gambar teorema Rolle.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik Rolle berada di titik tertinggi gambar walaupun ujungnya tidak sama tinggi, padahal syarat f(a) = f(b) tidak terpenuhi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang mempunyai titik Rolle tetapi tidak memenuhi syarat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang tetap mempunyai titik dengan turunan nol walaupun satu syarat Rolle dilanggar, lalu menjelaskan mengapa hal itu tidak membatalkan teorema.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi yang gagal di syarat kekontinuan ujung tetapi tetap mempunyai f′ = 0</li>
+    <li>Alasan: teorema hanya memberi syarat cukup, bukan syarat perlu</li>
+    <li>Contoh f(x) = x² pada (0, 1] yang tetap berpuncak datar di luar selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat cukup adalah syarat yang menjamin kesimpulan bila dipenuhi, tanpa menjadi satu-satunya jalan. Teorema Rolle bersifat demikian, sehingga kegagalan syaratnya tidak berarti titik dengan f′ = 0 tidak ada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tunjukkan syarat yang gagal, lalu periksa apakah titik dengan f′ = 0 tetap ada, kemudian simpulkan bahwa teorema tidak dapat dipakai sebagai jaminan, misalnya x² pada [−1, 2] tetap mempunyai titik datar di 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² pada [−1, 2] mempunyai f(−1) ≠ f(2) sehingga Rolle tidak berlaku, tetapi f′(0) = 0 tetap ada. Latihan: periksa fungsi x³ pada [−1, 1] dan jelaskan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pembedaan syarat cukup dan syarat perlu; pembahasan formalnya menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 syarat cukup pada teorema Rolle.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tidak ada titik datar karena syarat Rolle gagal, padahal titik itu mungkin tetap ada.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Teorema Nilai Rata-Rata Klasik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghubungkan laju rata-rata sebuah fungsi dengan keberadaan laju sesaat di titik tertentu pada selangnya. Teorema ini menjadi induk bagi hampir seluruh isi buku, karena darinya diturunkan batas galat, ketaksamaan, dan sifat kemonotonan.</p>
+
+  <details>
+  <summary><h3>A. Laju rata-rata dan laju sesaat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung laju rata-rata sebuah fungsi pada selang, lalu membandingkannya dengan laju sesaat di titik tertentu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju rata-rata sebagai (f(b) − f(a))/(b − a)</li>
+    <li>Laju sesaat sebagai f′(c) di satu titik</li>
+    <li>Contoh f(x) = x² pada [0, 2] dengan laju rata-rata 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju rata-rata adalah kemiringan garis yang menghubungkan kedua ujung grafik pada selang. Laju sesaat adalah kemiringan garis singgung di satu titik. Teorema nilai rata-rata menyatakan keduanya bertemu di satu titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung laju rata-rata pada selang, lalu hitung f′, kemudian cari titik yang membuat f′ sama dengan laju rata-rata itu, misalnya x² pada [0, 2] memberi laju rata-rata 2 dan titik c = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² pada [0, 2] mempunyai laju rata-rata 2 dan laju sesaat 2 di c = 1, sedangkan pada [0, 3] laju rata-ratanya 3 dengan c = 1,5. Latihan: tentukan c untuk f(x) = x³ pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan teorema; pembuktiannya memakai teorema Rolle dan menjadi bahan Buku 39, sedangkan di sini teorema dipakai sebagai alat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai teorema Rolle Bab 5 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan laju rata-rata dengan nilai fungsi rata-rata, padahal yang pertama adalah kemiringan dan yang kedua adalah tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pernyataan teorema dan ketiga syaratnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan teorema nilai rata-rata beserta syaratnya, lalu memeriksa syarat itu sebelum teorema dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat kontinu pada [a, b] dan terturunkan pada (a, b)</li>
+    <li>Kesimpulan: ada c di (a, b) dengan f′(c) = (f(b) − f(a))/(b − a)</li>
+    <li>Contoh pemeriksaan syarat pada f(x) = √x di [1, 4]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema nilai rata-rata menyatakan bahwa bila f kontinu pada [a, b] dan terturunkan pada (a, b), maka terdapat c di dalam selang itu dengan f′(c) sama dengan laju rata-ratanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuan dan keterturunan, lalu hitung laju rata-ratanya, kemudian selesaikan persamaan f′(c) untuk c, misalnya √x pada [1, 4] memberi laju rata-rata 1/3 dan c = 9/4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = √x pada [1, 4] memenuhi syarat MVT dan memberi c = 9/4 karena 1/(2√c) = 1/3. Latihan: tentukan c untuk f(x) = ln x pada [1, e].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas teorema pada selang tak terbatas; seluruh pemakaian di buku ini dibatasi pada selang tertutup terbatas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 pernyataan teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan f′(c) tanpa memeriksa apakah c yang diperoleh benar-benar berada di dalam selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Teorema nilai rata-rata sebagai jaminan, bukan rumus titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bahwa teorema nilai rata-rata menjamin keberadaan titik tanpa memberi rumus menghitungnya, lalu memakai jaminan itu dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan jaminan keberadaan dan rumus penghitungan</li>
+    <li>Pemakaian jaminan untuk menyimpulkan sifat fungsi tanpa mencari c</li>
+    <li>Contoh penurunan batas galat yang tidak menuntut nilai c</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jaminan keberadaan adalah pernyataan bahwa sesuatu ada, tanpa menyebut cara menghitungnya. Teorema nilai rata-rata bersifat demikian, dan justru jaminan itulah yang dipakai pada pembatasan galat serta pembuktian ketaksamaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai besaran yang hendak dibatasi, lalu pakai jaminan keberadaan c untuk menyusun batasnya, kemudian hilangkan c dengan memakai batas turunannya, misalnya |f(b) − f(a)| = |f′(c)|(b − a) ≤ M(b − a).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila |f′| ≤ 3 pada selang dengan panjang 0,5, maka selisih nilai fungsi di kedua ujung paling besar 1,5 tanpa perlu mengetahui letak c. Latihan: batasi selisih ln 1,1 dan ln 1 dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai jaminan ini sebagai dasar Bab 7 dan Bab 10; penurunan batas galat orde dua yang memerlukan teorema yang lebih umum dilakukan pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi kunci seluruh buku ini. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 jaminan keberadaan pada teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berusaha menghitung c untuk setiap pemakaian teorema, padahal banyak kesimpulan tidak menuntut nilainya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menafsirkan teorema pada gerak dan laju</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan teorema nilai rata-rata pada besaran gerak, lalu menyatakan hasilnya dalam kalimat yang dapat diperiksa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tafsiran: laju rata-rata pada selang waktu dicapai sesaat di suatu waktu</li>
+    <li>Pemeriksaan bahwa tafsiran itu masuk akal pada gerak yang berhenti di tengah</li>
+    <li>Contoh perjalanan 120 km dalam 2 jam</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tafsiran gerak adalah pembacaan teorema pada besaran jarak dan waktu. Teorema menjamin bahwa laju rata-rata sebuah perjalanan pernah terjadi sesaat, sekalipun lajunya berubah-ubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung laju rata-rata perjalanan, lalu nyatakan jaminan teorema, kemudian periksa kasus khusus seperti kendaraan yang berhenti, misalnya 120 km dalam 2 jam berarti laju 60 km/jam pernah terjadi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: perjalanan 120 km dalam 2 jam memberi laju rata-rata 60 km/jam, sehingga pada suatu saat kecepatannya tepat 60 km/jam walaupun pernah berhenti. Latihan: tafsirkan teorema untuk perjalanan 90 km dalam 1,5 jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas gerak dengan laju yang tidak kontinu, misalnya loncatan kecepatan mendadak; syarat kontinu tetap dipegang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi contoh penerapan Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 tafsiran teorema nilai rata-rata pada gerak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kendaraan selalu bergerak 60 km/jam, padahal yang dijamin hanya adanya satu saat dengan laju itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: teorema yang tidak menjamin ketunggalan titik c</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi dengan lebih dari satu titik c, lalu menjelaskan mengapa teorema tetap sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi berosilasi dengan beberapa titik c</li>
+    <li>Perbedaan jaminan keberadaan dan jaminan ketunggalan</li>
+    <li>Contoh f(x) = x³ − 3x pada selang simetris</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketunggalan titik c adalah keadaan ketika hanya ada satu titik yang memenuhi kesimpulan teorema. Teorema nilai rata-rata tidak menjamin ketunggalan itu, sehingga keberadaan beberapa titik c tetap sah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung laju rata-rata, lalu selesaikan persamaan f′(c) sama dengan laju itu, kemudian periksa banyaknya jawaban di dalam selang, misalnya x³ − 3x pada [−2, 2] memberi laju rata-rata 1 dengan dua titik c.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ − 3x pada [−2, 2] mempunyai laju rata-rata 1 dan dua titik c, yaitu ±2/√3. Latihan: tentukan banyak titik c untuk f(x) = sin x pada [0, 2π].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada contoh dua titik; fungsi dengan tak hingga titik c tidak dibahas karena tidak menambah pemahaman baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menyiapkan Bab 7. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 ketunggalan titik c pada teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan teorema salah karena ada dua titik c, padahal teoremanya hanya menjamin paling sedikit satu.</p>
+
+  </details>
+
+</details>
