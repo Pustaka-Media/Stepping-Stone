@@ -1090,3 +1090,591 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 8: Nilai Rata-Rata Fungsi pada Selang Tertutup</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memindahkan gagasan rata-rata dari daftar angka ke fungsi. Pada fungsi kontinu, rata-rata dihitung dari integral dan dibagi panjang selangnya.</p>
+
+  <details>
+  <summary><h3>A. Gagasan rata-rata pada fungsi kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan gagasan rata-rata fungsi, lalu membedakannya dari rata-rata daftar angka.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rata-rata sebagai hasil bagi integral dan panjang selang</li>
+    <li>Perbedaan dengan rata-rata aritmetika biasa</li>
+    <li>Contoh rata-rata y = x pada [0, 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata fungsi adalah tinggi rata-rata kurvanya pada selang tertentu. Nilai itu diperoleh dari integral dibagi panjang selang, bukan dari penjumlahan sejumlah nilai terbatas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung integralnya, lalu bagi dengan panjang selangnya, kemudian tafsirkan hasilnya, misalnya y = x pada [0, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata y = x pada [0, 2] adalah 1. Latihan: hitung rata-rata y = x pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu dibahas pada Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Buku 10 Bab 17 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi integral dengan banyaknya titik sampel, padahal pembaginya adalah panjang selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rumus nilai rata-rata dan penerapannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rumus nilai rata-rata, lalu menghitungnya untuk beberapa fungsi sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>f̄ = (1/(b − a))∫f(x) dx</li>
+    <li>Panjang selang sebagai pembagi</li>
+    <li>Contoh y = x² pada [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai rata-rata fungsi dihitung dengan membagi integralnya oleh panjang selang. Pembagi itu harus positif, dan arah batasnya disusun menaik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan selangnya, lalu integralkan fungsinya, kemudian bagi dengan panjangnya, misalnya y = x² pada [0, 3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata y = x² pada [0, 3] adalah 3. Latihan: hitung rata-rata y = x² pada [0, 6].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas selang yang batasnya tak berhingga; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.5 rumus rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai panjang selang yang salah, sehingga hasilnya keliru sebanding kekeliruan panjangnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Rata-rata fungsi trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rata-rata fungsi trigonometri pada satu periode, lalu menafsirkan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rata-rata sinus pada satu periode</li>
+    <li>Peran simetri pada hasil</li>
+    <li>Contoh sin x pada [0, π]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata fungsi trigonometri pada satu periode penuh sering nol karena simetri di atas dan di bawah sumbu. Pada setengah periode, rata-ratanya tidak nol dan perlu dihitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa panjang periodenya, lalu hitung integralnya, kemudian bagi, misalnya sin x pada [0, π].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata sin x pada [0, π] adalah 2/π, sekitar 0,6366, sedangkan pada [0, 2π] rata-ratanya nol. Latihan: hitung rata-rata cos x pada [0, π/2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata fungsi trigonometri bersumbu geser; bentuk itu dihitung dengan cara yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi penerapan trigonometri. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 rata-rata trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan rata-rata nol pada sembarang selang karena fungsinya trigonometri.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Rata-rata sebagai laju tetap yang setara</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan rata-rata fungsi sebagai laju tetap yang setara, lalu memakainya pada soal laju.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju tetap setara memberi total yang sama</li>
+    <li>Contoh laju 2t + 6 pada [0, 2]</li>
+    <li>Pemeriksaan melalui total</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata fungsi laju adalah laju tetap yang menghasilkan total sama pada selang itu. Tafsiran ini memberi pemeriksaan langsung terhadap hasil integralnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung totalnya, lalu bagi dengan panjang waktunya, kemudian periksa dengan laju tetapnya, misalnya 2t + 6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 2t + 6 pada [0, 2] memiliki rata-rata 8, dan laju tetap 8 memberi total 16. Latihan: hitung rata-rata laju 3t + 4 pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas laju yang berubah secara acak; bentuk itu memerlukan model statistik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 9. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 laju tetap setara.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil laju pada awal selang sebagai rata-ratanya, sehingga totalnya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang tidak kontinu pada selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani fungsi yang tidak kontinu pada selang, lalu memecah integralnya sebelum merata-ratakan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik lompat di dalam selang</li>
+    <li>Pemecahan selang sebagai perbaikan</li>
+    <li>Contoh fungsi sepotong</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi yang tidak kontinu pada selang masih dapat dirata-ratakan bila integralnya ada. Integralnya dipecah di titik lompat, lalu hasilnya dibagi panjang selang seluruhnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik lompatnya, lalu pecah integralnya, kemudian bagi dengan panjang seluruh selang, misalnya fungsi sepotong.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi yang bernilai 1 pada [0, 1] dan 3 pada [1, 2] memiliki rata-rata 2 pada [0, 2]. Latihan: hitung rata-rata fungsi bernilai 0 pada [0, 1] dan 4 pada [1, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi dengan lompatan tak terhingga banyaknya; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 12. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 fungsi tak kontinu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi integral hanya pada satu bagian selang, sehingga rata-ratanya terlalu besar.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Sifat Nilai Rata-Rata dan Teorema Nilai Rata-Rata Integral</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan jaminan atas nilai rata-rata: pada fungsi kontinu, ada titik yang nilainya sama dengan rata-rata. Jaminan itu dipakai untuk menaksir dan untuk memeriksa hasil.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan teorema nilai rata-rata integral</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan teorema nilai rata-rata integral, lalu menjelaskan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi kontinu pada selang tertutup</li>
+    <li>Titik c dengan f(c) sama dengan rata-ratanya</li>
+    <li>Contoh y = x² pada [0, 3]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema nilai rata-rata integral menjamin adanya titik di dalam selang yang nilai fungsinya sama dengan rata-rata. Syaratnya fungsi kontinu pada selang tertutup.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuannya, lalu hitung rata-ratanya, kemudian cari titik c yang memenuhinya, misalnya y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata y = x² pada [0, 3] adalah 3, dan f(c) = 3 dipenuhi oleh c = √3. Latihan: cari c untuk y = x² pada [0, 6].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti teorema; bukti itu memakai sifat kekontinuan pada selang tertutup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab B dan menjadi pernyataan utama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari titik c di luar selang, sehingga hasilnya tidak memenuhi teorema.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menentukan titik yang mencapai rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik yang mencapai nilai rata-rata, lalu memeriksa hasilnya pada grafik fungsi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyelesaian f(c) sama dengan rata-rata</li>
+    <li>Kemungkinan lebih dari satu titik</li>
+    <li>Contoh fungsi kuadrat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik yang mencapai rata-rata dicari dengan menyelesaikan persamaan nilai fungsi sama dengan rata-ratanya. Pada fungsi yang tidak monoton, titik semacam itu bisa lebih dari satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung rata-ratanya, lalu selesaikan persamaannya, kemudian periksa letaknya di dalam selang, misalnya fungsi kuadrat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x² pada [−1, 1] memiliki rata-rata 1/3 dan titik c = ±1/√3. Latihan: cari c untuk y = x² pada [1, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyelesaian numerik untuk persamaan yang tidak tertutup; bentuk itu ditaksir.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.5 titik rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hanya satu titik padahal ada dua, sehingga gambarannya tidak lengkap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Rata-rata fungsi yang terbatas antara dua nilai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa rata-rata fungsi kontinu terletak di antara nilai terkecil dan terbesarnya, lalu memakainya untuk menaksir.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas rata-rata dari nilai minimum dan maksimum</li>
+    <li>Taksiran tanpa menghitung integral</li>
+    <li>Contoh fungsi yang nilainya antara 2 dan 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata fungsi kontinu selalu terletak di antara nilai terkecil dan terbesarnya. Batas itu memberi taksiran cepat dan pemeriksaan hasil integral.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan nilai terkecil dan terbesarnya, lalu taksir rata-ratanya, kemudian bandingkan dengan hasil, misalnya fungsi bernilai antara 2 dan 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi yang nilainya antara 2 dan 5 memiliki rata-rata di antara 2 dan 5. Latihan: taksir rata-rata y = x² + 1 pada [0, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas yang lebih tajam melalui turunan; bentuk itu menjadi bahan Buku 05.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan cepat. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 batas rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima rata-rata di luar batas nilai fungsinya tanpa memeriksa kembali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Rata-rata dan nilai yang dijamin muncul</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan rata-rata dengan nilai yang dijamin muncul pada fungsi kontinu, lalu menjelaskan kegunaannya pada penaksiran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jaminan keberadaan tanpa menunjukkan letaknya</li>
+    <li>Kegunaan pada penaksiran dan pembuktian</li>
+    <li>Contoh fungsi yang nilainya tidak pernah nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema menjamin keberadaan titik, tetapi tidak menunjukkan letaknya. Jaminan itu berguna untuk pembuktian dan penaksiran, bukan untuk perhitungan langsung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa syarat teoremanya, lalu gunakan jaminannya, kemudian cari letaknya bila diperlukan, misalnya fungsi tanpa nilai nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi kontinu yang rata-ratanya positif pasti bernilai positif di suatu titik. Latihan: jelaskan jaminan untuk fungsi dengan rata-rata nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas teorema nilai antara; kaitannya dipakai sebagai perbandingan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi tafsiran teorema. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 jaminan keberadaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap teorema menunjukkan letak titiknya, sehingga pencariannya dilewati.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang tidak kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan teorema yang gagal pada fungsi tidak kontinu, lalu menjelaskan penyebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi bernilai 1 dan 3</li>
+    <li>Kegagalan mencapai rata-rata</li>
+    <li>Peran syarat kekontinuan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada fungsi yang tidak kontinu, rata-rata tetap dapat dihitung, tetapi nilainya mungkin tidak pernah dicapai. Kegagalan itu memperlihatkan bahwa syarat kekontinuan pada teorema bukan hiasan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung rata-ratanya, lalu periksa nilainya pada fungsi, kemudian simpulkan, misalnya fungsi bernilai 1 dan 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi yang bernilai 1 pada [0, 1] dan 3 pada [1, 2] memiliki rata-rata 2, yang tidak pernah dicapai. Latihan: periksa fungsi bernilai 0 dan 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi dengan lompatan yang dapat diisi; bentuk itu menjadi fungsi kontinu setelah didefinisikan ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan syarat teorema. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 kegagalan teorema.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teorema pada fungsi tidak kontinu, sehingga jaminan yang dikutip tidak berlaku.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Nilai Rata-Rata pada Model Ekonomi dan Sosial</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai nilai rata-rata pada model ekonomi dan sosial. Yang ditekankan adalah pemilihan fungsi yang tepat dan penafsiran hasilnya, bukan teori ekonominya.</p>
+
+  <details>
+  <summary><h3>A. Rata-rata laju produksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rata-rata laju produksi, lalu menafsirkannya sebagai kapasitas tetap yang setara.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju produksi sebagai fungsi waktu</li>
+    <li>Rata-rata sebagai kapasitas tetap setara</li>
+    <li>Contoh laju 100 + 10t satuan per jam pada [0, 4]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata laju produksi adalah kapasitas tetap yang menghasilkan jumlah produksi sama pada selang itu. Tafsiran itu memudahkan perencanaan karena satu angka mewakili seluruh selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung jumlah produksinya, lalu bagi dengan panjang waktunya, kemudian tafsirkan, misalnya 100 + 10t.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 100 + 10t satuan per jam pada [0, 4] memiliki rata-rata 120 satuan per jam. Latihan: hitung rata-rata laju 80 + 5t pada [0, 6].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perencanaan produksi secara rinci; bentuk itu menjadi bahan pelajaran manajemen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab D dan menjadi penerapan pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 rata-rata produksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil laju pada akhir selang sebagai rata-ratanya, sehingga angkanya terlalu tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rata-rata biaya per satuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rata-rata biaya per satuan, lalu membandingkannya dengan biaya pada satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Biaya total sebagai integral biaya marginal</li>
+    <li>Rata-rata biaya per satuan</li>
+    <li>Contoh biaya marginal 20 + 2x pada [0, 10]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya total diperoleh dari integral biaya marginal, dan rata-rata biaya per satuan adalah biaya total dibagi jumlah satuannya. Nilai itu berbeda dari biaya marginal pada satu titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama integralkan biaya marginalnya, lalu bagi dengan jumlah satuannya, kemudian tafsirkan, misalnya 20 + 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: biaya marginal 20 + 2x pada [0, 10] memberi biaya total 300 dan rata-rata 30 per satuan. Latihan: hitung rata-rata biaya untuk biaya marginal 10 + 4x pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas biaya tetap; bentuk itu ditambahkan di luar integral.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan biaya. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.5 rata-rata biaya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut biaya marginal pada satu titik sebagai rata-rata biaya per satuan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Rata-rata pada data penduduk dan kepadatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rata-rata kepadatan penduduk, lalu menafsirkannya pada wilayah memanjang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kepadatan sebagai fungsi jarak</li>
+    <li>Rata-rata kepadatan sepanjang wilayah</li>
+    <li>Contoh kepadatan 200 + 20x jiwa per kilometer pada [0, 5]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada wilayah yang dimodelkan memanjang, kepadatan penduduk dinyatakan sebagai fungsi jarak. Rata-ratanya memberi gambaran satu angka yang mewakili seluruh wilayah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi kepadatannya, lalu hitung rata-ratanya, kemudian tafsirkan, misalnya 200 + 20x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan 200 + 20x jiwa per kilometer pada [0, 5] memiliki rata-rata 250 jiwa per kilometer. Latihan: hitung rata-rata kepadatan 150 + 30x pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas wilayah dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi penerapan sosial. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 rata-rata kepadatan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan kepadatan rata-rata dengan panjang wilayah tanpa memeriksa satuannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Rata-rata pada fungsi yang naik tajam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan rata-rata pada fungsi yang naik tajam, lalu menjelaskan mengapa rata-rata lebih dekat ke nilai rendah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi naik tajam di ujung selang</li>
+    <li>Rata-rata lebih dekat ke nilai awal</li>
+    <li>Contoh fungsi kuadrat pada selang lebar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada fungsi yang naik tajam, rata-rata lebih dekat ke nilai awalnya karena sebagian besar selang ditempati nilai rendah. Tafsiran itu penting agar rata-rata tidak disalahartikan sebagai nilai tengah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung rata-ratanya, lalu bandingkan dengan nilai tengah selang, kemudian tafsirkan, misalnya fungsi kuadrat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x² pada [0, 6] memiliki rata-rata 12, sedangkan nilai di tengah selang adalah 9 dan nilai di ujung 36. Latihan: bandingkan rata-rata dan nilai tengah untuk y = x³ pada [0, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sebaran nilai fungsi; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi tafsiran hati-hati. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 fungsi naik tajam.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut rata-rata sebagai nilai tengah selang, sehingga tafsirannya menyesatkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: rata-rata pada selang yang dipilih sembarang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bagaimana rata-rata berubah ketika selangnya diubah, lalu menjelaskan akibatnya pada laporan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rata-rata bergantung pada selang</li>
+    <li>Bahaya memilih selang yang menguntungkan</li>
+    <li>Contoh laju pada dua selang berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata fungsi bergantung pada selang yang dipilih. Melaporkan rata-rata tanpa menyebut selangnya membuat angkanya tidak dapat ditafsirkan, dan pemilihan selang yang menguntungkan dapat menyesatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan selangnya, lalu hitung rata-ratanya, kemudian sebutkan selang itu pada laporan, misalnya laju pada dua selang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 100 + 10t memiliki rata-rata 105 pada [0, 1] dan 120 pada [0, 4]. Latihan: hitung rata-rata laju itu pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan selang yang sah secara statistik; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan pelaporan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 ketergantungan selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan rata-rata tanpa selangnya, sehingga angkanya tidak dapat diperiksa.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Media dengan Kepadatan Tidak Seragam</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani bahan yang kepadatannya berubah menurut posisi. Polanya sama dengan bab sebelumnya, tetapi fungsinya berubah dan pemeriksaan satuannya menjadi lebih menuntut.</p>
+
+  <details>
+  <summary><h3>A. Kepadatan sebagai fungsi posisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun kepadatan sebagai fungsi posisi, lalu menjelaskan akibatnya pada besaran total.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kepadatan yang bergantung pada satu arah</li>
+    <li>Penjumlahan potongan sebagai jalan satu-satunya</li>
+    <li>Contoh kepadatan 3 + x pada batang panjang 4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila kepadatan berubah menurut posisi, besaran totalnya tidak dapat dihitung dengan satu perkalian. Setiap potongan harus dihitung dengan kepadatannya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan kepadatannya sebagai fungsi, lalu susun potongan besarannya, kemudian integralkan, misalnya 3 + x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan 3 + x pada batang dari 0 sampai 4 memberi massa 20 satuan. Latihan: hitung massa untuk kepadatan 2 + 2x pada batang dari 0 sampai 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kepadatan yang berubah pada dua arah; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 kepadatan berubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kepadatan pada satu titik sebagai kepadatan seluruh bahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batang dengan kepadatan yang mengecil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung besaran pada batang yang kepadatannya mengecil, lalu memeriksanya dengan rata-rata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kepadatan yang menurun terhadap posisi</li>
+    <li>Pemeriksaan melalui kepadatan rata-rata</li>
+    <li>Contoh kepadatan 5 − x pada [0, 4]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batang yang kepadatannya mengecil tetap dihitung dengan integral, dan hasilnya dapat diperiksa dengan kepadatan rata-ratanya. Pemeriksaan itu menangkap kesalahan tanda pada fungsi kepadatannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi kepadatannya, lalu integralkan, kemudian periksa dengan rata-ratanya, misalnya 5 − x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan 5 − x pada [0, 4] memberi massa 12 satuan. Latihan: hitung massa untuk kepadatan 6 − 2x pada [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kepadatan yang menjadi negatif; bentuk itu menandakan model yang tidak sah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan model. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.4 kepadatan mengecil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima kepadatan negatif di sebagian selang tanpa memeriksa keberlakuan modelnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bahan dengan kepadatan yang berubah menurut ketinggian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung besaran pada bahan yang kepadatannya berubah menurut ketinggian, lalu menyesuaikan peubah integralnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kepadatan sebagai fungsi ketinggian</li>
+    <li>Luas penampang sebagai pengali</li>
+    <li>Contoh tanah dengan kepadatan 1 + 0,2y pada kedalaman 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada bahan yang tersusun tegak, kepadatan berubah menurut ketinggian dan luas penampang menjadi pengali. Integralnya disusun terhadap ketinggian, bukan terhadap panjang mendatar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan luas penampangnya, lalu susun integrannya terhadap ketinggian, kemudian hitung, misalnya tanah berlapis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tanah dengan penampang 2 meter persegi dan kepadatan 1 + 0,2y pada kedalaman 0 sampai 5 memberi massa 15 satuan. Latihan: hitung massa untuk kepadatan 1 + 0,4y pada kedalaman 0 sampai 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas lapisan dengan kepadatan yang melompat; bentuk itu dipecah pada titik lompatnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 6 Subbab A. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 kepadatan menurut ketinggian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan terhadap panjang mendatar padahal kepadatannya berubah menurut ketinggian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan satuan pada media tidak seragam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa satuan pada media tidak seragam, lalu menemukan sumber ketidaksesuaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan kepadatan dikali satuan panjang atau luas</li>
+    <li>Contoh kepadatan per meter dan panjang dalam sentimeter</li>
+    <li>Penyelarasan satuan sebelum integral</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan hasil integral media tidak seragam adalah hasil kali satuan kepadatan dan satuan diferensialnya. Ketidaksesuaian satuan hampir selalu berasal dari campuran meter dan sentimeter.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuan kepadatannya, lalu satuan diferensialnya, kemudian selaraskan, misalnya kepadatan per meter dengan panjang sentimeter.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan 3 gram per sentimeter pada batang sepanjang 2 meter harus diselaraskan menjadi 200 sentimeter. Latihan: selaraskan kepadatan 5 gram per meter pada batang 300 sentimeter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas satuan nonmetrik; penyelarasan mengikuti faktor baku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan satuan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 satuan media tidak seragam.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan satuan yang berbeda tanpa penyelarasan, sehingga hasilnya keliru sebesar faktor konversi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: kepadatan yang berubah secara mendadak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani kepadatan yang berubah mendadak, lalu memecah integralnya di titik perubahan itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik tempat kepadatan melompat</li>
+    <li>Pemecahan integral di titik itu</li>
+    <li>Contoh dua lapisan berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kepadatan yang berubah mendadak tidak dapat dinyatakan satu fungsi tunggal. Integralnya dipecah di titik perubahan, dan setiap bagian memakai fungsinya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik perubahannya, lalu pecah integralnya, kemudian jumlahkan bagiannya, misalnya dua lapisan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bahan dengan kepadatan 1 pada [0, 2] dan 3 pada [2, 5] memberi massa 11 satuan. Latihan: hitung massa untuk kepadatan 2 pada [0, 1] dan 5 pada [1, 3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perubahan yang berlapis banyak; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 kepadatan melompat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan satu fungsi pada kepadatan yang melompat, sehingga salah satu lapisan terhitung keliru.</p>
+
+  </details>
+
+</details>

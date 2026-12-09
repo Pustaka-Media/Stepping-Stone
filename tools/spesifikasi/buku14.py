@@ -9,6 +9,10 @@ from bab14.bab14_c04 import BAB as C04
 from bab14.bab14_c05 import BAB as C05
 from bab14.bab14_c06 import BAB as C06
 from bab14.bab14_c07 import BAB as C07
+from bab14.bab14_c08 import BAB as C08
+from bab14.bab14_c09 import BAB as C09
+from bab14.bab14_c10 import BAB as C10
+from bab14.bab14_c11 import BAB as C11
 
 BUKU = {
     "nomor": "14",
@@ -43,5 +47,5 @@ BUKU = {
         "masing-masing dan tidak diulang di sini. Buku 05 pada rumpun 01 memuat optimasi yang menjadi prasyarat "
         "pemilihan model."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11],
 }
