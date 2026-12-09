@@ -887,3 +887,444 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 7: Substitusi Tangen Separuh</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan substitusi yang mengubah fungsi trigonometri menjadi fungsi rasional. Cara ini mahal tetapi menjamin, sehingga dipakai ketika cara lain gagal.</p>
+
+  <details>
+  <summary><h3>A. Gagasan substitusi tangen separuh</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan gagasan mengubah sinus dan kosinus menjadi bentuk rasional melalui tangen separuh sudut, lalu menuliskan bentuk penggantinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan t = tan(x/2)</li>
+    <li>Penggantian sin x, cos x, dan dx dalam t</li>
+    <li>Contoh pengubahan sin x menjadi 2t/(1 + t²)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi tangen separuh menyatakan sinus, kosinus, dan diferensial melalui satu peubah rasional. Hasilnya adalah integran rasional yang selalu dapat diselesaikan dengan pecahan parsial.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan t, lalu ganti sinus, kosinus, dan dx, kemudian integrasikan sebagai fungsi rasional, misalnya 1/(1 + sin x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(1 + sin x) menjadi integral rasional dalam t setelah substitusi. Latihan: ubah cos x menjadi bentuk dalam t.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan rumus penggantian; penurunannya memakai identitas sudut ganda.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan Bab 8 sebagai tujuan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 substitusi tangen separuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti hanya sinus tanpa mengganti diferensialnya, sehingga bentuknya bercampur dua peubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menerapkan substitusi pada integran rasional trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan substitusi tangen separuh dari awal sampai akhir, lalu mengembalikan hasilnya ke peubah asal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan: tetapkan t, ganti, sederhanakan, integrasikan, kembalikan</li>
+    <li>Pengembalian t = tan(x/2)</li>
+    <li>Contoh ∫dx/(1 + cos x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerapan substitusi ini menuntut penggantian ketiga bagian integran sekaligus. Pengembalian ke peubah asal dilakukan melalui t = tan(x/2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ganti seluruh bagian, lalu sederhanakan menjadi rasional, kemudian integrasikan dan kembalikan, misalnya 1/(1 + cos x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(1 + cos x) = tan(x/2) + C. Latihan: kerjakan ∫dx/(1 + sin x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integran rasional yang menuntut pecahan parsial rumit; pola penyelesaiannya ada pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.3 tangen separuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengembalikan hasil ke x, sehingga jawaban tidak dalam peubah yang diminta.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kapan substitusi ini tidak perlu dipakai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai kapan cara yang lebih sederhana sudah cukup, lalu memilih substitusi tangen separuh hanya sebagai pilihan terakhir.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk yang sudah tertangani substitusi biasa</li>
+    <li>Bentuk yang tertangani identitas</li>
+    <li>Contoh sin x cos x dan 1/(1 + cos x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi tangen separuh selalu berhasil pada integran rasional trigonometri, tetapi pekerjaannya panjang. Bentuk yang sudah tertangani cara lain sebaiknya diselesaikan dengan cara itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah substitusi biasa berlaku, lalu periksa identitas, kemudian pilih tangen separuh bila keduanya gagal, misalnya 1/(1 + cos x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x cos x cukup memakai substitusi biasa, sedangkan 1/(1 + cos x) lebih mudah dengan identitas. Latihan: pilih cara tercepat untuk 1/(1 + sin²x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak melarang pemakaian substitusi ini; yang dianjurkan adalah memilih cara paling murah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi patokan pemilihan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemilihan cara trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tangen separuh pada bentuk sederhana, sehingga pekerjaan menjadi jauh lebih panjang tanpa manfaat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penyederhanaan integran rasional hasil substitusi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan integran rasional yang muncul, lalu memilih cara integrasi yang tepat untuknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan bentuk rasional dalam t</li>
+    <li>Pemilihan antara pembagian dan pecahan parsial</li>
+    <li>Contoh integran rasional berderajat sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil substitusi sering berupa integran rasional dengan derajat pembilang dan penyebut sama. Pembagian polinomial atau pecahan parsial menyelesaikannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sederhanakan bentuk rasionalnya, lalu pilih cara, kemudian integrasikan, misalnya bentuk berderajat sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran rasional berderajat sama disederhanakan dengan pembagian lebih dahulu. Latihan: sederhanakan bentuk (1 + t²)/(1 − t²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pecahan parsial secara rinci; rinciannya ada pada Bab 8 sampai Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi jembatan ke Bab 8. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 penyederhanaan hasil tangen separuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan bentuk rasional tanpa menyederhanakan, sehingga bentuknya tidak termasuk bentuk dasar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik tempat tangen separuh tidak terdefinisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik yang harus dikecualikan pada substitusi tangen separuh, lalu menyatakan batasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik x = π membuat t tidak terdefinisi</li>
+    <li>Pemecahan selang pada titik itu</li>
+    <li>Contoh integran yang memuat titik tersebut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangen separuh tidak terdefinisi di x = π dan kelipatannya. Bila selang integrasi memuat titik itu, selangnya harus dipecah atau hasilnya dinyatakan dengan catatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak titik itu terhadap selang, lalu pecah selang bila perlu, kemudian catat batasnya, misalnya integran pada [0, 2π].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran rasional trigonometri pada [0, 2π] memuat titik x = π yang harus dikecualikan. Latihan: tentukan titik pengecualian pada [0, 3π].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penanganan melalui limit; bentuk itu menjadi bahan Buku 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 titik pengecualian tangen separuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan titik pengecualian, sehingga hasilnya dilaporkan berlaku pada selang yang memuat titik itu.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Penguraian Pecahan Parsial dengan Faktor Linier</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap integran rasional dengan penyebut berfaktor linear berbeda. Penguraian mengubah satu hasil bagi rumit menjadi beberapa hasil bagi sederhana.</p>
+
+  <details>
+  <summary><h3>A. Syarat derajat dan pemeriksaan awal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa derajat pembilang dan penyebut sebelum menguraikan, lalu menentukan langkah pertama yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penguraian menuntut derajat pembilang lebih kecil</li>
+    <li>Pembagian polinomial bila syarat tidak terpenuhi</li>
+    <li>Contoh (x² + 1)/(x − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguraian pecahan parsial hanya berlaku bila derajat pembilang lebih kecil daripada derajat penyebut. Bila tidak, pembagian polinomial dilakukan lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan derajatnya, lalu bagi bila perlu, kemudian uraikan sisanya, misalnya (x² + 1)/(x − 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (x² + 1)/(x − 1) dibagi lebih dahulu menjadi x + 1 + 2/(x − 1). Latihan: periksa derajat (x³ + 1)/(x² + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembagian panjang secara rinci; langkahnya sama dengan pembagian polinomial biasa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi pemeriksaan wajib. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 syarat pecahan parsial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguraikan tanpa memeriksa derajat, sehingga bentuk penguraiannya tidak berlaku dan hasilnya salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bentuk penguraian untuk faktor linear berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan bentuk penguraian dengan satu konstanta per faktor linear, lalu menentukan konstantanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk A/(x − a) + B/(x − b)</li>
+    <li>Penentuan konstanta melalui substitusi titik nol faktor</li>
+    <li>Contoh (3x + 5)/((x − 2)(x + 2))</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap faktor linear berbeda menyumbang satu suku dengan satu konstanta. Konstanta ditentukan dengan menyamakan pembilang atau menyubstitusi titik nol faktor.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan bentuk penguraiannya, lalu samakan pembilang, kemudian tentukan konstantanya, misalnya (3x + 5)/((x − 2)(x + 2)).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (3x + 5)/((x − 2)(x + 2)) = (11/4)/(x − 2) + (1/4)/(x + 2). Latihan: uraikan (x + 3)/((x − 1)(x + 1)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas faktor linear yang jumlahnya banyak; polanya sama dengan satu konstanta per faktor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 faktor linear berbeda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan konstanta yang sama untuk dua faktor berbeda, sehingga sistemnya tidak dapat diselesaikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengintegrasikan hasil penguraian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan setiap suku hasil penguraian sebagai logaritma, lalu menyusun hasil akhirnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Setiap suku linear menghasilkan logaritma</li>
+    <li>Penggabungan hasil dengan konstanta</li>
+    <li>Contoh integrasi hasil penguraian Subbab B</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap suku berbentuk A/(x − a) menghasilkan A ln|x − a|. Hasil akhirnya adalah jumlah logaritma dari semua faktor, dengan koefisien masing-masing.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama integrasikan setiap suku, lalu gabungkan hasilnya, kemudian periksa dengan penurunan, misalnya penguraian Subbab B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(3x + 5)/((x − 2)(x + 2)) dx = (11/4) ln|x − 2| + (1/4) ln|x + 2| + C. Latihan: integrasikan penguraian (x + 3)/((x − 1)(x + 1)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggabungan logaritma menjadi satu suku; bentuk terpisah biasanya lebih terbaca.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 09 Bab 9. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 integrasi pecahan parsial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan nilai mutlak pada argumen logaritma, sehingga hasilnya tidak sah untuk argumen negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil penguraian melalui nilai titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa penguraian dengan menyubstitusi beberapa nilai x, lalu menunjukkan kesesuaian kedua ruas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi nilai uji pada kedua ruas</li>
+    <li>Pemilihan nilai uji yang menghindari penyebut nol</li>
+    <li>Contoh pemeriksaan pada penguraian Subbab B</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguraian dapat diperiksa dengan menyubstitusi nilai x pada kedua ruas. Kesamaan hasilnya menandakan konstanta yang diperoleh benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih nilai uji yang aman, lalu hitung kedua ruas, kemudian bandingkan hasilnya, misalnya x = 0 pada penguraian Subbab B.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = 0, ruas kiri (3x + 5)/((x − 2)(x + 2)) bernilai −5/4 dan ruas kanan juga −5/4. Latihan: periksa penguraian itu pada x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui turunan; cara itu tidak menolong karena yang diperiksa bentuk aljabarnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan murah. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 pemeriksaan penguraian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih nilai uji yang membuat penyebut nol, sehingga pemeriksaan tidak dapat dijalankan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penyebut dengan faktor linear yang tidak tampak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memfaktorkan penyebut yang bentuknya belum tampak berfaktor, lalu melanjutkan penguraian dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemfaktoran penyebut kuadrat yang dapat difaktorkan</li>
+    <li>Kesalahan menganggap penyebut tak terfaktorkan</li>
+    <li>Contoh x² + x − 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian penyebut kuadrat masih dapat difaktorkan atas bilangan real. Penguraian menuntut pemfaktoran itu dilakukan lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa diskriminan penyebutnya, lalu faktorkan bila mungkin, kemudian uraikan seperti biasa, misalnya x² + x − 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² + x − 2 = (x + 2)(x − 1) sehingga penguraiannya memakai dua suku linear. Latihan: faktorkan x² − 5x + 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyebut dengan faktor tak rasional; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menjadi jembatan ke Bab 9. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 pemfaktoran penyebut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penyebut kuadrat selalu tak terfaktorkan, sehingga bentuk penguraiannya salah dari awal.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Pecahan Parsial: Faktor Berulang dan Kuadrat Tak Tereduksi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani dua penyebut yang lebih rumit: faktor linear berulang dan faktor kuadrat yang tidak dapat difaktorkan. Bentuk penguraiannya berbeda, dan perbedaannya diturunkan dari aljabar.</p>
+
+  <details>
+  <summary><h3>A. Faktor linear berulang dan bentuk bertingkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan penguraian untuk faktor linear berulang, lalu menentukan konstanta setiap tingkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk A/(x − a) + B/(x − a)²</li>
+    <li>Jumlah suku sama dengan pangkat faktor</li>
+    <li>Contoh 1/(x(x − 1)²)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor linear berulang menyumbang satu suku untuk setiap pangkatnya. Tanpa suku bertingkat itu, penguraian tidak dapat memenuhi semua kemungkinan pembilang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan suku untuk setiap tingkat, lalu samakan pembilang, kemudian tentukan konstantanya, misalnya 1/(x(x − 1)²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/(x(x − 1)²) = 1/x − 1/(x − 1) + 1/(x − 1)². Latihan: uraikan 1/(x²(x + 1)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas faktor berulang berpangkat lebih dari tiga; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab B dan menjadi perluasan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 faktor linear berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hanya satu suku untuk faktor berulang, sehingga sistemnya tidak memiliki cukup konstanta.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kuadrat tak tereduksi dan pembilang linear</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan penguraian dengan pembilang linear untuk faktor kuadrat tak tereduksi, lalu menentukan konstantanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk (Bx + C)/(x² + bx + c)</li>
+    <li>Syarat diskriminan negatif</li>
+    <li>Contoh (2x + 1)/((x + 1)(x² + 4))</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor kuadrat yang tidak dapat difaktorkan menyumbang satu suku dengan pembilang linear. Pembilang linear itu diperlukan karena pembilang konstanta tidak cukup umum.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa diskriminan penyebutnya, lalu tuliskan bentuk dengan pembilang linear, kemudian tentukan konstantanya, misalnya (x + 1)(x² + 4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (2x + 1)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4). Latihan: tentukan bentuk penguraian 1/((x − 1)(x² + 1)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas faktor kuadrat berulang; bentuk itu memerlukan suku bertingkat seperti Subbab A.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.4 kuadrat tak tereduksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pembilang konstanta pada faktor kuadrat, sehingga penguraiannya tidak dapat memenuhi pembilang asli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengintegrasikan suku kuadrat melalui kuadrat sempurna</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan suku kuadrat hasil penguraian dengan melengkapi kuadrat, lalu memakai bentuk arctangen dan logaritma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan menjadi bagian logaritma dan arctangen</li>
+    <li>Kuadrat sempurna sebagai langkah wajib</li>
+    <li>Contoh ∫(2x + 1)/(x² + 4) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suku kuadrat menghasilkan dua bagian: logaritma dari turunan penyebut dan arctangen dari sisa konstanta. Kuadrat sempurna mempersiapkan bentuk arctangennya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pisahkan pembilangnya, lalu integrasikan bagian logaritma, kemudian lengkapi kuadrat untuk bagian arctangen, misalnya (2x + 1)/(x² + 4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(2x + 1)/(x² + 4) dx = ln(x² + 4) + ½ arctan(x/2) + C. Latihan: integrasikan (x + 3)/(x² + 9).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas faktor kuadrat berulang; bentuk itu memerlukan pengulangan cara yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 09 Bab 9 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 integrasi suku kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan suku kuadrat sebagai logaritma seluruhnya, sehingga bagian arctangennya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penguraian dengan campuran faktor linear dan kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun penguraian yang memuat ketiga jenis faktor sekaligus, lalu menyelesaikan sistem konstantanya secara bertahap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan penentuan konstanta dari faktor termudah</li>
+    <li>Pemeriksaan jumlah konstanta</li>
+    <li>Contoh penyebut berfaktor linear dan kuadrat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut campuran menuntut bentuk penguraian yang memuat semua jenis faktornya. Penentuan konstanta dimulai dari faktor termudah agar sistemnya menyusut bertahap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan bentuk lengkapnya, lalu tentukan konstanta dari faktor termudah, kemudian selesaikan sisanya, misalnya penyebut linear kali kuadrat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penyebut (x − 1)(x² + 1) memerlukan dua konstanta untuk faktor linear dan dua untuk faktor kuadrat. Latihan: susun bentuk untuk (x² + 2)/((x + 1)(x² + 9)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyelesaian sistem dengan matriks; cara substitusi sudah cukup untuk ukuran buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan terpadu. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 penyebut campuran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan satu jenis faktor pada bentuk penguraian, sehingga jumlah konstanta tidak mencukupi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: faktor kuadrat yang ternyata dapat difaktorkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa diskriminan sebelum memakai bentuk kuadrat, lalu mengubah penguraian bila ternyata dapat difaktorkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan diskriminan sebagai langkah wajib</li>
+    <li>Akibat salah golongan faktor</li>
+    <li>Contoh x² + x − 6</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor kuadrat yang diskriminannya tidak negatif sebenarnya terdiri atas dua faktor linear. Memakai bentuk kuadrat pada penyebut semacam itu menghasilkan penguraian yang sah tetapi jauh lebih panjang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung diskriminannya, lalu pilih bentuk yang sesuai, kemudian uraikan, misalnya x² + x − 6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x² + x − 6 = (x + 3)(x − 2) sehingga memakai dua suku linear, bukan satu suku kuadrat. Latihan: periksa diskriminan x² + 2x + 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyebut berderajat lebih dari tiga; bentuk itu diurai bertahap dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 pemeriksaan diskriminan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai bentuk kuadrat pada penyebut yang dapat difaktorkan, sehingga pekerjaan menjadi jauh lebih panjang.</p>
+
+  </details>
+
+</details>
