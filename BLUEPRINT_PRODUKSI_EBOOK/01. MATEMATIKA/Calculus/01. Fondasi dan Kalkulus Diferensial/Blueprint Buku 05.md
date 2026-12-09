@@ -593,3 +593,591 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Optimasi Fungsi Rasional</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan prosedur optimasi pada hasil bagi dua polinomial, dengan dua tambahan yang tidak muncul pada polinomial: domain berlubang di titik penyebut nol dan perilaku nilai fungsi yang membesar di dekat titik itu. Pembahasan berhenti pada penetapan ekstrem dan pemilihan jawaban yang sah; penggambaran asimtot beserta bentuk kurvanya menjadi milik Buku 06 Bab 6 sampai Bab 8.</p>
+
+  <details>
+  <summary><h3>A. Domain fungsi rasional dan titik yang harus dikeluarkan dari calon</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan domain sebuah fungsi rasional lebih dahulu, lalu memastikan bahwa tidak satu pun titik kritis yang dilaporkan jatuh di luar domain itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penentuan penyebut nol dan pengeluaran titik itu dari domain</li>
+    <li>Pembedaan titik penyebut nol dari titik kritis, walaupun keduanya sama-sama membuat f′ tidak ada</li>
+    <li>Penyaringan calon jawaban memakai domain, bukan memakai selang yang diberikan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi rasional adalah fungsi berbentuk p(x)/q(x) dengan p dan q polinomial. Domainnya seluruh bilangan real kecuali titik dengan q(x) = 0; titik itu disebut titik kutub dan tidak pernah menjadi tempat nilai ekstrem.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan penyebut dan kumpulkan akarnya sebagai titik terlarang, lalu tentukan domain sebagai garis bilangan tanpa titik itu, kemudian cari titik kritis hanya di dalam domain, misalnya f(x) = (x² + 1)/(x − 1) berdomain x ≠ 1 dan f′(x) = (x² − 2x − 1)/(x − 1)² sehingga titik kritisnya x = 1 ± √2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/(x − 1) mempunyai titik kritis x = 1 + √2 ≈ 2,414 dan x = 1 − √2 ≈ −0,414, keduanya di dalam domain. Latihan: tentukan domain dan titik kritis f(x) = x/(x² + 1), yang memberi f′(x) = (1 − x²)/(x² + 1)² sehingga titik kritisnya x = −1 dan x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penetapan domain di sini dipakai sebagai penyaring calon; penggambaran perilaku fungsi di dekat titik kutub menjadi milik Buku 06 Bab 8 tentang asimtot tegak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penyaringan domain melanjutkan pemeriksaan calon pada Bab 4 Subbab E, dan bahan penyederhanaan bentuk aljabar yang dipakai sudah dilatih pada Buku 01 Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.2 domain hasil bagi dan aturan hasil bagi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyertakan titik penyebut nol sebagai calon jawaban karena f′ tidak ada di sana, padahal titik itu bukan anggota domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan hasil bagi dan penyederhanaan sebelum mencari titik kritis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi rasional dengan aturan hasil bagi, lalu menyederhanakan pembilangnya sampai titik kritisnya mudah dibaca.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan aturan hasil bagi pada p(x)/q(x) beserta penulisan hasilnya sebagai satu pecahan</li>
+    <li>Penyederhanaan pembilang hasil turunan sampai berbentuk polinomial terfaktor</li>
+    <li>Pemanfaatan bahwa penyebut kuadrat tidak pernah mengubah tanda, sehingga tanda f′ hanya ditentukan pembilang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan hasil bagi menyatakan bahwa turunan p/q adalah (p′q − pq′)/q². Karena q² selalu positif pada domain, tanda f′ sama dengan tanda p′q − pq′.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis p, q, p′, dan q′ secara terpisah, lalu susun p′q − pq′ dan sederhanakan pembilangnya, kemudian tetapkan titik kritis dari pembilang itu saja, misalnya f(x) = (x² + 1)/(x − 1) memberi f′(x) = (x² − 2x − 1)/(x − 1)² sehingga titik kritisnya akar x² − 2x − 1 = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x/(x² + 1) memberi f′(x) = (1 − x²)/(x² + 1)² sehingga tanda f′ hanya ditentukan 1 − x², yaitu positif pada −1 < x < 1. Latihan: turunkan f(x) = (x − 2)/x² dan tentukan titik kritisnya, yang memberi f′(x) = (4 − x)/x³ sehingga x = 4 titik kritis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyederhanaan di sini berhenti pada bentuk yang cukup untuk membaca tanda; pemfaktoran lanjut dan penanganan akar tak rasional diserahkan ke Buku 01 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil turunan ini dipakai Subbab C sampai E, dan aturan hasil bagi yang dipakai sudah dibangun pada Buku 04 Bab 5. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.3 aturan hasil bagi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengembangkan pembilang secara berlebihan sampai kehilangan faktor bersama, sehingga titik kritis yang seharusnya tampak jelas menjadi tidak terbaca.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Optimasi bentuk x + k/x dan penerapannya pada biaya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengoptimalkan keluarga fungsi x + k/x untuk k > 0, lalu memakainya menyelesaikan masalah biaya bahan dan biaya penyimpanan yang lazim berbentuk demikian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan titik kritis x = √k dari f′(x) = 1 − k/x²</li>
+    <li>Sifat bahwa titik kritis itu minimum global pada x > 0, dibuktikan dengan uji turunan kedua</li>
+    <li>Penerapan pada biaya bahan yang berbentuk a·x + b/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluarga fungsi x + k/x dengan k > 0 dan x > 0 mencapai minimum di x = √k dengan nilai 2√k. Bentuk ini muncul setiap kali satu suku biaya tumbuh sebanding x dan suku lain mengecil sebanding 1/x.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan f(x) = x + k/x sehingga f′(x) = 1 − k/x², lalu selesaikan f′(x) = 0 dan peroleh x = √k, kemudian periksa f″(x) = 2k/x³ > 0 untuk memastikan minimum, misalnya k = 4 memberi minimum di x = 2 dengan nilai 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: biaya total pemesanan dan penyimpanan sebuah toko ditulis B(x) = 3x + 300/x ratus ribu rupiah untuk x kali pemesanan per tahun, sehingga B′(x) = 3 − 300/x² dan x = 10 memberi biaya 30 + 30 = 60 ratus ribu rupiah, yaitu nilai terkecil. Latihan: cari x yang meminimumkan B(x) = 5x + 245/x untuk x > 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk yang digarap di sini hanya dua suku; bentuk biaya tiga suku atau bersuku pangkat lain diselesaikan dengan prosedur umum Subbab B, dan penafsiran ekonominya yang lebih lengkap menjadi milik Bab 9 buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menjadi jembatan ke penerapan ekonomi Bab 9 dan Bab 10, sementara keterampilan turunan yang dipakai sudah tuntas di Buku 04 Bab 5. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 optimasi fungsi satu peubah pada model biaya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan syarat x > 0 lalu memakai titik kritis negatif −√k yang bukan anggota domain soal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Nilai ekstrem fungsi rasional pada selang terbatas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan prosedur selang tertutup pada fungsi rasional, dengan memeriksa lebih dahulu bahwa selangnya tidak memuat titik kutub.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan titik kutub terhadap selang sebelum prosedur dijalankan</li>
+    <li>Penerapan prosedur tiga langkah Bab 4 pada fungsi rasional</li>
+    <li>Pembacaan hasil ketika fungsi sangat curam di dekat ujung selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi rasional kontinu pada selang tertutup selama selang itu tidak memuat titik kutub. Bila memuat, teorema nilai ekstrem tidak berlaku dan prosedur selang tertutup tidak sah dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah q(x) = 0 terjadi di dalam [a, b], lalu bila tidak ada lanjutkan prosedur biasa dengan calon a, b, dan titik kritis interior, kemudian bandingkan nilainya, misalnya f(x) = (x² + 1)/(x − 1) pada [2, 4] memberi calon 2, 1 + √2, 4 dengan nilai 5, ≈ 4,83, dan ≈ 5,67 sehingga minimum di x = 1 + √2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/(x − 1) pada [2, 4] mencapai minimum ≈ 4,828 di x = 1 + √2 ≈ 2,414 dan maksimum ≈ 5,667 di x = 4. Latihan: cari nilai maksimum dan minimum f(x) = x/(x² + 1) pada [0, 2], yang memberi calon 0, 1, 2 dengan nilai 0, 0,5, dan 0,4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur ini hanya berlaku bila selang bersih dari titik kutub; bila titik kutub masuk selang, pembacaannya sebagai perilaku menuju tak hingga menjadi milik Buku 06 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menerapkan prosedur Bab 4 pada keluarga fungsi Bab 5, dan pemeriksaan kekontinuan yang dipakai sudah dibangun pada Buku 03 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.1 penerapan metode selang tertutup pada fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan prosedur selang tertutup pada selang yang memuat titik kutub lalu melaporkan nilainya sebagai maksimum, padahal nilainya tidak terhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik kritis yang berimpit dengan batas domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani fungsi rasional yang titik kritisnya berimpit dengan batas domain, sehingga pemeriksaan harus memakai limit, bukan nilai fungsi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = x + 1/x pada x > 0 yang batas domainnya 0 dan titik kritisnya di dalam</li>
+    <li>Perbandingan dengan g(x) = x + 1/x pada x ≥ 1 yang titik kritisnya di luar selang</li>
+    <li>Kesimpulan bahwa batas domain terbuka harus diperiksa dengan limit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik kritis berimpit dengan batas domain adalah titik kritis yang terletak tepat di ujung domain, tempat fungsi mungkin tidak terdefinisi. Pada keadaan itu nilai pembanding diambil dari limit satu sisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan batas domain dan titik kritis, lalu bandingkan letaknya, kemudian bila berimpit hitung limit satu sisi dan gunakan hasilnya sebagai pembanding, misalnya f(x) = x + 1/x pada x > 0 memberi limit ∞ di x → 0⁺ sehingga nilai minimum datang dari titik kritis x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x + 1/x pada x > 0 memberi minimum 2 di x = 1 karena limit di batas kiri menuju tak hingga; sebaliknya pada selang 1 ≤ x ≤ 4 fungsi itu naik sehingga minimumnya di x = 1 bernilai 2 dan maksimumnya di x = 4 bernilai 4,25. Latihan: tentukan nilai minimum f(x) = x² + 4/x pada x > 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan limit di batas domain di sini hanya dipakai sebagai pembanding; penggambaran perilaku itu sebagai asimtot tegak menjadi milik Buku 06 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menyiapkan pola yang sama untuk fungsi trigonometri pada Bab 6, yaitu batas domain yang harus diperiksa dengan limit. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 perilaku di batas domain fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil nilai fungsi di batas domain terbuka seolah-olah titik itu termasuk, padahal fungsinya tidak terdefinisi di sana.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Optimasi Fungsi Trigonometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai periodisitas dan simetri untuk mempersempit pencarian ekstrem trigonometri ke satu periode, lalu memeriksa titik ujung periode itu sebagai pembanding. Bentuk grafik berosilasi, amplitudo, dan fase tidak digambar ulang di sini karena sudah dibangun pada Buku 02 Bab 14; yang digarap hanya penetapan nilai terbaik beserta titiknya.</p>
+
+  <details>
+  <summary><h3>A. Pembatasan pencarian pada satu periode</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mempersempit pencarian ekstrem fungsi trigonometri ke satu periode dasar, lalu menyatakan bahwa pola yang sama berulang pada periode berikutnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penentuan periode dasar fungsi sinus dan kosinus beserta kelipatan sudut di dalamnya</li>
+    <li>Penyusunan titik kritis x = π/2 + kπ untuk fungsi sinus sebagai daftar tak berhingga</li>
+    <li>Pembatasan daftar ke satu periode, misalnya 0 ≤ x < 2π, tanpa kehilangan nilai terbesar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode dasar fungsi sin x adalah 2π karena sin(x + 2π) = sin x. Bila f periodik dengan periode T, nilai ekstremnya berulang setiap T sehingga cukup dicari pada satu periode.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan periode dasar fungsi, lalu selesaikan f′(x) = 0 dan tulis jawabannya dengan penanda k bilangan bulat, kemudian pilih nilai k yang menempatkan titik kritis di dalam satu periode, misalnya f(x) = sin x memberi f′(x) = cos x = 0 pada x = π/2 + kπ sehingga dalam [0, 2π) diperoleh x = π/2 dan x = 3π/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = sin x pada [0, 2π] mencapai maksimum 1 di x = π/2 dan minimum −1 di x = 3π/2, serta bernilai 0 di kedua ujung. Latihan: tentukan titik kritis f(x) = cos x pada [0, 2π] beserta nilai maksimum dan minimumnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembatasan pada satu periode hanya berlaku untuk fungsi periodik murni; fungsi trigonometri yang ditambah suku lain seperti x + sin x tidak periodik dan diselesaikan dengan prosedur umum Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembatasan ini memakai bahan periode yang sudah dibangun pada Buku 02 Bab 14, dan turunan fungsi trigonometri yang dipakai sudah tuntas di Buku 04 Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.1 optimasi fungsi trigonometri pada selang tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hanya satu titik kritis lalu mengabaikan titik kritis lain dalam periode yang sama, sehingga minimum di 3π/2 terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Simetri dan titik kritis trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai simetri fungsi trigonometri untuk menurunkan jumlah titik kritis yang perlu diperiksa dan memeriksa hasilnya dengan nilai di titik simetrinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Simetri ganjil sin(−x) = −sin x dan simetri genap cos(−x) = cos x</li>
+    <li>Pemanfaatan simetri untuk memeriksa nilai pada sudut negatif</li>
+    <li>Pemeriksaan silang nilai pada sudut-sudut istimewa 0, π/6, π/4, π/3, π/2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simetri ganjil berarti grafik fungsi setangkup terhadap titik asal, simetri genap berarti setangkup terhadap sumbu tegak. Nilai fungsi trigonometri pada sudut istimewa dipakai sebagai pemeriksa hasil optimasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali jenis simetri fungsi, lalu pakai simetri untuk menyimpulkan nilai di sudut negatif dari nilai di sudut positif, kemudian periksa hasil dengan nilai pada sudut istimewa, misalnya f(x) = sin x + cos x pada [0, π/2] memberi titik kritis x = π/4 dengan nilai √2 ≈ 1,414.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = sin x + cos x mencapai maksimum √2 di x = π/4 dan nilai di ujung f(0) = f(π/2) = 1, sehingga maksimum itu sah. Latihan: tentukan nilai maksimum f(x) = 2 sin x + cos x pada [0, π/2] dan periksa hasilnya dengan nilai di ujungnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Simetri di sini dipakai untuk mempersingkat pemeriksaan, bukan untuk menggambar grafik; penggambaran bentuk gelombang beserta amplitudo dan fasenya tetap menjadi milik Buku 02 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan pembatasan periode Subbab A dan memakai nilai sudut istimewa yang dihitung pada Buku 01 Bab 15. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 turunan fungsi trigonometri lain dan penggunaannya pada optimasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap nilai maksimum selalu 1 karena ingat amplitudo fungsi sinus, padahal penjumlahan dua fungsi trigonometri dapat melampaui 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Nilai ekstrem fungsi berbentuk a sin x + b cos x</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai terbesar dan terkecil fungsi a sin x + b cos x beserta titiknya, dengan dua cara: lewat turunan dan lewat amplitudo gabungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik kritis dari penurunan a sin x + b cos x dan penyelesaian tan x = a/b</li>
+    <li>Rumus amplitudo gabungan √(a² + b²) sebagai nilai ekstrem</li>
+    <li>Pemeriksaan kesesuaian kedua cara sebagai verifikasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi a sin x + b cos x mempunyai nilai terbesar √(a² + b²) dan terkecil −√(a² + b²). Amplitudo gabungan itu disebut juga amplitudo resultan, dan titik ekstremnya memenuhi tan x = a/b.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan f(x) = a sin x + b cos x sehingga f′(x) = a cos x − b sin x, lalu selesaikan f′(x) = 0 menjadi tan x = a/b, kemudian hitung nilai fungsi di titik itu dan bandingkan dengan √(a² + b²), misalnya 2 sin x + cos x memberi amplitudo √5 ≈ 2,236.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 2 sin x + cos x mempunyai nilai maksimum √5 ≈ 2,236 dan minimum −√5, dengan titik maksimum memenuhi tan x = 2. Latihan: tentukan nilai maksimum f(x) = 3 sin x + 4 cos x beserta titiknya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk yang digarap dibatasi pada dua suku dengan sudut sama; penjumlahan tiga suku atau sudut berbeda diselesaikan dengan prosedur umum pada Subbab A, dan penulisan bentuk sebagai satu sinus tergeser menjadi bahan Buku 02 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memberi jalan pintas yang diperiksa silang dengan turunan, sehingga memperkuat kebiasaan verifikasi yang dipakai lagi pada Bab 20. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.3 nilai ekstrem fungsi trigonometri gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan amplitudo kedua suku menjadi a + b, padahal amplitudo gabungan adalah √(a² + b²) yang selalu lebih kecil dari penjumlahan itu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Optimasi pada selang yang lebih lebar daripada satu periode</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai ekstrem fungsi trigonometri pada selang yang memuat beberapa periode dengan mendaftar seluruh titik kritis di dalamnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pendaftaran titik kritis x = π/2 + kπ untuk setiap k yang menempatkannya di dalam selang</li>
+    <li>Penghitungan nilai fungsi di seluruh titik itu beserta titik ujung</li>
+    <li>Kesimpulan bahwa nilai terbesar berulang setiap periode sehingga dapat diperiksa pada satu periode saja</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selang lebih lebar daripada satu periode adalah selang dengan panjang melebihi T. Pada selang semacam itu jumlah titik kritis bertambah, tetapi himpunan nilai fungsinya sama dengan himpunan nilai pada satu periode.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan periode T, lalu bagi selang menjadi kelipatan T dan daftar titik kritis pada tiap penggal, kemudian hitung nilainya dan pilih yang terbesar, misalnya f(x) = sin x pada [0, 4π] memberi maksimum 1 di x = π/2 dan x = 5π/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = sin x pada [0, 4π] mencapai maksimum 1 di dua titik, yaitu π/2 dan 5π/2, dan minimum −1 di 3π/2 serta 7π/2. Latihan: sebutkan seluruh titik maksimum f(x) = cos x pada [0, 6π].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penanganan di sini berhenti pada daftar titik yang berhingga; selang tak berhingga tidak dibahas karena nilai ekstrem fungsi periodik berulang tanpa henti dan pertanyaannya berubah menjadi pertanyaan tentang himpunan nilai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas Subbab A ke selang yang lebih panjang dan menyiapkan kesadaran bahwa jawaban optimasi dapat berupa lebih dari satu titik. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.1 contoh optimasi pada selang beberapa periode.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan satu titik saja sebagai jawaban padahal nilai terbesar tercapai di beberapa titik sekaligus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik kritis yang berimpit dengan titik ujung periode</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa nilai fungsi pada titik ujung periode dan menjelaskan mengapa titik ujung itu tidak boleh dilewati walaupun turunannya tidak nol di sana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = cos x pada [0, π/2] yang nilai terbesarnya justru di titik ujung 0</li>
+    <li>Perbandingan dengan selang [0, π] yang titik ujungnya bernilai paling kecil</li>
+    <li>Kesimpulan bahwa periodisitas tidak membebaskan pemeriksaan titik ujung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik ujung periode adalah batas selang yang diberikan soal, bukan selalu titik awal periode dasar. Nilai fungsi di titik ujung dapat menjadi jawaban walaupun f′ tidak nol di sana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama daftar titik kritis di dalam selang, lalu tambahkan kedua titik ujung, kemudian hitung seluruh nilai dan pilih yang terbesar, misalnya f(x) = cos x pada [0, π/2] memberi nilai 1 di x = 0, 0,707 di x = π/4, dan 0 di x = π/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = cos x pada [0, π/2] mencapai maksimum 1 di titik ujung x = 0, sedangkan pada [0, π] nilai terbesarnya juga 1 di x = 0 tetapi nilai terkecilnya −1 di x = π. Latihan: tentukan nilai maksimum f(x) = sin x pada [π/6, 5π/6] dan sebutkan titiknya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan titik ujung di sini menutup Bab 6; analisis lengkap perilaku fungsi periodik beserta titik beloknya menjadi milik Buku 06 Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dengan mengulang pesan Bab 4: titik ujung selalu calon, dan meminjamkan analisis bentuk gelombangnya kepada Buku 06 Bab 10. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 pemeriksaan titik ujung selang tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap titik ujung periode selalu bernilai nol sehingga tidak perlu dihitung, padahal pada [0, π/2] titik ujung 0 justru memberi nilai terbesar.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Aplikasi Optimasi dalam Geometri: Luas dan Volume</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan mesin Bab 4 sampai Bab 6 pada masalah geometri yang paling sering muncul di buku ajar: memaksimalkan luas pada keliling tetap dan meminimalkan bahan pada volume tetap. Penekanannya penerjemahan keadaan geometris menjadi fungsi satu peubah beserta selang yang benar, bukan penurunan rumus geometri dasarnya.</p>
+
+  <details>
+  <summary><h3>A. Memaksimalkan luas persegi panjang dengan keliling tetap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa persegi panjang berkeliling tetap mencapai luas terbesar ketika berbentuk persegi, dan menghitung luas terbesar itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan L(x) = x(P/2 − x) dari keliling P yang diberikan</li>
+    <li>Penetapan selang 0 < x < P/2 dan alasan bentuk selang itu terbuka</li>
+    <li>Penetapan x = P/4 sebagai pemberi luas terbesar beserta nilai P²/16</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keliling persegi panjang dengan panjang p dan lebar l adalah 2p + 2l = P, sehingga l = P/2 − p. Luasnya L(p) = p(P/2 − p) dengan 0 < p < P/2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis kendala keliling dan nyatakan lebar sebagai fungsi panjang, lalu susun fungsi luas satu peubah, kemudian turunkan dan selesaikan L′(p) = 0, misalnya P = 40 memberi L(p) = p(20 − p) sehingga L′(p) = 20 − 2p dan p = 10.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: keliling 40 cm memberi luas terbesar L(10) = 10 × 10 = 100 cm² ketika panjang sama dengan lebar, yaitu persegi. Latihan: tentukan ukuran persegi panjang berkeliling 60 m yang luasnya terbesar beserta luasnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk yang dibuktikan hanya persegi panjang; segi banyak lain dengan keliling tetap tidak dibahas karena memerlukan peubah lebih dari satu, dan bukti bahwa persegi mengalahkan semua segi banyak diserahkan ke pembahasan isoperimetrik di luar rumpun ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Hasil ini menerapkan prosedur Bab 4 pada fungsi kuadrat sederhana dan menjadi pola untuk Subbab B sampai E, sementara rumus keliling dan luas dipakai dari Buku 01 Bab 9. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh luas persegi panjang berkeliling tetap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan panjang dan lebar sebagai dua peubah bebas lalu mencari turunan parsial, padahal soal ini dapat diselesaikan dengan satu peubah setelah kendala dipakai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kotak tanpa tutup bervolume terbesar dari selembar karton</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan ukuran potongan sudut yang membuat kotak tanpa tutup bervolume terbesar, beserta alasan mengapa jawabannya masuk akal secara geometris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan V(x) = x(s − 2x)² dari karton bersisi s</li>
+    <li>Penetapan selang 0 < x < s/2 sebagai batas potongan yang masih mungkin</li>
+    <li>Penyelesaian V′(x) = (s − 2x)(s − 6x) = 0 dan pemilihan x = s/6</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kotak tanpa tutup dari karton bersisi s dengan potongan sudut x cm mempunyai volume V(x) = x(s − 2x)² dengan 0 < x < s/2. Volume terbesar dicapai pada x = s/6 dan besarnya 2s³/27.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan dimensi alas s − 2x dan tinggi x, lalu susun fungsi volume, kemudian turunkan dengan aturan hasil kali sehingga V′(x) = (s − 2x)(s − 6x), lalu pilih akar yang masuk selang, misalnya s = 12 cm memberi x = 2 cm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karton 12 cm × 12 cm menghasilkan kotak terbesar bila sudutnya dipotong 2 cm, dengan volume V(2) = 2 × 8² = 128 cm³. Latihan: tentukan ukuran potongan yang memaksimumkan volume kotak dari karton 18 cm × 18 cm beserta volumenya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada karton persegi dengan potongan sudut persegi; karton persegi panjang dan potongan berbentuk lain diselesaikan dengan pola penyusunan yang sama pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali Buku 04 Bab 3 dan prosedur Bab 4, dan menjadi contoh baku yang dipakai lagi pada Bab 13 tentang desain kemasan. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.7 contoh kotak dari karton.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih akar x = s/2 yang membuat alas berukuran nol, sehingga volumenya nol dan bukan maksimum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tabung bervolume tetap dengan bahan paling sedikit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan jari-jari dan tinggi tabung tertutup bervolume tetap yang meminimumkan luas permukaannya, dan menyatakan hubungan tinggi terhadap jari-jari pada keadaan optimum.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan A(r) = 2πr² + 2V/r dari volume V yang tetap</li>
+    <li>Penurunan A′(r) = 4πr − 2V/r² dan penyelesaian r³ = V/(2π)</li>
+    <li>Hubungan h = 2r pada keadaan optimum dan pemeriksaan dengan uji turunan kedua</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabung tertutup berjari-jari r dan tinggi h bervolume V = πr²h, sehingga h = V/(πr²). Luas permukaannya A(r) = 2πr² + 2V/r. Keadaan optimum terjadi ketika h = 2r.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan tinggi dari volume, lalu susun luas permukaan sebagai fungsi r, kemudian turunkan dan selesaikan A′(r) = 0, lalu periksa A″(r) > 0, misalnya V = 1.000 cm³ memberi r³ = 1000/(2π) sehingga r ≈ 5,42 cm dan h ≈ 10,84 cm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung bervolume 1.000 cm³ paling hemat bahan ketika r ≈ 5,42 cm dan h ≈ 10,84 cm, yaitu tinggi dua kali jari-jari. Latihan: tentukan perbandingan tinggi terhadap jari-jari tabung tanpa tutup bervolume tetap yang meminimumkan bahannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Yang digarap hanya tabung tegak berpenampang lingkaran; bentuk lain seperti kerucut dan kotak bersisi banyak diserahkan ke Bab 13, dan penurunan rumus luas permukaan tabung dipakai dari Buku 01 Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melengkapi pasangan masalah geometri klasik bersama Subbab B, dan menjadi rujukan pada Bab 12 ketika efisiensi alat pemanas dibahas. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh tabung bervolume tetap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan A(r) tanpa menyatakan h sebagai fungsi r lebih dahulu, sehingga turunannya masih memuat dua peubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memilih bentuk wadah: kotak terbuka, kotak tertutup, dan silinder</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan bahan yang dibutuhkan beberapa bentuk wadah bervolume sama dan menyimpulkan bentuk mana yang paling hemat beserta alasan matematisnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan fungsi bahan untuk kotak tertutup bervolume V, yaitu A(s) = 2s² + 4V/s</li>
+    <li>Penyusunan fungsi bahan untuk silinder tertutup, yaitu A(r) = 2πr² + 2V/r</li>
+    <li>Perbandingan angka bahan pada volume yang sama, misalnya V = 1.000 cm³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan bentuk wadah adalah perbandingan nilai minimum fungsi bahan masing-masing bentuk pada volume yang sama. Bentuk yang memberi nilai terkecil disebut paling hemat bahan untuk volume itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi bahan tiap bentuk, lalu cari nilai minimum masing-masing, kemudian bandingkan angkanya dan sebutkan bentuk pemenangnya, misalnya kotak tertutup bervolume 1.000 cm³ optimum pada sisi 10 cm dengan bahan 600 cm².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada volume 1.000 cm³, kotak tertutup beraturan memerlukan 600 cm² bahan, sedangkan silinder tertutup optimum memerlukan sekitar 554 cm², sehingga silinder lebih hemat. Latihan: ulangi perbandingan untuk volume 500 cm³ dan sebutkan bentuk paling hemat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan dibatasi pada tiga bentuk beraturan dengan tebal bahan yang dianggap seragam; biaya sambungan, ketebalan, dan bentuk tak beraturan menjadi isi Bab 13, sedangkan pembuktian bahwa bola paling hemat diserahkan ke cabang Geometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memerlukan dua penyelesaian Subbab B dan C sekaligus, dan menjadi contoh awal penalaran perbandingan yang dipakai lagi pada Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 masalah terapan perbandingan wadah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan nilai fungsi pada titik kritis tanpa memastikan kedua bentuk memang berada pada optimumnya masing-masing, sehingga perbandingannya tidak setara.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: volume tetap yang tidak dapat dipenuhi bentuk yang diminta</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali keadaan ketika kendala geometris membuat daerah layak kosong atau jawaban optimum jatuh di batas, lalu menyatakan kesimpulannya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh tabung bervolume 1.000 cm³ yang tingginya dibatasi maksimum 10 cm</li>
+    <li>Perhitungan jari-jari minimum yang masih memenuhi batas tinggi itu</li>
+    <li>Kesimpulan bahwa jawaban berpindah dari titik kritis ke batas kendala</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah layak kosong adalah keadaan ketika tidak ada ukuran yang memenuhi semua kendala sekaligus. Jawaban di batas kendala terjadi ketika titik kritis optimum jatuh di luar daerah layak sehingga nilai terbaik diambil di batas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis seluruh kendala sebagai pertidaksamaan, lalu periksa apakah titik kritis optimum memenuhinya, kemudian bila tidak, nilai terbaik dicari di batas kendala itu, misalnya h ≤ 10 cm pada V = 1.000 cm³ memaksa r ≥ √(1000/(10π)) ≈ 5,64 cm.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung bervolume 1.000 cm³ dengan tinggi paling banyak 10 cm tidak dapat memakai r ≈ 5,42 cm karena tingginya menjadi 10,84 cm, sehingga jawaban optimum berpindah ke r ≈ 5,64 cm dengan h = 10 cm. Latihan: tentukan ukuran tabung bervolume 500 cm³ bertinggi paling banyak 8 cm yang paling hemat bahan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penanganan di sini memakai pemeriksaan langsung pada batas; penanganan kendala secara sistematis dengan fungsi bantu baru menjadi isi Bab 14 dan Bab 15 buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan memberi alasan mengapa Bab 14 dan Bab 15 diperlukan, yaitu kendala yang tidak lagi dapat dihapus dengan substitusi sederhana. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 optimasi dengan kendala ketaksamaan pada batas daerah layak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan batas kendala karena titik kritis sudah ditemukan, sehingga jawaban yang dilaporkan tidak dapat dibuat secara nyata.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Aplikasi Optimasi dalam Geometri: Jarak dan Lintasan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyelesaikan masalah jarak terpendek dan lintasan tercepat, termasuk pantulan yang dijelaskan prinsip Fermat. Verifikasi hasil dikerjakan secara geometris, yaitu membandingkan jawaban turunan dengan keadaan setangkup yang dapat dilihat langsung pada gambar, bukan hanya dengan uji turunan kedua.</p>
+
+  <details>
+  <summary><h3>A. Jarak titik ke kurva dengan fungsi jarak kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik pada sebuah kurva yang terdekat ke titik tertentu dengan meminimumkan kuadrat jarak, lalu menyatakan alasan mengapa kuadrat jarak boleh dipakai sebagai pengganti jarak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus jarak dua titik dan penyusunan kuadrat jarak D(x) = (x − a)² + (f(x) − b)²</li>
+    <li>Alasan meminimumkan kuadrat jarak setara dengan meminimumkan jarak karena akar kuadrat naik monoton</li>
+    <li>Contoh titik (0, 2) terhadap parabola y = x² dan penurunan titik terdekatnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak titik (a, b) ke titik (x, f(x)) pada kurva adalah √((x − a)² + (f(x) − b)²). Kuadrat jarak D(x) = (x − a)² + (f(x) − b)² mencapai minimum di titik yang sama dengan jarak itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun kuadrat jarak sebagai fungsi satu peubah x, lalu turunkan dan selesaikan D′(x) = 0, kemudian hitung jarak sebenarnya dengan akar kuadrat, misalnya titik (0, 2) ke y = x² memberi D(x) = x² + (x² − 2)² dan D′(x) = 2x(2x² − 3) sehingga x² = 3/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik terdekat pada parabola y = x² ke titik (0, 2) adalah x = ±√1,5 ≈ ±1,2247 dengan y = 1,5, sehingga jaraknya √(1,5 + 0,25) ≈ 1,3229. Latihan: tentukan titik pada garis y = 2x yang terdekat ke titik (1, 0) beserta jaraknya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada kurva yang dapat ditulis sebagai fungsi y = f(x); kurva implisit seperti lingkaran ditangani dengan turunan implisit pada Buku 07 Bab 1, dan jarak dalam ruang tiga dimensi tidak dibahas di rumpun ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai rumus jarak dari Buku 01 Bab 8 dan menjadi contoh pertama penggunaan kuadrat jarak yang muncul lagi pada Bab 17 ketika galat minimum dicari. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 contoh jarak titik ke kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meminimumkan jarak tanpa mengkuadratkannya lalu menurunkan bentuk berakar, sehingga turunannya menjadi jauh lebih rumit daripada perlu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Lintasan terpendek melalui dua titik dengan kendala garis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik pada sebuah garis yang meminimumkan jumlah jarak ke dua titik tetap, dan memeriksa hasilnya dengan gambar setangkup.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan S(x) sebagai jumlah dua jarak dari titik pada garis ke dua titik tetap</li>
+    <li>Penyelesaian S′(x) = 0 beserta kesulitan aljabarnya</li>
+    <li>Verifikasi geometris memakai pencerminan salah satu titik terhadap garis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah jarak terpendek dari dua titik tetap ke sebuah garis dicapai di titik potong garis itu dengan garis yang menghubungkan satu titik dengan cerminan titik lainnya. Sifat ini disebut sifat pantulan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun jumlah jarak sebagai fungsi posisi titik pada garis, lalu cari titik kritisnya, kemudian periksa hasilnya dengan mencerminkan salah satu titik dan menarik garis lurus, misalnya titik (1, 3) dan (5, 3) ke sumbu x memberi titik terbaik x = 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik A(1, 3) dan B(5, 3) dihubungkan melalui sebuah titik pada sumbu x; jumlah jarak terkecil terjadi di x = 3 dan besarnya 2√13 ≈ 7,211. Latihan: tentukan titik pada sumbu x yang meminimumkan jumlah jarak ke A(2, 4) dan B(8, 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada satu garis kendala; lintasan melalui dua garis atau melalui bidang lengkung tidak dibahas karena memerlukan kalkulus variasi yang berada di luar rumpun ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sifat pantulan yang dibuktikan di sini menjadi dasar Subbab C tentang prinsip Fermat, dan bahan pencerminan titik dipakai dari Buku 01 Bab 8. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.7 masalah lintasan terpendek.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan S′(x) = 0 dengan mengkuadratkan dua kali lalu memunculkan akar asing, sehingga jawaban yang diperoleh tidak memenuhi persamaan asal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Prinsip Fermat dan hukum pantulan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hukum pantulan, yaitu sudut datang sama dengan sudut pantul, dari prinsip Fermat yang menyatakan cahaya menempuh waktu terpendek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan prinsip Fermat: lintasan cahaya meminimumkan waktu tempuh</li>
+    <li>Penyusunan waktu tempuh sebagai jumlah dua jarak dibagi kecepatan yang sama</li>
+    <li>Penurunan hubungan sinar datang dan sinar pantul beserta kesimpulan sudutnya sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip Fermat menyatakan bahwa di antara semua lintasan yang mungkin, cahaya memilih lintasan dengan waktu tempuh paling singkat. Bila kecepatan di kedua ruas sama, lintasan tercepat sama dengan lintasan terpendek.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan waktu tempuh sebagai jumlah dua panjang lintasan dibagi kecepatan, lalu turunkan terhadap posisi titik pantul, kemudian selesaikan persamaannya dan baca hasilnya sebagai perbandingan sudut, misalnya titik pantul pada cermin datar memenuhi sin θ₁ = sin θ₂ sehingga θ₁ = θ₂.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sumber cahaya di (1, 2) dan penerima di (5, 2) dengan cermin pada sumbu x memberi titik pantul x = 3 dan kedua sudut sama besar, yaitu sekitar 63,4°. Latihan: tentukan titik pantul bila sumber di (0, 3) dan penerima di (4, 1) terhadap sumbu x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya mencakup pantulan pada cermin datar dengan satu medium; pembiasan yang melibatkan dua kecepatan berbeda, yaitu hukum Snellius, diserahkan ke cabang Fisika, sedangkan pembuktian variasionalnya berada di luar rumpun ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prinsip ini menghubungkan Bab 8 dengan Bab 11 tentang waktu tempuh, dan bahan trigonometri yang dipakai sudah dibangun pada Buku 01 Bab 15. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.7 prinsip Fermat dan hukum pantulan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan sudut datang sama dengan sudut pantul hanya dari gambar tanpa menurunkan persamaan waktunya, sehingga prinsip Fermat tidak benar-benar dipakai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Jarak terpendek pada bangun ruang sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan jarak terpendek antara dua titik pada permukaan bangun ruang dengan membuka permukaan itu menjadi bidang datar, lalu memakai jarak garis lurus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembukaan (net) permukaan kubus dan silinder menjadi bidang datar</li>
+    <li>Penyusunan jarak garis lurus pada bidang hasil pembukaan sebagai fungsi posisi</li>
+    <li>Contoh titik pada dua sisi kubus dan titik pada selimut silinder</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak terpendek pada permukaan adalah panjang garis lurus pada bidang hasil pembukaan permukaan itu. Sifat ini berlaku karena pembukaan tidak mengubah panjang setiap ruas yang terletak di permukaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih pembukaan yang memuat kedua titik, lalu gambarkan kedua titik itu pada bidang hasil pembukaan, kemudian hitung jarak garis lurusnya dengan rumus Pythagoras, misalnya kubus bersisi 1 dengan titik di dua sisi bersebelahan memberi jarak √(2² + 1²) = √5 ≈ 2,236.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kubus bersisi 1, jarak terpendek dari titik tengah rusuk alas ke titik tengah rusuk tegak di seberangnya adalah √5 ≈ 2,236 satuan melalui pembukaan dua sisi. Latihan: tentukan jarak terpendek sepanjang selimut silinder berjari-jari 3 cm dan tinggi 8 cm dari titik di tepi alas ke titik di tepi atas yang berseberangan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada bangun yang permukaannya dapat dibuka menjadi bidang datar; permukaan lengkung ganda seperti bola memerlukan geometri diferensial yang berada di luar rumpun ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas jarak bidang ke permukaan bangun dan memakai rumus Pythagoras yang sudah dilatih pada Buku 01 Bab 8. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 masalah jarak pada permukaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung jarak lurus menembus bangun ruang, padahal lintasan yang diminta harus terletak di permukaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik terdekat yang tidak tunggal atau tidak ada</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika masalah jarak terpendek mempunyai lebih dari satu jawaban atau tidak mempunyai jawaban sama sekali, dan menjelaskan penyebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh titik pusat lingkaran yang semua titik lingkarannya berjarak sama</li>
+    <li>Contoh titik pada garis yang jaraknya menuju nol tanpa pernah tercapai</li>
+    <li>Kesimpulan bahwa persamaan D′(x) = 0 dapat memberi banyak akar atau tak satu pun</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jawaban tidak tunggal berarti ada lebih dari satu titik yang memberi jarak minimum. Jawaban tidak ada berarti jarak minimum hanya didekati sebagai limit tanpa pernah dicapai oleh titik mana pun pada kurva.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan D′(x) = 0 dan hitung banyaknya akar, lalu periksa apakah nilai minimumnya tercapai di titik yang sah, kemudian nyatakan kesimpulan beserta alasannya, misalnya titik pusat lingkaran berjari-jari 5 memberi jarak 5 di semua titik sehingga jawabannya tidak tunggal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jarak titik (0, 0) ke lingkaran x² + y² = 25 selalu 5 sehingga semua titik lingkaran itu sama jauhnya; jarak titik (0, 0) ke kurva y = 1/x tidak pernah nol walaupun dapat dibuat sekecil apa pun. Latihan: jelaskan mengapa jarak titik (0, 0) ke kurva y = x² + 1 mencapai minimum di x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan jawaban banyak atau tiada; cara menyatakan keadaan itu secara formal sebagai himpunan penyelesaian menjadi bahan Buku 01 Bab 3, dan perilaku menuju nol di dekat asimtot menjadi milik Buku 06 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dengan mengingatkan bahwa persamaan turunan tidak selalu memberi satu jawaban, pesan yang diulang pada Bab 19. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.7 catatan tentang masalah jarak tanpa jawaban tunggal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan jawaban tidak ada hanya karena D′(x) = 0 tidak punya akar, padahal minimum dapat tercapai di titik ujung atau di titik tak terturunkan.</p>
+
+  </details>
+
+</details>
