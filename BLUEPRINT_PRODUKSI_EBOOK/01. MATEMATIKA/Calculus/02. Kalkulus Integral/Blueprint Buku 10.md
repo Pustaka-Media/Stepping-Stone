@@ -1769,3 +1769,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Membaca Integral dari Grafik Laju dan Grafik Turunan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih pembacaan integral dari gambar, bukan dari rumus. Kemampuan ini dipakai ketika data datang sebagai grafik, dan ketika hasil hitung perlu diperiksa kewajarannya.</p>
+
+  <details>
+  <summary><h3>A. Luas bertanda pada grafik laju</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca perubahan bersih dari grafik laju dengan menghitung luas bertanda bagian di atas dan di bawah sumbu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bagian di atas sumbu menambah, di bawah sumbu mengurangi</li>
+    <li>Perubahan bersih sebagai selisih luas</li>
+    <li>Contoh grafik laju berbentuk segitiga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grafik laju menampilkan laju sebagai tinggi terhadap waktu. Integralnya adalah luas bertanda, sehingga bagian di bawah sumbu mengurangi hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai bagian positif dan negatif, lalu hitung luasnya dengan rumus geometri, kemudian kurangkan, misalnya laju berbentuk dua segitiga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 2 satuan selama 3 detik lalu −1 satuan selama 2 detik memberi perubahan bersih 4. Latihan: hitung perubahan bersih laju 3 lalu −2 dengan lebar sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas laju yang garisnya melengkung; bentuk itu memerlukan penaksiran pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi pola pembacaan grafik. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.1 luas bertanda pada grafik laju.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan semua luas sebagai positif, sehingga bagian negatif tidak mengurangi hasil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Grafik turunan dan perubahan fungsi asal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyimpulkan perubahan fungsi asal dari grafik turunannya, lalu menyatakan arah dan besarnya perubahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda grafik turunan sebagai arah perubahan fungsi</li>
+    <li>Luas di bawah grafik turunan sebagai besar perubahan</li>
+    <li>Contoh turunan positif lalu negatif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grafik turunan memberi dua informasi sekaligus: tandanya menentukan arah perubahan fungsi, dan luas di bawahnya menentukan besarnya. Keduanya dibaca bersama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama baca tandanya, lalu hitung luas bagian positif dan negatif, kemudian simpulkan perubahan bersih, misalnya turunan positif lalu negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan bernilai 2 selama 3 satuan lalu −2 selama 1 satuan memberi perubahan bersih 4. Latihan: tentukan perubahan bersih dari turunan −1 lalu 3 dengan lebar sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemulihan bentuk fungsi asal dari grafik turunannya; hal itu memerlukan nilai awal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan tafsiran turunan Buku 04 Bab 8. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.3 grafik turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca tinggi grafik turunan sebagai nilai fungsi asal, padahal yang diberikan adalah laju perubahannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menaksir integral dari grafik dengan potongan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir integral dari grafik tanpa rumus fungsi, lalu menyebutkan ketelitian taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penaksiran melalui potongan persegi panjang</li>
+    <li>Pemilihan ketinggian wakil setiap potongan</li>
+    <li>Contoh grafik dengan lima potongan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grafik tanpa rumus tetap dapat diintegrasikan melalui penaksiran. Ketinggian setiap potongan diambil dari gambar, dan ketelitian taksiran bergantung pada banyak serta lebar potongan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi sumbu mendatar menjadi potongan, lalu baca ketinggian wakilnya, kemudian jumlahkan hasil kalinya, misalnya lima potongan selebar 0,2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: grafik dengan ketinggian 1, 2, 3, 2, 1 pada lima potongan selebar 0,2 memberi taksiran 1,8. Latihan: taksir integral grafik yang ketinggiannya 2, 4, 2 pada tiga potongan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengukuran galat gambar; batas galat numerik dibahas pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bekal Bab 15. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.2 penaksiran dari grafik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil ketinggian dari ujung potongan secara tidak konsisten, sehingga taksiran bawah dan atas bercampur.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Grafik yang memuat nilai negatif dan pemeriksaan hasil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil hitung terhadap grafik, lalu menunjukkan ketidaksesuaian yang menandakan kekeliruan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan tanda hasil dengan tanda grafik</li>
+    <li>Perbandingan besar hasil dengan luas perkiraan</li>
+    <li>Contoh hasil yang bertanda salah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grafik memberi patokan murah untuk memeriksa hasil. Hasil yang bertanda berlawanan dengan daerah dominan grafik pasti salah, demikian pula hasil yang besarnya jauh melebihi luas gambar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa daerah dominan grafik, lalu bandingkan tanda hasil, kemudian bandingkan besarnya, misalnya grafik yang sebagian besar di atas sumbu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil negatif untuk grafik yang seluruhnya di atas sumbu pasti salah. Latihan: periksa hasil 5 untuk grafik yang luasnya sekitar 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan kuantitatif yang ketat; apitan pada Bab 5 memberi cara yang lebih tajam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B serta menjadi pemeriksaan cepat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.2 membaca integral dari grafik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pemeriksaan tanda sehingga hasil yang mustahil tetap dilaporkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: grafik yang tidak dapat dibaca dengan tepat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai kapan sebuah grafik terlalu kasar untuk dipakai, lalu memilih cara lain yang lebih dapat dipercaya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri grafik yang tidak memadai: skala kasar atau osilasi cepat</li>
+    <li>Pilihan: data tabel atau perhitungan langsung</li>
+    <li>Contoh grafik berosilasi cepat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grafik dengan skala kasar atau osilasi cepat tidak memberi taksiran yang dapat dipercaya. Pada keadaan itu, data tabel atau perhitungan langsung lebih baik dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa skala dan kerapatan osilasi, lalu nilai kelayakan pembacaan, kemudian pilih cara lain bila perlu, misalnya grafik dengan banyak puncak sempit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: grafik berosilasi sepuluh kali pada satu satuan tidak dapat ditaksir dengan lima potongan. Latihan: tentukan banyak potongan minimum untuk grafik berosilasi empat kali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembacaan grafik melalui perangkat lunak; hal itu menjadi bahan Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi studi kasus. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.1 keterbatasan bacaan grafik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan taksiran dari grafik kasar lalu melaporkannya seolah teliti, sehingga kesimpulannya menyesatkan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Kecepatan Rata-Rata, Jarak, dan Nilai Sesaat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedakan tiga besaran yang sering tertukar pada gerak: perpindahan, jarak tempuh, dan kecepatan. Integral memberi cara menghitung ketiganya tanpa mengulang definisi.</p>
+
+  <details>
+  <summary><h3>A. Perpindahan sebagai integral kecepatan bertanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung perpindahan melalui integral kecepatan bertanda, lalu membedakannya dari jarak tempuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perpindahan sebagai integral kecepatan</li>
+    <li>Tanda kecepatan menentukan arah gerak</li>
+    <li>Contoh kecepatan 3 lalu −3 pada dua selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perpindahan adalah perubahan posisi bersih, sehingga kecepatan yang berlawanan arah saling mengurangi. Integralnya memakai tanda kecepatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan tanda kecepatan, lalu integrasikan pada setiap selang, kemudian jumlahkan hasilnya, misalnya kecepatan 3 lalu −3 dengan lebar sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kecepatan 3 m/det selama 2 detik lalu −3 m/det selama 2 detik memberi perpindahan 0. Latihan: hitung perpindahan untuk kecepatan 2 lalu −1 dengan lebar sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas gerak dengan percepatan berubah; bentuk itu memerlukan fungsi kecepatan yang lebih rumit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi pembeda utama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 perpindahan dan kecepatan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan kecepatan tanpa memperhatikan tandanya, sehingga perpindahan yang seharusnya nol menjadi besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Jarak tempuh sebagai integral laju</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jarak tempuh melalui integral nilai mutlak kecepatan, lalu membandingkannya dengan perpindahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak tempuh sebagai integral |v(t)|</li>
+    <li>Pemisahan selang sesuai tanda kecepatan</li>
+    <li>Contoh yang sama dengan Subbab A</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak tempuh menghitung semua gerak sebagai positif, sehingga tidak ada bagian yang saling mengurangi. Integralnya memakai nilai mutlak kecepatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik perubahan tanda kecepatan, lalu pecah selangnya, kemudian jumlahkan nilai mutlak setiap bagian, misalnya kecepatan 3 lalu −3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kecepatan 3 m/det selama 2 detik lalu −3 m/det selama 2 detik memberi jarak tempuh 12 m dengan perpindahan 0. Latihan: hitung jarak tempuh untuk kecepatan 2 lalu −1 pada lebar yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas gerak pada dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pasangan pembandingnya. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.4 jarak dan perpindahan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap jarak tempuh sama dengan perpindahan, sehingga gerak yang berbalik arah tidak terhitung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kecepatan rata-rata dan laju rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kecepatan rata-rata dan laju rata-rata, lalu menjelaskan mengapa keduanya berbeda pada gerak yang berbalik arah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kecepatan rata-rata sebagai perpindahan dibagi waktu</li>
+    <li>Laju rata-rata sebagai jarak tempuh dibagi waktu</li>
+    <li>Contoh pada gerak bolak-balik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecepatan rata-rata memakai perpindahan bersih, sedangkan laju rata-rata memakai jarak tempuh. Pada gerak yang berbalik arah, keduanya memberi angka berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung perpindahan dan jarak tempuh, lalu bagi masing-masing dengan panjang waktu, kemudian bandingkan keduanya, misalnya gerak 3 lalu −3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada contoh Subbab B, kecepatan rata-rata 0 m/det sedangkan laju rata-rata 3 m/det. Latihan: hitung keduanya untuk gerak 2 lalu −1 pada empat detik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu muncul pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi latihan tafsiran. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.1 kecepatan rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu istilah untuk kedua besaran, sehingga hasil yang dilaporkan ambigu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hubungan kecepatan sesaat dengan nilai rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa kecepatan sesaat sama dengan laju rata-rata pada suatu titik, lalu menjelaskan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kecepatan sesaat sebagai turunan posisi</li>
+    <li>Kesamaan dengan laju rata-rata pada satu titik</li>
+    <li>Contoh gerak dengan kecepatan linear</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada gerak kontinu, ada saat ketika kecepatan sesaat sama dengan kecepatan rata-rata seluruh perjalanan. Sifat ini adalah bentuk teorema nilai rata-rata pada konteks gerak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kecepatan rata-rata, lalu bandingkan dengan kecepatan sesaat pada beberapa saat, kemudian tentukan saat keduanya sama, misalnya kecepatan linear.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada v(t) = 2t dengan t dari 0 sampai 2, kecepatan rata-rata 2 m/det tercapai pada t = 1. Latihan: tentukan saat kecepatan sesaat sama dengan rata-rata untuk v(t) = 3t.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti teorema nilai rata-rata; buktinya ada pada Buku 08 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan teorema nilai rata-rata Buku 08. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 kecepatan sesaat dan rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kesamaan itu berlaku di setiap saat, padahal hanya berlaku pada satu saat tertentu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: gerak dengan kecepatan tak kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani gerak yang kecepatannya meloncat, lalu menjelaskan batas keberlakuan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Loncatan kecepatan sebagai perubahan mendadak</li>
+    <li>Perpindahan tetap terdefinisi, tetapi kecepatan sesaat tidak</li>
+    <li>Contoh kecepatan yang berubah mendadak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecepatan yang meloncat membuat kecepatan sesaat tidak ada di titik loncatan. Perpindahan dan jarak tempuh tetap dapat dihitung karena keduanya hanya memerlukan integral.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik loncatan, lalu hitung integral setiap bagian, kemudian nyatakan bahwa kecepatan sesaat tidak ada di titik itu, misalnya kecepatan yang berubah mendadak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kecepatan 2 m/det lalu tiba-tiba 5 m/det pada t = 3 tidak memiliki nilai sesaat di t = 3. Latihan: tentukan perpindahan untuk kecepatan 1 lalu 4 pada dua selang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas model tumbukan; bentuk itu memerlukan impuls dan menjadi bahan fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi soal terapan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kecepatan tak kontinu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan kecepatan sesaat pada titik loncatan, padahal nilainya tidak ada di titik itu.</p>
+
+  </details>
+
+</details>
