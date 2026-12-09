@@ -1678,3 +1678,444 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 12: Tekanan dan Gaya Hidrostatis pada Permukaan Tegak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung gaya yang ditimbulkan fluida pada dinding tegak. Tekanan bertambah dengan kedalaman, sehingga gaya total menuntut integral, bukan satu perkalian.</p>
+
+  <details>
+  <summary><h3>A. Tekanan hidrostatis dan kedalaman</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan tekanan hidrostatis, lalu menyusun gaya pada potongan dinding.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tekanan p = ρgh</li>
+    <li>Gaya pada potongan dinding = tekanan kali luas potongan</li>
+    <li>Contoh kedalaman 2 m pada air</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tekanan hidrostatis bertambah sebanding kedalaman. Gaya pada setiap potongan dinding adalah tekanan pada kedalaman itu dikali luas potongan, sehingga gaya total menjadi integral.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan kedalaman potongan, lalu hitung tekanannya, kemudian kalikan dengan luas potongannya, misalnya kedalaman 2 m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kedalaman 2 m dalam air, tekanan hidrostatisnya 19.600 pascal dengan ρ = 1.000 dan g = 9,8. Latihan: hitung tekanan pada kedalaman 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas tekanan atmosfer di atas permukaan; bentuk itu ditambahkan bila diperlukan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 tekanan hidrostatis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tekanan pada dasar untuk seluruh dinding, sehingga gayanya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Gaya pada dinding tegak berbentuk persegi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung gaya hidrostatis pada dinding persegi, lalu memeriksanya dengan tekanan rata-rata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lebar dinding tetap</li>
+    <li>Integral tekanan terhadap kedalaman</li>
+    <li>Contoh dinding 4 m kali 3 m berisi air penuh</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada dinding persegi, lebarnya tetap sehingga gaya hidrostatis menjadi integral tekanan terhadap kedalaman dikali lebar. Hasilnya dapat diperiksa dengan tekanan pada kedalaman rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun tebal potongannya, lalu kalikan dengan tekanan dan lebarnya, kemudian integralkan, misalnya dinding 4 m kali 3 m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dinding berlebar 4 m dan tinggi 3 m yang terisi air penuh menerima gaya 176.400 newton. Latihan: hitung gaya pada dinding berlebar 2 m dan tinggi 5 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas dinding miring; bentuk itu menuntut lebar sebagai fungsi kedalaman.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan pertama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 gaya hidrostatis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan tekanan dasar dengan seluruh luas dinding tanpa integral.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Gaya pada dinding dengan lebar yang berubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung gaya hidrostatis pada dinding yang lebarnya berubah, lalu menyatakan lebarnya sebagai fungsi kedalaman.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lebar sebagai fungsi kedalaman</li>
+    <li>Integral tekanan kali lebar</li>
+    <li>Contoh dinding berbentuk trapesium</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dinding yang lebarnya berubah menuntut lebar sebagai fungsi kedalaman. Integralnya tetap sama, tetapi integrannya memuat dua fungsi kedalaman.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan lebarnya, lalu susun integrannya, kemudian hitung, misalnya dinding trapesium.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dinding trapesium dengan lebar atas 6 m, lebar dasar 4 m, dan tinggi 2 m menerima gaya yang dihitung dari lebar linear. Latihan: susun lebar sebagai fungsi kedalaman untuk trapesium berlebar atas 8 m dan dasar 4 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas dinding yang lebarnya berubah tidak linear; bentuk itu memakai fungsi yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi perluasan lebar. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 dinding berlebar berubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai lebar dasar untuk seluruh dinding, sehingga gayanya terlalu kecil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan melalui tekanan pada kedalaman rata-rata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil gaya hidrostatis melalui tekanan pada kedalaman rata-rata, lalu menjelaskan keterbatasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tekanan pada kedalaman rata-rata kali luas</li>
+    <li>Keterbatasan pada dinding melebar</li>
+    <li>Contoh dinding persegi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada dinding dengan lebar tetap, gaya hidrostatis sama dengan tekanan pada kedalaman rata-rata dikali luas. Pemeriksaan itu tidak berlaku pada dinding yang lebarnya berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa keseragaman lebarnya, lalu pakai tekanan rata-ratanya, kemudian bandingkan dengan hasil integral, misalnya dinding persegi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dinding persegi berlebar 4 m dan tinggi 3 m menerima gaya 176.400 newton, sama dengan tekanan pada kedalaman 1,5 m dikali 12 m². Latihan: periksa hasil dinding berlebar 2 m dan tinggi 5 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kedalaman rata-rata pada dinding melebar; bentuk itu memerlukan integral langsung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 kedalaman rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pemeriksaan kedalaman rata-rata pada dinding melebar, sehingga hasilnya tidak sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: dinding yang hanya terisi sebagian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung gaya hidrostatis pada dinding yang terisi sebagian, lalu menyesuaikan batas integralnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas integral mengikuti tinggi isi</li>
+    <li>Perbandingan dengan dinding penuh</li>
+    <li>Contoh dinding 4 m kali 3 m terisi 2 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dinding yang terisi sebagian hanya menerima gaya pada bagian yang terendam. Batas integralnya mengikuti tinggi isi, bukan tinggi dinding.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan tinggi isinya, lalu susun batas integralnya, kemudian hitung, misalnya dinding terisi 2 m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dinding berlebar 4 m dan tinggi 3 m yang terisi 2 m menerima gaya 78.400 newton. Latihan: hitung gaya pada dinding berlebar 3 m dan tinggi 4 m yang terisi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fluida berbeda lapisan; bentuk itu dijumlahkan dari beberapa bagian.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 dinding terisi sebagian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tinggi dinding sebagai batas integral walaupun isinya kurang, sehingga gayanya terlalu besar.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Kerja Memompa Fluida dari Tangki</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung kerja untuk mengangkat fluida keluar dari tangki. Setiap lapisan fluida diangkat dengan jarak yang berbeda, sehingga kerja total menuntut integral.</p>
+
+  <details>
+  <summary><h3>A. Gagasan lapisan fluida dan jarak angkatnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun kerja untuk satu lapisan fluida, lalu menjelaskan mengapa jaraknya berbeda setiap lapisan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Berat lapisan sebagai gaya</li>
+    <li>Jarak angkat bergantung ketinggian lapisan</li>
+    <li>Contoh tangki silinder setinggi 4 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap lapisan fluida memiliki berat sendiri dan harus diangkat dengan jarak yang bergantung pada ketinggiannya. Karena itu kerja total adalah integral, bukan satu perkalian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan berat lapisan, lalu tentukan jarak angkatnya, kemudian susun potongan kerjanya, misalnya tangki silinder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lapisan air paling bawah pada tangki setinggi 4 m diangkat sejauh 4 m, sedangkan lapisan teratas hanya sejauh 0 m. Latihan: tentukan jarak angkat lapisan pada ketinggian 1 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kebocoran atau gesekan pompa; bentuk itu diabaikan pada model sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi gagasan pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 kerja memompa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu jarak angkat untuk seluruh lapisan, sehingga kerjanya keliru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rumus kerja memompa dan penerapannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rumus kerja memompa, lalu menghitungnya untuk tangki silinder.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>W = ∫ρgA(y)·D(y) dy</li>
+    <li>A(y) luas lapisan dan D(y) jarak angkat</li>
+    <li>Contoh tangki silinder jari-jari 1 m dan tinggi 4 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kerja memompa adalah integral berat lapisan dikali jarak angkatnya. Luas lapisan dan jarak angkat dinyatakan sebagai fungsi ketinggian, dan keduanya harus diperiksa pada satu titik sebelum diintegralkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan luas lapisan, lalu nyatakan jarak angkatnya, kemudian integralkan, misalnya tangki silinder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki silinder berjari-jari 1 m dan tinggi 4 m yang dipompa sampai permukaan atas memerlukan kerja sekitar 246.301 joule. Latihan: hitung kerja untuk tangki berjari-jari 2 m dan tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pompa yang mengangkat fluida melewati ketinggian tertentu; bentuk itu menambah jarak angkat tetap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 kerja memompa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar luas lapisan dengan volume total, sehingga integrannya tidak berdimensi kerja per ketinggian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tangki dengan penampang yang berubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kerja memompa pada tangki yang penampangnya berubah, lalu menyatakan luas lapisannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas lapisan sebagai fungsi ketinggian</li>
+    <li>Kesebangunan untuk tangki kerucut</li>
+    <li>Contoh kerucut terbalik jari-jari 2 m dan tinggi 4 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangki yang penampangnya berubah menuntut luas lapisan sebagai fungsi ketinggian. Pada tangki kerucut, kesebangunan menghubungkan jari-jari lapisan dengan ketinggiannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama nyatakan jari-jari lapisan, lalu susun luasnya, kemudian integralkan bersama jarak angkatnya, misalnya kerucut terbalik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerucut terbalik berjari-jari puncak 2 m dan tinggi 4 m memerlukan kerja sekitar 164.201 joule untuk dipompa sampai permukaan atas. Latihan: hitung kerja untuk kerucut berjari-jari 1 m dan tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk tangki yang tidak sebangun; bentuk itu memerlukan fungsi luas tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 13 Bab 12. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 pompa pada tangki berubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jari-jari puncak untuk seluruh lapisan, sehingga kerjanya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan melalui energi potensial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil kerja memompa melalui energi potensial, lalu menjelaskan asumsinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Energi potensial seluruh fluida bila terkumpul di satu titik</li>
+    <li>Perbedaan dengan hasil integral</li>
+    <li>Contoh tangki silinder</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kerja memompa dapat diperiksa dengan energi potensial jika seluruh fluida dianggap terkumpul pada satu ketinggian. Pemeriksaan itu memberi batas kasar, bukan kesamaan persis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung energi potensial kasarnya, lalu bandingkan dengan hasil integral, kemudian tafsirkan selisihnya, misalnya tangki silinder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: energi potensial air tangki silinder jari-jari 1 m dan tinggi 4 m diukur dari pusat massanya memberi batas bawah kerja pompa. Latihan: periksa hasil tangki berjari-jari 2 m dan tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui daya pompa; bentuk itu menjadi bahan pelajaran fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 7 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 pemeriksaan energi potensial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kerja pompa dengan energi potensial pada satu titik tanpa memeriksa jarak angkatnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: tangki yang dipompa melewati bibir atas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani tangki yang dipompa melewati bibir atas, lalu menambahkan jarak angkat tetap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak angkat tetap di atas tangki</li>
+    <li>Penambahan pada D(y)</li>
+    <li>Contoh pompa 2 m di atas tangki</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila fluida harus dipompa melewati ketinggian tertentu di atas tangki, jarak angkatnya bertambah dengan nilai tetap. Penambahan itu harus masuk ke fungsi jarak, bukan ke hasil akhir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jarak tambahannya, lalu susun fungsi jarak angkatnya, kemudian integralkan, misalnya pompa 2 m di atas tangki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki silinder berjari-jari 1 m dan tinggi 4 m yang dipompakan 2 m di atas bibir atas memerlukan kerja tambahan sebesar berat total dikali 2 m. Latihan: hitung kerja tambahan untuk tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pipa dengan gesekan; bentuk itu menjadi bahan pelajaran teknik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi Bab 14. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 pompa melewati bibir.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan jarak tetap pada hasil akhir, sehingga kesalahannya tidak tampak pada satuan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Kerja Memompa dan Pemilihan Sumbu Acuan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas satu keputusan yang paling sering menimbulkan kekeliruan: penempatan sumbu acuan. Letak sumbu mengubah bentuk fungsi jarak angkat, tetapi tidak mengubah hasil akhirnya bila disusun dengan benar.</p>
+
+  <details>
+  <summary><h3>A. Dua pilihan sumbu acuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih sumbu acuan pada perhitungan kerja memompa, lalu menjelaskan akibatnya pada fungsi jarak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu di dasar tangki</li>
+    <li>Sumbu di permukaan atas tangki</li>
+    <li>Contoh tangki silinder setinggi 4 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sumbu acuan dapat diletakkan di dasar atau di permukaan atas tangki. Kedua pilihan memberi bentuk fungsi jarak yang berbeda, tetapi hasil integralnya sama bila batasnya disesuaikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih sumbu acuannya, lalu susun jarak angkatnya, kemudian tentukan batasnya, misalnya tangki setinggi 4 m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan sumbu di dasar, jarak angkatnya 4 − y, sedangkan dengan sumbu di permukaan atas, jarak angkatnya y. Latihan: tentukan kedua bentuk untuk tangki setinggi 6 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sumbu acuan di luar tangki; bentuk itu hanya menggeser fungsi jaraknya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 13 Subbab B dan menjadi pokok bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 pilihan sumbu acuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur sumbu acuan dengan batas integral, sehingga jarak angkatnya menjadi negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kesetaraan hasil pada dua sumbu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan kesetaraan hasil pada dua pilihan sumbu, lalu memeriksa perhitungannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk integral pada kedua pilihan</li>
+    <li>Pemeriksaan numerik sebagai bukti</li>
+    <li>Contoh tangki silinder</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kedua pilihan sumbu memberi hasil yang sama karena keduanya hanya mengganti peubah. Pemeriksaan numerik pada satu kasus sederhana memperlihatkan kesetaraan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dengan sumbu di dasar, lalu hitung dengan sumbu di atas, kemudian bandingkan hasilnya, misalnya tangki silinder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki silinder berjari-jari 1 m dan tinggi 4 m memberi kerja sekitar 246.301 joule pada kedua pilihan sumbu. Latihan: bandingkan kedua pilihan pada tangki berjari-jari 2 m dan tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian formal kesetaraan; kesetaraan itu dipakai sebagai sifat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 13 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 kesetaraan sumbu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan salah satu pilihan salah karena bentuk integralnya berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sumbu acuan pada tangki yang tertanam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani tangki yang tertanam di bawah permukaan tanah, lalu memilih sumbu yang paling sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Permukaan tanah sebagai acuan alami</li>
+    <li>Kedalaman sebagai peubah</li>
+    <li>Contoh tangki tertanam 2 m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangki yang tertanam memakai permukaan tanah sebagai acuan alami, sehingga jarak angkatnya adalah kedalaman. Pilihan itu menghindari jarak tetap yang harus ditambahkan kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan permukaan tanahnya, lalu susun jarak angkatnya, kemudian integralkan, misalnya tangki tertanam 2 m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki silinder berjari-jari 1 m dan tinggi 4 m yang tertanam 2 m memerlukan jarak angkat dari 2 m sampai 6 m. Latihan: tentukan jarak angkat untuk tangki tertanam 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas tanah yang tidak rata; bentuk itu memerlukan acuan tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan acuan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 tangki tertanam.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dasar tangki sebagai acuan lalu menambahkan kedalaman secara terpisah, sehingga jaraknya terhitung dua kali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa jarak angkat pada beberapa titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa fungsi jarak angkat pada beberapa titik, lalu menangkap kekeliruan tanda lebih awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan di dasar dan di permukaan</li>
+    <li>Jarak harus tidak negatif pada seluruh selang</li>
+    <li>Contoh jarak angkat 4 − y</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi jarak angkat dapat diperiksa pada dua titik, yaitu dasar dan permukaan tangki. Jarak yang negatif pada salah satu titik menandakan sumbu acuan yang tertukar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama uji di dasar tangki, lalu uji di permukaan atas, kemudian periksa tandanya, misalnya jarak 4 − y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jarak angkat 4 − y bernilai 4 pada dasar dan 0 pada permukaan atas, sehingga tidak negatif. Latihan: periksa jarak angkat y − 1 pada tangki setinggi 4 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui grafik; dua titik uji sudah cukup untuk menangkap kekeliruan tanda.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi pemeriksaan cepat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 pemeriksaan jarak angkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewati pemeriksaan tanda, sehingga jarak negatif di sebagian selang tidak terdeteksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: sumbu acuan yang membuat integrannya rumit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali sumbu acuan yang membuat integrannya rumit, lalu memilih sumbu lain yang lebih sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran rumit akibat pilihan acuan</li>
+    <li>Pemilihan acuan yang meringkas bentuk</li>
+    <li>Contoh tangki dengan penampang berubah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilihan sumbu acuan memengaruhi kerumitan integrannya, walaupun hasil akhirnya sama. Acuan yang membuat luas lapisan dan jarak angkat sederhana dipilih lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun integrannya pada satu acuan, lalu bandingkan dengan acuan lain, kemudian pilih yang sederhana, misalnya tangki berpenampang berubah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada tangki kerucut, acuan di puncak membuat jari-jari lapisan sebanding ketinggian sehingga integrannya lebih ringkas. Latihan: bandingkan kedua acuan pada tangki berpenampang setengah bola.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan acuan melalui perangkat lunak; pilihan tetap dibuat oleh perancang soal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi jembatan ke Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 acuan yang meringkas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempertahankan acuan yang membuat integrannya rumit hanya karena sudah terlanjur dipakai.</p>
+
+  </details>
+
+</details>
