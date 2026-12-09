@@ -3078,7 +3078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan model melalui uji statistik; bentuk itu menjadi bahan cabang Statistika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 20 dan seluruh Buku 14 serta mengarahkan ke Buku 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 data tidak mendukung.</p>
+  <p>Subbab ini menutup Bab 20 dan seluruh Buku 14, lalu mengarahkan pembaca ke geometri ruang pada Buku 15 dan deret pada Buku 30. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 data tidak mendukung.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan model pada data yang tidak mendukungnya, sehingga laporannya menyesatkan.</p>
 

@@ -119,7 +119,7 @@ BAB = bab(
         "Contoh: data yang naik turun tidak mendukung model kepadatan yang menurun monoton. Latihan: periksa syarat model "
         "pada data gaya yang berayun.",
         "Pembahasan tidak membahas pemilihan model melalui uji statistik; bentuk itu menjadi bahan cabang Statistika.",
-        "Subbab ini menutup Bab 20 dan seluruh Buku 14 serta mengarahkan ke Buku 15.",
+        "Subbab ini menutup Bab 20 dan seluruh Buku 14, lalu mengarahkan pembaca ke geometri ruang pada Buku 15 dan deret pada Buku 30.",
         "Memaksakan model pada data yang tidak mendukungnya, sehingga laporannya menyesatkan.",
         "Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 data tidak mendukung.",
     ),

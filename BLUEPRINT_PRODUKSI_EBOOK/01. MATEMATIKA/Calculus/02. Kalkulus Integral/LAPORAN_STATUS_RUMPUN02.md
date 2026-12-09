@@ -26,7 +26,7 @@ Keluaran: **Berkas diperiksa 6 · LULUS 6 · GAGAL 0 · ERROR 0 · WARN 0 · Put
 | 11 Teknik Integrasi | 20 / 108 | 167.559 | LULUS 0/0 |
 | 12 Integral Tak Wajar | 20 / 107 | 164.001 | LULUS 0/0 |
 | 13 Aplikasi Integral pada Luas, Volume, dan Panjang | 21 / 123 | 190.556 | LULUS 0/0 |
-| 14 Aplikasi Integral pada Kerja, Massa, dan Rata-Rata | 20 / 105 | 163.758 | LULUS 0/0 |
+| 14 Aplikasi Integral pada Kerja, Massa, dan Rata-Rata | 20 / 105 | 163.812 | LULUS 0/0 |
 
 ## 2. Cara kerja
 
