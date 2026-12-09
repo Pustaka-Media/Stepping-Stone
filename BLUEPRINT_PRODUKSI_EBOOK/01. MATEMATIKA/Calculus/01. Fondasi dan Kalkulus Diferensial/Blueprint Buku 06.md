@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 06</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku “Analisis Kualitatif Fungsi” menguraikan 20 bab berikut: Bab 1 Pengantar Analisis Kualitatif Fungsi dan Kerangka Sketsa; Bab 2 Pembuat Nol, Akar Polinomial, dan Interval Tanda; Bab 3 Kemonotonan dan Uji Turunan Pertama; Bab 4 Ekstrem Lokal, Titik Belok, dan Uji Turunan Kedua; Bab 5 Sketsa Kurva dan Rentang Fungsi; Bab 6 Asimtot Datar dan Analisis Limit di Titik; Bab 7 Asimtot Miring dan Pendekatan Garis Bantu; Bab 8 Asimtot Tegak dan Perilaku Ujung Kurva; Bab 9 Kemonotonan Fungsi Non-Polinomial; Bab 10 Ekstrem Fungsi Trigonometri dan Periodik; Bab 11 Ekstrem Fungsi Eksponensial, Logaritmik, dan Komposisi; Bab 12 Kekonkavan Fungsi Aljabar dan Transenden serta Titik Belok Lanjutan; Bab 13 Analisis Perbandingan Pertumbuhan Fungsi; Bab 14 Analisis Kualitatif Fungsi Rasional Lengkap; Bab 15 Analisis Kualitatif untuk Persamaan Implisit; Bab 16 Nilai Ekstrem Global dan Batas Fungsi; Bab 17 Analisis Kualitatif dengan Bantuan Teknologi; Bab 18 Kasus Batas dan Kesalahan Umum Analisis Kualitatif; Bab 19 Aplikasi Analisis Kualitatif dalam Model Terapan; Bab 20 Studi Kasus Terpadu dan Verifikasi Sketsa. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 01. Fondasi dan Kalkulus Diferensial — Buku 04 Turunan dan Aturan Diferensiasi, Buku 05 Aplikasi Turunan dalam Optimasi, Buku 07 Diferensiasi Implisit dan Fungsi Invers, Buku 08 Aproksimasi Linear dan Teorema Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu grafik dan transformasinya serta limit dan kekontinuan.</p>
+<p><strong>Batas Cakupan:</strong> Buku “Analisis Kualitatif Fungsi” menguraikan 20 bab berikut: Bab 1 Pengantar Analisis Kualitatif Fungsi dan Kerangka Sketsa; Bab 2 Pembuat Nol, Akar Polinomial, dan Interval Tanda; Bab 3 Kemonotonan dan Uji Turunan Pertama; Bab 4 Ekstrem Lokal, Titik Belok, dan Uji Turunan Kedua; Bab 5 Sketsa Kurva dan Rentang Fungsi; Bab 6 Asimtot Datar dan Analisis Limit di Titik; Bab 7 Asimtot Miring dan Pendekatan Garis Bantu; Bab 8 Asimtot Tegak dan Perilaku Ujung Kurva; Bab 9 Kemonotonan Fungsi Non-Polinomial; Bab 10 Ekstrem Fungsi Trigonometri dan Periodik; Bab 11 Ekstrem Fungsi Eksponensial, Logaritmik, dan Komposisi; Bab 12 Kekonkavan Fungsi Aljabar dan Transenden serta Titik Belok Lanjutan; Bab 13 Analisis Perbandingan Pertumbuhan Fungsi; Bab 14 Analisis Kualitatif Fungsi Rasional Lengkap; Bab 15 Keluarga Kurva dan Pengaruh Parameter; Bab 16 Nilai Ekstrem Global dan Batas Fungsi; Bab 17 Analisis Kualitatif dengan Bantuan Teknologi; Bab 18 Kasus Batas dan Kesalahan Umum Analisis Kualitatif; Bab 19 Aplikasi Analisis Kualitatif dalam Model Terapan; Bab 20 Studi Kasus Terpadu dan Verifikasi Sketsa. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 01. Fondasi dan Kalkulus Diferensial — Buku 04 Turunan dan Aturan Diferensiasi, Buku 05 Aplikasi Turunan dalam Optimasi, Buku 07 Diferensiasi Implisit dan Fungsi Invers, Buku 08 Aproksimasi Linear dan Teorema Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu grafik dan transformasinya serta limit dan kekontinuan.</p>
 
 <details>
 <summary><h2>Bab 1: Pengantar Analisis Kualitatif Fungsi dan Kerangka Sketsa</h2></summary>
@@ -2059,6 +2059,153 @@
   <p>Subbab ini menutup Bab 14 dan menyiapkan Bab 15 yang membahas kurva yang tidak berbentuk y = f(x). Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 pembacaan perilaku ujung dari suku berderajat tertinggi.</p>
   <h4>Kesalahan umum</h4>
   <p>Memfaktorkan seluruh polinomial berderajat tinggi secara paksa, sehingga waktunya habis pada hal yang tidak diperlukan untuk menetapkan asimtot.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Keluarga Kurva dan Pengaruh Parameter</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memandang satu rumus sebagai keluarga kurva, yaitu kumpulan kurva yang bentuknya berubah ketika satu bilangan tetap di dalam rumusnya diubah. Pertanyaannya bukan lagi “bagaimana bentuk kurva ini”, melainkan “bagaimana bentuknya berubah ketika parameternya berubah, dan pada nilai berapa perubahannya terjadi”.</p>
+
+  <details>
+  <summary><h3>A. Keluarga kurva dan peran parameter</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan peubah dari parameter pada satu rumus, lalu menjelaskan bahwa satu rumus dengan parameter berbeda menghasilkan kurva yang berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembedaan peubah x dari parameter a pada rumus y = x³ + ax</li>
+    <li>Pengertian keluarga kurva sebagai kumpulan kurva dengan satu rumus</li>
+    <li>Contoh tiga anggota keluarga y = x³ + ax untuk a = −3, 0, dan 3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter adalah bilangan tetap di dalam rumus yang nilainya dapat dipilih, berbeda dari peubah x yang berubah sepanjang sumbu mendatar. Keluarga kurva adalah himpunan semua kurva yang diperoleh ketika parameter itu menjelajahi nilai yang mungkin.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai mana yang peubah dan mana yang parameter, lalu pilih beberapa nilai parameter, kemudian gambar anggotanya pada satu bidang untuk melihat perubahannya, misalnya y = x³ + ax berubah dari berlekuk menjadi landai ketika a bergerak dari negatif ke positif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x³ − 3x mempunyai dua titik stasioner, y = x³ tidak mempunyai titik stasioner, dan y = x³ + 3x naik tegas. Latihan: gambar anggota keluarga y = x³ + ax untuk a = −1, 0, dan 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada keluarga dengan satu parameter; keluarga dua parameter diperlakukan sebagai gabungan dua kajian satu parameter dan tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan polinomial Buku 04 Bab 2 dan menjadi bahan Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.4 keluarga fungsi dan peran parameter.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap parameter sebagai peubah lalu menurunkan terhadap parameter, sehingga titik stasioner yang diperoleh tidak berarti apa pun bagi bentuk kurva.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Nilai parameter kritis yang mengubah bentuk kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai parameter yang membuat bentuk kurva berubah, yaitu nilai yang membuat titik stasioner berimpit atau hilang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan y = x³ + ax terhadap x yang memberi titik stasioner bergantung a</li>
+    <li>Penetapan a = 0 sebagai nilai kritis tempat dua titik stasioner berimpit</li>
+    <li>Peta tiga bentuk: dua ekstrem, satu titik landai, dan naik tegas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai parameter kritis adalah nilai parameter yang membuat sifat kualitatif kurva berubah. Pada keluarga y = x³ + ax nilai itu a = 0, yaitu saat f′(x) = 3x² + a berhenti mempunyai dua akar berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan terhadap x sambil memperlakukan parameter sebagai tetapan, lalu selesaikan f′(x) = 0 dan periksa syarat keberadaan akarnya, kemudian tetapkan nilai parameter yang mengubah jumlah akar, misalnya 3x² + a = 0 berakar dua bila a < 0 dan tidak berakar bila a > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk a = −3 titik stasionernya x = ±1, untuk a = 0 hanya x = 0 yang sekaligus titik landai, dan untuk a = 3 tidak ada titik stasioner sama sekali. Latihan: tentukan nilai parameter kritis keluarga y = x⁴ + ax².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada keluarga kubik dan kuartik sederhana; penentuan nilai kritis pada keluarga berderajat lebih tinggi memerlukan alat hitung dan diserahkan ke Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A dan menjadi bahan peta bentuk pada Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.3 pengaruh parameter pada jumlah titik kritis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bentuk kurva hanya dari satu anggota keluarga, sehingga kekayaan bentuk keluarga itu tidak pernah terlihat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pengaruh parameter pada letak dan tinggi puncak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan parameter yang menggeser letak puncak dari parameter yang hanya mengubah tingginya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keluarga y = a x/(x² + 1) yang puncaknya bergeser ketika a berubah</li>
+    <li>Keluarga y = x e^{−x} + a yang tingginya bergeser tanpa mengubah bentuk</li>
+    <li>Pembedaan dua jenis pengaruh: pergeseran bentuk dan pergeseran tegak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Parameter dapat bekerja dengan dua cara. Cara pertama mengubah bentuk sehingga letak puncak ikut bergeser, dan cara kedua hanya menambah tetapan sehingga bentuknya tetap dan seluruh kurva naik atau turun.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsi terhadap x dengan parameter sebagai tetapan, lalu periksa apakah letak titik stasioner bergantung pada parameter, kemudian bandingkan dengan keluarga yang hanya mengalami penambahan tetapan, misalnya x e^{−x} + a tetap berpuncak di x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = a x/(x² + 1) berpuncak di x = 1 dengan tinggi a/2, sedangkan y = x e^{−x} + a berpuncak tetap di x = 1 dengan tinggi 1/e + a. Latihan: tentukan letak puncak keluarga y = a x e^{−x} beserta pengaruh a.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada keluarga dengan satu puncak; keluarga yang puncaknya berganti jumlah telah dibahas pada Subbab B, dan penggambarannya memakai Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil bagi Buku 04 Bab 5 dan melengkapi Subbab B. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 keluarga kurva dengan parameter pengali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penambahan tetapan menggeser puncak ke kanan atau ke kiri, padahal seluruh kurva hanya bergeser naik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca parameter dari ciri kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir nilai parameter dari ciri kurva yang diberikan, misalnya dari tinggi puncak atau letak asimtot, lalu memeriksa taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penaksiran parameter dari tinggi puncak yang terbaca pada gambar</li>
+    <li>Penaksiran parameter dari jarak dua titik stasioner</li>
+    <li>Pemeriksaan taksiran dengan menghitung ulang titik stasionernya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membaca parameter adalah pekerjaan kebalikan: ciri kurva diketahui dan nilai parameter dicari. Caranya memakai hubungan antara ciri itu dan parameter yang telah diturunkan pada subbab sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat ciri yang terbaca, lalu pakai rumus ciri itu dalam parameter, kemudian selesaikan persamaan untuk parameternya, misalnya tinggi puncak a/2 sama dengan 2 memberi a = 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva keluarga a x/(x² + 1) yang berpuncak setinggi 2 memberi a = 4, dan keluarga x³ + ax yang titik stasionernya berjarak 4 memberi a = −12. Latihan: tentukan a bila keluarga x³ + ax mempunyai titik stasioner di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan ini hanya memakai satu ciri; bila dua ciri memberi nilai parameter berbeda, berarti kurvanya bukan anggota keluarga itu, dan pemeriksaan semacam itu dibahas pada Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C secara terbalik dan menyiapkan pemeriksaan pada Bab 19. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.4 penentuan parameter dari ciri grafik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaksir parameter dari tinggi puncak pada gambar berskala tidak seragam, sehingga nilainya menyimpang jauh dari yang sebenarnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: parameter yang mengubah jenis asimtot</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan nilai parameter yang mengubah jenis asimtot fungsi rasional, misalnya dari asimtot datar menjadi asimtot miring.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keluarga (x² + a)/(x − 1) yang berasimtot miring untuk semua a</li>
+    <li>Keluarga (ax² + 1)/(x² + 1) yang berasimtot datar dengan tinggi bergantung a</li>
+    <li>Nilai parameter yang membuat asimtot tegak berpindah letak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jenis asimtot ditentukan oleh selisih derajat pembilang dan penyebut. Parameter yang mengubah salah satu derajat, atau yang membuat penyebut berakar baru, dapat memindahkan atau mengubah jenis asimtotnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bandingkan derajat pembilang dan penyebut dalam parameter, lalu periksa akar penyebut, kemudian tetapkan jenis dan letak asimtotnya, misalnya (ax² + 1)/(x² + 1) selalu berasimtot datar y = a.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (ax² + 1)/(x² + 1) mempunyai asimtot datar y = a untuk setiap a, sedangkan (x² + a)/(x − 1) selalu berasimtot miring y = x + 1 dan berasimtot tegak x = 1. Latihan: tentukan nilai a yang membuat (x + a)/(x² − 4) mempunyai asimtot tegak baru.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada keluarga rasional dengan satu parameter; perubahan jenis asimtot pada fungsi transenden tidak dibahas karena jenis asimtotnya sudah tetap, seperti pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menyatukan Bab 6, Bab 7, dan Bab 14 dalam bentuk berparameter. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 jenis asimtot fungsi rasional berparameter.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap asimtot datar tetap di y = 0 untuk semua nilai parameter, sehingga tinggi asimtot pada gambar salah.</p>
 
   </details>
 

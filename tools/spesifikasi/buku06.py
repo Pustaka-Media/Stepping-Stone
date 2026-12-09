@@ -16,6 +16,7 @@ from bab06.bab06_c11 import BAB as C11
 from bab06.bab06_c12 import BAB as C12
 from bab06.bab06_c13 import BAB as C13
 from bab06.bab06_c14 import BAB as C14
+from bab06.bab06_c15 import BAB as C15
 
 BUKU = {
     "nomor": "06",
@@ -37,7 +38,7 @@ BUKU = {
         "Fungsi Trigonometri dan Periodik; Bab 11 Ekstrem Fungsi Eksponensial, Logaritmik, dan "
         "Komposisi; Bab 12 Kekonkavan Fungsi Aljabar dan Transenden serta Titik Belok Lanjutan; "
         "Bab 13 Analisis Perbandingan Pertumbuhan Fungsi; Bab 14 Analisis Kualitatif Fungsi "
-        "Rasional Lengkap; Bab 15 Analisis Kualitatif untuk Persamaan Implisit; Bab 16 Nilai "
+        "Rasional Lengkap; Bab 15 Keluarga Kurva dan Pengaruh Parameter; Bab 16 Nilai "
         "Ekstrem Global dan Batas Fungsi; Bab 17 Analisis Kualitatif dengan Bantuan Teknologi; "
         "Bab 18 Kasus Batas dan Kesalahan Umum Analisis Kualitatif; Bab 19 Aplikasi Analisis "
         "Kualitatif dalam Model Terapan; Bab 20 Studi Kasus Terpadu dan Verifikasi Sketsa. Kedua "
@@ -48,5 +49,5 @@ BUKU = {
         "sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu "
         "grafik dan transformasinya serta limit dan kekontinuan."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15],
 }
