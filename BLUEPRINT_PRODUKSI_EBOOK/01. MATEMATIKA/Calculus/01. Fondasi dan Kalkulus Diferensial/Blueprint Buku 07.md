@@ -1650,3 +1650,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 12: Komposisi Berlapis dengan Fungsi Invers</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menangani rantai komposisi yang memuat fungsi invers di tengah, termasuk penggabungan dengan aturan rantai biasa. Kesulitannya bukan pada aturan yang dipakai, melainkan pada urutan lapisan: fungsi mana yang di luar, mana yang di dalam, dan pada titik mana turunan fungsi dalam harus dihitung.</p>
+
+  <details>
+  <summary><h3>A. Mengurai lapisan komposisi yang memuat invers</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengurai sebuah komposisi berlapis menjadi daftar lapisan dari luar ke dalam, lalu menandai lapisan yang berupa fungsi invers.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penandaan lapisan luar, tengah, dan dalam pada satu rumus</li>
+    <li>Contoh arcsin(x² + 1), ln(arctan x), dan e^{arcsin x}</li>
+    <li>Daftar lapisan sebagai langkah sebelum menurunkan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lapisan komposisi adalah fungsi-fungsi yang tersusun dari luar ke dalam pada satu rumus. Mengurai lapisan berarti menuliskannya sebagai daftar, sehingga setiap aturan turunan dapat diterapkan pada lapisan yang tepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai fungsi terluar, lalu lapisan berikutnya, kemudian lapisan terdalam, misalnya ln(arctan x) berlapis ln di luar dan arctan di dalam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arcsin(x² + 1) berlapis arcsin di luar dan x² + 1 di dalam, sedangkan e^{arcsin x} berlapis eksponensial di luar dan arcsin di dalam. Latihan: uraikan lapisan arctan(√(x + 1)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang aturan rantai dasar yang sudah dibahas pada Buku 04 Bab 3; yang dilatih di sini penguraian lapisan yang memuat invers.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pengertian komposisi Buku 01 Bab 17 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 komposisi berlapis dengan fungsi invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap lapisan dalam sama dengan lapisan luar, sehingga hanya satu aturan yang diterapkan pada komposisi yang sebenarnya berlapis dua.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Aturan rantai berlapis dengan invers di tengah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan komposisi tiga lapis yang memuat fungsi invers di lapisan tengah dengan mengalikan turunan setiap lapisan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perkalian turunan lapisan luar, tengah, dan dalam secara berurutan</li>
+    <li>Contoh ln(arctan x) yang memberi 1/((1 + x²) arctan x)</li>
+    <li>Pemeriksaan hasil melalui kesederhanaan bentuk akhirnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan rantai berlapis adalah penerapan aturan rantai berulang, sekali untuk setiap lapisan. Hasilnya berupa perkalian turunan semua lapisan, dievaluasi pada lapisan di bawahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan lapisan terluar sambil menahan isinya, lalu turunkan lapisan tengah, kemudian lapisan dalam, lalu kalikan semuanya, misalnya ln(arctan x) menjadi (1/arctan x)·1/(1 + x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan ln(arctan x) adalah 1/((1 + x²) arctan x), dan turunan e^{arcsin x} adalah e^{arcsin x}/√(1 − x²). Latihan: turunkan arcsin(ln x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada tiga lapisan; komposisi lebih dalam dikerjakan dengan pola yang sama dan tidak ditambah aturan baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hasil Bab 10 dan Bab 11 sebagai turunan lapisan tengah. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 rantai komposisi tiga lapis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan turunan lapisan tetapi mengevaluasinya di titik x, bukan pada lapisan di bawahnya, sehingga bentuk akhirnya salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Komposisi yang saling membatalkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan komposisi fungsi dan inversnya sebelum menurunkan, lalu membandingkan hasilnya dengan penurunan tanpa penyederhanaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyederhanaan sin(arcsin x) menjadi x pada domain yang sah</li>
+    <li>Penyederhanaan ln(e^x) menjadi x dan e^{ln x} menjadi x untuk x > 0</li>
+    <li>Contoh perbandingan hasil dengan dan tanpa penyederhanaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komposisi yang saling membatalkan adalah komposisi fungsi dengan inversnya sendiri. Pada domain yang sah hasilnya kembali menjadi masukan, sehingga turunannya menjadi satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah komposisinya benar-benar saling membatalkan pada domain yang dibahas, lalu sederhanakan, kemudian turunkan hasil sederhananya, misalnya sin(arcsin x) = x sehingga turunannya 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan sin(arcsin x) adalah 1 untuk |x| < 1, sedangkan turunan arcsin(sin x) hanya 1 pada selang [−π/2, π/2] dan berubah tanda di luarnya. Latihan: turunkan cos(arccos(2x)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyederhanaan komposisi yang tidak saling membatalkan; bentuk seperti itu tetap diturunkan dengan aturan rantai biasa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai sifat saling membatalkan Bab 2 Subbab A dan menjadi bahan pemeriksaan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 komposisi fungsi dengan inversnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan arcsin(sin x) menjadi x untuk semua x, padahal penyederhanaan itu hanya sah pada selang cabang utama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil melalui domain dan tanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil turunan komposisi berlapis dengan menetapkan domainnya dan memeriksa tanda hasilnya pada beberapa titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan domain hasil turunan dari batas setiap lapisan</li>
+    <li>Pemeriksaan tanda pada satu titik di setiap penggal domain</li>
+    <li>Contoh pemeriksaan pada ln(arctan x) yang menuntut x > 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan domain dan tanda adalah cara memastikan hasil turunan komposisi berlapis masuk akal. Domainnya ditetapkan dari batas semua lapisan, dan tandanya diperiksa pada satu titik di setiap penggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kumpulkan batas dari setiap lapisan, lalu tentukan domain irisan, kemudian pilih satu titik uji pada setiap penggal dan periksa tandanya, misalnya ln(arctan x) menuntut arctan x > 0 sehingga x > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan ln(arctan x) positif untuk x > 0 karena semua faktornya positif, sedangkan turunan arcsin(ln x) hanya berlaku untuk 1/e ≤ x ≤ e. Latihan: tentukan domain dan tanda turunan arctan(√(x − 1)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya memakai satu titik per penggal; jaminan tanda di seluruh penggal berasal dari tanda setiap faktor, seperti pada Buku 06 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penetapan domain Buku 01 Bab 12 dan menjadi kebiasaan kerja Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.6 domain hasil turunan komposisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil turunan tanpa domain, sehingga rumusnya dipakai di luar selang yang sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: komposisi yang turunannya tidak dapat disederhanakan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani hasil turunan komposisi yang bentuknya panjang, lalu memutuskan kapan bentuk itu dibiarkan dan kapan disederhanakan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh hasil panjang pada arcsin(x/(1 + x²))</li>
+    <li>Kriteria penyederhanaan: menghilangkan pengulangan, bukan mengejar bentuk pendek</li>
+    <li>Pemeriksaan bahwa bentuk panjang dan bentuk sederhana bernilai sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil yang tidak dapat disederhanakan adalah hasil turunan yang bentuknya panjang dan tidak berubah menjadi bentuk ringkas. Bentuk semacam itu tetap sah, dan penyederhanaan hanya dilakukan bila menghilangkan pengulangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan seperti biasa, lalu periksa apakah ada faktor yang sama di pembilang dan penyebut, kemudian sederhanakan seperlunya, misalnya arcsin(x/(1 + x²)) memberi hasil panjang yang tetap sah tanpa disederhanakan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan arcsin(x/(1 + x²)) memuat √(1 − x²/(1 + x²)²) yang dapat ditulis ulang tetapi tidak menjadi jauh lebih pendek. Latihan: turunkan arctan(x/(1 − x)) dan putuskan perlunya penyederhanaan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menuntut satu bentuk akhir tertentu; yang dituntut hanya kesamaan nilai dengan bentuk bakunya pada titik uji.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menyiapkan Bab 13. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 penanganan hasil turunan yang panjang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan penyederhanaan yang salah demi bentuk pendek, sehingga hasilnya tidak lagi bernilai sama dengan bentuk asalnya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Aplikasi Turunan Invers dalam Persamaan Transenden</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai turunan invers untuk menganalisis persamaan yang memuat logaritma, arktangen, dan eksponen. Bentuk persamaan semacam itu jarang dapat diselesaikan secara eksplisit, sehingga yang ditetapkan adalah keberadaan jawaban, letaknya, dan kemiringan kurva di titik jawabannya.</p>
+
+  <details>
+  <summary><h3>A. Menetapkan keberadaan jawaban melalui kemonotonan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutuskan bahwa sebuah persamaan transenden mempunyai tepat satu jawaban dengan memeriksa kemonotonan dan nilai di kedua ujung selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan tanda fungsi di kedua ujung selang</li>
+    <li>Kemonotonan sebagai jaminan ketunggalan jawaban</li>
+    <li>Contoh persamaan x = e^{−x} yang mempunyai satu jawaban</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keberadaan jawaban ditetapkan oleh perubahan tanda fungsi pada sebuah selang, sedangkan ketunggalannya ditetapkan oleh kemonotonan fungsi pada selang itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi selisih kedua ruas, lalu periksa tandanya di kedua ujung selang, kemudian periksa turunannya untuk memastikan kemonotonan, misalnya f(x) = x − e^{−x} berubah tanda dari negatif ke positif pada [0, 1] dan naik tegas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x = e^{−x} mempunyai tepat satu jawaban sekitar 0,5671 karena f(x) = x − e^{−x} naik tegas dengan f(0) = −1 dan f(1) ≈ 0,632. Latihan: tunjukkan x = cos x mempunyai satu jawaban di [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas metode penghitungan jawaban secara rinci; metode Newton dan sekan sudah dibahas pada Buku 05 Bab 17 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 keberadaan dan ketunggalan jawaban persamaan transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan jawaban tunggal hanya dari perubahan tanda, tanpa memeriksa kemonotonan yang menjamin ketunggalannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kemiringan kurva invers di titik jawaban</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kemiringan kurva invers di titik jawaban sebuah persamaan transenden dengan memakai rumus turunan invers.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan rumus 1/f′(g(x)) pada titik jawaban</li>
+    <li>Pembacaan kemiringan sebagai laju perubahan di sekitar jawaban</li>
+    <li>Contoh kemiringan invers e^x di titik x = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan kurva invers di titik jawaban adalah kebalikan kemiringan fungsi asal di titik pasangannya. Nilainya menunjukkan seberapa cepat perubahan kecil pada keluaran menggeser jawaban.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik jawaban pada fungsi asal, lalu hitung turunan fungsi asal di titik itu, kemudian ambil kebalikannya, misalnya invers e^x mempunyai kemiringan 1/e^y = 1/x di titik x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: invers e^x, yaitu ln x, berkemiringan 1 di x = 1 karena e^x berkemiringan e di titik pasangannya; invers arctan berkemiringan 1 + x² di titik x. Latihan: tentukan kemiringan invers fungsi x + e^x di titik jawaban x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai rumus invers yang sudah dibuktikan pada Bab 9; penurunan ulang rumus tidak dilakukan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai rumus invers Bab 9 Subbab B dan menjadi bahan tafsiran pada Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 kemiringan kurva invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil kemiringan fungsi asal tanpa membalikkannya, sehingga laju perubahannya terbalik arah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyelesaikan persamaan melalui fungsi invers</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan persamaan transenden dengan menerapkan fungsi invers pada kedua ruas, lalu memeriksa kesahihan jawabannya terhadap domain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan ln pada kedua ruas persamaan eksponensial</li>
+    <li>Penerapan arctan pada persamaan yang memuat tangen</li>
+    <li>Contoh 2^{x} = 5 dan tan x = 3 dengan x di cabang utama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyelesaian melalui invers adalah cara mengubah persamaan transenden menjadi bentuk aljabar dengan menerapkan fungsi invers pada kedua ruas. Cara ini hanya sah bila jawabannya berada di dalam selang cabang utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama isolasi bentuk transendennya, lalu terapkan invers yang sesuai pada kedua ruas, kemudian periksa jawabannya, misalnya 2^x = 5 memberi x = ln 5/ln 2 ≈ 2,3219.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2^x = 5 memberi x ≈ 2,3219, dan tan x = 3 pada cabang utama memberi x = arctan 3 ≈ 1,2490. Latihan: selesaikan e^{2x} = 7 dan arcsin x = 0,3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyelesaian yang menuntut lebih dari satu cabang; jawaban pada cabang lain ditulis dengan menambahkan kelipatan periode dan tidak dirinci di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai cabang utama Bab 8 dan menjadi bahan pemeriksaan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §0.4 penyelesaian persamaan transenden melalui invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan invers tanpa memeriksa cabang, sehingga jawaban yang diperoleh berada di luar selang yang diminta.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menaksir jawaban dan memeriksa ketelitiannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir jawaban persamaan transenden melalui beberapa langkah pendekatan, lalu melaporkan ketelitian taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyempitan selang melalui beberapa nilai uji</li>
+    <li>Pelaporan jawaban beserta lebar selang pemeriksanya</li>
+    <li>Contoh penaksiran jawaban x = cos x di [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran jawaban adalah nilai pendekatan yang diperoleh dengan menyempitkan selang. Ketelitiannya dinyatakan oleh lebar selang terakhir, bukan oleh banyaknya angka yang ditulis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih dua nilai yang tandanya berbeda, lalu sempitkan selang secara bertahap, kemudian laporkan jawaban beserta selangnya, misalnya x = cos x berjawaban di antara 0,73 dan 0,74.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x = cos x memberi f(0,73) ≈ 0,0156 dan f(0,74) ≈ −0,0009 sehingga jawabannya sekitar 0,7391 ± 0,0001. Latihan: taksir jawaban x = e^{−x} sampai lebar selang 0,01.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai penyempitan selang sederhana; penerapan metode Newton untuk ketelitian tinggi sudah dibahas pada Buku 05 Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemeriksaan tanda Subbab A dan menjadi bahan verifikasi Bab 21. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §2.1 penyempitan selang dan pelaporan ketelitian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan jawaban dengan banyak angka tanpa menyebut lebar selang, sehingga ketelitiannya tidak dapat diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: persamaan dengan lebih dari satu jawaban</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan persamaan transenden yang mempunyai lebih dari satu jawaban, lalu menjelaskan mengapa kemonotonan tidak lagi menjamin ketunggalan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh persamaan yang memotong dua kali karena fungsinya tidak monoton</li>
+    <li>Penetapan jumlah jawaban melalui pemeriksaan tanda pada beberapa selang</li>
+    <li>Contoh e^{−x} = x² yang mempunyai dua jawaban positif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan dengan lebih dari satu jawaban terjadi ketika fungsi selisihnya tidak monoton pada selang yang diperiksa. Pada keadaan itu setiap selang perubahan tanda harus diperiksa terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kemonotonan fungsi selisih, lalu bila tidak monoton pecah selang pada titik stasionernya, kemudian periksa tanda di setiap penggal, misalnya e^{−x} = x² mempunyai dua jawaban positif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^{−x} = x² berjawaban sekitar 0,7035 dan tidak berjawaban negatif karena kedua ruas bertanda berbeda di sana. Latihan: tentukan jumlah jawaban ln x = x/4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan jumlah jawaban; penghitungan setiap jawaban sampai ketelitian tinggi memakai alat bantu dan diserahkan ke Bab 21.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menyiapkan aplikasi pada Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 persamaan transenden dengan beberapa jawaban.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hanya ada satu jawaban karena grafiknya tampak memotong sekali pada jendela yang terlalu sempit.</p>
+
+  </details>
+
+</details>
