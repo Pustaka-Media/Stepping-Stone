@@ -2875,3 +2875,381 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Membaca Tabel Antiturunan dan Batas Keberlakuannya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melatih pembacaan tabel antiturunan dengan disiplin: setiap baris dibaca bersama syaratnya, dan setiap hasil dikembalikan ke bentuk asal sebelum dipakai.</p>
+
+  <details>
+  <summary><h3>A. Struktur tabel dan kolom syarat yang sering terlewat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca tabel antiturunan bersama kolom syaratnya, lalu memilih baris yang berlaku untuk sebuah integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom bentuk, kolom hasil, dan kolom syarat</li>
+    <li>Bahaya membaca hanya dua kolom pertama</li>
+    <li>Contoh baris 1/x dengan syarat x ≠ 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel antiturunan memuat tiga informasi: bentuk integran, hasil, dan syarat keberlakuan. Membaca hanya dua kolom pertama menghasilkan pemakaian yang salah pada titik atau selang tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cocokkan bentuk integran, lalu baca hasilnya, kemudian periksa syaratnya, misalnya 1/x hanya berlaku pada x ≠ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: baris 1/x menghasilkan ln|x| dengan syarat x ≠ 0, dan baris 1/(x² + a²) menghasilkan arctangen dengan syarat a ≠ 0. Latihan: baca baris tan x beserta syaratnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memuat tabel lengkap; tabel yang dipakai dibatasi pada bentuk yang sudah dibahas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab A dan C dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.6 penggunaan tabel integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca hasil tanpa syarat, sehingga antiturunan dipakai pada titik yang tidak termasuk domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mencocokkan bentuk dengan baris tabel yang paling dekat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencocokkan integran yang tidak persis sama dengan baris tabel melalui penulisan ulang, lalu menjelaskan langkah penyesuaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan ulang agar bentuk cocok</li>
+    <li>Penyesuaian konstanta setelah pencocokan</li>
+    <li>Contoh ∫dx/(4x² + 9) yang dicocokkan ke bentuk baku</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran yang tidak persis sama sering dapat dicocokkan setelah penulisan ulang. Penyesuaian konstanta menyelesaikan sisa perbedaan bentuknya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan integran ke bentuk baku, lalu cocokkan dengan baris tabel, kemudian sesuaikan konstantanya, misalnya 4x² + 9 ditulis 4(x² + 9/4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(4x² + 9) = (1/6) arctan(2x/3) + C setelah penulisan ulang. Latihan: cocokkan ∫dx/(9x² + 1) dengan tabel.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pencocokan bentuk trigonometri majemuk; bentuk itu memerlukan penulisan ulang pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bekal Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 pencocokan bentuk tabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencocokkan bentuk tanpa menyesuaikan konstanta, sehingga hasilnya berbeda faktor tetap dari yang benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengembalikan hasil tabel ke peubah asal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengembalikan hasil tabel yang dinyatakan dalam peubah bantu ke peubah asal, lalu memeriksa hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengembalian peubah setelah pencocokan</li>
+    <li>Pemeriksaan dengan penurunan berantai</li>
+    <li>Contoh pengembalian bentuk baku pada 2x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil tabel sering dinyatakan dalam peubah bantu atau bentuk baku. Mengembalikannya ke peubah asal adalah langkah wajib agar jawaban menjawab soal yang diajukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan hubungan peubah bantu dengan peubah asal, lalu kembalikan hasilnya, kemudian periksa dengan penurunan, misalnya u = 2x dikembalikan menjadi 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil (1/2) arctan(u) dengan u = 2x dikembalikan menjadi (1/2) arctan(2x) + C. Latihan: kembalikan hasil (1/3) ln|u| dengan u = 3x + 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengembalian bentuk trigonometri terbalik yang memerlukan gambar segitiga; hal itu menjadi bahan Buku 11 Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan wajib. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.4 pengembalian peubah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil dalam peubah bantu, sehingga jawaban tidak dalam peubah yang diminta soal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas tabel: bentuk yang memerlukan teknik di luar tabel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bentuk yang tidak dapat diselesaikan hanya dengan tabel, lalu memilih buku lanjutan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda bentuk di luar jangkauan tabel dasar</li>
+    <li>Pemetaan ke Buku 11 Bab 1 sampai Bab 15</li>
+    <li>Contoh x sin x dan ln(x² + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel dasar hanya memuat bentuk yang sudah dibahas pada buku ini. Bentuk lain memerlukan teknik yang dibahas pada buku berikutnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah bentuknya ada pada tabel, lalu periksa apakah penulisan ulang cukup, kemudian pilih teknik lanjut bila tidak, misalnya x sin x memerlukan integrasi parsial.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x sin x memerlukan integrasi parsial Buku 11 Bab 3, dan ln(x² + 1) memerlukan teknik yang sama. Latihan: tentukan teknik untuk x e^{x}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memberi petunjuk teknik lanjut; seluruhnya diserahkan ke Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi peta jalan ke Buku 11. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 batas penggunaan tabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan baris tabel yang mirip, sehingga hasilnya tidak dapat diperiksa melalui penurunan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memakai tabel bersama penulisan ulang aljabar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan penulisan ulang aljabar dengan pencocokan tabel, lalu menyusun urutan kerja yang efisien.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan: sederhanakan, cocokkan, sesuaikan, kembalikan</li>
+    <li>Contoh gabungan pada bentuk rasional sederhana</li>
+    <li>Pemeriksaan akhir melalui penurunan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel menjadi jauh lebih berguna bila didahului penyederhanaan aljabar. Urutan kerja yang tetap mencegah pencocokan yang dipaksakan pada bentuk yang belum siap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sederhanakan integran, lalu cocokkan dengan tabel, kemudian sesuaikan dan kembalikan, misalnya bentuk rasional disederhanakan lebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(x + 3)/(x + 3) dx disederhanakan menjadi ∫dx sehingga hasilnya x + C tanpa tabel. Latihan: sederhanakan lebih dahulu ∫(x² + 2x)/x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; hal itu sudah dibahas pada Bab 14 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 14 dan Subbab B dan menjadi latihan terpadu. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 penggunaan tabel bersama aljabar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencocokkan tabel pada bentuk yang belum disederhanakan, sehingga baris yang tepat tidak ditemukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: tabel yang memberi hasil setara dengan bentuk berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan dua hasil tabel yang setara sampai konstanta, lalu memilih bentuk yang paling sesuai kebutuhan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua baris tabel yang hasilnya setara</li>
+    <li>Pemeriksaan kesetaraan melalui selisih</li>
+    <li>Contoh bentuk logaritma dan bentuk arctangen terbalik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian tabel memuat dua baris yang hasilnya setara sampai konstanta. Kesetaraan itu bukan pertentangan, melainkan pilihan penulisan yang dapat disesuaikan dengan pemakaian berikutnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kurangkan kedua hasil, lalu periksa apakah selisihnya konstanta, kemudian pilih bentuk yang paling sesuai, misalnya −ln|cos x| dan ln|sec x|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: −ln|cos x| dan ln|sec x| setara karena selisihnya nol, sedangkan bentuk lain hanya berbeda konstanta. Latihan: periksa kesetaraan dua bentuk antiturunan 1/(1 + x²) pada tabel yang berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian identitas yang dipakai; identitas itu diambil dari buku trigonometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 19 dan menjadi bekal studi kasus Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 kesetaraan hasil tabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tabel yang berbeda salah karena hasilnya tidak sama bentuk, padahal keduanya setara.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Studi Kasus: Menyusun Antiturunan Langkah demi Langkah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab terakhir ini menyatukan seluruh isi buku pada satu rangkaian kasus. Setiap kasus disusun dengan urutan tetap, diperiksa, lalu dilaporkan dalam bentuk yang dapat dibaca orang lain.</p>
+
+  <details>
+  <summary><h3>A. Kasus satu: integran polinomial dengan campuran bentuk</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun antiturunan polinomial campuran melalui linearitas, lalu melaporkan hasil beserta pemeriksaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan: sederhanakan, pecah suku, integrasikan, periksa</li>
+    <li>Penggabungan aturan pangkat dan bentuk akar</li>
+    <li>Kasus integran 3x⁴ − √x + 2/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran campuran diselesaikan dengan memecahnya menjadi suku-suku yang masing-masing termasuk bentuk dasar. Laporan singkat memuat aturan yang dipakai untuk setiap suku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis ulang setiap suku ke bentuk pangkat, lalu integrasikan suku demi suku, kemudian periksa hasil dengan penurunan, misalnya √x menjadi x^{1/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(3x⁴ − √x + 2/x) dx = 3x⁵/5 − (2/3)x^{3/2} + 2 ln|x| + C. Latihan: kerjakan kasus yang sama tanpa suku 2/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah aturan baru; seluruh aturan yang dipakai sudah dibahas pada Bab 3 sampai Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 3 Subbab A dan Bab 11 Subbab A dan menjadi kasus pembuka. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 latihan terpadu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan satu suku karena bentuknya berbeda, sehingga hasilnya tidak lengkap walaupun setiap suku benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus dua: integran trigonometri yang memerlukan penulisan ulang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih identitas yang tepat, menuliskan ulang integran, lalu mengintegrasikan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan identitas berdasarkan bentuk integran</li>
+    <li>Pemeriksaan hasil melalui penurunan</li>
+    <li>Kasus ∫(sin²x + tan²x) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran trigonometri gabungan sering memerlukan dua identitas berbeda dalam satu soal. Pemilihan identitas dilakukan per suku agar setiap suku berubah menjadi bentuk dasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih identitas untuk setiap suku, lalu integrasikan hasilnya, kemudian periksa dengan penurunan, misalnya sin²x memakai sudut ganda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(sin²x + tan²x) dx = x/2 − sin(2x)/4 + tan x − x + C yang disederhanakan menjadi tan x − x/2 − sin(2x)/4 + C. Latihan: kerjakan ∫(cos²x + cot²x) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat tiga atau lebih; bentuk itu diserahkan ke Buku 11 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan C dan menjadi kasus kedua. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 latihan terpadu trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas yang sama untuk kedua suku, sehingga salah satu suku tidak berubah menjadi bentuk dasar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kasus tiga: nilai awal pada model sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun antiturunan dari laju yang diketahui, menetapkan konstanta dari data awal, lalu menafsirkan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat langkah nilai awal pada konteks nyata</li>
+    <li>Tafsiran konstanta pada hasil</li>
+    <li>Kasus laju pendinginan sederhana</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model sederhana memberi laju perubahan sebagai fungsi waktu. Antiturunan laju itu menghasilkan besaran kumulatif, dan data awal menetapkan titik mulainya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama integrasikan laju, lalu pakai data awal, kemudian tafsirkan hasilnya, misalnya laju 4t dengan suhu awal 20.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju perubahan suhu 4t derajat per menit dengan suhu awal 20 derajat memberi T(t) = 2t² + 20. Latihan: tentukan T bila laju 6t dan suhu awal 15.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas model pendinginan eksponensial; model itu memerlukan Buku 35 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 17 Subbab A dan C dan menjadi kasus ketiga. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 model nilai awal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan satuan data awal, sehingga konstanta hasilnya tidak dapat ditafsirkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kasus empat: antiturunan sepotong yang harus disambung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun antiturunan fungsi sepotong, menyambungnya, lalu memeriksa hasilnya per cabang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembukaan nilai mutlak dan penyambungan cabang</li>
+    <li>Pemeriksaan per cabang dan di titik sambung</li>
+    <li>Kasus ∫|2x − 4| dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan sepotong memerlukan penyambungan agar hasilnya kontinu. Pemeriksaan dilakukan per cabang, lalu diperiksa sekali lagi di titik sambung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama buka nilai mutlaknya, lalu integrasikan setiap cabang, kemudian sambungkan dan periksa, misalnya |2x − 4| berganti tanda di x = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫|2x − 4| dx = (2x − 4)|2x − 4|/4 + C, yang sama dengan −(x − 2)² + 2 pada x < 2 dan (x − 2)² + 2 pada x ≥ 2. Latihan: kerjakan ∫|x + 3| dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk itu dibuka dari dalam ke luar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab A dan B dan menjadi kasus keempat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 latihan antiturunan sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung cabang dengan menebak konstanta, sehingga hasilnya meloncat atau tidak memenuhi data.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus lima: memeriksa hasil yang tampak berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa dua hasil yang tampak berbeda, lalu menyimpulkan kesetaraannya melalui selisih konstanta.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan melalui pengurangan dan penurunan selisih</li>
+    <li>Penyusunan kalimat kesimpulan yang tepat</li>
+    <li>Kasus dua antiturunan sin x cos x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua hasil yang berbeda bentuk dapat sama sampai konstanta. Pemeriksaan selisih menunjukkan kesetaraan itu tanpa perlu menyamakan bentuk keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kurangkan kedua hasil, lalu turunkan selisihnya, kemudian simpulkan apakah selisih itu konstanta, misalnya sin²x/2 dan −cos²x/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin²x/2 dan −cos²x/2 berbeda dengan konstanta ½, sehingga keduanya sah. Latihan: periksa kesetaraan −cos 2x/4 dan sin²x/2 − ¼.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian identitas; identitas yang dipakai diambil dari buku trigonometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab F dan menjadi kasus kelima. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 kesetaraan bentuk antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan salah satu hasil salah karena bentuknya berbeda, sehingga pekerjaan yang benar dibuang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus enam: membaca tabel dengan syarat dan mengembalikan peubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencocokkan integran dengan tabel, menyesuaikan konstanta, lalu mengembalikan hasil ke peubah asal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan: tulis ulang, cocokkan, sesuaikan, kembalikan</li>
+    <li>Pencatatan syarat yang menyertai baris tabel</li>
+    <li>Kasus ∫dx/(9x² + 4)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembacaan tabel yang benar memerlukan penulisan ulang, penyesuaian konstanta, dan pengembalian peubah. Syarat pada baris tabel ikut dicatat sebagai bagian hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan integran ke bentuk baku, lalu cocokkan dengan baris tabel, kemudian sesuaikan dan kembalikan, misalnya 9x² + 4 ditulis 9(x² + 4/9).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫dx/(9x² + 4) = (1/6) arctan(3x/2) + C. Latihan: kerjakan ∫dx/(16x² + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas baris tabel yang memerlukan substitusi trigonometri; baris itu ada pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 19 Subbab A sampai C dan menjadi kasus keenam. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 latihan tabel terpadu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil dalam peubah bantu tanpa dikembalikan, sehingga jawaban tidak menjawab soal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Laporan akhir dan daftar periksa penyerahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan antiturunan yang lengkap, lalu memeriksanya dengan daftar periksa sebelum diserahkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Enam butir daftar periksa penyerahan</li>
+    <li>Susunan laporan: soal, langkah, hasil, pemeriksaan, syarat</li>
+    <li>Kasus laporan lengkap untuk satu soal campuran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan antiturunan yang lengkap memuat soal, langkah, hasil, pemeriksaan, dan syarat domain. Daftar periksa membuat penyerahan dapat diperiksa sebelum dibaca orang lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan soal, lalu langkah dan hasil, kemudian pemeriksaan dan syarat, misalnya laporan untuk ∫(x + 1)³ dx mencantumkan pemeriksaan penurunan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan untuk ∫(x + 1)³ dx memuat hasil (x + 1)⁴/4 + C dan pemeriksaan turunannya. Latihan: susun laporan lengkap untuk ∫3x²(2x³ + 1)⁴ dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menetapkan format baku penulisan; susunan yang dianjurkan bersifat praktis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 20 dan menutup Buku 09 secara keseluruhan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 pedoman penulisan jawaban antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan laporan tanpa daftar periksa, sehingga syarat domain dan konstanta sering tertinggal.</p>
+
+  </details>
+
+</details>

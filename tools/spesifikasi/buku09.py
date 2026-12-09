@@ -20,6 +20,8 @@ from bab09.bab09_c15 import BAB as C15
 from bab09.bab09_c16 import BAB as C16
 from bab09.bab09_c17 import BAB as C17
 from bab09.bab09_c18 import BAB as C18
+from bab09.bab09_c19 import BAB as C19
+from bab09.bab09_c20 import BAB as C20
 
 BUKU = {
     "nomor": "09",
@@ -56,5 +58,5 @@ BUKU = {
         "pada rumpun 01. Fondasi dan Kalkulus Diferensial memuat prasyarat yang dipakai, yaitu bentuk "
         "aljabar, fungsi transenden, dan seluruh aturan diferensiasi."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15, C16, C17, C18],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20],
 }
