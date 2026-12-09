@@ -65,6 +65,8 @@ Sebuah berkas dinyatakan selesai bila memenuhi seluruhnya:
 3. Kesesuaian seluruh judul–isi, mutu prosedur/kesalahan umum, akurasi sejarah, dan sumber/rujukan belum ditinjau tuntas. Pemeriksa otomatis memang tidak menilai keseluruhannya.
 4. Auditor independen masih harus memverifikasi **59 Brief lensa KM-02 dan seluruh 424 Brief**, serta menutup register temuan setelah penulisan ulang sisa tersebut. Subrumpun 01 dan 09 juga tetap terbuka secara substantif sebagaimana dicatat di §4.
 
+**Tindaklanjut audit sementara Auditor:** pemeriksaan substantif belum tuntas. Klaim sebelumnya bahwa lebih dari 424 Brief mempunyai kutipan tidak sinkron **belum terbukti dan ditarik oleh Auditor**; angka 471 berasal dari detektor yang terlalu luas sehingga tidak dipakai sebagai temuan. Atas temuan yang disebut eksplisit, contoh **B09-13E** telah ditulis ulang tentang kesimpulan sepuluh jari dan konvensi basis sepuluh, sedangkan **B09-15E** tentang kesimpulan kecepatan berhitung dan batas bukti dari satu contoh. Tujuan, Poin bahasan, Definisi, prosedur, Batas Cakupan, dan Keterkaitan kedua Brief disinkronkan. Hasil setelah perbaikan: pemeriksa tambahan 0 ERROR, **34 unit test lulus**, dan gerbang Buku 06–09 masing-masing **LULUS 0 ERROR/0 WARN**. Perbaikan dua Brief ini bukan penutup register: pemeriksaan seluruh 424 Brief, sumber per topik, contoh lain yang tidak memenuhi judul, dan penutupan temuan lama tetap terbuka.
+
 Perintah repro: `PYTHONDONTWRITEBYTECODE=1 python3 .github/scripts/verify_subrumpun02.py --format json` dan `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s .github/scripts -v`.
 
 ## 4. Rencana gelombang

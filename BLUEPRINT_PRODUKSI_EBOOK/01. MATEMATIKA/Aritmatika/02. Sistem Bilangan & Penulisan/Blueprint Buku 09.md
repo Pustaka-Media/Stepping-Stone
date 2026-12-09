@@ -2151,23 +2151,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan kebiasaan memakai basis sepuluh dari keharusan matematis.</p>
+  <p>Menulis kesimpulan bahwa sepuluh jari dapat menjelaskan kebiasaan basis sepuluh tanpa menjadikannya keharusan matematis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kuantitas yang sama dapat ditulis dengan benar pada basis berbeda.</li>
-    <li>Mengerjakan latihan “enam benda ditulis 6 desimal atau 110 biner; apakah hanya yang desimal benar”</li>
-    <li>Penilaian kesetaraan harus mempertimbangkan basis, bukan kemiripan panjang tulisannya.</li>
+    <li>Sepuluh jari memberi penjelasan yang mungkin bagi kebiasaan berhitung, bukan bukti bahwa sistem lain salah.</li>
+    <li>Mengerjakan latihan “seorang siswa menyatakan bahwa sepuluh jari membuat bilangan biner menjadi salah; tuliskan kesimpulan yang tepat”</li>
+    <li>Periksa apakah kesimpulan membedakan penjelasan kebiasaan dari bukti matematis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengelompokan sepuluh berkaitan dengan kebiasaan berhitung dan sejarah kesepakatan; matematika juga memungkinkan basis lain dan jumlah jari bukan bukti bahwa basis lain mustahil.</p>
+  <p>Basis sepuluh dapat dikaitkan dengan kebiasaan memakai sepuluh jari untuk membentuk kelompok; kaitan itu merupakan penjelasan konvensi, bukan dalil yang melarang basis lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan dua tulisan pada basis yang dinyatakan, uraikan keduanya ke jumlah benda, lalu simpulkan mana yang konvensi dan mana yang nilai.</p>
+  <p>Mulailah dari banyak jari pada dua tangan, jelaskan hubungannya dengan kelompok sepuluh, lalu bandingkan dengan bilangan yang dapat ditulis benar pada basis lain sebelum menyimpulkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: satu lusin benda ditulis 12 desimal atau 1100 biner; apakah hanya yang desimal benar. Pengerjaan: 1100 biner bernilai 8 + 4 = 12; kedua tulisan benar untuk kuantitas yang sama, sehingga basis sepuluh adalah pilihan penulisan, bukan satu-satunya kemungkinan. Latihan: enam benda ditulis 6 desimal atau 110 biner; apakah hanya yang desimal benar. Kunci: tidak; keduanya benar karena 110 biner bernilai 6 desimal.</p>
+  <p>Contoh: dua tangan mempunyai sepuluh jari; apakah fakta itu membuktikan bahwa basis sepuluh satu-satunya sistem penulisan yang benar. Pengerjaan: sepuluh jari memberi penjelasan yang masuk akal bagi kebiasaan membentuk kelompok sepuluh, tetapi bilangan yang sama dapat ditulis pada basis lain; kesimpulannya, basis sepuluh adalah konvensi yang dimudahkan oleh kebiasaan, bukan satu-satunya kemungkinan matematis. Latihan: seorang siswa menyatakan bahwa sepuluh jari membuat bilangan biner menjadi salah; tuliskan kesimpulan yang tepat. Kunci: sepuluh jari mendukung kebiasaan basis sepuluh, bukan keharusan; biner tetap dapat menyatakan bilangan dengan benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kesimpulan konseptual tentang konvensi; bukan pembuktian satu sebab tunggal sejarah asal basis sepuluh.</p>
+  <p>Kesimpulan tentang hubungan sepuluh jari dan konvensi basis sepuluh; bukan pembuktian sebab tunggal sejarah atau penilaian bahwa satu basis paling unggul.</p>
   <h4>Keterkaitan</h4>
-  <p>Buku 09, Bab 15 (&quot;Membandingkan beberapa sistem&quot;) membandingkan kegunaan dan keterbatasan beberapa sistem.</p>
+  <p>Buku 09, Bab 15 (&quot;Membandingkan beberapa sistem&quot;) membandingkan kegunaan dan keterbatasan beberapa sistem sehingga kesimpulan tidak mengabaikan basis lain.</p>
     <p><strong>Sumber:</strong> Georges Ifrah, The Universal History of Numbers, Wiley (2000), pembahasan sistem penulisan bilangan.</p>
   </details>
 
@@ -2499,23 +2499,23 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyimpulkan peran nol dan posisi pada perbandingan desimal, biner, dan Romawi.</p>
+  <p>Menulis kesimpulan tentang kecepatan berhitung tanpa menjadikan satu contoh sebagai bukti bahwa suatu sistem selalu lebih cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Adanya lambang nol dan ketergantungan posisi adalah sifat sistem, bukan sifat kuantitas tertentu.</li>
-    <li>Mengerjakan latihan “bandingkan tulisan dua puluh: 20 desimal, 10100 biner, dan XX Romawi; sistem mana posisional dan memakai nol”</li>
-    <li>Keberadaan nol pada satu tulisan tidak menentukan apakah keseluruhan sistemnya posisional.</li>
+    <li>Kesamaan hasil pada dua sistem tidak menentukan sistem mana yang selalu lebih cepat digunakan.</li>
+    <li>Mengerjakan latihan “seorang siswa mencoba satu penjumlahan dan menyimpulkan bahwa biner selalu membuat perhitungan lebih lambat; tuliskan kesimpulan yang tepat”</li>
+    <li>Periksa apakah kesimpulan dibatasi oleh contoh dan data yang tersedia.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Desimal dan biner adalah sistem posisional dengan digit nol; Romawi modern baku untuk bilangan positif bukan posisional dan tidak menyediakan lambang nol.</p>
+  <p>Kecepatan berhitung berkaitan dengan lamanya pengerjaan dan terpengaruh oleh kebiasaan serta prosedur; notasi yang berbeda dapat menyatakan kuantitas yang sama tanpa membuktikan peringkat kecepatan yang tetap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan tiga tulisan kuantitas sama, periksa apakah memindah posisi mengubah bobot, lalu nyatakan peran nol masing-masing sistem.</p>
+  <p>Cocokkan nilai hasil pada basis masing-masing, pisahkan pemeriksaan nilai dari pengamatan lamanya pengerjaan, lalu tulis kesimpulan sesuai banyaknya bukti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bandingkan tulisan sepuluh: 10 desimal, 1010 biner, dan X Romawi; sistem mana posisional dan memakai nol. Pengerjaan: desimal dan biner posisional serta memakai nol sebagai penjaga tempat; Romawi X memakai nilai lambang tetap dan tidak mempunyai digit nol. Latihan: bandingkan tulisan dua puluh: 20 desimal, 10100 biner, dan XX Romawi; sistem mana posisional dan memakai nol. Kunci: desimal dan biner; Romawi modern baku bukan posisional dan tidak mempunyai lambang nol.</p>
+  <p>Contoh: seorang siswa mengerjakan 12 + 9 dalam desimal dan 1100 + 1001 dalam biner; apakah kedua pengerjaan yang benar membuktikan bahwa salah satu sistem selalu lebih cepat. Pengerjaan: 1100 biner bernilai 12 dan 1001 biner bernilai 9, sedangkan 10101 biner bernilai 21; 12 + 9 = 21, sehingga kedua cara memberi nilai yang benar, tetapi tidak ada data waktu yang membandingkan keduanya dan contoh itu belum cukup untuk menyimpulkan sistem mana yang lebih cepat. Latihan: seorang siswa mencoba satu penjumlahan dan menyimpulkan bahwa biner selalu membuat perhitungan lebih lambat; tuliskan kesimpulan yang tepat. Kunci: satu contoh tanpa ukuran waktu yang memadai tidak membuktikan keharusan; kecepatan berhitung perlu disimpulkan dari perbandingan prosedur dan latihan, bukan hanya dari sistem penulisan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan sifat tiga konvensi dasar; tidak mengklaim semua variasi sejarah seragam.</p>
+  <p>Penarikan kesimpulan dari contoh pengerjaan; bukan pengukuran waktu atau penetapan peringkat kecepatan yang bersifat universal.</p>
   <h4>Keterkaitan</h4>
-  <p>Buku 09, Bab 14 (&quot;Nilai tempat posisional&quot;) menjelaskan nol sebagai penjaga posisi pada sistem posisional.</p>
+  <p>Buku 09, Bab 11 (&quot;Sistem basis dua&quot;) menyediakan prosedur biner yang menjadi salah satu pembanding dalam menilai kenyamanan berhitung.</p>
     <p><strong>Sumber:</strong> Georges Ifrah, The Universal History of Numbers, Wiley (2000), pembahasan sistem penulisan bilangan.</p>
   </details>
 
