@@ -1,153 +1,448 @@
-# Buku 07 — Diferensiasi Implisit dan Fungsi Invers
+<h1>Diferensiasi Implisit dan Fungsi Invers: Notasi, Cabang, dan Turunan Invers</h1>
 
-**Catatan:** Batas: teknik diferensiasi lanjutan satu peubah (implisit, logaritmik, fungsi invers); aturan dasar menjadi milik Buku 04, hampiran dan teorema nilai rata-rata menjadi milik Buku 08.
+<p><strong>Catatan:</strong> Batas: buku ini menuntaskan teknik diferensiasi lanjutan satu peubah, yaitu penurunan persamaan yang mengikat dua peubah dan penurunan fungsi invers beserta pemilihan cabangnya. Aturan diferensiasi dasar beserta notasinya menjadi milik Buku 04, analisis bentuk kurva dan kemonotonan menjadi milik Buku 06, hampiran linear serta teorema nilai rata-rata menjadi milik Buku 08, dan turunan parsial beserta pembuktian penuh rumus Fx dan Fy menjadi milik Buku 16 serta Buku 17.</p>
 
-# DAFTAR BAB BUKU 07
+<h2>Daftar Bab Buku 07</h2>
+
+<p><strong>Batas Cakupan:</strong> Buku “Diferensiasi Implisit dan Fungsi Invers” menguraikan 21 bab berikut: Bab 1 Diferensiasi Implisit: Dasar Aturan dan Notasi dy/dx; Bab 2 Restriksi Domain, Syarat Kebalikan Fungsi, dan Pengantar Invers; Bab 3 Garis Singgung Tegak dan Uji Garis Vertikal; Bab 4 Turunan Orde Tinggi secara Implisit; Bab 5 Turunan Implisit pada Ekspresi Majemuk dan Campuran; Bab 6 Titik Singular dan Geometri Kurva Implisit; Bab 7 Audit Cabang Implisit: Titik Uji, Singularitas, dan Keluaran Baru; Bab 8 Cabang Utama Invers Trigonometri dan Pemilihannya; Bab 9 Turunan Fungsi Invers melalui Aturan Rantai; Bab 10 Turunan Invers Trigonometri Dasar; Bab 11 Turunan arccot, arcsec, dan arccsc; Bab 12 Komposisi Berlapis dengan Fungsi Invers; Bab 13 Aplikasi Turunan Invers dalam Persamaan Transenden; Bab 14 Aplikasi Implisit dalam Model Fisika dan Ekonomi; Bab 15 Kekonkavan dan Titik Belok pada Kurva Implisit; Bab 16 Turunan Implisit melalui Turunan Parsial; Bab 17 Identitas Implisit dan Pembuktian Sifat Fungsi Invers; Bab 18 Kesalahan Umum Diferensiasi Implisit dan Turunan Invers; Bab 19 Kasus Batas pada Fungsi Invers: Titik Ujung dan Asimtot; Bab 20 Aplikasi Terpadu: Persamaan Implisit dalam Geometri dan Fisika; Bab 21 Studi Kasus: Memverifikasi Hasil Implisit dan Invers dengan Grafik. Kedua puluh satu bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 01. Fondasi dan Kalkulus Diferensial — Buku 04 Turunan dan Aturan Diferensiasi, Buku 05 Aplikasi Turunan dalam Optimasi, Buku 06 Analisis Kualitatif Fungsi, Buku 08 Aproksimasi Linear dan Teorema Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu grafik, limit, dan kekontinuan.</p>
 
 <details>
-<summary><strong>Bab 1: Diferensiasi Implisit: Dasar Aturan dan Notasi dy/dx</strong></summary>
+<summary><h2>Bab 1: Diferensiasi Implisit: Dasar Aturan dan Notasi dy/dx</h2></summary>
 
-**Catatan:** Bab ini menetapkan cara menurunkan persamaan yang mengikat x dan y tanpa memisalkan y lebih dulu, beserta notasi turunan hasil implisit. Bab ini berangkat dari dasar diferensiasi implisit yang sudah diperkenalkan Buku 04 Bab 9 dan hanya memakainya tanpa mengulang aturan dasarnya, sehingga fokusnya pada notasi hasil implisit dan penerapan lanjutannya.
+<p><strong>Catatan:</strong> Bab ini menetapkan cara menurunkan persamaan yang mengikat x dan y tanpa memisalkan y lebih dahulu, beserta notasi turunan hasil implisit. Aturan turunan yang dipakai sudah dibangun pada Buku 04, sehingga bab ini memusatkan perhatian pada penandaan peubah terikat dan pembacaan hasil.</p>
+
+  <details>
+  <summary><h3>A. Membedakan peubah bebas dan peubah terikat pada persamaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menandai peubah bebas dan peubah terikat pada sebuah persamaan, lalu menjelaskan mengapa penandaan itu menentukan bentuk turunannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian peubah terikat sebagai peubah yang nilainya ditentukan persamaan</li>
+    <li>Penulisan y = y(x) sebagai penanda bahwa y bergantung pada x</li>
+    <li>Contoh x² + y² = 25 yang menetapkan y secara tersirat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peubah bebas adalah peubah yang nilainya dipilih, biasanya x. Peubah terikat adalah peubah yang nilainya ditentukan oleh persamaan, biasanya y. Diferensiasi implisit adalah penurunan kedua ruas persamaan terhadap peubah bebas dengan memperlakukan peubah terikat sebagai fungsi dari peubah itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai peubah bebas dan terikat, lalu turunkan kedua ruas terhadap peubah bebas dengan aturan rantai pada setiap suku yang memuat peubah terikat, kemudian kumpulkan suku ber-dy/dx, misalnya x² + y² = 25 memberi 2x + 2y·dy/dx = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x² + y² = 25 diperoleh dy/dx = −x/y, sehingga di titik (3, 4) kemiringannya −3/4 = −0,75. Latihan: tentukan dy/dx dari x² + xy = 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bab ini hanya memakai aturan turunan yang sudah ada; penurunan aturan rantai itu sendiri tidak diulang karena sudah dibahas pada Buku 04 Bab 3, dan penurunan rumus umum berbasis turunan parsial ditunda ke Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan aturan rantai Buku 04 Bab 3, lalu menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 diferensiasi implisit dan notasi dy/dx.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan y sebagai tetapan sehingga sukunya hilang, padahal y bergantung pada x dan harus diturunkan dengan aturan rantai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menerapkan aturan rantai pada suku yang memuat y</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan suku berbentuk y^n, sin y, dan e^y terhadap x dengan menyertakan faktor dy/dx pada setiap hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil turunan y^n terhadap x sebesar n y^{n−1} dy/dx</li>
+    <li>Hasil turunan sin y sebesar cos y · dy/dx dan e^y sebesar e^y · dy/dx</li>
+    <li>Contoh x³ + y³ = 9 yang memberi 3x² + 3y² dy/dx = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor dy/dx adalah penanda bahwa peubah terikat diturunkan terhadap peubah bebas. Setiap turunan fungsi yang memuat y menghasilkan faktor itu sebagai akibat aturan rantai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan bagian luarnya terhadap y, lalu kalikan hasilnya dengan dy/dx, kemudian kumpulkan semua suku yang memuat faktor itu, misalnya y³ menjadi 3y² dy/dx dan sin y menjadi cos y dy/dx.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x³ + y³ = 9 memberi dy/dx = −x²/y², sehingga di titik (2, 1) kemiringannya −4. Latihan: tentukan dy/dx dari x² + sin y = 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi elementer yang turunannya sudah dikenal; turunan fungsi yang lebih rumit dikerjakan dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab A dan menjadi bahan Subbab C serta D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 aturan rantai pada diferensiasi implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan turunan y³ sebagai 3y² tanpa faktor dy/dx, sehingga persamaan hasilnya tidak dapat diselesaikan untuk kemiringan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Notasi dan pembacaan hasil turunan implisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan hasil turunan implisit dalam notasi dy/dx dan y′, lalu menjelaskan mengapa hasilnya masih memuat kedua peubah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua notasi yang setara: dy/dx dan y′(x)</li>
+    <li>Hasil implisit yang memuat x dan y sekaligus, berbeda dari hasil eksplisit</li>
+    <li>Contoh dy/dx = −x/y yang memerlukan nilai x dan y untuk menghitung kemiringan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi dy/dx menandakan turunan y terhadap x, sedangkan y′ menandakan hal yang sama dengan penulisan lebih ringkas. Hasil turunan implisit disebut bentuk campuran karena masih memuat kedua peubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan hasilnya dengan satu notasi secara konsisten, lalu sederhanakan bentuk pecahannya, kemudian hitung nilainya dengan memasukkan pasangan (x, y) yang diketahui, misalnya dy/dx = −x/y di (3, 4) bernilai −0,75.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari x² + xy = 6 diperoleh dy/dx = −(2x + y)/x, sehingga di titik (2, 2) kemiringannya −3. Latihan: hitung kemiringan x² + y² = 25 di titik (4, 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan notasi ini tidak membahas notasi turunan orde tinggi secara rinci; penulisannya dibahas pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai notasi turunan Buku 04 Bab 1 dan menjadi bahan pemeriksaan Subbab D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 notasi turunan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti dy/dx dengan y′ lalu mencampur keduanya dalam satu persamaan, sehingga penyelesaian menjadi kacau tanpa alasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa hasil dengan penurunan eksplisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil turunan implisit dengan menyelesaikan y secara eksplisit pada contoh yang mengizinkannya, lalu membandingkan kedua hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyelesaian y secara eksplisit pada persamaan yang dapat diselesaikan</li>
+    <li>Perbandingan hasil implisit dan hasil eksplisit pada titik yang sama</li>
+    <li>Contoh x² + y² = 25 yang dapat diselesaikan menjadi dua cabang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan eksplisit adalah cara memastikan hasil implisit dengan menyelesaikan peubah terikat lebih dahulu. Cara ini hanya dapat dipakai bila persamaannya memang dapat diselesaikan, dan hasilnya harus sama pada cabang yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan y sebagai fungsi x, lalu turunkan hasilnya dengan aturan biasa, kemudian bandingkan nilainya di satu titik dengan hasil implisit, misalnya y = √(25 − x²) memberi y′ = −x/√(25 − x²) yang sama dengan −x/y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 cabang atas memberi y′ = −x/√(25 − x²); di titik (3, 4) hasilnya −0,75, sama dengan hasil implisit. Latihan: periksa hasil implisit x² + xy = 6 dengan cara eksplisit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya berlaku bila peubah terikat dapat dinyatakan eksplisit; pada persamaan seperti x³ + y³ = 9 pemeriksaan dilakukan dengan titik uji, bukan dengan penyelesaian penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penyelesaian persamaan Buku 01 Bab 9 dan menjadi bahan pemeriksaan Bab 21. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pemeriksaan hasil implisit dengan bentuk eksplisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan hasil implisit dengan cabang yang salah, sehingga selisih tanda dikira kesalahan hitungan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: persamaan yang tidak dapat diselesaikan secara eksplisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan persamaan yang tidak dapat diselesaikan menjadi y = f(x), lalu menjelaskan mengapa diferensiasi implisit tetap berfungsi pada persamaan semacam itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh x³ + y³ = 6xy yang tidak memberi satu rumus y tunggal</li>
+    <li>Contoh sin(xy) = x yang mengikat kedua peubah secara campuran</li>
+    <li>Alasan diferensiasi implisit tidak memerlukan bentuk eksplisit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan tak terselesaikan adalah persamaan yang tidak dapat diubah menjadi satu rumus y = f(x) yang tunggal. Diferensiasi implisit tidak memerlukan bentuk itu, karena hanya memakai kenyataan bahwa y bergantung pada x.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan persamaan tidak dapat diselesaikan dengan mudah, lalu turunkan kedua ruas apa adanya, kemudian selesaikan untuk dy/dx dengan mengumpulkan sukunya, misalnya sin(xy) = x memberi cos(xy)·(y + x y′) = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin(xy) = x memberi y′ = (1 − y cos(xy))/(x cos(xy)), yang tetap berlaku walaupun y tidak dapat dinyatakan eksplisit. Latihan: tentukan y′ dari x³ + y³ = 6xy.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas keberadaan cabang secara formal; pemilihan cabang melalui titik uji menjadi isi Bab 7, dan bentuk geometri kurvanya pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 1 dan menyiapkan pembahasan cabang pada Bab 2 serta Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 contoh persamaan yang tidak dapat diselesaikan eksplisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan diferensiasi implisit tidak sah karena y tidak dapat dinyatakan eksplisit, padahal justru di situlah kegunaannya.</p>
+
+  </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Restriksi Domain, Syarat Kebalikan Fungsi, dan Pengantar Invers</strong></summary>
+<summary><h2>Bab 2: Restriksi Domain, Syarat Kebalikan Fungsi, dan Pengantar Invers</h2></summary>
 
-**Catatan:** Bab ini membahas restriksi domain yang muncul dari hasil eliminasi persamaan implisit serta syarat sebuah fungsi agar memiliki invers. Bab ini mengulang syarat kebalikan dan sifat cermin grafik terhadap garis y = x sebagai persiapan turunan invers.
+<p><strong>Catatan:</strong> Bab ini menyiapkan jalan menuju turunan fungsi invers dengan menetapkan lebih dahulu kapan sebuah fungsi memiliki invers. Pemeriksaan itu bertumpu pada satu sifat, yaitu tidak ada dua nilai masukan yang menghasilkan keluaran sama, dan pada penyesuaian domain yang membuat sifat tersebut terpenuhi.</p>
+
+  <details>
+  <summary><h3>A. Syarat fungsi memiliki invers</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa apakah sebuah fungsi memiliki invers dengan menetapkan bahwa tidak ada dua masukan berbeda yang menghasilkan keluaran sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat satu-satu sebagai syarat perlu dan cukup adanya invers</li>
+    <li>Pemeriksaan melalui grafik: setiap garis mendatar memotong paling banyak sekali</li>
+    <li>Contoh y = x² yang gagal dan y = x³ yang berhasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi satu-satu adalah fungsi yang memenuhi: bila f(a) = f(b) maka a = b. Hanya fungsi satu-satu yang memiliki invers pada seluruh domainnya, karena invers harus memberi satu jawaban untuk setiap keluaran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil sebarang dua masukan a dan b dengan f(a) = f(b), lalu buktikan a = b, kemudian periksa hasilnya pada grafik dengan uji garis mendatar, misalnya y = x² gagal karena f(−2) = f(2) = 4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ satu-satu sehingga mempunyai invers, sedangkan g(x) = x² tidak satu-satu pada seluruh garis bilangan. Latihan: periksa apakah h(x) = 2x + 5 satu-satu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pengertian fungsi dan komposisi yang sudah dibangun pada Buku 01; di sini yang ditetapkan hanya syarat satu-satu sebagai pintu masuk invers.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pengertian fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 syarat fungsi satu-satu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi memiliki invers hanya karena grafiknya terlihat naik pada satu bagian, padahal bagian lain mungkin mendatar atau berbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Restriksi domain agar fungsi memiliki invers</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih restriksi domain yang membuat fungsi tidak satu-satu menjadi satu-satu, lalu menuliskan domain dan rentang hasil restriksinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Restriksi y = x² pada [0, ∞) atau pada (−∞, 0]</li>
+    <li>Restriksi fungsi trigonometri pada satu periode atau setengah periode</li>
+    <li>Penulisan domain dan rentang hasil restriksi secara berpasangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Restriksi domain adalah pembatasan daerah asal agar fungsi menjadi satu-satu. Setelah dibatasi, fungsi itu memiliki invers pada daerah hasil yang bersesuaian.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan selang tempat fungsi monoton, lalu pilih satu selang sebagai domain baru, kemudian hitung daerah hasilnya, misalnya y = x² pada [0, ∞) mempunyai invers y = √x dengan daerah hasil [0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x² pada [0, ∞) memberi invers √x, sedangkan pada (−∞, 0] memberi invers −√x. Latihan: tentukan restriksi domain y = x² − 4x + 3 agar memiliki invers.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemilihan restriksi; pengaruh restriksi pada bentuk grafik sudah dibahas pada Buku 02 dan tidak diulang, sedangkan pemilihan cabang invers trigonometri menjadi isi Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 untuk menentukan selang yang layak dibatasi. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 restriksi domain fungsi kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membatasi domain pada selang yang masih memuat dua nilai dengan keluaran sama, sehingga fungsi hasil restriksinya tetap tidak satu-satu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sifat cermin grafik fungsi dan inversnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan hubungan grafik fungsi dan inversnya sebagai pencerminan terhadap garis y = x, lalu memakainya untuk memeriksa hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan titik (a, b) pada grafik f dan titik (b, a) pada grafik inversnya</li>
+    <li>Pencerminan terhadap garis y = x sebagai akibat pertukaran peran peubah</li>
+    <li>Contoh grafik y = x² pada [0, ∞) dan y = √x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sifat cermin adalah sifat grafik invers yang diperoleh dengan menukar koordinat setiap titik. Pencerminannya terhadap garis y = x karena peran masukan dan keluaran bertukar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil beberapa titik pada grafik asal, lalu tukar koordinatnya, kemudian gambar titik-titik hasilnya, misalnya (2, 4) pada y = x² berpadanan dengan (4, 2) pada y = √x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: grafik y = √x adalah cermin y = x² pada [0, ∞) terhadap garis y = x, dan keduanya berpotongan di titik (0, 0) serta (1, 1). Latihan: gambar grafik invers y = x³ beserta cerminnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang transformasi grafik yang sudah dibahas pada Buku 02; sifat cermin di sini dipakai sebagai alat pemeriksaan hasil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pencerminan Buku 02 Bab 8 dan menjadi bahan pemeriksaan Bab 21. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §0.3 grafik fungsi invers sebagai cerminan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencerminkan grafik terhadap sumbu x atau sumbu y, sehingga gambar inversnya menjadi salah walaupun titiknya benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Domain dan daerah hasil invers</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan domain dan daerah hasil fungsi invers dengan menukar keduanya dari fungsi asal, lalu memeriksa batasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pertukaran domain dan daerah hasil antara f dan f⁻¹</li>
+    <li>Pemeriksaan batas yang muncul, misalnya akar yang menuntut masukan tak negatif</li>
+    <li>Contoh f(x) = √(x − 3) dengan domain [3, ∞) dan daerah hasil [0, ∞)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Domain invers adalah daerah hasil fungsi asal, dan daerah hasil invers adalah domain fungsi asal. Karena itu batas yang tadinya membatasi keluaran berubah menjadi batas masukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan domain dan daerah hasil f, lalu tukar keduanya untuk f⁻¹, kemudian periksa apakah rumus inversnya memang hanya terdefinisi pada daerah hasil itu, misalnya f(x) = √(x − 3) berdomain [3, ∞) dan berdaerah hasil [0, ∞) sehingga f⁻¹(x) = x² + 3 berdomain [0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = √(x − 3) mempunyai invers x² + 3 yang hanya sah untuk x ≥ 0, bukan untuk seluruh garis bilangan. Latihan: tentukan domain dan daerah hasil invers f(x) = 1/(x − 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas notasi f⁻¹ yang sering tertukar dengan 1/f secara panjang; pembedaan itu sudah dibahas pada Buku 01 Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai penetapan domain Buku 01 Bab 12 dan menjadi bahan pemeriksaan Bab 19. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 domain dan daerah hasil invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan invers f(x) = √(x − 3) sebagai x² + 3 tanpa batas, sehingga grafiknya memuat cabang yang tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang tidak memiliki invers pada domain manapun yang wajar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang tetap tidak satu-satu walaupun domainnya dibatasi secara wajar, lalu menjelaskan akibatnya pada pemilihan cabang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi periodik yang selalu berulang pada setiap selang cukup lebar</li>
+    <li>Contoh fungsi dengan dua puncak berdekatan yang sulit dipisahkan</li>
+    <li>Kesimpulan bahwa inversnya hanya dapat didefinisikan per cabang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi tanpa invers wajar adalah fungsi yang tetap tidak satu-satunya walaupun domainnya dibatasi pada selang yang masuk akal. Pada fungsi semacam itu invers hanya didefinisikan per cabang, dengan menyebut cabangnya secara tegas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah ada selang tempat fungsi monoton, lalu bila tidak ada tetapkan bahwa inversnya hanya berlaku per cabang, kemudian sebut cabangnya pada setiap pemakaian, misalnya sin x hanya terbalikkan pada selang selebar setengah periode.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x tidak mempunyai invers pada seluruh garis bilangan dan hanya dapat dibalik pada selang seperti [−π/2, π/2]; fungsi dengan dua puncak berdekatan hanya terbalikkan pada salah satu lengkungnya. Latihan: tentukan dua cabang yang mungkin untuk invers cos x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan keberadaan cabang; pemilihan cabang utama untuk fungsi invers trigonometri dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 2 dan menyiapkan Bab 8 serta Bab 9. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 fungsi periodik dan pembatasan cabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi periodik memiliki invers pada satu periode penuh, padahal di dalamnya masih ada dua nilai dengan keluaran sama.</p>
+
+  </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Garis Singgung Tegak dan Uji Garis Vertikal</strong></summary>
+<summary><h2>Bab 3: Garis Singgung Tegak dan Uji Garis Vertikal</h2></summary>
 
-**Catatan:** Bab ini menangani garis singgung tegak pada titik reguler umum F = 0 dengan Fy = 0 dan Fx ≠ 0, membedakannya dari kegagalan uji garis vertikal, serta menandai kasus singular tempat Fx = Fy = 0 yang memerlukan analisis tersendiri.
+<p><strong>Catatan:</strong> Bab ini menangani dua keadaan yang mudah tertukar: garis singgung tegak pada kurva implisit dan kegagalan uji garis vertikal. Keduanya membuat rumus dy/dx tidak dapat dipakai, tetapi sebabnya berbeda, sehingga cara memeriksanya pun berbeda.</p>
+
+  <details>
+  <summary><h3>A. Garis singgung tegak dari penyebut nol pada dy/dx</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali garis singgung tegak dari bentuk hasil turunan implisit, lalu membedakannya dari titik yang tidak terturunkan sama sekali.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyebut dy/dx yang nol sebagai penanda garis singgung tegak</li>
+    <li>Contoh x² + y² = 25 di titik (0, ±5) yang bergaris singgung tegak</li>
+    <li>Pembedaan garis singgung tegak dari titik singular</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung tegak adalah garis singgung yang sejajar sumbu y, sehingga kemiringannya tidak berhingga. Pada kurva implisit keadaan itu muncul ketika penyebut hasil dy/dx bernilai nol sementara pembilangnya tidak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dy/dx, lalu periksa titik tempat penyebutnya nol, kemudian periksa apakah pembilangnya juga nol di titik itu, misalnya x² + y² = 25 memberi dy/dx = −x/y yang penyebutnya nol di y = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 titik (0, 5) dan (0, −5) bergaris singgung tegak x = 0, sedangkan di (3, 4) garis singgungnya miring dengan kemiringan −0,75. Latihan: tentukan titik bergaris singgung tegak pada x² + 4y² = 16.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menetapkan garis singgung tegak pada titik reguler; keadaan yang lebih rumit, yaitu pembilang dan penyebut sama-sama nol, dibahas pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai hasil dy/dx Bab 1 Subbab A dan menjadi bahan Subbab B serta C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 garis singgung tegak pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut garis singgung tegak sebagai kemiringan nol, sehingga gambar garisnya menjadi mendatar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Uji garis vertikal dan maknanya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai uji garis vertikal untuk memutuskan apakah sebuah kurva merupakan grafik fungsi, lalu menjelaskan akibatnya pada pemakaian dy/dx.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan uji garis vertikal: setiap garis tegak memotong kurva paling banyak sekali</li>
+    <li>Contoh lingkaran yang gagal uji garis vertikal sehingga bukan grafik fungsi</li>
+    <li>Akibatnya: kurva semacam itu hanya dapat ditangani per cabang atau secara implisit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji garis vertikal adalah pemeriksaan apakah setiap garis tegak memotong kurva paling banyak sekali. Kurva yang gagal uji itu bukan grafik fungsi, sehingga tidak dapat ditulis sebagai y = f(x) tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar beberapa garis tegak pada kurva, lalu hitung jumlah perpotongannya, kemudian simpulkan apakah kurva itu grafik fungsi, misalnya lingkaran x² + y² = 25 dipotong dua kali oleh garis tegak di antara −5 dan 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lingkaran x² + y² = 25 gagal uji garis vertikal, sedangkan parabola y = x² lolos. Latihan: periksa apakah kurva y² = x + 1 merupakan grafik fungsi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pengertian fungsi yang sudah dibahas pada Buku 01 Bab 15; uji garis vertikal dipakai di sini sebagai pemeriksaan sebelum menetapkan cabang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pengertian fungsi Buku 01 Bab 15 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.1 uji garis vertikal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kurva bukan fungsi hanya karena bentuknya melingkar, padahal yang menentukan adalah jumlah perpotongan dengan garis tegak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kegagalan uji garis vertikal dan penanganan per cabang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah kurva yang gagal uji garis vertikal menjadi cabang-cabang fungsi, lalu menetapkan dy/dx yang berlaku pada setiap cabang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan lingkaran menjadi cabang atas dan cabang bawah</li>
+    <li>Penetapan dy/dx per cabang beserta tanda kemiringannya</li>
+    <li>Contoh x² + y² = 25 pada cabang atas dan bawah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cabang fungsi adalah potongan kurva yang lolos uji garis vertikal. Setiap cabang dapat ditulis sebagai fungsi, sehingga turunannya dapat dihitung dengan dy/dx pada cabang itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah kurva pada titik bergaris singgung tegak, lalu tulis setiap cabang sebagai fungsi, kemudian hitung turunannya, misalnya lingkaran terpecah menjadi y = √(25 − x²) dan y = −√(25 − x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 cabang atas memberi dy/dx = −x/√(25 − x²) dan cabang bawah memberi dy/dx = x/√(25 − x²), sehingga di x = 3 kemiringannya berlawanan tanda. Latihan: pecah y² = x + 1 menjadi cabang-cabangnya beserta turunannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada kurva dengan dua cabang; kurva dengan lebih banyak cabang ditangani dengan pola yang sama dan pemeriksaan cabangnya menjadi isi Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menggabungkan Subbab A dan B dan menjadi bahan pemeriksaan Bab 21. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 penanganan kurva implisit per cabang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung dy/dx tanpa menyebut cabang, sehingga tanda kemiringan tidak dapat ditentukan pada titik tertentu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Persamaan garis singgung pada titik bergaris singgung tegak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan persamaan garis singgung tegak maupun miring pada kurva implisit, lalu memeriksanya melalui titik singgungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan x = a untuk garis singgung tegak di titik (a, b)</li>
+    <li>Penulisan y − b = m(x − a) untuk garis singgung miring</li>
+    <li>Contoh garis singgung lingkaran di (3, 4) dan di (0, 5)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan garis singgung adalah persamaan garis yang menyentuh kurva di satu titik dan sejajar arah kurva di titik itu. Pada titik bergaris singgung tegak bentuknya x = a, sedangkan pada titik biasa bentuknya memakai kemiringan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kemiringan di titik singgung, lalu pilih bentuk persamaan sesuai kemiringannya, kemudian periksa bahwa titik singgungnya memenuhi persamaan itu, misalnya di (3, 4) pada lingkaran diperoleh y − 4 = −0,75(x − 3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 garis singgung di (3, 4) adalah y = −0,75x + 6,25, sedangkan di (0, 5) adalah x = 0. Latihan: tentukan persamaan garis singgung x² + 4y² = 16 di titik (0, 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai bentuk persamaan garis yang sudah dibahas pada Buku 01 Bab 19 dan tidak mengulang penurunannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A untuk menentukan titik yang bergaris singgung tegak. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 persamaan garis singgung kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai bentuk y = mx + c untuk garis tegak, sehingga garisnya tidak dapat dituliskan sama sekali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik dengan pembilang dan penyebut sama-sama nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan titik tempat dy/dx berbentuk 0/0, lalu menjelaskan bahwa kemiringan di titik itu belum dapat ditetapkan tanpa pemeriksaan tambahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh kurva dengan titik 0/0 pada rumus turunannya</li>
+    <li>Dua kemungkinan bentuk di titik itu: simpul atau titik teratur dengan arah khusus</li>
+    <li>Perlunya pemeriksaan lanjutan melalui limit atau bentuk kurva</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk 0/0 pada dy/dx menandakan bahwa rumus turunan tidak memberi jawaban di titik itu. Keadaannya disebut titik singular, dan penetapan arah kurva di sana memerlukan pemeriksaan lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik tempat pembilang dan penyebut keduanya nol, lalu periksa apakah titik itu terletak pada kurva, kemudian tetapkan perlunya pemeriksaan lanjutan, misalnya kurva y² = x³ mempunyai dy/dx = 3x²/(2y) yang berbentuk 0/0 di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada y² = x³ titik asal memberi 0/0 dan kurvanya membentuk puncak tajam, sedangkan pada x² + y² = 25 tidak ada titik 0/0. Latihan: periksa apakah titik asal pada y² = x⁴ merupakan titik singular.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengenalan keadaan itu; penggolongan bentuk simpul dan puncak tajam menjadi isi Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 3 dan menjadi pintu masuk Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 titik dengan turunan implisit berbentuk 0/0.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kemiringan di titik 0/0 sama dengan nol karena pembilangnya nol, padahal hasil bagi 0/0 tidak menentukan apa pun.</p>
+
+  </details>
 
 </details>
-
-<details>
-<summary><strong>Bab 4: Turunan Orde Tinggi secara Implisit</strong></summary>
-
-**Catatan:** Bab ini menghitung turunan kedua dan seterusnya dari persamaan implisit dengan tetap mengganti turunan orde sebelumnya yang sudah diketahui.
-
-</details>
-
-<details>
-<summary><strong>Bab 5: Turunan Implisit pada Ekspresi Majemuk dan Campuran</strong></summary>
-
-**Catatan:** Bab ini menerapkan aturan rantai, hasil kali, dan hasil bagi pada ekspresi yang mengikat dua peubah tanpa bentuk eksplisit.
-
-</details>
-
-<details>
-<summary><strong>Bab 6: Titik Singular dan Geometri Kurva Implisit</strong></summary>
-
-**Catatan:** Bab ini mengenali titik pada kurva implisit yang turunannya tidak ada atau tidak tunggal, beserta bentuk geometrinya seperti simpul dan puncak tajam (cusp).
-
-</details>
-
-<details>
-<summary><strong>Bab 7: Audit Cabang Implisit: Titik Uji, Singularitas, dan Keluaran Baru</strong></summary>
-
-**Catatan:** Bab ini mengaudit relasi implisit yang cabangnya tidak tunggal: memilih cabang dari titik uji, menandai singularitas, dan menyusun keluaran periksa yang tidak selesai pada contoh dasar, dengan dasar diferensiasi dan rumus invers diterima dari Buku 04 Bab 9 sampai Bab 10.
-
-</details>
-
-<details>
-<summary><strong>Bab 8: Cabang Utama Invers Trigonometri dan Pemilihannya</strong></summary>
-
-**Catatan:** Bab ini memilih cabang utama arcsin, arccos, dan arctan dengan logika pemisahan cabang yang sama seperti fungsi invers lain.
-
-</details>
-
-<details>
-<summary><strong>Bab 9: Turunan Fungsi Invers melalui Aturan Rantai</strong></summary>
-
-**Catatan:** Bab ini menurunkan rumus turunan invers umum dari persamaan f(g(x)) = x dan membuktikannya lewat aturan rantai. Pembuktian syarat invers serta analisis cabang yang tidak selesai pada contoh dasar Buku 04 Bab 10 digarap tuntas di sini, dengan batas: rumus invers dasar diterima dari sana.
-
-</details>
-
-<details>
-<summary><strong>Bab 10: Turunan Invers Trigonometri Dasar</strong></summary>
-
-**Catatan:** Bab ini mengembangkan turunan arcsin, arccos, dan arctan dari rumus invers umum beserta bentuk penyederhanaannya. Turunan invers trigonometri dibangun dari rumus invers umum yang sudah dibuktikan pada Bab 9, bukan dari pengantar Buku 04 Bab 10, sehingga batas perkenalan hitung tetap menjadi milik sana.
-
-</details>
-
-<details>
-<summary><strong>Bab 11: Turunan arccot, arcsec, dan arccsc</strong></summary>
-
-**Catatan:** Bab ini menghitung turunan arccot, arcsec, dan arccsc, membandingkan tanda hasilnya dengan kelompok dasar, serta menegaskan konvensi cabang dan pemakaian nilai mutlak pada turunan sekan invers.
-
-</details>
-
-<details>
-<summary><strong>Bab 12: Komposisi Berlapis dengan Fungsi Invers</strong></summary>
-
-**Catatan:** Bab ini menangani rantai komposisi yang memuat fungsi invers di tengah, termasuk penggabungan dengan aturan rantai biasa.
-
-</details>
-
-<details>
-<summary><strong>Bab 13: Aplikasi Turunan Invers dalam Persamaan Transenden</strong></summary>
-
-**Catatan:** Bab ini memakai turunan invers untuk menganalisis persamaan yang memuat logaritma, arktangen, dan eksponen.
-
-</details>
-
-<details>
-<summary><strong>Bab 14: Aplikasi Implisit dalam Model Fisika dan Ekonomi</strong></summary>
-
-**Catatan:** Bab ini memodelkan besaran yang saling terikat persamaan seperti kurva indiferen dan lintasan, lalu menurunkannya secara implisit.
-
-</details>
-
-<details>
-<summary><strong>Bab 15: Kekonkavan dan Titik Belok pada Kurva Implisit</strong></summary>
-
-**Catatan:** Bab ini menghitung turunan kedua persamaan implisit untuk menguji kecekungan dan menemukan titik belok kurva.
-
-</details>
-
-<details>
-<summary><strong>Bab 16: Turunan Implisit melalui Turunan Parsial</strong></summary>
-
-**Catatan:** Bab ini memperkenalkan rumus dy/dx = −(Fx/Fy) sebagai jalan pintas untuk persamaan F(x, y) = 0 dengan mendefinisikan turunan parsial Fx dan Fy secara lokal di bawah syarat F ∈ C¹ dan Fy ≠ 0, tanpa pembuktian panjang yang menjadi milik Buku 16 Bab 10. Batas: pratinjau yang menerima turunan parsial dari luar; definisi, sifat, dan pembuktian panjangnya dirujuk ke Buku 16 Bab 10 dan Buku 17.
-
-</details>
-
-<details>
-<summary><strong>Bab 17: Identitas Implisit dan Pembuktian Sifat Fungsi Invers</strong></summary>
-
-**Catatan:** Bab ini memakai diferensiasi implisit untuk membuktikan identitas dan sifat invers tanpa menuliskan invers secara eksplisit.
-
-</details>
-
-<details>
-<summary><strong>Bab 18: Kesalahan Umum Diferensiasi Implisit dan Turunan Invers</strong></summary>
-
-**Catatan:** Bab ini menghimpun kesalahan lazim seperti lupa menurunkan faktor peubah kedua dan salah memilih cabang invers.
-
-</details>
-
-<details>
-<summary><strong>Bab 19: Kasus Batas pada Fungsi Invers: Titik Ujung dan Asimtot</strong></summary>
-
-**Catatan:** Bab ini membahas perilaku invers di batas domainnya, termasuk asimtot yang mewarisi perilaku ujung fungsi asal.
-
-</details>
-
-<details>
-<summary><strong>Bab 20: Aplikasi Terpadu: Persamaan Implisit dalam Geometri dan Fisika</strong></summary>
-
-**Catatan:** Bab ini merangkum penggunaan implisit pada lingkaran, elips, dan besaran saling terikat dalam satu alur penyelesaian.
-
-</details>
-
-<details>
-<summary><strong>Bab 21: Studi Kasus: Memverifikasi Hasil Implisit dan Invers dengan Grafik</strong></summary>
-
-**Catatan:** Bab ini memeriksa hasil turunan implisit dan invers terhadap tampilan grafik untuk memastikan kebenaran tiap langkah. Spesifikasi kasus: satu kurva implisit tertentu beserta titik uji dan hasil periksa yang harus diserahkan.
-
-</details>
-
