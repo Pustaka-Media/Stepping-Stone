@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 13</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku “Aplikasi Integral pada Luas, Volume, dan Panjang Kurva” menguraikan 20 bab berikut: Bab 1 Luas Daerah antara Dua Kurva; Bab 2 Volume Benda Putar dengan Metode Cakram; Bab 3 Volume Benda Putar dengan Metode Cincin; Bab 4 Volume Benda Putar dengan Metode Selimut Silinder; Bab 5 Volume dengan Penampang Melintang; Bab 6 Pemilihan Metode Volume dan Peta Keputusan; Bab 7 Panjang Busur Kurva Kartesius; Bab 8 Panjang Busur Kurva Parametrik dan Polar; Bab 9 Luas Permukaan Benda Putar; Bab 10 Luas Daerah pada Kurva Parametrik dan Polar; Bab 11 Aplikasi Luas pada Denah dan Penampang Nyata; Bab 12 Aplikasi Volume pada Tangki dan Galian; Bab 13 Verifikasi Hasil: Uji Dimensi dan Uji Skala; Bab 14 Pendahuluan Integrasi Numerik untuk Luas dan Volume; Bab 15 Batas Cakupan: Apa yang Tidak Diselesaikan Integral Satu Peubah; Bab 16 Kesalahan Umum Batas Integral dan Arah Rotasi; Bab 17 Latihan Memilih Cakram, Cincin, Selimut, atau Penampang; Bab 18 Aplikasi Terpadu dalam Satu Masalah Perancangan; Bab 19 Tinjauan Terpadu Luas, Volume, dan Panjang; Bab 20 Studi Kasus: Proyek Perancangan Benda Putar. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 12 Integral Tak Wajar, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 06 pada rumpun 01 memuat grafik fungsi yang menjadi prasyarat pembacaan daerah.</p>
+<p><strong>Batas Cakupan:</strong> Buku “Aplikasi Integral pada Luas, Volume, dan Panjang Kurva” menguraikan 21 bab berikut: Bab 1 Luas Daerah antara Dua Kurva; Bab 2 Volume Benda Putar dengan Metode Cakram; Bab 3 Volume Benda Putar dengan Metode Cincin; Bab 4 Volume Benda Putar dengan Metode Selimut Silinder; Bab 5 Volume dengan Penampang Melintang; Bab 6 Pemilihan Metode Volume dan Peta Keputusan; Bab 7 Panjang Busur Kurva Kartesius; Bab 8 Panjang Busur Kurva Parametrik dan Polar; Bab 9 Luas Permukaan Benda Putar; Bab 10 Luas Daerah pada Kurva Parametrik dan Polar; Bab 11 Aplikasi Luas pada Denah dan Penampang Nyata; Bab 12 Aplikasi Volume pada Tangki dan Galian; Bab 13 Verifikasi Hasil: Uji Dimensi dan Uji Skala; Bab 14 Pendahuluan Integrasi Numerik untuk Luas dan Volume; Bab 15 Batas Cakupan: Apa yang Tidak Diselesaikan Integral Satu Peubah; Bab 16 Kesalahan Umum Batas Integral dan Arah Rotasi; Bab 17 Latihan Memilih Cakram, Cincin, Selimut, atau Penampang; Bab 18 Aplikasi Terpadu dalam Satu Masalah Perancangan; Bab 19 Tinjauan Terpadu Luas, Volume, dan Panjang; Bab 20 Studi Kasus: Proyek Perancangan Benda Putar; Bab 21 Latihan Terpadu Bangun Gabungan. Kedua puluh satu bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 12 Integral Tak Wajar, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 06 pada rumpun 01 memuat grafik fungsi yang menjadi prasyarat pembacaan daerah.</p>
 
 <details>
 <summary><h2>Bab 1: Luas Daerah antara Dua Kurva</h2></summary>
@@ -3417,6 +3417,181 @@
   <p>Subbab ini menutup Bab 20 dan seluruh Buku 13 serta mengarahkan ke Buku 14. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.1 perubahan model.</p>
   <h4>Kesalahan umum</h4>
   <p>Mempertahankan model yang gagal uji agar hasil lama tetap dipakai, sehingga laporannya menyesatkan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 21: Latihan Terpadu Bangun Gabungan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini memakai seluruh alat buku pada bangun yang tersusun dari beberapa bagian. Setiap bagian dihitung dengan alatnya sendiri, lalu hasilnya digabungkan dan diperiksa bersama.</p>
+
+  <details>
+  <summary><h3>A. Membaca bangun gabungan sebagai beberapa bagian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah bangun gabungan menjadi bagian yang masing-masing dapat dihitung, lalu menetapkan alat setiap bagian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas antarbagian sebagai titik pemecah</li>
+    <li>Alat setiap bagian ditetapkan terpisah</li>
+    <li>Contoh bangun berbentuk tabung dengan kerucut di atasnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bangun gabungan dipecah pada batas antarbagian, dan setiap bagian memakai alatnya sendiri. Pemecahan itu mencegah pemaksaan satu rumus pada seluruh bangun.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai batas antarbagian, lalu tetapkan alat setiap bagian, kemudian hitung bergiliran, misalnya tabung dengan kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bangun berupa tabung dengan kerucut di atasnya memakai cakram pada tabung dan penampang pada kerucut. Latihan: pecah bangun berbentuk dua kerucut terpancung yang bertemu pada bagian tengahnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bangun dengan bagian yang saling menembus; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi langkah pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.2 bangun gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu rumus pada seluruh bangun gabungan, sehingga salah satu bagian terhitung keliru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Volume bangun gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung volume bangun gabungan, lalu memastikan tidak ada bagian yang terhitung dua kali.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penjumlahan volume bagian</li>
+    <li>Pemeriksaan pada batas antarbagian</li>
+    <li>Contoh tabung dengan kerucut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume bangun gabungan adalah jumlah volume bagiannya. Pemeriksaan pada batas antarbagian memastikan tidak ada bagian yang terhitung dua kali atau terlewat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung volume setiap bagian, lalu periksa batasnya, kemudian jumlahkan, misalnya tabung dengan kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung berjari-jari 1 m dan tinggi 3 m dengan kerucut setinggi 2 m di atasnya bervolume 3π + 2π/3, yaitu sekitar 11,52 m³. Latihan: hitung volume tabung berjari-jari 2 m dan tinggi 2 m dengan kerucut setinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bagian yang bertumpang tindih; bentuk itu memerlukan pengurangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 2 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.2 volume gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan bagian tanpa memeriksa batasnya, sehingga bagian yang berimpit terhitung dua kali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Luas permukaan bangun gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung luas permukaan bangun gabungan, lalu mengecualikan bidang yang saling menempel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Permukaan luar saja yang dihitung</li>
+    <li>Bidang tempel sebagai pengurang</li>
+    <li>Contoh tabung dengan kerucut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas permukaan bangun gabungan hanya menghitung permukaan luar. Bidang tempat dua bagian menempel tidak termasuk, dan pengurangan itu harus dilakukan secara sadar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung permukaan setiap bagian, lalu kurangkan bidang tempelnya, kemudian jumlahkan, misalnya tabung dengan kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung dengan kerucut di atasnya mengurangi luas lingkaran penutup tabung dan alas kerucut yang berimpit. Latihan: hitung permukaan untuk tabung dengan dua kerucut di kedua ujungnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sambungan yang tidak rapat; bentuk itu menjadi bahan pekerjaan teknik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 9 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 permukaan gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan seluruh permukaan bagian, sehingga bidang tempel terhitung sebagai permukaan luar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Panjang garis pada bangun gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung panjang garis pada bangun gabungan, lalu memecahnya menurut bagian yang dilalui.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garis yang melintasi beberapa bagian</li>
+    <li>Pemecahan menurut batas bagian</li>
+    <li>Contoh garis pelukis kerucut dan sisi tabung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis pada bangun gabungan dipecah menurut bagian yang dilaluinya. Setiap bagian dihitung dengan alatnya sendiri, dan hasilnya dijumlahkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah garisnya, lalu hitung setiap bagian, kemudian jumlahkan, misalnya garis pelukis dan sisi tabung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: garis yang menuruni kerucut setinggi 2 m dan berjari-jari 1 m lalu menyusuri tabung 3 m berpanjang √5 + 3 meter. Latihan: hitung panjang garis untuk kerucut berjari-jari 3 m dan tinggi 4 m dengan tabung 2 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas garis yang melilit permukaan; bentuk itu memerlukan perhitungan tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab B dan Bab 18 Subbab D. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.4 garis pada bangun gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung garis lurus tanpa memecahnya, sehingga bagian yang melengkung terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemeriksaan hasil bangun gabungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil bangun gabungan melalui uji skala dan kubikasi kasar, lalu menafsirkan selisihnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji skala pada seluruh bangun</li>
+    <li>Kubikasi kasar dari balok pembatas</li>
+    <li>Contoh tabung dengan kerucut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil bangun gabungan diperiksa dengan uji skala dan kubikasi kasar. Kedua pemeriksaan itu menangkap kekeliruan yang berasal dari satu bagian saja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jalankan uji skalanya, lalu hitung kubikasi kasarnya, kemudian bandingkan hasilnya, misalnya tabung dengan kerucut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: volume 11,52 m³ untuk tabung dengan kerucut masih di bawah balok pembatas berjari-jari 1 m dan tinggi 4 m, yaitu sekitar 12,57 m³. Latihan: periksa hasil untuk tabung berjari-jari 2 m dengan kerucut setinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C serta Bab 13 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 pemeriksaan gabungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil yang melebihi balok pembatasnya tanpa memeriksa bagian yang keliru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: bangun gabungan yang sebagian permukaannya tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani bangun gabungan yang sebagian permukaannya tertutup, lalu menyatakan bagian yang tidak dihitung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Permukaan yang menempel pada bidang lain</li>
+    <li>Pernyataan batas pada laporan</li>
+    <li>Contoh bangun yang berdiri di atas alas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian permukaan bangun gabungan dapat tertutup oleh bidang lain, misalnya alas lantai. Bagian itu dinyatakan tidak dihitung, dan pernyataannya masuk ke laporan hasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bagian yang tertutup, lalu kecualikan, kemudian nyatakan pada laporan, misalnya bangun yang berdiri di atas alas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabung yang berdiri di atas lantai tidak menghitung luas alas bawahnya sebagai permukaan luar. Latihan: tentukan bagian yang dikecualikan pada kerucut yang diletakkan di atas meja.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bangun yang tertanam sebagian; bentuk itu memerlukan perhitungan bagian yang tersembunyi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 21 dan seluruh Buku 13. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 permukaan tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung seluruh permukaan tanpa mengecualikan bagian yang tertutup, sehingga bahannya terlalu banyak.</p>
 
   </details>
 

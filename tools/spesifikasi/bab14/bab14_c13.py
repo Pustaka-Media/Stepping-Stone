@@ -62,7 +62,7 @@ BAB = bab(
         "Contoh: kerucut terbalik berjari-jari puncak 2 m dan tinggi 4 m memerlukan kerja sekitar 164.201 joule untuk "
         "dipompa sampai permukaan atas. Latihan: hitung kerja untuk kerucut berjari-jari 1 m dan tinggi 3 m.",
         "Pembahasan tidak membahas bentuk tangki yang tidak sebangun; bentuk itu memerlukan fungsi luas tersendiri.",
-        "Subbab ini memakai Subbab B dan Bab 13 Bab 12.",
+        "Subbab ini memakai Subbab B dan Buku 13 Bab 12.",
         "Memakai jari-jari puncak untuk seluruh lapisan, sehingga kerjanya terlalu besar.",
         "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 pompa pada tangki berubah.",
     ),

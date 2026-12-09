@@ -2616,3 +2616,472 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 18: Aplikasi Terpadu Kerja, Massa, dan Rata-Rata dalam Satu Sistem</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatukan tiga besaran pada satu sistem. Satu benda sering menuntut lebih dari satu besaran, dan setiap besaran dihitung dengan modelnya sendiri dari penyajian yang sama.</p>
+
+  <details>
+  <summary><h3>A. Membaca satu sistem menjadi tiga besaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca satu sistem menjadi tiga besaran, lalu menetapkan model untuk masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sistem tangki sebagai contoh</li>
+    <li>Kerja, massa, dan rata-rata pada satu benda</li>
+    <li>Urutan pengerjaan yang hemat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu sistem dapat menuntut kerja, massa, dan nilai rata-rata sekaligus. Ketiganya dihitung dari penyajian yang sama, tetapi dengan model dan batas yang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama daftar besarannya, lalu tetapkan modelnya, kemudian hitung berurutan, misalnya sistem tangki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki berisi air dapat ditanyakan kerja pompanya, massa airnya, dan rata-rata tekanannya. Latihan: daftar tiga besaran untuk sistem pegas dengan beban.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kopel antar besaran; bentuk itu menjadi bahan buku lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab E dan menjadi langkah pertama. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 sistem terpadu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung satu besaran lalu memakainya untuk besaran lain yang sebenarnya menuntut model berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kerja dan massa pada sistem yang sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kerja dan massa pada sistem yang sama, lalu memeriksa keduanya dengan besaran pembanding.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Massa sebagai dasar berat</li>
+    <li>Kerja sebagai berat lapisan dikali jarak angkat</li>
+    <li>Contoh tangki silinder</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Massa dan kerja pada sistem yang sama saling terkait karena berat adalah massa dikali percepatan gravitasi. Pemeriksaan massa membantu memeriksa kerja yang dihitung darinya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung massanya, lalu hitung kerjanya, kemudian periksa keduanya, misalnya tangki silinder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki silinder berjari-jari 1 m dan tinggi 4 m berisi air bermassa sekitar 12.566 kg dan memerlukan kerja pompa sekitar 246.301 joule. Latihan: hitung massa dan kerja untuk tangki berjari-jari 2 m dan tinggi 3 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kerja oleh pompa berdaya tetap; bentuk itu menjadi bahan pelajaran fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 13 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 sistem terpadu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kerja tanpa massa, sehingga berat lapisan fluida tidak pernah ditentukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kerja dan nilai rata-rata pada sistem yang sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kerja dan nilai rata-rata pada sistem yang sama, lalu menjelaskan perbedaan batasnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas kerja mengikuti jarak angkat</li>
+    <li>Batas rata-rata mengikuti selang fungsi</li>
+    <li>Contoh laju aliran dan kerja pompa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kerja dan nilai rata-rata memakai batas yang berbeda walaupun penyajiannya sama. Kerja mengikuti jarak atau waktu pengangkatan, sedangkan rata-rata mengikuti selang fungsi yang dirata-ratakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan batas kerjanya, lalu tetapkan batas rata-ratanya, kemudian hitung keduanya, misalnya laju aliran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja pompa memakai batas ketinggian tangki, sedangkan rata-rata laju aliran memakai batas waktu. Latihan: tentukan kedua batas untuk sistem pengisian tangki.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sistem yang batasnya saling bergantung; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab D. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 batas pada sistem terpadu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas kerja untuk nilai rata-rata, sehingga rata-ratanya tidak sesuai fungsi yang dirata-ratakan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun laporan tiga besaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan tiga besaran, lalu menyatakan asumsi dan satuan setiap hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan setiap besaran</li>
+    <li>Asumsi model yang dipakai</li>
+    <li>Contoh laporan sistem tangki</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan tiga besaran mencantumkan satuan, asumsi, dan hasil pemeriksaan setiap besaran. Kelengkapan itu membuat laporan dapat diperiksa ulang tanpa menebak model yang dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun daftar besarannya, lalu tuliskan satuan dan asumsinya, kemudian cantumkan pemeriksaannya, misalnya sistem tangki.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan tangki mencantumkan massa air, kerja pompa, dan rata-rata tekanan beserta satuannya. Latihan: susun laporan untuk sistem pegas dengan beban.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas format laporan teknik; yang dilatih adalah kelengkapan isinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi langkah penutup. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 laporan besaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan angka tanpa satuan dan asumsi, sehingga hasilnya tidak dapat diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: besaran yang saling bergantung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali besaran yang saling bergantung pada satu sistem, lalu menyusun urutan pengerjaan yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hasil satu besaran menjadi masukan besaran lain</li>
+    <li>Urutan pengerjaan yang benar</li>
+    <li>Contoh massa air yang menentukan kerja pompa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian besaran menjadi masukan bagi besaran lain, misalnya massa air yang menentukan berat lapisan pada kerja pompa. Urutan pengerjaannya harus mengikuti ketergantungan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun urutan ketergantungannya, lalu hitung dari besaran dasar, kemudian lanjutkan, misalnya massa air pada kerja pompa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: massa air dihitung lebih dahulu, baru kerja pompa dihitung dari berat lapisannya. Latihan: susun urutan untuk sistem pelat yang ditanyakan massa dan pusat massanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sistem dengan ketergantungan melingkar; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi jembatan ke Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 besaran bergantung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung besaran turunan lebih dahulu, sehingga masukan yang benar belum tersedia.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Tinjauan Terpadu Besaran Kumulatif</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh alat buku menjadi satu pandangan. Yang dilatih adalah membaca besaran, memilih model, dan memeriksa hasil dalam satu alur yang utuh.</p>
+
+  <details>
+  <summary><h3>A. Pola umum besaran kumulatif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan pola umum besaran kumulatif, lalu menerapkannya pada tiga besaran berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju atau sebaran sebagai integran</li>
+    <li>Panjang atau luas sebagai pengali</li>
+    <li>Contoh kerja, massa, dan rata-rata</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua besaran dalam buku ini mengikuti satu pola: sebaran atau laju dijumlahkan pada selangnya, dengan panjang atau luas sebagai pengali. Pola itu memudahkan perpindahan antar besaran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali sebaran atau lajunya, lalu tentukan pengalinya, kemudian susun integralnya, misalnya tiga besaran berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja memakai gaya sebagai laju terhadap jarak, massa memakai kepadatan sebagai laju terhadap panjang. Latihan: susun pola untuk nilai rata-rata.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas besaran yang tidak berbentuk kumulatif; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 14. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 pola besaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memandang setiap besaran sebagai rumus terpisah, sehingga polanya tidak terlihat dan mudah tertukar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pemeriksaan tiga tingkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil besaran pada tiga tingkat, lalu menyusun urutan pemeriksaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan, skala, dan kewajaran angka</li>
+    <li>Urutan dari cepat ke lambat</li>
+    <li>Contoh pemeriksaan kerja pompa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan besaran dilakukan bertingkat: satuan paling cepat, lalu skala, lalu kewajaran angka. Urutan itu menangkap sebagian besar kekeliruan dengan biaya kecil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuannya, lalu periksa skalanya, kemudian periksa kewajaran angkanya, misalnya kerja pompa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerja pompa yang bersatuan newton langsung tertangkap pada tingkat pertama. Latihan: periksa hasil massa pelat dengan tiga tingkat itu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui perangkat lunak; pola ini dirancang untuk perhitungan tangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 17 Subbab A sampai C dan menjadi patokan pemeriksaan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 tiga tingkat pemeriksaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa kewajaran angka lebih dahulu, sehingga kekeliruan satuan yang mudah terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan yang paling mahal dan penangkalnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali kekeliruan yang paling mahal, lalu menyebutkan penangkal masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan tidak selaras, jarak angkat seragam, dan momen tanpa lengan</li>
+    <li>Penangkal: penyelarasan, uji dua titik, dan pemeriksaan lengan</li>
+    <li>Contoh pekerjaan yang berputar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kekeliruan pada satuan, jarak angkat, dan lengan momen paling mahal karena mengubah hasil secara menyeluruh. Penangkalnya sederhana dan dapat dijalankan sebelum perhitungan panjang dimulai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali kekeliruannya, lalu jalankan penangkalnya, kemudian hitung, misalnya pekerjaan yang berputar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jarak angkat yang dipakai seragam membuat kerja pompa terlalu besar dan sulit dilacak setelah perhitungan. Latihan: tentukan penangkal untuk momen tanpa lengan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas daftar lengkap kekeliruan; daftar itu sudah ada pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 15 Subbab A sampai G dan menjadi ringkasan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 kekeliruan mahal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang perhitungan tanpa memperbaiki sumber kekeliruannya, sehingga hasilnya tetap salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Meninjau kembali soal yang tampak sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meninjau kembali soal sederhana, lalu menemukan hal yang terlewat pada pandangan pertama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh gaya tetap dan pegas</li>
+    <li>Peran titik acuan yang tidak disebut</li>
+    <li>Pemeriksaan ulang yang menghasilkan koreksi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal yang tampak sederhana sering menyembunyikan asumsi titik acuan atau satuan yang tidak disebut. Peninjauan ulang dengan pertanyaan yang tepat menemukan asumsi itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tanyakan titik acuannya, lalu tanyakan satuannya, kemudian tanyakan batasnya, misalnya soal pegas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: soal pegas yang tidak menyebut posisi setimbang menuntut asumsi yang dinyatakan lebih dahulu. Latihan: tinjau soal kerja yang tidak menyebut arah gaya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal yang datanya memang tidak lengkap; bentuk itu memerlukan asumsi tertulis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan peninjauan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 peninjauan soal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima jawaban pandangan pertama tanpa meninjau asumsi yang tidak disebut pada soal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: besaran yang hasilnya nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bagaimana besaran dapat bernilai nol, lalu membedakan nol yang sah dari nol yang keliru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kerja nol pada perpindahan tegak lurus gaya</li>
+    <li>Massa nol pada batas yang berimpit</li>
+    <li>Pemeriksaan melalui model dan batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil nol dapat sah, misalnya kerja oleh gaya yang tegak lurus perpindahan, atau keliru, misalnya batas integral yang berimpit. Pembedaan keduanya menuntut pemeriksaan model dan batasnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa modelnya, lalu periksa batasnya, kemudian tafsirkan hasil nol, misalnya kerja atau massa.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gaya yang tegak lurus perpindahan memberi kerja nol yang sah. Latihan: periksa hasil nol pada massa pelat dengan batas 1 sampai 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas besaran yang memang dapat nol pada seluruh sistem; bentuk itu jarang dan harus diperiksa tersendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 19 dan menjadi jembatan ke Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 hasil nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil nol sebagai jawaban sah tanpa memeriksa batas dan modelnya.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Studi Kasus: Menghitung Kerja, Massa, dan Rata-Rata dari Pengukuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menutup buku dengan kasus yang dimulai dari data pengukuran, bukan dari rumus. Setiap kasus menuntut pemilihan model, penaksiran numerik, dan pernyataan ketelitian.</p>
+
+  <details>
+  <summary><h3>A. Kasus 1: kerja dari tabel gaya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir kerja dari tabel gaya, lalu menyatakan ketelitian taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gaya terukur pada beberapa jarak</li>
+    <li>Aturan trapesium sebagai alat</li>
+    <li>Contoh lima titik pengukuran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gaya yang hanya tersedia sebagai tabel tidak dapat diintegralkan secara eksak. Kerjanya ditaksir dengan aturan trapesium, dan ketelitiannya dinyatakan melalui perbandingan dua kerapatan titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun tabelnya, lalu terapkan aturan trapesium, kemudian periksa ketelitiannya, misalnya lima titik pengukuran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gaya 0 N, 5 N, 10 N, 15 N, dan 20 N pada jarak 0, 1, 2, 3, dan 4 m memberi kerja taksiran 40 J. Latihan: taksir kerja untuk gaya 0 N, 4 N, 8 N, 12 N pada jarak 0, 2, 4, 6 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pencocokan kurva melalui regresi; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab F dan Bab 17 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.4 kerja dari data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap gaya tetap di antara dua titik, sehingga taksirannya menyimpang pada data yang melengkung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kasus 2: massa kawat dari pengukuran kepadatan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir massa kawat dari pengukuran kepadatan, lalu memeriksa hasilnya dengan massa jenis bahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kepadatan terukur pada beberapa titik</li>
+    <li>Penaksiran integral kepadatan</li>
+    <li>Pemeriksaan melalui massa jenis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kepadatan yang terukur pada beberapa titik ditaksir integralnya untuk memperoleh massa. Pemeriksaan melalui massa jenis bahan menangkap kekeliruan satuan lebih awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun data kepadatannya, lalu taksir integralnya, kemudian periksa dengan massa jenisnya, misalnya kawat baja.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan 2, 3, 4, dan 5 gram per sentimeter pada jarak 0, 10, 20, dan 30 cm memberi massa taksiran 105 gram. Latihan: taksir massa untuk kepadatan 1, 2, 3 gram per sentimeter pada jarak 0, 10, dan 20 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ketidakpastian pengukuran secara formal; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab B dan Bab 17 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.4 massa dari data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu pengukuran kepadatan untuk seluruh kawat, sehingga massanya menyimpang jauh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kasus 3: kerja memompa dengan tangki yang diukur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kerja memompa dari ukuran tangki yang diukur, lalu memeriksa hasilnya melalui energi potensial.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ukuran tangki dari pengukuran</li>
+    <li>Jari-jari sebagai fungsi ketinggian</li>
+    <li>Pemeriksaan melalui energi potensial</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangki yang diukur pada beberapa ketinggian memberi jari-jari sebagai fungsi ketinggian. Kerja pompanya dihitung dari fungsi itu dan diperiksa melalui energi potensial seluruh isi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun jari-jari sebagai fungsi ketinggian, lalu hitung kerjanya, kemudian periksa dengan energi potensial, misalnya tangki terukur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki dengan jari-jari 1 m pada dasar dan 1,5 m pada ketinggian 3 m memerlukan kerja yang dihitung dari jari-jari linear. Latihan: susun jari-jari untuk tangki berjari-jari 1 m di dasar dan 2 m di ketinggian 4 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ketebalan dinding tangki; bentuk itu diabaikan pada model sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 13 Subbab C dan Bab 17 Subbab D. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 tangki terukur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jari-jari dasar untuk seluruh tangki, sehingga kerjanya terlalu kecil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kasus 4: nilai rata-rata dari data laju</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai rata-rata dari data laju yang terukur, lalu menafsirkannya sebagai laju tetap setara.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju terukur pada beberapa waktu</li>
+    <li>Rata-rata dari taksiran integral</li>
+    <li>Tafsiran laju tetap setara</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rata-rata dari data laju dihitung dari taksiran integralnya dibagi panjang waktu. Hasilnya ditafsirkan sebagai laju tetap yang menghasilkan total sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama taksir totalnya, lalu bagi dengan panjang waktunya, kemudian tafsirkan, misalnya data laju aliran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 4, 6, 8, dan 10 liter per menit pada menit 0, 1, 2, dan 3 memberi rata-rata taksiran 7 liter per menit. Latihan: hitung rata-rata untuk laju 2, 4, 6 liter per menit pada menit 0, 1, dan 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ketidakpastian data; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 8 Subbab D dan Bab 10 Subbab A. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.5 rata-rata dari data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil laju terbesar sebagai rata-ratanya, sehingga totalnya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyusun laporan dari pengukuran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan dari data pengukuran, lalu menyatakan model, satuan, dan ketelitiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model yang dipilih dari data</li>
+    <li>Satuan dan ketelitian setiap hasil</li>
+    <li>Contoh laporan singkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan dari pengukuran menyebut model yang dipilih, satuan hasil, dan ketelitiannya. Tanpa ketelitian, angka hasil taksiran tampak lebih tepat daripada datanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan modelnya, lalu satuan dan ketelitiannya, kemudian hasilnya, misalnya laporan kerja dari data.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laporan kerja dari lima titik pengukuran mencantumkan taksiran 40 J dengan ketelitian dua angka. Latihan: susun laporan untuk massa kawat dari data kepadatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas format laporan laboratorium; yang dilatih adalah kelengkapan isinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 17 Subbab A sampai D dan Bab 18 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §6.5 laporan pengukuran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hasil taksiran dengan banyak angka, sehingga ketelitian yang sebenarnya tidak terbaca.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: data yang tidak mendukung model</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menutup kasus ketika data tidak mendukung model, lalu menyatakan batas hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Data yang tidak monoton</li>
+    <li>Model yang dipaksakan pada data</li>
+    <li>Pernyataan batas yang jujur</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian data tidak mendukung model yang diinginkan, misalnya karena tidak monoton atau terlalu jarang. Menyatakan batas hasilnya lebih jujur daripada memaksakan model yang tidak sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa polanya, lalu bandingkan dengan syarat modelnya, kemudian nyatakan batasnya, misalnya data tidak monoton.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: data yang naik turun tidak mendukung model kepadatan yang menurun monoton. Latihan: periksa syarat model pada data gaya yang berayun.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan model melalui uji statistik; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 20 dan seluruh Buku 14 serta mengarahkan ke Buku 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.6 data tidak mendukung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan model pada data yang tidak mendukungnya, sehingga laporannya menyesatkan.</p>
+
+  </details>
+
+</details>

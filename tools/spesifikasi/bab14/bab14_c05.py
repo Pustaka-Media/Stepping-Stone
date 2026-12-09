@@ -65,7 +65,7 @@ BAB = bab(
         "Contoh: kawat berbentuk kurva dengan kepadatan tetap 2 g/cm sepanjang 10 cm bermassa 20 g. Latihan: susun integral "
         "massa kawat berbentuk parabola.",
         "Pembahasan tidak membahas penurunan rumus unsur panjang; rumus itu sudah dibahas pada Buku 13 Bab 7.",
-        "Subbab ini memakai Subbab A dan Bab 13 Bab 7.",
+        "Subbab ini memakai Subbab A dan Buku 13 Bab 7.",
         "Memakai dx sebagai panjang potongan pada kawat melengkung, sehingga massanya terlalu kecil.",
         "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 massa kawat melengkung.",
     ),

@@ -62,7 +62,7 @@ BAB = bab(
         "Contoh: pelat antara y = x dan y = x² dengan kepadatan tetap 1 bermassa 1/6 gram. Latihan: hitung massa pelat "
         "antara y = x² dan y = 4 dengan kepadatan tetap 2.",
         "Pembahasan tidak membahas pelat yang batasnya berpotongan di dalam selang; bentuk itu memerlukan pemecahan.",
-        "Subbab ini memakai Subbab B dan Bab 13 Bab 1.",
+        "Subbab ini memakai Subbab B dan Buku 13 Bab 1.",
         "Memakai satu kurva sebagai panjang jalur, sehingga massa pelat terlalu besar.",
         "Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.4 massa pelat berbatas kurva.",
     ),
