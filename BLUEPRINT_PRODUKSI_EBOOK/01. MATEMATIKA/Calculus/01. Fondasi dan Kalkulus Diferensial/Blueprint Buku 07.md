@@ -1062,3 +1062,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 8: Cabang Utama Invers Trigonometri dan Pemilihannya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan cabang utama arcsin, arccos, dan arctan dengan logika pemisahan cabang yang sama seperti fungsi invers lain, yaitu memilih satu selang tempat fungsi asalnya satu-satu. Pemilihan itu bukan kesepakatan sewenang-wenang, melainkan akibat dari kebutuhan agar nilai inversnya tunggal.</p>
+
+  <details>
+  <summary><h3>A. Masalah banyak nilai pada invers trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa sin, cos, dan tan tidak memiliki invers pada seluruh domainnya, lalu menyebut akibatnya pada penulisan nilai invers.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat periodik yang membuat setiap keluaran muncul berkali-kali</li>
+    <li>Contoh sin(π/6) = sin(5π/6) = 0,5 sebagai sumber banyak nilai</li>
+    <li>Kebutuhan memilih satu jawaban agar invers menjadi fungsi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak nilai adalah keadaan ketika satu keluaran fungsi trigonometri berasal dari tak hingga banyak masukan. Akibatnya inversnya tidak dapat ditulis sebagai fungsi tanpa pembatasan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tunjukkan dua masukan berbeda yang menghasilkan keluaran sama, lalu jelaskan bahwa invers harus memilih satu di antaranya, kemudian tetapkan perlunya pembatasan domain, misalnya sin(π/6) = sin(5π/6) = 0,5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x = 0,5 dipenuhi x = π/6, 5π/6, 13π/6, dan seterusnya, sehingga penulisan arcsin(0,5) harus menunjuk satu nilai saja. Latihan: sebutkan tiga nilai x yang memenuhi cos x = 0,5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang sifat periodik yang sudah dibahas pada Buku 02 Bab 14; di sini yang ditekankan adalah akibatnya pada invers.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 masalah banyak nilai pada invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan arcsin(0,5) = π/6 + 2kπ sebagai jawaban tunggal, padahal bentuk itu memuat tak hingga nilai sehingga bukan fungsi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Selang cabang utama arcsin dan arccos</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebut selang cabang utama arcsin dan arccos beserta daerah hasilnya, lalu memakainya untuk menghitung nilai invers.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cabang utama arcsin pada [−π/2, π/2] dengan daerah hasil yang sama</li>
+    <li>Cabang utama arccos pada [0, π] dengan daerah hasil [0, π]</li>
+    <li>Contoh arcsin(0,5) = π/6 dan arccos(0,5) = π/3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cabang utama adalah selang pilihan tempat fungsi trigonometri satu-satunya yang dipakai untuk mendefinisikan inversnya. Untuk arcsin selangnya [−π/2, π/2], dan untuk arccos selangnya [0, π].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan nilai sinus atau kosinus yang diberikan, lalu cari sudut di dalam selang cabang utama yang menghasilkan nilai itu, kemudian tuliskan hasilnya, misalnya arcsin(0,5) = π/6 karena π/6 berada di [−π/2, π/2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arcsin(−0,5) = −π/6 sedangkan arccos(−0,5) = 2π/3, karena masing-masing dipilih di dalam selang cabang utamanya. Latihan: hitung arcsin(√2/2) dan arccos(−1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan sifat-sifat lanjut fungsi invers trigonometri seperti identitas jumlah; identitas itu dibahas sejauh diperlukan pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 selang cabang utama invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab arccos(0,5) dengan −π/3 karena itu juga bernilai kosinus 0,5, padahal nilai itu di luar selang cabang utama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Selang cabang utama arctan dan batasnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyebut cabang utama arctan beserta batas nilai di kejauhan, lalu menjelaskan mengapa batas itu berupa asimtot.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cabang utama arctan pada (−π/2, π/2) dengan daerah hasil yang sama</li>
+    <li>Batas arctan menuju ±π/2 ketika x menuju ±∞</li>
+    <li>Contoh arctan(1) = π/4 dan arctan(−√3) = −π/3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cabang utama arctan adalah selang (−π/2, π/2), yaitu selang tempat tangen naik tegas dari −∞ ke ∞. Karena tangen tidak pernah mencapai ±π/2, nilai arctan hanya mendekati kedua batas itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari sudut di dalam (−π/2, π/2) yang tangennya sama dengan nilai yang diberikan, lalu tuliskan hasilnya, kemudian periksa tanda hasilnya sesuai tanda masukannya, misalnya arctan(1) = π/4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arctan(1000) ≈ 1,5698 yang sangat dekat ke π/2 ≈ 1,5708 tetapi tidak pernah mencapainya. Latihan: hitung arctan(0) dan arctan(−1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang sifat asimtot fungsi tangen yang sudah dibahas pada Buku 02 Bab 14; batas nilai arctan di sini dipakai sebagai bahan pemeriksaan grafik pada Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B sebagai pembanding dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §0.4 cabang utama arctan dan batasnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan arctan(∞) = π/2 sebagai nilai yang dicapai, padahal nilai itu hanya didekati sehingga grafiknya berasimtot.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca nilai invers trigonometri pada segitiga dan lingkaran satuan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca nilai invers trigonometri melalui segitiga siku-siku dan lingkaran satuan, lalu memeriksa kesesuaiannya dengan selang cabang utama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan arcsin sebagai sudut dalam segitiga siku-siku</li>
+    <li>Pemeriksaan melalui lingkaran satuan untuk tanda sudut negatif</li>
+    <li>Contoh arcsin(3/5) sebagai sudut dengan sisi depan 3 dan sisi miring 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembacaan geometri adalah cara menafsirkan nilai invers trigonometri sebagai sudut pada segitiga siku-siku atau pada lingkaran satuan. Cara ini memudahkan pemeriksaan tanda dan letak kuadran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar segitiga atau lingkaran satuan yang sesuai nilainya, lalu tandai sudutnya, kemudian periksa apakah sudut itu berada di selang cabang utama, misalnya arcsin(3/5) adalah sudut lancar dengan sin = 3/5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arcsin(3/5) ≈ 0,6435 rad ≈ 36,87 derajat, dan arccos(−3/5) ≈ 2,2143 rad ≈ 126,87 derajat karena berada di kuadran kedua. Latihan: baca arctan(3/4) melalui segitiga dan nyatakan dalam derajat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan ini hanya sebagai alat bantu; nilai tepatnya tetap ditulis dalam bentuk π atau dinyatakan sebagai perbandingan sisi, bukan sebagai desimal panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai perbandingan trigonometri Buku 02 Bab 14 dan menjadi bahan Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §1.5 penafsiran geometri nilai invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca arcsin(3/5) sebagai sudut di kuadran kedua, sehingga tandanya menjadi salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: nilai di luar daerah hasil fungsi asal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa arcsin(2) dan arccos(−1,5) tidak terdefinisi, lalu membedakannya dari nilai yang terdefinisi tetapi tidak lazim.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daerah hasil sin dan cos yang terbatas pada [−1, 1]</li>
+    <li>Contoh arcsin(2) yang tidak terdefinisi pada bilangan nyata</li>
+    <li>Pembedaan nilai tak terdefinisi dari nilai yang hanya sukar dihitung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai di luar daerah hasil adalah masukan yang tidak pernah dihasilkan fungsi asalnya. Karena sin dan cos hanya bernilai antara −1 dan 1, inversnya tidak terdefinisi untuk masukan di luar selang itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah masukan berada di dalam daerah hasil fungsi asal, lalu bila tidak nyatakan tidak terdefinisi, kemudian bila ya hitung seperti biasa, misalnya arcsin(2) tidak terdefinisi karena 2 > 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: arcsin(2) dan arccos(−1,5) tidak terdefinisi pada bilangan nyata, sedangkan arctan(2) terdefinisi karena daerah hasil tangen mencakup semua bilangan. Latihan: tentukan mana yang terdefinisi antara arccos(1,01) dan arctan(100).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memasukkan bilangan kompleks sebagai jawaban alternatif; seluruh pembahasan dibatasi pada bilangan nyata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menyiapkan turunan fungsi invers pada Bab 9. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.4 daerah hasil dan batas nilai invers trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan nilai arcsin(2) dengan membalik rumus, sehingga muncul sudut yang sinusnya tidak mungkin 2.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Turunan Fungsi Invers melalui Aturan Rantai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus turunan invers umum dari persamaan f(g(x)) = x dan membuktikannya lewat aturan rantai. Rumus itu menjadi induk bagi seluruh turunan invers yang dibahas pada bab-bab berikutnya, termasuk invers trigonometri.</p>
+
+  <details>
+  <summary><h3>A. Persamaan f(g(x)) = x sebagai titik tolak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai persamaan f(g(x)) = x untuk menurunkan hubungan antara turunan fungsi dan turunan inversnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat saling membatalkan antara f dan g = f⁻¹</li>
+    <li>Penurunan kedua ruas terhadap x dengan aturan rantai</li>
+    <li>Contoh f(x) = x³ dan g(x) = ∛x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan f(g(x)) = x menyatakan bahwa fungsi dan inversnya saling membatalkan. Turunannya menghasilkan hubungan antara f′ dan g′ yang berlaku di setiap titik dalam domain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan f(g(x)) = x, lalu turunkan kedua ruas terhadap x sehingga muncul f′(g(x))·g′(x) = 1, kemudian selesaikan g′(x), misalnya f(x) = x³ memberi 3g(x)² g′(x) = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk f(x) = x³ dan g(x) = ∛x diperoleh 3x^{2/3} g′(x) = 1 sehingga g′(x) = (1/3)x^{−2/3}. Latihan: tentukan g′ untuk f(x) = x⁵ dengan cara yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pembuktian aturan rantai yang sudah dibahas pada Buku 04 Bab 3; di sini aturan itu dipakai sebagai alat penurunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai syarat invers Bab 2 Subbab A dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 turunan fungsi invers melalui aturan rantai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan f(g(x)) = x sebagai f′(g′(x)) = 1, sehingga faktor turunan fungsi dalam hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rumus turunan invers umum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan rumus turunan invers umum beserta syarat keberlakuannya, lalu memakainya pada contoh sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus g′(x) = 1/f′(g(x)) dengan g = f⁻¹</li>
+    <li>Syarat f′(g(x)) tidak nol agar rumus berlaku</li>
+    <li>Contoh turunan ∛x dan turunan √(x + 2) yang diperoleh dari rumus itu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus turunan invers menyatakan bahwa turunan invers di x sama dengan kebalikan turunan fungsi asal di titik pasangannya, yaitu g′(x) = 1/f′(g(x)). Rumus ini menuntut f′ tidak nol di titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f′, lalu tentukan titik pasangan g(x), kemudian hitung kebalikan f′ di titik itu, misalnya untuk f(x) = x³ rumusnya memberi g′(x) = 1/(3g(x)²) = (1/3)x^{−2/3}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk f(x) = x² pada [0, ∞) diperoleh g′(x) = 1/(2√x), dan untuk f(x) = √(x + 2) diperoleh turunan inversnya 2x. Latihan: pakai rumus itu untuk f(x) = 2x + 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan rumus sekali lagi melalui limit; pembuktian melalui aturan rantai sudah cukup, dan pembuktian sifat invers yang lebih umum menjadi isi Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi induk rumus pada Bab 10 serta Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 rumus turunan fungsi invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus dengan memasukkan x langsung ke f′, bukan ke g(x), sehingga nilai turunannya berada di titik yang salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membaca rumus melalui kemiringan yang bersesuaian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan rumus turunan invers sebagai hubungan kemiringan pada dua titik yang bercermin, lalu memakainya untuk menaksir kemiringan invers dari grafik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan kemiringan di titik (a, b) pada f dan di (b, a) pada f⁻¹</li>
+    <li>Kemiringan yang saling berkebalikan, termasuk keadaan kemiringan nol</li>
+    <li>Contoh kemiringan f(x) = x² di (2, 4) dan kemiringan inversnya di (4, 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan bersesuaian adalah pasangan kemiringan pada titik yang saling bertukar koordinat. Kemiringan invers di (b, a) sama dengan kebalikan kemiringan f di (a, b).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik pada grafik f beserta kemiringannya, lalu tukar koordinatnya, kemudian hitung kebalikan kemiringan itu, misalnya f(x) = x² berkemiringan 4 di (2, 4) sehingga inversnya berkemiringan 1/4 di (4, 2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ berkemiringan 3 di (1, 1) sehingga inversnya berkemiringan 1/3 di titik yang sama. Latihan: tentukan kemiringan invers f(x) = √x di titik (2, 4) dengan cara ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan ini hanya memberi hubungan kemiringan, bukan rumus turunan; rumusnya tetap diperoleh dari Subbab B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memberi tafsiran geometri bagi Subbab B dan menjadi bahan pemeriksaan Bab 21. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §0.3 hubungan kemiringan fungsi dan inversnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan kemiringan invers sama dengan negatif kemiringan asal, padahal hubungannya adalah kebalikan, bukan lawan tanda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turunan invers pada titik dengan kemiringan nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan apa yang terjadi pada turunan invers ketika kemiringan fungsi asalnya nol, lalu menghubungkannya dengan garis singgung tegak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kemiringan asal nol yang membuat kebalikannya tidak berhingga</li>
+    <li>Contoh f(x) = x² di (0, 0) yang inversnya bergaris singgung tegak di titik asal</li>
+    <li>Kesimpulan bahwa invers tidak terturunkan di titik itu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan nol pada fungsi asal berarti garis singgungnya mendatar. Inversnya di titik pasangan menjadi tegak, sehingga turunannya tidak berhingga dan tidak terdefinisi di titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik tempat f′ = 0, lalu tentukan titik pasangannya pada invers, kemudian simpulkan sifatnya, misalnya f(x) = x² mempunyai f′(0) = 0 sehingga inversnya bergaris singgung tegak di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: invers x² pada [0, ∞), yaitu √x, tidak terturunkan di x = 0 karena garis singgungnya tegak. Latihan: tentukan titik tempat invers x³ tidak terturunkan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan keadaan itu; perilaku invers di titik ujung dan asimtotnya dibahas pada Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Bab 3 Subbab A, lalu menjadi bahan Bab 19. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 turunan invers di titik dengan kemiringan nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan invers tidak ada di titik dengan kemiringan nol, padahal inversnya tetap ada tetapi tidak terturunkan di sana.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang tidak satu-satu sehingga rumus invers tidak berlaku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika rumus turunan invers tidak dapat diterapkan, lalu menjelaskan cara memperbaikinya dengan pembatasan domain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan rumus pada fungsi tidak satu-satu sebagai sumber kesalahan</li>
+    <li>Perbaikan melalui pemilihan satu cabang</li>
+    <li>Contoh f(x) = x² pada seluruh garis bilangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus turunan invers hanya berlaku bila fungsinya satu-satu pada domain yang dibahas. Pada fungsi tidak satu-satu rumus itu hanya berlaku per cabang, dan cabangnya harus disebut lebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa ketersediaan invers melalui uji garis mendatar, lalu bila gagal batasi domainnya, kemudian terapkan rumus pada cabang terpilih, misalnya x² dibatasi pada [0, ∞) sebelum rumusnya dipakai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rumus invers untuk x² pada seluruh garis bilangan tidak bermakna karena dua cabang memberi turunan berlawanan tanda, sedangkan pada [0, ∞) hasilnya tunggal. Latihan: tentukan dua hasil berbeda bila rumus invers dipakai pada x² tanpa pembatasan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pemeriksaan satu-satu yang sudah dibahas pada Bab 2; di sini penekanannya pada akibatnya bagi keberlakuan rumus turunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menyiapkan penerapannya pada Bab 10 serta Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 keberlakuan rumus turunan invers.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus invers tanpa memeriksa syarat satu-satu, sehingga hasilnya hanya mewakili satu cabang yang tidak disebutkan.</p>
+
+  </details>
+
+</details>
