@@ -887,3 +887,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 7: Teorema Dasar Kalkulus Bagian Kedua: Penilaian melalui Antiturunan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberi cara menghitung integral tentu tanpa menjumlahkan potongan: cari antiturunan, lalu kurangkan nilainya di kedua batas. Cara inilah yang membuat integral tentu dapat dipakai sehari-hari.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan teorema dan penilaian batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung integral tentu melalui antiturunan dan pengurangan nilai di kedua batas, lalu memeriksa hasilnya dengan apitan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus penilaian ∫ₐᵇ f = F(b) − F(a)</li>
+    <li>Penulisan kurung siku pada batas</li>
+    <li>Contoh ∫₀¹ x² dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila F adalah antiturunan f pada selang yang memuat a dan b, nilai integral tentu sama dengan selisih nilai F di kedua batas. Konstanta integrasi tidak memengaruhi hasil karena saling menghapus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari antiturunannya, lalu hitung nilainya di batas atas dan bawah, kemudian kurangkan, misalnya x² menjadi x³/3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x² dx = 1/3 − 0 = 1/3, dan hasilnya berada di dalam apitan 0 ≤ nilai ≤ 1. Latihan: hitung ∫₁² x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membuktikan teorema; bukti lengkap menjadi bahan Buku 39 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab B dan Buku 09 Bab 4 dan menjadi alat hitung utama buku ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 teorema dasar bagian kedua.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan konstanta C pada hasil akhir integral tentu, sehingga nilainya tidak lagi berupa bilangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penilaian dengan tanda kurung siku dan urutan pengurangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan langkah penilaian secara lengkap, lalu menjelaskan akibat penukaran urutan pengurangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan: nilai di batas atas dikurangi nilai di batas bawah</li>
+    <li>Penukaran urutan mengubah tanda hasil</li>
+    <li>Contoh ∫₁³ (2x + 1) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengurangan dilakukan dengan urutan tetap, yaitu batas atas dikurangi batas bawah. Penukaran urutan menghasilkan negatif dari nilai yang benar, sehingga mudah dikenali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan antiturunannya, lalu substitusi batas atas, kemudian kurangkan hasil batas bawah, misalnya 2x + 1 menjadi x² + x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁³ (2x + 1) dx = (9 + 3) − (1 + 1) = 10. Latihan: hitung ∫₀² (3x² − 1) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penilaian dengan batas yang memuat parameter; bentuk itu dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan ketelitian. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.3 penilaian batas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan nilai batas atas dengan batas bawah secara tertukar, sehingga hasilnya negatif tanpa alasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memilih antiturunan yang paling sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih antiturunan tanpa konstanta, lalu menjelaskan mengapa pilihan itu tidak mengubah hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstanta saling menghapus pada selisih</li>
+    <li>Pemilihan bentuk antiturunan yang paling mudah</li>
+    <li>Contoh dua antiturunan berbeda pada ∫₀² 3x² dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap antiturunan memberi hasil yang sama pada penilaian batas, karena konstanta muncul di kedua nilai lalu saling menghapus. Karena itu, antiturunan dengan konstanta nol selalu cukup.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari antiturunan tanpa konstanta, lalu nilai di kedua batas, kemudian periksa hasilnya dengan antiturunan lain, misalnya x³ dan x³ + 7 pada 3x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀² 3x² dx = 8, baik memakai x³ maupun x³ + 7. Latihan: hitung ∫₁² 4x³ dx dengan dua antiturunan berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas antiturunan yang berbeda bentuk; kesetaraan bentuk sudah dibahas pada Buku 09 Bab 16 Subbab F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 16 dan menjadi penyederhanaan kerja. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §4.4 penilaian dengan antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membawa konstanta ke dalam penilaian lalu salah menghitung selisihnya, padahal konstanta itu selalu menghapus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menilai integral yang memerlukan penulisan ulang lebih dahulu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan integran sebelum mencari antiturunannya, lalu menilai hasilnya pada batas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan ulang bentuk akar dan pecahan</li>
+    <li>Pemecahan suku sebelum penilaian</li>
+    <li>Contoh ∫₁⁴ (√x + 1/x) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran belum siap dinilai karena bentuknya belum termasuk bentuk dasar. Penulisan ulang lebih dahulu membuat antiturunannya tersedia.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sederhanakan integran, lalu cari antiturunan, kemudian nilai di kedua batas, misalnya √x menjadi x^{1/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁⁴ (√x + 1/x) dx = (16/3 − 2/3) + (ln 4 − 0) = 14/3 + ln 4. Latihan: hitung ∫₁⁴ (x + √x) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integran yang memerlukan teknik lanjut; bentuk itu menjadi bahan Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Buku 09 Bab 14 dan menjadi latihan terpadu. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 penilaian setelah penyederhanaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai batas sebelum integran disederhanakan, sehingga antiturunannya sulit ditemukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penilaian yang melintasi titik tak kontinu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integral yang melintasi titik tak kontinu, lalu menyatakan bahwa teorema dasar tidak dapat langsung dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat antiturunan kontinu pada selang tertutup</li>
+    <li>Contoh 1/x² pada [−1, 1]</li>
+    <li>Tindakan: pecah selang atau tandai sebagai tak wajar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema dasar menuntut antiturunan yang kontinu pada seluruh selang. Bila selangnya melintasi titik tak kontinu, penilaian langsung memberi hasil yang menyesatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuan integran pada selang, lalu pecah selang bila perlu, kemudian nilai setiap bagian, misalnya 1/x² pada [−1, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penilaian langsung 1/x² pada [−1, 1] memberi −2, padahal integrannya positif sehingga hasilnya tidak mungkin. Latihan: jelaskan mengapa hasil itu salah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai integral tak wajar; bentuk itu menjadi bahan Buku 12 Bab 7 dan Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan paling penting pada buku ini. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.3 syarat teorema dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teorema pada selang yang memuat titik tak kontinu, sehingga hasilnya bertanda salah tanpa disadari.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Turunan Integral dengan Batas Bervariabel</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas teorema dasar bagian pertama ke batas yang berupa fungsi. Aturan rantai masuk ke dalam integral, dan hasilnya menjadi alat penting pada penurunan fungsi akumulasi yang rumit.</p>
+
+  <details>
+  <summary><h3>A. Batas atas berupa fungsi dan aturan rantai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan integral dengan batas atas fungsi, lalu menuliskan hasilnya secara lengkap.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus turunan ∫ₐ^{g(x)} f(t) dt</li>
+    <li>Faktor turunan batas g′(x)</li>
+    <li>Contoh turunan ∫₀^{x²} t³ dt</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila batas atasnya berupa fungsi, turunan integral sama dengan nilai integran di batas itu dikali turunan batasnya. Faktor kedua berasal dari aturan rantai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan integran di titik batas, lalu kalikan dengan turunan batasnya, kemudian sederhanakan, misalnya ∫₀^{x²} t³ dt berturunan 2x(x²)³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan ∫₀^{x²} t³ dt adalah 2x⁷. Latihan: turunkan ∫₁^{x³} √t dt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti aturan ini; bukti menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab B dan aturan rantai Buku 04 Bab 3. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 turunan integral dengan batas bervariabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan integran terhadap x alih-alih mengevaluasinya di batas, sehingga hasilnya tidak berkaitan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas bawah yang juga bervariabel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan integral dengan kedua batas bervariabel, lalu menjelaskan asal tanda negatif pada suku kedua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus dua batas bervariabel</li>
+    <li>Tanda negatif dari sifat batas terbalik</li>
+    <li>Contoh turunan ∫_{x}^{x²} t² dt</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila kedua batas bervariabel, turunannya adalah nilai integran di batas atas dikali turunan batas atas dikurangi nilai integran di batas bawah dikali turunan batas bawah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah menjadi dua suku, lalu beri tanda negatif pada suku batas bawah, kemudian sederhanakan, misalnya ∫_{x}^{x²} t² dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan ∫_{x}^{x²} t² dt adalah 2x(x²)² − x² = 2x⁵ − x². Latihan: turunkan ∫_{2x}^{3x} t dt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas yang berupa hasil kali fungsi; pola yang sama berlaku dengan aturan rantai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.4 dua batas bervariabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan kedua suku tanpa tanda negatif, sehingga hasilnya terlalu besar pada suku batas bawah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menggabungkan turunan integral dengan persamaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun persamaan yang memuat turunan integral, lalu menyelesaikannya untuk besaran yang dicari.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Turunan integral sebagai salah satu suku persamaan</li>
+    <li>Penyelesaian untuk titik yang memenuhi</li>
+    <li>Contoh F′(x) = 0 dengan F berupa fungsi akumulasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan integral sering muncul di dalam persamaan yang harus diselesaikan. Setelah diturunkan, persamaan itu menjadi persamaan aljabar biasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan integralnya, lalu susun persamaannya, kemudian selesaikan, misalnya F′(x) = 0 pada ∫₁ˣ (t − 2) dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila F(x) = ∫₁ˣ (t − 2) dt, maka F′(x) = x − 2 sehingga titik stasionernya x = 2. Latihan: cari titik stasioner ∫₀ˣ (t² − 4) dt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggolongan titik stasioner; hal itu menjadi bahan Buku 05 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan pertama bab ini. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §4.4 persamaan dengan fungsi akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan persamaan sebelum menurunkan integralnya, sehingga peubahnya tercampur di dalam integral.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sifat kemonotonan fungsi akumulasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan selang naik dan turun fungsi akumulasi dari tanda integrannya, lalu memeriksanya pada contoh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda integran menentukan arah fungsi akumulasi</li>
+    <li>Titik nol integran sebagai titik balik</li>
+    <li>Contoh fungsi akumulasi dari integran kuadrat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi akumulasi naik ketika integrannya positif dan turun ketika integrannya negatif. Sifat ini dibaca langsung dari tanda integran tanpa menghitung antiturunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan tanda integran, lalu tentukan arah fungsi akumulasi, kemudian tandai titik baliknya, misalnya integran t² − 4 berganti tanda di ±2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi akumulasi dari t² − 4 naik di luar selang (−2, 2) dan turun di dalamnya. Latihan: tentukan selang naik fungsi akumulasi dari t − 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kecekungan fungsi akumulasi; sifat itu mengikuti turunan kedua integran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bekal pemetaan grafik. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.3 kemonotonan fungsi akumulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap fungsi akumulasi selalu naik karena integral dianggap luas, sehingga tanda integran diabaikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: batas yang memuat titik tak kontinu integran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan integral dengan batas yang melewati titik tak kontinu integrannya, lalu menyatakan batas keberlakuan teorema.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas yang melintasi titik loncatan</li>
+    <li>Fungsi akumulasi tetap kontinu tetapi tidak terturunkan</li>
+    <li>Contoh integran fungsi tangga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas yang melintasi titik loncatan membuat fungsi akumulasi memiliki sudut. Turunannya tidak ada di titik itu, sehingga rumus turunan integral hanya berlaku di luar titik tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik tak kontinu integrannya, lalu periksa letaknya terhadap batas, kemudian nyatakan batas keberlakuan hasilnya, misalnya integran tangga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan fungsi akumulasi integran tangga sama dengan nilai integran di semua titik kecuali titik loncatan. Latihan: tentukan titik tempat turunan itu tidak ada.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggolongan titik tak terturunkan; hal itu ada pada Buku 04 Bab 11 dan Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 12. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.3 batas keberlakuan turunan integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus turunan di titik loncatan, sehingga fungsi akumulasi dilaporkan terturunkan di titik itu.</p>
+
+  </details>
+
+</details>
