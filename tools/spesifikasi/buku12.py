@@ -10,6 +10,8 @@ from bab12.bab12_c05 import BAB as C05
 from bab12.bab12_c06 import BAB as C06
 from bab12.bab12_c07 import BAB as C07
 from bab12.bab12_c08 import BAB as C08
+from bab12.bab12_c09 import BAB as C09
+from bab12.bab12_c10 import BAB as C10
 
 BUKU = {
     "nomor": "12",
@@ -42,5 +44,5 @@ BUKU = {
         "Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing "
         "dan tidak diulang di sini. Buku 04 pada rumpun 01 memuat limit dan kekontinuan yang menjadi prasyaratnya."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10],
 }

@@ -1265,3 +1265,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Konvergensi Mutlak dan Bersyarat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai nilai mutlak integran sebagai perantara ketika tandanya tidak seragam. Hasilnya memisahkan dua tingkat kekonvergenan yang kekuatannya berbeda.</p>
+
+  <details>
+  <summary><h3>A. Nilai mutlak sebagai perantara</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa nilai mutlak dipakai pada integran bertanda, lalu menuliskan integral pembandingnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran bertanda berubah-ubah</li>
+    <li>Integral nilai mutlak sebagai pembanding</li>
+    <li>Contoh ∫₁^∞ sin x/x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada integran bertanda berubah, uji perbandingan tidak langsung berlaku. Nilai mutlaknya menjadikan integran tak negatif sehingga uji perbandingan dapat dipakai sebagai perantara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil nilai mutlak integrannya, lalu uji kekonvergenan integral itu, kemudian simpulkan, misalnya sin x/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ |sin x/x| dx dipakai sebagai perantara untuk menilai ∫₁^∞ sin x/x dx. Latihan: tuliskan integral nilai mutlak untuk cos x/x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian melalui uji Dirichlet; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab A dan menjadi langkah pertama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 nilai mutlak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji perbandingan pada integran bertanda tanpa mengambil nilai mutlaknya lebih dahulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Konvergensi mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan konvergensi mutlak, lalu menyimpulkan konvergensi integral aslinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konvergensi integral nilai mutlak</li>
+    <li>Konvergensi mutlak sebagai sifat yang lebih kuat</li>
+    <li>Contoh ∫₁^∞ cos x/x² dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila integral nilai mutlaknya konvergen, integral aslinya juga konvergen. Sifat itu disebut konvergensi mutlak dan lebih kuat daripada konvergensi biasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama uji integral nilai mutlaknya, lalu simpulkan kekonvergenan mutlak, kemudian lanjutkan ke integral asli, misalnya cos x/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ cos x/x² dx konvergen mutlak karena 1/x² pembanding yang konvergen. Latihan: uji ∫₁^∞ sin 2x/x³ dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti formal implikasinya; bukti itu memakai kriteria Cauchy.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi hasil utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 konvergensi mutlak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konvergensi mutlak dari konvergensi biasa, padahal arah implikasinya hanya satu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Konvergensi bersyarat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan integral yang konvergen tetapi tidak mutlak, lalu menyebutkan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ∫₁^∞ sin x/x dx</li>
+    <li>Konvergensi tanpa konvergensi mutlak</li>
+    <li>Peran ayunan tanda dalam kekonvergenan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integral konvergen hanya karena ayunan tandanya, bukan karena peluruhan mutlaknya. Integral semacam itu disebut konvergen bersyarat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tunjukkan integral nilai mutlaknya divergen, lalu tunjukkan integral aslinya konvergen, kemudian simpulkan, misalnya sin x/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ sin x/x dx konvergen, tetapi ∫₁^∞ |sin x/x| dx divergen. Latihan: tentukan jenis konvergensi ∫₁^∞ cos x/x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti kekonvergenan bersyarat melalui uji Dirichlet; bukti itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pasangan pembedanya. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 konvergensi bersyarat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergensi integral asli dari divergensi integral nilai mutlaknya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kekuatan implikasi yang satu arah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan arah implikasi antara dua jenis konvergensi, lalu memakainya untuk membaca kesimpulan yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mutlak menghasilkan konvergensi biasa</li>
+    <li>Konvergensi biasa tidak menghasilkan kemutlakan</li>
+    <li>Contoh pembanding dua arah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hubungan kedua jenis konvergensi bersifat satu arah. Konvergensi mutlak menjamin konvergensi biasa, tetapi konvergensi biasa tidak menjamin kemutlakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis yang sudah terbukti, lalu baca implikasinya, kemudian hindari arah yang tidak sah, misalnya sin x/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari ∫|f| yang konvergen dapat disimpulkan ∫f konvergen, tetapi tidak sebaliknya. Latihan: tentukan kesimpulan sah untuk ∫₁^∞ |cos x|/x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas implikasi pada integral lipat; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi patokan logika. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 arah implikasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik arah implikasi, sehingga konvergensi biasa dipakai untuk menyimpulkan kemutlakan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: konvergensi yang bergantung pada titik pemecahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa apakah status integral bertanda berubah ketika titik pemecahan digeser, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh integran dengan dua kejanggalan</li>
+    <li>Ketidakbergantungan pada titik pemecahan</li>
+    <li>Pemeriksaan melalui dua pilihan titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Status kekonvergenan integral tak wajar tidak bergantung pada titik pemecahan yang dipilih, asalkan titik itu terletak di dalam selang dan tidak berimpit dengan kejanggalan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih titik pemecahan, lalu nilai kedua bagiannya, kemudian ulangi dengan titik lain dan bandingkan, misalnya integran dengan kejanggalan di dua tempat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: memecah di x = 3 atau x = 5 memberi status yang sama asalkan kedua titik itu aman. Latihan: periksa ∫₁^∞ dx/x² dengan pemecahan di x = 2 dan x = 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kebebasan pemecahan secara formal; pernyataannya diterima sebagai sifat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 titik pemecahan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan status berbeda dari dua titik pemecahan, padahal selisihnya hanya akibat kekeliruan hitung.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Sifat Linearitas dan Penaksiran Nilai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memindahkan sifat dasar integral tentu ke wilayah tak wajar. Sebagian sifat bertahan, sebagian hanya bertahan dengan syarat, dan syarat itulah yang dibahas.</p>
+
+  <details>
+  <summary><h3>A. Linearitas yang bertahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai linearitas pada integral tak wajar yang konvergen, lalu menyebutkan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penjumlahan dan perkalian konstanta</li>
+    <li>Syarat kedua integral konvergen</li>
+    <li>Contoh ∫₁^∞ (1/x² + 1/x³) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Linearitas bertahan pada integral tak wajar selama setiap bagian yang dijumlahkan konvergen. Bila salah satu bagian divergen, penjumlahannya tidak sah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekonvergenan setiap bagian, lalu terapkan linearitas, kemudian jumlahkan, misalnya 1/x² + 1/x³.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ (1/x² + 1/x³) dx = 1 + 1/2 = 3/2. Latihan: hitung ∫₁^∞ (2/x² − 1/x³) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas linearitas pada integral yang hanya konvergen bersyarat; bentuk itu memerlukan kehati-hatian tambahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab A dan Buku 10 Bab 4. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 linearitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dua integral divergen seolah-olah hasilnya berhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penaksiran nilai dari pembanding</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir nilai integral tak wajar melalui pembanding, lalu menyatakan batas taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas atas dan batas bawah dari pembanding</li>
+    <li>Ketelitian taksiran</li>
+    <li>Contoh ∫₁^∞ dx/(x² + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai integral tak wajar dapat ditaksir melalui pembanding yang lebih besar dan lebih kecil. Selisih kedua taksiran menunjukkan ketelitiannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari pembanding atas dan bawah, lalu hitung keduanya, kemudian nyatakan selang taksirannya, misalnya 1/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/(x² + 1) terletak antara 1/2 dan 1. Latihan: taksir ∫₁^∞ dx/(x² + 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penaksiran melalui integrasi numerik; bentuk itu menjadi bahan Buku 10 Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 penaksiran nilai.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan satu taksiran tanpa menyebut selangnya, sehingga ketelitiannya tidak diketahui.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ekor integral dan sisa penilaian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan ekor integral dari bagian utamanya, lalu menaksir galat pemotongan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemotongan di titik R</li>
+    <li>Taksiran ekor melalui pembanding</li>
+    <li>Contoh ∫₁^∞ dx/x² dipotong di R</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemotongan integral tak wajar di titik R menyisakan ekor yang nilainya perlu ditaksir. Ekor itulah yang menjadi galat pemotongan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama potong integralnya, lalu taksir ekornya, kemudian nyatakan galatnya, misalnya dx/x² dipotong di R.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ekor ∫_R^∞ dx/x² bernilai 1/R sehingga galat pemotongan mengecil sebanding 1/R. Latihan: taksir ekor ∫_R^∞ dx/x³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas galat pembulatan; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 16. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 ekor integral.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan ekor integral, sehingga nilai yang dilaporkan terlalu kecil tanpa batas galat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan nilai dengan taksiran kasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan hasil eksak dengan taksiran kasar, lalu menjelaskan sumber selisihnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh hasil eksak dan taksiran</li>
+    <li>Sumber selisih pada taksiran</li>
+    <li>Pemeriksaan kewajaran hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Taksiran kasar memberi pemeriksaan kewajaran atas hasil eksak. Selisih yang besar menandakan kekeliruan pada penilaian batas atau antiturunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung hasil eksaknya, lalu bandingkan dengan taksiran, kemudian periksa bila selisihnya besar, misalnya 1/(x² + 1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil π/2 ≈ 1,5708 untuk ∫₀^∞ dx/(1 + x²) masih berada di dalam taksiran kasar 1 sampai 2. Latihan: bandingkan hasil dan taksiran untuk ∫₀^∞ dx/(4 + x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas taksiran melalui grafik; bentuk itu menjadi bahan Buku 13 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan hasil. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 pemeriksaan kewajaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil jauh di luar taksiran kasar tanpa memeriksa kembali pekerjaannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: penaksiran pada integran yang berubah tanda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir nilai integral bertanda, lalu menunjukkan mengapa taksiran pembanding langsung tidak berlaku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin x/x</li>
+    <li>Taksiran melalui nilai mutlak</li>
+    <li>Batas ketelitian yang lebih longgar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penaksiran melalui pembanding langsung tidak berlaku pada integran bertanda, karena bagian positif dan negatif saling mengurangi. Taksiran harus dilakukan melalui nilai mutlaknya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil nilai mutlaknya, lalu taksir integral itu, kemudian nyatakan batasnya, misalnya sin x/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nilai ∫₁^∞ sin x/x dx terletak di antara −∫|sin x/x| dan ∫|sin x/x|. Latihan: taksir ∫₁^∞ cos x/x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas taksiran melalui deret; bentuk itu menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 penaksiran bertanda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaksir integral bertanda dengan pembanding positif, sehingga taksirannya tidak sah.</p>
+
+  </details>
+
+</details>
