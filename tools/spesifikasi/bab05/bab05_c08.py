@@ -2,6 +2,7 @@
 """bab05_c08.py — Bab 8 Buku 05: Aplikasi Optimasi dalam Geometri: Jarak dan Lintasan."""
 
 from _umum import bab, s
+from bab05.bab05_x_a3 import A3_C8
 
 BAB = bab(
     "Aplikasi Optimasi dalam Geometri: Jarak dan Lintasan",
@@ -156,4 +157,5 @@ BAB = bab(
         "Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), "
         "§4.7 catatan tentang masalah jarak tanpa jawaban tunggal.",
     ),
+    A3_C8,
 )

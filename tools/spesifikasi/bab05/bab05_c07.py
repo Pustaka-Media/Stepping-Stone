@@ -2,6 +2,7 @@
 """bab05_c07.py — Bab 7 Buku 05: Aplikasi Optimasi dalam Geometri: Luas dan Volume."""
 
 from _umum import bab, s
+from bab05.bab05_x_a3 import A3_C7
 
 BAB = bab(
     "Aplikasi Optimasi dalam Geometri: Luas dan Volume",
@@ -150,4 +151,5 @@ BAB = bab(
         "Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, "
         "McGraw-Hill (2005), Bab 9 optimasi dengan kendala ketaksamaan pada batas daerah layak.",
     ),
+    A3_C7,
 )

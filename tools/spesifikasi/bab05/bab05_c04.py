@@ -2,6 +2,7 @@
 """bab05_c04.py — Bab 4 Buku 05: Optimasi pada Interval Tertutup."""
 
 from _umum import bab, s
+from bab05.bab05_x_a3 import A3_C4
 
 BAB = bab(
     "Optimasi pada Interval Tertutup",
@@ -168,4 +169,5 @@ BAB = bab(
         "Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.3 langkah metode selang "
         "tertutup.",
     ),
+    A3_C4,
 )

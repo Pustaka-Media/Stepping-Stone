@@ -2,6 +2,7 @@
 """bab05_c05.py — Bab 5 Buku 05: Optimasi Fungsi Rasional."""
 
 from _umum import bab, s
+from bab05.bab05_x_a3 import A3_C5
 
 BAB = bab(
     "Optimasi Fungsi Rasional",
@@ -161,4 +162,5 @@ BAB = bab(
         "Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 perilaku di batas "
         "domain fungsi rasional.",
     ),
+    A3_C5,
 )

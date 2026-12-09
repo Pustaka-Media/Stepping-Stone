@@ -2,6 +2,7 @@
 """bab05_c06.py — Bab 6 Buku 05: Optimasi Fungsi Trigonometri."""
 
 from _umum import bab, s
+from bab05.bab05_x_a3 import A3_C6
 
 BAB = bab(
     "Optimasi Fungsi Trigonometri",
@@ -158,4 +159,5 @@ BAB = bab(
         "Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 pemeriksaan titik "
         "ujung selang tertutup.",
     ),
+    A3_C6,
 )

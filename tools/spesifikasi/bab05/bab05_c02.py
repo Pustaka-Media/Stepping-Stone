@@ -2,6 +2,7 @@
 """bab05_c02.py — Bab 2 Buku 05: Titik Kritis dan Uji Turunan Pertama."""
 
 from _umum import bab, s
+from bab05.bab05_x_a3 import A3_C2
 
 BAB = bab(
     "Titik Kritis dan Uji Turunan Pertama",
@@ -173,4 +174,5 @@ BAB = bab(
         "Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 pengaruh "
         "multiplisitas faktor turunan.",
     ),
+    A3_C2,
 )
