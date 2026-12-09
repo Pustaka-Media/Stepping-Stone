@@ -1,118 +1,301 @@
-# Buku 12 — Integral Tak Wajar
+<h1>Integral Tak Wajar: Limit pada Batas Tak Hingga dan Titik Kejanggalan, Uji Kekonvergenan, dan Tafsirannya</h1>
 
-**Catatan:** Batas: integral pada interval tak hingga atau titik kejanggalan beserta uji konvergensinya; deret dan uji konvergensi deret menjadi milik Buku 30, landasan formal menjadi milik Buku 39.
+<p><strong>Catatan:</strong> Batas: buku ini menilai integral pada selang tak berhingga dan integral dengan integran yang meledak, beserta uji kekonvergenan praktisnya. Integral tak tentu menjadi milik Buku 09, integral tentu beserta teorema dasarnya menjadi milik Buku 10, teknik integrasi menjadi milik Buku 11, aplikasi geometri menjadi milik Buku 13, aplikasi fisika menjadi milik Buku 14, deret beserta ujinya menjadi milik Buku 30, dan landasan formal beserta bukti menjadi milik Buku 39. Bukti formal atas setiap uji tidak dituntut di sini.</p>
 
-# DAFTAR BAB BUKU 12
+<h2>Daftar Bab Buku 12</h2>
+
+<p><strong>Batas Cakupan:</strong> Buku “Integral Tak Wajar” menguraikan 20 bab berikut: Bab 1 Pengantar Integral Tak Wajar dan Klasifikasi Kasus; Bab 2 Integral dengan Batas Tak Hingga di Satu dan Dua Arah; Bab 3 Singularitas di Ujung Selang dan Penulisan Limit; Bab 4 Uji Pangkat p dan Perilaku di Ujung; Bab 5 Uji Perbandingan Langsung; Bab 6 Uji Perbandingan Limit; Bab 7 Urutan Pertumbuhan Eksponensial, Pangkat, dan Logaritma; Bab 8 Singularitas di Tengah Selang dan Pemecahan Selang; Bab 9 Konvergensi Mutlak dan Bersyarat; Bab 10 Sifat Linearitas dan Penaksiran Nilai; Bab 11 Substitusi dan Parsial pada Integral Tak Wajar; Bab 12 Integral Tak Wajar yang Bernilai Berhingga meski Integrannya Meledak; Bab 13 Uji Kekonvergenan untuk Integran Tak Bertanda; Bab 14 Rangkuman Uji dan Urutan Pemeriksaan; Bab 15 Tafsiran Geometri dan Fisis Integral Tak Wajar; Bab 16 Integral Tak Wajar dalam Model Peluruhan dan Sebaran; Bab 17 Hubungan Integral Tak Wajar dengan Deret; Bab 18 Kesalahan Umum Menilai Integral Tak Wajar; Bab 19 Tinjauan Terpadu Kekonvergenan; Bab 20 Studi Kasus: Menganalisis Integral Tak Wajar Bertahap. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 09 Integral Tak Tentu dan Antiturunan, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 04 pada rumpun 01 memuat limit dan kekontinuan yang menjadi prasyaratnya.</p>
 
 <details>
-<summary><strong>Bab 1: Pengantar Integral Tak Wajar dan Klasifikasi Kasus</strong></summary>
+<summary><h2>Bab 1: Pengantar Integral Tak Wajar dan Klasifikasi Kasus</h2></summary>
 
-**Catatan:** Bab ini membedakan dua jenis integral tak wajar berdasarkan batas integrasinya, yaitu batas tak terhingga dan singularitas tak terbatas yang ditangani dengan limit terpisah, bukan berdasarkan ada atau tidaknya antiturunan elementer.
+<p><strong>Catatan:</strong> Bab ini membuka wilayah integral yang selangnya tidak berhingga atau integrannya meledak. Dua keadaan itu menuntut penulisan limit, dan penulisan limit menjadi syarat sah seluruh bab berikutnya.</p>
+
+  <details>
+  <summary><h3>A. Dua jenis kejanggalan pada integral</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan kejanggalan pada batas integrasi dari kejanggalan pada integran, lalu menggolongkan sebuah integral ke jenis yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Selang tak berhingga sebagai sumber kejanggalan pertama</li>
+    <li>Integran meledak sebagai sumber kejanggalan kedua</li>
+    <li>Penggabungan kedua jenis pada satu integral</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral disebut tak wajar bila selangnya tak berhingga atau integrannya tidak terbatas di dalam selang. Kedua keadaan itu memerlukan penanganan limit, bukan penilaian langsung antiturunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa panjang selangnya, lalu periksa perilaku integrannya, kemudian golongkan integralnya, misalnya ∫₁^∞ dx/x dan ∫₀¹ dx/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x tergolong jenis pertama, sedangkan ∫₀¹ dx/x tergolong jenis kedua. Latihan: golongkan ∫₀^∞ dx/(1 + x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integral lipat tak wajar; bentuk itu menjadi bahan Buku 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Buku 10 Bab 6 dan menjadi dasar seluruh buku. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 dua jenis integral tak wajar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggolongkan integral hanya dari bentuk penulisannya tanpa memeriksa perilaku integran di dalam selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penulisan limit sebagai syarat sah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan integral tak wajar sebagai limit, lalu menjelaskan mengapa penulisan itu tidak boleh dilewati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Limit pada batas tak berhingga</li>
+    <li>Limit pada titik kejanggalan</li>
+    <li>Kedudukan limit terhadap antiturunan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral tak wajar didefinisikan melalui limit, dan nilai integralnya adalah nilai limit itu bila ada. Penulisan limit menjaga keabsahan penilaian antiturunan yang dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan integralnya sebagai limit, lalu cari antiturunannya, kemudian nilai limitnya, misalnya ∫₁^∞ dx/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x² ditulis sebagai limit ∫₁^R dx/x² dengan R menuju tak hingga. Latihan: tuliskan ∫₀¹ dx/√x sebagai limit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penulisan limit untuk kedua ujung sekaligus; bentuk itu dipecah lebih dahulu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 3 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 penulisan limit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai antiturunan langsung pada batas tak berhingga seolah-olah tak berhingga adalah bilangan biasa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tiga kemungkinan hasil: konvergen, divergen, dan tak tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyimpulkan status integral dari nilai limitnya, lalu membedakan divergen menuju tak hingga dari divergen karena berayun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konvergen bila limit berhingga</li>
+    <li>Divergen menuju tak hingga</li>
+    <li>Divergen karena limit tidak ada</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Status integral tak wajar dibaca dari limit yang mendefinisikannya. Limit berhingga memberi konvergen, sedangkan limit tak berhingga atau tidak ada memberi divergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limitnya, lalu periksa keberhinggaannya, kemudian simpulkan statusnya, misalnya ∫₁^∞ dx/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x divergen karena limit logaritmanya menuju tak hingga, sedangkan ∫₁^∞ dx/x² konvergen ke 1. Latihan: tentukan status ∫₀^∞ sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integral yang nilainya bergantung pada cara pengambilan limit; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 3. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 status kekonvergenan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan divergen hanya karena antiturunannya memuat tak hingga, tanpa memeriksa limitnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengapa antiturunan yang ada tidak menjamin konvergensi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan kasus antiturunan yang tersedia tetapi integralnya divergen, lalu menjelaskan sebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Antiturunan tersedia pada kedua contoh</li>
+    <li>Peran perilaku di ujung selang</li>
+    <li>Contoh ∫₁^∞ dx/x dan ∫₁^∞ dx/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketersediaan antiturunan tidak menentukan kekonvergenan. Yang menentukan adalah perilaku antiturunan itu ketika batasnya didekati, dan perilaku tersebut dibaca melalui limit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari antiturunannya, lalu periksa perilakunya di ujung, kemudian simpulkan, misalnya dx/x dan dx/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x divergen walaupun antiturunannya sederhana, sedangkan ∫₁^∞ dx/x² konvergen. Latihan: bandingkan ∫₂^∞ dx/x dan ∫₂^∞ dx/x³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas klasifikasi melalui orde pertumbuhan secara formal; klasifikasi itu menjadi bahan Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi peringatan bagi seluruh buku. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 antiturunan dan kekonvergenan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap integral konvergen karena antiturunannya dapat ditulis dengan fungsi dasar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kedudukan buku ini terhadap deret dan landasan formal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan isi buku ini di antara deret dan landasan formal, lalu menyebutkan batas cakupannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deret dan uji konvergensinya bukan cakupan buku ini</li>
+    <li>Landasan formal melalui integral Riemann tak wajar bukan cakupan buku ini</li>
+    <li>Cakupan: penilaian dan uji praktis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku ini menilai integral tak wajar dan menguji kekonvergenannya secara praktis. Deret beserta ujinya dibahas pada Buku 30, sedangkan landasan formalnya pada Buku 39.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali batas cakupannya, lalu pilih alat yang tersedia, kemudian lanjutkan ke bab berikutnya, misalnya uji perbandingan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: uji perbandingan pada Bab 5 cukup untuk keperluan buku ini, sedangkan bukti formalnya ada pada Buku 39. Latihan: sebutkan dua topik yang tidak dibahas di buku ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kaitan formal antara integral tak wajar dan deret; kaitan itu menjadi bahan Buku 30.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 1 dan menetapkan batas cakupan buku. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 batas cakupan integral tak wajar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari bukti formal di dalam buku ini, sehingga waktu terpakai pada bagian yang memang disediakan buku lain.</p>
+
+  </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Integral dengan Batas Tak Hingga di Satu dan Dua Arah</strong></summary>
+<summary><h2>Bab 2: Integral dengan Batas Tak Hingga di Satu dan Dua Arah</h2></summary>
 
-**Catatan:** Bab ini menulis ulang integral tak berhingga sebagai limit dan menilai keberadaan batasnya. Bab ini juga menetapkan penulisan baku batas tak hingga sebagai limit beserta syarat keberadaannya, dengan checklist penulisan sebagai subbagian.
+<p><strong>Catatan:</strong> Bab ini mengerjakan integral dengan batas tak berhingga secara utuh: penulisan limit, pencarian antiturunan, penilaian, dan pembacaan hasilnya.</p>
+
+  <details>
+  <summary><h3>A. Batas tak hingga pada ujung atas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai integral dengan batas tak berhingga di ujung atas, lalu menyimpulkan statusnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian batas atas dengan peubah lalu limit</li>
+    <li>Penilaian antiturunan pada kedua batas</li>
+    <li>Contoh ∫₁^∞ dx/x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas tak berhingga di ujung atas ditangani dengan menggantinya oleh peubah lalu mengambil limit. Penilaian dilakukan pada batas bawah dan limit batas atas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan limitnya, lalu cari antiturunannya, kemudian nilai dan simpulkan, misalnya dx/x² pada [1, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₁^∞ dx/x² = 1. Latihan: hitung ∫₁^∞ dx/x³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integral dengan batas bawah tak berhingga; bentuk itu dibahas pada Subbab B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 batas atas tak hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hasil dengan mengganti batas tak berhingga langsung menjadi nol tanpa melalui limit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas tak hingga pada ujung bawah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai integral dengan batas tak berhingga di ujung bawah, lalu memeriksa tanda hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggantian batas bawah dengan peubah lalu limit</li>
+    <li>Arah penilaian yang terbalik</li>
+    <li>Contoh ∫_{−∞}^0 eˣ dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas tak berhingga di ujung bawah ditangani dengan cara yang sama, tetapi arah penilaiannya terbalik. Kesalahan tanda paling sering muncul pada keadaan ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan limit untuk batas bawah, lalu cari antiturunannya, kemudian nilai dengan arah yang benar, misalnya eˣ pada (−∞, 0].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫_{−∞}^0 eˣ dx = 1. Latihan: hitung ∫_{−∞}^0 e^{2x} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas integral dengan kedua batas tak berhingga; bentuk itu dibahas pada Subbab C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 4. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 batas bawah tak hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik arah penilaian, sehingga hasilnya menjadi negatif dari nilai yang seharusnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kedua batas tak berhingga dan pemecahan di satu titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah integral dengan dua batas tak berhingga menjadi dua bagian, lalu menyimpulkan kekonvergenannya secara terpisah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemecahan di titik sembarang yang aman</li>
+    <li>Kedua bagian harus konvergen</li>
+    <li>Contoh ∫_{−∞}^∞ dx/(1 + x²)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral dengan dua batas tak berhingga dipecah di satu titik menjadi dua integral. Keduanya harus konvergen sendiri-sendiri agar integral aslinya konvergen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah di titik aman, lalu nilai kedua bagian, kemudian simpulkan, misalnya dx/(1 + x²) pada seluruh garis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫_{−∞}^∞ dx/(1 + x²) = π, dengan kedua bagian bernilai π/2. Latihan: hitung ∫_{−∞}^∞ dx/(4 + x²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai utama Cauchy; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi pola dua arah. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 dua batas tak hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dua bagian yang divergen menjadi nol, seolah-olah hasilnya konvergen karena simetrinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menilai hasil melalui tafsiran luas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan hasil integral tak wajar melalui luas daerah, lalu memeriksa kewajarannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Luas daerah berhingga di bawah kurva</li>
+    <li>Pemeriksaan kewajaran hasil</li>
+    <li>Contoh dx/(1 + x²) dan e^{−x}</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integral tak wajar yang konvergen memiliki tafsiran luas yang berhingga. Tafsiran itu memberi pemeriksaan kewajaran atas nilai yang diperoleh.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tafsirkan integrannya sebagai tinggi daerah, lalu perkirakan luasnya, kemudian bandingkan dengan hasil, misalnya 1/(1 + x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ dx/(1 + x²) = π/2 sesuai dengan luas daerah yang mengecil cepat. Latihan: taksir luas di bawah e^{−x} pada [0, ∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas tafsiran luas secara rinci; tafsiran itu menjadi bahan Buku 13 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan Buku 10 Bab 1. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 tafsiran luas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil yang jauh dari perkiraan luas tanpa memeriksa kembali penilaian batasnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: batas tak hingga yang menghasilkan limit berayun</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani batas tak berhingga yang limitnya berayun, lalu menyimpulkan statusnya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ∫₀^∞ cos x dx</li>
+    <li>Limit yang tidak ada</li>
+    <li>Bedanya dengan limit yang menuju tak hingga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integral tak wajar divergen karena limitnya tidak ada, bukan karena menuju tak hingga. Ayunan pada ujung atas membuat limitnya tidak memiliki nilai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari antiturunannya, lalu periksa perilaku limitnya, kemudian simpulkan statusnya, misalnya cos x pada [0, ∞).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀^∞ cos x dx divergen karena limit sin R tidak ada ketika R menuju tak hingga. Latihan: tentukan status ∫₀^∞ sin 2x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengertian divergen melalui nilai utama; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 2 dan menjadi peringatan bagi Bab 4. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 limit berayun.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konvergen karena antiturunannya terbatas, padahal limitnya tidak memiliki nilai.</p>
+
+  </details>
 
 </details>
-
-<details>
-<summary><strong>Bab 3: Uji Perbandingan untuk Fungsi Positif</strong></summary>
-
-**Catatan:** Bab ini membandingkan integrand dengan fungsi yang kekonvergenannya sudah diketahui untuk menyimpulkan hasil.
-
-</details>
-
-<details>
-<summary><strong>Bab 4: Konvergensi Mutlak dan Bersyarat pada Integrand Bertanda</strong></summary>
-
-**Catatan:** Bab ini memakai nilai mutlak integrand sebagai perantara ketika tandanya tidak seragam, membedakan konvergensi mutlak dari konvergensi bersyarat — uji absolut hanya memberi kecukupan, bukan ekuivalensi — dengan contoh integral sin x/x yang konvergen bersyarat tetapi tidak mutlak.
-
-</details>
-
-<details>
-<summary><strong>Bab 5: Uji pangkat p dan Batas Perbandingan Asimtotik</strong></summary>
-
-**Catatan:** Bab ini memakai perilaku integrand di ujung sebagai penentu kekonvergenan melalui perbandingan pangkat dan eksponen.
-
-</details>
-
-<details>
-<summary><strong>Bab 6: Perbandingan Eksponensial, Pangkat, dan Logaritma di Ujung</strong></summary>
-
-**Catatan:** Bab ini menetapkan urutan pertumbuhan fungsi transenden yang menentukan hasil integral tak berhingga.
-
-</details>
-
-<details>
-<summary><strong>Bab 7: Singularitas Titik Tunggal di Batas Integral</strong></summary>
-
-**Catatan:** Bab ini menangani integrand yang mendekati tak hingga pada satu ujung selang melalui prosedur limit. Penulisan limit pada singularitas ujung ditetapkan di sini sebagai bagian baku penulisan integral tak wajar.
-
-</details>
-
-<details>
-<summary><strong>Bab 8: Singularitas di Tengah Selang dan Pemecahan Selang</strong></summary>
-
-**Catatan:** Bab ini memecah integral pada titik singular lalu menilai tiap bagian secara terpisah. Penulisan limit untuk singularitas di tengah selang beserta pemecahan selangnya dihimpun pada penulisan baku yang lama menjadi bab tersendiri.
-
-</details>
-
-<details>
-<summary><strong>Bab 9: Kasus Batas Fungsi Tanpa Antiturunan Tertutup</strong></summary>
-
-**Catatan:** Bab ini menangani integral wajar seperti integral e pangkat negatif x kuadrat dari nol sampai satu yang tidak mempunyai antiturunan elementer namun tetap dinilai melalui limit dan pendekatan, sementara fungsi tangga terbatas tetap dapat diintegralkan Riemann.
-
-</details>
-
-<details>
-<summary><strong>Bab 10: Sifat Linearitas dan Estimasi Integral Tak Wajar</strong></summary>
-
-**Catatan:** Bab ini memakai sifat linear dan penilaian batas untuk menaksir kekonvergenan tanpa menghitung nilai persisnya.
-
-</details>
-
-<details>
-<summary><strong>Bab 11: Teknik Substitusi dan Parsial pada Integral Tak Wajar</strong></summary>
-
-**Catatan:** Bab ini menerapkan teknik integrasi biasa lebih dulu sebelum batasnya diambil sebagai limit.
-
-</details>
-
-<details>
-<summary><strong>Bab 12: Aplikasi Integral Konvergen dalam Model Sederhana</strong></summary>
-
-**Catatan:** Bab ini memakai integral tak wajar yang konvergen pada konteks sederhana seperti kepadatan peluang awal.
-
-</details>
-
-<details>
-<summary><strong>Bab 13: Kesalahan Umum dalam Menilai Integral Tak Wajar</strong></summary>
-
-**Catatan:** Bab ini menghimpun kesalahan seperti menilai langsung tanpa limit dan mengabaikan diskontinuitas tengah.
-
-</details>
-
-<details>
-<summary><strong>Bab 14: Rangkuman Uji, Urutan Pemeriksaan, dan Tinjauan Terpadu Kekonvergenan</strong></summary>
-
-**Catatan:** Bab ini menyusun urutan pemeriksaan uji dari yang paling sederhana sampai yang paling tajam. Bab ini membandingkan beragam bentuk integrand dalam satu tabel keputusan konvergen-divergen.
-
-</details>
-
-<details>
-<summary><strong>Bab 15: Latihan Pemilihan Uji pada Berbagai Bentuk</strong></summary>
-
-**Catatan:** Bab ini melatih memilih uji yang paling tepat untuk tiap bentuk integrand tanpa perhitungan berlebih. Latihan ini diagnostik dengan target bukti, bukan salinan peta keputusan.
-
-</details>
-
-<details>
-<summary><strong>Bab 16: Studi Kasus: Menganalisis Berbagai Bentuk Integral Tak Wajar</strong></summary>
-
-**Catatan:** Bab ini menuntun analisis beberapa integral tak wajar mewakili tiap kelas kasus secara bergiliran.
-
-</details>
-
