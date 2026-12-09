@@ -21,6 +21,7 @@ from bab05.bab05_c10 import BAB as C10
 from bab05.bab05_c11 import BAB as C11
 from bab05.bab05_c12 import BAB as C12
 from bab05.bab05_c13 import BAB as C13
+from bab05.bab05_c14 import BAB as C14
 
 BUKU = {
     "nomor": "05",
@@ -58,6 +59,6 @@ BUKU = {
         "analitik, transformasi grafik, serta limit dan kekontinuan."
     ),
     "bab": [
-        C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13,
+        C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14,
     ],
 }
