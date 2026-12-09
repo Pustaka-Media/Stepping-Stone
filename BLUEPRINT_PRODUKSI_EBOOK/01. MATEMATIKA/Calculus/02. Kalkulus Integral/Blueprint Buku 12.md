@@ -2147,3 +2147,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Tafsiran Geometri dan Fisis Integral Tak Wajar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberi makna pada nilai yang diperoleh. Tafsiran geometri menjelaskan mengapa luas dapat berhingga, dan tafsiran fisis menjelaskan mengapa jumlah total sepanjang waktu tak berhingga juga dapat berhingga.</p>
+
+  <details>
+  <summary><h3>A. Luas daerah yang memanjang tanpa batas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan integral tak wajar sebagai luas daerah, lalu menjelaskan mengapa luasnya dapat berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daerah yang memanjang ke arah mendatar</li>
+    <li>Daerah yang meninggi ke arah tegak</li>
+    <li>Contoh 1/x² dan 1/√x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah di bawah kurva dapat memanjang tanpa batas ke arah mendatar atau tegak. Pada kedua keadaan itu luasnya masih mungkin berhingga bila pelebaran atau penyempitannya cukup cepat menyempit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan arah pemanjangannya, lalu taksir penyempitannya, kemudian bandingkan dengan hasil hitung, misalnya 1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: daerah di bawah 1/x² pada [1, ∞) luasnya 1, dan daerah di bawah 1/√x pada (0, 1] luasnya 2. Latihan: taksir luas di bawah 1/x³ pada [1, ∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas luas daerah yang tidak terdefinisi karena kurvanya berayun; bentuk itu dibahas pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab A dan B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 tafsiran luas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap daerah yang memanjang tanpa batas selalu memiliki luas tak berhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Jumlah total sepanjang waktu tak berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan integral tak wajar sebagai jumlah total, lalu memeriksa kewajaran nilainya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Laju sebagai integran</li>
+    <li>Jumlah total sebagai nilai integral</li>
+    <li>Contoh laju peluruhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integral tak wajar atas laju memberi jumlah total sepanjang waktu tak berhingga. Nilainya dapat berhingga bila lajunya meluruh cukup cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tafsirkan integrannya sebagai laju, lalu hitung integralnya, kemudian periksa satuannya, misalnya laju peluruhan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 4e^{−0,25t} satuan per jam menghasilkan total 16 satuan. Latihan: hitung total laju 6e^{−0,3t}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas model diskret; bentuk itu menjadi bahan cabang Probabilitas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 10 Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 tafsiran jumlah total.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan hasil tanpa memeriksa satuannya, sehingga angkanya tidak bermakna.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Nilai rata-rata pada selang tak berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir nilai rata-rata fungsi pada selang tak berhingga, lalu menyatakan syarat keberadaannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan integral dengan panjang selang</li>
+    <li>Syarat agar rata-ratanya berhingga</li>
+    <li>Contoh 1/x² pada [1, R]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai rata-rata pada selang tak berhingga membandingkan integral dengan panjang selangnya. Bila integralnya berhingga sedangkan panjang selangnya tak berhingga, rata-ratanya menuju nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung integralnya, lalu bagi dengan panjang selangnya, kemudian ambil limitnya, misalnya 1/x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rata-rata 1/x² pada [1, R] adalah (1 − 1/R)/(R − 1) yang menuju nol ketika R membesar. Latihan: taksir rata-rata 1/x pada [1, R].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai rata-rata pada sebaran peluang; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 17. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 rata-rata selang tak hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi integral berhingga dengan panjang selang berhingga, sehingga rata-ratanya tidak sesuai definisi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penggunaan pada model yang jujur</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai integral tak wajar pada model sederhana tanpa melampaui keberlakuan modelnya, lalu menyatakan batas tafsirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas keberlakuan model fisis</li>
+    <li>Bahaya menafsirkan ekor jauh secara harfiah</li>
+    <li>Contoh model peluruhan jangka panjang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model fisis sering hanya berlaku pada rentang terbatas, walaupun rumusnya dapat diintegralkan sampai tak berhingga. Tafsiran hasilnya harus disertai catatan tentang batas keberlakuan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan rentang keberlakuan model, lalu hitung integralnya, kemudian nyatakan batas tafsirannya, misalnya model peluruhan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: total 16 satuan pada model peluruhan mewakili jangka panjang, bukan jaminan bahwa model tetap berlaku. Latihan: tuliskan catatan batas untuk model laju 2e^{−0,1t}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas validasi model melalui data; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi peringatan tafsiran. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 batas keberlakuan model.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan ekor tak berhingga secara harfiah, seolah-olah model tetap berlaku sepanjang masa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: tafsiran yang menuntut satuan berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kesesuaian satuan pada tafsiran hasil, lalu menemukan sumber ketidaksesuaiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan integran dan satuan diferensial</li>
+    <li>Contoh laju per jam dan waktu dalam hari</li>
+    <li>Pemeriksaan satuan sebelum pelaporan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan hasil integral adalah hasil kali satuan integran dan satuan diferensial. Ketidaksesuaian satuan menandakan ada faktor konversi yang terlewat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa satuan integrannya, lalu periksa satuan diferensialnya, kemudian kalikan dan sesuaikan, misalnya laju per jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 4 satuan per jam yang diintegralkan terhadap waktu dalam hari, misalnya 4e^{−0,25t} dengan t dalam jam, memerlukan konversi 24 sebelum hasilnya dibaca per hari. Latihan: periksa satuan hasil untuk laju 3 liter per menit terhadap waktu dalam jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas konversi satuan secara rinci; konversi itu menjadi bahan pelajaran fisika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 satuan hasil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil tanpa memeriksa satuan, sehingga angkanya keliru sebesar faktor konversi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Integral Tak Wajar dalam Model Peluruhan dan Sebaran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai integral tak wajar pada dua model yang paling sering muncul: peluruhan yang berlangsung lama dan sebaran yang menyebar pada seluruh garis bilangan.</p>
+
+  <details>
+  <summary><h3>A. Model peluruhan eksponen dan totalnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun integral total dari model peluruhan eksponen, lalu menghitung totalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk laju A e^{−kt}</li>
+    <li>Total sebagai integral dari nol sampai tak berhingga</li>
+    <li>Contoh total peluruhan dengan A = 12 dan k = 0,5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model peluruhan eksponen memiliki laju yang meluruh sebanding e^{−kt}. Total sepanjang waktu adalah integral laju itu dari nol sampai tak berhingga, yang bernilai A/k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan A dan k, lalu susun integralnya, kemudian hitung totalnya, misalnya A e^{−kt}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 12e^{−0,5t} menghasilkan total 24 satuan. Latihan: hitung total laju 20e^{−0,4t}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penaksiran parameter dari data; bentuk itu menjadi bahan cabang Statistika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab B dan Buku 09 Bab 9. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 model peluruhan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan laju pada selang berhingga lalu menyebutnya total sepanjang waktu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Waktu paruh dan kaitan dengan parameter</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan waktu paruh dengan parameter peluruhan, lalu memakai hubungan itu pada integral totalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan waktu paruh dengan k</li>
+    <li>Total sebagai fungsi waktu paruh</li>
+    <li>Contoh waktu paruh 4 satuan waktu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu paruh mengukur lama waktu sampai laju menjadi setengah. Hubungannya dengan parameter peluruhan memungkinkan total dinyatakan melalui waktu paruh, bukan parameter mentah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung k dari waktu paruh, lalu susun integral totalnya, kemudian hitung nilainya, misalnya waktu paruh 4 satuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: waktu paruh 4 memberi k sekitar 0,1733 sehingga total laju 12e^{−kt} sekitar 69,25 satuan. Latihan: hitung k untuk waktu paruh 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas peluruhan berlapis; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 9. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.7 waktu paruh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar waktu paruh dengan parameter peluruhan, sehingga totalnya menjadi keliru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sebaran pada seluruh garis bilangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai integral sebaran pada seluruh garis, lalu memastikan luas totalnya sama dengan satu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk sebaran yang meluruh ke dua arah</li>
+    <li>Syarat luas total sama dengan satu</li>
+    <li>Contoh sebaran dengan puncak di nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebaran dinyatakan oleh fungsi kepadatan yang luas totalnya sama dengan satu. Integral pada seluruh garis bilangan menuntut pemecahan di satu titik dan penilaian dua limit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bentuk sebarannya, lalu pecah integralnya, kemudian nilai kedua bagiannya, misalnya sebaran dengan puncak di nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kepadatan ½e^{−|x|} memiliki luas total satu pada seluruh garis. Latihan: periksa luas total kepadatan e^{−|x|}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sebaran yang tidak simetris; bentuk itu ditangani dengan pemecahan yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 8 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.5 sebaran pada seluruh garis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai integral pada seluruh garis dengan satu limit, sehingga salah satu ujungnya tidak diperiksa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Nilai harapan sebagai integral tak wajar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai harapan sebaran sederhana, lalu menafsirkan hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk integral x kali kepadatan</li>
+    <li>Penilaian melalui parsial</li>
+    <li>Contoh nilai harapan sebaran eksponen</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai harapan dihitung sebagai integral x kali kepadatan pada seluruh daerah sebarannya. Untuk sebaran eksponen, integral itu diselesaikan dengan integrasi parsial.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun integrannya, lalu selesaikan dengan parsial, kemudian tafsirkan hasilnya, misalnya sebaran eksponen dengan parameter satu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: nilai harapan sebaran eksponen dengan parameter satu adalah 1. Latihan: hitung nilai harapan sebaran dengan parameter dua.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas ragam dan momen lain; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan Buku 11 Bab 3. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.7 nilai harapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung nilai harapan tanpa memeriksa kekonvergenan integralnya lebih dahulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: model yang totalnya tak berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali model yang totalnya tak berhingga, lalu menyatakan akibatnya pada tafsiran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh laju 1/(1 + t)</li>
+    <li>Total yang menuju tak berhingga</li>
+    <li>Akibat tafsiran pada model</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian model memiliki laju yang meluruh terlalu lambat sehingga totalnya tak berhingga. Pada keadaan itu, modelnya tidak dapat dipakai untuk menyatakan jumlah total yang berhingga.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa peluruhan lajunya, lalu hitung totalnya, kemudian simpulkan, misalnya 1/(1 + t).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 1/(1 + t) menghasilkan total tak berhingga sehingga tidak dapat dipakai sebagai jumlah total. Latihan: periksa total laju 1/(1 + t)².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemotongan model pada waktu tertentu; bentuk itu menjadi pilihan pemodel sendiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.8 total tak berhingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan total berhingga dari model yang sebenarnya menghasilkan total tak berhingga.</p>
+
+  </details>
+
+</details>
