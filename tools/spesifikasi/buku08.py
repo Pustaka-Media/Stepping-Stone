@@ -3,6 +3,8 @@
 
 from _umum import bab
 from bab08.bab08_c01 import BAB as C01
+from bab08.bab08_c02 import BAB as C02
+from bab08.bab08_c03 import BAB as C03
 
 BUKU = {
     "nomor": "08",
@@ -39,5 +41,5 @@ BUKU = {
         "01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu grafik, limit, "
         "kekontinuan, dan nilai mutlak."
     ),
-    "bab": [C01],
+    "bab": [C01, C02, C03],
 }
