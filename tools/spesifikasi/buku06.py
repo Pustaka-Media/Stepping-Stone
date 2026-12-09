@@ -12,6 +12,8 @@ from bab06.bab06_c07 import BAB as C07
 from bab06.bab06_c08 import BAB as C08
 from bab06.bab06_c09 import BAB as C09
 from bab06.bab06_c10 import BAB as C10
+from bab06.bab06_c11 import BAB as C11
+from bab06.bab06_c12 import BAB as C12
 
 BUKU = {
     "nomor": "06",
@@ -44,5 +46,5 @@ BUKU = {
         "sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu "
         "grafik dan transformasinya serta limit dan kekontinuan."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12],
 }

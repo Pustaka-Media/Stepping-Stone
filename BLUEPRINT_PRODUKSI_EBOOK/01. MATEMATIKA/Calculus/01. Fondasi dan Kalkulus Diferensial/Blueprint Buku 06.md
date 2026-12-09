@@ -1475,3 +1475,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 11: Ekstrem Fungsi Eksponensial, Logaritmik, dan Komposisi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membaca bentuk kurva fungsi yang tumbuh atau mengecil sangat cepat, yaitu eksponensial, dan fungsi yang hanya hidup di sebelah kanan nol, yaitu logaritma. Keduanya tidak mempunyai asimtot tegak yang sama, dan titik ekstremnya sering terletak di satu nilai yang mudah dinyatakan, misalnya pada x = 1/e.</p>
+
+  <details>
+  <summary><h3>A. Bentuk kurva fungsi eksponensial dan letak titik stasionernya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar bentuk dasar fungsi eksponensial dan menentukan titik stasioner fungsi yang memuat eksponensial dikali peubah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk dasar e^x yang selalu naik dan e^{−x} yang selalu turun</li>
+    <li>Titik stasioner fungsi x e^{−x} di x = 1</li>
+    <li>Perilaku ujung yang tidak simetris, yaitu menuju nol di satu sisi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi eksponensial adalah fungsi berbentuk a^x dengan a > 0, dan e^x adalah bentuk dengan a = e ≈ 2,71828. Turunannya sebanding dengan nilainya sendiri, sehingga titik stasionernya muncul hanya ketika fungsi itu dikalikan peubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan fungsi dengan aturan hasil kali, lalu selesaikan f′(x) = 0, kemudian tentukan jenisnya dengan tanda f″ atau tanda f′, misalnya f(x) = x e^{−x} memberi f′(x) = e^{−x}(1 − x) sehingga titik stasionernya x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x e^{−x} mempunyai maksimum di x = 1 dengan nilai e^{−1} ≈ 0,368 dan menuju nol ketika x → ∞. Latihan: tentukan titik stasioner f(x) = x² e^{−x} beserta jenisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi eksponensial berbasis tetap; fungsi dengan basis dan pangkat sama-sama peubah sudah dibahas pada Buku 04 Bab 11 dan tidak diulang, sedangkan perilaku ujung yang lebih rumit dibahas pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan eksponensial Buku 04 Bab 6 dan menjadi bahan Subbab B serta C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 ekstrem fungsi eksponensial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan e^{−x} sebagai e^{−x} tanpa faktor −1, sehingga titik stasionernya bergeser ke nilai yang salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bentuk kurva fungsi logaritma dan batas domainnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar bentuk dasar fungsi logaritma beserta batas domainnya, lalu menentukan titik stasioner fungsi yang memuat logaritma dibagi peubah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Domain logaritma yang hanya memuat bilangan positif beserta asimtot tegaknya</li>
+    <li>Titik stasioner fungsi ln x / x di x = e</li>
+    <li>Pertumbuhan logaritma yang sangat lambat dibandingkan pertumbuhan linear</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi logaritma ln x hanya terdefinisi untuk x > 0 dan mempunyai asimtot tegak di x = 0. Pertumbuhannya lebih lambat daripada pangkat apa pun yang positif, sehingga fungsi seperti ln x / x menuju nol di kejauhan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan domain, lalu turunkan dengan aturan hasil bagi, kemudian selesaikan f′(x) = 0 di dalam domain, misalnya f(x) = ln x / x memberi f′(x) = (1 − ln x)/x² sehingga titik stasionernya x = e.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = ln x / x mempunyai maksimum di x = e dengan nilai 1/e ≈ 0,368 dan menuju nol ketika x → ∞. Latihan: tentukan titik stasioner f(x) = x − ln x beserta jenisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada logaritma natural; logaritma berbasis lain hanya berbeda konstanta pengali dan tidak dibahas terpisah, sedangkan perbandingan pertumbuhannya menjadi isi Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan logaritma Buku 04 Bab 6 dan asimtot tegak Bab 8. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 bentuk kurva fungsi logaritma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan ln x sebagai 1/x² atau mengabaikan batas domain, sehingga titik stasioner yang diperoleh berada di luar domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ekstrem fungsi komposisi yang memuat eksponensial dan logaritma</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik ekstrem fungsi komposisi seperti e^{−x²} dan ln(x² + 1) dengan aturan rantai, lalu menyatakan letak ekstremnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan e^{−x²} yang memberi titik stasioner di x = 0</li>
+    <li>Penurunan ln(x² + 1) yang memberi titik stasioner di x = 0 pula</li>
+    <li>Pembedaan fungsi genap yang ekstremnya di titik nol dari fungsi yang ekstremnya di dua titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi komposisi adalah fungsi yang dibentuk dari dua fungsi atau lebih, misalnya e^{−x²} yang tersusun dari eksponensial dan kuadrat. Titik stasionernya ditetapkan dengan aturan rantai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali fungsi luar dan dalamnya, lalu turunkan dengan aturan rantai, kemudian selesaikan f′(x) = 0 di dalam domain, misalnya e^{−x²} memberi f′(x) = −2x e^{−x²} sehingga titik stasionernya x = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = e^{−x²} mempunyai maksimum di x = 0 dengan nilai 1 dan menuju nol di kedua ujung; f(x) = ln(x² + 1) mempunyai minimum di x = 0 dengan nilai 0. Latihan: tentukan titik stasioner f(x) = e^{x² − 4x} beserta jenisnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada komposisi dua lapis; komposisi tiga lapis atau lebih dikerjakan dengan pola yang sama dan sudah dilatih pada Buku 04 Bab 16, sedangkan analisis bentuk kurvanya diselesaikan pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 penerapan aturan rantai pada fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan turunan fungsi dalam, sehingga e^{−x²} dikira sebagai −e^{−x²} yang tidak pernah nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Nilai maksimum dan minimum fungsi transenden pada selang tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencari nilai terbesar dan terkecil fungsi transenden pada selang tertutup dengan membandingkan nilai di titik stasioner dan di titik ujung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan prosedur selang tertutup pada fungsi transenden</li>
+    <li>Pemeriksaan domain yang lebih sempit daripada selangnya, misalnya pada logaritma</li>
+    <li>Contoh f(x) = x ln x pada [0,1; 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prosedur selang tertutup membandingkan nilai fungsi di titik stasioner dan di titik ujung. Pada fungsi transenden, selangnya harus berada seluruhnya di dalam domain fungsi itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah selang termuat dalam domain, lalu cari titik stasioner di dalam selang, kemudian hitung nilai fungsi di titik itu dan di kedua ujung, misalnya f(x) = x ln x pada [0,1; 2] memberi f′(x) = ln x + 1 sehingga titik stasionernya x = 1/e.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x ln x pada [0,1; 2] mencapai minimum −1/e ≈ −0,368 di x = 1/e ≈ 0,368 dan maksimum 2 ln 2 ≈ 1,386 di x = 2. Latihan: tentukan nilai terbesar dan terkecil f(x) = e^{−x} sin x pada [0, π].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur ini hanya membandingkan nilai pada calon yang diperoleh; pencarian nilai terbaik sebagai masalah optimasi sudah dibahas pada Buku 05 Bab 4, dan di sini penekanannya pada pemeriksaan domain.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai prosedur selang tertutup Buku 05 Bab 4 pada keluarga fungsi transenden. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.1 metode selang tertutup pada fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil x = 0 sebagai titik ujung pada x ln x, padahal fungsinya tidak terdefinisi di sana sehingga nilainya harus dibaca sebagai limit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi transenden tanpa titik stasioner di dalam selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa banyak fungsi transenden tidak mempunyai titik stasioner, lalu menyimpulkan bahwa nilai terbaiknya berada di titik ujung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = e^x dan f(x) = ln x yang turunannya tidak pernah nol</li>
+    <li>Kesimpulan bahwa nilai terbaik diambil dari titik ujung selang</li>
+    <li>Pemeriksaan bahwa fungsi tetap monoton sehingga tidak ada puncak di tengah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanpa titik stasioner berarti turunan fungsi tidak pernah bernilai nol di dalam domain. Pada keadaan itu bentuk kurvanya monoton, sehingga nilai terbesar dan terkecil hanya berada di titik ujung selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah f′ pernah nol di dalam selang, lalu bila tidak tentukan arah fungsi dari tanda f′, kemudian ambil nilai di titik ujung, misalnya e^x pada [0, 2] memberi minimum 1 di 0 dan maksimum e² ≈ 7,389 di 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = e^x pada [0, 2] mempunyai nilai terkecil 1 dan terbesar e² ≈ 7,389; f(x) = ln x pada [1, e] mempunyai nilai terkecil 0 dan terbesar 1. Latihan: tentukan nilai terbesar dan terkecil f(x) = 2^x pada [−1, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan keberadaan titik stasioner; perilaku ujung yang menuju tak hingga dibahas pada Bab 13, dan pemakaiannya pada optimasi sudah dibahas pada Buku 05.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dengan menegaskan bahwa titik ujung selalu calon, seperti pada Buku 05 Bab 4. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 kemonotonan fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tidak ada nilai terbesar hanya karena tidak ada titik stasioner, padahal pada selang tertutup nilai terbesar ada di titik ujung.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Kekonkavan Fungsi Aljabar dan Transenden serta Titik Belok Lanjutan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas pemeriksaan kecekungan ke fungsi yang turunan keduanya jauh lebih rumit: fungsi rasional, fungsi eksponensial, dan fungsi logaritma. Alatnya tetap tanda f″, tetapi titik beloknya dapat muncul di tempat yang tidak terlihat dari rumus sederhana, sehingga pemeriksaan perpindahan tanda menjadi wajib.</p>
+
+  <details>
+  <summary><h3>A. Kecekungan fungsi rasional dan titik beloknya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan selang kecekungan dan titik belok fungsi rasional dengan memeriksa pembilang turunan keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan kedua fungsi rasional dan penulisan pembilangnya sebagai penentu tanda</li>
+    <li>Penyebut berpangkat genap yang tidak memengaruhi tanda</li>
+    <li>Contoh f(x) = 1/(1 + x²) yang titik beloknya di x = ±1/√3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecekungan fungsi rasional ditentukan oleh tanda pembilang turunan keduanya, karena penyebut berpangkat genap selalu positif pada domain. Titik beloknya adalah titik tempat pembilang itu berganti tanda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan dua kali dengan aturan hasil bagi, lalu sederhanakan dan tulis pembilang f″, kemudian tentukan tanda pembilang itu per selang, misalnya f(x) = x/(x² + 1) memberi f″(x) = 2x(x² − 3)/(x² + 1)³ sehingga titik beloknya di x = 0 dan x = ±√3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x/(x² + 1) cekung ke bawah pada (−∞, −√3), cekung ke atas pada (−√3, 0), cekung ke bawah pada (0, √3), dan cekung ke atas sesudahnya. Latihan: tentukan titik belok f(x) = 1/(x² + 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi rasional dengan penyebut tak pernah nol dalam bentuk kuadrat tunggal; fungsi rasional lengkap beserta semua penandanya dibahas pada Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil bagi Buku 04 Bab 5 dan melengkapi Bab 4 Subbab B. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 kecekungan fungsi rasional.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik belok dari penyebut turunan kedua yang nol, padahal penyebut nol justru titik terlarang, bukan titik belok.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kecekungan fungsi eksponensial dan logaritma</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kecekungan fungsi eksponensial dan logaritma, lalu menjelaskan mengapa salah satunya hampir selalu cekung ke arah yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>e^x yang selalu cekung ke atas karena turunan keduanya sama dengan fungsinya</li>
+    <li>ln x yang selalu cekung ke bawah pada domainnya</li>
+    <li>Contoh x e^{−x} yang kecekungannya berganti di x = 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecekungan fungsi eksponensial murni tetap di seluruh domain karena turunan keduanya sama dengan fungsinya. Pergantian kecekungan baru muncul ketika fungsi itu dikalikan polinomial.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f″, lalu faktorkan dan tentukan tandanya per selang, kemudian simpulkan kecekungan dan titik beloknya, misalnya f(x) = x e^{−x} memberi f″(x) = e^{−x}(x − 2) sehingga kecekungan berganti di x = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x e^{−x} cekung ke bawah untuk x < 2 dan cekung ke atas untuk x > 2, dengan titik belok di (2; 0,271). Latihan: tentukan titik belok f(x) = x² ln x untuk x > 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada fungsi dengan satu titik belok; fungsi transenden yang lebih rumit dianalisis dengan pola yang sama, dan pemakaian alat hitung untuk memeriksanya dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan eksponensial dan logaritma Buku 04 Bab 6 dan melengkapi Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.5 kecekungan fungsi transenden.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap e^x selalu mempunyai titik belok di nol karena grafiknya tampak berbelok di sana, padahal kecekungannya tidak pernah berganti.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Titik belok berderajat tinggi dan perpindahan tanda yang halus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik belok fungsi yang turunan keduanya memuat faktor berpangkat tinggi, dengan memeriksa pangkat faktor itu satu per satu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor berpangkat ganjil pada f″ yang menghasilkan titik belok</li>
+    <li>Faktor berpangkat genap pada f″ yang tidak menghasilkan titik belok</li>
+    <li>Contoh f(x) = x⁵ yang titik beloknya di nol dan f(x) = x⁶ yang tidak punya titik belok</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik belok berderajat tinggi adalah titik belok yang berasal dari faktor berpangkat ganjil pada f″. Faktor berpangkat genap tidak mengubah tanda f″, sehingga titik itu bukan titik belok.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan f″ selengkap mungkin, lalu catat pangkat setiap faktor, kemudian tetapkan titik belok hanya dari faktor berpangkat ganjil, misalnya f(x) = x⁵ memberi f″(x) = 20x³ sehingga x = 0 titik belok.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x⁵ mempunyai titik belok di (0, 0) karena f″ = 20x³ berganti tanda, sedangkan f(x) = x⁶ tidak mempunyai titik belok karena f″ = 30x⁴ tidak berganti tanda. Latihan: tentukan titik belok f(x) = x⁷ − 3x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan pangkat faktor ini sudah diperkenalkan pada Buku 05 Bab 2 Subbab E untuk titik kritis; di sini diterapkan pada turunan kedua, dan penggolongan umum fungsi berderajat tinggi tidak dibahas lebih jauh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memperluas Bab 4 Subbab B ke pangkat tinggi dan menjadi bahan pemeriksaan Bab 18. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 pangkat faktor pada turunan kedua.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titik belok hanya karena f″ = 0, sehingga fungsi seperti x⁶ dilaporkan mempunyai titik belok di nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kecekungan fungsi komposisi dan pengaruh fungsi dalam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan kecekungan fungsi komposisi seperti e^{−x²} dan ln(x² + 1) dengan memeriksa turunan keduanya, lalu menghubungkannya dengan bentuk fungsi dalam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan kedua e^{−x²} beserta letak dua titik beloknya</li>
+    <li>Penurunan kedua ln(x² + 1) beserta perubahan kecekungannya</li>
+    <li>Kesimpulan bahwa lengkung fungsi luar dapat dibalik oleh fungsi dalam</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecekungan fungsi komposisi ditentukan bersama oleh fungsi luar dan fungsi dalam. Fungsi luar yang selalu cekung ke atas dapat menghasilkan kurva cekung ke bawah ketika fungsi dalamnya melengkung ke arah berlawanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung f′ dengan aturan rantai, lalu hitung f″ dan faktorkan, kemudian tentukan tandanya per selang, misalnya f(x) = e^{−x²} memberi f″(x) = e^{−x²}(4x² − 2) sehingga titik beloknya di x = ±1/√2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = e^{−x²} cekung ke atas untuk |x| > 1/√2 dan cekung ke bawah di antaranya, sedangkan f(x) = ln(x² + 1) cekung ke atas untuk |x| < 1 dan ke bawah di luarnya. Latihan: tentukan titik belok f(x) = e^{−x²/2}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada komposisi dua lapis; komposisi lebih dalam dianalisis dengan pola yang sama, sedangkan pembacaan bentuk kurvanya memakai sketsa Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan Subbab B dan memakai aturan rantai Buku 04 Bab 3. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 2 peran turunan kedua pada bentuk permukaan fungsi komposisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kecekungan fungsi komposisi sama dengan kecekungan fungsi luarnya, sehingga e^{−x²} dikira selalu cekung ke atas seperti e^x.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik belok pada fungsi yang tidak terturunkan dua kali di seluruh domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani fungsi yang f″-nya tidak terdefinisi di sebagian domain, lalu menetapkan titik belok dengan membandingkan kecekungan di penggal yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = x^{2/3} yang f″ tidak terdefinisi di nol</li>
+    <li>Pemeriksaan kecekungan pada penggal yang sah di kedua sisi titik itu</li>
+    <li>Kesimpulan bahwa titik itu titik belok walaupun f″ tidak ada</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik belok pada fungsi yang tidak terturunkan dua kali terjadi ketika kecekungan berganti tanpa nilai f″ di titik itu. Pemeriksaannya dilakukan dengan membandingkan kecekungan pada penggal di kedua sisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan penggal domain yang f″-nya terdefinisi, lalu tentukan kecekungan pada tiap penggal, kemudian simpulkan titik belok bila kecekungannya berbeda, misalnya f(x) = x^{2/3} memberi f″ = −(2/9)x^{−4/3} yang selalu negatif di kedua penggal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x^{2/3} cekung ke bawah di kedua penggalnya sehingga titik nol bukan titik belok, sedangkan f(x) = x^{5/3} mempunyai kecekungan berbeda di kedua sisi nol sehingga titik itu titik belok. Latihan: periksa apakah x = 0 pada f(x) = x^{4/3} merupakan titik belok.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada keluarga fungsi berpangkat pecah; penggolongan tuntas titik tak terturunkan sudah dibahas pada Buku 04 Bab 12, dan bentuk grafiknya pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menyatukan tiga jenis titik belok, yaitu dari f″ = 0, dari pangkat faktor, dan dari f″ yang tidak terdefinisi. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 titik belok pada fungsi dengan turunan kedua tak terdefinisi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus titik yang f″-nya tidak terdefinisi dari daftar calon titik belok, sehingga titik belok pada pangkat pecah terlewat.</p>
+
+  </details>
+
+</details>
