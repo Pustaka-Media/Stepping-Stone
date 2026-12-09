@@ -78,7 +78,7 @@ BAB = bab(
         "ujung; f(x) = ln(x² + 1) mempunyai minimum di x = 0 dengan nilai 0. Latihan: tentukan titik "
         "stasioner f(x) = e^{x² − 4x} beserta jenisnya.",
         "Pembahasan dibatasi pada komposisi dua lapis; komposisi tiga lapis atau lebih dikerjakan "
-        "dengan pola yang sama dan sudah dilatih pada Buku 04 Bab 16, sedangkan analisis bentuk "
+        "dengan pola yang sama dan sudah dilatih pada Buku 04 Bab 15, sedangkan analisis bentuk "
         "kurvanya diselesaikan pada Bab 12.",
         "Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D.",
         "Melewatkan turunan fungsi dalam, sehingga e^{−x²} dikira sebagai −e^{−x²} yang tidak pernah "
