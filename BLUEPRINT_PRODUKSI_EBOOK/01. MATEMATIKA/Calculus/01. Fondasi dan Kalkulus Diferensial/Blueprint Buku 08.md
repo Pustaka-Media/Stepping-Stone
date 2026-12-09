@@ -1181,3 +1181,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 9: Teorema Nilai Rata-Rata Cauchy</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas teorema nilai rata-rata pada dua fungsi dan menyiapkan dasar bagi aturan bentuk tak tentu. Bentuk teoremanya menyerupai perbandingan dua laju rata-rata, dan justru perbandingan itu yang dipakai untuk membandingkan dua fungsi yang sama-sama menuju nol.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan teorema nilai rata-rata Cauchy</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan teorema nilai rata-rata Cauchy beserta syaratnya, lalu membedakannya dari teorema nilai rata-rata klasik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat: f dan g kontinu pada [a, b], terturunkan pada (a, b), dan g′ tidak nol</li>
+    <li>Kesimpulan: ada c dengan f′(c)/g′(c) = (f(b) − f(a))/(g(b) − g(a))</li>
+    <li>Contoh f(x) = x² dan g(x) = x³ pada [1, 2]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema nilai rata-rata Cauchy menyatakan bahwa perbandingan dua selisih nilai fungsi sama dengan perbandingan turunan keduanya di suatu titik. Berbeda dari bentuk klasik, yang dibandingkan adalah dua fungsi sekaligus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa syarat kedua fungsi, lalu hitung selisih nilai di kedua ujung, kemudian selesaikan persamaan perbandingan turunannya, misalnya x² dan x³ pada [1, 2] memberi 3/7.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² dan g(x) = x³ pada [1, 2] memberi perbandingan selisih 3/7, dan persamaan 2c/(3c²) = 3/7 menghasilkan c = 14/9 ≈ 1,5556. Latihan: tentukan c untuk f(x) = sin x dan g(x) = cos x pada [0, π/2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menuntut pembuktian teorema; pembuktiannya memakai fungsi bantu dan menjadi bahan Buku 39, sedangkan di sini teorema dipakai sebagai alat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.4 teorema nilai rata-rata umum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi dengan g(b) − g(a) yang mungkin nol, sehingga bentuk perbandingannya tidak terdefinisi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Peran g′ yang tidak nol pada teorema</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa syarat g′ tidak nol diperlukan, lalu menunjukkan akibatnya bila syarat itu dilanggar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan syarat: pembagian dengan g′ harus sah di titik c</li>
+    <li>Contoh pelanggaran ketika g′(c) = 0 sehingga perbandingan tidak terdefinisi</li>
+    <li>Contoh g(x) = x² pada selang simetris yang g′ nol di tengah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat g′ tidak nol menjamin bahwa perbandingan turunan di titik c selalu terdefinisi. Bila g′ nol di dalam selang, titik c yang dijamin teorema dapat jatuh tepat di sana dan perbandingannya menjadi tak berarti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah g′ pernah nol di dalam selang, lalu bila ya geser selangnya, kemudian selesaikan perbandingannya, misalnya g(x) = x² pada [−1, 1] mempunyai g′(0) = 0 sehingga selangnya harus diubah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk g(x) = x² pada [1, 2] syarat terpenuhi karena g′ = 2x tidak nol, sedangkan pada [−1, 1] syarat itu dilanggar di x = 0. Latihan: periksa syarat g′ untuk g(x) = cos x pada [0, π].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membahas syarat itu sebagai keperluan pembagian; pembahasan formal tentang titik singular tidak diulang dari Buku 06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 syarat pada teorema nilai rata-rata umum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan syarat g′ tidak nol, sehingga hasil perbandingannya berupa pembagian oleh nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hubungan dengan aturan bentuk tak tentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bagaimana teorema Cauchy mendasari aturan bentuk tak tentu 0/0, lalu memakainya pada satu contoh sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk 0/0 yang muncul ketika kedua selisih nol</li>
+    <li>Penyusunan perbandingan turunan sebagai pengganti perbandingan nilai</li>
+    <li>Contoh sin x/x ketika x menuju 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk tak tentu adalah perbandingan yang kedua bagiannya menuju nol atau tak hingga, sehingga nilainya tidak langsung terbaca. Teorema Cauchy menunjukkan bahwa perbandingan semacam itu dapat digantikan oleh perbandingan turunannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan bentuknya 0/0, lalu susun perbandingan turunan kedua fungsinya, kemudian hitung limitnya, misalnya sin x/x memberi cos x/1 yang menuju 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x/x pada x menuju 0 berbentuk 0/0, dan perbandingan turunannya cos x/1 menuju 1 sehingga limitnya 1. Latihan: tentukan limit (e^x − 1)/x ketika x menuju 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai aturan itu pada bentuk 0/0 dan tidak membahas bentuk ∞/∞ secara rinci; aturan L'Hôpital secara menyeluruh sudah dibahas pada Buku 03 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bukti asal aturan yang sudah dipakai pada Buku 03. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 dasar aturan bentuk tak tentu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan bentuk tak tentu pada perbandingan yang bukan 0/0 atau ∞/∞, sehingga hasilnya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membandingkan dua laju perubahan dengan teorema Cauchy</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan dua laju perubahan melalui teorema Cauchy, lalu menafsirkan hasilnya pada besaran terapan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan laju dua besaran yang berubah bersama</li>
+    <li>Tafsiran hasil sebagai perbandingan kepekaan</li>
+    <li>Contoh perbandingan laju dua model pertumbuhan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan laju adalah hasil bagi dua turunan yang menunjukkan besaran mana yang berubah lebih cepat pada titik tertentu. Teorema Cauchy menjamin perbandingan itu juga berlaku untuk rata-rata pada selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan kedua besaran sebagai fungsi peubah bersama, lalu susun perbandingan turunannya, kemudian tafsirkan hasilnya, misalnya perbandingan turunan x² dan x³ adalah 2/(3x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk besaran x² dan x³ pada x = 2, perbandingan lajunya 2(2)/(3(4)) = 1/3 sehingga besaran ketiga berubah tiga kali lebih cepat. Latihan: bandingkan laju x dan ln x pada x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perbandingan laju pada besaran yang tidak sepeubah; keadaan itu memerlukan bahan buku lanjutan dan tidak termasuk cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan tafsiran Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.4 perbandingan laju melalui teorema Cauchy.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik perbandingan turunan, sehingga kesimpulan tentang besaran mana yang lebih cepat menjadi terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: teorema Cauchy yang tidak dapat dipakai karena selangnya memuat titik stasioner g</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan keadaan ketika teorema Cauchy tidak dapat dipakai, lalu memilih selang lain yang memenuhi syarat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh g dengan titik stasioner di dalam selang yang diminta</li>
+    <li>Pemilihan selang baru yang menghindari titik itu</li>
+    <li>Contoh g(x) = sin x pada selang yang memuat π/2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik stasioner g adalah titik tempat g′ = 0. Bila titik itu berada di dalam selang, teorema Cauchy tidak dapat dipakai, sehingga selangnya harus dipecah atau digeser.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik tempat g′ = 0, lalu periksa apakah titik itu di dalam selang, kemudian pecah selangnya di titik itu, misalnya g(x) = sin x pada [0, π] harus dipecah di π/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk g(x) = sin x pada [0, π], titik π/2 membuat g′ = 0 sehingga teorema dipakai pada [0, π/2] atau [π/2, π] secara terpisah. Latihan: periksa penggunaan teorema Cauchy untuk g(x) = x² − 4x pada [1, 5].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemecahan selang; pemakaian teorema pada selang tak terbatas tidak dibahas karena di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 9 dan menyiapkan Bab 10. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 titik stasioner pada teorema Cauchy.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teorema pada selang yang memuat titik stasioner, sehingga hasilnya bergantung pada pembagian oleh nol.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Konsekuensi MVT: Fungsi Konstan dan Sifat Monoton</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyimpulkan bahwa turunan dua fungsi yang sama pada suatu selang hanya menjamin selisih konstan di selang itu, dan bahwa kesamaan nilai di satu titik cukup untuk membuat kedua fungsi sama persis. Sifat yang sama juga menjadi dasar membuktikan kenaikan atau penurunan fungsi pada selangnya.</p>
+
+  <details>
+  <summary><h3>A. Turunan nol berarti fungsi konstan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa fungsi yang turunannya nol pada sebuah selang bernilai konstan di selang itu, lalu memakai hasilnya pada selang yang tidak terhubung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembuktian melalui f(b) − f(a) = f′(c)(b − a) = 0</li>
+    <li>Peran selang yang terhubung pada kesimpulan</li>
+    <li>Contoh f(x) = 5 yang konstan pada seluruh garis bilangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi konstan adalah fungsi yang nilainya tidak berubah. Turunan nol pada selang terhubung menjamin sifat itu, karena selisih nilai di dua titik sembarang selalu nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil dua titik sembarang di selang, lalu terapkan teorema nilai rata-rata, kemudian simpulkan selisihnya nol, misalnya f′(x) = 0 pada (−∞, ∞) memberi f(x) = f(0) untuk semua x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila f′(x) = 0 pada [2, 7] dan f(3) = 4, maka f(x) = 4 untuk seluruh x di selang itu. Latihan: tentukan bentuk f bila f′(x) = 0 pada (−3, 3) dan f(0) = −2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas selang yang tidak terhubung; pada selang semacam itu fungsi hanya konstan per penggal, dan keadaan itu dibahas pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai teorema nilai rata-rata Bab 6 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 konsekuensi teorema nilai rata-rata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi konstan pada seluruh garis bilangan dari turunan nol pada satu selang saja.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Dua fungsi dengan turunan sama berbeda oleh tetapan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa dua fungsi yang turunannya sama pada satu selang hanya berbeda oleh tetapan, lalu menetapkan tetapan itu dari satu nilai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan hasil turunan nol pada fungsi selisih</li>
+    <li>Penetapan tetapan melalui satu titik yang diketahui</li>
+    <li>Contoh f′(x) = 2x dan g′(x) = 2x dengan f(0) = 1, g(0) = 4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih konstan adalah keadaan ketika dua fungsi berbeda dengan nilai yang tetap di seluruh selang. Keadaan itu terjadi bila turunan keduanya sama di selang tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun fungsi selisih, lalu tunjukkan turunannya nol, kemudian tetapkan tetapannya dari satu titik, misalnya f(x) = x² + 1 dan g(x) = x² + 4 berselisih 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila f′(x) = g′(x) = 2x pada (−∞, ∞) dengan f(0) = 1 dan g(0) = 4, maka f(x) = x² + 1 dan g(x) = x² + 4. Latihan: tentukan f bila f′(x) = 3x² dan f(1) = 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penetapan tetapan melalui dua titik yang saling bertentangan; keadaan itu hanya berarti datanya tidak konsisten dan tidak dibahas lebih jauh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 dua antiturunan berbeda tetapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan dua fungsi sama karena turunannya sama, padahal keduanya masih dapat berbeda tetapan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sifat monoton dari tanda turunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa turunan positif pada selang menjamin fungsi naik tegas pada selang itu, lalu memakai hasilnya untuk membandingkan nilai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti melalui f(b) − f(a) = f′(c)(b − a) > 0</li>
+    <li>Kasus turunan tidak negatif dengan titik nol terpisah</li>
+    <li>Contoh f(x) = x³ + x yang naik tegas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Naik tegas berarti f(b) > f(a) untuk setiap b > a pada selang. Sifat itu dijamin oleh turunan positif, dan juga oleh turunan tidak negatif yang hanya nol di titik terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda turunan pada selang, lalu terapkan teorema nilai rata-rata, kemudian simpulkan arah fungsinya, misalnya f(x) = x³ + x memberi f′ = 3x² + 1 > 0 sehingga naik tegas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ naik tegas pada seluruh garis bilangan walaupun f′(0) = 0, karena turunannya positif di semua titik lain. Latihan: buktikan x + sin x naik tegas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pemeriksaan kemonotonan melalui tabel tanda yang sudah dibahas pada Buku 06 Bab 3; di sini yang ditambahkan adalah pembuktiannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D serta E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 uji kemonotonan dengan turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak naik karena turunannya nol di satu titik, padahal fungsi dapat naik tegas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Selang yang tidak terhubung dan kesimpulan per penggal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa kesimpulan konstan dan monoton hanya berlaku per penggal pada selang yang tidak terhubung, lalu menyusun kesimpulan yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = 1/x yang turunannya negatif pada dua penggal terpisah</li>
+    <li>Kesimpulan per penggal tanpa penggabungan</li>
+    <li>Pemeriksaan nilai di kedua penggal sebagai pembanding</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggal adalah bagian selang yang terhubung. Pada selang yang tidak terhubung, turunan yang sama hanya menjamin kesimpulan di dalam setiap penggal, bukan di antara penggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pecah selang pada titik terlarangnya, lalu simpulkan sifat per penggal, kemudian bandingkan nilai antar penggal secara terpisah, misalnya 1/x turun pada (−∞, 0) dan pada (0, ∞) secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = 1/x mempunyai f′ = −1/x² < 0 di kedua penggalnya, tetapi f(−1) = −1 < f(1) = 1 sehingga tidak turun pada seluruh domainnya. Latihan: periksa kesimpulan monoton untuk f(x) = 1/x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penggolongan titik terlarang yang sudah dibahas pada Buku 06 Bab 8; di sini penekanannya pada bentuk kesimpulan yang sah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi bahan Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 kesimpulan monoton per penggal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan kesimpulan dua penggal, sehingga fungsi seperti 1/x disebut turun pada seluruh domainnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang turunannya nol di tak hingga banyak titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang turunannya nol di tak hingga banyak titik tetapi tetap naik tegas, lalu menjelaskan mengapa kesimpulan monoton tetap berlaku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi dengan turunan nol di setiap titik tertentu yang terpisah</li>
+    <li>Syarat agar kesimpulan naik tegas tetap berlaku</li>
+    <li>Contoh f(x) = x + sin x dengan f′ nol di setiap 2kπ + π</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan nol di tak hingga banyak titik tidak membatalkan kemonotonan selama titik-titik itu terpisah dan tidak membentuk selang. Kesimpulan naik tegas tetap berlaku bila turunannya tidak negatif di antara titik-titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa tanda turunan di antara titik nolnya, lalu pastikan titik nolnya tidak membentuk selang, kemudian simpulkan kemonotonannya, misalnya x + sin x mempunyai f′ = 1 + cos x ≥ 0 yang nol di titik terpisah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x + sin x naik tegas karena antara dua titik nol turunannya positif, dan titik nolnya berjarak 2π. Latihan: periksa kemonotonan f(x) = 2x + sin 2x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan titik nol terpisah; fungsi yang turunannya nol pada satu selang penuh justru konstan di selang itu dan tidak naik tegas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menegaskan bahwa titik nol turunan tidak selalu membatalkan kemonotonan. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 turunan nol pada titik terpisah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak monoton karena turunannya nol di banyak titik, padahal titik-titik itu hanya terpisah dan tidak membentuk selang.</p>
+
+  </details>
+
+</details>
