@@ -2497,3 +2497,381 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 17: Nilai Awal dan Penentuan Konstanta dari Satu Titik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengubah keluarga antiturunan menjadi satu fungsi tertentu melalui satu data awal. Polanya dipakai pada banyak soal terapan, sehingga langkahnya perlu dikuasai secara tetap.</p>
+
+  <details>
+  <summary><h3>A. Pola nilai awal: dari keluarga menuju satu fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan empat langkah nilai awal, lalu menunjukkan bahwa hasilnya tunggal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat langkah: antiturunan umum, substitusi data, selesaikan konstanta, tulis hasil</li>
+    <li>Ketunggalan hasil setelah data dipakai</li>
+    <li>Contoh f′(x) = 2x dengan f(1) = 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai awal adalah satu pasangan data yang menghubungkan masukan dengan keluaran antiturunan. Satu data menetapkan satu konstanta, sehingga hasilnya menjadi tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari antiturunan umum, lalu substitusi data awal, kemudian selesaikan konstantanya, dan terakhir tulis hasil lengkapnya, misalnya f′(x) = 2x dengan f(1) = 5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f′(x) = 2x dan f(1) = 5 memberi f(x) = x² + 4. Latihan: tentukan f bila f′(x) = 6x dan f(0) = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memakai data berbentuk nilai fungsi; data berbentuk kemiringan dibahas pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab C dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 masalah nilai awal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan konstanta hasil penyelesaian sebagai C lagi, sehingga nilainya tidak tampak pada hasil akhir.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Dua data untuk dua kali integrasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan dua konstanta dari dua data berurutan, lalu memeriksa hasilnya pada kedua data itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan pemakaian data: konstanta pertama lebih dahulu</li>
+    <li>Data dapat berupa nilai dan kemiringan</li>
+    <li>Contoh f″(x) = 6 dengan f′(0) = 2 dan f(0) = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integrasi dua kali menghasilkan dua konstanta, sehingga diperlukan dua data. Data pertama menetapkan konstanta dari integrasi kedua, lalu data kedua menetapkan sisanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama integrasikan sekali dan pakai data pertama, lalu integrasikan lagi dan pakai data kedua, kemudian periksa keduanya, misalnya f″ = 6 memberi f′ = 6x + C₁.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f″(x) = 6 dengan f′(0) = 2 dan f(0) = 1 memberi f(x) = 3x² + 2x + 1. Latihan: tentukan f bila f″(x) = 12x, f′(1) = 6, dan f(0) = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas masalah nilai batas dengan data di dua ujung berbeda; bentuk itu menjadi bahan Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan urutan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 masalah dua data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kedua data pada tahap yang sama, sehingga satu konstanta tidak pernah ditetapkan dan hasilnya masih memuat C.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Data awal yang berupa laju dan tafsirannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan data awal yang berupa laju, lalu memakai tafsiran itu untuk memeriksa kewajaran hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Data laju sebagai nilai turunan di satu titik</li>
+    <li>Tafsiran satuan pada konstanta</li>
+    <li>Contoh kecepatan awal pada gerak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data awal dapat berupa nilai fungsi maupun laju. Bila datanya berupa laju, satuannya berbeda dan konstanta yang dihasilkan membawa satuan yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan jenis data, lalu tentukan satuannya, kemudian periksa kesesuaian satuan hasil, misalnya kecepatan awal bersatuan meter per detik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila v(t) = 2t + v₀ dengan v(0) = 3 m/det, maka v(t) = 2t + 3. Latihan: tentukan satuan konstanta pada soal posisi dengan data kecepatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas gerak dengan percepatan berubah; bentuk itu menjadi bahan Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan tafsiran laju Buku 04 Bab 8. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 data awal berupa laju.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan satuan data, sehingga konstanta hasilnya dilaporkan tanpa satuan yang sesuai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil setelah konstanta ditetapkan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil akhir dengan dua cara sekaligus, yaitu penurunan dan pencocokan data awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan ganda: turunkan dan substitusi data</li>
+    <li>Kesalahan yang hanya tertangkap oleh satu pemeriksaan</li>
+    <li>Contoh pemeriksaan f(x) = x² + 4</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil akhir nilai awal harus lulus dua pemeriksaan: turunannya harus kembali ke fungsi yang diketahui, dan nilainya di titik awal harus sama dengan data. Keduanya menangkap kesalahan yang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil untuk memeriksa arah, lalu substitusi titik awal untuk memeriksa konstanta, kemudian bandingkan keduanya, misalnya x² + 4 diturunkan menjadi 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² + 4 lulus kedua pemeriksaan untuk f′ = 2x dan f(1) = 5. Latihan: periksa f(x) = 3x² + 2x + 1 pada f′(0) = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menambah pemeriksaan ketiga; dua cara itu sudah cukup untuk kasus satu dan dua konstanta.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup rangkaian nilai awal. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 pemeriksaan hasil nilai awal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hanya penurunan, sehingga konstanta yang salah tetap lolos karena turunannya tidak berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Data yang tidak konsisten dan cara mengenalinya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali data awal yang saling bertentangan, lalu menjelaskan mengapa persoalannya tidak memiliki penyelesaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala data bertentangan: konstanta berbeda dari dua data yang sama peran</li>
+    <li>Penyebab: kekeliruan penulisan soal atau salah baca data</li>
+    <li>Contoh dua data yang menuntut konstanta berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data awal yang saling bertentangan menghasilkan dua nilai konstanta berbeda untuk satu antiturunan. Keadaan itu menandakan soal atau pembacaan data yang keliru, bukan kekurangan teknik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan konstanta dari data pertama, lalu periksa apakah data kedua terpenuhi, kemudian laporkan pertentangannya bila tidak, misalnya dua data yang menuntut C = 4 dan C = 7 sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f′(x) = 2x dengan f(1) = 5 dan f(2) = 3 saling bertentangan karena data kedua menuntut C = −1. Latihan: periksa kekonsistenan f(0) = 2 dan f(1) = 5 pada f′(x) = 3x².</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pencocokan data terukur yang mengandung galat; hal itu menjadi bahan Buku 08 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi peringatan bagi soal terapan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 data yang tidak konsisten.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan satu konstanta pada dua data yang bertentangan, lalu melaporkan hasil yang tidak memenuhi salah satu data.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Data awal pada soal yang memuat nilai mutlak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai data awal untuk memilih konstanta pada selang yang benar ketika antiturunannya sepotong.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Data awal menentukan selang yang dipakai</li>
+    <li>Konstanta pada selang lain ditetapkan melalui syarat sambung</li>
+    <li>Contoh antiturunan |x| dengan f(2) = 5</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada antiturunan sepotong, data awal hanya menetapkan konstanta pada selang tempat data itu berada. Konstanta selang lain ditetapkan melalui syarat sambung, bukan melalui data tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan selang data, lalu tetapkan konstantanya, kemudian sambungkan selang lain, misalnya data di x = 2 hanya menetapkan cabang kanan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan |x| dengan f(2) = 5 memberi cabang kanan x²/2 + 3, dan cabang kiri tersambung menjadi −x²/2 + 3. Latihan: tentukan antiturunan |x − 1| dengan f(0) = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal dengan dua data pada dua selang berbeda; bentuk semacam itu jarang dan diselesaikan dengan pola yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab B dan menjadi gabungan dua bab. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 nilai awal pada antiturunan sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai data dari satu selang untuk menetapkan konstanta selang lain, sehingga hasilnya tidak bersambung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Kasus batas: data awal yang berada di luar domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan data awal yang tidak termasuk domain antiturunan, lalu menyatakan bahwa soal itu tidak dapat diselesaikan sebagaimana ditulis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Data di titik di luar domain sebagai tanda soal cacat</li>
+    <li>Penanganan: menyatakan batas atau meminta data lain</li>
+    <li>Contoh data di x = 0 pada antiturunan 1/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data awal harus berada di dalam domain antiturunan. Bila tidak, konstanta tidak dapat ditetapkan dan soal tidak memiliki penyelesaian yang sah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan domain antiturunan, lalu periksa letak data, kemudian nyatakan masalahnya bila data di luar domain, misalnya data di x = 0 untuk antiturunan 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan 1/x dengan data di x = 0 tidak dapat ditetapkan konstantanya karena titik itu di luar domain. Latihan: periksa kelayakan data f(0) = 1 pada f′(x) = 1/x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggantian data melalui pendekatan limit; bentuk itu menjadi bahan Buku 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi soal terapan Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 kelayakan data awal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai data di luar domain karena angkanya mudah, sehingga hasilnya tidak sah walau tampak rapi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Kesalahan Umum Penulisan dan Pemeriksaan Antiturunan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun galeri kesalahan yang paling sering muncul pada antiturunan, dikelompokkan menurut jenisnya. Setiap butir disertai gejala dan cara memperbaikinya.</p>
+
+  <details>
+  <summary><h3>A. Kesalahan notasi: dx hilang dan peubah tertukar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan notasi pada penulisan antiturunan, lalu memperbaikinya tanpa mengubah hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: integran tanpa dx atau peubah hasil tidak sesuai</li>
+    <li>Akibat: hasil tidak dapat diperiksa</li>
+    <li>Contoh ∫x² dan ∫x² dt</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan notasi tidak mengubah nilai hasil, tetapi membuat pekerjaan tidak dapat diperiksa. Tanpa dx, peubah integrasi tidak jelas dan pembaca tidak dapat menurunkan hasilnya dengan benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa keberadaan dx, lalu cocokkan peubah hasilnya, kemudian turunkan hasil untuk memastikan, misalnya ∫x² dt menghasilkan x²t.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x² dx = x³/3 + C, sedangkan ∫x² dt = x²t + C. Latihan: perbaiki penulisan ∫3x tanpa diferensial.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas notasi diferensial tingkat tinggi; bentuk itu menjadi bahan Buku 11 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi kesalahan pertama galeri ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kesalahan notasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan dx karena dianggap tanda baca, sehingga hasilnya tidak dapat diperiksa melalui penurunan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kesalahan bentuk: memakai aturan pangkat pada pangkat −1 dan sebaliknya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan pemakaian aturan yang tertukar pada pangkat −1, lalu menuliskan bentuk yang benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: muncul ln x pada integran bukan 1/x, atau x⁰/0 pada 1/x</li>
+    <li>Penyebab: hafalan tanpa memeriksa pangkat</li>
+    <li>Contoh ∫x^{−1} dx dan ∫x^{−2} dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan pangkat dan bentuk logaritma tertukar hanya pada pangkat −1. Kesalahan ini mudah dikenali karena hasilnya memuat bentuk yang tidak mungkin, seperti pembagian dengan nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa pangkatnya, lalu pilih aturannya, kemudian periksa hasil dengan penurunan, misalnya x^{−2} tetap memakai aturan pangkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x^{−1} dx = ln|x| + C, sedangkan ∫x^{−2} dx = −1/x + C. Latihan: perbaiki ∫x^{−1} dx = x⁰/0 + C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat yang sangat dekat dengan −1; bentuk itu tetap memakai aturan pangkat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi kesalahan kedua galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 kesalahan pangkat −1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai logaritma untuk semua pangkat negatif, sehingga integran x^{−2} menghasilkan hasil yang salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kesalahan tanda pada antiturunan trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan tanda pada antiturunan sinus, kosinus, tangen, dan kosekan, lalu memperbaikinya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: turunan hasil berlawanan tanda dengan integran</li>
+    <li>Pemeriksaan pada dua titik berbeda</li>
+    <li>Contoh ∫sin x dx dan ∫csc²x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan tanda muncul karena pasangan turunan trigonometri memuat tanda negatif. Pemeriksaan pada dua titik membuat kesalahan ini tampak dengan cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasil, lalu bandingkan tanda dengan integran, kemudian perbaiki tandanya, misalnya sin x menghasilkan −cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin x dx = −cos x + C, dan ∫csc²x dx = −cot x + C. Latihan: perbaiki ∫cos x dx = −sin x + C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas tanda pada argumen linear; hal itu sudah dibahas pada Bab 6 Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 dan Bab 8 dan menjadi kesalahan ketiga galeri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 kesalahan tanda antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hanya pada x = 0, sehingga kesalahan tanda tidak terlihat karena nilai fungsinya nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kesalahan penanganan: antiturunan sepotong yang tidak bersambung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan antiturunan sepotong yang meloncat di titik sambung, lalu memperbaikinya melalui syarat sambung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: nilai cabang kiri dan kanan tidak sama di titik ganti</li>
+    <li>Perbaikan: satu konstanta terikat</li>
+    <li>Contoh antiturunan |x| dengan dua konstanta bebas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan fungsi kontinu seharusnya kontinu. Loncatan di titik sambung menandakan dua konstanta bebas dipakai padahal seharusnya hanya satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai kedua cabang di titik ganti, lalu samakan, kemudian tetapkan hubungan konstantanya, misalnya cabang kiri dan kanan |x| bertemu di nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan |x| yang ditulis −x²/2 + 1 dan x²/2 − 3 meloncat di nol dan harus diperbaiki. Latihan: sambungkan antiturunan |x − 2| di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas antiturunan yang sengaja tidak kontinu; pilihan itu harus dinyatakan eksplisit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 12 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kesalahan antiturunan sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dua konstanta berbeda tanpa memeriksa sambungan, sehingga antiturunan meloncat di titik ganti.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kesalahan konstanta: C hilang atau C dipakai terlalu banyak</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan jumlah konstanta pada hasil integrasi, lalu menyesuaikannya dengan jumlah integrasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala: hasil integrasi tanpa C atau dengan C berlebih</li>
+    <li>Aturan: satu C per integrasi, satu per selang</li>
+    <li>Contoh integrasi dua kali dan antiturunan dua selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah konstanta harus sesuai dengan jumlah integrasi dan jumlah selang. Kesalahan ini tampak sepele, tetapi mengubah keumuman jawaban secara mendasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung jumlah integrasi, lalu hitung jumlah selang, kemudian tetapkan jumlah konstanta, misalnya dua integrasi memerlukan dua konstanta.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integrasi dua kali menghasilkan C₁ dan C₂, sedangkan antiturunan 1/x pada dua selang memerlukan dua konstanta. Latihan: hitung jumlah konstanta pada integrasi tiga kali.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penamaan konstanta pada hasil panjang; penamaan yang konsisten sudah dibahas pada Bab 11 Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 16 Subbab A dan D dan menjadi kesalahan kelima galeri. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 kesalahan penulisan konstanta.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan C pada setiap suku hasil, sehingga hasil memuat beberapa konstanta yang sebenarnya satu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kesalahan pemeriksaan: lolos satu uji, disimpulkan benar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa satu pemeriksaan tidak cukup, lalu menyusun pemeriksaan berlapis yang murah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keterbatasan satu titik uji</li>
+    <li>Pemeriksaan berlapis: bentuk, tanda, dan penurunan</li>
+    <li>Contoh hasil yang lolos satu uji tetapi gagal uji lain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu pemeriksaan hanya menguji satu sifat. Hasil yang lolos pemeriksaan tanda dapat tetap salah pada koefisien, sehingga pemeriksaan perlu dilakukan berlapis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa bentuk hasil, lalu periksa tanda pada dua titik, kemudian turunkan hasilnya, misalnya 3x²/2 lolos uji tanda tetapi gagal uji koefisien.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil 3x²/2 untuk integran x² bertanda benar di semua titik, tetapi koefisiennya salah. Latihan: susun tiga pemeriksaan untuk ∫tan x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; hal itu menjadi bahan Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 Subbab A sampai C dan menjadi penutup galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 pemeriksaan berlapis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hasil benar setelah satu pemeriksaan, padahal pemeriksaan itu tidak menguji koefisien.</p>
+
+  </details>
+
+</details>
