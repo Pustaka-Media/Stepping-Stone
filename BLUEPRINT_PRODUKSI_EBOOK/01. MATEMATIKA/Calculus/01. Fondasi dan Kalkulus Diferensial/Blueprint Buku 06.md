@@ -1557,7 +1557,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f(x) = e^{−x²} mempunyai maksimum di x = 0 dengan nilai 1 dan menuju nol di kedua ujung; f(x) = ln(x² + 1) mempunyai minimum di x = 0 dengan nilai 0. Latihan: tentukan titik stasioner f(x) = e^{x² − 4x} beserta jenisnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan dibatasi pada komposisi dua lapis; komposisi tiga lapis atau lebih dikerjakan dengan pola yang sama dan sudah dilatih pada Buku 04 Bab 16, sedangkan analisis bentuk kurvanya diselesaikan pada Bab 12.</p>
+  <p>Pembahasan dibatasi pada komposisi dua lapis; komposisi tiga lapis atau lebih dikerjakan dengan pola yang sama dan sudah dilatih pada Buku 04 Bab 15, sedangkan analisis bentuk kurvanya diselesaikan pada Bab 12.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.5 penerapan aturan rantai pada fungsi transenden.</p>
   <h4>Kesalahan umum</h4>
