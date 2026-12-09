@@ -1944,3 +1944,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 14: Aplikasi Implisit dalam Model Fisika dan Ekonomi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memodelkan besaran yang saling terikat persamaan seperti kurva indiferen dan lintasan, lalu menurunkannya secara implisit. Nilai tambahnya bukan pada rumus baru, melainkan pada pembacaan hasil: angka yang diperoleh selalu berarti perubahan satu besaran terhadap besaran lain sepanjang batasan yang dipegang tetap.</p>
+
+  <details>
+  <summary><h3>A. Kurva indiferen dan tingkat substitusi marginal</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan persamaan kurva indiferen secara implisit, lalu menafsirkan hasilnya sebagai tingkat substitusi antara dua barang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk umum kurva indiferen xy = k atau x^a y^b = k</li>
+    <li>Hasil dy/dx = −y/x yang menyatakan tingkat substitusi marginal</li>
+    <li>Contoh kurva xy = 36 dengan tingkat substitusi di titik (6, 6)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva indiferen adalah himpunan pasangan dua barang yang memberi tingkat kepuasan sama. Tingkat substitusi marginal adalah perubahan jumlah satu barang yang diperlukan untuk mengganti satu satuan barang lain tanpa mengubah kepuasan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan persamaan kepuasan secara implisit, lalu selesaikan dy/dx, kemudian tafsirkan hasilnya sebagai perbandingan, misalnya xy = 36 memberi y + x y′ = 0 sehingga y′ = −y/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada xy = 36 di titik (6, 6) tingkat substitusinya −1, dan di titik (3, 12) menjadi −4, artinya penggantian menjadi makin mahal. Latihan: tentukan tingkat substitusi x²y = 32 di titik (4, 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi manfaat secara umum atau syarat keseimbangan konsumen; kedua hal itu berada di luar cakupan dan hanya bentuk kurvanya yang dipakai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bahan perbandingan Subbab B. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 11 tingkat substitusi marginal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan kemiringan negatif sebagai pengurangan kepuasan, padahal tanda negatif itu hanya menandakan arah penggantian antara dua barang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Isokuan dan tingkat substitusi teknis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan persamaan isokuan produksi secara implisit, lalu menafsirkan hasilnya sebagai tingkat pertukaran dua masukan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk isokuan seperti K L = c atau K^{0,5} L^{0,5} = q</li>
+    <li>Hasil dK/dL yang menyatakan pertukaran tenaga kerja dengan modal</li>
+    <li>Contoh isokuan K L = 100 di titik (10, 10) dan (5, 20)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Isokuan adalah himpunan pasangan masukan produksi yang menghasilkan keluaran sama. Tingkat substitusi teknis adalah perubahan jumlah satu masukan yang diperlukan untuk mengganti satu satuan masukan lain tanpa mengubah keluaran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan persamaan isokuan secara implisit dengan masukan kedua sebagai peubah terikat, lalu selesaikan turunannya, kemudian tafsirkan, misalnya K L = 100 memberi K′ = −K/L.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada K L = 100 di titik (10, 10) tingkat pertukarannya −1, sedangkan di (5, 20) menjadi −4. Latihan: tentukan tingkat pertukaran isokuan K^{0,5} L^{0,5} = 10 di titik (4, 25).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas peminimuman biaya produksi yang sudah menjadi isi Buku 05 Bab 15; di sini hanya bentuk kurvanya yang diturunkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pola Subbab A dan menjadi bahan pemeriksaan Subbab C. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 11 isokuan dan tingkat substitusi teknis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar peran peubah terikat tanpa mengganti tanda hasil, sehingga tafsiran pertukarannya menjadi terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Lintasan partikel dan garis singgungnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan garis singgung lintasan yang dinyatakan secara implisit, lalu menafsirkannya sebagai arah gerak partikel di satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk lintasan seperti x² + 4y² = 16 atau x² − y² = 4</li>
+    <li>Penentuan kemiringan dan arah gerak di satu titik</li>
+    <li>Contoh lintasan elips di titik (2, √3)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lintasan implisit adalah kurva yang dilalui partikel dan dinyatakan sebagai persamaan yang mengikat kedua koordinat. Garis singgungnya menunjukkan arah gerak sesaat di satu titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dy/dx secara implisit, lalu tentukan nilainya di titik yang dibahas, kemudian tuliskan garis singgungnya, misalnya x² + 4y² = 16 memberi y′ = −x/(4y).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + 4y² = 16 di titik (2, √3) kemiringannya −1/(2√3) ≈ −0,2887, sehingga garis singgungnya y − √3 = −0,2887(x − 2). Latihan: tentukan garis singgung x² − y² = 4 di titik (3, √5).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kecepatan dan percepatan sebagai turunan terhadap waktu; parameter waktu tidak dipakai karena persamaan di sini hanya mengikat kedua koordinat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai garis singgung Bab 3 Subbab D dan menjadi bahan tafsiran Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 garis singgung lintasan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan kemiringan garis singgung sebagai kecepatan, padahal kemiringan hanya menunjukkan arah lintasan, bukan besar kecepatan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Membaca hasil turunan sebagai laju penggantian</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan hasil turunan implisit pada model sebagai laju penggantian, lalu menuliskannya dalam kalimat bidang asalnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan penafsiran: hasil turunan dibaca sebagai per satuan peubah bebas</li>
+    <li>Pemeriksaan tanda dan besaran hasil pada dua titik berbeda</li>
+    <li>Contoh kalimat tafsiran pada kurva indiferen dan pada lintasan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju penggantian adalah banyaknya perubahan peubah terikat untuk setiap satu satuan perubahan peubah bebas sepanjang batasan tetap dipegang. Nilai turunan implisit selalu dibaca dengan cara ini.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama sebut batasan yang dipegang tetap, lalu sebut peubah bebasnya, kemudian nyatakan hasilnya sebagai perbandingan, misalnya pada xy = 36 di titik (3, 12) setiap tambahan satu unit x menuntut pengurangan empat unit y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada lintasan x² + 4y² = 16 di titik (2, √3) setiap tambahan kecil x menurunkan y sebesar 0,2887 kali tambahan itu. Latihan: tuliskan kalimat tafsiran untuk isokuan K L = 100 di titik (5, 20).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penafsiran untuk perubahan besar; turunan hanya sah untuk perubahan kecil, dan hampiran untuk perubahan besar memerlukan bahan Buku 08.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai tafsiran Subbab A sampai C dan menjadi bahan laporan pada Bab 20. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 tafsiran laju pada persamaan implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan hasil turunan sebagai perbandingan jumlah total, padahal nilainya berlaku untuk perubahan kecil di satu titik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: model yang berlaku hanya pada sebagian kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan model implisit yang hanya bermakna pada sebagian kurvanya, lalu menetapkan batas keberlakuannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh kurva indiferen yang hanya bermakna untuk x > 0 dan y > 0</li>
+    <li>Contoh lintasan yang hanya berlaku sampai titik tertentu</li>
+    <li>Penetapan batas sebagai bagian dari laporan hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas keberlakuan model adalah bagian kurva tempat model masih bermakna dalam bidang asalnya. Di luar bagian itu persamaannya tetap dapat diturunkan, tetapi hasilnya tidak lagi dapat ditafsirkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan batas bidang, misalnya jumlah barang tidak negatif, lalu periksa bagian kurva yang masih masuk batas itu, kemudian nyatakan batasnya pada laporan, misalnya xy = 36 hanya bermakna untuk x > 0 dan y > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva xy = 36 tetap terdefinisi untuk x negatif, tetapi tafsiran ekonominya hilang di sana, sedangkan lintasan x² + 4y² = 16 hanya berlaku sampai titik (±4, 0). Latihan: tetapkan batas keberlakuan model K L = 100.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan batas; pemilihan model yang lebih sesuai menuntut pengetahuan bidang dan tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi bekal laporan Bab 20. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 11 batas keberlakuan model ekonomi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan model di luar batas keberlakuannya, sehingga hasilnya secara matematis benar tetapi tidak dapat ditafsirkan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Kekonkavan dan Titik Belok pada Kurva Implisit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghitung turunan kedua persamaan implisit untuk menguji kecekungan dan menemukan titik belok kurva. Pada kurva implisit, kecekungan tidak selalu seragam sebagaimana pada grafik fungsi, sehingga pembacaan hasil turunan kedua harus dibatasi pada satu cabang.</p>
+
+  <details>
+  <summary><h3>A. Kecekungan per cabang pada kurva implisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan kecekungan kurva implisit pada setiap cabangnya dengan memeriksa tanda turunan kedua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembatasan pemeriksaan kecekungan pada satu cabang</li>
+    <li>Tanda d²y/dx² sebagai penentu arah lengkung cabang</li>
+    <li>Contoh lingkaran yang cekung ke bawah pada cabang atas dan ke atas pada cabang bawah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecekungan cabang adalah arah lengkung kurva pada satu cabangnya. Karena cabang atas dan cabang bawah dapat melengkung ke arah berlawanan, kecekungannya harus dinyatakan per cabang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih satu cabang melalui titik uji, lalu hitung d²y/dx² pada cabang itu, kemudian tentukan tandanya, misalnya x² + y² = 25 memberi y″ = −25/y³ yang negatif pada cabang atas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x² + y² = 25 cabang atas cekung ke bawah karena y″ < 0, sedangkan cabang bawah cekung ke atas karena y″ > 0. Latihan: tentukan kecekungan x² + 4y² = 16 pada kedua cabangnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pengertian kecekungan fungsi yang sudah dibahas pada Buku 06 Bab 4; di sini pengertian itu diterapkan per cabang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan kedua Bab 4 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 kecekungan kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut satu kurva cekung ke atas secara keseluruhan, padahal kedua cabangnya melengkung ke arah berlawanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menemukan titik belok melalui turunan kedua implisit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan titik belok kurva implisit dengan menyelesaikan d²y/dx² = 0 dan memeriksa perubahan tandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyelesaian d²y/dx² = 0 setelah penggantian y′</li>
+    <li>Pemeriksaan perpindahan tanda di sekitar calon titik belok</li>
+    <li>Contoh kurva x² − y² = 4 yang tidak mempunyai titik belok</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik belok kurva implisit adalah titik tempat kecekungan berganti dari satu arah ke arah lain. Calonnya diperoleh dari d²y/dx² = 0, tetapi baru sah setelah tandanya berganti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung y″ dan ganti y′ dengan hasil sebelumnya, lalu selesaikan y″ = 0, kemudian periksa tanda di kedua sisinya, misalnya x² − y² = 4 memberi y″ = −4/y³ yang tidak pernah nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva x² − y² = 4 tidak mempunyai titik belok karena y″ tidak pernah nol, sedangkan kurva y² = x³ mempunyai perubahan kecekungan di kedua cabangnya. Latihan: cari titik belok pada x² + y² = 25 bila ada.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada kurva yang dapat diselesaikan; kurva yang tidak dapat diselesaikan diperiksa melalui titik terpilih seperti pada Subbab D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 6 Subbab A untuk membedakan titik belok dari titik singular. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 titik belok pada kurva implisit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut titik singular sebagai titik belok, padahal di titik singular kurva dapat berbalik tanpa melewati arah yang berlawanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kekonkavan pada elips dan hiperbola</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan kecekungan elips dan hiperbola pada setiap kuadran, lalu menjelaskan perbedaan bentuk keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Elips yang cekung ke bawah pada cabang atas dan cekung ke atas pada cabang bawah</li>
+    <li>Hiperbola yang kecekungannya berganti antar cabang</li>
+    <li>Contoh x²/16 + y²/9 = 1 dan x²/16 − y²/9 = 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Elips adalah kurva tertutup yang kedua cabangnya melengkung ke arah berlawanan, sedangkan hiperbola terdiri atas dua cabang terpisah yang masing-masing melengkung menjauhi pusatnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama selesaikan y sebagai akar, lalu hitung y″ pada setiap cabang, kemudian tetapkan tandanya, misalnya x²/16 + y²/9 = 1 memberi cabang atas cekung ke bawah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x²/16 + y²/9 = 1 cabang atas cekung ke bawah dan cabang bawah cekung ke atas, sedangkan pada x²/16 − y²/9 = 1 cabang kanan cekung ke kanan. Latihan: tentukan kecekungan cabang kanan hiperbola x²/9 − y²/16 = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pembahasan irisan kerucut yang sudah ada pada Buku 02 Bab 11; di sini hanya kecekungannya yang ditetapkan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi contoh baku pada Bab 20. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 kecekungan pada irisan kerucut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kecekungan elips dan hiperbola karena persamaannya mirip, padahal bentuk keduanya sangat berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan kecekungan melalui titik terpilih</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kecekungan kurva implisit yang tidak dapat diselesaikan dengan menghitung turunan kedua di beberapa titik terpilih.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan titik pada kurva melalui pencarian jawaban numerik</li>
+    <li>Penghitungan d²y/dx² di titik terpilih beserta tandanya</li>
+    <li>Contoh pemeriksaan pada x³ + y³ = 6xy</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan melalui titik terpilih adalah cara menetapkan kecekungan tanpa bentuk eksplisit, yaitu dengan menghitung turunan kedua di beberapa titik pada kurva.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik yang memenuhi relasi, lalu hitung y′ lalu y″ di titik itu, kemudian catat tandanya, misalnya pada x³ + y³ = 6xy di titik (3, 3) diperoleh tanda tertentu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x³ + y³ = 6xy di titik (3, 3) diperoleh y′ = −1 dan y″ bernilai negatif, sehingga kurva di sekitar titik itu cekung ke bawah. Latihan: periksa kecekungan relasi itu di titik (0, 0) dan jelaskan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menjamin kecekungan di seluruh kurva dari beberapa titik; kesimpulannya dibatasi pada sekitar titik yang diperiksa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pola audit Bab 7 Subbab D dan menjadi bahan laporan Bab 21. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 3 pemeriksaan turunan kedua pada titik terpilih.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi tanda di satu titik menjadi tanda di seluruh kurva, padahal kecekungan dapat berganti di tempat lain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: kecekungan di sekitar titik singular</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa kecekungan di titik singular tidak dapat ditetapkan dari rumus, lalu memakai pemeriksaan bentuk untuk menetapkannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kegagalan rumus y″ di titik singular karena penyebutnya nol</li>
+    <li>Pemeriksaan bentuk melalui cabang di kedua sisi titik</li>
+    <li>Contoh y² = x³ di titik asal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecekungan di titik singular tidak dapat dibaca dari rumus karena turunan keduanya tidak terdefinisi di sana. Penetapannya memerlukan pemeriksaan bentuk cabang di sekitar titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan titik itu singular, lalu selesaikan cabangnya di kedua sisi, kemudian periksa arah lengkungnya, misalnya y² = x³ memberi cabang y = ±x^{3/2} yang keduanya cekung menjauhi sumbu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada y² = x³ di titik asal kedua cabang melengkung ke arah yang sama sehingga bentuknya runcing, bukan berbelok. Latihan: periksa kecekungan di sekitar titik asal pada y² = x²(1 − x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan bentuk; penggolongan bentuk titik singular sudah ditetapkan pada Bab 6 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menyatukan Bab 4 dengan Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.5 kecekungan di sekitar titik singular.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kecekungan di titik singular dengan memasukkan nilai yang sangat kecil, sehingga hasilnya hanya derau hitungan.</p>
+
+  </details>
+
+</details>
