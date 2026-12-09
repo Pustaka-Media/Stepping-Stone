@@ -593,3 +593,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Integral Pangkat Sinus dan Kosinus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap pangkat sinus dan kosinus. Pemilihan caranya bergantung pada paritas pangkat, dan aturan itu diturunkan dari struktur integran, bukan dihafal.</p>
+
+  <details>
+  <summary><h3>A. Pangkat ganjil: memisahkan satu faktor</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan pangkat ganjil sinus atau kosinus dengan memisahkan satu faktor, lalu memakai identitas Pythagoras.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan satu faktor untuk keperluan substitusi</li>
+    <li>Identitas sin²x + cos²x = 1</li>
+    <li>Contoh ∫sin³x dx dan ∫cos³x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada pangkat ganjil, satu faktor dapat dipisahkan untuk menjadi diferensial substitusi. Sisa faktornya diubah dengan identitas Pythagoras sehingga menjadi bentuk pangkat genap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pisahkan satu faktor, lalu ubah sisanya dengan identitas, kemudian substitusikan, misalnya sin³x = sin x(1 − cos²x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin³x dx = −cos x + cos³x/3 + C. Latihan: kerjakan ∫cos³x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat ganjil yang sangat besar; polanya sama dan diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab A dan Buku 09 Bab 7. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 pangkat ganjil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah pangkat ganjil dengan identitas tanpa memisahkan faktor, sehingga tidak ada diferensial untuk substitusi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pangkat genap: memakai identitas sudut ganda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan pangkat genap menjadi bentuk linear melalui identitas sudut ganda, lalu mengintegrasikannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>sin²x = (1 − cos 2x)/2 dan cos²x = (1 + cos 2x)/2</li>
+    <li>Pengulangan untuk pangkat empat</li>
+    <li>Contoh ∫sin²x dx dan ∫cos⁴x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pangkat genap tidak menyisakan faktor untuk substitusi, sehingga identitas sudut ganda dipakai untuk menurunkan pangkatnya. Pada pangkat empat, identitas dipakai dua kali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah pangkat dengan identitas, lalu integrasikan, kemudian periksa hasilnya, misalnya sin⁴x menjadi bentuk linear dengan sudut 4x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫cos⁴x dx memuat suku 3x/8 dan suku bersudut 2x serta 4x. Latihan: kerjakan ∫sin²x cos²x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat genap yang sangat besar; rumus reduksi untuk bentuk itu menjadi bahan Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pola pangkat genap. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 pangkat genap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas Pythagoras pada pangkat genap, sehingga pangkatnya tidak turun dan integran tidak berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hasil kali dengan kedua pangkat ganjil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih faktor mana yang dipisahkan pada hasil kali dengan dua pangkat ganjil, lalu memilih pilihan yang paling singkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua pilihan pemisahan yang sama-sama sah</li>
+    <li>Pemilihan berdasarkan kesederhanaan hasil</li>
+    <li>Contoh ∫sin³x cos⁵x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila kedua pangkat ganjil, salah satu faktornya dipisahkan dan sisanya diubah dengan identitas. Kedua pilihan sah, tetapi panjang pekerjaannya dapat berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa paritas kedua pangkat, lalu pilih faktor yang menyisakan pangkat lebih kecil, kemudian substitusikan, misalnya sin³x cos⁵x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin³x cos⁵x dx diselesaikan dengan u = cos x dan sisanya diubah menjadi pangkat dalam cos x. Latihan: kerjakan ∫sin⁵x cos³x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hasil kali dengan argumen berbeda; bentuk itu dibahas pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan pemilihan. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 hasil kali pangkat ganjil.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memisahkan faktor dari fungsi yang salah, sehingga sisa faktornya tidak dapat diubah dengan identitas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hasil kali dengan kedua pangkat genap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangani hasil kali dengan kedua pangkat genap, lalu menjelaskan mengapa identitas sudut ganda dipakai berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan identitas sudut ganda pada kedua faktor</li>
+    <li>Kemunculan suku silang yang tetap perlu disederhanakan</li>
+    <li>Contoh ∫sin²x cos²x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada hasil kali dua pangkat genap, tidak ada faktor yang dapat dipisahkan. Identitas sudut ganda dipakai pada kedua faktor, lalu suku silangnya disederhanakan lagi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah kedua faktor, lalu kalikan, kemudian sederhanakan suku silangnya, misalnya sin²x cos²x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin²x cos²x dx = x/8 − sin(4x)/32 + C. Latihan: kerjakan ∫sin²x cos⁴x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat campuran yang sangat besar; bentuk itu memerlukan rumus reduksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan aljabar. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 kedua pangkat genap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan suku silang setelah perkalian, sehingga hasilnya kehilangan sebagian suku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: pangkat yang memuat argumen berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali hasil kali dengan argumen berbeda, lalu memilih rumus hasil kali ke jumlah sebagai jalan penyelesaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Argumen berbeda membatalkan pemisahan faktor</li>
+    <li>Rumus hasil kali ke jumlah sebagai jalan lain</li>
+    <li>Contoh ∫sin 2x cos 3x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila argumen kedua fungsi berbeda, pemisahan faktor tidak menghasilkan substitusi yang berlaku. Rumus hasil kali ke jumlah mengubah bentuknya menjadi suku-suku berargumen tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa argumennya, lalu pilih rumus hasil kali ke jumlah, kemudian integrasikan suku-sukunya, misalnya sin 2x cos 3x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin 2x cos 3x dx diubah menjadi dua suku dengan argumen 5x dan x. Latihan: kerjakan ∫cos 2x cos 4x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menandai jalan keluarnya; rincian rumus dibahas pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menjadi jembatan ke Bab 6. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 argumen berbeda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan pemisahan faktor pada argumen berbeda, sehingga substitusinya tidak berlaku.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Hasil Kali ke Jumlah dan Identitas Trigonometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini melengkapi perangkat trigonometri dengan rumus hasil kali ke jumlah. Rumus itu mengubah hasil kali berargumen berbeda menjadi penjumlahan yang mudah diintegrasikan.</p>
+
+  <details>
+  <summary><h3>A. Tiga rumus hasil kali ke jumlah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih rumus yang sesuai untuk pasangan fungsi, lalu menuliskan hasilnya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus untuk sin·cos, sin·sin, dan cos·cos</li>
+    <li>Tanda pada rumus sin·sin</li>
+    <li>Contoh pengubahan sin 3x sin x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga rumus hasil kali ke jumlah mengubah hasil kali dua fungsi trigonometri menjadi jumlah atau selisih dua fungsi berargumen tunggal. Tanda pada rumus sin·sin mudah tertukar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan pasangan fungsinya, lalu pilih rumusnya, kemudian tuliskan hasilnya sebagai dua suku, misalnya sin 3x sin x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin 3x sin x = ½[cos 2x − cos 4x]. Latihan: ubah cos 5x cos x dengan rumus yang sesuai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penurunan rumus; penurunannya memakai rumus jumlah sudut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 5 Subbab E dan menjadi alat utama bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 hasil kali ke jumlah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar tanda pada selisih argumen, sehingga suku hasilnya menjadi keliru.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengintegrasikan hasil pengubahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan suku-suku hasil pengubahan, lalu menyusun hasil akhirnya dengan rapi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integrasi suku berargumen kelipatan</li>
+    <li>Penggabungan konstanta hasil</li>
+    <li>Contoh ∫sin 3x cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah diubah menjadi jumlah, setiap suku dapat diintegrasikan dengan aturan argumen linear. Penggabungan konstanta menghasilkan bentuk akhir yang ringkas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah hasil kalinya, lalu integrasikan setiap suku, kemudian gabungkan hasilnya, misalnya sin 3x cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin 3x cos x dx = −cos(4x)/8 − cos(2x)/4 + C. Latihan: kerjakan ∫sin 2x sin 4x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hasil kali tiga fungsi; bentuk semacam itu diubah bertahap dengan rumus yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan aturan argumen linear Buku 09 Bab 6. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 integrasi hasil pengubahan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan hasil kali tanpa mengubahnya lebih dahulu, sehingga tidak ada bentuk dasar yang berlaku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Identitas sudut ganda dan sudut rangkap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih di antara identitas sudut ganda dan rumus hasil kali ke jumlah sesuai bentuk integran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan kegunaan kedua keluarga identitas</li>
+    <li>Bentuk yang memerlukan keduanya sekaligus</li>
+    <li>Contoh sin²x cos²x dan sin 2x cos 3x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas sudut ganda menurunkan pangkat, sedangkan rumus hasil kali ke jumlah memisahkan argumen berbeda. Sebagian bentuk memerlukan keduanya secara berurutan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah masalahnya pangkat atau argumen, lalu pilih identitasnya, kemudian terapkan berurutan, misalnya sin²x cos²x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin²x cos²x memakai sudut ganda pada kedua faktor, sedangkan sin 2x cos 3x memakai hasil kali ke jumlah. Latihan: tentukan urutan untuk sin²2x cos x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas identitas jumlah ke hasil kali; arah itu jarang dipakai pada integrasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab B. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §5.5 pemilihan identitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas yang salah jenis, sehingga bentuk integran tidak berubah ke arah yang diinginkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan hasil melalui penurunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil integrasi trigonometri yang telah diubah, lalu menunjukkan kesesuaiannya dengan integran awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan hasil dengan aturan rantai</li>
+    <li>Kembalinya hasil kali semula</li>
+    <li>Contoh pemeriksaan pada sin 3x cos x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil integrasi trigonometri yang diubah dapat diperiksa dengan menurunkannya kembali. Kembalinya bentuk hasil kali semula menandakan hasilnya benar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan hasilnya, lalu ubah kembali dengan rumus jumlah ke hasil kali, kemudian bandingkan dengan integran, misalnya sin 3x cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: hasil −cos(4x)/8 − cos(2x)/4 diturunkan menjadi sin(4x)/2 + sin(2x)/2 yang sama dengan sin 3x cos x. Latihan: periksa hasil ∫cos 2x cos x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemeriksaan melalui nilai numerik; cara itu sudah dipakai pada Buku 09 Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan wajib. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 pemeriksaan hasil trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hasil tanpa mengubah kembali ke bentuk hasil kali, sehingga kesesuaiannya tidak terlihat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: bentuk yang tidak tertutup walau sudah diubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali bentuk trigonometri yang tetap tidak tertutup setelah pengubahan, lalu memilih jalan lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin(x²) dan cos(e^x)</li>
+    <li>Pengubahan tidak menolong karena argumennya bukan linear</li>
+    <li>Pilihan: deret atau numerik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus hasil kali ke jumlah hanya menolong bila argumennya linear. Pada argumen tak linear, bentuknya tetap tidak tertutup walaupun sudah diubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kelinieran argumen, lalu periksa apakah pengubahan menolong, kemudian pilih jalan lain, misalnya sin(x²).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin(x²) dan cos(e^x) tidak tertutup walaupun diubah dengan identitas apa pun yang sederhana. Latihan: tentukan apakah sin²(3x) tertutup.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menjadi peringatan bagi Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 batas pengubahan identitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah bentuk tanpa memeriksa apakah hasilnya tertutup, sehingga pekerjaan berlangsung tanpa akhir.</p>
+
+  </details>
+
+</details>
