@@ -2560,3 +2560,381 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 18: Kasus Batas dan Kesalahan Umum Analisis Kualitatif</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan kesalahan yang paling sering muncul ketika bentuk kurva dibaca tanpa hitungan. Setiap kesalahan dibahas sebagai kebiasaan kerja yang dapat diperbaiki, bukan sebagai kecelakaan, sehingga pembaca memperoleh daftar kecurigaan yang dipakai sebelum gambar dianggap selesai.</p>
+
+  <details>
+  <summary><h3>A. Peta kesalahan umum dan sumbernya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan kesalahan analisis kualitatif ke sumbernya, yaitu salah membaca domain, salah menurunkan, atau salah menyimpulkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga sumber kesalahan: domain, penurunan, dan penyimpulan</li>
+    <li>Gejala setiap sumber kesalahan pada sketsa akhir</li>
+    <li>Contoh kesalahan yang tampak sama tetapi bersumber berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sumber kesalahan adalah tahap tempat kesalahan itu bermula. Kesalahan domain membuat sebagian kurva digambar di tempat yang tidak sah, kesalahan penurunan membuat tanda turunan salah, dan kesalahan penyimpulan membuat ciri yang benar ditafsirkan berlebihan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali gejalanya pada gambar, lalu lacak ke tahap yang menghasilkannya, kemudian perbaiki pada tahap itu, misalnya cabang kurva di daerah terlarang menunjukkan kesalahan domain, bukan kesalahan penggambaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva yang naik di tempat yang seharusnya turun berasal dari kesalahan penurunan, sedangkan kurva yang benar tetapi disimpulkan salah berasal dari kesalahan penyimpulan. Latihan: tentukan sumber kesalahan pada sebuah sketsa yang memuat cabang di daerah terlarang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya memetakan kesalahan pada tingkat analisis kualitatif; kesalahan pada aturan diferensiasi itu sendiri sudah dibahas pada Buku 04 Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 17 dan menjadi peta bagi Subbab B sampai G. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 daftar kekeliruan lazim pada penggambaran kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperbaiki gambar tanpa melacak sumber kesalahannya, sehingga kesalahan yang sama muncul lagi pada soal berikutnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Kesalahan tanda pada tabel dan cara menemukannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan tanda pada tabel dengan menguji satu titik pada setiap selang, lalu memperbaiki tabelnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji titik pada setiap selang sebagai pemeriksaan tanda</li>
+    <li>Perbedaan tanda f dan tanda f′ yang sering tertukar</li>
+    <li>Contoh tabel yang tampak rapi tetapi memuat dua tanda keliru</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan tanda adalah kekeliruan menuliskan tanda positif atau negatif pada satu selang. Kesalahan ini paling sering terjadi karena tanda dari selang sebelumnya disalin tanpa pemeriksaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih satu titik uji di dalam setiap selang, lalu hitung tanda f, f′, dan f″ di titik itu, kemudian bandingkan dengan tabel yang sudah ditulis, misalnya uji x = 2 pada f(x) = (x + 1)/(x − 1) memberi f′ < 0 dan f″ > 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tabel untuk f(x) = (x + 1)/(x − 1) yang menulis f′ positif pada (1, ∞) keliru, karena f′(2) = −2 < 0. Latihan: periksa tabel f(x) = (x² + 1)/(x − 1) dengan menguji satu titik per selang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemeriksaan ini hanya memakai titik uji, bukan pembuktian; jaminan bahwa tanda tetap pada satu selang berasal dari sifat faktor-faktornya seperti pada Bab 2 Subbab C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai tabel tanda Bab 14 Subbab B dan menjadi bahan koreksi Subbab C sampai E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 pemeriksaan tanda dengan uji titik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai tabel yang dibuat sekali tanpa uji titik, sehingga satu tanda keliru menjalar ke seluruh gambar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Memperlakukan asimtot sebagai titik potong atau sebaliknya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan tiga garis bantu pada sketsa, yaitu asimtot tegak, asimtot datar atau miring, dan titik potong sumbu, lalu menempatkannya dengan benar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asimtot tegak sebagai garis yang tidak pernah dipotong kurva</li>
+    <li>Asimtot datar yang boleh dipotong kurva</li>
+    <li>Contoh sketsa yang memuat asimtot tegak, asimtot miring, dan dua titik potong sekaligus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot tegak adalah garis yang tidak pernah dipotong kurva karena di titik itu fungsi tidak terdefinisi, sedangkan asimtot datar atau miring hanya didekati dan boleh dipotong berkali-kali. Titik potong sumbu adalah titik tempat kurva melewati sumbu x atau sumbu y.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar semua garis bantu sebagai garis putus-putus, lalu gambar kurva yang tidak menyentuh asimtot tegak, kemudian periksa titik potongnya terhadap sumbu, misalnya f(x) = (x² + 1)/(x − 1) memotong sumbu y di (0; −1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = (x² + 1)/(x − 1) mempunyai asimtot tegak x = 1 yang tidak dipotong, asimtot miring y = x + 1 yang dipotong di sekitar x = −2, dan titik potong sumbu y di (0; −1). Latihan: gambar tiga jenis garis bantu itu untuk f(x) = x/(x² − 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai definisi asimtot yang sudah ditetapkan pada Bab 6, Bab 7, dan Bab 8; perbedaannya di sini hanya pada penempatan gambarnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab D dan Bab 14 Subbab D untuk pemeriksaan gambar akhir. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 penempatan garis bantu pada sketsa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar asimtot tegak sebagai garis yang dipotong kurva, sehingga fungsi tampak terdefinisi di titik terlarang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengarang titik belok dari f″ = 0</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa calon titik belok dengan syarat perpindahan tanda, lalu membuang calon yang ternyata bukan titik belok.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat perpindahan tanda sebagai penentu titik belok</li>
+    <li>Contoh f(x) = x⁴ yang f″ = 0 di nol tetapi bukan titik belok</li>
+    <li>Pemeriksaan melalui nilai f″ di dua titik di sekitar calon</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Calon titik belok adalah titik dengan f″ = 0 atau f″ tidak terdefinisi. Calon itu baru menjadi titik belok bila tanda f″ di kiri dan kanannya berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kumpulkan calon dari f″ = 0 atau f″ tak terdefinisi, lalu uji tanda f″ di dua titik di sekitar calon, kemudian tetapkan titik belok hanya bila tandanya berbeda, misalnya f(x) = x⁴ memberi f″ = 12x² yang positif di kedua sisi nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x³ mempunyai titik belok di (0, 0) karena f″ = 6x berganti tanda, sedangkan f(x) = x⁴ tidak mempunyai titik belok walaupun f″ = 0 di nol. Latihan: periksa calon titik belok f(x) = x⁵ − x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembacaan pangkat faktor pada f″ sudah dibahas pada Bab 12 Subbab C; di sini yang ditambahkan adalah kebiasaan memeriksa sebelum menuliskan titik belok pada gambar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab B dan Bab 12 Subbab C sebagai dasar pemeriksaan. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 syarat titik belok.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan titik belok setiap kali f″ = 0, sehingga fungsi seperti x⁴ dilaporkan berbelok di titik yang sebenarnya hanya landai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengabaikan domain dan titik terlarang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan akibat pengabaian domain pada gambar, lalu menyusun pemeriksaan domain sebagai langkah pertama yang tidak boleh dilewati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ln x yang digambar untuk x negatif karena domain dilupakan</li>
+    <li>Contoh penyederhanaan yang menghapus titik terlarang</li>
+    <li>Pemeriksaan domain sebagai langkah nol pada daftar periksa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengabaian domain adalah kebiasaan menurunkan dan menggambar fungsi sebelum menetapkan domainnya. Akibatnya cabang kurva muncul di daerah yang tidak sah, atau titik terlarang hilang setelah penyederhanaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tetapkan domain sebelum apa pun, lalu tandai titik terlarang dan titik ujung, kemudian baru turunkan dan gambar, misalnya ln x hanya digambar untuk x > 0 walaupun perangkat dapat menampilkan nilai untuk x negatif pada beberapa modus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menyederhanakan (x² − 1)/(x − 1) menjadi x + 1 menghapus titik terlarang x = 1, dan menggambar ln x untuk x < 0 menghasilkan cabang yang tidak sah. Latihan: tentukan domain dan titik terlarang f(x) = ln(x² − 4)/(x − 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang penetapan domain fungsi dasar yang sudah dibahas pada Buku 01 Bab 12 dan Buku 04 Bab 8; penekanannya pada kebiasaan kerja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 1 Subbab C dan Bab 8 Subbab E, dan menjadi langkah nol pada Subbab G. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.2 pemeriksaan domain sebelum analisis bentuk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan fungsi lebih dahulu lalu menetapkan domain dari bentuk sederhananya, sehingga titik terlarang yang sebenarnya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Menyimpulkan dari gambar, bukan dari hitungan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa gambar tidak dapat menjadi bukti, lalu menyusun cara menyimpulkan yang selalu merujuk pada limit atau turunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh ciri yang tampak pada gambar tetapi tidak dapat dibuktikan dari rumus</li>
+    <li>Kalimat kesimpulan yang merujuk limit dan turunan sebagai ganti rujukan gambar</li>
+    <li>Pemeriksaan apakah setiap ciri pada gambar berasal dari satu hitungan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menyimpulkan dari gambar berarti mengambil kesimpulan berdasarkan tampilan visual tanpa hitungan pendukung. Cara yang sah adalah menyimpulkan dari limit untuk perilaku ujung dan dari tanda turunan untuk arah serta kecekungan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama daftar semua ciri yang diklaim, lalu lacak setiap ciri ke hitungan yang mendukungnya, kemudian buang ciri yang tidak dapat dilacak, misalnya klaim maksimum global harus didukung perbandingan nilai, bukan tampilan puncak tertinggi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: klaim bahwa f(x) = x³ − 3x mempunyai maksimum global tidak dapat didukung karena limit ujungnya tak hingga, walaupun gambarnya tampak terbatas pada jendela sempit. Latihan: periksa lima klaim pada sketsa Anda dan lacak masing-masing ke hitungan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perangkat lunak tertentu; kaidahnya berlaku untuk gambar tangan maupun gambar perangkat, seperti pada Bab 17 Subbab F.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 17 Subbab F dan menjadi bahan daftar periksa Subbab G. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), Bab 1 catatan bahwa grafik bukan bukti.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi terbatas karena gambarnya muat di jendela, padahal jendela hanya memotong sebagian grafik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Daftar periksa akhir dan latihan menemukan kesalahan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan daftar periksa tujuh butir sebelum sketsa dinyatakan selesai, lalu memakai daftar itu untuk menemukan kesalahan pada sketsa orang lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tujuh butir periksa: domain, titik potong, tanda f′, tanda f″, asimtot, kejauhan, dan rujukan hitungan</li>
+    <li>Latihan menemukan kesalahan pada sketsa yang sengaja dibuat salah</li>
+    <li>Pencatatan kesalahan yang paling sering muncul pada pekerjaan sendiri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa akhir adalah rangkaian tujuh pertanyaan yang dijawab sebelum gambar diserahkan. Setiap butir merujuk satu tahap analisis yang sudah dibahas pada bab sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama jawab tujuh butir itu secara tertulis, lalu cocokkan setiap jawaban dengan gambar, kemudian perbaiki ketidakcocokan yang ditemukan, misalnya butir kejauhan menuntut pernyataan limit di kedua ujung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sketsa f(x) = x e^{−x} lolos daftar periksa bila menyebut domain seluruh bilangan, titik potong di (0, 0), puncak di x = 1, titik belok di x = 2, dan limit nol di kedua ujung. Latihan: temukan tiga kesalahan pada sketsa yang memuat cabang di daerah terlarang dan titik belok di x = 0 untuk x⁴.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada sketsa fungsi satu peubah; daftar periksa untuk kajian multivariabel tidak termasuk cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 18 dan menjadi bekal pemeriksaan pada Bab 20. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.5 daftar periksa penggambaran kurva.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan daftar periksa secara lisan tanpa menuliskan jawaban, sehingga butir yang terlewat tidak pernah ketahuan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Aplikasi Analisis Kualitatif dalam Model Terapan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memakai seluruh alat analisis kualitatif pada model yang berasal dari bidang lain, yaitu farmakokinetik, pendinginan, pertumbuhan populasi, dan biaya rata-rata. Pertanyaannya bukan “berapa nilai terbaik” seperti pada Buku 05, melainkan “bagaimana bentuk perilaku model itu dan pada keadaan apa bentuknya berubah”.</p>
+
+  <details>
+  <summary><h3>A. Model kadar obat: puncak, waktu puncak, dan ekor kurva</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca model kadar obat sebagai fungsi waktu, lalu menetapkan waktu puncak dan bentuk ekor kurvanya secara kualitatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model C(t) = A t e^{−kt} sebagai bentuk kadar obat sesudah dosis tunggal</li>
+    <li>Waktu puncak t = 1/k yang tidak bergantung pada besarnya dosis</li>
+    <li>Ekor kurva yang menuju nol sehingga kadarnya habis dalam waktu lama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model kadar obat adalah fungsi yang menyatakan besarnya kadar zat dalam darah pada waktu t. Bentuk A t e^{−kt} naik dari nol, mencapai puncak, lalu menurun menuju nol tanpa pernah mencapainya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan C terhadap t, lalu selesaikan C′(t) = 0 untuk memperoleh waktu puncak, kemudian periksa perilaku ujungnya, misalnya C(t) = A t e^{−kt} memberi C′(t) = A e^{−kt}(1 − kt) sehingga puncaknya di t = 1/k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan A = 20 dan k = 0,5 kadar memuncak pada t = 2 jam dengan nilai 20 · 2 · e^{−1} ≈ 14,7 satuan, lalu menurun menuju nol. Latihan: tentukan waktu puncak dan tinggi puncak model C(t) = 30 t e^{−0,3t}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membaca bentuk kurva model; penaksiran parameter dari data pasien dan perhitungan luas di bawah kurva berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab A dan menjadi contoh penerapan urutan baku Bab 14. Sumber: Rowland dan Tozer, *Clinical Pharmacokinetics and Pharmacodynamics* 4e, Lippincott (2011), Bab 2 bentuk kurva kadar-waktu sesudah dosis tunggal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kadar tertinggi terjadi pada dosis terbesar, padahal waktu puncaknya ditentukan tetapan laju k, bukan besarnya dosis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Model pendinginan dan pendekatan menuju suhu sekitar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca model pendinginan sebagai fungsi yang turun menuju suhu sekitar, lalu menjelaskan mengapa suhu itu hanya didekati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model T(t) = Ts + (T0 − Ts) e^{−kt}</li>
+    <li>Asimtot datar pada suhu sekitar Ts</li>
+    <li>Pengaruh tetapan k pada kecepatan pendinginan tanpa mengubah suhu akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model pendinginan adalah fungsi yang menyatakan suhu benda terhadap waktu ketika benda itu dibiarkan di lingkungan bersuhu tetap. Bentuknya menurun secara eksponensial dan mendekati suhu lingkungan sebagai asimtot datar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali suhu awal dan suhu lingkungan, lalu periksa arah turunnya, kemudian tetapkan asimtot datarnya, misalnya T(t) = 25 + 75 e^{−0,05t} turun dari 100 menuju 25.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: T(t) = 25 + 75 e^{−0,05t} menurun dari 100 derajat pada t = 0 dan mendekati 25 derajat tanpa pernah mencapainya. Latihan: tentukan asimtot datar dan arah model T(t) = 20 + 60 e^{−0,2t}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan hukum pendinginan dari azas fisika; yang dibahas hanya bentuk kurvanya, sedangkan penurunan persamaan diferensialnya menjadi bahan Buku 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai asimtot datar Bab 6 dan kemonotonan Bab 3 pada fungsi eksponensial. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.6 model pendinginan dan asimtot datarnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan suhu benda akan turun di bawah suhu lingkungan karena kurva terus menurun pada gambar yang jendelanya terlalu pendek.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Model pertumbuhan logistik dan titik beloknya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca model pertumbuhan logistik, lalu menetapkan titik beloknya sebagai titik laju pertumbuhan tercepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model N(t) = K/(1 + a e^{−rt}) dengan K sebagai daya tampung</li>
+    <li>Titik belok di N = K/2 sebagai tempat pertumbuhan tercepat</li>
+    <li>Dua asimtot datar: nol di masa lalu dan K di masa depan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model logistik adalah fungsi pertumbuhan yang mula-mula naik cepat lalu melambat dan mendekati daya tampung K. Kurvanya berbentuk huruf S dengan titik belok di tengah, yaitu pada N = K/2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan daya tampung K, lalu periksa titik belok dari f″ = 0, kemudian tetapkan arah pertumbuhan sebelum dan sesudahnya, misalnya N(t) = K/(1 + a e^{−rt}) mempunyai titik belok di N = K/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan K = 1000, a = 19, dan r = 0,3 populasi memulai dari 50, melewati titik belok di 500, dan mendekati 1000 tanpa mencapainya. Latihan: tentukan letak titik belok model N(t) = 500/(1 + 9 e^{−0,5t}).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penaksiran parameter dari data lapangan dan tidak membandingkan model logistik dengan model pertumbuhan lain secara kuantitatif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai titik belok Bab 4 Subbab B dan asimtot datar Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.4 model pertumbuhan logistik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut daya tampung K sebagai nilai yang dicapai populasi, padahal nilai itu hanya didekati dalam waktu yang sangat panjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Model biaya rata-rata dan perilaku jangka panjangnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca model biaya rata-rata sebagai fungsi yang turun lalu mendatar pada biaya variabel per satuan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model biaya rata-rata A(q) = (F + c q)/q dengan F biaya tetap</li>
+    <li>Asimtot datar pada biaya variabel per satuan c</li>
+    <li>Pengaruh biaya tetap pada bentuk kurva tanpa mengubah asimtotnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model biaya rata-rata adalah biaya total dibagi jumlah satuan yang diproduksi. Bentuknya turun tajam pada jumlah kecil dan mendatar pada biaya variabel per satuan ketika jumlahnya besar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis biaya rata-rata sebagai jumlah dua suku, lalu periksa arah turunnya, kemudian tetapkan asimtot datarnya, misalnya A(q) = F/q + c turun menuju c ketika q membesar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: A(q) = 5000/q + 20 turun dari 5020 pada q = 1 dan mendekati 20 pada q yang besar. Latihan: tentukan asimtot datar dan arah model A(q) = 12000/q + 35.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada pembacaan bentuk kurva; penentuan jumlah produksi yang memberi biaya rata-rata terkecil sudah dibahas pada Buku 05 Bab 9 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai asimtot datar Bab 6 dan bentuk fungsi rasional Bab 14. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 bentuk kurva biaya rata-rata jangka panjang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan biaya rata-rata dapat mencapai nol bila produksi diperbesar, padahal asimtotnya adalah biaya variabel per satuan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Model respons dosis berbentuk kurva berlekuk</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca model respons yang naik lalu mendatar dan model yang naik lalu turun, lalu membedakan keduanya dari jumlah titik beloknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model mendatar: respons yang naik lalu jenuh tanpa turun</li>
+    <li>Model berlekuk: respons yang naik lalu turun karena pengaruh berlebih</li>
+    <li>Pembedaan keduanya melalui tanda turunan pertama setelah puncak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model respons dosis adalah fungsi yang menyatakan besarnya tanggapan terhadap besarnya dosis. Ada dua bentuk yang sering muncul, yaitu bentuk jenuh yang mendatar dan bentuk berlekuk yang turun kembali setelah puncak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa arah fungsi pada dosis besar, lalu periksa jumlah titik beloknya, kemudian tetapkan bentuk mana yang sesuai, misalnya A d/(B + d) jenuh menuju A sedangkan A d e^{−kd} turun kembali setelah puncak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(d) = 100 d/(10 + d) naik dan mendekati 100 tanpa turun, sedangkan g(d) = 100 d e^{−0,2d} memuncak di d = 5 lalu turun menuju nol. Latihan: tentukan bentuk respons h(d) = 50 d/(1 + d²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membandingkan bentuk kurva; penentuan dosis terbaik secara kuantitatif dan penaksiran parameter dari data percobaan berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 11 Subbab A dan Bab 14 Subbab A untuk membandingkan dua bentuk model. Sumber: Rowland dan Tozer, *Clinical Pharmacokinetics and Pharmacodynamics* 4e, Lippincott (2011), Bab 3 bentuk kurva respons terhadap dosis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan model berlekuk sama dengan model jenuh karena keduanya naik pada dosis kecil, padahal arahnya berbeda pada dosis besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: model yang berubah bentuk ketika parameternya berubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan satu model terapan yang bentuk kurvanya berubah ketika satu parameter melewati nilai tertentu, lalu menafsirkan perubahan itu dalam bahasa bidangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh model respons yang berubah dari berlekuk menjadi jenuh pada nilai parameter tertentu</li>
+    <li>Peta dua bentuk beserta tafsiran terapan masing-masing</li>
+    <li>Peringatan bahwa pemilihan bentuk model harus disertai alasan bidang, bukan hanya kecocokan gambar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model berparameter adalah model yang bentuk kurvanya bergantung pada nilai satu parameter. Perubahan bentuknya menandakan perubahan sifat gejala yang dimodelkan, sehingga tafsirannya harus dinyatakan dalam bahasa bidang asalnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan nilai parameter kritis seperti pada Bab 15, lalu gambar dua bentuk yang berada di kedua sisinya, kemudian tafsirkan perbedaannya, misalnya model A d e^{−kd} berubah dari menanjak landai menjadi berlekuk tajam ketika k membesar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada model A d e^{−kd} nilai k kecil memberi kurva yang hampir mendatar, sedangkan k besar memberi puncak tajam yang cepat turun. Latihan: tentukan nilai k yang membuat A d e^{−kd} berpuncak tepat di d = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menyimpulkan model mana yang benar untuk suatu gejala; pemilihan itu menuntut pengetahuan bidang dan data, sedangkan di sini hanya ditunjukkan akibat perubahan bentuknya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 19 dan menyatukan Bab 15 dengan model terapan pada Bab 20. Sumber: Chiang dan Wainwright, *Fundamental Methods of Mathematical Economics* 4e, McGraw-Hill (2005), Bab 9 tafsiran parameter pada model terapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih bentuk model hanya karena gambarnya lebih mirip data, tanpa memeriksa apakah nilai parameternya masuk akal dalam bidang asalnya.</p>
+
+  </details>
+
+</details>
