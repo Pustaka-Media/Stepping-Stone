@@ -8,6 +8,8 @@ from bab13.bab13_c03 import BAB as C03
 from bab13.bab13_c04 import BAB as C04
 from bab13.bab13_c05 import BAB as C05
 from bab13.bab13_c06 import BAB as C06
+from bab13.bab13_c07 import BAB as C07
+from bab13.bab13_c08 import BAB as C08
 
 BUKU = {
     "nomor": "13",
@@ -40,5 +42,5 @@ BUKU = {
         "dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 06 pada rumpun 01 "
         "memuat grafik fungsi yang menjadi prasyarat pembacaan daerah."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08],
 }

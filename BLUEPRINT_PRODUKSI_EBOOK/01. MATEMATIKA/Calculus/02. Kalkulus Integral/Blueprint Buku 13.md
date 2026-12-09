@@ -1027,3 +1027,353 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 7: Panjang Busur Kurva Kartesius</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memindahkan gagasan potongan dari luas ke panjang. Potongan kecil kurva lurus didekati oleh segitiga kecil, dan unsur panjangnya itu dijumlahkan sepanjang kurva.</p>
+
+  <details>
+  <summary><h3>A. Unsur panjang ds dan segitiga kecil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan unsur panjang busur dari segitiga kecil, lalu menuliskannya dalam bentuk diferensial.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Potongan dx dan dy pada kurva</li>
+    <li>Hubungan ds² = dx² + dy²</li>
+    <li>Contoh y = x pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Potongan kecil kurva mendekati garis lurus, sehingga unsurnya membentuk segitiga siku-siku dengan sisi dx dan dy. Unsur panjang busur adalah sisi miring segitiga itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ambil potongan kecil, lalu susun segitiganya, kemudian tuliskan unsur panjangnya, misalnya y = x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada y = x berlaku ds = √2 dx sehingga panjang pada [0, 1] adalah √2. Latihan: susun ds untuk y = 2x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pembuktian melalui jumlahan Riemann; gagasannya dipakai sebagai pendekatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Buku 10 Bab 1 dan menjadi dasar bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §8.1 unsur panjang busur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan dx saja tanpa unsur dy, sehingga panjangnya selalu sama dengan lebar selang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Rumus panjang busur dan penerapannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rumus panjang busur pada kurva kartesius, lalu menghitung panjangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>L = ∫√(1 + (y′)²) dx</li>
+    <li>Penurunan y terhadap x sebagai langkah pertama</li>
+    <li>Contoh y = x^{3/2} pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang busur dihitung dari integral akar satu ditambah kuadrat turunan. Turunan itu harus dicari lebih dahulu, dan hasilnya sering menuntut penyederhanaan sebelum diintegralkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari turunannya, lalu susun akarnya, kemudian integralkan, misalnya y = x^{3/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang y = x^{3/2} pada [0, 1] adalah sekitar 1,4397. Latihan: hitung panjang y = x² pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bentuk yang menuntut substitusi trigonometri; teknik itu sudah dibahas pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi rumus utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 rumus panjang busur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan akar pada rumus, sehingga panjangnya dihitung dari integral turunan saja.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Integran yang memerlukan penyederhanaan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan integran panjang busur sebelum mengintegralkan, lalu memilih teknik yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk akar yang menjadi kuadrat sempurna</li>
+    <li>Penyederhanaan sebelum integrasi</li>
+    <li>Contoh kurva yang integran akarnya sederhana</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integran panjang busur sering tampak rumit tetapi menyederhana menjadi bentuk kuadrat sempurna. Penyederhanaan lebih dahulu mengubahnya menjadi bentuk dasar yang mudah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun akarnya, lalu sederhanakan isinya, kemudian integrasikan, misalnya kurva dengan turunan linear.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: isi akar yang berbentuk kuadrat sempurna membuat akarnya hilang sehingga integralnya menjadi polinomial. Latihan: sederhanakan isi akar untuk y = (2/3)x^{3/2}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyederhanaan melalui substitusi; substitusi dipakai setelah penyederhanaan gagal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi keterampilan aljabar. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 penyederhanaan integran busur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan akar tanpa menyederhanakan isinya, sehingga bentuknya menjadi lebih rumit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Panjang busur yang ditulis terhadap y</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun panjang busur terhadap y, lalu memilih peubah yang lebih sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>L = ∫√(1 + (x′)²) dy</li>
+    <li>Pemilihan peubah berdasarkan kemudahan</li>
+    <li>Contoh x = y² pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila kurvanya lebih mudah ditulis sebagai x fungsi y, integral panjangnya disusun terhadap y. Pemilihan peubah tidak mengubah panjangnya, hanya panjang pekerjaannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan kurvanya terhadap y, lalu susun integralnya, kemudian hitung, misalnya x = y².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang x = y² pada [0, 1] adalah sekitar 1,4789. Latihan: hitung panjang x = y³ pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kurva yang memerlukan pemecahan pada kedua arah; bentuk itu jarang dan dipilih yang lebih sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pilihan peubah. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §6.4 panjang busur terhadap y.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus terhadap x pada kurva yang turunannya menuju tak hingga, sehingga integralnya tidak sah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pendekatan numerik ketika integral tidak tertutup</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir panjang busur melalui integrasi numerik, lalu menyatakan ketelitian taksirannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Integran yang tidak memiliki antiturunan dasar</li>
+    <li>Aturan trapesium atau Simpson sebagai alat</li>
+    <li>Contoh y = x² pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran panjang busur tidak memiliki antiturunan dasar. Pada keadaan itu, panjang busurnya ditaksir melalui integrasi numerik dengan ketelitian yang dinyatakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa ketersediaan antiturunannya, lalu pilih aturan numeriknya, kemudian nyatakan taksirannya, misalnya y = x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang y = x² pada [0, 1] sekitar 1,4789 dan ditaksir dengan aturan Simpson beberapa subselang. Latihan: taksir panjang y = x³ pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas galat secara rinci; batas itu sudah dibahas pada Buku 10 Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 10 Bab 16. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §8.1 panjang busur numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan taksiran tanpa menyebut ketelitiannya, sehingga angkanya tidak dapat dinilai.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: kurva dengan ujung yang tidak mulus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah kurva di titik yang tidak mulus, lalu menghitung panjang setiap bagiannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik sudut pada kurva</li>
+    <li>Pemecahan pada titik itu</li>
+    <li>Contoh kurva bernilai mutlak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva yang memiliki titik sudut tidak memiliki turunan di titik itu, sehingga integralnya harus dipecah. Panjang keseluruhan adalah jumlah panjang setiap bagian yang mulus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik sudutnya, lalu pecah integralnya, kemudian jumlahkan bagiannya, misalnya kurva bernilai mutlak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang y = |x| pada [−1, 1] adalah 2√2, dihitung dari dua bagian lurus. Latihan: hitung panjang kurva yang terdiri atas dua segmen lurus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas titik sudut yang tak terhingga jumlahnya; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 kurva tidak mulus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegralkan melewati titik sudut, sehingga turunan di titik itu dianggap ada padahal tidak.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Panjang Busur Kurva Parametrik dan Polar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas gagasan unsur panjang ke kurva yang bukan grafik fungsi. Parametrisasi dan koordinat polar mengubah bentuk unsur panjangnya, tetapi gagasan penjumlahannya tetap.</p>
+
+  <details>
+  <summary><h3>A. Unsur panjang pada kurva parametrik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun unsur panjang kurva parametrik, lalu menjelaskan asal bentuknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>dx = x′(t) dt dan dy = y′(t) dt</li>
+    <li>ds = √((x′)² + (y′)²) dt</li>
+    <li>Contoh lingkaran berjari-jari satu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada kurva parametrik, potongan kecil kurva ditentukan oleh perubahan kedua koordinat terhadap parameter. Unsur panjangnya adalah akar jumlah kuadrat kedua turunan itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan parametrisasinya, lalu cari kedua turunannya, kemudian susun unsur panjangnya, misalnya lingkaran satuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada lingkaran (cos t, sin t) dengan t dari 0 sampai 2π, unsur panjangnya dt sehingga panjangnya 2π. Latihan: susun unsur panjang untuk (t, t²).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kurva parametrik yang menelusuri titik yang sama lebih dari sekali; bentuk itu dihitung dengan batas yang sesuai.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 7 Subbab A dan Buku 11 Bab 1. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.2 busur parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus busur kartesius tanpa mengganti diferensialnya, sehingga parameternya hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menghitung panjang kurva parametrik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung panjang kurva parametrik, lalu menyederhanakan integran sebelum mengintegralkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas parameter sebagai batas integral</li>
+    <li>Penyederhanaan integran yang sering muncul</li>
+    <li>Contoh (t², t³) pada [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang kurva parametrik dihitung dengan mengintegralkan unsur panjangnya pada batas parameternya. Integrannya sering menyederhana sebelum diintegralkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama susun unsur panjangnya, lalu sederhanakan, kemudian integralkan pada batas parameternya, misalnya (t², t³).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kurva (t², t³) pada [0, 1] memiliki panjang sekitar 1,4397. Latihan: hitung panjang (t, t²) pada [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kurva yang integran parametriknya tidak tertutup; bentuk itu ditaksir secara numerik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi penerapan utama. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 busur parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas x sebagai batas integral, padahal batasnya adalah parameter t.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Unsur panjang pada koordinat polar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun unsur panjang kurva polar, lalu menjelaskan peran kedua suku di dalamnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>ds = √(r² + (dr/dθ)²) dθ</li>
+    <li>Suku r sebagai akibat perubahan sudut</li>
+    <li>Contoh lingkaran r = 3</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada koordinat polar, perubahan sudut saja sudah menggerakkan titik sejauh r dθ. Unsur panjangnya karena itu memuat suku r selain suku turunan r terhadap sudut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan r sebagai fungsi θ, lalu cari turunannya, kemudian susun unsur panjangnya, misalnya r = 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada lingkaran r = 3, unsur panjangnya 3 dθ sehingga kelilingnya 6π. Latihan: susun unsur panjang untuk r = θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perubahan koordinat secara formal; bentuk unsur panjangnya dipakai sebagai hasil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Buku 11 Bab 1. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.3 busur polar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan suku r di dalam akar, sehingga panjangnya hanya mengukur perubahan jari-jarinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung panjang kurva polar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung panjang kurva polar pada satu putaran, lalu memeriksa kewajaran hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas θ pada satu putaran</li>
+    <li>Penyederhanaan isi akar</li>
+    <li>Contoh r = 1 + cos θ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang kurva polar dihitung dengan mengintegralkan unsur panjangnya pada batas sudut yang sesuai. Isi akarnya sering menyederhana melalui identitas trigonometri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan batas sudutnya, lalu sederhanakan isi akarnya, kemudian integralkan, misalnya r = 1 + cos θ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panjang kardioida r = 1 + cos θ pada satu putaran adalah 8. Latihan: hitung panjang r = 2 + 2 cos θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kurva polar yang menutup diri lebih dari satu putaran; bentuk itu dipecah sesuai batas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan Bab 5 Subbab B. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §7.4 busur polar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas 0 sampai 2π pada kurva yang hanya menutup pada sebagian putaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan ketiga bentuk unsur panjang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan ketiga bentuk unsur panjang, lalu memilih bentuk yang sesuai dengan penyajian kurvanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kartesius, parametrik, dan polar</li>
+    <li>Pemilihan berdasarkan penyajian kurva</li>
+    <li>Kesetaraan hasil pada kurva yang sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketiga bentuk unsur panjang menyatakan hal yang sama dengan penyajian berbeda. Pemilihan bentuknya mengikuti cara kurva disajikan, bukan preferensi pribadi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa penyajian kurvanya, lalu pilih bentuk unsur panjangnya, kemudian hitung, misalnya lingkaran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lingkaran satuan dapat dihitung dengan ketiga bentuk dan memberi panjang 2π. Latihan: hitung lingkaran berjari-jari 2 dengan dua bentuk berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perubahan bentuk secara formal; kesetaraannya dipakai sebagai hasil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi patokan pemilihan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.2 perbandingan unsur panjang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan bentuk kartesius pada kurva yang disajikan polar, sehingga batasnya sulit ditentukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: kurva yang berulang pada satu putaran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan batas sudut yang tepat agar kurva tidak terhitung berulang, lalu menghitung panjangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penelusuran kurva polar yang berulang</li>
+    <li>Penentuan batas satu lintasan penuh</li>
+    <li>Contoh r = cos 2θ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian kurva polar menelusuri bagian yang sama lebih dari sekali dalam satu putaran penuh. Batas sudutnya harus disesuaikan agar panjangnya tidak terhitung berulang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa pola penelusurannya, lalu tentukan batas satu lintasan, kemudian hitung panjangnya, misalnya r = cos 2θ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: r = cos 2θ menelusuri seluruh kelopaknya dalam satu putaran sehingga batasnya 0 sampai 2π. Latihan: tentukan batas untuk r = cos 3θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penentuan batas melalui analisis simetri; cara itu menjadi pilihan yang lebih singkat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menjadi peringatan bagi Bab 16. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §8.3 kurva polar berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas 0 sampai 2π pada kurva yang menutup lebih awal, sehingga panjangnya terhitung dua kali.</p>
+
+  </details>
+
+</details>
