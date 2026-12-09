@@ -1328,3 +1328,444 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 10: Keterdiferensialan dan Kekontinuan: Turunan Sepihak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menetapkan hubungan yang tidak simetris antara dua sifat: fungsi yang terturunkan pasti kontinu, tetapi fungsi yang kontinu belum tentu terturunkan. Turunan sepihak dipakai sebagai alat untuk memeriksa batas antara kedua sifat itu.</p>
+
+  <details>
+  <summary><h3>A. Terturunkan pada satu titik mengharuskan kontinu di titik itu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa fungsi yang terturunkan di satu titik pasti kontinu di titik itu, lalu memakai akibatnya untuk menolak keterturunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan: selisih nilai fungsi dapat ditulis sebagai hasil bagi dikali selisih masukan</li>
+    <li>Akibat praktis: titik ketakkontinuan pasti titik ketakterturunan</li>
+    <li>Contoh fungsi loncat yang tidak terturunkan di titik loncatnya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keterdiferensialan adalah sifat memiliki turunan di satu titik. Sifat itu lebih kuat daripada kekontinuan, sehingga fungsi yang tidak kontinu pasti tidak terturunkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuannya, lalu bila gagal simpulkan tidak terturunkan tanpa menghitung limit hasil bagi, misalnya fungsi loncat di x = 1 sudah cukup ditolak dari kekontinuannya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi yang bernilai 0 untuk x < 1 dan 1 untuk x ≥ 1 tidak terturunkan di x = 1 karena tidak kontinu di sana. Latihan: tolak keterturunan fungsi yang bernilai |x|/x di x = 0 lewat kekontinuannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai akibat praktisnya tanpa pembuktian epsilon-delta; pembuktian formalnya menjadi bahan Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 keterdiferensialan dan kekontinuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak kontinu karena turunannya tidak ada, padahal arah implikasinya hanya satu arah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan sepihak dari kiri dan dari kanan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung turunan sepihak dari kiri dan kanan, lalu memakai keduanya untuk memutuskan keterturunan di satu titik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi turunan kiri f′₋(a) dan turunan kanan f′₊(a)</li>
+    <li>Syarat keterturunan: kedua nilai itu ada dan sama</li>
+    <li>Contoh f(x) = |x| yang memberi −1 dan 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan sepihak adalah limit hasil bagi yang hanya memakai h dari satu sisi. Fungsi terturunkan di satu titik bila kedua turunan sepihaknya ada dan nilainya sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limit dari kiri, lalu dari kanan, kemudian bandingkan hasilnya, misalnya |x| memberi −1 dan 1 di titik asal sehingga tidak terturunkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x| mempunyai turunan kiri −1 dan turunan kanan 1 di 0, sedangkan f(x) = x² mempunyai 0 dari kedua sisi. Latihan: tentukan turunan sepihak f(x) = |x − 3| di x = 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pengertian limit satu sisi yang sudah dibahas pada Buku 03 Bab 3; di sini limit itu dipakai pada hasil bagi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi alat utama Bab 11 serta Bab 12. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 turunan sepihak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kedua turunan sepihak lalu menyimpulkan terturunkan walaupun nilainya berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Garis singgung tegak dan titik balik tajam</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan garis singgung tegak dari titik balik tajam melalui hasil limit sepihak, lalu menjelaskan akibatnya pada keterturunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garis singgung tegak: limit hasil bagi menuju tak hingga dari kedua sisi</li>
+    <li>Titik balik tajam: kedua limit berhingga tetapi berbeda</li>
+    <li>Contoh f(x) = x^{1/3} dan f(x) = |x|</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung tegak terjadi ketika limit hasil bagi menuju tak hingga, sedangkan titik balik tajam terjadi ketika kedua limit berhingga tetapi berbeda. Keduanya membuat turunan tidak ada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limit sepihak hasil baginya, lalu periksa apakah nilainya berhingga, kemudian tetapkan jenisnya, misalnya x^{1/3} memberi tak hingga dan |x| memberi dua nilai berhingga.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x^{1/3} bergaris singgung tegak di 0, sedangkan f(x) = |x| bersudut tajam di 0. Latihan: tentukan jenis titik tak terturunkan f(x) = x^{2/5} di 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya membedakan dua jenis itu; penggolongan lengkap beserta contoh tambahan dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Bab 11. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.4 garis singgung tegak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut garis singgung tegak sebagai titik balik tajam, padahal yang pertama limitnya tak hingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan berurutan untuk ketakterturunan sebuah fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan pemeriksaan tiga langkah untuk memutuskan keterturunan sebuah fungsi di satu titik, lalu menuliskan kesimpulannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah: kekontinuan, turunan sepihak, perbandingan nilainya</li>
+    <li>Penulisan kesimpulan beserta alasannya</li>
+    <li>Contoh pemeriksaan pada fungsi sepotong</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan berurutan adalah urutan tiga langkah yang menghemat pekerjaan: kekontinuan diperiksa lebih dahulu karena kegagalannya langsung menutup persoalan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuan, lalu hitung turunan sepihak bila perlu, kemudian bandingkan nilainya, misalnya fungsi sepotong yang kontinu tetapi bersudut tajam gagal di langkah kedua.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² untuk x < 1 dan 2x − 1 untuk x ≥ 1 kontinu di x = 1 dengan turunan sepihak 2 dan 2, sehingga terturunkan di sana. Latihan: periksa keterturunan fungsi bernilai x untuk x < 2 dan x² untuk x ≥ 2 di x = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang klasifikasi ketakkontinuan yang sudah dibahas pada Buku 03 Bab 9; di sini kekontinuan hanya dipakai sebagai saringan pertama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi alat Bab 12. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 pemeriksaan keterturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewati pemeriksaan kekontinuan dan langsung menghitung turunan sepihak, sehingga pekerjaannya menjadi dua kali lebih panjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi kontinu yang turunannya berosilasi di dekat satu titik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang kontinu dan terturunkan di semua titik tetapi turunannya tidak kontinu, lalu menjelaskan mengapa sifat itu tidak bertentangan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh fungsi dengan turunan yang berosilasi sangat cepat di dekat nol</li>
+    <li>Perbedaan turunan yang ada dengan turunan yang kontinu</li>
+    <li>Kesimpulan bahwa keterturunan tidak menjamin kekontinuan turunan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan yang berosilasi adalah turunan yang nilainya berganti cepat tanpa menuju satu nilai. Fungsi semacam itu tetap terturunkan, tetapi turunannya tidak kontinu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa keterturunan melalui definisi di titik itu, lalu periksa limit turunannya, kemudian bandingkan keduanya, misalnya fungsi yang memuat sin(1/x) dengan tambahan suku x² tetap terturunkan di 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² sin(1/x) untuk x ≠ 0 dan f(0) = 0 terturunkan di 0 dengan f′(0) = 0, tetapi f′ berosilasi di dekat 0. Latihan: jelaskan mengapa f′ pada contoh itu tidak kontinu di 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada satu contoh; kajian tuntas sifat turunan yang tidak kontinu menjadi bahan analisis lanjut dan tidak termasuk cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bahwa turunan bukan fungsi yang selalu rapi. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 catatan turunan yang tidak kontinu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tidak terturunkan karena turunannya berosilasi, padahal nilainya di titik itu tetap ada.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Titik Tak Terturunkan: Sudut Tajam dan Garis Singgung Tegak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengumpulkan tiga keadaan tempat turunan tidak ada, yaitu sudut tajam, garis singgung tegak, dan ketakkontinuan. Penggolongan itu berguna karena setiap keadaan menuntut penanganan berbeda pada buku-buku sesudahnya.</p>
+
+  <details>
+  <summary><h3>A. Sudut tajam sebagai titik dengan dua arah berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali sudut tajam dari bentuk kurva maupun dari hasil hitungan, lalu menjelaskan akibatnya pada pemakaian turunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri sudut tajam: kedua turunan sepihak berhingga tetapi berbeda</li>
+    <li>Penyebab lazim: nilai mutlak atau fungsi sepotong</li>
+    <li>Contoh f(x) = |x| dan f(x) = |x − 2| + 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut tajam adalah titik tempat kurva berbelok mendadak sehingga arah dari kiri dan kanan berbeda. Turunan tidak ada di titik itu, walaupun fungsinya kontinu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik tempat rumus berganti atau isi nilai mutlak nol, lalu hitung turunan sepihak, kemudian bandingkan hasilnya, misalnya |x| memberi −1 dan 1 di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x − 2| + 1 bersudut tajam di (2, 1) dengan turunan sepihak −1 dan 1. Latihan: tentukan titik sudut tajam f(x) = |2x + 4|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang pemeriksaan berurutan yang sudah dibahas pada Bab 10 Subbab D; di sini yang ditekankan penggolongan jenisnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 Subbab B dan menjadi bahan Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 titik sudut tajam.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut sudut tajam sebagai titik belok, padahal titik belok menuntut turunan yang ada.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Garis singgung tegak sebagai titik dengan kemiringan tak berhingga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali garis singgung tegak dari hasil limit, lalu menuliskan persamaan garisnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri: limit hasil bagi menuju ∞ atau −∞ dari kedua sisi</li>
+    <li>Penulisan persamaan garis singgung x = a</li>
+    <li>Contoh f(x) = ∛x di titik asal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung tegak adalah garis singgung yang sejajar sumbu y, sehingga kemiringannya tidak berhingga. Pada titik itu turunan tidak ada, tetapi garis singgungnya masih dapat dituliskan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung limit hasil bagi, lalu periksa apakah nilainya menuju tak hingga, kemudian tuliskan persamaan garisnya, misalnya ∛x memberi garis singgung x = 0 di titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = ∛x mempunyai garis singgung tegak x = 0, dan f(x) = √x mempunyai garis singgung tegak x = 0 pula pada ujung domainnya. Latihan: tentukan garis singgung tegak f(x) = x^{1/5}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas garis singgung tegak pada kurva implisit; keadaan itu sudah dibahas pada Buku 07 Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sebagai pembanding dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 garis singgung tegak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kurva tidak mempunyai garis singgung karena turunannya tidak ada, padahal garis tegaknya tetap dapat dituliskan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ketakkontinuan sebagai penyebab paling dasar ketakterturunan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyimpulkan ketakterturunan dari ketakkontinuan, lalu membedakan ketiga jenis ketakkontinuan yang mungkin.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Loncatan, lubang, dan asimtot sebagai tiga jenis ketakkontinuan</li>
+    <li>Alasan: keterturunan menuntut kekontinuan lebih dahulu</li>
+    <li>Contoh fungsi loncat, 1/x, dan (x² − 1)/(x − 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketakkontinuan adalah keadaan ketika nilai fungsi tidak menyatu di satu titik. Karena keterturunan menuntut kekontinuan, setiap titik ketakkontinuan pasti titik ketakterturunan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa limit dua sisi dan nilai fungsinya, lalu tetapkan jenis ketakkontinuannya, kemudian simpulkan ketakterturunan tanpa menghitung hasil bagi, misalnya 1/x tidak terturunkan di 0 karena tidak terdefinisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi loncat tidak terturunkan di titik loncatnya, 1/x tidak terturunkan di 0, dan (x² − 1)/(x − 1) tidak terturunkan di x = 1. Latihan: golongkan ketakkontinuan f(x) = 1/x² di x = 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mengulang klasifikasi tuntas ketakkontinuan yang sudah dibahas pada Buku 03 Bab 9; di sini klasifikasi itu dipakai sebagai alasan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 Subbab A dan Buku 03 Bab 9. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.4 ketakkontinuan dan ketakterturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi terturunkan di titik yang hanya mempunyai limit sepihak, padahal kekontinuan menuntut kedua sisinya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan berurutan untuk ketakterturunan sebuah fungsi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan pemeriksaan tiga langkah yang menghasilkan golongan titik tak terturunkan beserta alasannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah: kekontinuan, kemiringan sepihak, jenis titik</li>
+    <li>Penulisan kesimpulan yang menyebut golongannya</li>
+    <li>Contoh pemeriksaan menyeluruh pada satu fungsi sepotong</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan berurutan adalah urutan tiga langkah yang menghasilkan kesimpulan bergolongan. Urutan itu memastikan alasannya selalu disebut, bukan hanya hasilnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kekontinuan, lalu hitung kemiringan sepihak bila kontinu, kemudian tetapkan golongannya, misalnya fungsi sepotong yang kontinu tetapi bersudut tajam digolongkan sudut tajam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x + |x| tidak terturunkan di 0 karena kemiringan sepihaknya 0 dan 2, sehingga digolongkan sudut tajam. Latihan: periksa f(x) = x|x| di titik asal dan tentukan golongannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada tiga golongan yang dibahas pada bab ini; keadaan turunan yang berosilasi sudah disinggung pada Bab 10 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi alat Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 penggolongan titik tak terturunkan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan titik tak terturunkan tanpa golongannya, sehingga pembaca tidak tahu penanganan yang tepat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik tak terturunkan pada fungsi yang tetap dipakai pada buku lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan akibat titik tak terturunkan pada alat buku lain, lalu menyebutkan pemeriksaan yang perlu dilakukan sebelum alat itu dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Akibat pada pencarian titik kritis dan uji turunan</li>
+    <li>Akibat pada hampiran linear dan garis singgung</li>
+    <li>Pemeriksaan awal yang mencegah pemakaian alat yang tidak sah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik tak terturunkan membatasi pemakaian alat yang menuntut turunan. Karena itu alat semacam uji turunan pertama dan hampiran linear hanya boleh dipakai setelah titik itu diperiksa tersendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai semua titik tak terturunkan pada domain, lalu periksa apakah alat yang akan dipakai menuntut turunan di titik itu, kemudian tangani titik itu secara terpisah, misalnya |x| di 0 menuntut pemeriksaan manual sebagai titik minimum.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik kritis fungsi |x| di 0 tidak dapat ditemukan melalui f′ = 0, sehingga harus dicatat sebagai titik tak terturunkan yang tetap menjadi calon ekstrem. Latihan: sebutkan dua alat yang tidak dapat dipakai di titik sudut tajam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pengaruhnya; penanganan tuntasnya menjadi isi Buku 05 dan Buku 06 dan tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 11 dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 titik tak terturunkan sebagai calon ekstrem.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari titik kritis hanya melalui f′ = 0, sehingga titik tak terturunkan yang menjadi ekstrem sering terlewat.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Turunan Fungsi Sepotong dan Fungsi Nilai Mutlak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan aturan turunan pada fungsi yang rumusnya berganti di beberapa titik. Pekerjaannya terdiri atas dua bagian: menurunkan setiap cabang secara terpisah, lalu memeriksa titik sambungnya dengan turunan sepihak.</p>
+
+  <details>
+  <summary><h3>A. Turunan fungsi sepotong pada tiap cabang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan setiap cabang fungsi sepotong, lalu menyatakan hasilnya sebagai fungsi sepotong pula.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan cabang dilakukan di dalam selangnya masing-masing</li>
+    <li>Penulisan hasil sebagai fungsi sepotong dengan titik sambung terbuka</li>
+    <li>Contoh fungsi bernilai x² untuk x < 1 dan 2x untuk x ≥ 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi sepotong adalah fungsi yang rumusnya berbeda pada selang berbeda. Turunannya diperoleh dengan menurunkan setiap cabang di dalam selangnya sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan cabang pertama pada selangnya, lalu cabang kedua, kemudian tuliskan hasilnya sebagai fungsi sepotong, misalnya x² menjadi 2x untuk x < 1 dan 2x menjadi 2 untuk x ≥ 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² untuk x < 1 dan 2x untuk x ≥ 1 mempunyai f′(x) = 2x untuk x < 1 dan 2 untuk x > 1. Latihan: turunkan f(x) = x + 1 untuk x < 0 dan x² untuk x ≥ 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi sepotong dengan tak hingga cabang; pola umumnya sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 turunan fungsi sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan cabang di luar selangnya, sehingga hasilnya berlaku di tempat yang salah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Syarat turunan di titik sambung dua cabang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa keberadaan turunan di titik sambung dengan membandingkan turunan sepihak, lalu menetapkan nilai turunan di titik itu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua syarat: kesamaan nilai fungsi dan kesamaan turunan sepihak</li>
+    <li>Penetapan nilai turunan di titik sambung bila kedua syarat terpenuhi</li>
+    <li>Contoh sambungan halus dan sambungan bersudut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik sambung adalah titik tempat rumus fungsi berganti. Turunan di titik itu ada bila fungsinya kontinu dan kedua turunan sepihaknya bernilai sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kesamaan nilai fungsi, lalu hitung turunan sepihak dari kedua cabang, kemudian bandingkan hasilnya, misalnya x² dan 2x bertemu di x = 1 dengan turunan 2 dari kedua sisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x² untuk x < 1 dan 2x − 1 untuk x ≥ 1 terturunkan di x = 1 karena kedua turunan sepihaknya 2. Latihan: periksa f(x) = x² untuk x < 2 dan 4x − 3 untuk x ≥ 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan memakai turunan sepihak yang sudah dibangun pada Bab 10 Subbab B dan tidak mengulang definisinya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 10 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 turunan di titik sambung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa kesamaan nilai fungsi tetapi tidak memeriksa turunan sepihak, sehingga sambungan bersudut dikira halus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Turunan fungsi nilai mutlak berdasarkan daerah tandanya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan fungsi nilai mutlak dengan memecah daerah tandanya, lalu menuliskan hasilnya sebagai fungsi tanda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan |x| sebagai x dan −x pada dua daerah tanda</li>
+    <li>Turunan |x| yang sama dengan x/|x| untuk x ≠ 0</li>
+    <li>Contoh |x − 3| dan |x² − 4|</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan nilai mutlak adalah fungsi tanda, yaitu 1 pada daerah positif dan −1 pada daerah negatif. Di titik tempat isinya nol, turunannya tidak ada.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik nol isi nilai mutlak, lalu pecah daerah tandanya, kemudian turunkan setiap daerah, misalnya |x| memberi 1 untuk x > 0 dan −1 untuk x < 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = |x − 3| mempunyai turunan 1 untuk x > 3 dan −1 untuk x < 3, sedangkan f(x) = |x² − 4| berganti tanda di x = ±2. Latihan: turunkan f(x) = |2x − 6| pada kedua daerah tandanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai mutlak berlapis; keadaan itu dikerjakan dengan pola yang sama dan tidak ditambah di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 18. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.4 turunan nilai mutlak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan |x| sebagai 1 di semua titik, sehingga titik nol yang bermasalah tidak pernah tercatat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turunan fungsi tangga dan fungsi lantai</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa turunan fungsi tangga dan fungsi lantai bernilai nol hampir di mana-mana, lalu menyebutkan titik tempat turunannya tidak ada.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi tangga yang bernilai tetap pada setiap selang</li>
+    <li>Fungsi lantai yang meloncat di setiap bilangan bulat</li>
+    <li>Kesimpulan: turunan nol di antara loncatan, tidak ada di titik loncatan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi tangga adalah fungsi yang bernilai tetap pada setiap selang dan berubah nilai di titik-titik tertentu. Fungsi lantai adalah contohnya, dengan loncatan di setiap bilangan bulat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai titik loncatannya, lalu periksa nilai fungsi di antara loncatan, kemudian simpulkan turunannya, misalnya fungsi lantai mempunyai turunan 0 di antara dua bilangan bulat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi lantai ⌊x⌋ mempunyai turunan 0 pada (0, 1) dan tidak terturunkan di setiap bilangan bulat. Latihan: tentukan turunan fungsi tangga yang bernilai 2 pada [0, 1) dan 5 pada [1, 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyebut sifat itu sebagai contoh; penerapannya pada soal terapan tidak dibahas karena di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan pemeriksaan Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.8 fungsi tangga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan fungsi tangga terturunkan di titik loncatan karena turunannya nol di antara loncatan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: titik sambung yang kontinu tetapi turunannya meloncat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan titik sambung yang kontinu dengan turunan yang meloncat, lalu menjelaskan akibatnya pada alat yang menuntut turunan kedua.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sambungan yang halus pada orde nol tetapi tidak pada orde satu</li>
+    <li>Perbedaan sambungan halus dan sambungan bersudut</li>
+    <li>Akibat pada uji kecekungan di sekitar titik sambung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan yang meloncat adalah keadaan ketika fungsi kontinu dan terturunkan di titik sambung, tetapi turunannya sendiri tidak kontinu di sana. Keadaan itu sering muncul pada fungsi sepotong yang dirancang menyamakan kemiringan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa kesamaan nilai fungsi, lalu kesamaan turunan sepihak, kemudian periksa kekontinuan turunannya, misalnya sambungan yang menyamakan kemiringan tetapi tidak menyamakan turunan keduanya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fungsi bernilai x² untuk x < 1 dan 2x − 1 untuk x ≥ 1 terturunkan di x = 1 dengan f′(1) = 2, tetapi f″ meloncat dari 2 menjadi 0 di sana. Latihan: periksa kekontinuan turunan pada sambungan x³ dan 3x − 2 di x = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan kekontinuan turunan; akibatnya pada kecekungan dibahas pada Buku 06 Bab 4 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menegaskan bahwa keterturunan tidak menjamin turunan yang kontinu. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 turunan yang meloncat di titik sambung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji turunan kedua di sekitar titik sambung tanpa memeriksa kekontinuan turunannya.</p>
+
+  </details>
+
+</details>

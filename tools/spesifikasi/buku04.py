@@ -11,6 +11,9 @@ from bab04.bab04_c06 import BAB as C06
 from bab04.bab04_c07 import BAB as C07
 from bab04.bab04_c08 import BAB as C08
 from bab04.bab04_c09 import BAB as C09
+from bab04.bab04_c10 import BAB as C10
+from bab04.bab04_c11 import BAB as C11
+from bab04.bab04_c12 import BAB as C12
 
 BUKU = {
     "nomor": "04",
@@ -47,5 +50,5 @@ BUKU = {
         "pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 pada rumpun yang sama "
         "memuat prasyarat yang dipakai, yaitu bentuk aljabar, grafik fungsi, limit, dan kekontinuan."
     ),
-    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09],
+    "bab": [C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12],
 }
