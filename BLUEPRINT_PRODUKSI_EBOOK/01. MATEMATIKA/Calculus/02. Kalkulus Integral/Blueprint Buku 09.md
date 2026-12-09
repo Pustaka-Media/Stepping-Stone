@@ -1650,3 +1650,500 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 12: Integran Bernilai Mutlak dan Fungsi Sepotong</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap integran yang rumusnya berganti pada titik tertentu. Antiturunannya disusun per selang, lalu disatukan dengan pemeriksaan pada titik sambung.</p>
+
+  <details>
+  <summary><h3>A. Membuka nilai mutlak menjadi rumus per selang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan integran bernilai mutlak sebagai fungsi sepotong, lalu menyusun antiturunannya per selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembukaan |x| menjadi −x dan x</li>
+    <li>Antiturunan per selang dengan konstanta terpisah</li>
+    <li>Contoh ∫|x| dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai mutlak bukan fungsi elementer tunggal, melainkan gabungan dua rumus. Antiturunannya disusun pada setiap selang, lalu konstanta disesuaikan bila hasilnya harus bersambung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama buka nilai mutlaknya menjadi selang, lalu integrasikan setiap cabang, kemudian periksa sambungannya, misalnya |x| menjadi −x²/2 dan x²/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫|x| dx = x|x|/2 + C, yang sama dengan −x²/2 pada x < 0 dan x²/2 pada x ≥ 0. Latihan: hitung ∫|x − 2| dx pada [0, 4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas perhitungan nilai tertentu pada selang; integral tentu dibahas pada Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi pola bagi Subbab B sampai E. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 integran bernilai mutlak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengintegrasikan |x| sebagai x²/2 di seluruh garis bilangan, sehingga hasilnya negatif di x negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menyambung cabang antiturunan pada titik ganti</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan konstanta pada setiap cabang agar antiturunan bernilai sama di titik sambung, lalu memeriksa hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat sambung: kedua cabang bernilai sama di titik ganti</li>
+    <li>Penetapan satu konstanta bebas dan satu konstanta terikat</li>
+    <li>Contoh penyambungan antiturunan |x − 1|</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan fungsi kontinu sebaiknya juga kontinu. Syarat sambung menetapkan hubungan antara konstanta cabang kiri dan kanan, sehingga hanya satu konstanta yang bebas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai kedua cabang di titik ganti, lalu samakan, kemudian selesaikan hubungan konstantanya, misalnya cabang kiri dan kanan |x − 1| bertemu di x = 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan |x − 1| bersambung bila konstanta kanan sama dengan konstanta kiri ditambah ½. Latihan: sambungkan antiturunan |x + 2| di x = −2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas antiturunan yang sengaja tidak kontinu; pilihan itu hanya sah bila dinyatakan secara eksplisit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 antiturunan fungsi sepotong kontinu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai dua konstanta bebas yang berbeda, sehingga antiturunan meloncat di titik sambung tanpa alasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Fungsi tangga dan antiturunan yang berupa garis</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan fungsi tangga dengan menyusun antiturunan berupa garis pada setiap selang, lalu menyambungkannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi tangga sebagai integran konstan per selang</li>
+    <li>Antiturunan linear per selang</li>
+    <li>Contoh fungsi tangga dua nilai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi tangga bernilai konstan pada setiap selang, sehingga antiturunannya berupa garis lurus pada selang itu. Penyambungan garis-garis itu menghasilkan antiturunan yang patah di titik ganti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama bagi selang menurut nilainya, lalu integrasikan konstanta pada setiap selang, kemudian sambungkan hasilnya, misalnya fungsi bernilai 1 lalu 2 menghasilkan dua garis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: integran bernilai 1 pada [0, 1) dan 2 pada [1, 2] menghasilkan antiturunan x lalu 2x − 1. Latihan: susun antiturunan fungsi bernilai 3 lalu 5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi tangga dengan tak hingga banyak loncatan; bentuk itu di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan penyambungan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.3 integran fungsi sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap antiturunan fungsi tangga juga fungsi tangga, padahal hasilnya berupa garis yang bersambung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeriksaan antiturunan sepotong melalui penurunan per cabang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa antiturunan sepotong dengan menurunkan setiap cabang, lalu memeriksa perilaku di titik sambung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan per cabang dengan aturan yang berlaku di selang itu</li>
+    <li>Titik sambung sebagai titik yang tidak diperiksa melalui turunan</li>
+    <li>Contoh pemeriksaan antiturunan |x|</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan antiturunan sepotong dilakukan per cabang, karena aturan turunan di titik sambung belum tentu berlaku. Titik sambung diperiksa melalui nilai dan kecerunan sepihak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan setiap cabang pada selangnya, lalu periksa nilai di titik sambung, kemudian periksa kelandaiannya, misalnya x|x|/2 diturunkan menjadi x di kedua cabang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x|x|/2 diturunkan menjadi x untuk x < 0 dan x > 0, dengan nilai 0 di titik sambung. Latihan: periksa antiturunan |x − 1| per cabang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas keterdiferensialan antiturunan di titik sambung secara formal; hal itu ada pada Buku 04 Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bekal Bab 18 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan antiturunan sepotong.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hanya cabang kanan lalu menyimpulkan seluruh antiturunan benar, padahal cabang kiri belum diuji.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Nilai mutlak di dalam fungsi lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan bentuk seperti |sin x| atau |x² − 4| dengan membuka nilai mutlaknya lebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik ganti yang berasal dari nol fungsi dalam</li>
+    <li>Pembukaan nilai mutlak pada beberapa selang</li>
+    <li>Contoh |x² − 4| dan |sin x| pada satu periode</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai mutlak yang membungkus fungsi lain berganti tanda di titik nol fungsi dalamnya. Titik-titik itu menentukan pembagian selang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol fungsi dalamnya, lalu buka nilai mutlak pada setiap selang, kemudian integrasikan per cabang, misalnya x² − 4 berganti tanda di x = ±2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |x² − 4| terbagi menjadi tiga selang dengan tanda bergantian, dan |sin x| berganti di setiap kelipatan π. Latihan: tentukan titik ganti |x² − 9|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk semacam itu dibuka dari dalam ke luar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan pencarian titik ganti. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 nilai mutlak fungsi majemuk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap |x² − 4| hanya berganti tanda di satu titik, sehingga satu selang terlewat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: antiturunan sepotong yang tidak dapat disatukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali antiturunan sepotong yang tidak memiliki bentuk tunggal sederhana, lalu memilih penulisan yang jujur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk yang tidak dapat disatukan menjadi satu rumus</li>
+    <li>Penulisan per selang sebagai pilihan yang sah</li>
+    <li>Contoh antiturunan fungsi tanda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak setiap antiturunan sepotong dapat ditulis sebagai satu rumus tunggal. Penulisan per selang tetap sah dan justru lebih jelas daripada memaksakan bentuk tunggal yang menyesatkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama coba penyatuan dengan bentuk nilai mutlak, lalu periksa kesahihannya di semua selang, kemudian pertahankan penulisan per selang bila gagal, misalnya antiturunan fungsi tanda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan fungsi tanda lebih jelas ditulis sebagai −x lalu x daripada dipaksakan menjadi |x| dengan catatan tambahan. Latihan: tentukan penulisan terbaik bagi antiturunan fungsi yang bernilai 0 lalu 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi yang tidak terintegralkan; seluruh integran di sini kontinu kecuali di titik ganti.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 20. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 penulisan antiturunan per selang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan satu rumus tunggal untuk antiturunan sepotong, sehingga hasilnya salah pada salah satu selang.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Antiturunan Fungsi Periodik dan Sifat Periodenya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menelaah apa yang terjadi pada antiturunan ketika integrannya periodik. Hasilnya tidak selalu periodik, dan perbedaan itu penting untuk pemodelan getaran dan gelombang.</p>
+
+  <details>
+  <summary><h3>A. Integran periodik: antiturunan yang tetap periodik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah antiturunan sebuah fungsi periodik tetap periodik, lalu menjelaskan syaratnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat antiturunan periodik: nilai rata-rata integran nol</li>
+    <li>Contoh sin x yang antiturunannya −cos x tetap periodik</li>
+    <li>Pembanding cos x yang antiturunannya naik terus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan fungsi periodik tetap periodik hanya bila nilai rata-rata integran pada satu periode nol. Bila tidak, antiturunannya memuat suku yang tumbuh terus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai rata-rata integran pada satu periode, lalu tentukan apakah antiturunannya periodik, kemudian periksa hasilnya, misalnya sin x bernilai rata-rata nol.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan sin x adalah −cos x yang periodik, sedangkan antiturunan 1 + cos x memuat suku x yang tumbuh. Latihan: tentukan apakah antiturunan sin 2x periodik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret Fourier; penguraian menjadi suku-suku periodik menjadi bahan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 antiturunan fungsi periodik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan antiturunan fungsi periodik selalu periodik, sehingga suku tumbuh tidak diperhatikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Suku tumbuh dan penafsirannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan suku tumbuh pada antiturunan, lalu menafsirkan artinya dalam konteks perubahan kumulatif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Suku linear yang muncul dari nilai rata-rata tidak nol</li>
+    <li>Tafsiran: akumulasi yang bertambah setiap periode</li>
+    <li>Contoh antiturunan 1 + cos x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai rata-rata yang tidak nol menambah sedikit akumulasi pada setiap periode, sehingga muncul suku linear. Suku itu bukan kesalahan hitung, melainkan ciri kumulasi yang nyata.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung nilai rata-ratanya, lalu perkirakan kemiringan suku tumbuh, kemudian periksa hasilnya, misalnya 1 + cos x memberi suku x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan 1 + cos x adalah x + sin x + C, dan sukunya tumbuh dengan kemiringan 1 per satuan. Latihan: tentukan suku tumbuh antiturunan 2 + sin x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penafsiran fisisnya; penerapan pada kerja dan massa menjadi bahan Buku 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §6.1 suku tumbuh pada antiturunan periodik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang suku x karena dianggap mengganggu sifat periodik, padahal suku itu bagian sah dari antiturunan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pergeseran fase pada antiturunan trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan antiturunan trigonometri dalam bentuk pergeseran fase, lalu menunjukkan kesetaraan bentuk itu dengan hasil biasa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan −cos x sebagai sin(x − π/2)</li>
+    <li>Kesetaraan bentuk dengan konstanta tambahan</li>
+    <li>Contoh antiturunan sin x dalam dua bentuk</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan trigonometri dapat ditulis sebagai fungsi yang sama dengan pergeseran fase. Kesetaraan itu berguna untuk membandingkan hasil yang tampak berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan hasil biasa, lalu ubah dengan identitas pergeseran, kemudian periksa kesetaraannya, misalnya −cos x sama dengan sin(x − π/2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan sin x dapat ditulis −cos x + C atau sin(x − π/2) + C. Latihan: tuliskan antiturunan cos x dalam bentuk pergeseran fase.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas amplitudo dan fase secara fisis; pembahasan getaran menjadi bahan Buku 35.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan identitas pergeseran buku trigonometri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.3 pergeseran fase antiturunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua bentuk yang berbeda fase sebagai hasil yang saling bertentangan, lalu menghapus salah satunya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Periode antiturunan yang lebih panjang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan periode antiturunan yang berbeda dari periode integrannya, lalu menjelaskan penyebabnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Periode berubah karena pangkat atau argumen</li>
+    <li>Contoh periode sin²x yang setengah periode sin x</li>
+    <li>Pemeriksaan melalui nilai rata-rata</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode antiturunan tidak selalu sama dengan periode integran. Argumen atau pangkat dapat mengubah panjang periode, dan pemeriksaan nilai rata-rata membantu memastikannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan periode integran, lalu periksa pengaruh pangkat atau argumen, kemudian periksa antiturunannya, misalnya sin²x berperiode π.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin²x berperiode π, sedangkan sin x berperiode 2π, sehingga antiturunannya berperiode π. Latihan: tentukan periode antiturunan cos²(2x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi periodik dengan periode tak rasional; bentuk semacam itu jarang muncul pada buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan Bab 7 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 periode fungsi trigonometri berpangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan periode antiturunan dengan periode integran tanpa memeriksa pangkat atau argumennya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: antiturunan yang tidak dapat ditulis dengan fungsi dasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integran periodik yang antiturunannya tidak tertutup, lalu memilih bentuk lain yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh sin(x²) dan cos(e^x)</li>
+    <li>Perbedaan antara tidak tertutup dan tidak periodik</li>
+    <li>Pilihan: deret atau nilai numerik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periodisitas integran tidak menjamin antiturunannya dapat ditulis dengan fungsi dasar. Sebagian integran periodik hanya dapat dihampiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah integran termasuk keluarga dasar, lalu periksa apakah penulisan ulang mungkin, kemudian pilih jalan lain, misalnya sin(x²) diserahkan ke deret.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin(x²) periodik tetapi antiturunannya tidak tertutup, sedangkan sin(2x) tertutup. Latihan: tentukan mana yang tertutup di antara cos(x³) dan cos(3x).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret pangkat secara rinci; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menegaskan batas yang sama seperti Bab 1 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.1 batas antiturunan elementer.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua integran periodik memiliki antiturunan periodik yang tertutup, sehingga hasilnya dipaksakan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Penyederhanaan Aljabar Sebelum Integrasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menempatkan aljabar di depan integrasi. Sebagian besar integran yang tampak sulit berubah menjadi jumlah suku sederhana setelah ditulis ulang, difaktorkan, atau dipecah.</p>
+
+  <details>
+  <summary><h3>A. Membagi suku per suku pada pembilang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah hasil bagi menjadi suku-suku ketika pembilangnya berupa jumlah, lalu mengintegrasikan setiap suku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagian sah hanya pada pembilang jumlah</li>
+    <li>Penyederhanaan pangkat setelah pembagian</li>
+    <li>Contoh ∫(x³ + x)/x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil bagi yang pembilangnya berupa jumlah dapat dipecah menjadi beberapa suku. Setelah dipecah, setiap suku menjadi bentuk pangkat yang mudah diintegrasikan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah pembilangnya jumlah, lalu bagi setiap suku, kemudian integrasikan, misalnya (x³ + x)/x menjadi x² + 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(x³ + x)/x dx = x³/3 + x + C. Latihan: hitung ∫(x⁴ − 3x²)/x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penyebut yang berupa jumlah; bentuk semacam itu memerlukan pecahan parsial pada Buku 11 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai linearitas Bab 3 Subbab A dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 penyederhanaan aljabar sebelum integrasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi penyebut jumlah secara terpisah, sehingga integran berubah menjadi bentuk yang nilainya berbeda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mengalikan keluar hasil kali polinomial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengalikan hasil kali polinomial menjadi penjumlahan suku, lalu mengintegrasikan hasilnya tanpa aturan hasil kali.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengalian keluar sebagai cara menghindari teknik lanjut</li>
+    <li>Batas praktis: pangkat tinggi lebih baik memakai cara lain</li>
+    <li>Contoh ∫x²(x + 3) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil kali polinomial dapat diuraikan menjadi jumlah suku, sehingga integrasinya hanya memerlukan aturan pangkat. Cara ini praktis selama derajatnya masih rendah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kalikan keluar, lalu integrasikan suku demi suku, kemudian periksa hasil dengan penurunan, misalnya x²(x + 3) menjadi x³ + 3x².</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x²(x + 3) dx = x⁴/4 + x³ + C. Latihan: hitung ∫(x + 1)(x − 2) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pengalian pangkat tinggi; bentuk seperti (x + 1)^{20} lebih baik memakai aturan rantai terbalik pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pilihan pertama pada Bab 15 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 pengalian keluar sebelum integrasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan keluar pangkat tinggi sehingga pekerjaan menjadi sangat panjang tanpa manfaat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menyatukan pangkat dan akar menjadi satu pangkat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatukan hasil kali pangkat dan akar menjadi satu pangkat, lalu mengintegrasikannya dengan aturan pangkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penjumlahan pangkat pada hasil kali bentuk sejenis</li>
+    <li>Penulisan hasil dalam akar atau pangkat</li>
+    <li>Contoh ∫x√x dx dan ∫x²/√x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil kali pangkat dan akar dengan basis sama dapat disatukan menjadi satu pangkat. Penyatuan itu mengurangi integran menjadi satu suku sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah akar menjadi pangkat, lalu jumlahkan pangkatnya, kemudian integrasikan, misalnya x√x menjadi x^{3/2}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x√x dx = (2/5)x^{5/2} + C, dan ∫x²/√x dx = (2/5)x^{5/2} + C. Latihan: hitung ∫√x/x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas basis berbeda; bentuk seperti 2^x x² tidak dapat disatukan dengan cara ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi bekal Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 penyatuan pangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan pangkat pada penjumlahan suku, padahal aturan itu hanya berlaku pada hasil kali.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memfaktorkan dan membatalkan faktor sekutu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memfaktorkan pembilang dan penyebut, membatalkan faktor sekutu, lalu mencatat titik yang hilang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembatalan faktor sekutu pada hasil bagi</li>
+    <li>Pencatatan titik yang hilang setelah pembatalan</li>
+    <li>Contoh ∫(x² − 1)/(x − 1) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembatalan faktor sekutu mengubah hasil bagi menjadi bentuk sederhana. Titik yang hilang akibat pembatalan tetap harus dicatat karena domain aslinya tidak berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama faktorkan kedua bagian, lalu batalkan faktor yang sama, kemudian catat titik yang hilang, misalnya (x² − 1)/(x − 1) menjadi x + 1 untuk x ≠ 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫(x² − 1)/(x − 1) dx = x²/2 + x + C dengan catatan x ≠ 1. Latihan: hitung ∫(x² − 9)/(x + 3) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggolongan titik lubang; hal itu ada pada Buku 04 Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai pemfaktoran Buku 01 dan menjadi peringatan bagi Bab 18. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 penyederhanaan sebelum integrasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membatalkan faktor tanpa mencatat titik yang hilang, sehingga antiturunan dilaporkan berlaku di luar domain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Substitusi bentuk aljabar sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan ulang integran dengan peubah bantu sederhana, lalu mengintegrasikan bentuk hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peubah bantu untuk menyederhanakan bentuk</li>
+    <li>Batas: hanya bentuk yang dapat dikembalikan ke x</li>
+    <li>Contoh penulisan ulang u = x + 1 pada x(x + 1)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peubah bantu sederhana mengubah integran menjadi bentuk yang lebih mudah dibaca. Pada bab ini peubah bantu hanya dipakai bila hasilnya mudah dikembalikan ke x.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih peubah bantu, lalu tuliskan integran dalam peubah itu, kemudian kembalikan ke x, misalnya u = x + 1 pada x(x + 1) memberi (u − 1)u.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x(x + 1) ditulis sebagai u² − u dengan u = x + 1 sehingga hasilnya x³/3 + x²/2. Latihan: tuliskan x(x − 2) dengan peubah bantu u = x − 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggantian diferensial; langkah itu menjadi inti Buku 11 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Bab 15. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 peubah bantu sederhana.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti peubah tetapi lupa mengembalikan hasil ke peubah asal, sehingga jawaban tidak memakai x.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: penyederhanaan yang mengubah domain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan penyederhanaan yang mengubah domain integran, lalu memutuskan apakah tetap dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh √(x²) yang sama dengan |x|, bukan x</li>
+    <li>Perubahan domain pada pembatalan faktor</li>
+    <li>Keputusan: catat batas atau hindari penyederhanaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyederhanaan yang mengubah domain adalah penyederhanaan yang sah pada sebagian domain saja. Karena itu hasilnya harus disertai catatan batas agar tidak dipakai di luar daerah sahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan domain bentuk asli, lalu tentukan domain hasil penyederhanaan, kemudian bandingkan keduanya, misalnya √(x²) hanya sama dengan x untuk x ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: √(x²) tidak boleh diganti x pada x negatif, sehingga hasil antiturunannya harus ditulis per selang. Latihan: periksa penyederhanaan x²/x menjadi x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas domain bentuk trigonometri; hal itu sudah dibahas pada Bab 7 Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 penyederhanaan yang mengubah domain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan tanpa memeriksa domain, sehingga antiturunan dilaporkan berlaku di titik yang tidak termasuk domain.</p>
+
+  </details>
+
+</details>
