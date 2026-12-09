@@ -2063,3 +2063,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 15: Integrasi Numerik: Aturan Titik Tengah dan Trapesium</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memberi dua aturan hitung yang dipakai ketika antiturunan tidak tersedia atau terlalu mahal. Keduanya memakai data fungsi dan mengapit nilai integral dari dua sisi.</p>
+
+  <details>
+  <summary><h3>A. Aturan titik tengah dan penulisannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan titik tengah pada selang beraturan, lalu memeriksa hasilnya dengan aturan lain.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus Mₙ dengan lebar h = (b − a)/n</li>
+    <li>Ketinggian diambil dari titik tengah setiap potongan</li>
+    <li>Contoh aturan titik tengah pada ∫₁² dx/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan titik tengah menghampiri integral dengan persegi panjang yang tingginya diambil di tengah potongan. Pemilihan titik tengah membuat kelebihan dan kekurangan bagian potongan saling meniadakan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan h dan titik tengahnya, lalu hitung jumlah tinggi, kemudian kalikan dengan h, misalnya n = 2 pada ∫₁² dx/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan n = 2, aturan titik tengah memberi 0,685714 untuk ∫₁² dx/x, sedangkan ln 2 ≈ 0,693147. Latihan: hitung M₄ untuk integral yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan belum memberi batas galat; batas itu dibahas pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi aturan numerik pertama. Sumber: Burden dan Faires, *Numerical Analysis* 10e, Cengage (2016), §4.2 aturan titik tengah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil tinggi di ujung potongan, sehingga aturan itu menjadi aturan kiri atau kanan, bukan titik tengah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Aturan trapesium dan penulisannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan trapesium, lalu menjelaskan mengapa ujung selang berbobot setengah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus Tₙ dengan bobot ½ pada ujung dan 1 di titik dalam</li>
+    <li>Trapesium sebagai pengganti persegi panjang</li>
+    <li>Contoh aturan trapesium pada ∫₁² dx/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan trapesium menghampiri integral dengan trapesium, bukan persegi panjang. Titik dalam dipakai dua kali karena menjadi sisi dua trapesium yang bertetangga, sedangkan ujung hanya sekali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan titik bagi, lalu terapkan bobot ½ dan 1, kemudian kalikan dengan h, misalnya n = 2 pada ∫₁² dx/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan n = 2, aturan trapesium memberi 0,708333 untuk ∫₁² dx/x. Latihan: hitung T₄ untuk integral yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas trapesium dengan lebar tidak sama; bentuk itu menjadi bahan Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi aturan kedua. Sumber: Burden dan Faires, *Numerical Analysis* 10e, Cengage (2016), §4.3 aturan trapesium.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memberi bobot 1 pada titik ujung, sehingga hasilnya menjadi dua kali terlalu besar di ujung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Membandingkan kedua aturan pada contoh yang sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan hasil kedua aturan dengan nilai sebenarnya, lalu menafsirkan arah kelebihannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan galat titik tengah dan trapesium</li>
+    <li>Arah kelebihan pada fungsi cekung</li>
+    <li>Contoh pada 1/x dan pada x²</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Trapesium dan titik tengah cenderung menyimpang ke arah berlawanan pada fungsi yang sama. Perbandingan keduanya memberi gambaran tentang besar galat tanpa mengetahui nilai sebenarnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kedua aturan, lalu bandingkan hasilnya, kemudian periksa arah selisihnya, misalnya pada 1/x dengan n = 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada ∫₁² dx/x, titik tengah 0,685714 dan trapesium 0,708333 mengapit ln 2 ≈ 0,693147. Latihan: bandingkan keduanya pada ∫₀¹ x² dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rata-rata berbobot kedua aturan; bentuk itu muncul pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi bekal aturan Simpson. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.5 perbandingan aturan numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan aturan yang memberi angka lebih besar pasti lebih buruk, padahal arah kelebihan bergantung pada kecekungan fungsi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penggandaan potongan dan penyusutan galat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bagaimana galat menyusut ketika potongan digandakan, lalu memperkirakan galat tersisa.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat kedua aturan berorde h²</li>
+    <li>Penggandaan potongan menyusutkan galat sekitar empat kali</li>
+    <li>Contoh penyusutan pada ∫₁² dx/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat kedua aturan bergantung pada kuadrat lebar potongan. Menggandakan banyak potongan memotong lebar menjadi separuh, sehingga galatnya menyusut sekitar empat kali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung galat pada n dan 2n, lalu bandingkan rasionya, kemudian perkirakan galat pada n berikutnya, misalnya pada 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: galat trapesium pada n = 2 sekitar 0,0152 dan pada n = 4 sekitar 0,0038, yaitu sekitar seperempatnya. Latihan: perkirakan galat pada n = 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas orde galat secara formal; notasi orde dibahas pada Buku 08 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi bekal batas galat Bab 16. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.6 penyusutan galat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penggandaan potongan memotong galat menjadi separuh, sehingga perkiraan galatnya terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: selang dengan lebar tidak sama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan kedua aturan pada selang yang lebarnya tidak sama, lalu menjelaskan mengapa rumus baku tidak dapat dipakai langsung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus baku menuntut lebar sama</li>
+    <li>Penyesuaian melalui penjumlahan per potongan</li>
+    <li>Contoh data dengan jarak tidak beraturan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus baku aturan titik tengah dan trapesium mengandaikan lebar potongan sama. Pada data dengan jarak tidak beraturan, penjumlahan dilakukan per potongan dengan lebarnya masing-masing.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung lebar setiap potongan, lalu kalikan dengan tinggi wakilnya, kemudian jumlahkan, misalnya data pada 0; 0,5; 2; 3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: data pada 0; 0,5; 2; 3 memerlukan lebar 0,5; 1,5; 1 sehingga rumus baku tidak dapat dipakai. Latihan: hitung jumlah trapesium untuk data serupa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pemilihan titik pengukuran yang optimal; hal itu menjadi bahan Buku 08 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 15 dan menjadi peringatan bagi pemakaian rumus baku. Sumber: Burden dan Faires, *Numerical Analysis* 10e, Cengage (2016), §4.4 lebar tidak sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus baku pada data berjarak tidak sama, sehingga hasilnya tidak sesuai data.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Integrasi Numerik: Aturan Simpson dan Batas Galat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menutup pembahasan numerik dengan aturan berorde lebih tinggi dan batas galat yang dapat dijamin. Batas galat membuat hasil hampiran dapat dipakai dengan tanggung jawab.</p>
+
+  <details>
+  <summary><h3>A. Aturan Simpson sebagai gabungan titik tengah dan trapesium</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan Simpson melalui bobot 1-4-2-4-1, lalu menjelaskan asalnya dari dua aturan sebelumnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus Sₙ dengan bobot 1, 4, 2, 4, …, 1</li>
+    <li>Hubungan S₂ₙ = (2/3)Mₙ + (1/3)Tₙ</li>
+    <li>Contoh aturan Simpson pada ∫₁² dx/x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan Simpson menggabungkan titik tengah dan trapesium dengan bobot dua banding satu. Penggabungan itu menghapus suku galat utama, sehingga hasilnya jauh lebih teliti.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan banyak potongan genap, lalu terapkan bobot 1-4-2-4-1, kemudian kalikan dengan h/3, misalnya n = 2 pada ∫₁² dx/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan n = 2, aturan Simpson memberi 0,694444 untuk ∫₁² dx/x, lebih dekat ke ln 2 daripada kedua aturan sebelumnya. Latihan: hitung S₄ untuk integral yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penurunan rumus bobot; penurunannya memerlukan interpolasi kuadratik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 15 Subbab A sampai C dan menjadi aturan numerik terbaik pada buku ini. Sumber: Burden dan Faires, *Numerical Analysis* 10e, Cengage (2016), §4.4 aturan Simpson.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai banyak potongan ganjil, sehingga bobot 1-4-2-4-1 tidak dapat diterapkan sampai ujung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Ketepatan aturan Simpson pada polinomial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa aturan Simpson tepat untuk polinomial sampai derajat tiga, lalu menjelaskan akibatnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketepatan eksak pada polinomial derajat ≤ 3</li>
+    <li>Contoh ∫₀¹ x³ dx dengan n = 2</li>
+    <li>Akibat: galat bergantung pada turunan keempat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan Simpson menghampiri integran dengan parabola, tetapi galatnya justru hilang pada polinomial sampai derajat tiga. Karena itu, batas galatnya dinyatakan melalui turunan keempat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dengan aturan Simpson, lalu bandingkan dengan nilai tepatnya, kemudian periksa sisa galatnya, misalnya x³ pada [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫₀¹ x³ dx dihitung dengan n = 2 memberi tepat 0,25. Latihan: hitung ∫₀¹ x⁴ dx dengan n = 2 dan bandingkan dengan 0,2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas bukti ketepatan itu; bukti menjadi bahan analisis numerik lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi alasan bentuk batas galat. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.5 ketepatan aturan Simpson.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap aturan Simpson tepat untuk semua polinomial, padahal ketepatannya berhenti pada derajat tiga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas galat untuk titik tengah dan trapesium</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung batas galat kedua aturan melalui turunan kedua integran, lalu memakainya untuk menentukan banyak potongan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas |E_T| ≤ K(b − a)³/(12n²) dan |E_M| ≤ K(b − a)³/(24n²)</li>
+    <li>K sebagai batas |f″| pada selang</li>
+    <li>Contoh penentuan n untuk galat di bawah 0,001</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas galat memberi jaminan, bukan ramalan. Nilainya dihitung dari batas turunan kedua integran, lalu dipakai untuk menentukan banyak potongan yang memenuhi target.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan batas turunan kedua, lalu susun pertidaksamaan galat, kemudian selesaikan untuk n, misalnya 1/x pada [1, 2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk ∫₁² dx/x dengan batas |f″| ≤ 2, trapesium memerlukan n ≥ 13 untuk galat di bawah 0,001. Latihan: tentukan n untuk aturan titik tengah dengan target yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas galat yang lebih tajam; bentuk itu memerlukan analisis lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 15 Subbab D dan menjadi inti bab ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.7 batas galat aturan numerik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap batas galat sama dengan galat sebenarnya, padahal batas itu hanya jaminan terburuk.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas galat aturan Simpson</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung batas galat aturan Simpson melalui turunan keempat, lalu membandingkannya dengan batas kedua aturan sebelumnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas |E_S| ≤ K(b − a)⁵/(180n⁴)</li>
+    <li>K sebagai batas |f⁽⁴⁾| pada selang</li>
+    <li>Contoh perbandingan banyak potongan yang diperlukan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas galat Simpson bergantung pada pangkat empat banyak potongan, sehingga penyusutan galatnya jauh lebih cepat. Akibatnya, banyak potongan yang diperlukan untuk target yang sama jauh lebih sedikit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan batas turunan keempat, lalu susun pertidaksamaan galat, kemudian selesaikan untuk n yang genap, misalnya pada 1/x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada ∫₁² dx/x aturan Simpson dengan n = 4 sudah memberi galat jauh di bawah 0,001. Latihan: hitung batas galat S₄ untuk integral yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas batas galat untuk integran yang turunan keempatnya tidak terbatas; keadaan itu membatalkan jaminannya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi penutup pembahasan galat. Sumber: Burden dan Faires, *Numerical Analysis* 10e, Cengage (2016), §4.4 batas galat Simpson.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai batas galat Simpson ketika turunan keempat tidak ada, sehingga jaminan yang diklaim tidak berlaku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: galat pembulatan pada perhitungan panjang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan munculnya galat pembulatan pada perhitungan numerik, lalu memilih cara menguranginya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat pembulatan dari penjumlahan banyak suku</li>
+    <li>Pengaruh banyak potongan pada galat pembulatan</li>
+    <li>Contoh penjumlahan seribu suku</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat numerik tidak hanya berasal dari hampiran aturan, tetapi juga dari pembulatan setiap suku. Pada penjumlahan yang sangat panjang, galat pembulatan dapat menyaingi galat aturannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama perkirakan besar galat pembulatan per suku, lalu kalikan dengan banyak suku, kemudian bandingkan dengan galat aturan, misalnya seribu suku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: penjumlahan seribu suku dengan galat 10⁻¹⁶ per suku dapat menyumbang galat 10⁻¹³, yang masih jauh di bawah galat aturan. Latihan: perkirakan galat pembulatan untuk sepuluh ribu suku.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas galat pembulatan pada perangkat keras tertentu; pembahasan itu menjadi bahan Buku 08 Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi pemakaian aturan secara berlebihan. Sumber: Burden, Faires, and Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 galat pembulatan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambah banyak potongan tanpa henti, sehingga galat pembulatan justru membesar tanpa manfaat.</p>
+
+  </details>
+
+</details>
