@@ -1769,3 +1769,325 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Turunan Kurva Parametrik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan kurva yang kedua koordinatnya dinyatakan melalui satu parameter. Karena y tidak lagi dituliskan sebagai fungsi x, kemiringannya diperoleh dari perbandingan dua laju terhadap parameter, dan perbandingan itu dapat gagal di titik tertentu.</p>
+
+  <details>
+  <summary><h3>A. Kurva parametrik dan parameter sebagai peubah penentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca kurva parametrik sebagai pasangan fungsi satu parameter, lalu menjelaskan mengapa kemiringannya tidak dihitung terhadap x secara langsung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk x = f(t) dan y = g(t) beserta domain parameternya</li>
+    <li>Pembacaan t sebagai peubah yang menentukan letak titik</li>
+    <li>Contoh x = t², y = t³ yang membentuk kurva setengah parabola</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva parametrik adalah kurva yang titik-titiknya dinyatakan melalui satu parameter t. Kedua koordinat bergantung pada t, sehingga y tidak lagi dituliskan sebagai fungsi x.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan domain parameternya, lalu hitung beberapa titik dengan memasukkan nilai t, kemudian gambar arah kurvanya, misalnya x = t² dan y = t³ hanya memberi x ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x = t² dan y = t³ memberi titik (0, 0), (1, 1), (4, 8) untuk t = 0, 1, 2. Latihan: tentukan lima titik pada x = t + 1, y = t² untuk t = −2 sampai 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penghapusan parameter secara umum; penghapusan itu dipakai hanya sebagai pemeriksaan dan tidak dituntut selalu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.1 kurva parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tanda parameter sama dengan arah sumbu x, sehingga arah kurvanya tergambar terbalik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan pertama kurva parametrik sebagai hasil bagi dua laju</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kemiringan kurva parametrik dengan membagi laju y terhadap parameter dengan laju x terhadap parameter.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk dy/dx = (dy/dt)/(dx/dt)</li>
+    <li>Penghitungan kedua laju secara terpisah sebelum dibagi</li>
+    <li>Contoh x = t², y = t³ yang memberi dy/dx = 1,5t</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kemiringan kurva parametrik adalah hasil bagi dua laju terhadap parameter. Pembagian itu sah selama laju x tidak nol di titik yang dibahas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dy/dt, lalu hitung dx/dt, kemudian bagikan keduanya, misalnya x = t² dan y = t³ memberi 3t²/(2t) = 1,5t.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = t² dan y = t³, kemiringan di t = 2 adalah 3, dan di t = 1 adalah 1,5. Latihan: tentukan dy/dx untuk x = t + 1, y = t² pada t = 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan menurunkan rumus itu melalui aturan rantai secara singkat; penurunan tuntasnya tidak dituntut di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Bab 3 dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §7.2 turunan kurva parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi kedua laju dengan urutan terbalik, sehingga kemiringannya menjadi kebalikannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Garis singgung dan garis mendatar pada kurva parametrik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun garis singgung kurva parametrik di satu nilai parameter, lalu menentukan titik dengan garis singgung mendatar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyusunan garis singgung dari titik dan kemiringan pada satu t</li>
+    <li>Syarat garis singgung mendatar: dy/dt = 0 dan dx/dt ≠ 0</li>
+    <li>Contoh x = t², y = t³ − 3t</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis singgung kurva parametrik disusun dari titik (x(t), y(t)) dan kemiringan dy/dx pada nilai t itu. Garisnya mendatar ketika laju y nol sementara laju x tidak nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung titik dan kemiringan pada t yang diminta, lalu susun persamaannya, kemudian periksa syarat mendatar melalui dy/dt, misalnya y = t³ − 3t memberi dy/dt nol di t = ±1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = t² dan y = t³ − 3t, garis singgungnya mendatar di t = ±1, yaitu di titik (1, −2) dan (1, 2). Latihan: tentukan titik dengan garis singgung mendatar pada x = t, y = t² − 4t.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas garis singgung tegak secara rinci; syaratnya bertukar peran dan dibahas pada Subbab E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §9.1 garis singgung kurva parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan garis singgung mendatar hanya dari dy/dt tanpa memeriksa dx/dt, sehingga titik dengan kedua laju nol ikut dilaporkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turunan kedua kurva parametrik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung turunan kedua kurva parametrik dengan membagi laju perubahan dy/dx terhadap parameter dengan laju x.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk d²y/dx² = (d/dt(dy/dx))/(dx/dt)</li>
+    <li>Keharusan menurunkan dy/dx terhadap parameter sebelum dibagi</li>
+    <li>Contoh x = t², y = t³ yang memberi turunan kedua 3/(4t)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan kedua kurva parametrik diperoleh dengan menurunkan dy/dx terhadap parameter lebih dahulu, lalu membaginya dengan dx/dt. Urutan itu penting karena dy/dx masih bergantung pada t.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung dy/dx, lalu turunkan hasilnya terhadap t, kemudian bagi dengan dx/dt, misalnya 1,5t menurunkan menjadi 1,5 dan dibagi 2t memberi 3/(4t).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = t² dan y = t³, turunan keduanya adalah 3/(4t), sehingga di t = 2 nilainya 0,375. Latihan: tentukan d²y/dx² untuk x = t, y = t² di t = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada orde dua; turunan orde lebih tinggi jarang dipakai dan memerlukan pola yang sama berulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan Buku 06 Bab 4 sebagai pemakaiannya. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §7.2 turunan kedua kurva parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi dy/dx dengan dx/dt tanpa menurunkannya lebih dahulu, sehingga hasilnya bukan turunan kedua.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Panjang busur sebagai penerapan laju parameter</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun bentuk panjang busur kurva parametrik dari kedua lajunya, lalu menjelaskan arti setiap faktornya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk panjang busur dengan akar dari jumlah kuadrat kedua laju</li>
+    <li>Pembacaan bentuk itu sebagai penjumlahan dua sumbangan arah</li>
+    <li>Contoh busur x = t², y = t³ untuk t dari 0 sampai 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panjang busur kurva parametrik adalah panjang lintasan yang ditempuh ketika parameter berjalan pada selangnya. Bentuknya memuat akar dari jumlah kuadrat kedua laju terhadap parameter.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung kedua laju, lalu susun akar jumlah kuadratnya, kemudian tuliskan bentuk panjang busurnya, misalnya x = t² dan y = t³ memberi akar dari 4t² + 9t⁴.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk x = t² dan y = t³ pada 0 ≤ t ≤ 1, panjang busurnya dinyatakan oleh bentuk akar 4t² + 9t⁴ yang dihitung dari 0 sampai 1. Latihan: susun bentuk panjang busur x = t, y = t² pada 0 ≤ t ≤ 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyusun bentuknya; penghitungan nilai panjang busur memerlukan integral dan menjadi bahan buku lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi jembatan ke buku integral. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §10.2 panjang busur kurva parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan kedua laju tanpa mengkuadratkannya, sehingga hasilnya bukan panjang lintasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Kasus batas: titik parametrik tempat laju mendatarnya bernilai nol</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan titik tempat dx/dt = 0 sehingga kemiringannya tidak berhingga, lalu menentukan persamaan garis singgung tegaknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat garis singgung tegak: dx/dt = 0 dan dy/dt ≠ 0</li>
+    <li>Keadaan ketika kedua laju nol yang memerlukan pemeriksaan lanjutan</li>
+    <li>Contoh x = t², y = t di t = 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju mendatar nol adalah keadaan ketika dx/dt = 0, sehingga hasil bagi kemiringan menjadi tak berhingga dan garis singgungnya tegak. Bila kedua laju nol, titik itu memerlukan pemeriksaan tersendiri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa dx/dt, lalu periksa dy/dt di titik yang sama, kemudian tetapkan garis singgungnya, misalnya x = t² memberi dx/dt = 0 di t = 0 sehingga garis singgungnya x = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = t² dan y = t, titik t = 0 memberi garis singgung tegak x = 0, sedangkan pada x = t³ dan y = t³ kedua laju nol sehingga titiknya memerlukan pemeriksaan lanjutan. Latihan: tentukan garis singgung tegak x = t² − 1, y = t³.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penetapan garis tegak; penanganan titik dengan kedua laju nol dibahas pada Buku 07 Bab 6 dengan pendekatan yang lebih umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 13 dan menyiapkan Bab 14. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §7.2 garis singgung tegak kurva parametrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut titik dengan kedua laju nol sebagai titik teratur, padahal kemiringannya belum dapat ditetapkan di sana.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Laju Berkaitan pada Soal Geometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menghubungkan dua laju perubahan yang terikat oleh satu persamaan geometri. Langkah tersulitnya selalu sama, yaitu memilih persamaan pengikat yang hanya memuat besaran yang berubah, lalu menurunkannya terhadap waktu.</p>
+
+  <details>
+  <summary><h3>A. Laju berkaitan: menghubungkan laju dua besaran yang berubah bersama</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan pengertian laju berkaitan, lalu menuliskan hubungan dua laju melalui penurunan persamaan pengikat terhadap waktu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengertian laju berkaitan sebagai dua laju yang terikat satu persamaan</li>
+    <li>Penurunan persamaan pengikat terhadap waktu, bukan terhadap peubah ruang</li>
+    <li>Contoh luas persegi yang bertambah karena sisinya bertambah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju berkaitan adalah pasangan laju perubahan yang dihubungkan oleh satu persamaan. Bila satu besaran berubah, besaran lain yang terikat harus ikut berubah dengan laju yang dapat dihitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan pengikatnya, lalu turunkan kedua ruas terhadap waktu, kemudian masukkan laju yang diketahui, misalnya A = s² memberi dA/dt = 2s ds/dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila sisi persegi bertambah 0,5 cm per detik pada s = 4 cm, luasnya bertambah 4 cm² per detik. Latihan: tentukan laju pertambahan luas persegi pada s = 10 cm bila sisinya bertambah 0,2 cm per detik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas laju berkaitan pada besaran yang tidak terikat satu persamaan; keadaan itu memerlukan dua persamaan dan tidak termasuk cakupan bab ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan rantai Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.9 laju berkaitan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan persamaan terhadap x bukan terhadap waktu, sehingga hasilnya bukan laju perubahan terhadap waktu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Menyusun model laju berkaitan pada soal geometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun model laju berkaitan dari soal cerita melalui lima langkah, mulai dari gambar sampai penyelesaian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah: gambar, tetapkan besaran, tulis persamaan, turunkan, masukkan nilai</li>
+    <li>Penetapan besaran yang diketahui dan yang ditanyakan sebelum menurunkan</li>
+    <li>Contoh tangga yang bersandar pada dinding</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model laju berkaitan adalah susunan persamaan yang menghubungkan besaran-besaran pada soal. Penyusunannya menuntut penetapan besaran lebih dahulu agar penurunan tidak memuat besaran yang tidak berubah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama gambar keadaannya, lalu tetapkan besaran yang berubah, kemudian tulis persamaan pengikatnya dan turunkan, misalnya tangga bersandar memberi x² + y² = 25.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangga panjang 5 m yang kakinya bergeser 0,5 m per detik pada jarak 3 m membuat ujung atasnya turun 0,375 m per detik. Latihan: tentukan laju turun ujung tangga ketika kakinya berjarak 4 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berbatas pada soal yang persamaan pengikatnya sudah jelas dari gambar; soal yang menuntut persamaan tambahan tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.1 penyusunan model laju berkaitan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai besaran yang berubah terlalu awal, sehingga persamaannya menjadi tetapan dan tidak dapat diturunkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Laju berkaitan pada bangun ruang: tabung dan bola</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan soal laju berkaitan pada tabung dan bola, lalu menyatakan hasilnya dengan satuan yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan isi tabung V = πr²h dengan jari-jari atau tinggi tetap</li>
+    <li>Persamaan isi bola V = (4/3)πr³ untuk bola yang mengembang</li>
+    <li>Contoh bola yang jari-jarinya bertambah 0,5 cm per detik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju berkaitan pada bangun ruang menghubungkan laju perubahan isi dengan laju perubahan ukurannya. Persamaan pengikatnya adalah rumus isi bangun tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis rumus isinya, lalu turunkan terhadap waktu dengan memperhatikan besaran mana yang berubah, kemudian masukkan nilainya, misalnya V = (4/3)πr³ memberi dV/dt = 4πr² dr/dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bola berjari-jari 10 cm yang jari-jarinya bertambah 0,5 cm per detik menambah isinya 200π ≈ 628,3 cm³ per detik. Latihan: tentukan laju pertambahan isi tabung berjari-jari 3 cm yang tingginya bertambah 2 cm per detik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas soal dengan dua ukuran yang berubah sekaligus tanpa hubungan tambahan; keadaan itu memerlukan persamaan kedua dan tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.5 laju berkaitan pada bangun ruang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan rumus isi dengan menganggap jari-jari tetap, sehingga hasilnya nol dan soal tidak terselesaikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Memeriksa tanda dan kewajaran hasil laju berkaitan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa tanda dan besar hasil laju berkaitan, lalu menjelaskan mengapa hasil yang tandanya salah pasti keliru.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanda negatif untuk besaran yang mengecil</li>
+    <li>Pemeriksaan besar hasil melalui perbandingan dengan laju yang diketahui</li>
+    <li>Contoh laju turun ujung tangga yang harus negatif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan kewajaran adalah kegiatan memastikan tanda dan besar hasil sesuai dengan keadaan soal. Tanda menunjukkan arah perubahan, sedangkan besar menunjukkan seberapa cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan arah perubahan yang diharapkan, lalu bandingkan dengan tanda hasil, kemudian periksa besarnya, misalnya ujung tangga yang turun harus memberi tanda negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada tangga bersandar, hasil positif pada laju ujung atas menandakan kesalahan tanda, karena ujung itu seharusnya turun. Latihan: periksa tanda hasil laju isi bola yang mengempis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada pemeriksaan tanda dan besar; pemeriksaan ketelitian angka tidak dituntut karena soal laju berkaitan biasanya memakai angka sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi kebiasaan pada Bab 17. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.9 pemeriksaan tanda pada laju berkaitan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan laju sebagai bilangan positif tanpa arah, sehingga pembaca tidak tahu besaran itu membesar atau mengecil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: soal laju berkaitan yang menuntut jarak dan sudut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan soal laju berkaitan yang memuat jarak dua benda atau sudut pandang, lalu menjelaskan peran aturan rantai di dalamnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan jarak dua benda yang bergerak tegak lurus</li>
+    <li>Persamaan sudut pandang yang memuat tangen</li>
+    <li>Contoh dua kapal yang bergerak saling tegak lurus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Soal jarak dan sudut menuntut persamaan pengikat yang memuat akar atau fungsi trigonometri. Penurunannya memakai aturan rantai pada akar atau pada fungsi trigonometri tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tulis persamaan jaraknya, lalu turunkan dengan aturan rantai, kemudian masukkan nilainya, misalnya D² = x² + y² memberi 2D dD/dt = 2x dx/dt + 2y dy/dt.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dua kapal pada jarak 3 km dan 4 km yang bergerak saling menjauh dengan laju 2 dan 3 km/jam membuat jaraknya bertambah 3,6 km/jam. Latihan: tentukan laju pertambahan jarak bila kedua kapal berjarak 6 km dan 8 km.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada persamaan jarak dan sudut sederhana; soal yang menuntut geometri rumit tidak termasuk cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 14 dan menyiapkan Bab 15. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.1 laju berkaitan pada jarak dan sudut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan akar tanpa aturan rantai, sehingga penyebut 2D hilang dan hasilnya menjadi dua kali lipat.</p>
+
+  </details>
+
+</details>
