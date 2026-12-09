@@ -593,3 +593,591 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 5: Antiturunan Eksponensial dan Bentuk Akar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap keluarga eksponensial bersama bentuk akar yang sudah ditulis sebagai pangkat. Keduanya diletakkan berdampingan karena sumber kesalahannya sama: pangkat yang berada di tempat yang salah.</p>
+
+  <details>
+  <summary><h3>A. Antiturunan e^x dan sifat tetap dirinya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai sifat e^x yang sama dengan turunannya sendiri untuk menuliskan antiturunannya, lalu memeriksa hasil dengan penurunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>e^x sebagai satu-satunya fungsi dasar yang turunannya dirinya sendiri</li>
+    <li>Faktor konstanta pada pangkat</li>
+    <li>Contoh ∫e^x dx dan ∫3e^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi e^x memiliki turunan yang sama dengan dirinya sendiri, sehingga antiturunannya juga e^x ditambah konstanta. Sifat ini membuat pemeriksaan hasil sangat cepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bentuk e^x tanpa faktor peubah pada pangkat, lalu integrasikan, kemudian periksa dengan menurunkan, misalnya 3e^x menghasilkan 3e^x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫e^x dx = e^x + C, dan ∫3e^x dx = 3e^x + C. Latihan: hitung ∫(e^x/2) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas e^{kx} untuk k ≠ 1; bentuk itu memerlukan penulisan ulang dan dibahas pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan eksponensial Buku 04 Bab 6 dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 antiturunan eksponensial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap antiturunan e^x sama dengan e^x/x karena pangkatnya diperlakukan seperti pangkat biasa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Antiturunan a^x dan peran faktor ln a</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan bentuk antiturunan a^x melalui penulisan ulang ke basis e, lalu memakai faktor 1/ln a.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan a^x sebagai e^{x ln a}</li>
+    <li>Faktor 1/ln a sebagai pembagi tetap</li>
+    <li>Contoh ∫2^x dx dan ∫10^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Basis selain e memerlukan faktor pembagi ln a karena turunan a^x memuat ln a. Penulisan ulang ke basis e memperlihatkan asal faktor itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan a^x ke basis e, lalu integrasikan, kemudian bagi dengan ln a, misalnya 2^x menghasilkan 2^x/ln 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫2^x dx = 2^x/ln 2 + C, dan ∫10^x dx = 10^x/ln 10 + C. Latihan: hitung ∫5^x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas basis yang berupa parameter; bentuk semacam itu dipakai pada Buku 14 Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan turunan a^x pada Buku 04 Bab 6. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.6 antiturunan fungsi eksponensial umum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan faktor 1/ln a, sehingga hasil turunannya menjadi ln a kali terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Akar pangkat tiga dan pangkat rasional lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan akar pangkat tiga dan pangkat rasional lain setelah menuliskannya sebagai pangkat pecahan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan ∛(x²) sebagai x^{2/3}</li>
+    <li>Penyederhanaan pangkat baru setelah integrasi</li>
+    <li>Contoh ∫∛x dx dan ∫∛(x²) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akar pangkat tiga dan akar berpangkat lain mengikuti aturan pangkat begitu ditulis sebagai pangkat pecahan. Penyederhanaan di akhir menjaga hasil tetap terbaca.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah akar menjadi pangkat, lalu integrasikan, kemudian sederhanakan pangkat barunya, misalnya x^{1/3} menjadi (3/4)x^{4/3}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫∛x dx = (3/4)x^{4/3} + C, dan ∫∛(x²) dx = (3/5)x^{5/3} + C. Latihan: hitung ∫x^{2/3} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas akar yang berada di penyebut bersama suku lain; bentuk itu memerlukan penulisan ulang pada Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi bekal Bab 7. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 akar pangkat tiga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik pembilang dan penyebut pada pangkat baru, sehingga hasilnya menjadi kebalikan dari yang benar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk yang tampak eksponensial tetapi bukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan x^e dari e^x, lalu memilih aturan yang tepat untuk masing-masing.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Letak peubah sebagai penentu aturan</li>
+    <li>Bentuk e^e dan x^e sebagai pembanding</li>
+    <li>Contoh ∫x^e dx dan ∫e^x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi yang tampak serupa dapat berasal dari keluarga berbeda. Letak peubah menentukan apakah aturan pangkat atau aturan eksponensial yang berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa letak peubahnya, lalu pilih aturannya, kemudian periksa hasil dengan penurunan, misalnya x^e memakai aturan pangkat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫x^e dx = x^{e+1}/(e+1) + C, sedangkan ∫e^x dx = e^x + C. Latihan: tentukan aturan untuk ∫e^{e} dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas x^x yang memerlukan penulisan ulang khusus; bentuk itu menjadi bahan Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B serta menegaskan kembali Bab 3 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.4 bentuk eksponensial dan pangkat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan eksponensial pada x^e, sehingga hasilnya memuat ln x yang tidak seharusnya muncul.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: integran eksponensial yang tidak elementer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali integran eksponensial yang antiturunannya tidak tertutup, lalu memilih jalan lain yang sah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh e^{−x²} dan e^{x}/x</li>
+    <li>Perbedaan antara tidak tertutup dan tidak ada</li>
+    <li>Pilihan: penulisan deret atau nilai numerik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian integran eksponensial tidak memiliki antiturunan elementer walaupun fungsinya kontinu. Pengenalan keadaan ini menghindari penelusuran teknik yang tidak akan berhasil.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama periksa apakah pangkatnya linear, lalu periksa apakah ada faktor pendamping, kemudian pilih jalan lain bila keduanya gagal, misalnya e^{−x²} diserahkan ke deret.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: e^{−x²} dan e^{x}/x tidak memiliki antiturunan elementer, sedangkan x e^{x²} memilikinya. Latihan: tentukan mana yang tertutup di antara e^{2x} dan e^{x²}.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 5 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 integran eksponensial tanpa antiturunan elementer.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan aturan eksponensial pada e^{−x²} lalu melaporkan hasil yang salah sebagai antiturunan.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Antiturunan Sinus, Kosinus, dan Sekan Kuadrat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap tiga bentuk trigonometri yang paling langsung, sekaligus menegaskan peran satuan radian. Bentuk yang lebih rumit ditunda sampai Bab 7 dan Bab 8.</p>
+
+  <details>
+  <summary><h3>A. Pasangan sinus dan kosinus beserta tanda negatifnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan antiturunan sin x dan cos x tanpa menukar tandanya, lalu memeriksa hasil dengan penurunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Antiturunan sin x bernilai negatif kosinus</li>
+    <li>Antiturunan cos x bernilai positif sinus</li>
+    <li>Contoh ∫sin x dx dan ∫cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan diperoleh dengan membalik pasangan turunan. Karena turunan cos x bernilai −sin x, antiturunan sin x memuat tanda negatif, sedangkan antiturunan cos x tidak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ingat pasangan turunan yang bersesuaian, lalu balik arahnya sambil menjaga tanda, kemudian periksa dengan penurunan, misalnya sin x menjadi −cos x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin x dx = −cos x + C, dan ∫cos x dx = sin x + C. Latihan: hitung ∫3 sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sudut bersatuan derajat; seluruh bab memakai radian seperti pada Buku 04 Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan trigonometri Buku 04 Bab 6 dan menjadi dasar Bab 7. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 antiturunan trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan antiturunan sin x sebagai cos x, sehingga tanda hasilnya terbalik dan pemeriksaan gagal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Radian sebagai satuan wajib pada antiturunan trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa hasil antiturunan trigonometri hanya berlaku dalam radian, lalu menunjukkan akibat pemakaian derajat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asal faktor satuan pada turunan trigonometri</li>
+    <li>Akibat pemakaian derajat pada hasil</li>
+    <li>Contoh ∫sin(2x) dx dalam radian dan pembandingnya dalam derajat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus turunan trigonometri yang dipakai seluruh buku berlaku untuk sudut dalam radian. Pemakaian derajat menyisipkan faktor π/180 yang membuat hasil antiturunan tidak lagi sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pastikan sudut dinyatakan dalam radian, lalu integrasikan dengan rumus baku, kemudian periksa satuannya, misalnya sin(2x) dengan x dalam radian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin(2x) dx = −cos(2x)/2 + C bila x dalam radian. Latihan: jelaskan apa yang berubah bila x dinyatakan dalam derajat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan faktor konversi derajat ke radian; penurunannya ada pada buku trigonometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 satuan radian pada antiturunan trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan satuan sudut, sehingga hasil antiturunan dilaporkan tanpa faktor konversi yang diperlukan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Antiturunan sekan kuadrat dan kosekan kuadrat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai pasangan turunan tangen dan kotangen untuk menuliskan antiturunan sekan kuadrat dan kosekan kuadrat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Turunan tan x adalah sec²x</li>
+    <li>Turunan cot x adalah −csc²x</li>
+    <li>Contoh ∫sec²x dx dan ∫csc²x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sekan kuadrat dan kosekan kuadrat muncul sebagai turunan tangen dan kotangen. Arah baliknya memberi antiturunan yang sangat singkat, dengan tanda yang berbeda pada kedua pasangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bentuk kuadratnya, lalu pilih pasangan turunan yang sesuai, kemudian periksa tandanya, misalnya sec²x kembali ke tan x tanpa tanda tambahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sec²x dx = tan x + C, dan ∫csc²x dx = −cot x + C. Latihan: hitung ∫2 sec²x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sekan berpangkat lain; bentuk itu memerlukan penulisan ulang pada Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan turunan tangen Buku 04 Bab 6. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.6 antiturunan sekan dan kosekan kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan antiturunan csc²x sebagai cot x tanpa tanda negatif, sehingga hasilnya berlawanan tanda.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk linear di dalam argumen trigonometri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan sin(kx) dan cos(kx) dengan membagi hasilnya dengan k, lalu memeriksa kembali hasilnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembagi k berasal dari turunan argumen kx</li>
+    <li>Berlaku untuk k positif maupun negatif</li>
+    <li>Contoh ∫cos(3x) dx dan ∫sin(x/2) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Argumen linear menyumbang faktor k pada turunan, sehingga antiturunannya dibagi dengan k. Pola ini adalah bentuk paling sederhana dari penggantian peubah yang dibahas pada Bab 15.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tandai koefisien argumennya, lalu integrasikan fungsi luarnya, kemudian bagi dengan koefisien itu, misalnya cos(3x) menjadi sin(3x)/3.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫cos(3x) dx = sin(3x)/3 + C, dan ∫sin(x/2) dx = −2 cos(x/2) + C. Latihan: hitung ∫cos(5x) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada argumen linear; argumen kuadrat atau hasil kali memerlukan teknik Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi pratinjau Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.3 argumen linear pada antiturunan trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan dengan k alih-alih membaginya, sehingga hasil turunannya menjadi k² kali terlalu besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: tanda yang berubah pada selang berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa hasil antiturunan trigonometri pada beberapa titik berbeda, lalu menunjukkan bahwa tanda negatif berlaku di seluruh selang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemeriksaan tanda pada dua titik berbeda</li>
+    <li>Kesalahan yang hanya muncul pada satu jenis selang</li>
+    <li>Contoh antiturunan cos x pada selang (0, π/2) dan (π, 3π/2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan tanda pada antiturunan trigonometri tidak selalu terlihat bila pemeriksaan hanya dilakukan pada satu titik. Pemeriksaan pada dua selang berbeda membuat kesalahan itu tampak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih dua titik dari selang berbeda, lalu bandingkan hasil turunan dengan integran di kedua titik, kemudian perbaiki tandanya bila ada ketidaksesuaian, misalnya cos x pada (0, π/2).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫cos x dx = sin x + C benar di semua selang karena turunannya kembali cos x. Latihan: periksa ∫sin x dx = cos x + C pada x = π/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas antiturunan yang berbeda bentuk pada selang berbeda; kasus itu muncul pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 6 dan menjadi latihan bagi pemeriksaan Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan antiturunan trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hasil hanya pada x = 0, tempat banyak kesalahan tanda tidak terlihat karena nilainya nol.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Bentuk Trigonometri yang Memerlukan Penulisan Ulang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap integran trigonometri yang tidak dapat diintegrasikan apa adanya, tetapi berubah menjadi bentuk dasar setelah identitas dipakai. Seluruh pekerjaan bertumpu pada pemilihan identitas yang tepat.</p>
+
+  <details>
+  <summary><h3>A. Identitas Pythagoras untuk mengubah sin²x dan cos²x</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah kuadrat sinus atau kosinus menjadi bentuk linear melalui identitas sudut ganda, lalu mengintegrasikannya tanpa teknik lanjut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>sin²x = (1 − cos 2x)/2 dan cos²x = (1 + cos 2x)/2</li>
+    <li>Perubahan pangkat dua menjadi jumlah bentuk linear</li>
+    <li>Contoh ∫sin²x dx dan ∫cos²x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pangkat dua sinus atau kosinus tidak memiliki antiturunan dasar dalam bentuk itu. Identitas sudut ganda menurunkannya menjadi bentuk linear yang dapat diintegrasikan langsung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah kuadratnya dengan identitas, lalu integrasikan setiap suku, kemudian periksa hasilnya dengan penurunan, misalnya sin²x menjadi x/2 − sin 2x/4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin²x dx = x/2 − sin(2x)/4 + C, dan ∫₀^π sin²x dx = π/2. Latihan: hitung ∫cos²x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat tiga atau lebih; bentuk itu memerlukan pemisahan faktor dan dibahas pada Buku 11 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab D dan identitas sudut ganda buku trigonometri. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 pangkat genap sinus dan kosinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas sin²x + cos²x = 1 untuk mengubah kuadrat menjadi satu, sehingga integran hilang seluruhnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Hasil kali sin mx cos nx dan penjumlahan ke bentuk selisih</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah hasil kali sinus dan kosinus berargumen berbeda menjadi jumlah atau selisih, lalu mengintegrasikannya suku demi suku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus hasil kali ke jumlah untuk sin·cos, sin·sin, dan cos·cos</li>
+    <li>Argumen baru (m ± n)x sebagai hasil perubahan</li>
+    <li>Contoh ∫sin 3x cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil kali dua fungsi trigonometri berargumen berbeda tidak memiliki antiturunan dasar. Rumus hasil kali ke jumlah mengubahnya menjadi suku-suku yang masing-masing dapat diintegrasikan langsung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama pilih rumus yang sesuai dengan pasangan fungsinya, lalu jabarkan menjadi dua suku, kemudian integrasikan masing-masing, misalnya sin 3x cos x menjadi dua suku berargumen 4x dan 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin 3x cos x dx = −cos(4x)/8 − cos(2x)/4 + C. Latihan: hitung ∫sin 2x sin x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hasil kali tiga fungsi atau lebih; bentuk semacam itu diuraikan bertahap dengan rumus yang sama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 8. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 hasil kali ke jumlah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus jumlah ke hasil kali dengan arah terbalik, sehingga integran berubah menjadi hasil kali yang lebih rumit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bentuk tangen kuadrat melalui identitas 1 + tan²x = sec²x</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah tan²x menjadi sec²x dikurangi satu, lalu mengintegrasikannya dengan hasil Bab 6.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identitas 1 + tan²x = sec²x dan akibatnya</li>
+    <li>Pemisahan menjadi dua suku yang mudah</li>
+    <li>Contoh ∫tan²x dx dan ∫(tan²x + 1) dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangen kuadrat tidak memiliki antiturunan dasar, tetapi dapat ditulis sebagai sekan kuadrat dikurangi satu. Setelah penulisan itu, kedua sukunya termasuk bentuk dasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama ubah tan²x dengan identitas, lalu integrasikan kedua suku, kemudian periksa hasil dengan penurunan, misalnya tan²x menjadi tan x − x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫tan²x dx = tan x − x + C, dan ∫(tan²x + 1) dx = tan x + C. Latihan: hitung ∫cot²x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pangkat tangen yang lebih tinggi; bentuk itu memerlukan pengurangan pangkat berulang pada Buku 11 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 tangen kuadrat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas sin²x + cos²x = 1 pada tangen tanpa membagi dengan kosinus, sehingga hasilnya tidak sederhana.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk hasil kali dengan satu faktor sebagai turunan faktor lain</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali hasil kali sin x cos x sebagai turunan sin²x atau cos²x, lalu memilih penulisan yang paling singkat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua penulisan yang sama-sama sah untuk sin x cos x</li>
+    <li>Pemilihan berdasarkan kesederhanaan hasil</li>
+    <li>Contoh ∫sin x cos x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil kali sin x cos x dapat ditulis sebagai turunan sin²x dibagi dua atau sebagai negatif turunan cos²x dibagi dua. Kedua jalan menghasilkan bentuk yang setara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali pasangan fungsi dan turunannya, lalu pilih penulisan yang paling singkat, kemudian periksa hasil dengan penurunan, misalnya sin x cos x menjadi sin²x/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sin x cos x dx = sin²x/2 + C, yang setara dengan −cos²x/2 + C ditambah konstanta. Latihan: hitung ∫sin³x cos x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas hasil kali yang menuntut penggantian peubah penuh; bentuk itu menjadi bahan Buku 11 Bab 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan B serta menjadi pratinjau Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 hasil kali sinus kosinus.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan dua antiturunan yang berbeda sebagai dua jawaban yang saling bertentangan, padahal keduanya hanya berbeda konstanta.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: identitas yang mengubah domain hasil</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan penulisan ulang yang mengubah domain integran, lalu memutuskan apakah penulisan itu tetap boleh dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh penulisan ulang yang memperluas domain</li>
+    <li>Titik yang hilang setelah penulisan ulang</li>
+    <li>Keputusan: catat batasnya atau hindari penulisan itu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebagian identitas hanya berlaku pada titik tertentu, sehingga penulisan ulang dapat mengubah domain integran. Perubahan itu harus dicatat agar antiturunan tidak dipakai di luar daerah sahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan domain bentuk asli, lalu tentukan domain bentuk hasil penulisan ulang, kemudian bandingkan keduanya, misalnya pembagian dengan cos x menghilangkan titik cos x = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menulis tan x sebagai sin x/cos x menambah syarat cos x ≠ 0 yang harus dicatat pada antiturunan. Latihan: periksa syarat tambahan pada penulisan sec²x = 1/cos²x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penggolongan titik hilang secara rinci; penggolongan itu ada pada Buku 04 Bab 11 dan Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 12 dan Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 syarat identitas trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai identitas tanpa mencatat titik yang hilang, sehingga hasilnya dipakai di titik yang tidak termasuk domain.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Antiturunan Tangen, Kotangen, dan Hasil Kali Sekan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggarap bentuk trigonometri yang antiturunannya memuat logaritma dan bentuk hasil kali sekan dengan tangen. Keduanya menjadi jembatan menuju keluarga logaritma pada Bab 9.</p>
+
+  <details>
+  <summary><h3>A. Antiturunan tan x melalui penulisan sin x/cos x</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan antiturunan tangen melalui penulisan sebagai hasil bagi, lalu memeriksa hasilnya dengan penurunan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan tan x = sin x/cos x</li>
+    <li>Munculnya −ln|cos x| atau ln|sec x|</li>
+    <li>Contoh ∫tan x dx dan ∫₀^{π/4} tan x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangen tidak memiliki antiturunan dasar, tetapi bentuk hasil baginya memuat pembilang yang merupakan negatif turunan penyebutnya. Pola itu menghasilkan logaritma nilai mutlak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan tangen sebagai hasil bagi, lalu kenali pola turunan penyebut, kemudian tuliskan hasilnya dalam logaritma, misalnya tan x menjadi −ln|cos x|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫tan x dx = −ln|cos x| + C = ln|sec x| + C, dan ∫₀^{π/4} tan x dx = ½ ln 2 ≈ 0,3466. Latihan: hitung ∫tan(2x) dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak memberi teknik umum untuk hasil bagi; pola yang dipakai di sini hanya berlaku karena pembilangnya turunan penyebut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi pratinjau Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 antiturunan tangen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan hasil sebagai ln|cos x| tanpa tanda negatif, sehingga turunannya menjadi −tan x.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Antiturunan cot x dan pasangan tandanya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan antiturunan kotangen dengan pola yang sama seperti tangen, lalu membandingkan tanda keduanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan cot x = cos x/sin x</li>
+    <li>Hasil ln|sin x| tanpa tanda negatif di depan</li>
+    <li>Contoh ∫cot x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kotangen memiliki pola hasil bagi yang sama, tetapi susunan pembilang dan penyebutnya menghasilkan tanda yang berbeda dari tangen. Perbandingan keduanya memudahkan pemeriksaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tuliskan kotangen sebagai hasil bagi, lalu kenali turunan penyebutnya, kemudian tuliskan hasil logaritma dengan tanda yang benar, misalnya cot x menjadi ln|sin x|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫cot x dx = ln|sin x| + C, sedangkan ∫tan x dx = −ln|cos x| + C. Latihan: periksa kedua hasil dengan menurunkannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas kotangen berpangkat; bentuk itu memerlukan pengurangan pangkat pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menegaskan pola hasil bagi. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 antiturunan kotangen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar tanda kedua hasil karena menganggap tangen dan kotangen bersifat simetris sepenuhnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Hasil kali sekan dengan tangen dan kosekan dengan kotangen</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai pasangan turunan sekan dan kosekan untuk mengintegrasikan hasil kali yang sesuai, lalu memeriksa tandanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Turunan sec x adalah sec x tan x</li>
+    <li>Turunan csc x adalah −csc x cot x</li>
+    <li>Contoh ∫sec x tan x dx dan ∫csc x cot x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil kali sekan dengan tangen adalah turunan sekan, dan hasil kali kosekan dengan kotangen adalah negatif turunan kosekan. Keduanya memberi antiturunan yang sangat singkat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali pasangan hasil kalinya, lalu pilih pasangan turunan yang sesuai, kemudian periksa tandanya, misalnya sec x tan x kembali ke sec x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sec x tan x dx = sec x + C, dan ∫csc x cot x dx = −csc x + C. Latihan: hitung ∫2 sec x tan x dx.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas sekan berpangkat dua atau lebih; bentuk itu dibahas pada Buku 11 Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 hasil kali sekan dan tangen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan antiturunan csc x cot x sebagai csc x tanpa tanda negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sekan dan kosekan tunggal: bentuk yang memerlukan penulisan khusus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan bahwa antiturunan sec x dan csc x tidak termasuk bentuk dasar, lalu mengenali bentuk bakunya bila muncul pada tabel.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alasan sec x dan csc x tidak masuk daftar dasar</li>
+    <li>Bentuk baku yang memuat ln|sec x + tan x|</li>
+    <li>Contoh ∫sec x dx dan ∫csc x dx</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan sekan tunggal memuat logaritma dari gabungan sekan dan tangen, bukan bentuk sederhana. Kekhususan ini membuatnya ditempatkan di luar daftar dasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama kenali bahwa bentuknya bukan hasil kali, lalu cari bentuk baku pada tabel, kemudian periksa dengan penurunan, misalnya sec x menghasilkan ln|sec x + tan x|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ∫sec x dx = ln|sec x + tan x| + C, dan ∫csc x dx = ln|csc x − cot x| + C. Latihan: periksa ∫sec x dx dengan menurunkan hasilnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak menurunkan bentuk baku itu; penurunannya memerlukan perkalian dengan bentuk sekawan yang dibahas pada Buku 11 Bab 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab C dan menjadi alasan keberadaan Bab 19. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 antiturunan sekan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ∫sec x dx termasuk bentuk dasar seperti ∫sec²x dx, sehingga hasilnya ditulis tan x.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: antiturunan yang hanya sah pada selang tanda tertentu</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan selang tempat antiturunan tangen dan kotangen sah, lalu menuliskan hasilnya dengan tanda mutlak yang tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik nol kosinus dan sinus sebagai batas selang</li>
+    <li>Fungsi nilai mutlak di dalam logaritma</li>
+    <li>Contoh antiturunan tan x pada (0, π/2) dan (π/2, π)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Antiturunan tangen dan kotangen memuat logaritma dari fungsi yang berubah tanda. Nilai mutlak diperlukan agar hasilnya sah pada kedua selang, dan batas selang harus disebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama cari titik nol penyebutnya, lalu tentukan selang yang bersambung, kemudian tuliskan hasil dengan nilai mutlak, misalnya tan x pada (0, π/2) dan (π/2, π).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antiturunan tan x adalah −ln|cos x| + C, dan konstanta pada kedua selang boleh berbeda. Latihan: tentukan selang sah antiturunan cot x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas fungsi sepotong yang menyatukan dua selang; bentuk itu menjadi bahan Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menyerahkan pembaca ke keluarga logaritma Bab 9. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 batas selang antiturunan trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan ln(cos x) tanpa nilai mutlak, sehingga hasilnya tidak terdefinisi pada separuh domain.</p>
+
+  </details>
+
+</details>
