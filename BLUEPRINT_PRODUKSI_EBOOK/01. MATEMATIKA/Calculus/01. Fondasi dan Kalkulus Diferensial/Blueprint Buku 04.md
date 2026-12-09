@@ -887,3 +887,297 @@
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 7: Turunan Tingkat Tinggi dan Pola Turunan Berulang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menurunkan turunan kedua, ketiga, dan seterusnya, lalu memeriksa pola yang muncul pada keluarga fungsi tertentu. Pengenalan pola itu penting karena banyak alat pada buku lain, mulai dari uji kecekungan sampai hampiran bertingkat, bergantung pada turunan orde tinggi.</p>
+
+  <details>
+  <summary><h3>A. Turunan kedua dan notasi turunan tingkat tinggi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan turunan kedua dan ketiga sebuah fungsi dalam notasi yang konsisten, lalu menjelaskan arti setiap lambangnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Notasi f″, y″, dan d²y/dx² yang setara</li>
+    <li>Turunan ketiga dan seterusnya beserta batas pemakaiannya</li>
+    <li>Contoh f(x) = x⁴ yang memberi f″ = 12x² dan f‴ = 24x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan kedua adalah turunan dari turunan pertama, dan turunan ketiga adalah turunan dari turunan kedua. Notasinya dapat ditulis dengan aksen atau dengan lambang d.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan sekali, lalu turunkan hasilnya sekali lagi, kemudian tuliskan hasilnya dengan notasi yang dipilih, misalnya x⁴ memberi 4x³, 12x², dan 24x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x⁴ mempunyai f″(1) = 12 dan f‴(1) = 24, sedangkan f⁗ = 24 konstan. Latihan: tentukan turunan kedua dan ketiga f(x) = x⁵.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya sampai orde ketiga secara rinci; turunan orde tinggi untuk keperluan deret dibahas pada Buku 08 dan Buku 32.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.1 notasi turunan tingkat tinggi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan turunan kedua sebagai kuadrat turunan pertama, sehingga arti lambangnya berubah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Turunan berulang fungsi pangkat dan polinomial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan polinomial berulang sampai turunannya habis, lalu menentukan orde tempat turunan itu menjadi nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan berulang yang menurunkan pangkat satu per satu</li>
+    <li>Orde tempat turunan polinomial berderajat n menjadi nol</li>
+    <li>Contoh x⁵ yang turunannya nol pada orde keenam</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan berulang polinomial menurunkan pangkat pada setiap langkah, sehingga akhirnya turunannya menjadi nol. Orde tempat hal itu terjadi sama dengan derajat polinomial ditambah satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan berulang sambil mencatat pangkatnya, lalu periksa orde ketika pangkatnya habis, kemudian simpulkan hasilnya, misalnya x⁵ menjadi nol pada turunan keenam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x⁵ mempunyai turunan kelima 120 dan turunan keenam 0, sedangkan f(x) = x² menjadi nol pada turunan ketiga. Latihan: tentukan orde tempat turunan x⁷ menjadi nol.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas polinomial yang diturunkan sebagian; yang dibahas hanya pola sampai turunannya habis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai subbab A dan menjadi bahan pola siklus pada subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.1 turunan berulang polinomial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan turunan polinomial tidak pernah nol karena pangkatnya besar, padahal setiap polinomial akhirnya habis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pola siklus turunan sinus, cosinus, dan fungsi eksponensial</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan pola siklus empat langkah pada sinus dan cosinus, lalu memakainya untuk menuliskan turunan orde tinggi tanpa menurunkan berulang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Siklus empat langkah sin → cos → −sin → −cos → sin</li>
+    <li>Turunan orde tinggi e^x yang selalu sama</li>
+    <li>Contoh turunan keempat sin x yang kembali menjadi sin x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pola siklus adalah keteraturan yang berulang setiap beberapa langkah penurunan. Pada sinus dan cosinus siklusnya empat langkah, sedangkan pada e^x tidak ada perubahan sama sekali.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan beberapa kali untuk melihat siklusnya, lalu tentukan panjang siklusnya, kemudian pakai sisa pembagian orde untuk menentukan hasilnya, misalnya turunan keempat sin x kembali sin x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turunan ke-2025 sin x sama dengan turunannya pada orde 1, yaitu cos x, karena 2025 dibagi 4 bersisa 1. Latihan: tentukan turunan ke-100 cos x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas pola pada fungsi hasil kali; pola semacam itu memerlukan aturan hasil kali berulang dan tidak dituntut pada tingkat ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai subbab A dan menjadi bahan Bab 17. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.4 pola turunan berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan turunan orde genap sinus selalu sinus, padahal siklusnya empat langkah sehingga orde dua memberi hasil negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turunan tingkat tinggi dari hasil kali sederhana</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan hasil kali sederhana dua kali atau tiga kali dengan aturan hasil kali berulang, lalu memeriksa jumlah sukunya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aturan hasil kali yang dipakai berulang pada setiap penurunan</li>
+    <li>Pertambahan jumlah suku pada setiap orde</li>
+    <li>Contoh y = x² e^x yang memberi y″ = (x² + 4x + 2)e^x</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan tingkat tinggi hasil kali diperoleh dengan menerapkan aturan hasil kali berulang. Jumlah sukunya bertambah pada setiap orde, sehingga hasilnya cepat memanjang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan sekali dengan aturan hasil kali, lalu turunkan hasilnya dengan aturan yang sama, kemudian sederhanakan dengan mengeluarkan faktor bersama, misalnya x² e^x memberi (x² + 4x + 2)e^x pada orde dua.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x e^x mempunyai y′ = (x + 1)e^x dan y″ = (x + 2)e^x, sehingga turunan ke-n berbentuk (x + n)e^x. Latihan: tentukan y″ untuk y = x² ln x.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas rumus umum turunan ke-n hasil kali; rumus itu memerlukan penjumlahan bersuku banyak dan tidak termasuk cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai aturan hasil kali Bab 3 dan menjadi bahan subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.2 aturan hasil kali berulang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan hasil kali dua kali dengan aturan hasil kali hanya sekali, sehingga satu suku hilang pada orde kedua.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: fungsi yang turunan tingkat tertentu berhenti ada</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan fungsi yang turunan keduanya tidak ada di satu titik, lalu menjelaskan akibatnya pada pemakaian turunan orde tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh f(x) = x^{4/3} yang turunan keduanya tidak terdefinisi di nol</li>
+    <li>Perbedaan turunan pertama yang ada tetapi tidak terturunkan lagi</li>
+    <li>Contoh fungsi yang turunan pertamanya tidak kontinu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan yang berhenti ada adalah keadaan ketika turunan pertama ada tetapi turunan berikutnya tidak. Akibatnya alat yang menuntut turunan kedua, seperti uji kecekungan, tidak dapat dipakai di titik itu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama turunkan sekali dan periksa hasilnya, lalu turunkan lagi dan periksa titik yang bermasalah, kemudian catat batas pemakaiannya, misalnya x^{4/3} memberi turunan kedua yang tidak terdefinisi di 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: f(x) = x^{4/3} mempunyai f′(0) = 0 tetapi f″ tidak terdefinisi di 0, sehingga uji turunan kedua gagal di titik itu. Latihan: periksa turunan kedua f(x) = x^{5/3} di titik asal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada penunjukan keadaan itu; penggolongan tuntas titik tak terturunkan dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 7 dan menyiapkan Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.2 turunan orde tinggi yang berhenti ada.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uji turunan kedua di titik yang turunannya tidak ada, sehingga kesimpulannya tidak sah.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Notasi Turunan, Satuan, dan Tafsiran Laju</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas tiga notasi turunan yang lazim dipakai, satuan hasilnya, dan cara membaca hasil itu sebagai laju. Kerapian notasi bukan urusan hiasan: banyak kesalahan pada buku lain bermula dari mencampur notasi tanpa alasan.</p>
+
+  <details>
+  <summary><h3>A. Tiga notasi turunan dan pemakaiannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih di antara notasi aksen, notasi d, dan notasi titik, lalu menjelaskan kapan masing-masing dipakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Notasi aksen f′(x) untuk fungsi yang dinyatakan dengan rumus</li>
+    <li>Notasi d y/dx untuk menegaskan peubah penurunnya</li>
+    <li>Contoh penulisan yang tepat untuk y = x² dalam ketiga notasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi aksen menandakan turunan terhadap peubah yang jelas dari konteksnya. Notasi d menyebutkan peubah penurun secara tegas, dan notasi titik dipakai untuk turunan terhadap waktu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan peubah penurunnya, lalu pilih notasi yang menyebutkannya dengan jelas, kemudian periksa konsistensi pemakaian dalam satu pekerjaan, misalnya dy/dx untuk y = x² menghasilkan 2x.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: y = x² dapat ditulis y′ = 2x atau dy/dx = 2x, sedangkan laju terhadap waktu ditulis ẏ. Latihan: tuliskan turunan V = (4/3)πr³ dalam dua notasi berbeda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas notasi turunan parsial; notasi itu menjadi bahan Buku 16 dan tidak dipakai di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.1 notasi turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur dua notasi dalam satu persamaan, sehingga peubah penurunnya menjadi tidak jelas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Satuan turunan dan pembacaannya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan satuan turunan dari satuan kedua besaran yang dihubungkan, lalu membacanya dalam kalimat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satuan turunan sebagai perbandingan satuan keluaran dan masukan</li>
+    <li>Pembacaan kalimat: per satuan masukan</li>
+    <li>Contoh s(t) dalam meter yang memberi satuan meter per detik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satuan turunan adalah satuan besaran keluaran dibagi satuan besaran masukan. Karena itu turunan selalu dibaca sebagai perubahan keluaran per satu satuan masukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan satuan keluaran dan masukannya, lalu susun perbandingannya, kemudian bacalah sebagai kalimat, misalnya s dalam meter dan t dalam detik memberi meter per detik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: A(r) = πr² dengan r dalam cm memberi A′ bersatuan cm² per cm, yang dapat disederhanakan menjadi cm. Latihan: tentukan satuan turunan biaya total terhadap jumlah barang bila biaya dalam rupiah dan jumlah dalam unit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas konversi satuan yang rumit; konversi sederhana memakai kaidah Buku 01 dan tidak diulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §1.3 satuan turunan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan satuan turunan sama dengan satuan fungsi, sehingga hasilnya tidak dapat dibaca sebagai laju.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tafsiran turunan sebagai laju sesaat pada soal cerita</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan turunan pada soal cerita, lalu menyatakan hasilnya dalam kalimat yang menyebut satuan dan titiknya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan hasil sebagai laju pada satu titik tertentu</li>
+    <li>Penyebutan arah perubahan melalui tanda hasil</li>
+    <li>Contoh biaya marginal pada C(q) = 0,05q² + 3q</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tafsiran laju pada soal cerita menyatakan berapa besar perubahan keluaran untuk setiap tambahan satu satuan masukan pada titik tertentu. Tandanya menunjukkan arah perubahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama hitung turunan di titik yang ditanyakan, lalu tentukan satuannya, kemudian susun kalimatnya, misalnya C′(20) = 5 berarti tambahan biaya sekitar 5 rupiah per unit pada unit ke-20.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: C(q) = 0,05q² + 3q memberi C′(20) = 5, sehingga biaya tambahan sekitar 5 satuan per unit ketika produksi mencapai 20 unit. Latihan: tafsirkan C′(50) untuk fungsi biaya yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak membahas penafsiran ekonomi yang lebih rumit seperti elastisitas; hal itu sudah dibahas pada Buku 05 Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.1 tafsiran laju pada soal cerita.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut laju tanpa titiknya, sehingga angkanya tidak dapat dibaca karena laju berubah dari titik ke titik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Notasi turunan pada fungsi implisit dan berparameter</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan turunan pada fungsi yang dinyatakan secara implisit atau berparameter, lalu menjelaskan mengapa notasinya berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penulisan dy/dx pada relasi implisit</li>
+    <li>Penulisan dy/dx = (dy/dt)/(dx/dt) pada kurva berparameter</li>
+    <li>Contoh relasi x² + y² = 25 dan kurva x = t², y = t³</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada relasi implisit, turunan ditulis dengan notasi d karena y bukan fungsi eksplisit dari x. Pada kurva berparameter, turunan diperoleh dari perbandingan dua laju terhadap parameter.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama tentukan bentuk penyajian kurvanya, lalu pilih notasi yang sesuai, kemudian hitung hasilnya, misalnya x² + y² = 25 memberi dy/dx = −x/y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk x = t² dan y = t³ diperoleh dy/dx = (3t²)/(2t) = 1,5t, sehingga di t = 2 kemiringannya 3. Latihan: tentukan dy/dx untuk x = t, y = t² + 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan hanya menyebut notasi dan cara hitungnya; penurunan implisit secara menyeluruh menjadi isi Buku 07 dan kurva berparameter dibahas pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 13 serta Bab 19. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §3.8 notasi turunan implisit dan berparameter.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan dy/dx pada kurva berparameter sebagai dy/dt, sehingga hasilnya masih memuat parameter.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas: satuan turunan yang berubah karena satuan masukan diubah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan perubahan nilai turunan ketika satuan masukan diubah, lalu menjelaskan bahwa angkanya berubah walaupun keadaannya sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh laju dalam meter per detik yang menjadi meter per menit</li>
+    <li>Perubahan angka tanpa perubahan keadaan yang diamati</li>
+    <li>Contoh konversi satuan pada fungsi biaya per lusin</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan satuan masukan mengubah angka turunan karena turunan dihitung per satu satuan masukan. Keadaan yang diamati tidak berubah, hanya satuannya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertama catat satuan asal, lalu konversi satuannya, kemudian sesuaikan angkanya, misalnya 20 m/s sama dengan 1200 m/menit sehingga angkanya menjadi enam puluh kali.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: laju 0,5 meter per detik sama dengan 30 meter per menit, sehingga angkanya berubah tanpa perubahan gerak. Latihan: ubah C′(q) = 5 rupiah per unit menjadi rupiah per lusin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan berhenti pada konversi sederhana; konversi satuan majemuk tidak dibahas karena tidak menambah pemahaman turunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini menutup Bab 8 dan menjadi peringatan agar satuan selalu ditulis. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 1 satuan dan konsistensi perhitungan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan angka turunan tanpa satuannya, sehingga pembaca tidak tahu per satuan apa angka itu berlaku.</p>
+
+  </details>
+
+</details>
