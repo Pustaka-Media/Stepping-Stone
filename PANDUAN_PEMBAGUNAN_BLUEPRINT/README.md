@@ -30,6 +30,7 @@
     </ol>
     Label <strong>Batas Cakupan</strong> menggantikan penamaan lama <strong>Batas &amp; asumsi</strong>; keduanya dianggap sama oleh penjaga gerbang. Tujuh label pertama wajib ada dan wajib terisi nyata (bukan tanda “—” atau “kosong”). Label kedelapan, <strong>Kesalahan umum</strong>, <strong>tetap opsional</strong>: boleh tidak ada, tetapi bila dipakai wajib diletakkan pada urutan terakhir.
   </li>
+  <li>Setiap perubahan pada direktori <code>Blueprint Produksi Buku/</code> wajib di-commit ke branch sesi masing-masing.</li>
   <li>Setiap bab dan setiap subbab wajib ditampilkan dalam <em>toggle</em> — dibungkus <code>&lt;details&gt;</code> dengan judul pada <code>&lt;summary&gt;</code>.</li>
   <li>Wajib memakai tulisan <em>markup</em> HTML, walaupun ekstensi berkasnya Markdown (<code>.md</code>).</li>
   <li>Jenjang judul: <strong>Bab = H2</strong> (<code>&lt;h2&gt;</code>), <strong>Subbab = H3</strong> (<code>&lt;h3&gt;</code>), <strong>Label Brief = H4</strong> (<code>&lt;h4&gt;</code>).</li>
