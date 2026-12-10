@@ -81,3 +81,4 @@
 </ol>
 
 <p>Ketiga larangan ini diuji mesin, bukan dinilai perasaan: <strong>tumpang tindih</strong> lewat kemiripan himpunan sumber antar-buku (ambang 0,30) dan kemiripan teks antar-Brief (ambang 0,20 di dalam buku, 0,15 antar-buku); <strong>duplikat</strong> lewat kunci unik DOI → ISBN → sidik judul+tahun+penulis dan lewat pemeriksaan judul buku ganda seluruh repositori; <strong>generik</strong> lewat daftar frasa terlarang dan syarat setiap Brief menyebut sumbernya.
+</p>
