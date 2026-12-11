@@ -36,17 +36,6 @@ def find_target_files() -> list[str]:
     manual = os.environ.get("INPUT_FILE_PATH", "").strip()
     if manual:
         return [manual]
-    base_ref = os.environ.get("GITHUB_BASE_REF", "").strip()
-    if base_ref:
-        rc, out = run_cmd(["git", "diff", "--name-only", f"origin/{base_ref}...HEAD"])
-        if rc == 0 and out:
-            return [
-                f.strip()
-                for f in out.splitlines()
-                if f.strip().startswith("BLUEPRINT_PRODUKSI_EBOOK/")
-                and f.strip().endswith(".md")
-                and Path(f.strip()).exists()
-            ]
     rc, out = run_cmd(["git", "diff", "--name-only", "HEAD~1", "HEAD"])
     if rc == 0 and out:
         return [
@@ -100,15 +89,15 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]]) -> tuple[str, str]:
     raise RuntimeError(f"Semua API key gagal memanggil {MODEL_ID}. Terakhir: {last_err}")
 
 
-def post_pr_comment(pr_number: str, body: str) -> None:
+def post_commit_comment(sha: str, body: str) -> None:
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     token = os.environ.get("GITHUB_TOKEN", "")
-    if not (repo and pr_number and token):
+    if not (repo and sha and token):
         return
-    url = f"https://api.github.com/repos/{repo}/issues/{pr_number}/comments"
+    url = f"https://api.github.com/repos/{repo}/commits/{sha}/comments"
     req = urllib.request.Request(
         url,
-        data=json.dumps({"body": body}).encode("utf-8"),
+        data=json.dumps({"body": body[:65000]}).encode("utf-8"),
         headers={
             "Authorization": f"Bearer {token}",
             "Accept": "application/vnd.github+json",
@@ -131,18 +120,10 @@ def main() -> int:
         print("Tidak ada berkas BLUEPRINT_PRODUKSI_EBOOK/*.md yang berubah untuk diaudit.")
         return 0
     panduan = Path("PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md").read_text(encoding="utf-8", errors="replace")
-    base_ref = os.environ.get("GITHUB_BASE_REF", "").strip()
     reports: list[str] = []
     for target in targets[:3]:
-        rc_py, audit_py_out = run_cmd(
-            ["python3", ".github/workflows/audit_blueprint.py", target]
-        )
-        diff_cmd = (
-            ["git", "diff", f"origin/{base_ref}...HEAD", "--", target]
-            if base_ref
-            else ["git", "diff", "HEAD~1", "HEAD", "--", target]
-        )
-        _, diff_out = run_cmd(diff_cmd)
+        rc_py, audit_py_out = run_cmd(["python3", ".github/workflows/audit_blueprint.py", target])
+        _, diff_out = run_cmd(["git", "diff", "HEAD~1", "HEAD", "--", target])
         full_text = Path(target).read_text(encoding="utf-8", errors="replace")
         prompt = f"""Anda adalah **Auditor Independen Blueprint Produksi Ebook** (model `{MODEL_ID}`) untuk repositori `Pustaka-Media/Stepping-Stone`.
 Gunakan **Bahasa Indonesia penuh** dan audit berkas target berikut secara objektif dan ketat.
@@ -192,16 +173,16 @@ Lalu sajikan:
             f"{review}\n"
         )
         reports.append(section)
-    final_comment = "\n\n".join(reports)
-    pr_number = os.environ.get("PR_NUMBER", "").strip() or os.environ.get("INPUT_PR_NUMBER", "").strip()
-    if pr_number:
-        post_pr_comment(pr_number, final_comment)
-        print(f"Komentar audit berhasil diposting ke PR #{pr_number}.")
+    final_report = "\n\n".join(reports)
+    sha = os.environ.get("GITHUB_SHA", "").strip()
+    if sha:
+        post_commit_comment(sha, final_report)
+        print(f"Komentar audit berhasil diposting ke commit {sha[:7]}.")
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as fh:
-            fh.write(final_comment + "\n")
-    print(final_comment)
+            fh.write(final_report + "\n")
+    print(final_report)
     return 0
 
 

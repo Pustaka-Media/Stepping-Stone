@@ -1,8 +1,9 @@
 name: Auditor AI (Gemini 4 Hydrogen)
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
+  push:
+    branches:
+      - main
     paths:
       - "BLUEPRINT_PRODUKSI_EBOOK/**/*.md"
   workflow_dispatch:
@@ -11,14 +12,9 @@ on:
         description: "Jalur berkas Blueprint target (opsional)"
         required: false
         type: string
-      pr_number:
-        description: "Nomor PR tujuan komentar audit (opsional)"
-        required: false
-        type: string
 
 permissions:
-  contents: read
-  pull-requests: write
+  contents: write
 
 jobs:
   audit-gemini-4-hydrogen:
@@ -37,9 +33,7 @@ jobs:
       - name: Jalankan Auditor AI (Gemini 4 Hydrogen)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
           INPUT_FILE_PATH: ${{ github.event.inputs.file_path }}
-          INPUT_PR_NUMBER: ${{ github.event.inputs.pr_number }}
           GEMINI_API_KEY_01: ${{ secrets.GEMINI_API_KEY_01 }}
           GEMINI_API_KEY_02: ${{ secrets.GEMINI_API_KEY_02 }}
           GEMINI_API_KEY_03: ${{ secrets.GEMINI_API_KEY_03 }}
