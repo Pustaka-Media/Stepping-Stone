@@ -787,7 +787,7 @@
   <p>basis sama dan tidak nol; pembagian beda basis mengikuti pagar seperti Bab 4C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>deret pola dari Bab 2C menjadi akar aturan ini. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
+  <p>deret pola dari Bab 2C menjadi akar aturan ini. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -877,7 +877,7 @@
   <p>teknik penyamaan basis (bila sah) baru dikerjakan setelah aturan (a/b)ⁿ pada Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pasangan pagar dengan Bab 4C. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
+  <p>pasangan pagar dengan Bab 4C. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -1356,7 +1356,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Pangkat 0 ≤ a ≤ 1 dan a &amp;gt; 1: dua arah berbeda</h3></summary>
+  <summary><h3>D. Pangkat 0 ≤ a ≤ 1 dan a &gt; 1: dua arah berbeda</h3></summary>
 
   <p><strong>Catatan:</strong> Perilaku dua kelompok basis diperdalam dengan perbandingan berantai: membesar, tetap, atau mengecil bisa diputuskan hanya dari posisi basis terhadap nol, satu, dan tanda — tanpa menghitung, dan kasus tanda negatif ditambahkan sebagai lapisan terakhir.</p>
 
@@ -2012,7 +2012,7 @@
   <p>rumus: √(a²b) = a√b, a ≥ 0, b ≥ 0; prosedur: keluarkan akar faktor kuadrat → gabungkan sisa di bawah akar → cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √50 = √(25·2) = 5√2 dan √72 = √(36·2) = 6√2 (cek: (5√2)² = 50); latihan: sederhanakan √36 dan √98 dalam bentuk a√b, lalu cek dengan mengkuadratkan.</p>
+  <p>contoh terhitung: √50 = √(25·2) = 5√2 dan √72 = √(36·2) = 6√2 (cek: (5√2)² = 50); latihan: tentukan nilai √36 dan sederhanakan √98 ke bentuk a√b, lalu cek dengan mengkuadratkan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bentuk akhir dianggap sederhana bila sudah tak ada faktor kuadrat tersisa; kaidah kesamaan bentuk sederhana dibahas pada Bab 12E.</p>
@@ -2295,7 +2295,7 @@
   <p>operasi dibatasi penjumlahan dan pengurangan; perkalian dua bentuk akar dirujuk setelah pangkat pecahan dibahas bila diperlukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 13; Bab 14 mengangkat bentuk akar ke posisi penyebut. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.)</p>
+  <p>menutup Bab 13; Bab 14 mengangkat bentuk akar ke posisi penyebut. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.4.</p>
 
   </details>
 
@@ -2763,7 +2763,7 @@
   <p>rumus: jika a₁ kurang dari x kurang dari b₁ dan a₂ kurang dari x₂ kurang dari b₂ → a₁ + a₂ kurang dari hasil kurang dari b₁ + b₂; prosedur: apit tiap suku → jumlahkan ujung sejajar → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √50 + √20 = 5√2 + 2√5 ≈ 11,54 — diapit 11 < hasil < 13 sebab 5√2 < 8 dan 2√5 < 5; √10 + √15 ≈ 7,03 lebih besar dari 7; latihan: tentukan apitan hasil √40 + √60, dan perkirakan apakah √20 + √30 lebih besar dari 9.</p>
+  <p>contoh terhitung: √50 + √20 = 5√2 + 2√5 ≈ 11,54 — diapit 11 < hasil < 13 sebab 7 < 5√2 < 8 dan 4 < 2√5 < 5, sehingga 7 + 4 < hasil < 8 + 5; √10 + √15 ≈ 7,03 lebih besar dari 7; latihan: tentukan apitan hasil √40 + √60, dan perkirakan apakah √20 + √30 lebih besar dari 9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemagaran menghasilkan batas, bukan nilai persis; bila perkiraan mendekati ambang → gunakan teknik perbandingan subbab sebelumnya.</p>
@@ -3213,7 +3213,7 @@
   <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: pecah 9x² − 25 dan 81 − t², lalu kalikan balik salah satu hasilnya untuk memastikan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya beda dua kuadrat murni; tanda pada kedua suku wajib berlawanan. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
+  <p>hanya beda dua kuadrat murni; tanda pada kedua suku wajib berlawanan. Hanya berlaku untuk trinomial kuadrat sempurna yang memiliki suku tengah ±2ab; koefisien tak cocok dibiarkan.</p>
 
   <h4>Keterkaitan</h4>
   <p>kebalikan dari identitas Bab 17A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
@@ -3243,7 +3243,7 @@
   <p>contoh terhitung: 4x² − 49 = (2x)² − 7² = (2x − 7)(2x + 7); 16a⁴ − 81 = (4a²)² − 9² = (4a² − 9)(4a² + 9) — kuadrat tersembunyi pada tiap suku; 3x² − 12 = 3(x − 2)(x + 2); latihan: pecah 25p² − 36, 81m⁴ − 16, dan 2y² − 50 (faktor bersama dulu, baru pola tersisa).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>pola harus benar-benar beda dua kuadrat setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
+  <p>pola harus benar-benar beda dua kuadrat setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya. Terbatas pada jumlah dan selisih dua pangkat tiga murni; faktor kuadrat yang tersisa tidak dipecah lebih lanjut di atas bilangan real.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai teknik Bab 19A dan penyusunan Bab 18. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
@@ -3273,7 +3273,7 @@
   <p>contoh terhitung: 2x³ − 50x = 2x(x² − 25) = 2x(x − 5)(x + 5) — faktor bersama 2x dulu, baru selisih kuadrat; 3a³ − 12a² + 12a = 3a(a² − 4a + 4) = 3a(a − 2)²; latihan: pecah 5m³ − 45m dan 4p³ − 16p² + 16p, lalu lihat apakah sisa masih dapat dipecah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
+  <p>berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real. Berlaku hanya saat faktor penyebut tak nol dinyatakan eksplisit; bentuk rasional lanjutan dibahas di Buku 05.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai kuadrat sempurna Bab 17E dan kubik Bab 18C–D. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.5.</p>
@@ -3333,7 +3333,7 @@
   <p>contoh terhitung: 2x + 6 = 2(x + 3) hanya faktor bersama; x² + 10x + 25 = (x + 5)² kuadrat sempurna; x³ − 27 = (x − 3)(x² + 3x + 9) selisih kubik; x² + 4 tidak dapat dipecah atas bilangan real; latihan: tentukan pemfaktoran terbaik untuk 8m + 12, 9p² − 24p + 16, t³ + 64, dan q² + 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>peta hanya mencakup pola dalam buku ini; pemfaktoran polinomial tingkat tinggi menjadi milik Buku 05. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
+  <p>peta hanya mencakup pola dalam buku ini; pemfaktoran polinomial tingkat tinggi menjadi milik Buku 05. Verifikasi hanya menguji kesamaan identitas bentuk; penyelesaian akar persamaan kuadrat tetap berada di Buku 03.</p>
 
   <h4>Keterkaitan</h4>
   <p>menutup trilogi identitas Bab 17–19. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.</p>
@@ -3383,7 +3383,7 @@
   <details>
   <summary><h3>A. Kubu tanda: di mana tanda paling sering hilang</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan diagnosis ini memusatkan pemeriksaan pada hilangnya tanda negatif dan kekeliruan kurung pada bilangan berpangkat; pembaca menunjuk baris keliru pertama lalu memperbaikinya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3413,7 +3413,7 @@
   <details>
   <summary><h3>B. Kubu pangkat: aturan yang diserap ke penjumlahan</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan diagnosis ini membedah penyebaran pangkat atau akar yang tidak sah ke operasi penjumlahan; setiap perbaikan diuji dengan substitusi angka nyata.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3443,27 +3443,27 @@
   <details>
   <summary><h3>C. Kubu akar: syarat, indeks, dan pencabutan faktor</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan diagnosis ini memeriksa pelanggaran syarat radikan nonnegatif, hasil utama akar kuadrat, dan pencabutan faktor sesuai indeks.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca memeriksa tiga syarat sebelum menyetujui bentuk akar: indeks genap menuntut radikand nonnegatif, hasil utama akar kuadrat nonnegatif, dan faktor hanya boleh keluar bila pangkatnya habis dibagi indeks.</p>
+  <p>Pembaca memeriksa tiga syarat sebelum menyetujui bentuk akar: indeks genap menuntut radikan nonnegatif, hasil utama akar kuadrat nonnegatif, dan faktor hanya boleh keluar bila pangkatnya habis dibagi indeks.</p>
 
   <h4>Poin bahasan</h4>
   <p>√((−6)²) = 6, bukan −6; √(4·5) = 2√5, bukan 2·5; 16^(1/4) = 2; catat alasan tiap koreksi memakai syarat, bukan tebakan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>daftar periksa akar — empat butir pemeriksaan sebelum menyetujui hasil; rujukan bab masing-masing.</p>
+  <p>daftar periksa akar — tiga butir pemeriksaan sebelum menyetujui hasil; rujukan bab masing-masing.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>tentukan indeks → cek radikand → faktorkan dengan pangkat kelipatan indeks → keluarkan satu wakil tiap kelompok → sisakan faktor di dalam.</p>
+  <p>tentukan indeks → cek radikan → faktorkan dengan pangkat kelipatan indeks → keluarkan satu wakil tiap kelompok → sisakan faktor di dalam.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: "√((−6)²) = −6" salah — benarnya √36 = 6 (akar utama); "√(4 · 5) = 2 · 5" salah — benarnya 2√5; "16^(1/4) = 4" salah — benarnya 2 sebab 2⁴ = 16; latihan: tulis jawaban benar untuk √((−9)²), √(9 · 7), 81^(1/4), dan 27^(1/3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya akar kuadrat dan pangkat pecahan 1/4 pada contoh; akar pangkat tinggi dan rasionalisasi dibahas Bab 11–15.</p>
+  <p>hanya akar kuadrat dan pangkat pecahan 1/4 pada contoh; operasi akar kuadrat serta rasionalisasi dibahas di Bab 11–14, dan notasi umum a^(1/n) dibahas di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
   <p>merangkum Bab 10–15. (Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.)</p>
@@ -3473,7 +3473,7 @@
   <details>
   <summary><h3>D. Kubu pemfaktoran dan penyusunan bentuk</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan diagnosis ini menyoroti kesalahan struktur pecahan dan pemfaktoran, termasuk pembatalan suku di penjumlahan dan lupa syarat penyebut nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3496,14 +3496,14 @@
   <p>hanya penyederhanaan bentuk, bukan penyelesaian persamaan; domain dan larangan penyebut nol mengikuti Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup seluruh kubu kesalahan buku ini. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
+  <p>menutup seluruh kubu kesalahan buku ini. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4 dan §9.3.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Pertahanan universal: pemeriksaan balik</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan diagnosis ini melatih pemilihan metode verifikasi balik—menguadratkan, substitusi, atau dua urutan pangkat pecahan—untuk memvonis lolos atau gagal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3511,7 +3511,7 @@
   <p>Pembaca memilih pemeriksaan balik yang sesuai untuk tiap hasil — menguadratkan, substitusi, atau dua urutan operasi — dan memutuskan apakah hasil awal layak diterima.</p>
 
   <h4>Poin bahasan</h4>
-  <p>√72 = 6√2 lolos karena (6√2)² = 72; (x + 4)² ≠ x² + 16 karena x = 1 memberi 25 dan 17; 8^(2/3) = 4 lewat akar lalu pangkat maupun pangkat lalu akar.</p>
+  <p>√108 = 6√3 lolos karena (6√3)² = 108; (x + 5)² ≠ x² + 25 karena x = 1 memberi 36 dan 26; 16^(3/4) = 8 lewat akar lalu pangkat maupun pangkat lalu akar.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>pemeriksaan balik — menghitung ulang hasil dengan metode lain; selisih → indikasi langkah pertama yang keliru.</p>
@@ -3520,13 +3520,13 @@
   <p>pilih metode silang → hitung ulang dari hasil → bandingkan dengan data awal → bila selisih, telusuri baris pertama yang berbeda → tulis vonis lolos atau gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √98 = 7√2 lolos uji kuadrat balik (7√2)² = 98 ✓; "(x + 4)² = x² + 16" tertangkap substitusi x = 1: 25 ≠ 17; 8^(2/3) = 4 lolos dua jalan: (∛8)² = 4 dan ∛(8²) = 4; latihan: periksa √48 = 4√3, (a − 3)² = a² − 9, dan 16^(3/4) = 8 — tentukan mana yang lolos dan mana yang tertangkap.</p>
+  <p>contoh terhitung: √108 = 6√3 lolos uji kuadrat balik (6√3)² = 108 ✓; "(x + 5)² = x² + 25" tertangkap substitusi x = 1: 36 ≠ 26; 16^(3/4) = 8 lolos dua jalan: (∜16)³ = 8 dan ∜(16³) = 8; latihan: periksa √48 = 4√3, (a − 3)² = a² − 9, dan 32^(2/5) = 4 — tentukan mana yang lolos dan mana yang tertangkap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan tidak menggantikan penurunan rumus; hanya tiga contoh di atas yang diaudit, sementara bank soal lain memakai prosedur yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 20; daftar periksa kesiapan menutup buku di Bab 21. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.7.</p>
+  <p>menutup Bab 20; daftar periksa kesiapan menutup buku di Bab 21. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
 
   </details>
 
