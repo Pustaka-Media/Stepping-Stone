@@ -24,7 +24,7 @@
   <p>persamaan — kalimat matematika yang bersisi kiri-kanan dengan tanda sama dengan; variabel — lambang bilangan yang belum diketahui; penyelesaian — jawaban atas pertanyaan persamaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur membaca: sebutkan sisi kiri → sisi kanan → tanda → sebutkan apa yang dicari; latihan: tulis ulang "bilangan ditambah 4 sama dengan 9" sebagai notasi.</p>
+  <p>prosedur membaca: sebutkan sisi kiri → sisi kanan → tanda → sebutkan apa yang dicari.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: dari kalimat "tiga kali bilangan hasilnya 12" ditulis 3x = 12; pada 5x − 2 = 13, sisi kirinya 5x − 2 dan sisi kanannya 13; 3x + 1 = 10 adalah persamaan, sedangkan 3x + 1 hanya ungkapan — tidak ada tanda sama dengan dan tidak ada yang ditanyakan; latihan: tulis "bilangan ditambah 4 sama dengan 9" sebagai notasi; sebutkan sisi kiri dan kanan 7y − 5 = 9; bedakan ungkapan 4x − 3 dari persamaan 4x − 3 = 21.</p>
@@ -61,7 +61,7 @@
   <p>pengujian tiga nilai menunjukkan kecenderungan; penegasan identitas tetap memerlukan manipulasi aljabar, bukan sekadar uji.</p>
 
   <h4>Keterkaitan</h4>
-  <p>dasar menilai hasil kerja di seluruh buku. (Sumber: OpenStax, Elementary Algebra 2e (2020), §2.1.)</p>
+  <p>dasar menilai hasil kerja di seluruh buku. (Sumber: OpenStax, Elementary Algebra 2e (2020), §2.3–§2.4.)</p>
 
   </details>
 
@@ -148,7 +148,7 @@
   <p>operasi non-ekuivalen tetap boleh dipakai selama pemeriksaan dijalankan; tanpa pemeriksaan, hasilnya belum sah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>diuji ulang pada persamaan berpecahan (Bab 13) dan bertingkat akar (Bab 14). Sumber: OpenStax, Elementary Algebra 2e (2020), §2.1.</p>
+  <p>diuji ulang pada persamaan berpecahan (Bab 13) dan bertingkat akar (Bab 14). Sumber: OpenStax, Elementary Algebra 2e (2020), §2.3–§2.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menyangka semua langkah kebalikan aman — mengkuadratkan dianggap sama ekuivalennya dengan menambah.</p>
@@ -564,7 +564,7 @@
   <p>Pembaca menerjemahkan frasa kunci soal cerita ke notasi aljabar dengan urutan yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>"jumlah/ditambah" → +, "selisih/dikurangi" → −, "kali" → ·, "hasil bagi/dibagi" →:; "tiga kali bilangan" → 3x; "seperempat bilangan" → x/4; urutan baca: "A dikurangi B" ≠ "B dikurangi A"; "sebanyak 5 lebih dari" → +5.</p>
+  <p>"jumlah/ditambah" → +, "selisih/dikurangi" → −, "kali" → ·, "hasil bagi/dibagi" → / atau :; "tiga kali bilangan" → 3x; "seperempat bilangan" → x/4; urutan baca: "A dikurangi B" ≠ "B dikurangi A"; "sebanyak 5 lebih dari" → +5.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>peta kata–simbol — daftar padanan kosakata; variabel ditetapkan dulu: "x = bilangan yang dimaksud".</p>
@@ -689,7 +689,7 @@
   <p>prosedur: baca sampai paham → namakan → tulis persamaan → selesaikan (Bab 2–3) → periksa dua lapis → jawab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: "sebuah bilangan dikalikan 6 hasilnya 12 kurang dari bilangan itu" → 6x = x − 12 → x = −12/5 (cek: −14,4 = −14,4 ✓); latihan: tiga soal campuran: (1) "selisih empat kali bilangan dengan bilangan itu sendiri sama dengan 18"; (2) persegi panjang keliling 60 m dengan panjang tiga kali lebar → cari lebarnya; (3) 3 pulpen dan 2 buku berbayar 25.000 dengan pulpen 2.000 lebih mahal dari buku → cari harga buku.</p>
+  <p>contoh terhitung: "sebuah bilangan dikalikan 6 hasilnya 12 kurang dari bilangan itu" → 6x = x − 12 → x = −12/5 (cek: −14,4 = −14,4 ✓); latihan: tiga soal campuran: (1) "selisih empat kali bilangan dengan bilangan itu sendiri sama dengan 18"; (2) persegi panjang keliling 54 m dengan panjang 3 m lebih dari dua kali lebarnya → cari panjang dan lebarnya; (3) 3 pulpen dan 2 buku berbayar 25.000 dengan pulpen 2.000 lebih mahal dari buku → cari harga buku.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh soal dapat dimodelkan satu persamaan; soal yang butuh dua persamaan disimpan untuk bagian sistem.</p>
 
@@ -998,7 +998,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: x² + 7x + 12 = 0 → (x + 3)(x + 4) = 0 → {−3, −4}; x² − x − 6 = 0 → (x − 3)(x + 2) = 0 → {3, −2}; x² − 10x + 25 = 0 → (x − 5)² = 0 → {5}; x² + 4x − 12 = 0 → (x + 6)(x − 2) = 0 → {−6, 2}; pola: cari pasangan yang berjumlah b dan berkalikan c; latihan: faktorkan dan selesaikan: x² + 9x + 20 = 0; x² − 3x − 10 = 0; x² − 12x + 36 = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>hanya bentuk monik dengan akar faktor bilangan; bentuk tak terfaktor dengan bilangan → Bab 7–8. Tanpa katalog pasangan faktor atau penurunan ulang metode polinomial umum Buku 05 Bab 9; berikan pengingat minimum agar buku tetap dapat diikuti sebelum Buku 05.</p>
+  <p>hanya bentuk monik dengan akar faktor bilangan; bentuk tak terfaktor dengan bilangan → Bab 7–8. Terbatas pada pasangan faktor monik bilangan bulat; teknik faktorisasi polinomial umum dibahas di Buku 05 Bab 9.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai pola kuadrat sempurna dan selisih kuadrat Buku 02 sebagai kasus khusus. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.</p>
@@ -1027,7 +1027,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: untuk a ≠ 1 pasangkan koefisiennya: 2x² + 5x + 2 = 0 → (2x + 1)(x + 2) = 0 → {−1/2, −2}; 3x² − 12 = 0 → 3(x − 2)(x + 2) = 0 → {−2, 2} (faktor bersama dulu); 2x² − 7x + 3 = 0 → (2x − 1)(x − 3) = 0 → {1/2, 3}; periksa balik: (2x − 1)(x − 3) = 2x² − 7x + 3 ✓; latihan: faktorkan dan selesaikan: 3x² + 10x + 3 = 0; 5x² − 5 = 0; 2x² − 11x + 12 = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>a ≠ 0; bila tidak menemukan pasangan dalam bilangan → bentuk ini memerlukan Bab 7–8. Tanpa katalog pasangan faktor atau penurunan ulang metode polinomial umum Buku 05 Bab 9; berikan pengingat minimum agar buku tetap dapat diikuti sebelum Buku 05.</p>
+  <p>a ≠ 0; bila tidak menemukan pasangan dalam bilangan → bentuk ini memerlukan Bab 7–8. Terbatas pada kombinasi faktor koefisien a dan konstanta c bilangan bulat; prosedur umum akar polinomial berada pada Buku 05 Bab 9.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai pemfaktoran bertingkat Buku 02 Bab 19C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
@@ -1860,7 +1860,7 @@
   <p>semua langkah dalam bilangan real; akar tak bulat tetap dihitung apa adanya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 6–8 sebagai penyelesai kuadrat. Sumber: OpenStax, Intermediate Algebra 2e (2020), §4.1.</p>
+  <p>memakai Bab 6–8 sebagai penyelesai kuadrat. Sumber: OpenStax, Intermediate Algebra 2e (2020), §11.5.</p>
 
   </details>
 
@@ -1983,7 +1983,7 @@
   <p>hanya bentuk yang benar-benar bisa diekspresikan dari (x + y) dan xy; bentuk asimetris → teknik substitusi biasa (Bab 10–11).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai identitas Buku 02 Bab 17C dan Bab 12A. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.3.</p>
+  <p>memakai identitas Buku 02 Bab 17C dan Bab 12A. Sumber: OpenStax, College Algebra 2e (2021), §7.3.</p>
 
   </details>
 
@@ -2070,7 +2070,7 @@
   <p>real saja; kasus D kurang dari 0 menutup sistem tanpa pasangan real.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 12; Bab 13 berpindah ke persamaan berpecahan. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.3.</p>
+  <p>menutup Bab 12; Bab 13 berpindah ke persamaan berpecahan. Sumber: OpenStax, College Algebra 2e (2021), §7.3.</p>
 
   </details>
 
@@ -2679,7 +2679,7 @@
   <p>prosedur: selesaikan kuadrat atas u → daftar kandidat → coret u kurang dari 0 (catat alasannya: melanggar u = x²) → buka u ≥ 0 ke x = ±√u → uji akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x⁴ − 5x² − 6 = 0 → u = x²: u² − 5u − 6 = 0 → u = 6 atau u = −1; u = −1 DITOLAK sebab u = x² ≥ 0; u = 6 → x = ±√6 (cek: 36 − 30 − 6 = 0 ✓); x⁴ − 10x² + 9 = 0 → u = 1, 9 → x = ±1, ±3 (empat akar, semua lolos); latihan: x⁴ − 2x² − 8 = 0; x⁴ − 17x² + 16 = 0 — catat alasan setiap kandidat u yang dibuang.</p>
+  <p>contoh terhitung: x⁴ − 5x² − 6 = 0 → u = x²: u² − 5u − 6 = 0 → u = 6 atau u = −1; u = −1 DITOLAK sebab u = x² ≥ 0; u = 6 → x = ±√6 (cek: 36 − 30 − 6 = 0 ✓); x⁴ − 29x² + 100 = 0 → u = 4, 25 → x = ±2, ±5 (empat akar, semua lolos); latihan: x⁴ − 2x² − 8 = 0; x⁴ − 17x² + 16 = 0 — catat alasan setiap kandidat u yang dibuang.</p>
   <h4>Batas Cakupan</h4>
   <p>definisi substitusi yang melanggar tidak pernah menghasilkan akar nyata; jangan "memaksa" akar dari u negatif.</p>
 
@@ -2798,7 +2798,7 @@
   <p>prosedur per butir: susun → peta teknik → kerjakan → saring → uji → himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x² + 3x)² − 2(x² + 3x) − 8 = 0: u = x² + 3x → u² − 2u − 8 = 0 → u = 4 atau u = −2 (keduanya tercapai sebab jangkauan x² + 3x = [−9/4, ∞)) → x² + 3x = 4 → x = 1, −4; x² + 3x = −2 → x = −1, −2 → {−4, −2, −1, 1} (cek tiap akar: 0 = 0 ✓); latihan: empat butir: x⁴ − 9x² + 20 = 0; (x² − x)² − 2(x² − x) = 0; x⁴ − 7x² + 1 = 0 (akar tak bulat — tulis apa adanya); (1 − x²)² = 16.</p>
+  <p>contoh terhitung: (x² + 3x)² − 2(x² + 3x) − 8 = 0: u = x² + 3x → u² − 2u − 8 = 0 → u = 4 atau u = −2 (keduanya tercapai sebab jangkauan x² + 3x = [−9/4, ∞)) → x² + 3x = 4 → x = 1, −4; x² + 3x = −2 → x = −1, −2 → {−4, −2, −1, 1} (cek tiap akar: 0 = 0 ✓); latihan: empat butir: x⁴ − 9x² + 20 = 0; (x² + x)² − 8(x² + x) + 12 = 0; x⁴ − 7x² + 1 = 0 (akar tak bulat — tulis apa adanya); (1 − x²)² = 16.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; seluruh akar wajib lolos uji ke persamaan awal.</p>
 
@@ -3196,7 +3196,7 @@
   <p>urai faktor yang diketahui → selesaikan tiap faktor → cek domain → gabungkan akar berbeda → sebutkan faktor yang belum terselesaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x − 2)(x² + 1) = 0 pada bilangan real: x² + 1 = 0 tanpa akar real → {2}; (x − 2)(x² − 3) = 0 → {2, √3, −√3}; yang membedakan adalah D faktor sisa — x² + 9 selalu positif, x² − 3 memberi dua akar; belum menemukan faktor bukan bukti tidak ada akar; latihan: selesaikan (x + 1)(x² + 4) = 0 dan (x + 1)(x² − 4) = 0, catat perbedaan hasilnya.</p>
+  <p>contoh terhitung: (x − 2)(x² + 1) = 0 pada bilangan real: x² + 1 = 0 tanpa akar real → {2}; (x − 2)(x² − 3) = 0 → {2, √3, −√3}; yang membedakan adalah D faktor sisa — x² + 1 selalu positif, x² − 3 memberi dua akar; belum menemukan faktor bukan bukti tidak ada akar; latihan: selesaikan (x + 1)(x² + 4) = 0 dan (x + 1)(x² − 4) = 0, catat perbedaan hasilnya.</p>
   <h4>Batas Cakupan</h4>
   <p>tidak mengulang pembagian atau teorema polinomial umum Buku 05; peta rumpun: Buku 01 Bab 19E.</p>
 
