@@ -539,7 +539,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Reduksikan matriks yang sama melalui urutan berbeda hingga RREF; bandingkan semua entri, termasuk ruas kanan. Hasil harus sama.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: [[2, 1, 5], [1, −1, 1]], kolom terakhir ruas kanan. Jalur 1: R₁ ← R₁/2; R₂ ← R₂ − R₁ memberi (0, −3/2 | −3/2); R₂ ← −2R₂/3, lalu R₁ ← R₁ − R₂/2. Hasil [[1, 0, 2], [0, 1, 1]]. Jalur 2: tukar baris; R₂ ← R₂ − 2R₁ memberi (0, 3 | 3); bagi R₂ dengan 3, lalu R₁ ← R₁ + R₂. Hasil sama: x = 2, y = 1. Cek: 2(2) + 1 = 5 dan 2 − 1 = 1. Latihan: Reduksikan [[3, 2, 8], [1, −2, −2]] dengan dua urutan operasi; bandingkan RREF.</p>
 <h4>Batas Cakupan</h4><p>Keunikan berlaku bagi matriks ekuivalen baris, bukan semata-mata sistem dengan solusi sama. Operasi reversibel mempertahankan ruang baris dan himpunan solusi, termasuk himpunan kosong. Keunikan RREF tak menjamin konsistensi atau solusi tunggal.</p>
-<h4>Keterkaitan</h4><p>Ekuivalensi baris dibahas pada Bab 3E; banyaknya solusi ditentukan terpisah. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.6.</p>
+<h4>Keterkaitan</h4><p>Ekuivalensi baris dibahas pada Bab 3E; banyaknya solusi ditentukan terpisah. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2.</p>
 </details>
 </details>
 <details>
@@ -921,7 +921,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kalikan tiap kolom aⱼ dengan xⱼ lalu jumlahkan. Untuk Ax=b, cari bobot yang menghasilkan b dan verifikasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: a₁=(1,2,−1)ᵀ, a₂=(3,0,2)ᵀ, A=[a₁ a₂], x=(−2,1)ᵀ. Ax=−2a₁+a₂=(−2,−4,2)ᵀ+(3,0,2)ᵀ=(1,−4,4)ᵀ. Latihan: Untuk a₁=(2,−1,0)ᵀ, a₂=(−1,3,2)ᵀ, hitung 3a₁−2a₂ dan tulis sebagai perkalian matriks-vektor bobot.</p>
 <h4>Batas Cakupan</h4><p>Kolom A berada di ℝᵐ, bobot di ℝⁿ; keduanya berbeda. Dibahas sejumlah kolom berhingga.</p>
-<h4>Keterkaitan</h4><p>Kombinasi kolom mendasari ruang kolom dan uji konsistensi di C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5.</p>
+<h4>Keterkaitan</h4><p>Kombinasi kolom mendasari ruang kolom dan uji konsistensi di C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §1.1, §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.3–§1.4.</p>
 </details>
 <details><summary><h3>C. Konsistensi sebagai keanggotaan ruang kolom</h3></summary>
 <p><strong>Catatan:</strong> Konsistensi menanyakan apakah b dapat dicapai sebagai keluaran A; x adalah bobot yang dicari.</p><p><strong>Brief:</strong></p>
@@ -931,7 +931,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Reduksi [A|b]. Baris [0 … 0|c], c≠0, berarti tidak konsisten; jika tak ada, konsisten. Untuk b simbolis, eliminasi memberi syarat komponennya.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[1,1],[2,−1],[3,0]], b=(p,q,r)ᵀ. Matriks diperbesarnya [[1,1|p],[2,−1|q],[3,0|r]]. Lakukan R₂←R₂−2R₁, R₃←R₃−3R₁, lalu R₃←R₃−R₂; hasil [[1,1|p],[0,−3|q−2p],[0,0|r−p−q]]. Konsisten tepat jika r=p+q, jadi Col(A)={(p,q,r)ᵀ:r=p+q}. Saat syarat berlaku, x=(p+q)/3, y=(2p−q)/3 memenuhi sistem. Latihan: Untuk C=[[1,0],[0,1],[1,1]], tentukan syarat agar Cx=(u,v,w)ᵀ konsisten.</p>
 <h4>Batas Cakupan</h4><p>Col(A)⊆ℝᵐ berbeda dari solusi {x∈ℝⁿ:Ax=b}; bahkan ruangnya dapat berdimensi berbeda. Tidak dibahas teori semua subruang.</p>
-<h4>Keterkaitan</h4><p>Memakai pembacaan kolom B dan membedakan Col(A) dari N(A), dibahas di Bab 8D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5.</p>
+<h4>Keterkaitan</h4><p>Memakai pembacaan kolom B dan membedakan Col(A) dari N(A), dibahas di Bab 8D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1, §3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.4, §2.8.</p>
 </details>
 <details><summary><h3>D. Pivot kolom asli dan pembangkit minimal</h3></summary>
 <p><strong>Catatan:</strong> Eliminasi menentukan posisi pivot, tetapi pembangkit Col(A) diambil dari A semula karena operasi baris dapat mengubah ruang kolom.</p><p><strong>Brief:</strong></p>
@@ -941,7 +941,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Simpan A, reduksi salinan, catat indeks pivot, lalu ambil kolom berindeks sama dari A semula. Jangan gunakan kolom hasil reduksi untuk membangkitkan Col(A).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[1,2,1],[0,1,1],[1,3,2]]. R₃←R₃−R₁, lalu R₃←R₃−R₂ menghasilkan [[1,2,1],[0,1,1],[0,0,0]]; pivot kolom 1 dan 2. Ambil a₁=(1,0,1)ᵀ, a₂=(2,1,3)ᵀ dari A. Kolom ketiga a₃=(1,1,2)ᵀ=a₂−a₁. Jadi Col(A)=span{a₁,a₂}; keduanya bebas karena komponen kedua memaksa koefisien a₂ nol, lalu komponen pertama memaksa koefisien a₁ nol. Latihan: Tentukan indeks pivot dan kolom asli pembangkit Col(D), D=[[1,0,2],[2,1,5],[0,1,1]].</p>
 <h4>Batas Cakupan</h4><p>Basis dipakai sebagai kumpulan bebas linear yang membangkitkan ruang kolom. Teori umum basis dan dimensi di Buku 09.</p>
-<h4>Keterkaitan</h4><p>Melengkapi C dan menjelaskan dampak operasi baris di F. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
+<h4>Keterkaitan</h4><p>Melengkapi C dan menjelaskan dampak operasi baris di F. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4–§3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.8.</p>
 </details>
 <details><summary><h3>E. Dependensi kolom dan ketidakunikan bobot</h3></summary>
 <p><strong>Catatan:</strong> Jika kolom bergantung dan b tercapai, perubahan bobot tertentu mempertahankan Ax=b.</p><p><strong>Brief:</strong></p>
@@ -1096,7 +1096,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Eliminasi [A|b] atau [A|b₁ … bₖ]; catat baris berkoefisien nol dan periksa tiap kolom. Jika muncul 0=c, c≠0, sistem tidak konsisten. Jika tidak, tentukan peubah pivot dan bebas, lalu tulis semua solusi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Bandingkan 2x−y=3, 4x−2y=6 dengan ruas kanan 2 dan 5 pada persamaan kedua. Matriks [[2, −1 | 3, 2], [4, −2 | 6, 5]]. R₂←R₂−2R₁ memberi [[2, −1 | 3, 2], [0, 0 | 0, 1]]. Kolom pertama konsisten: y=t, x=(3+t)/2; seluruh solusi ((3+t)/2,t), t∈ℝ. Kolom kedua memberi 0=1, jadi tidak konsisten.<br />Latihan: Untuk A dengan baris (1,3) dan (2,6), uji ruas kanan (4,8) dan (4,9). Nyatakan solusi yang ada dengan satu parameter.</p>
+<p>Contoh terhitung: Bandingkan sistem berkoefisien 2x−y, 4x−2y untuk dua vektor ruas kanan (3, 6)ᵀ dan (2, 5)ᵀ. Matriks [[2, −1 | 3, 2], [4, −2 | 6, 5]]. R₂←R₂−2R₁ memberi [[2, −1 | 3, 2], [0, 0 | 0, 1]]. Kolom pertama konsisten: y=t, x=(3+t)/2; seluruh solusi ((3+t)/2,t), t∈ℝ. Kolom kedua memberi 0=1, jadi tidak konsisten.<br />Latihan: Untuk A dengan baris (1,3) dan (2,6), uji ruas kanan (4,8) dan (4,9). Nyatakan solusi yang ada dengan satu parameter.</p>
 <h4>Batas Cakupan</h4>
 <p>A singular tidak membuat semua ruas kanan tidak konsisten: sebagian berada di Col(A). Konsistensi tidak menjamin solusi tunggal.</p>
 <h4>Keterkaitan</h4>
@@ -1257,7 +1257,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tulis neraca tiap simpul dengan konvensi sama; jumlahkan agar aliran internal terhapus; periksa jumlah suplai bersih; eliminasi matriks diperbesar. Baris [0 … 0 | 0] berarti redundansi, sedangkan [0 … 0 | c], c≠0, berarti konflik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Rantai tiga simpul memiliki suplai 8 di simpul pertama dan permintaan 8 di simpul ketiga. Untuk x,y, neracanya x=8, y−x=0, −y=−8. Matriks diperbesar [[1, 0 | 8], [−1, 1 | 0], [0, −1 | −8]]. Lakukan R₂←R₂+R₁, lalu R₃←R₃+R₂: [[1, 0 | 8], [0, 1 | 8], [0, 0 | 0]]. Jadi x=y=8 dan baris ketiga redundan. Verifikasi: y−x=0 dan −y=−8. Latihan: Rantai tiga simpul memiliki suplai 15 di simpul pertama dan permintaan 15 di simpul ketiga. Tuliskan neraca untuk a,b dan identifikasi persamaan redundan dengan eliminasi.</p>
 <h4>Batas Cakupan</h4><p>Pembatalan berlaku jika sisi internal tercatat pada kedua ujung dengan tanda berlawanan. Jumlah persamaan redundan bergantung pada struktur jaringan dan susunan model.</p>
-<h4>Keterkaitan</h4><p>Analisis ini menghubungkan kombinasi linear baris, rank, dan redundansi serta membantu memilih neraca independen. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.5, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.3, §1.5.</p>
+<h4>Keterkaitan</h4><p>Analisis ini menghubungkan kombinasi linear baris, rank, dan redundansi serta membantu memilih neraca independen. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5, §1.6.</p>
 </details>
 <details>
 <summary><h3>D. Ketidakseimbangan suplai sebagai sertifikat konflik</h3></summary>
@@ -1269,7 +1269,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Beri tanda konsisten; susun Af=b; jumlahkan neraca. Jika Σᵥbᵥ≠0, model tidak memiliki solusi. Eliminasi menampilkan kontradiksi sebagai 0=c, c≠0.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Sumber memasok 11 dan tujuan meminta 13; x mengalir dari sumber ke tujuan. Neracanya x=11 dan −x=−13, dengan matriks diperbesar [[1 | 11], [−1 | −13]]. Operasi R₂←R₂+R₁ memberi [[1 | 11], [0 | −2]], yakni 0=−2. Jadi sistem tidak konsisten. Pemeriksaan global: 11−13=−2≠0. Latihan: Model tunak tanpa penyimpanan memiliki suplai 17 dan permintaan 20. Jelaskan konflik dengan menjumlahkan neraca dan nyatakan baris kontradiksi setelah eliminasi.</p>
 <h4>Batas Cakupan</h4><p>Kesimpulan berlaku jika semua suplai, permintaan, kehilangan, dan pertukaran lingkungan telah dimasukkan. Perubahan simpanan harus tercantum; ketidakseimbangan dapat menandakan model tidak lengkap.</p>
-<h4>Keterkaitan</h4><p>Pemeriksaan ini menggunakan kombinasi persamaan dan baris eselon sebagai sertifikat konflik. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.4, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
+<h4>Keterkaitan</h4><p>Pemeriksaan ini menggunakan kombinasi persamaan dan baris eselon sebagai sertifikat konflik. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.3, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.6.</p>
 </details>
 <details>
 <summary><h3>E. Siklus dan keluarga aliran</h3></summary>
@@ -1549,9 +1549,9 @@
 <h4>Poin bahasan</h4><p>Polinom berderajat paling tinggi dua memiliki tiga koefisien. Selesaikan data awal, lalu bandingkan prediksi dengan pengukuran pemeriksa.</p>
 <h4>Definisi &amp; notasi</h4><p>Ambil p(t)=a+bt+ct², a,b,c∈ℝ. Data p(tᵢ)=yᵢ memberi a+btᵢ+ctᵢ²=yᵢ; data pemeriksa konsisten jika prediksi sama dengan pengukuran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan sistem koefisien dari data awal; hitung p(t₄) dan bandingkan dengan y₄. Jika berbeda, tak ada polinom berderajat paling tinggi dua yang memenuhi semua data eksak.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> p(0)=2, p(1)=4, p(2)=8 memberi a=2, b+c=2, b+2c=3. Maka c=1,b=1 dan p(t)=2+t+t². Prediksi p(3)=2+3+9=14; pengukuran 15 tak konsisten dengan tiga data awal untuk model ini.</p><p><strong>Latihan:</strong> Cari q berderajat paling tinggi dua dari q(0)=1,q(1)=3,q(2)=9; uji q(3)=19. Untuk r(−1)=4,r(0)=1,r(1)=2, prediksi r(2) dan uji 9.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> p(0)=2, p(1)=4, p(2)=8 memberi a=2, b+c=2, b+2c=3. Maka c=1,b=1 dan p(t)=2+t+t². Prediksi p(3)=2+3+9=14; pengukuran y₄=15 menghasilkan residu tak nol r₄=15−14=1 dan sertifikat konflik kombinasi baris E₁−3E₂+3E₃−E₄: ruas kiri 0, sedangkan ruas kanan 2−3(4)+3(8)−15=−1≠0, membuktikan tak ada polinom kuadrat yang memenuhi keempat titik.</p><p><strong>Latihan:</strong> Cari q berderajat paling tinggi dua dari q(0)=1,q(1)=3,q(2)=9; uji q(3)=19. Untuk r(−1)=4,r(0)=1,r(1)=2, prediksi r(2) dan uji 9.</p>
 <h4>Batas Cakupan</h4><p>Jangan ubah batas derajat atau rata-ratakan data eksak. Ketidakcocokan tak menentukan model alternatif atau galat pengukuran.</p>
-<h4>Keterkaitan</h4><p>Koefisien polinom menjadi variabel sistem linear; data tambahan menguji konsistensi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.3.</p></details>
+<h4>Keterkaitan</h4><p>Mengintegrasikan sistem interpolasi Bab 16E, residu Bab 17B, dan sertifikat kombinasi baris Bab 19F. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.3.</p></details>
 <details><summary><h3>F. Sertifikat konflik dari kombinasi persamaan</h3></summary>
 <p><strong>Catatan:</strong> Kombinasi linear dapat memberi sertifikat ketidakkonsistenan yang langsung diperiksa.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Buktikan sistem tak konsisten melalui kombinasi persamaan dengan ruas kiri nol dan ruas kanan tak nol.</p>
