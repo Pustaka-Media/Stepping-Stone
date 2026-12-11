@@ -577,7 +577,7 @@
   <details>
   <summary><h3>C. Pangkat polinomial</h3></summary>
 
-  <p><strong>Catatan:</strong> P(x)ⁿ bukan koefisien yang dipangkatkan melainkan seluruh isi polinomial — p(N) bekerja seperti perkalian berulang, dan pada binomial kecil pola binomial muncul kembali sebagai pemercepat; subbab juga memasang kebiasaan menentukan derajat dulu: deg(Pⁿ) = n·deg P, pemeriksaan yang menangkap banyak salah hitung.</p>
+  <p><strong>Catatan:</strong> P(x)ⁿ bukan koefisien yang dipangkatkan melainkan seluruh isi polinomial — P(x)ⁿ bekerja seperti perkalian berulang, dan pada binomial kecil pola binomial muncul kembali sebagai pemercepat; subbab juga memasang kebiasaan menentukan derajat dulu: deg(Pⁿ) = n·deg P, pemeriksaan yang menangkap banyak salah hitung.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -687,7 +687,7 @@
   <p>contoh terhitung: pada (2x − 1)³ = (2x)³ − 3(2x)²(1) + 3(2x)(1)² − 1³ = 8x³ − 12x² + 6x − 1 berderajat 3; latihan: enam butir: (x² − 1)(x² + 1); (3x + 2)(2x − 5); −(x − 1)(x + 1)x; (x − 2)³; (x² + 2x)(x − 1) + x³; tentukan s agar (x + s)(2x − 3) hasilnya berkoefisien x sebesar 1 (cocokkan koefisien).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>derajat ≤ 4 pada latihan; pembagian → Bab 5. tata cara penulisan langkah perkalian mengikuti ketentuan Bab 4B.</p>
+  <p>derajat ≤ 4 pada latihan; pembagian → Bab 5. Tata cara penulisan langkah perkalian mengikuti ketentuan Bab 4B.</p>
 
   <h4>Keterkaitan</h4>
   <p>menutup operasi; mempersiapkan pembagian (operasi balikan perkalian) di Bab 5. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.3.</p>
@@ -1004,7 +1004,7 @@
   <p>contoh terhitung: menguji (x + 1) pada P(x) = x³ − 2x² − 5x + 6 memberi P(−1) = −1 − 2 + 5 + 6 = 8 ≠ 0 sehingga (x + 1) bukan faktor, sedangkan x = 1 memberi 1 − 2 − 5 + 6 = 0 sehingga dibagi (x − 1) menjadi (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2); latihan: faktorkan bertahap: x³ − 4x² + x + 6 (diketahui (x − 2) faktor); x³ − 3x² − 4x + 12 (diketahui x = 2 dan x = −2 keduanya memenuhi); 2x³ − x² − 13x − 6 dengan kandidat c = 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>kandidat akar diberikan atau diuji ringan; kandidat sistematis → Bab 13.</p>
+  <p>kandidat akar diberikan atau diuji ringan; kandidat sistematis → Bab 12.</p>
 
   <h4>Keterkaitan</h4>
   <p>menyatukan Bab 5–6. Sumber: OpenStax, College Algebra 2e (2021), §5.4.</p>
@@ -1064,7 +1064,7 @@
   <p>contoh terhitung: jika (x − 2) faktor dari P(x) = x³ + kx − 10, maka P(2) = 8 + 2k − 10 = 0 sehingga k = 1; latihan: enam butir: (1) sisa x⁴ − 5x + 3 bagi (x + 2); (2) (x − 7) faktor dari x³ − 9x² + 23x − 15?; (3) faktorkan x³ + 6x² + 11x + 6 sepenuhnya (tiga kandidat kecil); (4) bila (x − 1) dan (x + 2) faktor dari x³ + ax² − 4x + b, tentukan a dan b; (5) P(x) = (x − 3)·Q(x) + 7 → berapa P(3); (6) sebutkan tanpa menghitung: maksimal berapa titik nol berbeda untuk derajat 5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>seluruh koefisien real; kandidat sistematis disimpan untuk Bab 13.</p>
+  <p>seluruh koefisien real; kandidat sistematis disimpan untuk Bab 12.</p>
 
   <h4>Keterkaitan</h4>
   <p>menutup bagian pembagian; Bab 7 merapikan akar &amp; multiplisitas. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.4.</p>
@@ -1291,7 +1291,7 @@
   <p>contoh terhitung: polinomial berderajat 3 dengan koefisien pimpinan 2 serta akar −1, 1, dan 4 adalah P(x) = 2(x + 1)(x − 1)(x − 4); latihan: susun: pimpinan 2 dengan akar −1, 3 (multiplisitas 2 untuk 3); derajat 3 dengan akar 0 dan 5, pimpinan bebas; semua polinomial derajat 2 dengan akar 4 dan −4 (apa bentuk paling umumnya).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>akar real dulu; akar non-real → konstruksi khusus setelah Bab 18.</p>
+  <p>akar real dulu; akar non-real → konstruksi khusus pada Bab 17E.</p>
 
   <h4>Keterkaitan</h4>
   <p>membalik Bab 7B. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
@@ -1321,7 +1321,7 @@
   <p>contoh terhitung: polinomial kuadrat monik dengan jumlah akar 7 dan hasil kali 12 adalah x² − 7x + 12 = (x − 3)(x − 4); latihan: tulis polinomial dengan akar berjumlah 5 dan hasil kali 6; kubik dengan Σr = 2, Σ pasangan = −3, dan Πr = 4; periksa hasil kuadrat Anda dengan mencari akarnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>data berupa bilangan nyata; konjugat non-real menghasilkan koefisien nyata (Bab 18 menegaskan).</p>
+  <p>data berupa bilangan nyata; konjugat non-real menghasilkan koefisien nyata (Bab 17B menegaskan).</p>
 
   <h4>Keterkaitan</h4>
   <p>membalik Bab 7E. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
@@ -1541,7 +1541,7 @@
   <p>contoh terhitung: bentuk 16x² − 9 = (4x)² − 3² difaktorkan sebagai beda kuadrat (4x − 3)(4x + 3), sedangkan x² + 8x + 16 = (x + 4)²; latihan: faktorkan: 9x² − 25; x⁴ − 16x² (tarik x² dulu, baru beda kuadrat); x² − 6x + 9; 4x² + 12x + 9; tunjukkan x² + 9 tidak terfaktor nyata dengan memeriksa D.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya pola dua langkah; bentuk empat suku → Bab 10A. pemisahan cakupan dengan Buku 02 dan Buku 03 mengikuti ketentuan Bab 9C, kini khusus untuk pola selisih kuadrat dan kuadrat sempurna.</p>
+  <p>hanya pola dua langkah; bentuk empat suku → Bab 10A. Pemisahan cakupan dengan Buku 02 dan Buku 03 mengikuti ketentuan Bab 9C, kini khusus untuk pola selisih kuadrat dan kuadrat sempurna.</p>
 
   <h4>Keterkaitan</h4>
   <p>menyempurnakan tinjau Buku 02–03. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
@@ -1903,7 +1903,7 @@
   <p>Pembaca menentukan kapan faktorisasi dinyatakan tuntas dan menuliskan alasan berhenti.</p>
 
   <h4>Poin bahasan</h4>
-  <p>kriteria real: semua faktor linear, atau sisa kuadrat D kurang dari 0 (plus konstanta); mengapa faktor kuadrat D kurang dari 0 tidak bisa dipecah lagi di real (kait diskriminan Buku 03); berhenti prematur (lupa cek D sisa) vs berlebihan (mencari akar non-real di luar real); menuliskan simpulan berhenti eksplisit pada catatan kerja; kaitan teorema dasar: pecahan terakhir akan bisa dipecah setelah Bab 14 — tetapi real, cukup sampai sini.</p>
+  <p>kriteria real: semua faktor linear, atau sisa kuadrat D kurang dari 0 (plus konstanta); mengapa faktor kuadrat D kurang dari 0 tidak bisa dipecah lagi di real (kait diskriminan Buku 03); berhenti prematur (lupa cek D sisa) vs berlebihan (mencari akar non-real di luar real); menuliskan simpulan berhenti eksplisit pada catatan kerja; kaitan teorema dasar: pecahan terakhir akan bisa dipecah pada Bab 17 — tetapi real, cukup sampai sini.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kriteria faktorisasi-real selesai; simpulan berhenti.</p>
@@ -2003,10 +2003,10 @@
   <p>pernyataan: bila p/q (pecahan paling sederhana) akar dari polinomial berkoefisien bulat, maka p | konstanta dan q | pimpinan; daftar kandidat = ± semua p/q dari pasangan pembagi; prasyarat relatif prima (FPB = 1) (agar tak ada kandidat ganda); pernyataan sebagian: kandidat TERLEWAT tidak ada — tetapi kandidat yang ada belum tentu akar (tetap diuji); bentuk dengan pimpinan 1 → q = 1 → kandidat hanya pembilang faktor konstanta.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>teorema akar rasional; himpunan kandidat; p/q terpotong.</p>
+  <p>teorema akar rasional; himpunan kandidat; p/q dalam bentuk paling sederhana (FPB(p, q) = 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: akar rasional ⇒ p ∈ faktor(a₀), q ∈ faktor(aₙ); prosedur: daftar faktor a₀ → daftar faktor aₙ → bentuk ± p/q terpotong → uji satu per satu (Bab 12C).</p>
+  <p>rumus: akar rasional ⇒ p ∈ faktor(a₀), q ∈ faktor(aₙ); prosedur: daftar faktor a₀ → daftar faktor aₙ → bentuk ± p/q dalam bentuk paling sederhana (FPB(p, q) = 1) → uji satu per satu (Bab 12C).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: untuk 2x³ − 3x² − 8x + 12, pembagi konstanta 12 (±1, ±2, ±3, ±4, ±6, ±12) dibagi pembagi pimpinan 2 (±1, ±2) memberi kandidat ±1, ±2, ±3, ±4, ±6, ±12, ±½, ±3/2; latihan: tulis daftar kandidat untuk: x³ − 6x² + 11x − 6; 2x³ + 3x² − 11x − 6; 6x² − 5x − 6 (daftar lengkapnya, lalu faktorkan penuh); mengapa 3/2 bukan kandidat untuk x³ − 4x² + 5x − 6 (penyebut 2 tidak membagi pimpinan 1).</p>
@@ -2319,7 +2319,7 @@
   <p>prosedur per butir: pilih pintu → jalankan alur → rekap → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada 2x³ − 3x² − 2x + 3, pengelompokan dua-dua memberi x²(2x − 3) − 1(2x − 3) = (2x − 3)(x² − 1) = (2x − 3)(x − 1)(x + 1) jauh lebih cepat daripada menguji daftar kandidat rasional; latihan: enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m dan satu data tambahan → k dan m.</p>
+  <p>contoh terhitung: pada 2x³ − 3x² − 2x + 3, pengelompokan dua-dua memberi x²(2x − 3) − 1(2x − 3) = (2x − 3)(x² − 1) = (2x − 3)(x − 1)(x + 1) jauh lebih cepat daripada menguji daftar kandidat rasional; latihan: enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m → tentukan k dan m (pembagian berulang di c = −1).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh butir dapat diselesaikan dengan alat Bab 6–13; non-real ditunda ke Bab 16–17.</p>
@@ -3052,7 +3052,7 @@
   <p>permintaan "koefisien real" mewajibkan pasangan lengkap; data tambahan untuk menentukan a.</p>
 
   <h4>Keterkaitan</h4>
-  <p>lanjutan Bab 6B pada domain ℂ. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>lanjutan Bab 7B dan Bab 8A pada domain ℂ. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -3134,7 +3134,7 @@
   <p>Pembaca menemukan kesalahan tanda pada operasi bersarang — mengurangkan polinomial, pangkat i, pengurangan kompleks, faktorisasi, dan lawan polinomial — lalu memperbaiki tiap baris.</p>
 
   <h4>Poin bahasan</h4>
-  <p>x² − (3x − 4) = x² − 3x + 4; i⁶ = −1; (5 − 3i) − (2 − 5i) = 3 + 2i; 6x² + x − 12 = (3x + 4)(2x − 3); −(x³ − 2x + 1) = −x³ + 2x − 1.</p>
+  <p>x² − (3x − 4) = x² − 3x + 4; i⁶ = −1; (5 − 3i) − (2 − 5i) = 3 + 2i; 6x² + x − 12 = (3x − 4)(2x + 3); −(x³ − 2x + 1) = −x³ + 2x − 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>perangkap tanda bersarang; verifikasi titik mudah.</p>
@@ -3154,7 +3154,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Latihan memilih metode: soal ringkas: pilih metode yang tepat</h3></summary>
+  <summary><h3>C. Latihan memilih metode: soal ringkas memilih metode yang tepat</h3></summary>
 
   <p><strong>Catatan:</strong> Latihan pemilihan metode faktorisasi tercepat (tarik faktor bersama, beda kuadrat, pengelompokan, atau substitusi) sebelum menghitung penuh. Pembaca menimbang struktur suku terlebih dahulu.</p>
 
@@ -3363,7 +3363,7 @@
   <p>rumus: Σ pangkat = n; ∏ pimpinan faktor = aₙ; P(t) jawaban = P(t) soal; prosedur: selesai menulis → jalankan DPT-L berurutan → perbaiki pada titik yang gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa faktorisasi (x − 2)(x + 3)(x − 1) untuk x³ − 7x + 6 dengan uji cepat x = 0 memberi (−2)(3)(−1) = 6 (cocok) dan koefisien pimpinan 1 (cocok), tetapi jumlah akar 2 − 3 + 1 = 0 cocok dengan koefisien x² sebesar 0; latihan: jalankan DPT-L pada jawaban: (x − 1)²(x + 3) untuk soal derajat 3 pimpinan 2; 3x³ + 6x² − 9x + 7 ditulis 3(x + 3)(x − 1)(x + 2) + 1; simpulan "tanpa akar" untuk x² + 4 = 0.</p>
+  <p>contoh terhitung: memeriksa faktorisasi (x − 2)(x + 3)(x − 1) untuk x³ − 7x + 6 dengan uji cepat x = 0 memberi (−2)(3)(−1) = 6 (cocok) dan koefisien pimpinan 1 (cocok), serta jumlah akar 2 − 3 + 1 = 0 cocok dengan koefisien x² sebesar 0; latihan: jalankan DPT-L pada jawaban: (x − 1)²(x + 3) untuk soal derajat 3 pimpinan 2; 3x³ + 6x² − 9x + 7 ditulis 3(x + 3)(x − 1)(x + 2) + 1; simpulan "tanpa akar" untuk x² + 4 = 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>empat titik untuk jawaban AKHIR; pekerjaan tengah tetap diperiksa langkah demi langkah.</p>
@@ -3393,7 +3393,7 @@
   <p>prosedur: baca sepuluh baris → centang → kembalikan ke baris gagal → tutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa faktorisasi penuh x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3) lewat daftar periksa: derajat 3 cocok, pimpinan 1 cocok, konstanta (−1)(−2)(−3) = −6 cocok, dan faktor linear tak tereduksi lagi; latihan: pakai daftar pada: faktorisasi penuh x³ − 4x² + x + 6 (baris mana yang bekerja — mana yang terlewat); uji butir tanpa jawaban: x⁴ − 5x² + 4 dan x² − 4x + 5 (bandingkan baris yang dipakai kedua soal).</p>
+  <p>contoh terhitung: memeriksa faktorisasi penuh x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3) lewat daftar periksa: derajat 3 cocok, pimpinan 1 cocok, konstanta (−1)(−2)(−3) = −6 cocok, dan faktor linear tak tereduksi lagi; latihan: pakai daftar pada: faktorisasi penuh x³ − 4x² + x + 6 (baris mana yang bekerja — mana yang terlewat); uji butir tanpa jawaban: x⁴ − 29x² + 100 dan x² − 4x + 5 (bandingkan baris yang dipakai kedua soal).</p>
 
   <h4>Batas Cakupan</h4>
   <p>daftar disusun dari isi buku; tidak ada baris yang merujuk materi di luar.</p>
