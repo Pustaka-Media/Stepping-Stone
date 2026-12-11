@@ -108,7 +108,7 @@
   <p>Pembaca menghitung nilai pangkat dengan membukanya menjadi perkalian dan memeriksanya lewat jalan lain.</p>
 
   <h4>Poin bahasan</h4>
-  <p>membuka pangkat lalu mengalih berurutan; memakai sifat komutatif untuk mengelompokkan; pemeriksaan dengan perkalian bertahap; membedakan hasil pangkat bilangan positif dan negatif.</p>
+  <p>membuka pangkat lalu mengalikan berurutan; memakai sifat komutatif untuk mengelompokkan; pemeriksaan dengan perkalian bertahap; membedakan hasil pangkat bilangan positif dan negatif.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>nilai pangkat — hasil bilangan setelah perkalian berulang dikerjakan.</p>
@@ -727,7 +727,7 @@
   <details>
   <summary><h3>F. Kesalahan umum operasi perkalian pangkat</h3></summary>
 
-  <p><strong>Catatan:</strong> Bab ditutup dengan tiga kesalahan produksi paling sering: menjumlah eksponen beda basis, mengalih eksponen saat mengalikan, dan menuliskan hasil sebagai penjumlahan dua pangkat; tiap butir diperbaiki dengan membuka perkalian, menunjukkan betapa cepatnya kesalahan terdeteksi bila metode pembukaan dipakai sebagai pemeriksa.</p>
+  <p><strong>Catatan:</strong> Bab ditutup dengan tiga kesalahan produksi paling sering: menjumlah eksponen beda basis, mengalikan eksponen saat mengalikan, dan menuliskan hasil sebagai penjumlahan dua pangkat; tiap butir diperbaiki dengan membuka perkalian, menunjukkan betapa cepatnya kesalahan terdeteksi bila metode pembukaan dipakai sebagai pemeriksa.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -949,7 +949,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Mengalih eksponen: kasus positif, nol, dan negatif</h3></summary>
+  <summary><h3>B. Mengalikan eksponen: kasus positif, nol, dan negatif</h3></summary>
 
   <p><strong>Catatan:</strong> Aturan dipraktikkan pada seluruh jenis eksponen luar: positif, nol (yang melahirkan hasil 1 konsisten dengan Bab 2), dan negatif (hasil kebalikan berpangkat positif) — memastikan satu aturan melayani semua kasus tanpa tambahan kaidah.</p>
 
@@ -1009,14 +1009,14 @@
   </details>
 
   <details>
-  <summary><h3>D. Salah bedakan: mengalih vs menambah eksponen</h3></summary>
+  <summary><h3>D. Salah bedakan: mengalikan vs menambah eksponen</h3></summary>
 
   <p><strong>Catatan:</strong> Batas antara Bab 4 dan bab ini diperjelas lewat pasangan kasus: (aᵐ)ⁿ mengalikan, sedangkan aᵐ · aⁿ menambahkan — dua struktur yang sering tertukar; keduanya diuji dengan membuka perkalian yang memperlihatkan perbedaan jumlah faktor secara langsung.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca membedakan situasi mengalih dan menambah eksponen dari struktur tulisannya dan memeriksanya dengan pembukaan.</p>
+  <p>Pembaca membedakan situasi mengalikan dan menambah eksponen dari struktur tulisannya dan memeriksanya dengan pembukaan.</p>
 
   <h4>Poin bahasan</h4>
   <p>(aᵐ)ⁿ = aᵐⁿ vs aᵐ · aⁿ = aᵐ⁺ⁿ; petunjuk visual: kurung berlapis vs dua pangkat bersanding; menghitung dua kasus serupa untuk melihat selisih hasil; menyusun soal jebakan sendiri.</p>
@@ -1028,7 +1028,7 @@
   <p>prosedur: kenali struktur (kurung atau bersanding) → pilih aturan Bab 4 atau Bab 6 → kerjakan → buka kembali bila perlu memastikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (3²)³ = 3⁶ = 729 (alih eksponen) sedangkan 3² · 3³ = 3⁵ = 243 (tambah eksponen); pembukaan (3²)³ memberi enam faktor 3, sedangkan 3²·3³ memberi lima; latihan: hitung (2³)² dan 2³ · 2⁴, lalu jelaskan di titik mana pembukaan keduanya berbeda.</p>
+  <p>contoh terhitung: (3²)³ = 3⁶ = 729 (mengalikan eksponen) sedangkan 3² · 3³ = 3⁵ = 243 (tambah eksponen); pembukaan (3²)³ memberi enam faktor 3, sedangkan 3²·3³ memberi lima; latihan: hitung (2³)² dan 2³ · 2⁴, lalu jelaskan di titik mana pembukaan keduanya berbeda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>keputusan berdasarkan struktur tulisan, bukan kebiasaan membaca cepat.</p>
@@ -1306,7 +1306,7 @@
   <p>Pembaca membandingkan dua pangkat dengan menyamakan salah satu komponennya lebih dulu.</p>
 
   <h4>Poin bahasan</h4>
-  <p>menyamakan eksponen dengan memakai pangkat pangkat (menulis 4 = 2² dan 8 = 2³ lalu mengalih); menyamakan basis; memakai pangkat perantara; menggunakan perkalian faktor bersama (Bab 7D).</p>
+  <p>menyamakan eksponen dengan memakai pangkat pangkat (menulis 4 = 2² dan 8 = 2³ lalu mengalikan); menyamakan basis; memakai pangkat perantara; menggunakan perkalian faktor bersama (Bab 7D).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>bentuk seragam — kedua pangkat memiliki basis sama dan eksponen sama agar bisa dibandingkan langsung.</p>
@@ -1420,10 +1420,10 @@
 <details>
 <summary><h2>Bab 9: Notasi ilmiah dan aturan pangkat yang bekerja di dalamnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menautkan buku dengan notasi ilmiah dari buku sebelumnya: aturan pangkat yang sudah dibuktikan kini dipakai mengalih-membagi perkalian bilangan berpangkat sepuluh. Seluruh langkah dijalankan transparan — faktor kecil dan faktor sepuluh diurungkan berurutan — sampai kebiasaan itu menjadi cepat tanpa kehilangan jejak alasan.</p>
+<p><strong>Catatan:</strong> Bab ini menautkan buku dengan notasi ilmiah dari buku sebelumnya: aturan pangkat yang sudah dibuktikan kini dipakai mengalikan dan membagi perkalian bilangan berpangkat sepuluh. Seluruh langkah dijalankan transparan — faktor kecil dan faktor sepuluh diurungkan berurutan — sampai kebiasaan itu menjadi cepat tanpa kehilangan jejak alasan.</p>
 
   <details>
-  <summary><h3>A. Mengalih pangkat sepuluh: aturan Bab 4 langsung terpakai</h3></summary>
+  <summary><h3>A. Mengalikan pangkat sepuluh: aturan Bab 4 langsung terpakai</h3></summary>
 
   <p><strong>Catatan:</strong> Perkalian dua notasi ilmiah dikerjakan dengan memisahkan faktor 1–10 dari pangkat sepuluhnya: aturan aᵐ · aⁿ mengurus sepuluhnya, sementara dua bilangan pendek dikalikan sebagai bilangan biasa — pemisahan yang membuat langkah panjang terasa pendek.</p>
 
@@ -1485,7 +1485,7 @@
   <details>
   <summary><h3>C. Pangkat sebuah notasi ilmiah</h3></summary>
 
-  <p><strong>Catatan:</strong> Pangkat di atas seluruh notasi ilmiah dikerjakan memakai aturan sebar: kedua komponen menerima pangkatnya sendiri, dan sepuluhnya mengalih eksponen — memperlihatkan bagaimana tiga aturan utama buku ini bekerja dalam satu langkah.</p>
+  <p><strong>Catatan:</strong> Pangkat di atas seluruh notasi ilmiah dikerjakan memakai aturan sebar: kedua komponen menerima pangkatnya sendiri, dan sepuluhnya mengalikan eksponen — memperlihatkan bagaimana tiga aturan utama buku ini bekerja dalam satu langkah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1493,7 +1493,7 @@
   <p>Pembaca memangkatkan sebuah bilangan notasi ilmiah dengan menyebar pangkat ke dua komponennya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>sebar pangkat ke faktor pendek dan ke 10ᵐ; mengalih eksponen pada (10ᵐ)ⁿ; hasil disusun ulang ke bentuk normal; kasus eksponen luar negatif.</p>
+  <p>sebar pangkat ke faktor pendek dan ke 10ᵐ; mengalikan eksponen pada (10ᵐ)ⁿ; hasil disusun ulang ke bentuk normal; kasus eksponen luar negatif.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>(a × 10ᵐ)ⁿ dengan aturan Bab 6 dan Bab 7 sekaligus.</p>
@@ -2320,7 +2320,7 @@
   <p>rasionalisasi tidak mengubah nilai; faktor pengali 1 ditulis √b/√b dengan b lebih dari 0; penyebut √b·√b = b; contoh a/√b = a√b/b. Syarat b lebih dari 0 menjamin akar real dan penyebut tidak nol.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>penyusunan ulang — mengalih pembilang dan penyebut dengan bentuk yang sama; prinsip: nilai tak berubah.</p>
+  <p>penyusunan ulang — mengalikan pembilang dan penyebut dengan bentuk yang sama; prinsip: nilai tak berubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>rumus: a/√b = (a√b)/(√b·√b) = (a√b)/b; prosedur: kenali penyebut → kalikan dua sisi dengan √b → sederhanakan penyebut hasil.</p>
@@ -2350,7 +2350,7 @@
   <p>kapan menyusun ulang (akar di penyebut) dan kapan memekat (akar terpisah); menyederhanakan akar yang sudah keluar; menjaga penyebut tetap sederhana; pemeriksaan nilai tetap.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>dua arah penyusunan memakai satu prinsip sama: mengalih pembilang dan penyebut dengan bentuk identik sehingga nilai tak berubah.</p>
+  <p>dua arah penyusunan memakai satu prinsip sama: mengalikan pembilang dan penyebut dengan bentuk identik sehingga nilai tak berubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur: periksa bentuk → tentukan tujuan langkah berikutnya → pilih arah → kerjakan → sederhanakan hasil akhir.</p>
@@ -2407,7 +2407,7 @@
   <p>Pembaca mengenali tiga kesalahan khas pecahan berakar dan memeriksanya dengan substitusi nilai.</p>
 
   <h4>Poin bahasan</h4>
-  <p>pemecahan penyebut penjumlahan yang mengubah nilai; lupa mengalih pembilang saat menyusun ulang; membatalkan suku penjumlahan di radikan; substitusi sebagai detektor.</p>
+  <p>pemecahan penyebut penjumlahan yang mengubah nilai; lupa mengalikan pembilang saat menyusun ulang; membatalkan suku penjumlahan di radikan; substitusi sebagai detektor.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>pemeriksa substitusi: ganti simbol dengan angka → bandingkan dua bentuk; tidak ada istilah baru.</p>
@@ -2461,7 +2461,7 @@
 <details>
 <summary><h2>Bab 15: Pangkat pecahan a^(m/n)</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menyatukan dua bagian buku: akar dan pangkat menyatu dalam satu notasi — a^(m/n). Pembaca mulai dari definisi bacaan pangkat pecahan, lalu berlatih mengalih dua arah antara bentuk akar dan bentuk eksponen, sampai pada batas keberlakuan yang kini tidak lagi mengandung kejutan: radikan tetap harus nonnegatif.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan dua bagian buku: akar dan pangkat menyatu dalam satu notasi — a^(m/n). Pembaca mulai dari definisi bacaan pangkat pecahan, lalu berlatih alih bentuk dua arah antara bentuk akar dan bentuk eksponen, sampai pada batas keberlakuan yang kini tidak lagi mengandung kejutan: radikan tetap harus nonnegatif.</p>
 
   <details>
   <summary><h3>A. a^(1/n) = akar ke-n, dengan syaratnya</h3></summary>
@@ -2489,7 +2489,7 @@
   <p>a ≥ 0 pada seluruh subbab; indeks akar bulat ≥ 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyambungkan Bab 10–14 dengan sifat pangkat Bab 6. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
+  <p>menyambungkan Bab 10–14 dengan sifat pangkat Bab 6. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.</p>
 
   </details>
 
@@ -2519,14 +2519,14 @@
   <p>basis nonnegatif; a lebih dari 0 bila m ≤ 0 agar 0^0 dan pembagian dengan nol tidak muncul. Basis negatif dengan pangkat rasional memerlukan pecahan paling sederhana berpenyebut ganjil untuk nilai real dan berada di luar cakupan subbab; tidak semua basis negatif memerlukan bilangan kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai sifat dari Bab 6 dan Bab 15A. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
+  <p>memakai sifat dari Bab 6 dan Bab 15A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Alih bentuk: eksponen ↔ akar dua arah</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan mengalih disusun sebagai keterampilan inti: dari bentuk akar ditulis sebagai eksponen pecahan, dan sebaliknya — kemampuan yang membuat soal bentuk campuran sekalipun dapat dibaca ulang dalam satu bahasa yang paling familiar.</p>
+  <p><strong>Catatan:</strong> Latihan alih bentuk disusun sebagai keterampilan inti: dari bentuk akar ditulis sebagai eksponen pecahan, dan sebaliknya — kemampuan yang membuat soal bentuk campuran sekalipun dapat dibaca ulang dalam satu bahasa yang paling familiar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2534,7 +2534,7 @@
   <p>Pembaca mengubah bentuk akar menjadi pangkat pecahan dan sebaliknya tanpa kehilangan nilai.</p>
 
   <h4>Poin bahasan</h4>
-  <p>√a → a^(1/2); a^(3/5) → √[5]{a³}; bentuk campuran akar × pangkat; menjaga eksponen pembilang/penyebut tetap terbaca benar; memakai alih untuk mempercepat penyederhanaan.</p>
+  <p>√a → a^(1/2); a^(3/5) → √[5]{a³}; bentuk campuran akar × pangkat; menjaga eksponen pembilang/penyebut tetap terbaca benar; memakai alih bentuk untuk mempercepat penyederhanaan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>alih bentuk — penulisan ulang tanpa perubahan nilai; kedua bentuk setara secara definisi.</p>
@@ -2549,14 +2549,14 @@
   <p>seluruh nilai real nonnegatif; bentuk akar bulat biasa tetap boleh dibiarkan begitu saja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 15A–B dengan teknik Bab 10–12. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.)</p>
+  <p>menggabungkan Bab 15A–B dengan teknik Bab 10–12. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1 dan §8.3.)</p>
 
   </details>
 
   <details>
   <summary><h3>D. Sifat pangkat tetap berlaku pada eksponen pecahan</h3></summary>
 
-  <p><strong>Catatan:</strong> Sifat mengalih, membagi, dan memangkat pangkat dari bagian awal buku dinyatakan berlaku penuh — bahkan ketika eksponen pecahan — sehingga seluruh perangkat aturan lama otomatis tersedia untuk soal baru; konsekuensinya, bentuk seperti (a^(1/2)·b^(1/2))² disederhanakan tanpa teknik tambahan.</p>
+  <p><strong>Catatan:</strong> Sifat mengalikan, membagi, dan memangkatkan dari bagian awal buku dinyatakan berlaku penuh — bahkan ketika eksponen pecahan — sehingga seluruh perangkat aturan lama otomatis tersedia untuk soal baru; konsekuensinya, bentuk seperti (a^(1/2)·b^(1/2))² disederhanakan tanpa teknik tambahan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2564,7 +2564,7 @@
   <p>Pembaca menjalankan sifat pangkat lama pada eksponen pecahan dengan langkah yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>mengalih basis sama: jumlah eksponen pecahan; membagi: selisih; memangkat pangkat: kali; membagi pangkat pecahan serupa (pangkat fasih); mengecek hasil dengan bentuk akar.</p>
+  <p>mengalikan basis sama: jumlah eksponen pecahan; membagi: selisih; memangkat pangkat: kali; membagi pangkat pecahan serupa (pangkat fasih); mengecek hasil dengan bentuk akar.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>seluruh sifat Bab 4–6 dinyatakan berlaku; tidak ada sifat baru untuk eksponen pecahan.</p>
@@ -2579,7 +2579,7 @@
   <p>aturan pecahan dasar berlaku saat menjumlah eksponen; basis sama adalah syarat mutlak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pemakaian ulang Bab 4–6 pada konteks baru. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
+  <p>pemakaian ulang Bab 4–6 pada konteks baru. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.</p>
 
   </details>
 
@@ -2609,7 +2609,7 @@
   <p>kebenaran dinilai dari nilai nyata, bukan kesesuaian tampilan; pemeriksaan wajib dikerjakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pasangan kesalahan Bab 6D dan Bab 2E pada konteks baru. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
+  <p>pasangan kesalahan Bab 6D dan Bab 2E pada konteks baru. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>membaca penyebut eksponen sebagai pembagi hasil — memecah notasi yang justru baru dipasang.</p>
@@ -2619,7 +2619,7 @@
   <details>
   <summary><h3>F. Latihan integratif pangkat pecahan</h3></summary>
 
-  <p><strong>Catatan:</strong> Bab ditutup dengan latihan padu: mengalih dua arah, menjalankan sifat pangkat, lalu mengecek hasil lewat bentuk akar — rangkaian yang memastikan pembaca benar-benar melihat a^(m/n) sebagai jembatan, bukan aturan baru yang berdiri sendiri.</p>
+  <p><strong>Catatan:</strong> Bab ditutup dengan latihan padu: alih bentuk dua arah, menjalankan sifat pangkat, lalu mengecek hasil lewat bentuk akar — rangkaian yang memastikan pembaca benar-benar melihat a^(m/n) sebagai jembatan, bukan aturan baru yang berdiri sendiri.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2642,7 +2642,7 @@
   <p>seluruh bilangan nonnegatif; hasil akhir nonnegatif kecuali tanda di luar eksponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 15; Bab 16 memakai bentuk akar untuk menimbang besar-kecil. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>menutup Bab 15; Bab 16 memakai bentuk akar untuk menimbang besar-kecil. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1 dan §8.3.</p>
 
   </details>
 
@@ -3188,7 +3188,7 @@
 <details>
 <summary><h2>Bab 19: Pemfaktoran balikan — menulis ulang sebagai perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membalik arah kebiasaan seluruh buku: dari mengalih ekspresi menjadi perkalian bentuk sederhana. Tiga pola utama disajikan — selisih kuadrat, kuadrat sempurna, dan pemecahan kubik — digabungkan dalam satu alur keputusan: keluarkan faktor bersama dulu, lalu cocokkan pola yang tersisa.</p>
+<p><strong>Catatan:</strong> Bab ini membalik arah kebiasaan seluruh buku: dari mengalikan ekspresi menjadi perkalian bentuk sederhana. Tiga pola utama disajikan — selisih kuadrat, kuadrat sempurna, dan pemecahan kubik — digabungkan dalam satu alur keputusan: keluarkan faktor bersama dulu, lalu cocokkan pola yang tersisa.</p>
 
   <details>
   <summary><h3>A. Selisih kuadrat: a² − b² = (a − b)(a + b)</h3></summary>
@@ -3240,7 +3240,7 @@
   <p>prosedur: keluarkan faktor kuadrat bila ada → tulis tiap suku sebagai (…)² → jalankan rumus selisih kuadrat → periksa kalikan-balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 4x² − 49 = (2x)² − 7² = (2x − 7)(2x + 7); 16a⁴ − 81 = (4a²)² − 9² = (4a² − 9)(4a² + 9) — kuadrat tersembunyi pada tiap suku; 3x² − 12 = 3(x − 2)(x + 2); latihan: pecah 25p² − 36, 81m⁴ − 16, dan 2y² − 50 (faktor bersama dulu, baru pola tersisa).</p>
+  <p>contoh terhitung: 4x² − 49 = (2x)² − 7² = (2x − 7)(2x + 7); 16a⁴ − 81 = (4a²)² − 9² = (4a² − 9)(4a² + 9) = (2a − 3)(2a + 3)(4a² + 9) — kuadrat tersembunyi dipecah tuntas; 3x² − 12 = 3(x − 2)(x + 2); latihan: pecah 25p² − 36, 81m⁴ − 16, dan 2y² − 50 (faktor bersama dulu, baru pola tersisa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pola harus benar-benar beda dua kuadrat setelah langkah awal; berlaku untuk suku berkoefisien kuadrat sempurna dan variabel berpangkat genap. Faktor kuadrat yang tersisa dalam bentuk jumlah seperti 4a² + 9 tidak dipecah lebih lanjut di atas bilangan real.</p>
@@ -3406,7 +3406,7 @@
   <p>hanya diagnosis tanda pada empat contoh; sifat distributif dan aturan pangkat lengkap tetap di Bab 3, 10, 17, dan 18; nilai mutlak dibahas Bab 10D, bukan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 3, 10D, 17B, 18B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2, §6.4, §6.7, dan §9.1–§9.5.</p>
+  <p>merangkum Bab 3, 10D, 17B, 18B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2, §6.4, dan §6.7.</p>
 
   </details>
 
@@ -3421,7 +3421,7 @@
   <p>Pembaca membedakan operasi yang boleh menyebar ke suku-suku — perkalian dan pembagian — dari penjumlahan, pengakaran, dan pemangkatan yang tidak boleh, lalu mengoreksi tiga klaim dengan hitungan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>(2 + 3)² = 25, bukan 13; √(9 + 16) = 5, bukan 7; (2·3)⁴ = 6⁴ = 1.296 = 2⁴·3⁴; tiap sanggahan memakai nilai numerik sebelum bentuk umum.</p>
+  <p>(3 + 4)² = 49, bukan 25; √(36 + 64) = 10, bukan 14; (2·3)⁴ = 6⁴ = 1.296 = 2⁴·3⁴; tiap sanggahan memakai nilai numerik sebelum bentuk umum.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>aturan larangan sebar — ringkasan satu prinsip untuk seluruh wujudnya; tidak ada simbol baru.</p>
@@ -3430,13 +3430,13 @@
   <p>uji klaim dengan angka kecil → hitung ruas kiri dan kanan terpisah → bila berbeda, tulis contoh penyangkal → nyatakan aturan yang benar untuk (ab)ⁿ dan aᵐ⁺ⁿ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: "(2 + 3)² = 2² + 3²" salah — 25 ≠ 13; "√(9 + 16) = √9 + √16" salah — 5 ≠ 7; "(2 · 3)⁴ = 2⁴ · 3⁴" benar (1.296 = 1.296); latihan: hitung tiap butir "(1 + 4)² = 1² + 4²", "√(16 + 9) = √16 + √9", dan "(3 · 2)³ = 3³ · 2³".</p>
+  <p>contoh terhitung: "(3 + 4)² = 3² + 4²" salah — 49 ≠ 25; "√(36 + 64) = √36 + √64" salah — 10 ≠ 14; "(2 · 3)⁴ = 2⁴ · 3⁴" benar (1.296 = 1.296); latihan: hitung tiap butir "(1 + 4)² = 1² + 4²", "√(16 + 9) = √16 + √9", dan "(3 · 2)³ = 3³ · 2³".</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk yang seluruh komponennya berada di bawah satu operasi perkalian atau pembagian yang boleh diuraikan; penjumlahan di dalam akar atau pangkat tidak boleh dipecah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>sintesis Bab 7F, 11E, 17F, 18F. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2, §6.4, §6.7, dan §9.1–§9.5.</p>
+  <p>sintesis Bab 7F, 11E, 17F, 18F. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2, §6.4, §9.1, dan §9.4.</p>
 
   </details>
 
@@ -3466,7 +3466,7 @@
   <p>hanya akar kuadrat dan pangkat pecahan 1/4 pada contoh; operasi akar kuadrat serta rasionalisasi dibahas di Bab 11–14, dan notasi umum a^(1/n) dibahas di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 10–15. (Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.)</p>
+  <p>merangkum Bab 10–15. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.)</p>
 
   </details>
 
@@ -3481,7 +3481,7 @@
   <p>Pembaca mengenali empat kesalahan struktur — pembagian atas jumlah, penjumlahan akar tak sejenis, pembatalan suku yang bukan faktor, dan salah menulis penyebut — lalu memperbaikinya dengan operasi setara.</p>
 
   <h4>Poin bahasan</h4>
-  <p>10/(2 + 3) = 2, bukan 5 + 2; √8 + √2 = 3√2, bukan √10; (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2; 5/√4 = 5/2; tiap perbaikan menyebut syarat penyebut.</p>
+  <p>10/(2 + 3) = 2, bukan 10/2 + 10/3; √8 + √2 = 3√2, bukan √10; (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2; 5/√4 = 5/2; tiap perbaikan menyebut syarat penyebut.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kesalahan struktur — salah membaca susunan bentuk (bukan salah angka); seluruh rujukan Bab 13–19.</p>
@@ -3526,7 +3526,7 @@
   <p>pemeriksaan tidak menggantikan penurunan rumus; hanya tiga contoh di atas yang diaudit, sementara bank soal lain memakai prosedur yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 20; daftar periksa kesiapan menutup buku di Bab 21. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
+  <p>menutup Bab 20; daftar periksa kesiapan menutup buku di Bab 21. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.</p>
 
   </details>
 
@@ -3548,7 +3548,7 @@
   <p>Pembaca menilai diri terhadap daftar kemampuan inti buku dan menandai bagian yang masih lemah.</p>
 
   <h4>Poin bahasan</h4>
-  <p>operasi pangkat (alih, bagi, pangkat pangkat, eksponen nol/negatif/pecahan); akar dan bentuk akar (sejenis, pecahan berakar); identitas pangkat 2 dan 3; pemfaktoran empat pola; estimasi dan perbandingan; kaitan dengan batas tiap kemampuan (bila bagian lemah → ke bab yang mana).</p>
+  <p>operasi pangkat (kali, bagi, pangkat pangkat, eksponen nol/negatif/pecahan); akar dan bentuk akar (sejenis, pecahan berakar); identitas pangkat 2 dan 3; pemfaktoran empat pola; estimasi dan perbandingan; kaitan dengan batas tiap kemampuan (bila bagian lemah → ke bab yang mana).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>peta kemampuan — daftar periksa kompetensi; penunjuk bab untuk tiap butir.</p>
@@ -3593,7 +3593,7 @@
   <p>tidak menyelesaikan teori polinomial umum atau memetakan ulang buku lain; peta lengkap: Buku 01 Bab 19E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum bentuk hasil Bab 10–19; pemakaian faktor untuk persamaan berlanjut ke Buku 03. (Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.)</p>
+  <p>merangkum bentuk hasil Bab 10–19; pemakaian faktor untuk persamaan berlanjut ke Buku 03. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.)</p>
 
   </details>
 
@@ -3683,7 +3683,7 @@
   <p>refleksi tidak menggantikan latihan; kelanjutan belajar tetap lewat buku berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Buku 02; prasyarat menuju Buku 03–05. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
+  <p>menutup Buku 02; prasyarat menuju Buku 03–05. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.3.</p>
 
   </details>
 
