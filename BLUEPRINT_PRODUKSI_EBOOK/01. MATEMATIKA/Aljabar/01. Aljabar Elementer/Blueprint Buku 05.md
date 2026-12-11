@@ -27,7 +27,7 @@
   <p>bentuk umum: P(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀; prosedur menilai: ganti x dengan bilangan → kerjakan pangkat dulu → kalikan koefisien → jumlahkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: tentukan mana polinomial: x³ − 2x; 4 − 7x²; 3x^(−2) + x; √(x) + 1; 5. hitung P(−2) untuk P(x) = x³ − 4x + 1.</p>
+  <p>contoh terhitung: ekspresi 4x³ − 2x + 7 termasuk polinomial karena semua pangkat x bilangan bulat taknegatif (3, 1, 0), sedangkan 5x^(−1) + 2 bukan polinomial; latihan: tentukan mana polinomial: x³ − 2x; 4 − 7x²; 3x^(−2) + x; √(x) + 1; 5. hitung P(−2) untuk P(x) = x³ − 4x + 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>satu variabel; pangkat bulat ≥ 0; koefisien real.</p>
@@ -57,13 +57,13 @@
   <p>prosedur baca: kelompokkan tiap pangkat → sebut koefisien bertanda → tandai pimpinan dan konstanta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: untuk 5x − x³ + 7 − 2x²: sebutkan seluruh suku terurut, koefisien tiap suku, pimpinan, dan suku konstanta; ulangi untuk −P(x) bila P(x) = 3x² + x.</p>
+  <p>contoh terhitung: pada polinomial 7 − 3x² + 5x⁴, suku berderajat tertinggi 5x⁴ memberi koefisien pimpinan 5 dan suku konstanta 7; latihan: untuk 5x − x³ + 7 − 2x²: sebutkan seluruh suku terurut, koefisien tiap suku, pimpinan, dan suku konstanta; ulangi untuk −P(x) bila P(x) = 3x² + x.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembacaan setelah disusun sederhana dulu bila perlu; tanda suku ikut terbaca.</p>
 
   <h4>Keterkaitan</h4>
-  <p>bahan wajib Bab 1C–D. (Sumber: OpenStax, Prealgebra 2e (2020), §10.1.)</p>
+  <p>bahan wajib Bab 1C–D. Sumber: OpenStax, Prealgebra 2e (2020), §10.1.</p>
 
   </details>
 
@@ -87,7 +87,7 @@
   <p>prosedur: buang suku koefisien 0 → pangkat terbesar itulah derajat → cocokkan kategori.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: tentukan derajat dan kategorinya: 7 − x⁵; 4x³ + 0x⁴ − 2; −9x; 6; nol polinomial; tentukan m dalam 3x^(m−1) + 2x bila derajatnya 4.</p>
+  <p>contoh terhitung: polinomial −2x⁵ + 4x − 1 berderajat 5 (kategori kuintik), sedangkan konstanta taknol 9 berderajat 0; latihan: tentukan derajat dan kategorinya: 7 − x⁵; 4x³ + 0x⁴ − 2; −9x; 6; nol polinomial; tentukan m dalam 3x^(m−1) + 2x bila derajatnya 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>derajat dihitung pada bentuk eksplisit; suku bernol tidak disimpan.</p>
@@ -120,7 +120,7 @@
   <p>prosedur: tandai pangkat → kelompokkan → jumlahkan koefisien → urutkan → baca derajat &amp; pimpinan kembali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: susun ke kanonik: 2x² + 7 − x³ + 4x²; (x² − x) − (3x² − 5); 5 − (x + 1)² setelah dibuka (lanjutkan operasi sederhana ini).</p>
+  <p>contoh terhitung: menyusun 6 − x² + 3x³ + 2x² ke bentuk kanonik pangkat turun menghasilkan 3x³ + x² + 6; latihan: susun ke kanonik: 2x² + 7 − x³ + 4x²; (x² − x) − (3x² − 5); 5 − (x + 1)² setelah dibuka (lanjutkan operasi sederhana ini).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pengurangan membuka tanda ke seluruh suku di dalam kurung (kaidah Buku 04 Bab 1A tetap berlaku).</p>
@@ -150,7 +150,7 @@
   <p>rumus: deg(F·G) = deg F + deg G; deg(c·F) = deg F; prosedur: baca derajat tiap faktor → jumlahkan → kalikan pimpinan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: tentukan derajat dan pimpinan: x²(x + 5)(2x − 1); (x³ − x)⁵; 3(x − 2)⁴ tanpa membongkar.</p>
+  <p>contoh terhitung: tanpa mengembangkan penuh, bentuk −3x²(x − 1)(2x + 5) berderajat 2 + 1 + 1 = 4 dengan koefisien pimpinan −3·1·2 = −6; latihan: tentukan derajat dan pimpinan: x²(x + 5)(2x − 1); (x³ − x)⁵; 3(x − 2)⁴ tanpa membongkar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh faktor polinomial dalam (bukan pecahan variabel); hasil selalu dalam bentuk hasil kali eksplisit.</p>
@@ -180,7 +180,7 @@
   <p>prosedur: baca → susun → tentukan derajat → kategorikan → catat istilah yang diminta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: enam butir: (1) sebut istilah pada −4x + x⁴; (2) tentukan derajat 7x²(x − 3); (3) kategorikan −2x⁶ + x⁶ (awas suku sejenis!); (4) ekspresi campuran 5 + 1/x − x²: mana yang polinomial; (5) tentukan m agar 2x^(m+1) kuadrat; (6) sebut pimpinan dari −(x − 1)(x + 4).</p>
+  <p>contoh terhitung: pada ekspresi 2x³ + 5/x − 1, suku 5/x = 5x^(−1) berpangkat negatif sehingga bukan polinomial; untuk P(x) = 2x³ − 1, P(−2) = 2(−8) − 1 = −17; latihan: enam butir: (1) sebut istilah pada −4x + x⁴; (2) tentukan derajat 7x²(x − 3); (3) kategorikan −2x⁶ + x⁶ (awas suku sejenis!); (4) ekspresi campuran 5 + 1/x − x²: mana yang polinomial; (5) tentukan m agar 2x^(m+1) kuadrat; (6) sebut pimpinan dari −(x − 1)(x + 4).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk nyata real; istilah asing tidak diperkenalkan di sini.</p>
@@ -217,13 +217,13 @@
   <p>aturan: F(x) ≡ G(x) ⇔ semua koefisien F dan G sama; prosedur klasifikasi: baca pertanyaan → tentukan "semua x" atau "x mana" → pilih sikap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>klasifikasikan: x² − 4 = (x − 2)(x + 2) (identitas); x² − 4 = 0 (persamaan); 3(x + 1) ≡ 3x + 3 (identitas); latihan: apakah ada nilai x yang membuat identitas pertama salah? Jelaskan lewat pengembangan ruas kanan (jawaban: tidak ada).</p>
+  <p>contoh terhitung: kesamaan (x − 3)(x + 3) ≡ x² − 9 berlaku untuk semua x ∈ ℝ (identitas), sedangkan x² − 9 = 0 hanya dipenuhi x = 3 atau x = −3 (persamaan); latihan: klasifikasikan x² − 4 = (x − 2)(x + 2), x² − 4 = 0, dan 3(x + 1) ≡ 3x + 3, lalu jelaskan mengapa tidak ada nilai x yang membuat identitas pertama salah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>identitas diperiksa untuk seluruh real; pembuktian formal bukan tugas buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>gerbang teknik Bab 2B–C. (Sumber: OpenStax, Elementary Algebra 2e (2020), §6.1.)</p>
+  <p>gerbang teknik Bab 2B–C. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menguji identitas pada satu nilai x saja lalu menyimpulkan ia benar untuk semua x — satu titik hanya membuktikan persamaan di titik itu, bukan identitas.</p>
@@ -250,7 +250,7 @@
   <p>rumus: aₙxⁿ + … ≡ bₙxⁿ + … ⇔ aₖ = bₖ tiap k; prosedur: kembangkan → samakan → selesaikan parameter → uji titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: tentukan a dan b: (x + a)(x + 2) ≡ x² + bx + 6; ax² − 3x + 4 ≡ 5x² − 3x + 4; (2x − 1)(x + c) ≡ 2x² + 5x − 3.</p>
+  <p>contoh terhitung: mencocokkan (x + a)(x − 3) ≡ x² + 2x + b memberi x² + (a − 3)x − 3a ≡ x² + 2x + b, sehingga a − 3 = 2 (a = 5) dan b = −3(5) = −15; latihan: tentukan a dan b: (x + a)(x + 2) ≡ x² + bx + 6; ax² − 3x + 4 ≡ 5x² − 3x + 4; (2x − 1)(x + c) ≡ 2x² + 5x − 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>identitas benar-benar untuk semua x; bila hanya sebagian nilai → bukan identitas (Bab 2A).</p>
@@ -280,7 +280,7 @@
   <p>prosedur: tulis derajat maksimal dari ekspresi → pasang syarat (pangkat N muncul; lebih dari N tidak ada) → selesaikan → verifikasi derajat akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: tentukan nilai yang membuat ekspresi berderajat tepat: (m − 2)x³ + 5x² + x (derajat 3); x^(n) + 4x² (derajat 5); (k + 1)x⁴ − kx⁵ (derajat 4); tentukan derajat akhir bila k dinyatakan dari syarat sebelumnya.</p>
+  <p>contoh terhitung: agar (k − 4)x⁴ + 3x² − 1 berderajat tepat 4, syaratnya k − 4 ≠ 0 yakni k ≠ 4; jika k = 4, derajatnya turun menjadi 2; latihan: tentukan nilai yang membuat ekspresi berderajat tepat: (m − 2)x³ + 5x² + x (derajat 3); x^(n) + 4x² (derajat 5); (k + 1)x⁴ − kx⁵ (derajat 4); tentukan derajat akhir bila k dinyatakan dari syarat sebelumnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>derajat ditentukan pada ekspresi eksplisit; syarat campuran parameter-lain → pencocokan koefisien (Bab 2B).</p>
@@ -310,7 +310,7 @@
   <p>rumus: (px + q)(rx + s) = pr·x² + (ps + qr)x + qs; prosedur: kali tiap pasang → gabungkan sejenis → kanonik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: kembangkan: (x + 3)(x − 5); (2x − 1)(3x + 4); (x − 1)(x + 1)(x + 2) (dua tahap); periksa dengan membaca derajat &amp; pimpinan sebelum menghitung.</p>
+  <p>contoh terhitung: mengembangkan (x − 2)(2x + 5) menghasilkan 2x² + 5x − 4x − 10 = 2x² + x − 10 (derajat 2, pimpinan 2); latihan: kembangkan: (x + 3)(x − 5); (2x − 1)(3x + 4); (x − 1)(x + 1)(x + 2) (dua tahap); periksa dengan membaca derajat &amp; pimpinan sebelum menghitung.</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien real; bentuk polos (tanpa parameter) — kasus parameter sudah di Bab 2B.</p>
@@ -340,7 +340,7 @@
   <p>prosedur per butir: klasifikasi → pilih teknik → hitung → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: (1) klasifikasikan lalu selesaikan bila persamaan: x² = 9; (2) tentukan a dan b: (x − a)(2x + b) ≡ 2x² − 7x + 3; (3) ekspresi ax² + bx + 1 derajat 2 dengan pimpinan 5 → a, b; (4) kembangkan dan cocokkan: (x + 1)³ ≡ x³ + 3x² + 3x + 1 (dua jalur: kalikan berurutan, lalu cocok); (5) isi ulang: (x + 4)(x − 4) sebelum membaca hasilnya.</p>
+  <p>contoh terhitung: dari identitas (x + 2)² ≡ x² + ax + b diperoleh x² + 4x + 4 ≡ x² + ax + b sehingga a = 4 dan b = 4; latihan: lima butir: (1) klasifikasikan lalu selesaikan bila persamaan: x² = 9; (2) tentukan a dan b: (x − a)(2x + b) ≡ 2x² − 7x + 3; (3) ekspresi ax² + bx + 1 berderajat 2 dengan pimpinan 5 → a, b; (4) kembangkan dan cocokkan: (x + 1)³ ≡ x³ + 3x² + 3x + 1; (5) isi ulang: (x + 4)(x − 4) sebelum membaca hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>identitas semuanya berlaku seluruh real; parameter real.</p>
@@ -377,7 +377,7 @@
   <p>rumus: (Σaₖxᵏ) + (Σbₖxᵏ) = Σ(aₖ + bₖ)xᵏ; prosedur: sejajarkan kanonik → jumlahkan tiap pangkat → rapikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: hitung: (3x² − x + 5) + (x² + 4x − 2); (2x³ + 7) + (−x³ + x); (x² + x) + (x³ − x² + 3).</p>
+  <p>contoh terhitung: menjumlahkan (2x³ − 4x + 1) + (x³ + 3x² + 4x − 5) dengan mengumpulkan suku sejenis menghasilkan 3x³ + 3x² − 4; latihan: hitung: (3x² − x + 5) + (x² + 4x − 2); (2x³ + 7) + (−x³ + x); (x² + x) + (x³ − x² + 3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya operasi dengan tanda + antar polinomial; pengurangan → subbab B.</p>
@@ -407,7 +407,7 @@
   <p>rumus: (Σaₖxᵏ) − (Σbₖxᵏ) = Σ(aₖ − bₖ)xᵏ; prosedur: ubah ke penjumlahan −Q → buka tanda tiap suku → kumpulkan → kanonik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: kerjakan: (5x² + 2x − 1) − (3x² − 4x + 6); (x³ + x) − (x³ + x − 9); −(2x − x²) − (x² + 3) + 4.</p>
+  <p>contoh terhitung: mengurangkan (5x² − 2x + 3) − (2x² − 6x + 1) = 5x² − 2x + 3 − 2x² + 6x − 1 = 3x² + 4x + 2; latihan: kerjakan: (5x² + 2x − 1) − (3x² − 4x + 6); (x³ + x) − (x³ + x − 9); −(2x − x²) − (x² + 3) + 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanda − hanya pada satu polinomial di sini; tanda negatif di depan hasil kali → Bab 4D.</p>
@@ -437,7 +437,7 @@
   <p>prosedur: tulis ulang semua tanda di depan tiap polinomial → buka (sebar) → kelompokkan sejenis → jumlahkan → kanonik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: hitung: (x³ − 2x) − (x² + x) + (2x³ + 5); (a − b) − (a + b) + (b − a) dengan a, b polinomial x (pilih bebas); 4 − (x² − 1) − (2 − x²).</p>
+  <p>contoh terhitung: menghitung (3x² + x) − (x² − 2) + (4 − x) = 2x² + 6; latihan: hitung: (x³ − 2x) − (x² + x) + (2x³ + 5); (a − b) − (a + b) + (b − a) dengan a, b polinomial x (pilih bebas); 4 − (x² − 1) − (2 − x²).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh unsur satu variabel; tanpa perkalian di tengah.</p>
@@ -467,7 +467,7 @@
   <p>aturan: P + Q = Q + P; (P + Q) + R = P + (Q + R); P + 0 = P; P − P = 0; prosedur pemeriksaan: uji jalur kedua dengan pengelompokan berbeda → cocokkan hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buktikan dengan langkah (bukan hanya menyebut): (x + 1) + 0 = x + 1; (x + 2) − (x + 2) = 0; hitung dua jalur berbeda untuk (P − Q) + R lalu cocokkan hasilnya.</p>
+  <p>contoh terhitung: untuk P = 2x + 3 dan Q = x − 1, P − Q = x + 4 sedangkan Q − P = −x − 4 = −(P − Q), membuktikan pengurangan tidak komutatif; latihan: buktikan dengan langkah: (x + 1) + 0 = x + 1; (x + 2) − (x + 2) = 0; hitung dua jalur berbeda untuk (P − Q) + R lalu cocokkan hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>sifat ditinjau pada operasi + dan − saja; sifat perkalian → Bab 4.</p>
@@ -497,13 +497,13 @@
   <p>prosedur per butir: tulis bertahap → buka → kumpulkan → kanonik → pemeriksaan derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: (2x⁴ − x) + (x⁴ + 3x − 4); (7 − x) − (7 + x); (x² + 1) − 2(x² − 1) (distribusikan 2 ke dalam kurung dulu); (P + Q) − (P − Q) untuk P = x², Q = x; tentukan a agar (ax + 3) + (5 − x) = 4x + 8.</p>
+  <p>contoh terhitung: menyederhanakan (3x³ − x) − 2(x³ + 2x − 1) = 3x³ − x − 2x³ − 4x + 2 = x³ − 5x + 2; latihan: lima butir: (2x⁴ − x) + (x⁴ + 3x − 4); (7 − x) − (7 + x); (x² + 1) − 2(x² − 1); (P + Q) − (P − Q) untuk P = x², Q = x; tentukan a agar (ax + 3) + (5 − x) = 4x + 8.</p>
 
   <h4>Batas Cakupan</h4>
   <p>perkalian di dalam kurung dipakai sejauh distributif biasa (Bab 4 memperdalam); parameter real.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup operasi dasar; Bab 4 membuka perkalian. (Sumber: OpenStax, Prealgebra 2e (2020), §10.1.)</p>
+  <p>menutup operasi dasar; Bab 4 membuka perkalian. Sumber: OpenStax, Prealgebra 2e (2020), §10.1.</p>
 
   </details>
 
@@ -534,7 +534,7 @@
   <p>rumus: (c xᵏ)(a xᵐ) = ca·xᵏ⁺ᵐ; prosedur: kalikan koefisien → jumlah pangkat → sebar ke tiap suku → kanonik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>kalikan: 3x(2x² − 4x + 1); −x²(x³ + x − 5); 2a·(a − b) untuk a = x², b = 3.</p>
+  <p>contoh terhitung: mendistribusikan −2x(3x² − x + 4) = −6x³ + 2x² − 8x; latihan: kalikan: 3x(2x² − 4x + 1); −x²(x³ + x − 5); 2a·(a − b) untuk a = x², b = 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>aturan pangkat bulat ≥ 0 berlaku; pecahan pangkat tidak masuk.</p>
@@ -564,7 +564,7 @@
   <p>rumus: (Σaᵢxⁱ)(Σbⱼxʲ) = Σₖ (Σᵢ₊ⱼ₌ₖ aᵢbⱼ)xᵏ; prosedur: sebar → tulis per derajat → jumlahkan koefisien per pangkat → kanonik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: kalikan: (x² + 2x + 3)(x − 1); (2x − 3)(x² + x + 4); (x² − x)(x³ + 2) — verifikasi tiap hasil dengan pemeriksaan derajat &amp; pimpinan.</p>
+  <p>contoh terhitung: mengalikan (x + 2)(x² − 3x + 4) = x³ − 3x² + 4x + 2x² − 6x + 8 = x³ − x² − 2x + 8; latihan: kalikan: (x² + 2x + 3)(x − 1); (2x − 3)(x² + x + 4); (x² − x)(x³ + 2) — verifikasi tiap hasil dengan pemeriksaan derajat &amp; pimpinan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien real; hasil dibiarkan panjang sebentar sebelum dirapikan (jangan buru-buru menghitung silang). Penyajian algoritme berupa langkah bernomor dan persamaan berurutan, bukan susunan kolom. Jika tata letak bersusun dibutuhkan, gunakan gambar dengan teks alternatif yang menjelaskan operasi dan hasilnya.</p>
@@ -624,13 +624,13 @@
   <p>rumus: (−1)ᵏ pada k faktor bernegatif; prosedur: tandai tanda tiap faktor → kerjakan perkalian nilai/polinomial → pasang tanda akhir → verifikasi dari pimpinan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: hitung dengan tanda benar: −x(2x − 3)(x + 1); (−2x²)(3x)(−x); −(x − 2)(x + 2) (dua cara: buka dulu atau tanda di depan — cocokkan).</p>
+  <p>contoh terhitung: mengalikan −2(x − 1)(x + 3) = −2(x² + 2x − 3) = −2x² − 4x + 6 dengan tanda minus disebarkan menyeluruh; latihan: hitung dengan tanda benar: −x(2x − 3)(x + 1); (−2x²)(3x)(−x); −(x − 2)(x + 2) (dua cara: buka dulu atau tanda di depan — cocokkan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanda konstan bebas di mana pun; tanda variabel tidak dipindah-pindah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>aturan tanda Buku 04 Bab 17B dipakai ulang. (Sumber: OpenStax, Elementary Algebra 2e (2020), §6.3.)</p>
+  <p>aturan tanda Buku 04 Bab 17B dipakai ulang. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.3.</p>
 
   </details>
 
@@ -654,7 +654,7 @@
   <p>aturan: PQ = QP; P(Q + R) = PQ + PR; prosedur pemeriksaan: hitung jalur A → hitung jalur B (pengelompokan berbeda) → cocokkan kanonik keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: hitung dua jalur lalu cocokkan: (x + 1)(x + 2)(x + 3) (dua cara pengelompokan); periksa hasil (2x + 1)(x − 3) dengan distributif terbalik; tarik faktor bersama: x³ + x² → bentuk hasil kali.</p>
+  <p>contoh terhitung: menghitung (x + 1)(x − 1)(x + 3) secara bertahap memberi (x² − 1)(x + 3) = x³ + 3x² − x − 3, sama dengan mengalikan (x − 1)(x + 3) lebih dulu; latihan: hitung dua jalur lalu cocokkan: (x + 1)(x + 2)(x + 3) (dua cara pengelompokan); periksa hasil (2x + 1)(x − 3) dengan distributif terbalik; tarik faktor bersama: x³ + x² → bentuk hasil kali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>sifat berlaku untuk seluruh polinomial satu variabel; pembagian polinomial baru Bab 5.</p>
@@ -684,7 +684,7 @@
   <p>prosedur per butir: prediksi → sebar → tanda → rapikan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: enam butir: (x² − 1)(x² + 1); (3x + 2)(2x − 5); −(x − 1)(x + 1)x; (x − 2)³; (x² + 2x)(x − 1) + x³; tentukan s agar (x + s)(2x − 3) hasilnya berkoefisien x sebesar 1 (cocokkan koefisien).</p>
+  <p>contoh terhitung: pada (2x − 1)³ = (2x)³ − 3(2x)²(1) + 3(2x)(1)² − 1³ = 8x³ − 12x² + 6x − 1 berderajat 3; latihan: enam butir: (x² − 1)(x² + 1); (3x + 2)(2x − 5); −(x − 1)(x + 1)x; (x − 2)³; (x² + 2x)(x − 1) + x³; tentukan s agar (x + s)(2x − 3) hasilnya berkoefisien x sebesar 1 (cocokkan koefisien).</p>
 
   <h4>Batas Cakupan</h4>
   <p>derajat ≤ 4 pada latihan; pembagian → Bab 5. Penyajian algoritme berupa langkah bernomor dan persamaan berurutan, bukan susunan kolom. Jika tata letak bersusun dibutuhkan, gunakan gambar dengan teks alternatif yang menjelaskan operasi dan hasilnya.</p>
@@ -721,7 +721,7 @@
   <p>rumus: P(x) = D(x)·Q(x) + R(x), deg R kurang dari deg D; pemeriksaan universal: kembalikan D·Q + R → wajib kembali ke P.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: lengkapi bagian yang hilang: x² + 5 = (x + 2)·(x − 2) + …; (2x + 1)(3x − 4) + (x − 5) disusun sebagai pembagian → sebut D, Q, R; mengapa sisa x³ + 1 untuk pembagi x² tidak sah (apa langkah lanjutannya).</p>
+  <p>contoh terhitung: membagi P(x) = x² + 5x + 9 oleh D(x) = x + 2 menghasilkan hasil bagi Q(x) = x + 3 dan sisa R(x) = 3, memenuhi (x + 2)(x + 3) + 3 = x² + 5x + 9; latihan: lengkapi bagian yang hilang: x² + 5 = (x + 2)·(x − 2) + …; (2x + 1)(3x − 4) + (x − 5) disusun sebagai pembagian → sebut D, Q, R; mengapa sisa x³ + 1 untuk pembagi x² tidak sah (apa langkah lanjutannya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>satu variabel, koefisien real; keunikan Q dan R hanya dengan syarat derajat.</p>
@@ -751,7 +751,7 @@
   <p>prosedur: tulis koefisien menurut pangkat dalam senarai → bagi tertinggi → kali &amp; kurang → turunkan → ulangi → baca Q dan R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: kerjakan pembagian panjang: (x² + 7x + 12) ÷ (x + 4); (2x³ − 3x² + x − 5) ÷ (x − 2); (x³ − 1) ÷ (x² + x + 1) (bandingkan dengan identitas beda kuadrat kubik — habis atau tidak).</p>
+  <p>contoh terhitung: pembagian panjang (2x³ − x² − 4x + 3) ÷ (x − 1) memberi hasil bagi 2x² + x − 3 dan sisa 0; latihan: kerjakan pembagian panjang: (x² + 7x + 12) ÷ (x + 4); (2x³ − 3x² + x − 5) ÷ (x − 2); (x³ − 1) ÷ (x² + x + 1) (bandingkan dengan identitas beda kuadrat kubik — habis atau tidak).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagi bukan 0 dan derajatnya ≥ 0; koefisien real.</p>
@@ -781,13 +781,13 @@
   <p>rumus: P(x) = (x − c)·Q(x) + R; prosedur: ekstrak c → tulis koefisien → siklus gandakan-jumlahkan → baca Q dan R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: gunakan sintetis: bagi x³ + 2x² − 5x + 6 dengan (x − 3); bagi x⁴ − 16 dengan (x − 2) (ingat koefisien nol di tengah bila perlu); bagi 2x² − 7x + 3 dengan (x − ½) — apa c-nya.</p>
+  <p>contoh terhitung: pembagian sintetis x³ − 6x + 4 oleh (x − 2) memakai koefisien [1, 0, −6, 4] di c = 2, menghasilkan koefisien hasil bagi [1, 2, −2] yakni x² + 2x − 2 bersisa 0; latihan: gunakan sintetis: bagi x³ + 2x² − 5x + 6 dengan (x − 3); bagi x⁴ − 16 dengan (x − 2) (ingat koefisien nol di tengah bila perlu); bagi 2x² − 7x + 3 dengan (x − ½) — apa c-nya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagi linear monik (koefisien x = 1); pembagi non-monik → tulis (ax − b) = a(x − b/a) lalu sintetis dengan c = b/a, atau pakai panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pemangkasan pembagian panjang Bab 5B. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.4.)</p>
+  <p>pemangkasan pembagian panjang Bab 5B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.4.</p>
 
   </details>
 
@@ -811,7 +811,7 @@
   <p>prosedur: baca Q dan R → hitung D·Q + R → cocokkan dengan P → cocokkan deg dan pimpinan sebagai skors cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 3x − 4, nilai P(4) = 16 − 12 − 4 = 0, jadi (x − 4) faktor dari P; latihan: dari hasil (x² + 3x + 2) ÷ (x + 1): tulis Q dan R, lalu periksa balik; dari hasil sintetis 4, 9, 23 dengan sisa 45 untuk pembagian oleh (x − 2): rekonstruksi P(x) lengkap lewat D·Q + R dan sebut derajat serta pimpinannya.</p>
+  <p>contoh terhitung: jika pembagi D = x − 3, hasil bagi Q = 2x + 1, dan sisa R = 5, rekonstruksi D·Q + R = (x − 3)(2x + 1) + 5 = 2x² − 5x + 2; latihan: dari hasil (x² + 3x + 2) ÷ (x + 1): tulis Q dan R, lalu periksa balik; dari hasil sintetis 4, 9, 23 dengan sisa 45 untuk pembagian oleh (x − 2): rekonstruksi P(x) lengkap lewat D·Q + R dan sebut derajat serta pimpinannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>verifikasi wajib untuk butir latihan berderajat ≥ 3; tanpa verifikasi, hasil dianggap belum final.</p>
@@ -841,7 +841,7 @@
   <p>prosedur keputusan: cocokkan derajat → pilih: langsung sederhanakan (monomial), Q = 0 (derajat rendah), atau siklus (panjang/sintetis).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: kerjakan: (6x⁴ − 3x²) ÷ 3x²; (x + 5) ÷ (x² + 1) → Q dan R-nya; tentukan apakah habis: (x² − 9) ÷ (x − 3) dan (x² − 9) ÷ (x + 4) — dua hasil berbeda, jelaskan sikapnya.</p>
+  <p>contoh terhitung: membagi polinomial berderajat lebih rendah (x + 2) oleh (x² − 1) memberi hasil bagi Q(x) = 0 dan sisa R(x) = x + 2; latihan: kerjakan: (6x⁴ − 3x²) ÷ 3x²; (x + 5) ÷ (x² + 1) → Q dan R-nya; tentukan apakah habis: (x² − 9) ÷ (x − 3) dan (x² − 9) ÷ (x + 4) — dua hasil berbeda, jelaskan sikapnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyederhanaan bentuk pecahan polinomial hanya menyangkut nilai, bukan pembagian polinomial sebagai operasi formal (pembagian formal di gelanggang → rumpun Gelanggang, Lapangan &amp; Galois).</p>
@@ -871,7 +871,7 @@
   <p>prosedur per butir: putuskan teknik → jalankan → tulis hasil → verifikasi balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x³ − 8, nilai P(2) = 8 − 8 = 0, jadi (x − 2) faktor dari P; latihan: enam butir: (x² − 7x + 10) ÷ (x − 2) [sintetis]; (3x³ + 5x − 1) ÷ (x + 2) [panjang; sertakan koefisien nol untuk pangkat yang absen]; (x³ − 8) ÷ (x − 2) [cek habis?]; (4x² − 1) ÷ (2x + 1) [pembagi non-monik]; (x + 3) ÷ (x − 1) [derajat rendah]; hasil sintetis 1, −2, k dengan sisa 7 untuk pembagi (x + 1) dan koefisien x pada P sebesar 3 → tentukan k dan tulis P(x) (kunci: k = 5, P(x) = x³ − x² + 3x + 12).</p>
+  <p>contoh terhitung: pembagian (6x³ − 5x² + 1) ÷ (2x − 1) memberi hasil bagi 3x² − x − ½ dengan sisa ½ karena (2x − 1)(3x² − x − ½) + ½ = 6x³ − 5x² + 1; latihan: enam butir: (x² − 7x + 10) ÷ (x − 2) [sintetis]; (3x³ + 5x − 1) ÷ (x + 2) [panjang; sertakan koefisien nol untuk pangkat yang absen]; (x³ − 8) ÷ (x − 2) [cek habis?]; (4x² − 1) ÷ (2x + 1) [pembagi non-monik]; (x + 3) ÷ (x − 1) [derajat rendah]; hasil sintetis 1, −2, k dengan sisa 7 untuk pembagi (x + 1) dan koefisien x pada P sebesar 3 → tentukan k dan tulis P(x) (kunci: k = 5, P(x) = x³ − x² + 3x + 12).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh pembagian dengan pembagi linear/kuadrat nyata; parameter real.</p>
@@ -908,7 +908,7 @@
   <p>rumus: sisa bagi P(x) oleh (x − c) = P(c); prosedur: tulis pembagi = x − c → ekstrak c → substitusikan → hasil itulah sisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: cari sisa: P(x) = x³ − 4x + 1 dibagi (x − 2) dan (x + 3); P(x) = 2x² + 3x − 5 dibagi (x − ½); verifikasi butir pertama dengan pembagian panjang (cocokkan angkanya).</p>
+  <p>contoh terhitung: sisa pembagian P(x) = x³ − 2x² + 4 oleh (x − 3) adalah P(3) = 27 − 18 + 4 = 13 tanpa perlu pembagian panjang; latihan: cari sisa: P(x) = x³ − 4x + 1 dibagi (x − 2) dan (x + 3); P(x) = 2x² + 3x − 5 dibagi (x − ½); verifikasi butir pertama dengan pembagian panjang (cocokkan angkanya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagi bentuk (x − c) persis; pembagi non-linear → tidak langsung (Bab 14B).</p>
@@ -941,13 +941,13 @@
   <p>prosedur bukti: tulis hubungan bagi → tentukan bentuk R → sub x = c → baca R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 3x − 4, nilai P(4) = 16 − 12 − 4 = 0, jadi (x − 4) faktor dari P; latihan: ikuti bukti: tunjukkan sisa bagi x³ + 1 oleh (x + 1) = P(−1); selesaikan pembuktian pada P(x) = 5x⁴ − 2x + 7 dengan (x − 10): apa P(10) dan mengapa Q tidak muncul di jawaban.</p>
+  <p>contoh terhitung: dari identitas P(x) = (x − c)Q(x) + R, substitusi x = c membuat suku (c − c)Q(c) lenyap menjadi 0 sehingga P(c) = R tepat sama dengan sisa; latihan: ikuti bukti: tunjukkan sisa bagi x³ + 1 oleh (x + 1) = P(−1); selesaikan pembuktian pada P(x) = 5x⁴ − 2x + 7 dengan (x − 10): apa P(10) dan mengapa Q tidak muncul di jawaban.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagi linear monik; bukti ditulis sebagai urutan alasan singkat (bukan formalisme gelanggang).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menghubungkan Bab 5A dengan Bab 6A. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.4.)</p>
+  <p>menghubungkan Bab 5A dengan Bab 6A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.4.</p>
 
   </details>
 
@@ -971,7 +971,7 @@
   <p>rumus: P(c) = 0 ⇔ (x − c) | P(x); prosedur: ekstrak c → hitung P(c) → simpulkan faktor / bukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x³ − 8, nilai P(2) = 8 − 8 = 0, jadi (x − 2) faktor dari P; latihan: uji apakah faktor: (x − 2) untuk x³ − 4x² + 4x; (x + 1) untuk x³ + 2x² + x; (x − 5) untuk x² − 3x − 10; tentukan c lalu hitung: apakah (x + ½) faktor dari 4x³ + 6x² + x − 1.</p>
+  <p>contoh terhitung: pada P(x) = x³ − 7x + 6, nilai P(2) = 8 − 14 + 6 = 0 sehingga (x − 2) pasti faktor dari P(x); latihan: uji apakah faktor: (x − 2) untuk x³ − 4x² + 4x; (x + 1) untuk x³ + 2x² + x; (x − 5) untuk x² − 3x − 10; tentukan c lalu hitung: apakah (x + ½) faktor dari 4x³ + 6x² + x − 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>faktor linear bentuk (x − c); faktor non-linear → bukti berantai (Bab 6E).</p>
@@ -1001,7 +1001,7 @@
   <p>prosedur: uji kandidat c → sintetis → tulis P = (x − c)·Q → lanjutkan pada Q → hasil akhir: hasil kali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>faktorkan bertahap: x³ − 4x² + x + 6 (diketahui (x − 2) faktor); x³ − 3x² − 4x + 12 (diketahui x = 2 dan x = −2 keduanya memenuhi — apa artinya); 2x³ − x² − 13x − 6 dengan kandidat c = 3.</p>
+  <p>contoh terhitung: diketahui (x + 1) faktor dari x³ − 2x² − 5x + 6 karena P(−1) = −1 − 2 + 5 + 6 ≠ 0 tidak memenuhi, sedangkan x = 1 memberi 1 − 2 − 5 + 6 = 0 sehingga dibagi (x − 1) menjadi (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2); latihan: faktorkan bertahap: x³ − 4x² + x + 6 (diketahui (x − 2) faktor); x³ − 3x² − 4x + 12 (diketahui x = 2 dan x = −2 keduanya memenuhi); 2x³ − x² − 13x − 6 dengan kandidat c = 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kandidat akar diberikan atau diuji ringan; kandidat sistematis → Bab 13.</p>
@@ -1061,7 +1061,7 @@
   <p>prosedur per butir: baca pertanyaan → pilih alur → hitung → verifikasi (kembalikan hasil kali).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: enam butir: (1) sisa x⁴ − 5x + 3 bagi (x + 2); (2) (x − 7) faktor dari x³ − 9x² + 23x − 15?; (3) faktorkan x³ + 6x² + 11x + 6 sepenuhnya (tiga kandidat kecil); (4) bila (x − 1) dan (x + 2) faktor dari x³ + ax² − 4x + b, tentukan a dan b; (5) P(x) = (x − 3)·Q(x) + 7 → berapa P(3); (6) sebutkan tanpa menghitung: maksimal berapa titik nol berbeda untuk derajat 5.</p>
+  <p>contoh terhitung: jika (x − 2) faktor dari P(x) = x³ + kx − 10, maka P(2) = 8 + 2k − 10 = 0 sehingga k = 1; latihan: enam butir: (1) sisa x⁴ − 5x + 3 bagi (x + 2); (2) (x − 7) faktor dari x³ − 9x² + 23x − 15?; (3) faktorkan x³ + 6x² + 11x + 6 sepenuhnya (tiga kandidat kecil); (4) bila (x − 1) dan (x + 2) faktor dari x³ + ax² − 4x + b, tentukan a dan b; (5) P(x) = (x − 3)·Q(x) + 7 → berapa P(3); (6) sebutkan tanpa menghitung: maksimal berapa titik nol berbeda untuk derajat 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh koefisien real; kandidat sistematis disimpan untuk Bab 13.</p>
@@ -1092,19 +1092,19 @@
   <p>definisi: c akar P ⇔ P(c) = 0; mengapa akar = penyelesaian P(x) = 0 (kaitkan dengan persamaan Buku 03 — objeknya sama, sudut pandangnya kini objek); menghitung P(c) substitusi (Buku 05 Bab 1A); akar nyata vs akar yang butuh bilangan lebih luas (Bab 15); menulis daftar akar dengan notasi {…}; akar 0: terjadi saat suku konstanta nol.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>akar (nol polinomial) — nilai c dengan P(c) = 0; himpunan akar mencatat setiap nilai berbeda sekali. Multiplicitas akar (pangkat faktor) m berarti P(x) = (x − c)^m Q(x), Q(c) ≠ 0, untuk polinomial P tak nol; m bilangan bulat positif. Penghitungan dengan multiplisitas mengulang c sebanyak m kali; pembahasan rinci pada Bab 7C. Awal pembahasan memakai bilangan real.</p>
+  <p>akar (nol polinomial) — nilai c dengan P(c) = 0; himpunan akar mencatat setiap nilai berbeda sekali. Multiplisitas akar (pangkat faktor) m berarti P(x) = (x − c)^m Q(x), Q(c) ≠ 0, untuk polinomial P tak nol; m bilangan bulat positif. Penghitungan dengan multiplisitas mengulang c sebanyak m kali; pembahasan rinci pada Bab 7C. Awal pembahasan memakai bilangan real.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur cari akar: bentuk rapi → substitusikan kandidat → cocokkan nol → daftarkan; atau faktorkan lalu baca dari hasil kali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan semua akar nyata: P(x) = x² − 9; P(x) = x(x − 2)(x + 5); P(x) = x² + 4 (tanpa akar nyata — tandai dulu, putuskan penuh setelah Bab 17); hitung P(−1) untuk P(x) = 2x³ − x lalu simpulkan akar atau bukan.</p>
+  <p>contoh terhitung: akar nyata dari P(x) = x(x − 3)(x + 2) diperoleh dengan menyamakan tiap faktor ke nol, yakni x = 0, x = 3, dan x = −2; latihan: tentukan semua akar nyata: P(x) = x² − 9; P(x) = x(x − 2)(x + 5); P(x) = x² + 4 (tanpa akar nyata — tandai dulu, putuskan penuh setelah Bab 17); hitung P(−1) untuk P(x) = 2x³ − x lalu simpulkan akar atau bukan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>nyata lebih dulu; keberadaan akar non-real → Bab 15–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai persamaan Buku 03 sebagai gerbang. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>memakai persamaan Buku 03 sebagai gerbang. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -1128,7 +1128,7 @@
   <p>rumus: akar {r₁…rₙ} → P(x) = aₙ(x − r₁)…(x − rₙ); prosedur: pilih arah → tulis → periksa derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar 2 dan 3 berjumlah 5 dan berkal 6, sesuai x² − 5x + 6 = (x − 2)(x − 3); latihan: tulis polinomial pimpinan 1 dengan akar 2, −1, 5; baca seluruh akar dari P(x) = −2(x + 4)²(x − 1); tentukan k bila k(x − 3)(x + 3) harus berkoefisien x² sebesar 6.</p>
+  <p>contoh terhitung: akar 2 dan 3 bersesuaian dengan faktor (x − 2) dan (x − 3), membentuk x² − 5x + 6 = (x − 2)(x − 3) (jumlah akar 5, hasil kali 6); latihan: tulis polinomial pimpinan 1 dengan akar 2, −1, 5; baca seluruh akar dari P(x) = −2(x + 4)²(x − 1); tentukan k bila k(x − 3)(x + 3) harus berkoefisien x² sebesar 6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>daftar akar lengkap (real dulu); daftar parsial → faktor parsial Bab 6D.</p>
@@ -1139,7 +1139,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Multiplicitas: akar yang berulang</h3></summary>
+  <summary><h3>C. Multiplisitas: akar yang berulang</h3></summary>
 
   <p><strong>Catatan:</strong> Sebuah nilai bisa menjadi nol polinomial lebih dari sekali — tanda persisnya adalah faktornya berpangkat lebih dari satu; dan pangkat itu (multiplisitas) menentukan berapa kali akar dihitung dalam jumlah akar nanti, sehingga kebiasaan "menyebut akar sekali meski berpangkat tiga" segera ditinggalkan.</p>
 
@@ -1158,13 +1158,13 @@
   <p>prosedur: baca bentuk terfaktor → ekstrak pangkat faktor → multiplisitas; atau bagi berulang sampai hasil bagi tak lagi nol di c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar 1 dan 4 berjumlah 5 dan berkal 4, sesuai x² − 5x + 4 = (x − 1)(x − 4); latihan: sebutkan seluruh akar beserta multiplisitasnya: (x − 1)²(x + 6); x³ − 3x² + 3x − 1 (faktorkan dulu, kenali bentuk hasil kali tiga faktor identik); dari dua pembagian sintetis bersisa nol di c = −1, simpulkan faktor (x + 1)² dan multiplisitas sedikitnya 2; jika hasil bagi terakhir tidak nol di −1, simpulkan multiplisitas tepat 2.</p>
+  <p>contoh terhitung: pada P(x) = (x − 1)³(x + 4), akar x = 1 bermultiplisitas 3 sedangkan x = −4 bermultiplisitas 1; latihan: sebutkan seluruh akar beserta multiplisitasnya: (x − 1)²(x + 6); x³ − 3x² + 3x − 1 (faktorkan dulu, kenali bentuk hasil kali tiga faktor identik); dari dua pembagian sintetis bersisa nol di c = −1, simpulkan faktor (x + 1)² dan multiplisitas sedikitnya 2; jika hasil bagi terakhir tidak nol di −1, simpulkan multiplisitas tepat 2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>multiplisitas dihitung pada faktor linear polinomial nyata; pembacaan bentuk lain → Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyiapkan penghitungan akar Bab 7D dan faktorisasi Bab 12. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.3.</p>
+  <p>menyiapkan penghitungan akar Bab 7D dan faktorisasi Bab 12. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -1188,7 +1188,7 @@
   <p>rumus: deg P = Σ pangkat seluruh faktor (nyata maupun belum); prosedur: identifikasi pangkat tiap faktor → jumlahkan → bandingkan derajat (selalu cocok!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar −2 dan 5 berjumlah 3 dan berkal −10, sesuai x² − 3x − 10 = (x + 2)(x − 5); latihan: hitung: jumlah akar nyata dan total dari (x − 2)³(x + 1)(x² + 9); dari x⁴ − 16 (faktorkan penuh dulu — berapa nyata, berapa total); tentukan pangkat k bila (x − 1)ᵏ membagi xᵏ − 1 (uji ringan).</p>
+  <p>contoh terhitung: polinomial P(x) = (x + 2)²(x² + 1) berderajat 4 memiliki 2 akar nyata (x = −2 bermultiplisitas 2) dan 4 akar total di ℂ; latihan: hitung: jumlah akar nyata dan total dari (x − 2)³(x + 1)(x² + 9); dari x⁴ − 16 (faktorkan penuh dulu — berapa nyata, berapa total); tentukan pangkat k bila (x − 1)ᵏ membagi xᵏ − 1 (uji ringan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembacaan "total" memakai kelengkapan akar yang dibuktikan Bab 17 — di sini cukup sebagai konsistensi derajat-faktor.</p>
@@ -1221,7 +1221,7 @@
   <p>rumus: pimpinan 1 derajat n: Σrᵢ = −aₙ₋₁; Πrᵢ = (−1)ⁿ·a₀; prosedur: tulis kanonik → baca koefisien → terapkan → evaluasi bentuk simetris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>untuk P(x) = x² − 5x + 6: baca jumlah &amp; hasil kali (tanpa mencari akar), lalu cocokkan dengan akar nyata; untuk x³ − 4x² + x − 12: baca tiga angka Vieta; jika r₁ + r₂ = 4 dan r₁r₂ = −1 → tulis polinomial kuadratnya (gerbang Bab 8B).</p>
+  <p>contoh terhitung: untuk P(x) = 2x³ − 6x² + 4x − 12, rumus Vieta memberi jumlah ketiga akar r₁ + r₂ + r₃ = −(−6)/2 = 3 dan hasil kali r₁r₂r₃ = −(−12)/2 = 6; latihan: untuk P(x) = x² − 5x + 6 baca jumlah dan hasil kali akar lalu cocokkan dengan akarnya; untuk x³ − 4x² + x − 12 baca tiga angka Vieta; jika r₁ + r₂ = 4 dan r₁r₂ = −1, tulis polinomial kuadratnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>rumus untuk kanonik pimpinan 1; pimpinan aₙ ≠ 1 → bagi dulu dengan aₙ (koefisien menjadi pecahan).</p>
@@ -1251,13 +1251,13 @@
   <p>prosedur per butir: kenali bentuk → pilih alat (baca/Vieta/pembagian) → hitung → cocokkan derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar 2 dan 3 berjumlah 5 dan berkal 6, sesuai x² − 5x + 6 = (x − 2)(x − 3); latihan: enam butir: (1) akar + multiplisitas dari (x + 2)²(x − 7)³; (2) tulis P pimpinan 3 dengan akar 0, 4; (3) nyatakan kembali akar dari x² + 9x + 20 tanpa rumus kuadrat; (4) jumlah nyata &amp; total untuk (x² + 1)(x − 5)²; (5) Vieta untuk 2x² − 6x + 4 (setelah pimpinan 1); (6) jika akar x² + px + q berjumlah 7 dan berbeda 1 → p dan q (bentuk sistem ringan).</p>
+  <p>contoh terhitung: pada P(x) = x² − 7x + 10, jumlah akar adalah 7 dan hasil kali akar adalah 10, cocok dengan akar 2 dan 5; latihan: enam butir: (1) akar + multiplisitas dari (x + 2)²(x − 7)³; (2) tulis P pimpinan 3 dengan akar 0, 4; (3) nyatakan kembali akar dari x² + 9x + 20 tanpa rumus kuadrat; (4) jumlah nyata &amp; total untuk (x² + 1)(x − 5)²; (5) Vieta untuk 2x² − 6x + 4 (setelah pimpinan 1); (6) jika akar x² + px + q berjumlah 7 dan berbeda 1 → p dan q (bentuk sistem ringan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>akar non-real nyatakan simbolis bila perlu; penuh baru setelah Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bab 8 membalik seluruh alat ini untuk menyusun polinomial. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.3.)</p>
+  <p>Bab 8 membalik seluruh alat ini untuk menyusun polinomial. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -1288,7 +1288,7 @@
   <p>prosedur: tulis faktor dari tiap akar → tentukan pangkat dari multiplisitas → pilih parameter → isi syarat → verifikasi derajat &amp; satu titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: susun: pimpinan 2 dengan akar −1, 3 (multiplisitas 2 untuk 3); derajat 3 dengan akar 0 dan 5, pimpinan bebas; semua polinomial derajat 2 dengan akar 4 dan −4 (apa bentuk paling umumnya).</p>
+  <p>contoh terhitung: polinomial berderajat 3 dengan koefisien pimpinan 2 serta akar −1, 1, dan 4 adalah P(x) = 2(x + 1)(x − 1)(x − 4); latihan: susun: pimpinan 2 dengan akar −1, 3 (multiplisitas 2 untuk 3); derajat 3 dengan akar 0 dan 5, pimpinan bebas; semua polinomial derajat 2 dengan akar 4 dan −4 (apa bentuk paling umumnya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>akar real dulu; akar non-real → konstruksi khusus setelah Bab 18.</p>
@@ -1318,7 +1318,7 @@
   <p>rumus: kuadrat: x² − Sx + P; kubik: x³ − Sx² + S₂x − P (S₂ = Σ pasangan); prosedur: identifikasi data → susun koefisien dengan tanda benar → (× aₙ bila perlu) → verifikasi maju.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis polinomial: akar berjumlah 5 dan berperkalian 6; kubik dengan Σr = 2, Σ pasangan = −3, Πr = 4; periksa hasil kuadrat Anda dengan mencari akarnya (akar nyata tentu ketemu).</p>
+  <p>contoh terhitung: polinomial kuadrat monik dengan jumlah akar 7 dan hasil kali 12 adalah x² − 7x + 12 = (x − 3)(x − 4); latihan: tulis polinomial dengan akar berjumlah 5 dan hasil kali 6; kubik dengan Σr = 2, Σ pasangan = −3, dan Πr = 4; periksa hasil kuadrat Anda dengan mencari akarnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>data berupa bilangan nyata; konjugat non-real menghasilkan koefisien nyata (Bab 18 menegaskan).</p>
@@ -1348,13 +1348,13 @@
   <p>prosedur: baca derajat yang disyaratkan → bila tidak ada, tulis bentuk umum berparameter dan jelaskan keluarga solusi → substitusikan tiap titik → selesaikan parameter → verifikasi balik ke semua titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan P berderajat ≤ 2 dengan P(0) = 1, P(1) = 4, P(−1) = 0; dari P(2) = 0 dan P(3) = 0 tanpa derajat, tulis keluarga P(x) = (x − 2)(x − 3)Q(x) dengan Q polinomial, lalu minta satu nilai tambahan bila satu jawaban dikehendaki; bila hanya P(1) = 5 yang diketahui untuk derajat 2 → sebutkan bentuk umum dan dua parameter bebasnya.</p>
+  <p>contoh terhitung: menentukan P(x) = ax² + bx + c dari P(0) = 2, P(1) = 5, dan P(−1) = 3 memberi c = 2, a + b + 2 = 5 (a + b = 3), serta a − b + 2 = 3 (a − b = 1), sehingga a = 2, b = 1, dan P(x) = 2x² + x + 2; latihan: tentukan P berderajat ≤ 2 dengan P(0) = 1, P(1) = 4, P(−1) = 0; dari P(2) = 0 dan P(3) = 0 tanpa derajat, tulis keluarga P(x) = (x − 2)(x − 3)Q(x); bila hanya P(1) = 5 diketahui untuk derajat 2, sebutkan bentuk umum dua parameter bebasnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>titik sebanyak parameter untuk solusi unik; lebih sedikit → solusi berparameter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai pencocokan Bab 2B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.</p>
+  <p>memakai pencocokan Bab 2B. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -1378,7 +1378,7 @@
   <p>prosedur: hitung parameter bentuk minimum → cocokkan dengan jumlah syarat → susun sistem → simpulkan status → tulis bentuk akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>putuskan status lalu susun: (1) derajat ≤ 1 dengan dua titik berbeda; (2) derajat ≤ 2 dengan dua titik; (3) derajat ≤ 2 dengan P(1) = 2 dan P(1) = 5 (baca pelan-pelan); (4) derajat ≤ 2 dengan tiga titik kolinear — kontradiksi atau ada?</p>
+  <p>contoh terhitung: tiga titik kolinear (0, 1), (1, 3), dan (2, 5) memenuhi garis linear 2x + 1 sehingga jika dipaksa berderajat tepat 2 akan menghasilkan a = 0 (gagal berderajat 2, hanya sah untuk derajat ≤ 2); latihan: putuskan status lalu susun: (1) derajat ≤ 1 dengan dua titik berbeda; (2) derajat ≤ 2 dengan dua titik; (3) derajat ≤ 2 dengan P(1) = 2 dan P(1) = 5; (4) derajat ≤ 2 dengan tiga titik kolinear.</p>
 
   <h4>Batas Cakupan</h4>
   <p>titik diberikan eksplisit; syarat implisit lain (pimpinan dll.) dihitung sebagai syarat tambahan.</p>
@@ -1408,13 +1408,13 @@
   <p>prosedur per butir: baca syarat → pilih jalur → susun → verifikasi → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: (1) akar 1, 2, 3 dengan pimpinan −1; (2) Σr = 0, Πr = −8 untuk kuadrat pimpinan 1; (3) P(−1) = 0, P(0) = 0, P(1) = 4 dengan derajat minimum; (4) derajat ≤ 2 dengan tiga titik (0,1), (1,3), (2,7) — kolinear atau tidak (apakah solusi ada?); (5) semua polinomial kuadrat dengan akar berjumlah 6 (berparameter apa saja).</p>
+  <p>contoh terhitung: polinomial kuadrat pimpinan −3 dengan akar 2 dan −5 adalah P(x) = −3(x − 2)(x + 5) = −3x² − 9x + 30; latihan: lima butir: (1) akar 1, 2, 3 dengan pimpinan −1; (2) Σr = 0, Πr = −8 untuk kuadrat pimpinan 1; (3) P(−1) = 0, P(0) = 0, P(1) = 4 berderajat minimum; (4) derajat ≤ 2 melalui (0,1), (1,3), (2,7); (5) semua polinomial kuadrat dengan akar berjumlah 6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh syarat real; konstruksi kompleks → Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup konstruksi; Bab 9 membuka faktorisasi sebagai alat bongkar. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.)</p>
+  <p>menutup konstruksi; Bab 9 membuka faktorisasi sebagai alat bongkar. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -1445,7 +1445,7 @@
   <p>prosedur: bentuk kanonik → tarik faktor bersama → kenali pola → ulangi pada tiap faktor → kembangkan untuk verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: tulis kembali sebagai hasil kali lalu verifikasi: x² + 5x + 6; 2x² − 8; tunjukkan (x + 3)(x + 4) dan x² + 7x + 12 adalah dua arah satu bentuk; faktorkan x³ + 2x² + x lalu kembangkan hasilnya.</p>
+  <p>contoh terhitung: memfaktorkan x² − 16 menjadi (x − 4)(x + 4) dan memverifikasi balik dengan mengalikan (x − 4)(x + 4) = x² + 4x − 4x − 16 = x² − 16; latihan: tulis kembali sebagai hasil kali lalu verifikasi: x² + 5x + 6; 2x² − 8; tunjukkan (x + 3)(x + 4) dan x² + 7x + 12 adalah dua arah satu bentuk; faktorkan x³ + 2x² + x lalu kembangkan hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>real; berhenti bila tak terfaktor real (bukan berarti gagal).</p>
@@ -1475,7 +1475,7 @@
   <p>P(x) = g·x^m Σᵢ aᵢ′x^{kᵢ−m}. Gabungkan suku sejenis → tentukan g dan m → bagi setiap suku → tulis faktor di luar kurung → kembangkan balik. Contoh 4x³ − 6x² = 2x²(2x − 3). Menarik −g·x^m juga sah jika semua tanda di dalam dibalik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>faktorkan 4x³ − 6x² = 2x²(2x − 3); x⁴ − 2x³ + x² = x²(x² − 2x + 1), lalu periksa pola sisa; −8x³ + 12x² − 4x = −4x(2x² − 3x + 1); 6x² + 9x − 15 = 3(2x² + 3x − 5). Untuk −x² + 5x − 7, jelaskan pilihan menarik −1 tanpa mengklaim faktor variabel bersama.</p>
+  <p>contoh terhitung: menarik faktor persekutuan terbesar dari 6x³ − 9x² + 3x menghasilkan 3x(2x² − 3x + 1); latihan: faktorkan 4x³ − 6x²; x⁴ − 2x³ + x²; −8x³ + 12x² − 4x; 6x² + 9x − 15; serta jelaskan pilihan menarik −1 pada −x² + 5x − 7 tanpa mengklaim faktor variabel bersama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>polinomial satu variabel berkoefisien bulat, bukan polinomial nol; FPB diterapkan pada koefisien tak nol. Faktor bersama dikeluarkan sebelum pola lain; koefisien rasional dapat dibawa ke bulat dengan penyebut bersama.</p>
@@ -1508,7 +1508,7 @@
   <p>monik: x² + px + q = (x + a)(x + b) jika a + b = p dan ab = q. Nonmonik: cari r + s = B, rs = AC → Ax² + rx + sx + C → kelompokkan faktor. Contoh 2x² + 7x + 3: AC = 6, r = 6, s = 1 → 2x² + 6x + x + 3 → 2x(x + 3) + (x + 3) → (2x + 1)(x + 3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: faktorkan x² + 7x + 12; x² − 5x + 6; x² − 9 (pola selisih kuadrat, subbab D); x² − 4x + 4; 2x² + 7x + 3 (gunakan prosedur AC di atas).</p>
+  <p>contoh terhitung: pada 2x² + 5x + 2, metode AC mencari dua bilangan berjumlah 5 dan hasil kali 2·2 = 4 (yakni 4 dan 1), menghasilkan 2x² + 4x + x + 2 = (2x + 1)(x + 2); latihan: faktorkan x² + 7x + 12; x² − 5x + 6; x² − 9 (pola selisih kuadrat, subbab D); x² − 4x + 4; 2x² + 7x + 3 (gunakan prosedur AC di atas).</p>
 
   <h4>Batas Cakupan</h4>
   <p>akar rasional dulu; tak ketemu pasangan → tandai (Bab 12 menyediakan kandidat sistematis). Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.</p>
@@ -1538,13 +1538,13 @@
   <p>rumus: a² − b² = (a − b)(a + b); a² ± 2ab + b² = (a ± b)²; prosedur: tulis sebagai beda dua persegi → faktorkan → cek apakah tiap faktor bisa lagi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x² − 8 = 2(x − 2)(x + 2), terbukti dengan membuka 2(x² − 4); latihan: faktorkan: 9x² − 25; x⁴ − 16x² (tarik x² dulu, baru beda kuadrat); x² − 6x + 9; 4x² + 12x + 9; tunjukkan x² + 9 tidak terfaktor nyata dengan memeriksa D.</p>
+  <p>contoh terhitung: bentuk 16x² − 9 = (4x)² − 3² difaktorkan sebagai beda kuadrat (4x − 3)(4x + 3), sedangkan x² + 8x + 16 = (x + 4)²; latihan: faktorkan: 9x² − 25; x⁴ − 16x² (tarik x² dulu, baru beda kuadrat); x² − 6x + 9; 4x² + 12x + 9; tunjukkan x² + 9 tidak terfaktor nyata dengan memeriksa D.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya pola dua langkah; bentuk empat suku → Bab 10A. Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyempurnakan tinjau Buku 02–03. (Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.)</p>
+  <p>menyempurnakan tinjau Buku 02–03. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.</p>
 
   </details>
 
@@ -1568,7 +1568,7 @@
   <p>prosedur per butir: tarik → pola → ulangi cek → selesai bila semua faktor final → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: faktorkan sampai tuntas: 2x³ − 8x; x⁴ − 5x² + 4; 3x³ − 12x² + 12x; −x⁴ + 16 (arah tanda dulu); x³ − 4x (dua langkah: tarik x dulu, baru pola berikutnya).</p>
+  <p>contoh terhitung: memfaktorkan 3x³ − 27x dilakukan dua tahap: tarik FPB 3x menjadi 3x(x² − 9), lalu uraikan beda kuadrat menjadi 3x(x − 3)(x + 3); latihan: faktorkan sampai tuntas: 2x³ − 8x; x⁴ − 5x² + 4; 3x³ − 12x² + 12x; −x⁴ + 16 (arah tanda dulu); x³ − 4x (dua langkah: tarik x dulu, baru pola berikutnya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>berhenti bila faktor tersisa tak terfaktor nyata (tulis demikian); kelanjutan kuadrat tersisa → rumus akar bila perlu.</p>
@@ -1598,7 +1598,7 @@
   <p>prosedur per butir: jalur baku → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 49 − x² = -(x - 7)·(x + 7); latihan: enam butir: x² + 9x + 20; 12x³ − 18x²; −2x² + 8; x⁴ − 10x² + 25 (bentuk apa — kelipatan pola); 6x³ + 9x² − 6x.</p>
+  <p>contoh terhitung: bentuk 49 − x² = (7 − x)(7 + x) = −(x − 7)(x + 7), terbukti bila dikalikan kembali menjadi 49 − x²; latihan: enam butir: x² + 9x + 20; 12x³ − 18x²; −2x² + 8; x⁴ − 10x² + 25 (bentuk apa — kelipatan pola); 6x³ + 9x² − 6x.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk satu variabel nyata; pola khas berderajat tinggi → Bab 10.</p>
@@ -1635,7 +1635,7 @@
   <p>pola: ac + bc + ad + bd = (a + b)(c + d); prosedur: kelompokkan → tarik per kelompok → tarik kembar → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: faktorkan: x³ + x² + 2x + 2; ax + ay + bx + by (bentuk umum); 3x³ − 6x² + 5x − 10; ubah urutan dulu bila perlu: x³ + 3x² + 4x + 12.</p>
+  <p>contoh terhitung: mengelompokkan x³ + 2x² + 5x + 10 menjadi x²(x + 2) + 5(x + 2) menghasilkan faktor bersama (x + 2)(x² + 5); latihan: faktorkan: x³ + x² + 2x + 2; ax + ay + bx + by (bentuk umum); 3x³ − 6x² + 5x − 10; ubah urutan dulu bila perlu: x³ + 3x² + 4x + 12.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pola 2+2 utama; pengelompokan lain boleh dicoba bila 2+2 gagal.</p>
@@ -1665,7 +1665,7 @@
   <p>prosedur: gagal 2+2 → coba urutan lain → coba sisip ±kx → kelompokkan → tarik kembar → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: dari f(x) = x², fungsi g(x) = (x − 1)² + 2 berpuncak di (1, 2): geser 1 ke kanan dan 2 ke atas; latihan: faktorkan dengan atur ulang: x³ + 2x² + 3x + 6 (coba geser pasangan suku sebelum dikelompokkan); 2x³ + x² + 6x + 3 (pilih kelompok yang memberi faktor kembar); tulis ulang 4x² + 4x − x − 1 bila suku telah dipisah lalu faktorkan.</p>
+  <p>contoh terhitung: pada x³ − 6 + 3x − 2x², atur ulang menjadi x³ − 2x² + 3x − 6 = x²(x − 2) + 3(x − 2) = (x − 2)(x² + 3); latihan: faktorkan dengan atur ulang: x³ + 2x² + 3x + 6 (coba geser pasangan suku sebelum dikelompokkan); 2x³ + x² + 6x + 3 (pilih kelompok yang memberi faktor kembar); tulis ulang 4x² + 4x − x − 1 bila suku telah dipisah lalu faktorkan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>sisipan hanya untuk memunculkan pola; bentuk yang tetap gagal → tandai tak terfaktor (mis. cek D bila menyisakan kuadrat).</p>
@@ -1695,13 +1695,13 @@
   <p>rumus: a³ ∓ b³ = (a ∓ b)(a² ± ab + b²); prosedur: ekstrak a dan b → pasang identitas → cek sisa kuadratnya D → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: : x³ − 27 = (x - 3)·(x^2 + 3·x + 9); latihan: 8x³ + 1; 64x³ − 125; x³ + 8x² + 16x (tarik dulu — bukan identitas kubik polos, uji kemampuan memilih).</p>
+  <p>contoh terhitung: selisih pangkat kubik x³ − 27 = (x − 3)(x² + 3x + 9), terbukti dengan mengalikan balik x³ + 3x² + 9x − 3x² − 9x − 27 = x³ − 27; latihan: 8x³ + 1; 64x³ − 125; x³ + 8x² + 16x (tarik dulu — bukan identitas kubik polos, uji kemampuan memilih).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat tiga langsung; pangkat lebih tinggi → subbab D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>identitas khas Buku 02 dibaca ulang sebagai alat faktorisasi. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.)</p>
+  <p>identitas khas Buku 02 dibaca ulang sebagai alat faktorisasi. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
 
   </details>
 
@@ -1725,7 +1725,7 @@
   <p>rumus: aⁿ − bⁿ = (a − b)·(…); aⁿ + bⁿ (n ganjil) = (a + b)·(…); prosedur: tulis sebagai pangkat → tarik faktor wajib → sisa: faktorkan lagi bila memungkinkan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>faktorkan: x⁵ − 32; x³ + 64 (64 = 4³ → cocok identitas jumlah); x⁶ − 64 (dua jalur: beda kuadrat dulu atau pola pangkat — bandingkan hasilnya); x⁴ + 4x² + 4 (kenali bentuknya, lalu pastikan faktor sisanya final).</p>
+  <p>contoh terhitung: memfaktorkan x⁴ − 16 lewat beda kuadrat bertahap menghasilkan (x² − 4)(x² + 4) = (x − 2)(x + 2)(x² + 4); latihan: faktorkan: x⁵ − 32; x³ + 64; x⁶ − 64 (dua jalur: beda kuadrat dulu atau selisih kubik dulu); x⁴ + 4x² + 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>faktor sisa boleh dibiarkan non-linear bila D kurang dari 0; faktor sisa kuadrat dengan D ≥ 0 → faktorkan penuh.</p>
@@ -1755,7 +1755,7 @@
   <p>prosedur: tulis ax²ᵐ + bxᵐ + c → y = xᵐ → faktorkan → y-substitusi balik → cek D tiap faktor → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x² − 8 = 2(x − 2)(x + 2), terbukti dengan membuka 2(x² − 4); latihan: faktorkan: x⁴ − 13x² + 36; x⁴ − 5x² + 4 (butir yang sama pada Bab 9E; sekarang gunakan y = x² dan bandingkan kedua jalan); x⁶ − 7x³ + 10; 16x⁴ − 81 (dua jalur: beda kuadrat dua kali ATAU bentuk y — pilih &amp; jelaskan).</p>
+  <p>contoh terhitung: substitusi y = x² mengubah x⁴ − 10x² + 9 menjadi y² − 10y + 9 = (y − 1)(y − 9) = (x − 1)(x + 1)(x − 3)(x + 3); latihan: faktorkan: x⁴ − 13x² + 36; x⁴ − 5x² + 4 (butir yang sama pada Bab 9E; sekarang gunakan y = x² dan bandingkan kedua jalan); x⁶ − 7x³ + 10; 16x⁴ − 81 (dua jalur: beda kuadrat dua kali ATAU bentuk y — pilih &amp; jelaskan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>bentuk Ax^{2m} + Bx^m + C untuk m bulat positif; m dapat genap atau ganjil, misalnya m = 2 atau 3. Ini faktorisasi identitas, bukan penyelesaian y yang bebas dari batas rentang saat dikembalikan menjadi x.</p>
@@ -1785,7 +1785,7 @@
   <p>prosedur per butir: identifikasi bentuk → pilih teknik → jalankan → cek D sisa → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 3x − 4, nilai P(4) = 16 − 12 − 4 = 0, jadi (x − 4) faktor dari P; latihan: enam butir: 2x³ + 6x² + 4x + 12; x³ − x² − 4x + 4 (kelompokkan dua-dua lalu cek faktor kembar); x³ − 8x² + 16x (tarik dulu, baru pola berikutnya); x⁴ − 81; x³ + 125; x⁴ + 4x² + 4 (dari kuadrat sempurna — pastikan faktor sisanya sudah final).</p>
+  <p>contoh terhitung: pada 8x³ + 27 = (2x)³ + 3³, rumus jumlah kubik memberi (2x + 3)(4x² − 6x + 9); latihan: enam butir: 2x³ + 6x² + 4x + 12; x³ − x² − 4x + 4 (kelompokkan dua-dua lalu cek faktor kembar); x³ − 8x² + 16x (tarik dulu, baru pola berikutnya); x⁴ − 81; x³ + 125; x⁴ + 4x² + 4 (dari kuadrat sempurna — pastikan faktor sisanya sudah final).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk nyata; faktor sisanya yang tak terfaktor ditulis apa adanya.</p>
@@ -1822,7 +1822,7 @@
   <p>prosedur: (1) cari satu akar nyata; (2) bagi; (3) tulis rantai; (4) ulangi pada hasil bagi; (5) tutup sisa kuadrat/linier.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: faktorkan penuh dengan alur ini: x³ − 6x² + 11x − 6 (mulai dari kandidat kecil); x³ + 3x² − 4x − 12 (pola kelompoknya memperlihatkan satu akar nyata).</p>
+  <p>contoh terhitung: pada x³ − 2x² − x + 2, uji x = 1 memberi 1 − 2 − 1 + 2 = 0 sehingga dibagi (x − 1) menjadi (x − 1)(x² − x − 2) = (x − 1)(x − 2)(x + 1); latihan: faktorkan penuh dengan alur ini: x³ − 6x² + 11x − 6 (mulai dari kandidat kecil); x³ + 3x² − 4x − 12 (pola kelompoknya memperlihatkan satu akar nyata).</p>
 
   <h4>Batas Cakupan</h4>
   <p>selalu ada satu kandidat yang ketemu pada latihan buku; kandidat sistematis → Bab 12.</p>
@@ -1852,13 +1852,13 @@
   <p>prosedur: bagi P dengan (x − c) → uji hasil bagi di c → bagi lagi bila nol → tulis pangkat dari jumlah pembagian berhasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>faktorkan dengan pembagian ganda: x³ + 3x² + 3x + 1 (coba c = −1); x⁴ − 4x³ + 6x² − 4x + 1 (uji c = 1, lalu uji hasil bagi di titik yang sama sebelum melanjutkan); sebutkan pangkat (x − 2) pada x⁴ − 8x³ + 24x² − 32x + 16 (hitung berapa kali pembagian ganda dibutuhkan).</p>
+  <p>contoh terhitung: pada x³ − 3x² + 3x − 1, pembagian sintetis di c = 1 memberi hasil bagi x² − 2x + 1 bersisa 0, lalu dibagi (x − 1) lagi memberi (x − 1) bersisa 0 sehingga terfaktor menjadi (x − 1)³; latihan: faktorkan dengan pembagian ganda: x³ + 3x² + 3x + 1 (c = −1); x⁴ − 4x³ + 6x² − 4x + 1 (c = 1); sebutkan pangkat (x − 2) pada x⁴ − 8x³ + 24x² − 32x + 16.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya akar nyata; multiplisitas akar non-real → Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pendalaman multiplisitas Bab 7C. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.)</p>
+  <p>pendalaman multiplisitas Bab 7C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.</p>
 
   </details>
 
@@ -1882,7 +1882,7 @@
   <p>prosedur: daftar akar + multiplisitas → tulis linear berpangkat → sisa kuadrat → cek D → kalikan pimpinan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: tulis faktorisasi real penuh: P berderajat 4 dengan akar 1, 1, −3, −3 dan pimpinan 2; x³ − x² − x + 1 (akar 1 muncul dua kali — buktikan lewat pembagian ganda); P(x) = (x − 4)(x² + 9) — lanjutkan sampai kriteria berhenti terpenuhi.</p>
+  <p>contoh terhitung: polinomial berderajat 3 dengan akar −2 (multiplisitas 2) dan 5 serta pimpinan 3 adalah 3(x + 2)²(x − 5); latihan: tulis faktorisasi real penuh: P berderajat 4 dengan akar 1, 1, −3, −3 dan pimpinan 2; x³ − x² − x + 1 (akar 1 muncul dua kali — buktikan lewat pembagian ganda); P(x) = (x − 4)(x² + 9) — lanjutkan sampai kriteria berhenti terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>real; notasi akar non-real ditunda ke Bab 15–17.</p>
@@ -1912,7 +1912,7 @@
   <p>prosedur: periksa derajat tiap faktor → untuk tiap sisa kuadrat: hitung D → D ≥ 0: lanjut; D kurang dari 0: berhenti + catat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x² − 8 = 2(x − 2)(x + 2), terbukti dengan membuka 2(x² − 4); latihan: putuskan sudah tuntas atau belum: (x − 2)²(x² + 5); (x − 2)²(x² − 5); (x + 1)(x² + x + 1) (hitung D-nya dulu, baru simpulkan); perbaiki faktorisasi setengah jadi: (x³ − x) ditulis (x − 1)(x² + x + 1) — cek apakah hasil kalinya kembali persis.</p>
+  <p>contoh terhitung: faktorisasi (x − 1)(x² + 2x + 5) sudah tuntas di ℝ karena diskriminan x² + 2x + 5 adalah D = 4 − 20 = −16 kurang dari 0; latihan: putuskan sudah tuntas atau belum: (x − 2)²(x² + 5); (x − 2)²(x² − 5); (x + 1)(x² + x + 1) (hitung D-nya dulu, baru simpulkan); perbaiki faktorisasi setengah jadi: (x³ − x) ditulis (x − 1)(x² + x + 1) — cek apakah hasil kalinya kembali persis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kriteria berlaku untuk faktorisasi di atas bilangan real.</p>
@@ -1942,7 +1942,7 @@
   <p>prosedur per butir: pilih pintu masuk → putaran temu-bagi → tutup D → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: lima butir: x³ − 2x² − x + 2 (grouping kecil dulu boleh); x³ − 3x² − 4x + 12 (±1 keduanya gagal — lanjut ke kandidat berikutnya); x⁴ − 5x² + 4 (empat akar nyata — faktorkan total); x³ + 2x² + 2x + 1 (tentukan titik berhentinya); x³ − 9x² + 27x − 27 (kenali bentuknya sekali lihat).</p>
+  <p>contoh terhitung: menguji x = −1 pada x³ + x² + x + 1 memberi 0, lalu pembagian sintetis menyisakan (x + 1)(x² + 1) yang final di ℝ karena D = −4 kurang dari 0; latihan: lima butir: x³ − 2x² − x + 2 (grouping kecil dulu boleh); x³ − 3x² − 4x + 12 (±1 keduanya gagal — lanjut ke kandidat berikutnya); x⁴ − 5x² + 4 (empat akar nyata — faktorkan total); x³ + 2x² + 2x + 1 (tentukan titik berhentinya); x³ − 9x² + 27x − 27 (kenali bentuknya sekali lihat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>kandidat kecil (±1, ±2, pembilang-penyebut) cukup; kandidat sistematis penuh → Bab 12.</p>
@@ -1979,13 +1979,13 @@
   <p>prosedur persiapan: pindahkan semua suku ke satu sisi → kalikan KPK penyebut (bila perlu) → pastikan pimpinan &amp; konstanta non-nol → lanjut ke teorema.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = (x + 1)/(x − 1) memberi f(2) = 3 dan tidak terdefinisi pada x = 1; latihan: susun bentuk baku: ½x² − ⅓x + ¼ = 0 (kalikan berapa); mengapa x³ − 2x² + ½x − 1 belum layak masuk teorema; sebutkan dua alasan cepat bila konstanta = 0 (langsung saja apa).</p>
+  <p>contoh terhitung: polinomial pecahan koefisien ⅔x³ − ½x + ⅙ dinormalisasi dengan mengalikan KPK penyebut 6 menjadi 4x³ − 3x + 1 agar berkoefisien bulat sebelum memakai Teorema Akar Rasional; latihan: susun bentuk baku: ½x² − ⅓x + ¼ = 0 (kalikan berapa); mengapa x³ − 2x² + ½x − 1 belum layak masuk teorema; sebutkan dua alasan cepat bila konstanta = 0 (langsung saja apa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien bulat setelah normalisasi; akar rasional nyata (real).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai kandidat kecil Bab 11 sebagai kasus khusus. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>memakai kandidat kecil Bab 11 sebagai kasus khusus. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -2009,7 +2009,7 @@
   <p>rumus: akar rasional ⇒ p ∈ faktor(a₀), q ∈ faktor(aₙ); prosedur: daftar faktor a₀ → daftar faktor aₙ → bentuk ± p/q terpotong → uji satu per satu (Bab 12C).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 4/x memberi f(2) = 2 dan tidak terdefinisi pada x = 0; latihan: tulis daftar kandidat untuk: x³ − 6x² + 11x − 6; 2x³ + 3x² − 11x − 6; 6x² − 5x − 6 (daftar lengkapnya, lalu faktorkan penuh); mengapa 3/2 bukan kandidat untuk x³ − 4x² + 5x − 6 (penyebut 2 tidak membagi pimpinan 1).</p>
+  <p>contoh terhitung: untuk 2x³ − 3x² − 8x + 12, pembagi konstanta 12 (±1, ±2, ±3, ±4, ±6, ±12) dibagi pembagi pimpinan 2 (±1, ±2) memberi kandidat ±1, ±2, ±3, ±4, ±6, ±12, ±½, ±3/2; latihan: tulis daftar kandidat untuk: x³ − 6x² + 11x − 6; 2x³ + 3x² − 11x − 6; 6x² − 5x − 6 (daftar lengkapnya, lalu faktorkan penuh); mengapa 3/2 bukan kandidat untuk x³ − 4x² + 5x − 6 (penyebut 2 tidak membagi pimpinan 1).</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien bulat; teorema tidak menjamin keberadaan akar rasional (bisa nol kandidatnya).</p>
@@ -2042,7 +2042,7 @@
   <p>prosedur: buat daftar → uji dari yang mudah → sintetis → 0: lanjut faktorkan hasil bagi; ≠0: catat gagal → kandidat berikutnya → saat sisa kuadrat: pakai rumus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = (x − 2)/(x + 3) memberi f(1) = −1/4 dan tidak terdefinisi pada x = −3; latihan: faktorkan dengan daftar: 2x³ + 3x² − 11x − 6 sepenuhnya (mulai dari ±1 — keduanya gagal, catat lalu lanjutkan); x³ − 2x² − 5x + 6 (tiga akar nyata — habiskan daftar).</p>
+  <p>contoh terhitung: pada 2x³ + x² − 5x + 2, uji kandidat c = ½ lewat sintetis [2, 1, −5, 2] memberi hasil bagi 2x² + 2x − 4 bersisa 0, lalu difaktorkan menjadi (2x − 1)(x + 2)(x − 1); latihan: faktorkan dengan daftar: 2x³ + 3x² − 11x − 6 sepenuhnya (mulai dari ±1 — keduanya gagal, catat lalu lanjutkan); x³ − 2x² − 5x + 6 (tiga akar nyata — habiskan daftar).</p>
 
   <h4>Batas Cakupan</h4>
   <p>daftar dibuat ulang untuk hasil bagi tiap putaran; menguji tidak perlu berurutan mutlak, hanya tercatat.</p>
@@ -2072,7 +2072,7 @@
   <p>prosedur: cek jumlah koefisien → cek pimpinan → susun daftar sesuai kasus → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>manfaatkan pola: x³ + 2x² − 5x + 2 (jumlahkan koefisiennya — bila nol, x = 1 langsung teruji); 2x³ − x² + 6x − 3 (coba kelompokkan dulu, bandingkan kecepatannya dengan daftar penuh); kubik pimpinan 1 dengan konstanta 6 → tulis daftar kandidatnya saja, lalu uji dua yang paling mungkin. Bantah klaim "tanda berselang-seling menutup akar positif" dengan P(x) = x³ − 4x² + 5x − 2 = (x − 1)²(x − 2): P(1) = 0, V = 3 dan ada tiga akar positif bila dihitung dengan multiplisitas. Bandingkan x³ + 2x² + 5x + 2 dengan V = 0.</p>
+  <p>contoh terhitung: pada P(x) = x³ − 4x² + 5x − 2, jumlah koefisien 1 − 4 + 5 − 2 = 0 memastikan x = 1 adalah akar; pembagian sintetis berlanjut memberi (x − 1)²(x − 2); latihan: manfaatkan pola pada x³ + 2x² − 5x + 2; 2x³ − x² + 6x − 3 (grouping vs daftar penuh); tulis daftar kandidat kubik monik berkonstanta 6 lalu uji dua kandidat; bandingkan variasi tanda x³ + 2x² + 5x + 2 (V = 0).</p>
 
   <h4>Batas Cakupan</h4>
   <p>teorema akar rasional berlaku untuk koefisien bulat dan kandidat pecahan paling sederhana; aturan Descartes hanya membatasi banyak akar positif, bukan menentukan nilainya. Tidak ada kandidat positif yang dilewati hanya karena tanda berselang-seling.</p>
@@ -2102,7 +2102,7 @@
   <p>prosedur: uji seluruh kandidat → catat hasilnya → simpulkan → faktorkan apa yang sah → tulis alasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = (x + 1)/(x − 1) memberi f(2) = 3 dan tidak terdefinisi pada x = 1; latihan: untuk x³ − 3x + 1 (kandidat: ±1 — keduanya gagal): tulis simpulan yang benar; bandingkan dengan x³ − x + 1; tentukan langkah terakhir sah: x⁴ + 1 (semua kandidat ±1 gagal — apa yang bisa ditulis, apa yang tidak).</p>
+  <p>contoh terhitung: untuk x³ + x − 1, daftar kandidat rasionalnya hanya ±1; uji P(1) = 1 ≠ 0 dan P(−1) = −3 ≠ 0 membuktikan seluruh kandidat gagal, sehingga x³ + x − 1 tidak memiliki akar rasional; latihan: untuk x³ − 3x + 1 (kandidat: ±1 — keduanya gagal): tulis simpulan yang benar; bandingkan dengan x³ − x + 1; tentukan langkah terakhir sah: x⁴ + 1 (semua kandidat ±1 gagal — apa yang bisa ditulis, apa yang tidak).</p>
 
   <h4>Batas Cakupan</h4>
   <p>setelah seluruh kandidat rasional diuji dan gagal, simpulan hanya tidak ada akar rasional. Rumus diskriminan b² − 4ac yang dipakai di sini hanya untuk faktor kuadrat; teorema dasar polinomial menjamin akar di ℂ bagi polinomial nonkonstan, bukan akar real. Jangan menyimpulkan keberadaan akar real irasional dari kegagalan kandidat saja.</p>
@@ -2132,13 +2132,13 @@
   <p>prosedur per butir: bentuk baku → daftar → uji → lanjut → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 4/x memberi f(2) = 2 dan tidak terdefinisi pada x = 0; latihan: enam butir: (1) daftar kandidat 4x³ − 8x² − x + 2; (2) faktorkan penuh 2x³ − x² − 13x − 6 (kandidat 3 pernah bekerja di Bab 6F — ulangi jalurnya); (3) 3x² − 4x + 1 tanpa metode rumus — daftar lalu uji; (4) x³ + x + 1 — tulis daftarnya lalu simpulkan setelah habis; (5) normalisasi ½x³ − x + ½ lalu daftar; (6) tulis langkah lengkap memfaktorkan x³ − x² − 4x + 4 lewat daftar (cocokkan dengan grouping Bab 10).</p>
+  <p>contoh terhitung: menormalisasi ¼x³ − x² + ¾x − ½ dengan mengalikan 4 memberi x³ − 4x² + 3x − 2 berdaftar kandidat rasional ±1, ±2; latihan: enam butir: (1) daftar kandidat 4x³ − 8x² − x + 2; (2) faktorkan penuh 2x³ − x² − 13x − 6 (kandidat 3 pernah bekerja di Bab 6F — ulangi jalurnya); (3) 3x² − 4x + 1 tanpa metode rumus — daftar lalu uji; (4) x³ + x + 1 — tulis daftarnya lalu simpulkan setelah habis; (5) normalisasi ½x³ − x + ½ lalu daftar; (6) tulis langkah lengkap memfaktorkan x³ − x² − 4x + 4 lewat daftar (cocokkan dengan grouping Bab 10).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh koefisien setelah normalisasi bilangan bulat; akar irasional tidak dicari eksplisit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup kandidat; Bab 13 menggabungkan seluruh strategi mencari akar. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.)</p>
+  <p>menutup kandidat; Bab 13 menggabungkan seluruh strategi mencari akar. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.</p>
 
   </details>
 
@@ -2169,7 +2169,7 @@
   <p>prosedur: baca ciri → cocokkan ke empat pintu → jalankan → bila gagal → pindah pintu berikutnya → tutup dengan kriteria berhenti Bab 11D.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: tentukan pintu masuk (belum menyelesaikan penuh): x³ + 2x² − 5x + 6 (perhatikan jumlah koefisiennya); 4x³ − 4x² − 7x − 3 (mulai dari daftar kandidat); x³ − 5x² + 10x − 8 dengan keterangan (x − 2)² faktor; x³ + ax² − 4x + b dengan dua akar diketahui.</p>
+  <p>contoh terhitung: melihat x³ − 5x² + 4x langsung menyarankan tarik faktor bersama x(x² − 5x + 4) = x(x − 1)(x − 4) tanpa perlu daftar Teorema Akar Rasional; latihan: tentukan pintu masuk (belum menyelesaikan penuh): x³ + 2x² − 5x + 6 (perhatikan jumlah koefisiennya); 4x³ − 4x² − 7x − 3 (mulai dari daftar kandidat); x³ − 5x² + 10x − 8 dengan keterangan (x − 2)² faktor; x³ + ax² − 4x + b dengan dua akar diketahui.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh pintu sudah diajarkan di Bab 6–12; kunci memilih ada di ciri soal, bukan di hafalan.</p>
@@ -2199,7 +2199,7 @@
   <p>prosedur: tulis P(c) = 0 → masukkan c → kumpulkan parameter → selesaikan → verifikasi substitusi ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan parameter: P(x) = x³ + kx² − 4x + 6 dengan P(−1) = 0; P(x) = ax² − 3x + 4 memiliki akar x = 2; P(x) = x³ − 4x + m dengan (x − 2) faktor; bila (x − 1) dan (x + 3) keduanya faktor dari x³ + ax² + bx − 3, cari a dan b.</p>
+  <p>contoh terhitung: agar (x − 2) menjadi faktor dari P(x) = x³ + kx² − 5x + 2, syarat P(2) = 8 + 4k − 10 + 2 = 0 menghasilkan 4k = 0 sehingga k = 0; latihan: tentukan parameter: P(x) = x³ + kx² − 4x + 6 dengan P(−1) = 0; P(x) = ax² − 3x + 4 berakar x = 2; P(x) = x³ − 4x + m dengan (x − 2) faktor; bila (x − 1) dan (x + 3) faktor dari x³ + ax² + bx − 3, cari a dan b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>"merupakan akar" selalu berarti P(c) = 0 (bukan P(c) ≠ 0); parameter real.</p>
@@ -2229,7 +2229,7 @@
   <p>prosedur: daftar slot → sintetis tiap akar diketahui → tangani sisa → rekap jumlah → cocokkan derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar 1 dan 4 berjumlah 5 dan berkal 4, sesuai x² − 5x + 4 = (x − 1)(x − 4); latihan: (1) P(x) = x⁴ + x³ − x² + x − 2 dengan faktor (x − 1)(x + 2): bagi dan faktorkan sisanya (x² + 1); (2) kubik monik berakar 1 dan 3 dengan koefisien x² sebesar −9: tentukan akar ketiga (kunci: 5); (3) P(x) = x⁴ − 9x³ + 23x² − 15x berakar 1 dan 3: bagi dua kali dan faktorkan sisa kuadratnya (kunci: akar lain 0 dan 5).</p>
+  <p>contoh terhitung: kubik monik berakar 1 dan 2 dengan koefisien x² sebesar −7 mempunyai jumlah akar r₁ + r₂ + r₃ = 7 (Vieta), sehingga akar ketiganya adalah 7 − 1 − 2 = 4; latihan: (1) P(x) = x⁴ + x³ − x² + x − 2 dengan faktor (x − 1)(x + 2): bagi dan faktorkan sisanya (x² + 1); (2) kubik monik berakar 1 dan 3 dengan koefisien x² sebesar −9: tentukan akar ketiga (kunci: 5); (3) P(x) = x⁴ − 9x³ + 23x² − 15x berakar 1 dan 3: bagi dua kali dan faktorkan sisa kuadratnya (kunci: akar lain 0 dan 5).</p>
 
   <h4>Batas Cakupan</h4>
   <p>data benar (konsisten derajat); bila data melampaui derajat → kontradiksi, tandai.</p>
@@ -2259,7 +2259,7 @@
   <p>prosedur: uji akar → bagi → uji hasil bagi → ulangi sampai gagal → hitung pangkat → sisakan slot → tutup sisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x³ − 8, nilai P(2) = 8 − 8 = 0, jadi (x − 2) faktor dari P; latihan: dari data "x = 2 akar" pada x⁴ − 6x³ + 12x² − 8x: buktikan pangkatnya dan tulis faktorisasi penuh; derajat 5 dengan akar −1 berpangkat 2 dan akar 4 → berapa slot tersisa dan apa bentuk faktor terakhir.</p>
+  <p>contoh terhitung: jika x = −1 akar ganda dari x³ + 4x² + 5x + 2, dua kali pembagian sintetis di c = −1 menyisakan (x + 2) sehingga faktorisasinya (x + 1)²(x + 2); latihan: dari data "x = 2 akar" pada x⁴ − 6x³ + 12x² − 8x: buktikan pangkatnya dan tulis faktorisasi penuh; derajat 5 dengan akar −1 berpangkat 2 dan akar 4 → berapa slot tersisa dan apa bentuk faktor terakhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya klaim pangkat yang terbukti pembagian yang ditulis.</p>
@@ -2289,13 +2289,13 @@
   <p>prosedur: susun daftar → terapkan pola tanda → uji berurutan → alih ke rumus bila sisa kuadrat → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: hematkan pencarian: x³ − 2x² − 5x + 6 (pola mana yang menolong lebih dulu); 3x³ − 4x² + 6x − 8 (kelompokkan dulu boleh — bandingkan jumlah uji); 2x³ + 9x² + 12x + 5 (semua tanda positif — apa artinya untuk urutan uji).</p>
+  <p>contoh terhitung: pada 2x³ + 5x² + 7x + 3 semua koefisiennya bertanda positif sehingga mustahil memiliki akar positif; pengujian cukup difokuskan pada kandidat negatif; latihan: hematkan pencarian: x³ − 2x² − 5x + 6 (pola mana yang menolong lebih dulu); 3x³ − 4x² + 6x − 8 (kelompokkan dulu boleh — bandingkan jumlah uji); 2x³ + 9x² + 12x + 5 (semua tanda positif — apa artinya untuk urutan uji).</p>
 
   <h4>Batas Cakupan</h4>
   <p>penghematan hanya mempercepat; daftar tetap dinyatakan habis untuk simpulan tanpa-akar-rasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pendalaman Bab 12C–D. (Sumber: OpenStax, College Algebra 2e (2021), §5.4.)</p>
+  <p>pendalaman Bab 12C–D. Sumber: OpenStax, College Algebra 2e (2021), §5.4.</p>
 
   </details>
 
@@ -2319,7 +2319,7 @@
   <p>prosedur per butir: pilih pintu → jalankan alur → rekap → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m dan satu data tambahan → k dan m.</p>
+  <p>contoh terhitung: pada x⁴ − 10x² + 9, mengenali pola kuadratik y = x² langsung memfaktorkan (x² − 1)(x² − 9) = (x − 1)(x + 1)(x − 3)(x + 3) lebih cepat daripada uji sintetis satu per satu; latihan: enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m dan satu data tambahan → k dan m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh butir dapat diselesaikan dengan alat Bab 6–13; non-real ditunda ke Bab 16–17.</p>
@@ -2356,7 +2356,7 @@
   <p>rumus: i² = −1; i³ = −i; i⁴ = 1 (siklus dipakai berulang); prosedur penulisan: semua bentuk akhir → a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: sebutkan mengapa tak ada real dengan kuadrat −1; hitung: i⁵, i⁷, i^(10) (pakai siklus empat); tentukan mana yang terdefinisi sebagai bilangan baru: 3 + 2i, √−4 (tulis dalam bentuk baru).</p>
+  <p>contoh terhitung: persamaan x² + 9 = 0 tidak memiliki akar real karena x² ≥ 0 untuk setiap x ∈ ℝ, tetapi di ℂ memiliki solusi x = ±3i dengan i² = −1; latihan: sebutkan mengapa tak ada real dengan kuadrat −1; hitung: i⁵, i⁷, i^(10) (pakai siklus empat); tentukan mana yang terdefinisi sebagai bilangan baru: 3 + 2i, √−4 (tulis dalam bentuk baru).</p>
 
   <h4>Batas Cakupan</h4>
   <p>a dan b selalu real; kuadrat akar negatif ditulis 2i (bukan +2i salah tanda).</p>
@@ -2369,7 +2369,7 @@
   <details>
   <summary><h3>B. Bentuk a + bi dan bagian-bagiannya</h3></summary>
 
-  <p><strong>Catatan:</strong> Setiap bilangan kompleks ditulis dalam satu bentuk baku a + bi — dengan nama bagian yang tidak boleh tertukar: a bagian real dan b bagian imaginer murni (b, bukan bi) — dan seluruh operasi berikutnya hanyalah permainan menata dua bagian ini.</p>
+  <p><strong>Catatan:</strong> Setiap bilangan kompleks ditulis dalam satu bentuk baku a + bi — dengan nama bagian yang tidak boleh tertukar: a bagian real dan b bagian imajiner murni (b, bukan bi) — dan seluruh operasi berikutnya hanyalah permainan menata dua bagian ini.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2377,16 +2377,16 @@
   <p>Pembaca menulis bilangan kompleks dalam bentuk standar dan menyebutkan bagiannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>bentuk: z = a + bi; bagian real Re z = a; bagian imaginer Im z = b (sebuah bilangan real, bukan bi); kasus murni: bi (a = 0), real (b = 0); menyederhanakan √−9 menjadi 3i; menata ekspresi menjadi a + bi (langkah dasar seluruh bab); bilangan kompleks identik bila kedua bagiannya sama (subbab C).</p>
+  <p>bentuk: z = a + bi; bagian real Re z = a; bagian imajiner Im z = b (sebuah bilangan real, bukan bi); kasus murni: bi (a = 0), real (b = 0); menyederhanakan √−9 menjadi 3i; menata ekspresi menjadi a + bi (langkah dasar seluruh bab); bilangan kompleks identik bila kedua bagiannya sama (subbab C).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>bentuk standar a + bi; bagian real / bagian imaginer.</p>
+  <p>bentuk standar a + bi; bagian real / bagian imajiner.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: keluarkan i dari semua akar negatif → kelompokkan bagian real dan imaginer → tulis a + bi.</p>
+  <p>prosedur: keluarkan i dari semua akar negatif → kelompokkan bagian real dan imajiner → tulis a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4 − i) − (1 + 2i) = 3 − 3i, dan i³ = −i; latihan: tulis dalam bentuk a + bi: 4 − √−25; (3i)(2i); −7 + √−16; sebutkan Re dan Im dari z = −5 + 2i; ubah (2 + 3i) + (6 − i) menjadi satu bentuk.</p>
+  <p>contoh terhitung: bilangan z = 4 − √−25 ditulis dalam bentuk baku a + bi sebagai 4 − 5i dengan bagian real Re(z) = 4 dan bagian imajiner Im(z) = −5; latihan: tulis dalam bentuk a + bi: 4 − √−25; (3i)(2i); −7 + √−16; sebutkan Re dan Im dari z = −5 + 2i; ubah (2 + 3i) + (6 − i) menjadi satu bentuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>akar negatif hanya di bawah radikal konstanta; bentuk akhir selalu a + bi.</p>
@@ -2395,14 +2395,14 @@
   <p>bekal operasi Bab 14D–E. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>menyebut bagian imaginer bilangan z = a + bi sebagai "bi" — yang benar Im z = b (bilangan real itu sendiri); saat mencari parameter dari kesetaraan, 2yi = 4i dibandingkan lewat b = 4 → y = 2, bukan membandingkan 2y dengan 4i.</p>
+  <p>menyebut bagian imajiner bilangan z = a + bi sebagai "bi" — yang benar Im z = b (bilangan real itu sendiri); saat mencari parameter dari kesetaraan, 2yi = 4i dibandingkan lewat b = 4 → y = 2, bukan membandingkan 2y dengan 4i.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Kesetaraan dan sifat tidak-urut</h3></summary>
 
-  <p><strong>Catatan:</strong> Dua aturan dasar dipasang di sini supaya tidak salah di kemudian hari: dua bilangan kompleks sama KALAU DAN HANYA KALAU bagian real dan imaginer masing-masing sama; dan bilangan kompleks TIDAK bisa dibandingkan lebih besar-kurangnya — "5 + 2i lebih besar dari 3 + 4i" bukan pernyataan yang sah, hanya nilai mutlaknya yang masih bisa dibandingkan (Bab 15).</p>
+  <p><strong>Catatan:</strong> Dua aturan dasar dipasang di sini supaya tidak salah di kemudian hari: dua bilangan kompleks sama KALAU DAN HANYA KALAU bagian real dan imajiner masing-masing sama; dan bilangan kompleks TIDAK bisa dibandingkan lebih besar-kurangnya — "5 + 2i lebih besar dari 3 + 4i" bukan pernyataan yang sah, hanya nilai mutlaknya yang masih bisa dibandingkan (Bab 15).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2416,23 +2416,23 @@
   <p>kesetaraan kompleks; sifat tidak-urut; domain pertidaksamaan tetap real.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: a + bi = c + di ⇔ (a = c ∧ b = d); prosedur: samakan bagian real dengan real, imaginer dengan imaginer → parameter.</p>
+  <p>rumus: a + bi = c + di ⇔ (a = c ∧ b = d); prosedur: samakan bagian real dengan real, imajiner dengan imajiner → parameter.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan x dan y: (3x − 1) + 2yi = 7 + 4i; sebutkan mengapa 3 + 4i tidak dapat dinyatakan lebih besar dari 2 + 5i; cari seluruh bilangan z = a + bi dengan sifat z = −z.</p>
+  <p>contoh terhitung: kesetaraan (2x + 1) + (y − 3)i = 7 + 2i menyamakan bagian real 2x + 1 = 7 (x = 3) dan imajiner y − 3 = 2 (y = 5); latihan: tentukan x dan y dari (3x − 1) + 2yi = 7 + 4i; sebutkan mengapa 3 + 4i tidak dapat dinyatakan lebih besar dari 2 + 5i; cari seluruh bilangan z = a + bi dengan sifat z = −z.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesetaraan hanya alat yang sah di sini; pembanding besar-kecil → lewat modulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup fondasi sebelum operasi. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.1.</p>
+  <p>menutup fondasi sebelum operasi. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
   <details>
   <summary><h3>D. Penjumlahan dan pengurangan</h3></summary>
 
-  <p><strong>Catatan:</strong> Operasi pertama pada bilangan kompleks tidak menyentuh i sama sekali: bagian real dijumlah dengan bagian real, bagian imaginer dengan bagian imaginer — pengelompokan dua komponen ini membuat kompleks terasa persis seperti menata pasangan bilangan biasa, asalkan penulisan selalu berbentuk a + bi terlebih dulu.</p>
+  <p><strong>Catatan:</strong> Operasi pertama pada bilangan kompleks tidak menyentuh i sama sekali: bagian real dijumlah dengan bagian real, bagian imajiner dengan bagian imajiner — pengelompokan dua komponen ini membuat kompleks terasa persis seperti menata pasangan bilangan biasa, asalkan penulisan selalu berbentuk a + bi terlebih dulu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2440,29 +2440,29 @@
   <p>Pembaca menjumlahkan dan mengurangkan bilangan kompleks dengan mengelompokkan per bagian.</p>
 
   <h4>Poin bahasan</h4>
-  <p>(a + bi) ± (c + di) = (a ± c) + (b ± d)i; syarat: kedua suku sudah bentuk a + bi; pengurangan: sebar minus ke seluruh suku kanan (kaidah lama tetap!); kasus suku imaginer habis → hasil real; komutatif dan asosiatif tetap berlaku; menyederhanakan bentuk yang belum rapi lebih dulu.</p>
+  <p>(a + bi) ± (c + di) = (a ± c) + (b ± d)i; syarat: kedua suku sudah bentuk a + bi; pengurangan: sebar minus ke seluruh suku kanan (kaidah lama tetap!); kasus suku imajiner habis → hasil real; komutatif dan asosiatif tetap berlaku; menyederhanakan bentuk yang belum rapi lebih dulu.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>penjumlahan kompleks — penjumlahan komponen real dan imajiner secara terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: (a + bi) + (c + di) = (a + c) + (b + d)i; prosedur: tulis bentuk standar → kelompokkan real dan imaginer → susun hasil a + bi.</p>
+  <p>rumus: (a + bi) + (c + di) = (a + c) + (b + d)i; prosedur: tulis bentuk standar → kelompokkan real dan imajiner → susun hasil a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (1 + i)(1 − i) = 1 − i² = 2; latihan: hitung: (3 + 2i) + (5 − 7i); (4 − i) − (2 + 3i); (6 + i) − 6 − i (hasilnya apa — uji kelengkapan); (2 + i) + (3 − i) + (−5 + 4i).</p>
+  <p>contoh terhitung: menghitung (5 − 2i) − (3 + 4i) = (5 − 3) + (−2 − 4)i = 2 − 6i dengan menjumlah-kurangkan bagian real dan imajiner terpisah; latihan: hitung: (3 + 2i) + (5 − 7i); (4 − i) − (2 + 3i); (6 + i) − 6 − i (hasilnya apa — uji kelengkapan); (2 + i) + (3 − i) + (−5 + 4i).</p>
 
   <h4>Batas Cakupan</h4>
   <p>belum ada perkalian di sini; seluruh bentuk akhir a + bi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>operasi dasar Bab 3 diterapkan terpisah pada komponen real dan imajiner. (Sumber: OpenStax, College Algebra 2e (2021), §2.4.)</p>
+  <p>operasi dasar Bab 3 diterapkan terpisah pada komponen real dan imajiner. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Perkalian dan kuadrat unit imajiner</h3></summary>
 
-  <p><strong>Catatan:</strong> Perkalian kompleks memakai distributif lama, tetapi seluruh keunikannya berpusat pada satu langkah: setiap kali i × i muncul, ia berubah menjadi −1 — dan begitu disadari, (a + bi)(c + di) selalu runtuh ke bentuk real + imaginer yang rapi tanpa aturan tambahan apa pun.</p>
+  <p><strong>Catatan:</strong> Perkalian kompleks memakai distributif lama, tetapi seluruh keunikannya berpusat pada satu langkah: setiap kali i × i muncul, ia berubah menjadi −1 — dan begitu disadari, (a + bi)(c + di) selalu runtuh ke bentuk real + imajiner yang rapi tanpa aturan tambahan apa pun.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2479,7 +2479,7 @@
   <p>rumus: (a + bi)(c + di) = (ac − bd) + (ad + bc)i; prosedur: sebar empat suku → gabungkan i² jadi −1 → kelompokkan dua bagian → a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: hitung: (2 + 3i)(4 − i); (3i)(−2i); (1 + i)²; (5 − 2i)(5 + 2i) (hasilnya nyata — catat sifatnya); cari bentuk z = a + bi dengan z² bernilai real (bagian imaginer mana yang harus hilang).</p>
+  <p>contoh terhitung: mengalikan (3 + 2i)(1 − 4i) = 3 − 12i + 2i − 8i² = 3 − 10i + 8 = 11 − 10i karena i² = −1; latihan: hitung: (2 + 3i)(4 − i); (3i)(−2i); (1 + i)²; (5 − 2i)(5 + 2i) (hasilnya nyata — catat sifatnya); cari bentuk z = a + bi dengan z² bernilai real (bagian imajiner mana yang harus hilang).</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien real; pembagian → Bab 15.</p>
@@ -2509,13 +2509,13 @@
   <p>prosedur: kuadratkan → sebar → i² → kelompokkan → (opsional) i^n via sisa 4 → a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4 − i) − (1 + 2i) = 3 − 3i, dan i³ = −i; latihan: hitung: (2 + i)² − 3(1 − i); (1 + i)(1 − i) + 2i³; i²⁰²⁶ (gunakan sisa bagi 4); (3 − 2i)(1 + i) + (4 + i)(2 − i).</p>
+  <p>contoh terhitung: menyederhanakan i²⁵ menggunakan sisa bagi 25 mod 4 = 1 memberi i²⁵ = (i⁴)⁶·i¹ = 1⁶·i = i; latihan: hitung: (2 + i)² − 3(1 − i); (1 + i)(1 − i) + 2i³; i²⁰²⁶ (gunakan sisa bagi 4); (3 − 2i)(1 + i) + (4 + i)(2 − i).</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua bentuk diakhiri a + bi; pembagian bertanda pecahan → Bab 15C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup aritmetika; Bab 15 menambahkan konjugat, modulus, dan pembagian. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.1.</p>
+  <p>menutup aritmetika; Bab 15 menambahkan konjugat, modulus, dan pembagian. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
@@ -2530,7 +2530,7 @@
   <p>Pembaca menuntaskan enam butir latihan operasi kompleks tanpa kehilangan langkah di tengah rangkaian.</p>
 
   <h4>Poin bahasan</h4>
-  <p>urutan kerja: (1) tulis semua suku a + bi; (2) kuadrat lebih dulu bila ada pangkat; (3) sebar perkalian; (4) kelompokkan real dan imaginer; (5) i² → −1, i^n → siklus; verifikasi: substitusi bilangan real sederhana (misalnya 0) ke ekspresi awal dan hasil akhir harus selaras; menemukan kesalahan tanda pada pengurangan sebagai titik rawan utama.</p>
+  <p>urutan kerja: (1) tulis semua suku a + bi; (2) kuadrat lebih dulu bila ada pangkat; (3) sebar perkalian; (4) kelompokkan real dan imajiner; (5) i² → −1, i^n → siklus; verifikasi: substitusi bilangan real sederhana (misalnya 0) ke ekspresi awal dan hasil akhir harus selaras; menemukan kesalahan tanda pada pengurangan sebagai titik rawan utama.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>seluruh perangkat Bab 14A–F; kriteria selesai: bentuk a + bi rapi + verifikasi selaras.</p>
@@ -2539,7 +2539,7 @@
   <p>prosedur: baca urutan → eksekusi per langkah → kelompokkan → verifikasi titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: (1) (7 − 3i) + (−2 + 9i) − (4 − i); (2) (2 − i)(3 + 2i) − (5 + i); (3) (1 − i)³; (4) −3(2 − 4i) + (6 + 2i)(1 + i); (5) i⁴⁷ + i⁴⁸ + i⁴⁹; (6) bila (2 + i)(x + yi) = 5 + 5i, cari pasangan (x, y) lewat kesetaraan bagian.</p>
+  <p>contoh terhitung: pada (1 + 2i)(x + yi) = 5, pengembangan memberi (x − 2y) + (2x + y)i = 5 + 0i sehingga x = 1 dan y = −2; latihan: enam butir: (1) (7 − 3i) + (−2 + 9i) − (4 − i); (2) (2 − i)(3 + 2i) − (5 + i); (3) (1 − i)³; (4) −3(2 − 4i) + (6 + 2i)(1 + i); (5) i⁴⁷ + i⁴⁸ + i⁴⁹; (6) bila (2 + i)(x + yi) = 5 + 5i, cari pasangan (x, y).</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanpa pembagian pecahan; kesetaraan butir (6) memakai Bab 14C.</p>
@@ -2559,7 +2559,7 @@
   <details>
   <summary><h3>A. Konjugat dan identitas z·z̄</h3></summary>
 
-  <p><strong>Catatan:</strong> Konjugat z = a + bi didefinisikan dengan membalik tanda bagian imaginer saja menjadi a − bi — dan seluruh kekuatannya terkumpul pada satu identitas: hasil kali sebuah bilangan dengan konjugatnya selalu real dan tidak negatif (a² + b²), inilah "penyihir" yang akan menetralkan bagian imaginer di setiap penyebut.</p>
+  <p><strong>Catatan:</strong> Konjugat z = a + bi didefinisikan dengan membalik tanda bagian imajiner saja menjadi a − bi — dan seluruh kekuatannya terkumpul pada satu identitas: hasil kali sebuah bilangan dengan konjugatnya selalu real dan tidak negatif (a² + b²), inilah "penyihir" yang akan menetralkan bagian imajiner di setiap penyebut.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2567,7 +2567,7 @@
   <p>Pembaca menuliskan konjugat dan memakai identitas hasil-kali-konjugat.</p>
 
   <h4>Poin bahasan</h4>
-  <p>definisi: z = a + bi → z̄ = a − bi; sifat simetris: konjugat konjugat kembali z; (z̄)‾ = z; hasil kali: z·z̄ = a² + b² (bagian imaginer saling meniadakan, i² → −1); hasil selalu real dan ≥ 0; konjugat penjumlahan dan perkalian (ringan): (z₁ + z₂)‾ = z₁‾ + z₂‾; konjugat bilangan real = dirinya sendiri; kasus bilangan murni: (bi)‾ = −bi → hasil kali = b².</p>
+  <p>definisi: z = a + bi → z̄ = a − bi; sifat simetris: konjugat konjugat kembali z; (z̄)‾ = z; hasil kali: z·z̄ = a² + b² (bagian imajiner saling meniadakan, i² → −1); hasil selalu real dan ≥ 0; konjugat penjumlahan dan perkalian (ringan): (z₁ + z₂)‾ = z₁‾ + z₂‾; konjugat bilangan real = dirinya sendiri; kasus bilangan murni: (bi)‾ = −bi → hasil kali = b².</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>konjugat bilangan kompleks (z̄); identitas norma-z.</p>
@@ -2576,10 +2576,10 @@
   <p>rumus: z·z̄ = (a + bi)(a − bi) = a² + b²; prosedur tulis konjugat: ganti tanda bi (bukan a!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis konjugat: 4 − 7i; −2i; 3; hitung z·z̄ untuk z = 1 + i; buktikan langkah demi langkah: (2 + 3i)(2 − 3i) = 13; tunjukkan lebih dulu konjugat dari −5 + i, baru kalikan.</p>
+  <p>contoh terhitung: konjugat dari z = 3 − 4i adalah z̄ = 3 + 4i, dan hasil kalinya z·z̄ = (3 − 4i)(3 + 4i) = 9 + 16 = 25 (selalu bilangan real taknegatif); latihan: tulis konjugat dari 4 − 7i, −2i, dan 3; hitung z·z̄ untuk z = 1 + i; buktikan (2 + 3i)(2 − 3i) = 13; kalikan −5 + i dengan konjugatnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>a dan b real; konjugat hanya membalik tanda bagian imaginer.</p>
+  <p>a dan b real; konjugat hanya membalik tanda bagian imajiner.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai perkalian Bab 14E; berlanjut ke pembagian Bab 15C. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
@@ -2603,23 +2603,23 @@
   <p>modulus bilangan kompleks; jarak ke asal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: |a + bi| = √(a² + b²); |z₁z₂| = |z₁||z₂|; prosedur: kotak bagian real + kotak bagian imaginer → jumlah → akar → sederhanakan.</p>
+  <p>rumus: |a + bi| = √(a² + b²); |z₁z₂| = |z₁||z₂|; prosedur: kotak bagian real + kotak bagian imajiner → jumlah → akar → sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (1 + i)(1 − i) = 1 − i² = 2; latihan: hitung: |3 − 4i|; |−5i|; |1 − i|; tentukan pasangan dengan modulus sama: 3 + 4i dan manakah −3 − 4i (bandingkan); selesaikan |z| = 5 dengan z = x + 3i (cari x real, awas tanda).</p>
+  <p>contoh terhitung: modulus dari z = 5 − 12i adalah |z| = √(5² + (−12)²) = √(25 + 144) = √169 = 13 sebagai jarak ke titik asal; latihan: hitung: |3 − 4i|; |−5i|; |1 − i|; tentukan pasangan dengan modulus sama: 3 + 4i dan manakah −3 − 4i (bandingkan); selesaikan |z| = 5 dengan z = x + 3i (cari x real, awas tanda).</p>
 
   <h4>Batas Cakupan</h4>
   <p>perbandingan hanya pada nilai modulus; akar kuadrat real non-negatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menjawab kebutuhan pembanding Bab 14C; dasar rumus divisi (Bab 15C). Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>menjawab kebutuhan pembanding Bab 14C; dasar rumus divisi (Bab 15C). Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
   <details>
   <summary><h3>C. Pembagian lewat konjugat penyebut</h3></summary>
 
-  <p><strong>Catatan:</strong> Seluruh teknik pembagian kompleks berdiri di atas satu kalimat: kalikan pembilang DAN penyebut dengan konjugat penyebut — penyebutnya berubah menjadi a² + b² yang real, lalu pecahan tinggal dibagi per bagian; tidak ada aturan lain, hanya ketelitian membagi dua suku bagian real dan bagian imaginer.</p>
+  <p><strong>Catatan:</strong> Seluruh teknik pembagian kompleks berdiri di atas satu kalimat: kalikan pembilang DAN penyebut dengan konjugat penyebut — penyebutnya berubah menjadi a² + b² yang real, lalu pecahan tinggal dibagi per bagian; tidak ada aturan lain, hanya ketelitian membagi dua suku bagian real dan bagian imajiner.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2627,7 +2627,7 @@
   <p>Pembaca membagi dua bilangan kompleks sampai bentuk a + bi yang rapi.</p>
 
   <h4>Poin bahasan</h4>
-  <p>prosedur: (a + bi)/(c + di) → × (c − di)/(c − di) → penyebut jadi c² + d²; membagi SELURUH pembilang oleh penyebut real (dua-duanya!); kasus penyebut real murni → langsung tanpa konjugat; kasus hasil bagi berupa bilangan real (bagian imaginer bernilai nol) — sering muncul pada soal tertentu; pemeriksaan: hasil × penyebut asli = pembilang asli.</p>
+  <p>prosedur: (a + bi)/(c + di) → × (c − di)/(c − di) → penyebut jadi c² + d²; membagi SELURUH pembilang oleh penyebut real (dua-duanya!); kasus penyebut real murni → langsung tanpa konjugat; kasus hasil bagi berupa bilangan real (bagian imajiner bernilai nol) — sering muncul pada soal tertentu; pemeriksaan: hasil × penyebut asli = pembilang asli.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>pembagian kompleks; normalisasi penyebut.</p>
@@ -2636,13 +2636,13 @@
   <p>rumus: (a + bi)/(c + di) = [(a + bi)(c − di)]/(c² + d²); prosedur: kali konjugat → ekspansi → bagikan per bagian → a + bi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: hitung (3 + 2i)/(1 − i) = 1/2 + 5i/2; (5 − i)/(2i) = −1/2 − 5i/2; tentukan (4 + 2i)/(2 − 2i) dan periksa apakah hasilnya real (hasilnya 1/2 + 3i/2, bukan real); pemeriksaan balik: kalikan hasil dengan penyebut awal.</p>
+  <p>contoh terhitung: membagi (4 + 2i)/(1 + i) dengan mengali konjugat penyebut (1 − i)/(1 − i) menghasilkan (4 − 4i + 2i − 2i²)/(1 − i²) = (6 − 2i)/2 = 3 − i; latihan: hitung (3 + 2i)/(1 − i) = 1/2 + 5i/2; (5 − i)/(2i) = −1/2 − 5i/2; tentukan (4 + 2i)/(2 − 2i) dan periksa apakah hasilnya real (hasilnya 1/2 + 3i/2, bukan real); pemeriksaan balik: kalikan hasil dengan penyebut awal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut ≠ 0 (bila 0 → pecahan tak terdefinisi); seluruh hasil akhir a + bi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 15A dan operasi Bab 14. (Sumber: OpenStax, College Algebra 2e (2021), §2.5.)</p>
+  <p>memakai Bab 15A dan operasi Bab 14. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
 
   </details>
 
@@ -2657,7 +2657,7 @@
   <p>Pembaca memadukan konjugat, modulus, dan pembagian pada soal campuran.</p>
 
   <h4>Poin bahasan</h4>
-  <p>ringkasan sifat: (z₁ + z₂)‾ = z₁‾ + z₂‾; (z₁z₂)‾ = z₁‾z₂‾; |z₁z₂| = |z₁||z₂|; kasus |z| = 1 → z·z̄ = 1 → z̄ = 1/z (dipakai, bukan dihafal); menebak sifat hasil sebelum dihitung penuh (real atau imaginer); verifikasi selalu: hasil × penyebut; menutup butir dengan bentuk a + bi atau simpulan real.</p>
+  <p>ringkasan sifat: (z₁ + z₂)‾ = z₁‾ + z₂‾; (z₁z₂)‾ = z₁‾z₂‾; |z₁z₂| = |z₁||z₂|; kasus |z| = 1 → z·z̄ = 1 → z̄ = 1/z (dipakai, bukan dihafal); menebak sifat hasil sebelum dihitung penuh (real atau imajiner); verifikasi selalu: hasil × penyebut; menutup butir dengan bentuk a + bi atau simpulan real.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kumpulan sifat konjugat-modulus; kasus satu-modulus.</p>
@@ -2666,7 +2666,7 @@
   <p>rumus: (z₁ + z₂)‾ = z₁‾ + z₂‾; (z₁z₂)‾ = z₁‾z₂‾; |z| = 1 ⇔ z·z̄ = 1; prosedur soal campuran: kenali sifat → pilih jalan terpendek → eksekusi → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tanpa hitung penuh: tebak bagian real/imaginer dari (1 + i)²/(2i)² — lalu buktikan; buktikan: (z₁/z₂)‾ = z₁‾/z₂‾ untuk satu contoh bilangan; hitung penuh: (1 + 2i)/(3 − i) + (2 − i)‾; selesaikan: z·z̄ = 13 dengan Im z = −2 (ada dua solusi — catat keduanya).</p>
+  <p>contoh terhitung: karena |z₁·z₂| = |z₁|·|z₂|, modulus dari (3 + 4i)(1 − i) langsung dihitung sebagai √(9 + 16)·√(1 + 1) = 5√2; latihan: tebak lalu buktikan bagian real/imajiner dari (1 + i)²/(2i)²; buktikan (z₁/z₂)̄ = z₁̄/z₂̄ dengan satu contoh; hitung (1 + 2i)/(3 − i) + (2 − i)̄; selesaikan z·z̄ = 13 dengan Im z = −2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh sifat berlaku untuk bilangan kompleks mana pun; pembagian butir divalidasi ulang.</p>
@@ -2696,13 +2696,13 @@
   <p>prosedur: pilih alat → eksekusi → bentuk akhir → verifikasi hasil × penyebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: (1) tulis konjugat dan modulus dari −7 + 24i (modulusnya bernilai bulat — buktikan lewat hitungan); (2) hitung (8 + 6i)/(3 − i) sampai a + bi; (3) buktikan (1 + i)/(1 − i) bernilai imajiner murni; (4) bila z = 2 − i, hitung z̄ + 1/z; (5) bandingkan mana yang lebih besar: |3 − 4i| atau |1 + 7i| (tentukan lewat nilai modulusnya); (6) cari bilangan z yang memenuhi z‾ = 3 − 2i, lalu hitung konjugat dari hasilnya.</p>
+  <p>contoh terhitung: bila z = 3 + 4i, maka z̄ + 1/z = (3 − 4i) + (3 − 4i)/25 = 78/25 − 104i/25; latihan: enam butir: (1) tulis konjugat dan modulus −7 + 24i; (2) hitung (8 + 6i)/(3 − i); (3) buktikan (1 + i)/(1 − i) imajiner murni; (4) bila z = 2 − i, hitung z̄ + 1/z; (5) bandingkan |3 − 4i| dan |1 + 7i|; (6) cari z yang memenuhi z̄ = 3 − 2i lalu hitung konjugatnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut ≠ 0; perbandingan besar-kecil hanya lewat modulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup alat kompleks; Bab 16 memakai konsep ini pada teorema dasar. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>menutup alat kompleks; Bab 16 memakai konsep ini pada teorema dasar. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
@@ -2733,7 +2733,7 @@
   <p>rumus: deg P ≥ 1 (atas ℂ) ⇒ ∃ r ∈ ℂ: P(r) = 0; prosedur pemakaian: identifikasi derajat → pastikan ≥ 1 → simpulkan keberadaan minimal satu akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x² + 4)³ = (x^2 + 4)^3; latihan: nyatakan keberadaan akar untuk: x⁵ − 3x² + 7x − 1; x² + 16; sebutkan contoh polinomial yang di luar syarat teorema (deg 0) dan alasan pengecualiannya.</p>
+  <p>contoh terhitung: menurut Teorema Dasar Aljabar, x⁴ + 16 = 0 (berderajat 4 ≥ 1) dijamin memiliki akar di ℂ, yaitu 2e^(±iπ/4) atau ±√2 ± i√2, meski tidak punya akar real; latihan: nyatakan keberadaan akar untuk: x⁵ − 3x² + 7x − 1; x² + 16; sebutkan contoh polinomial yang di luar syarat teorema (deg 0) dan alasan pengecualiannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>teorema memberi KEBERADAAN, bukan lokasi; penyelesaian yang dimaksud di bilangan kompleks.</p>
@@ -2763,13 +2763,13 @@
   <p>rumus: P(x) = a·∏(x − rᵢ), i = 1…n; rumus Vieta: Σrᵢ = −aₙ₋₁/aₙ; prosedur: tulis bentuk → samakan pimpinan → (opsional) tarik koefisien via Vieta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: tulis P berderajat 3 dengan pimpinan 2 dan akar 1, −3, −3; dari P = −(x − 1)(x − 2)² tulis koefisien x-nya tanpa mengembangkan penuh; selesaikan: akar-akar x³ − 6x² + 11x − 6 (kini dijamin lengkap — cocokkan daftar kandidat Bab 12).</p>
+  <p>contoh terhitung: polinomial P(x) = x³ − 2x² + x − 2 terurai di ℝ menjadi (x − 2)(x² + 1) dan lengkap di ℂ menjadi (x − 2)(x − i)(x + i); latihan: tulis P berderajat 3 dengan pimpinan 2 dan akar 1, −3, −3; dari P = −(x − 1)(x − 2)² tulis koefisien x-nya tanpa mengembangkan penuh; selesaikan: akar-akar x³ − 6x² + 11x − 6 (kini dijamin lengkap — cocokkan daftar kandidat Bab 12).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh akar dihitung di atas ℂ; real adalah bagian khususnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai pembagian Bab 6 dan Vieta Bab 7 pada domain luas. (Sumber: OpenStax, College Algebra 2e (2021), §5.4.)</p>
+  <p>memakai pembagian Bab 6 dan Vieta Bab 7 pada domain luas. Sumber: OpenStax, College Algebra 2e (2021), §5.4.</p>
 
   </details>
 
@@ -2793,7 +2793,7 @@
   <p>rumus: n = Σ pangkat seluruh akar; sisa = n − Σ yang sudah diketahui; prosedur: derajat → daftar yang diketahui + pangkatnya → hitung sisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4 − i) − (1 + 2i) = 3 − 3i, dan i³ = −i; latihan: derajat 5 dengan akar 2 dan −1 (masing-masing pangkat 1) diketahui → berapa akar tersisa di ℂ; kubik dengan satu pangkat ganda (x − 3)² → bagaimana anggaran tiga slot terpakai; dari bentuk kanonik P = 4(x − i)(x + i)(x − 1)(x + 2) → sebutkan derajat dan jumlah seluruh akarnya.</p>
+  <p>contoh terhitung: polinomial P(x) = 3(x − 1)²(x + 2i)(x − 2i) berderajat 4 memiliki tepat 4 akar di ℂ dengan menghitung multiplisitas (1, 1, 2i, −2i); latihan: derajat 5 dengan akar 2 dan −1 (masing-masing pangkat 1) diketahui → berapa akar tersisa di ℂ; kubik dengan satu pangkat ganda (x − 3)² → bagaimana anggaran tiga slot terpakai; dari bentuk kanonik P = 4(x − i)(x + i)(x − 1)(x + 2) → sebutkan derajat dan jumlah seluruh akarnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hitungan di atas ℂ; klaim "berapa yang NYATA" → Bab 17 (pasangan).</p>
@@ -2826,7 +2826,7 @@
   <p>rumus: D kurang dari 0 (kuadrat real) ⇒ 0 akar real, 2 akar kompleks (pengulangan menurut pangkat); prosedur: tentukan domain dulu → pilih simpulan → tulis lingkupnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis simpulan yang benar untuk: x² + 9 = 0 (dua versi); (x² + 4)² = 0 (berapa akar kompleks berpengulangan — berapa real); x⁴ + 5x² + 6 = 0 (faktorkan kuadratik lebih dulu — berapa total akar, berapa yang real).</p>
+  <p>contoh terhitung: persamaan x⁴ − 1 = 0 memiliki 2 akar real (±1) dan 2 akar nonreal (±i), sehingga total di ℂ tepat 4 akar; latihan: tulis simpulan yang benar untuk: x² + 9 = 0 (di ℝ dan di ℂ); (x² + 4)² = 0 (berapa akar kompleks berpengulangan dan berapa real); x⁴ + 5x² + 6 = 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pernyataan "tanpa akar" saja tidak pernah ditulis untuk deg ≥ 1 di ℂ.</p>
@@ -2856,7 +2856,7 @@
   <p>rumus: jawaban = (lingkup) + (jumlah akar) + (pengulangan bila ada); prosedur: identifikasi yang ditanyakan → cocokkan ke A/B/C/D → tulis dengan lingkup eksplisit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jawablah: (1) x⁷ − 4x³ + x − 9 = 0 — berapa penyelesaian di ℂ (tujuh dengan multiplisitas); (2) berapa akar real yang pasti dijamin (sedikitnya satu, sebab derajat ganjil; pada contoh ini tepat satu, terletak di (0, 2) karena P(0) = −9 dan P(2) = 89) — tulis jawaban amannya; (3) dengan (x − 2)³ membagi P derajat 6 → berapa akar tersisa; (4) nyatakan bahwa (x² + 1)¹⁰ tetap punya akar di ℂ meski tiap faktor berdiskriminan negatif.</p>
+  <p>contoh terhitung: jika (x + 1)² membagi polinomial P berderajat 5, maka tersisa 5 − 2 = 3 slot akar lagi di ℂ dengan memperhitungkan multiplisitas; latihan: jawablah: (1) berapa penyelesaian x⁷ − 4x³ + x − 9 = 0 di ℂ; (2) berapa akar real yang pasti dijamin pada polinomial berderajat ganjil; (3) dengan (x − 2)³ membagi P derajat 6, berapa akar tersisa; (4) nyatakan keberadaan akar (x² + 1)¹⁰ di ℂ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>jawaban soal (2): dijamin sedikitnya satu akar real oleh derajat ganjil; jumlah akar real tepat menunggu Bab 17.</p>
@@ -2886,7 +2886,7 @@
   <p>prosedur per butir: syarat teorema → eksekusi (bentuk/anggaran) → tulis simpulan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: (1) nyatakan keberadaan akar untuk x⁴⁰ + 2x + 1; (2) tulis bentuk kanonik berderajat 4 dengan pimpinan −2 dan akar 0, 1, i, −i (cocokkan Vieta singkat); (3) derajat 6, tiga akar nyata diketahui berpangkat 1 → jumlah tersisa di ℂ; (4) benar atau salah: "persamaan derajat 2 selalu punya akar nyata" — koreksi lingkupnya; (5) hitung anggaran dari (x − 1)⁴ membagi P derajat 7; (6) untuk P = 3(x + 2)(x² + 9): sebutkan seluruh akar di ℂ beserta pangkatnya lalu tutup dengan jumlah = derajat.</p>
+  <p>contoh terhitung: polinomial P(x) = −3(x − 2)(x² + 4) memiliki akar di ℂ yaitu 2, 2i, dan −2i (total 3 = derajat 3); latihan: enam butir: (1) nyatakan keberadaan akar x⁴⁰ + 2x + 1; (2) tulis kanonik derajat 4 pimpinan −2 dengan akar 0, 1, i, −i; (3) derajat 6 dengan tiga akar nyata berpangkat 1 → sisa di ℂ; (4) koreksi klaim "persamaan derajat 2 selalu punya akar nyata"; (5) sisa anggaran bila (x − 1)⁴ membagi P derajat 7; (6) sebutkan semua akar di ℂ untuk P = 3(x + 2)(x² + 9).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh jawaban atas ℂ kecuali dinyatakan lain; belum memakai kaitan pasangan (Bab 17).</p>
@@ -2920,16 +2920,16 @@
   <p>teorema pasangan konjugat; pasangan akar non-real.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: P(x) ∈ ℝ[x], P(z) = 0 ⇒ P(z̄) = 0; prosedur temukan pasangan: ambil bagian imaginer akar → balik tandanya → daftarkan sebagai akar berikutnya.</p>
+  <p>rumus: P(x) ∈ ℝ[x], P(z) = 0 ⇒ P(z̄) = 0; prosedur temukan pasangan: ambil bagian imajiner akar → balik tandanya → daftarkan sebagai akar berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (1 + i)(1 − i) = 1 − i² = 2; latihan: untuk polinomial real, tulis pasangan dari akar: −5i; 1 − i√2; 3 + 0i (apa pasangannya); untuk kubik berkoefisien real dengan dua akar 4 + i dan 4 − i, simpulkan akar ketiga real; jelaskan bahwa nilainya belum dapat ditentukan tanpa data tambahan seperti jumlah akar.</p>
+  <p>contoh terhitung: karena P(x) = x² − 2x + 5 berkoefisien real dan P(1 + 2i) = (1 + 4i − 4) − (2 + 4i) + 5 = 0, konjugatnya 1 − 2i otomatis juga akar (P(1 − 2i) = 0); latihan: untuk polinomial real, tulis pasangan dari akar: −5i; 1 − i√2; 3 + 0i (apa pasangannya); untuk kubik berkoefisien real dengan dua akar 4 + i dan 4 − i, simpulkan akar ketiga real; jelaskan bahwa nilainya belum dapat ditentukan tanpa data tambahan seperti jumlah akar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien real (tanpa kecuali); pangkat pasangan sama; akar real berpasangan dengan dirinya sendiri (tidak dihitung ganda).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyelesaikan teka-teki anggaran Bab 16C. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>menyelesaikan teka-teki anggaran Bab 16C. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menerapkan pasangan konjugat tanpa memeriksa koefisien polinomial — teorema hanya sah untuk koefisien real; pada x − (1 + i), akar 1 + i tidak memiliki pasangan konjugat — satu-satunya akar tetap 1 + i, tanpa memaksa kehadiran 1 − i.</p>
@@ -2947,7 +2947,7 @@
   <p>Pembaca menggabungkan pasangan akar menjadi kuadrat real dan membalikkannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>rumus gabung: (x − z)(x − z̄) = x² − 2Re(z)x + z·z̄ = x² − 2Re(z)x + |z|²; koefisien selalu real (pasangan meniadakan bagian imaginer); mengapa hasilnya D kurang dari 0: 4Re(z)² − 4|z|² = −4(Im z)² ≤ 0 (nol hanya bila Im z = 0); arah sebaliknya: kuadrat real dengan D kurang dari 0 → pecah di ℂ menjadi dua faktor konjugat; menerka akar dari kuadrat: Re = −b/2a, |Im| = √(−D)/(2a); menjaga catatan: kedua arah memakai koefisien yang real.</p>
+  <p>rumus gabung: (x − z)(x − z̄) = x² − 2Re(z)x + z·z̄ = x² − 2Re(z)x + |z|²; koefisien selalu real (pasangan meniadakan bagian imajiner); mengapa hasilnya D kurang dari 0: 4Re(z)² − 4|z|² = −4(Im z)² ≤ 0 (nol hanya bila Im z = 0); arah sebaliknya: kuadrat real dengan D kurang dari 0 → pecah di ℂ menjadi dua faktor konjugat; menerka akar dari kuadrat: Re = −b/2a, |Im| = √(−D)/(2a); menjaga catatan: kedua arah memakai koefisien yang real.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>faktor gabung pasangan; kuadrat induk.</p>
@@ -2956,7 +2956,7 @@
   <p>rumus: x² − 2Re(z)x + |z|²; invers: a(x² + px + q) dengan D kurang dari 0 → a(x − z)(x − z̄); prosedur: pasangan → hitung Re dan |z| → susun kuadrat → verifikasi D kurang dari 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: gabungkan: (x − (2 + 3i))(x − (2 − 3i)) menjadi kuadrat real; dari x² + 6x + 13 (diskriminannya negatif) tulis dua faktor di ℂ; buktikan langkah: D dari kuadrat pasangan z = 1 − i selalu negatif.</p>
+  <p>contoh terhitung: pasangan konjugat 2 + i dan 2 − i menghasilkan faktor kuadrat berkoefisien real (x − (2 + i))(x − (2 − i)) = (x − 2)² + 1 = x² − 4x + 5; latihan: gabungkan: (x − (2 + 3i))(x − (2 − 3i)) menjadi kuadrat real; dari x² + 6x + 13 (diskriminannya negatif) tulis dua faktor di ℂ; buktikan langkah: D dari kuadrat pasangan z = 1 − i selalu negatif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penggabungan hanya sah untuk pasangan konjugat; koefisien hasil selalu real.</p>
@@ -2986,13 +2986,13 @@
   <p>rumus: P ∈ ℝ[x], deg P ganjil ⇒ ∃ akar nyata; prosedur penutupan: pisahkan pasangan non-real → sisa slot = derajat − 2k → ganjil ⇒ ≥ 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² memenuhi f(−3) = 9 = f(3), jadi f genap terhadap sumbu tegak; latihan: nyatakan keberadaan akar nyata untuk: x³ − 7x + 14; x⁵ + 2x³ − x + 1; mengapa derajat genap tidak termasuk jaminan ini — tunjukkan bahwa x⁴ + 4 memang tanpa akar nyata; tunjukkan bahwa x³ + 3x + 1 punya jaminan (setelah itu boleh mencari kandidatnya).</p>
+  <p>contoh terhitung: setiap polinomial real berderajat 3 (seperti x³ + 2x − 1) memiliki akar nonreal dalam jumlah genap (0 atau 2), sehingga tersisa sedikitnya 1 akar real; latihan: nyatakan keberadaan akar nyata untuk: x³ − 7x + 14; x⁵ + 2x³ − x + 1; mengapa derajat genap tidak termasuk jaminan ini — tunjukkan bahwa x⁴ + 4 memang tanpa akar nyata; tunjukkan bahwa x³ + 3x + 1 punya jaminan (setelah itu boleh mencari kandidatnya).</p>
 
   <h4>Batas Cakupan</h4>
   <p>kubik/derajat ganjil + koefisien real; jaminan keberadaan, bukan jumlah akar nyata (boleh tiga).</p>
 
   <h4>Keterkaitan</h4>
-  <p>sintesis A + B pada Bab 16C. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
+  <p>sintesis A + B pada Bab 16C. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -3016,7 +3016,7 @@
   <p>rumus: P(x) = a·(x − r₁)(x − r₂)…(x − rₙ), seluruh rᵢ di ℂ; prosedur: faktor real → pecah kuadrat sisa (−b ± √D)/(2a) → tulis linear penuh → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4 − i) − (1 + 2i) = 3 − 3i, dan i³ = −i; latihan: faktorkan penuh di ℂ: x² + 4; x² − 2x + 5; x⁴ + 4 (faktorkan real dulu — baru pecah yang tersisa); bandingkan: ditulis real vs ℂ untuk x² + x + 1.</p>
+  <p>contoh terhitung: memfaktorkan x² + 2x + 5 atas ℂ memakai akar −1 ± 2i menghasilkan (x + 1 − 2i)(x + 1 + 2i); latihan: faktorkan penuh di ℂ: x² + 4; x² − 2x + 5; x⁴ + 4 (faktorkan real dulu — baru pecah yang tersisa); bandingkan: ditulis real vs ℂ untuk x² + x + 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh akar dihitung di ℂ; representasi akar non-real memakai akar kuadrat + i.</p>
@@ -3046,7 +3046,7 @@
   <p>rumus: P(x) = a·∏(x − rᵢ); prosedur: daftar → kelompokkan pasangan → gabung jadi kuadrat real → kalikan linear sisanya → tentukan a (dari data tambahan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (1 + i)(1 − i) = 1 − i² = 2; latihan: tulis polinomial berkoefisien real berderajat 3 dengan pimpinan 1 dan akar 2, i, −i; tulis polinomial P berderajat 2 dengan akar 3 + 4i dan pimpinan 2 (bandingkan dengan kuadratnya); dari akar 0, 1 + i, 1 − i (pimpinan −1) tulis bentuk kanoniknya.</p>
+  <p>contoh terhitung: polinomial real monik berderajat 3 dengan akar 3 dan 1 + i (otomatis berpasangan dengan 1 − i) adalah (x − 3)(x² − 2x + 2) = x³ − 5x² + 8x − 6; latihan: tulis polinomial berkoefisien real berderajat 3 dengan pimpinan 1 dan akar 2, i, −i; tulis polinomial P berderajat 2 dengan akar 3 + 4i dan pimpinan 2 (bandingkan dengan kuadratnya); dari akar 0, 1 + i, 1 − i (pimpinan −1) tulis bentuk kanoniknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>permintaan "koefisien real" mewajibkan pasangan lengkap; data tambahan untuk menentukan a.</p>
@@ -3076,13 +3076,13 @@
   <p>prosedur per butir: baca lingkup → pilih alat (pasangan/gabung/pecah) → eksekusi → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3i) + (1 − i) = 3 + 2i, dan i² = −1; latihan: enam butir: (1) pasangan dari −3 − 7i (koefisien real) lalu kuadratnya; (2) buktikan 2 − i adalah akar dari x³ − 3x² + x + 5 bila 2 + i akar (cukup lewat konjugat) — cek dulu koefisiennya real; (3) faktorkan real dulu lalu ℂ: x² + 6x + 11; (4) tulis kubik nyata dengan akar 1 dan pasangan ±i (pimpinan 2); (5) hitung sisa akar di ℂ untuk derajat 5 dengan satu pasangan 1 ± 2i dan satu akar nyata ganda; (6) polinomial nyata dengan akar 3 + 4i dan −5 → tulis faktor real berkuadratnya, baru pecah di ℂ.</p>
+  <p>contoh terhitung: untuk x⁴ − 16 = (x² − 4)(x² + 4), faktorisasi lengkap di ℝ adalah (x − 2)(x + 2)(x² + 4), sedangkan di ℂ berlanjut menjadi (x − 2)(x + 2)(x − 2i)(x + 2i); latihan: enam butir: (1) pasangan dari −3 − 7i (koefisien real) lalu kuadratnya; (2) buktikan 2 − i adalah akar dari x³ − 3x² + x + 5 bila 2 + i akar (cukup lewat konjugat) — cek dulu koefisiennya real; (3) faktorkan real dulu lalu ℂ: x² + 6x + 11; (4) tulis kubik nyata dengan akar 1 dan pasangan ±i (pimpinan 2); (5) hitung sisa akar di ℂ untuk derajat 5 dengan satu pasangan 1 ± 2i dan satu akar nyata ganda; (6) polinomial nyata dengan akar 3 + 4i dan −5 → tulis faktor real berkuadratnya, baru pecah di ℂ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh klaim memuat lingkup (real/ℂ) dan syarat koefisien; pengulangan dihitung sesuai pangkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup teori akar; Bab 18 mengaudit kesalahan lintas-bab. (Sumber: OpenStax, College Algebra 2e (2021), §5.3.)</p>
+  <p>menutup teori akar; Bab 18 mengaudit kesalahan lintas-bab. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -3096,7 +3096,7 @@
   <details>
   <summary><h3>A. Tertukar istilah: akar, faktor, derajat</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kekeliruan istilah dasar seperti tertukarnya akar bilangan, faktor linear, derajat, dan koefisien pimpinan. Pembaca memisahkan peran tiap istilah pada ekspresi nyata.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3113,7 +3113,7 @@
   <p>tentukan objek yang dibicarakan → cocokkan definisi → ganti istilah yang salah → baca ulang kalimat → uji dengan substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki kalimat: "faktor dari x³ − 8 adalah 2"; "derajat dari (x² + 1)³ adalah 2"; "persamaan x + 1 = x + 1 memiliki penyelesaian x = 3"; tulis sendiri satu kalimat benar yang memuat keempat istilah akar/faktor/derajat/pimpinan.</p>
+  <p>contoh terhitung: pernyataan keliru "faktor dari x³ − 8 adalah 2" mencampuradukkan akar (x = 2) dengan faktor linear (x − 2); perbaikan: "2 adalah akar dari x³ − 8 dan (x − 2) adalah faktornya"; latihan: perbaiki kalimat: "derajat dari (x² + 1)³ adalah 2"; "persamaan x + 1 = x + 1 memiliki penyelesaian x = 3"; tulis sendiri satu kalimat benar yang memuat keempat istilah akar/faktor/derajat/pimpinan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bahasa istilah; pembuktian teorema dan teknik faktorisasi berada di Bab 1, 6, dan 16.</p>
@@ -3126,7 +3126,7 @@
   <details>
   <summary><h3>B. Kesalahan tanda pada operasi bersarang</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kesalahan tanda minus pada operasi bersarang, distribusi kurung, pengurangan bilangan kompleks, serta siklus pangkat unit imajiner. Pembaca menandai baris pertama yang melanggar aturan tanda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3143,7 +3143,7 @@
   <p>beri tanda kurung pada tiap pengurangan → distribusikan lawan → hitung i modulo 4 → verifikasi faktor dengan perkalian → cek satu titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>temukan kesalahan (perbaiki sendiri seluruhnya): (x² − (3x − 4)) disederhanakan jadi x² − 3x − 4; i⁶ = 1; (5 − 3i) − (2 − 5i) = 3 − 2i; 6x² + x − 12 ditulis (3x + 4)(2x − 3); −(x³ − 2x + 1) = −x³ − 2x + 1.</p>
+  <p>contoh terhitung: pada penyederhanaan keliru −(x³ − 2x + 1) = −x³ − 2x + 1, tanda minus gagal disebarkan ke suku kedua dan ketiga; hasil sahnya −x³ + 2x − 1; latihan: temukan kesalahan dan perbaiki: (x² − (3x − 4)) = x² − 3x − 4; i⁶ = 1; (5 − 3i) − (2 − 5i) = 3 − 2i; 6x² + x − 12 = (3x + 4)(2x − 3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya kesalahan tanda; konstruksi bilangan kompleks dan metode faktorisasi lengkap berada di Bab 14–17.</p>
@@ -3156,7 +3156,7 @@
   <details>
   <summary><h3>C. Latihan memilih metode: soal ringkas: pilih metode yang tepat</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan pemilihan metode faktorisasi tercepat (tarik faktor bersama, beda kuadrat, pengelompokan, atau substitusi) sebelum menghitung penuh. Pembaca menimbang struktur suku terlebih dahulu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3173,7 +3173,7 @@
   <p>amati derajat dan struktur → pilih identitas, pengelompokan, atau kandidat → kerjakan → cek derajat hasil → nilai apakah ada jalan lebih pendek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: lima butir (pilih metode lalu selesaikan): x⁴ − 16; 2x³ − 18x; x³ − 4x² + x + 6 (tanpa keterangan akar); 6x² + x − 2 (bentuk umum); P(x) = (x + 1)(x² + 4) − 2x(x + 1) (struktur apa yang terlihat lebih dulu).</p>
+  <p>contoh terhitung: melihat bentuk x⁴ − 81 langsung memilih jalur beda kuadrat berulang (x² − 9)(x² + 9) = (x − 3)(x + 3)(x² + 9) ketimbang mencoba uji akar satu per satu; latihan: lima butir (pilih metode lalu selesaikan): x⁴ − 16; 2x³ − 18x; x³ − 4x² + x + 6 (tanpa keterangan akar); 6x² + x − 2 (bentuk umum); P(x) = (x + 1)(x² + 4) − 2x(x + 1) (struktur apa yang terlihat lebih dulu).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya metode yang sudah diajarkan; teorema akar rasional dan strategi faktorisasi lengkap berada di Bab 12–13.</p>
@@ -3186,7 +3186,7 @@
   <details>
   <summary><h3>D. Latihan menilai keabsahan langkah: asumsi tersembunyi</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis asumsi tersembunyi yang membatalkan keabsahan simpulan, seperti menghentikan faktorisasi kuadratik terlalu dini atau menyamakan ketiadaan akar rasional dengan ketiadaan akar nyata.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3203,7 +3203,7 @@
   <p>tulis klaim → cari syarat yang dipakai → cocokkan dengan teorema → bila syarat kurang, tambah lingkup atau pengecualian → uji kontracontoh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x³ memenuhi f(−2) = −8 = −f(2), jadi f ganjil terhadap titik asal; latihan: nilai tiap kalimat putus (lalu lengkapi): "Faktorisasi saya berhenti di (x² + 6x + 13) karena sudah kuadrat"; "Dari daftar kandidat habis, simpulannya: tanpa akar"; "Karena x³ ganjil, semua akarnya nyata"; tulis ulang satu kalimat agar sah.</p>
+  <p>contoh terhitung: klaim "karena semua kandidat ±1 gagal pada x³ − 3x + 1, maka tidak punya akar" keliru karena yang gugur hanya akar rasional; tetap ada 3 akar nyata irasional di ℝ; latihan: nilai tiap kalimat putus (lalu lengkapi): "Faktorisasi saya berhenti di (x² + 6x + 13) karena sudah kuadrat"; "Dari daftar kandidat habis, simpulannya: tanpa akar"; "Karena x³ ganjil, semua akarnya nyata"; tulis ulang satu kalimat agar sah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya menilai memakai syarat buku ini; pembuktian teorema baru di luar cakupan.</p>
@@ -3214,9 +3214,9 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih metode: berpindah bentuk: berpindah bentuk</h3></summary>
+  <summary><h3>E. Latihan memilih metode: berpindah bentuk</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan alih bentuk antarsajian (bentuk terfaktor, koefisien kanonik, relasi Vieta, dan pasangan konjugat kompleks) untuk melihat informasi yang paling mudah dibaca.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3233,20 +3233,20 @@
   <p>tentukan pimpinan → pakai Vieta atau kalikan pasangan → turunkan koefisien yang diminta → cek derajat → verifikasi dengan substitusi satu nilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: empat kali berpindah: (1) kubik dengan akar 1, 2, 3 dan pimpinan 2 → tulis Σ dan hasil kali tanpa mengembangkan; (2) dari 2x² − 7x − 4 → daftar akar lengkap; (3) dari x² + 10x + 26 → dua faktor di ℂ; (4) dari (x − 1)⁴ → koefisien x³-nya.</p>
+  <p>contoh terhitung: beralih dari P(x) = 2(x − 1)(x − 3)(x + 2) ke jumlah akarnya cukup menjumlahkan 1 + 3 + (−2) = 2 tanpa mengembangkan ke bentuk kanonik; latihan: empat kali berpindah: (1) kubik dengan akar 1, 2, 3 dan pimpinan 2 → tulis Σ dan hasil kali tanpa mengembangkan; (2) dari 2x² − 7x − 4 → daftar akar lengkap; (3) dari x² + 10x + 26 → dua faktor di ℂ; (4) dari (x − 1)⁴ → koefisien x³-nya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya koefisien yang diminta; pengembangan penuh tidak wajib dan teorema pasangan tetap di Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menghubungkan Bab 7, 12, 16, 17. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>menghubungkan Bab 7, 12, 16, 17. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
   <details>
   <summary><h3>F. Studi kasus simpulan</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Studi kasus perbaikan kalimat simpulan akhir agar selalu menyertakan lingkup bilangan (ℝ atau ℂ), multiplisitas akar, serta bentuk faktorisasi yang sah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3263,7 +3263,7 @@
   <p>baca simpulan → cek lingkup → cek jumlah dan multiplisitas → cek apakah faktor masih bisa dipecah → tulis ulang tiga komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: audit: (1) "Maka persamaannya tidak memiliki penyelesaian" (tentukan lingkup yang hilang); (2) "Akarnya adalah 1 dan dua akar lainnya" (sebutkan komponen kelengkapan yang belum terpasang); (3) "Faktorisasi final adalah (x − 2)(x² + 8)" (pastikan lingkup tertulis di depan simpulan); (4) "Karena derajat 4, ada 4 akar" (lengkapi lingkup dan pengulangannya); tulis satu paragraf penutup butir latihan sendiri yang memuat tiga komponen lengkap.</p>
+  <p>contoh terhitung: simpulan "x² + 4 = 0 tidak punya akar" tidak lengkap tanpa menyebut lingkup; perbaikan: "tidak memiliki akar real di ℝ, tetapi memiliki dua akar imajiner ±2i di ℂ"; latihan: audit: (1) "Maka persamaannya tidak memiliki penyelesaian" (tentukan lingkup yang hilang); (2) "Akarnya adalah 1 dan dua akar lainnya" (sebutkan komponen kelengkapan yang belum terpasang); (3) "Faktorisasi final adalah (x − 2)(x² + 8)" (pastikan lingkup tertulis di depan simpulan); (4) "Karena derajat 4, ada 4 akar" (lengkapi lingkup dan pengulangannya); tulis satu paragraf penutup butir latihan sendiri yang memuat tiga komponen lengkap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bahasa simpulan; hitungan angka tidak diubah dan rujukan prosedur kembali ke Bab 16–17.</p>
@@ -3300,7 +3300,7 @@
   <p>prosedur pemakaian peta: kenali tiga kata kunci soal (persamaan sistem, pangkat-n, atau objek polinomial) → bila objek polinomial → seluruh alat buku ini sah → bila tidak → rujuk buku sesuai peta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 3x − 4, nilai P(4) = 16 − 12 − 4 = 0, jadi (x − 4) faktor dari P; latihan: faktorkan x⁴ − 10x² + 9 dengan alat buku ini; untuk x⁵⁰ dibagi x² − 1, gunakan x⁵⁰ − 1 = (x² − 1)(1 + x² + … + x⁴⁸), sehingga sisa 1. Bedakan perhitungan sisa konkret ini dari definisi gelanggang hasil bagi yang berada di rumpun Gelanggang, Lapangan &amp; Galois.</p>
+  <p>contoh terhitung: mencari sisa x⁵⁰ + 3 dibagi (x − 1) memakai Teorema Sisa langsung memberi P(1) = 1⁵⁰ + 3 = 4 tanpa pembagian panjang, berbeda dari struktur gelanggang hasil bagi di luar cakupan Buku 05; latihan: faktorkan x⁴ − 10x² + 9 dengan alat buku ini; untuk x⁵⁰ dibagi x² − 1, gunakan x⁵⁰ − 1 = (x² − 1)(1 + x² + … + x⁴⁸), sehingga sisa 1. Bedakan perhitungan sisa konkret ini dari definisi gelanggang hasil bagi yang berada di rumpun Gelanggang, Lapangan &amp; Galois.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta lengkap rumpun ada pada Buku 01 Bab 19E; di sini hanya batas yang diperlukan oleh contoh konkret. Jangan memakai nomor buku lintas rumpun tanpa judul dan lokasi yang terverifikasi.</p>
@@ -3330,7 +3330,7 @@
   <p>rumus: Vieta → Σrᵢ dan hasil-kali rᵢ saja; prosedur: baca → tiga pertanyaan → pilih jalur → catat → kerjakan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4 − i) − (1 + 2i) = 3 − 3i, dan i³ = −i; latihan: pilih jalur (jangan kerjakan penuh): x³ − 6x² + 11x − 6 (lihat apa yang diberi); kubik dengan Σ akar 5 dan hasil kali −6 pimpinan 1 (apa yang bisa disimpulkan — dan batasnya apa); daftar akar 1, −1, i → polinomial nyata (dari mana mulainya); sisa pangkat besar x⁵⁰ bagi (x − 2) (jalur mana yang dipakai).</p>
+  <p>contoh terhitung: untuk 3x³ − 12x, melihat faktor bersama 3x langsung mengarahkan ke 3x(x² − 4) = 3x(x − 2)(x + 2) dalam hitungan detik; latihan: pilih jalur (jangan kerjakan penuh): x³ − 6x² + 11x − 6 (lihat apa yang diberi); kubik dengan Σ akar 5 dan hasil kali −6 pimpinan 1 (apa yang bisa disimpulkan — dan batasnya apa); daftar akar 1, −1, i → polinomial nyata (dari mana mulainya); sisa pangkat besar x⁵⁰ bagi (x − 2) (jalur mana yang dipakai).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemilihan jalur tidak menggantikan pengerjaan penuh; Vieta tidak mengungkap daftar akar per elemen.</p>
@@ -3363,7 +3363,7 @@
   <p>rumus: Σ pangkat = n; ∏ pimpinan faktor = aₙ; P(t) jawaban = P(t) soal; prosedur: selesai menulis → jalankan DPT-L berurutan → perbaiki pada titik yang gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jalankan DPT-L pada jawaban: (x − 1)²(x + 3) untuk soal derajat 3 pimpinan 2 (apa yang gagal — perbaiki); 3x³ + 6x² − 9x + 7 ditulis 3(x + 3)(x − 1)(x + 2) + 1 (titik uji t = 0 periksa); simpulan "tanpa akar" untuk x² + 4 = 0 (komponen keempat hilang — tulis ulang).</p>
+  <p>contoh terhitung: memeriksa faktorisasi (x − 2)(x + 3)(x − 1) untuk x³ − 7x + 6 dengan uji cepat x = 0 memberi (−2)(3)(−1) = 6 (cocok) dan koefisien pimpinan 1 (cocok), tetapi jumlah akar 2 − 3 + 1 = 0 cocok dengan koefisien x² sebesar 0; latihan: jalankan DPT-L pada jawaban: (x − 1)²(x + 3) untuk soal derajat 3 pimpinan 2; 3x³ + 6x² − 9x + 7 ditulis 3(x + 3)(x − 1)(x + 2) + 1; simpulan "tanpa akar" untuk x² + 4 = 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>empat titik untuk jawaban AKHIR; pekerjaan tengah tetap diperiksa langkah demi langkah.</p>
@@ -3393,13 +3393,13 @@
   <p>prosedur: baca sepuluh baris → centang → kembalikan ke baris gagal → tutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x² − 8 = 2(x − 2)(x + 2), terbukti dengan membuka 2(x² − 4); latihan: pakai daftar pada: faktorisasi penuh x³ − 4x² + x + 6 (baris mana yang bekerja — mana yang terlewat); uji butir tanpa jawaban: x⁴ − 5x² + 4 dan x² − 4x + 5 (bandingkan baris yang dipakai kedua soal).</p>
+  <p>contoh terhitung: memeriksa faktorisasi penuh x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3) lewat daftar periksa: derajat 3 cocok, pimpinan 1 cocok, konstanta (−1)(−2)(−3) = −6 cocok, dan faktor linear tak tereduksi lagi; latihan: pakai daftar pada: faktorisasi penuh x³ − 4x² + x + 6 (baris mana yang bekerja — mana yang terlewat); uji butir tanpa jawaban: x⁴ − 5x² + 4 dan x² − 4x + 5 (bandingkan baris yang dipakai kedua soal).</p>
 
   <h4>Batas Cakupan</h4>
   <p>daftar disusun dari isi buku; tidak ada baris yang merujuk materi di luar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 1–18 menjadi instrumen tunggal. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>merangkum Bab 1–18 menjadi instrumen tunggal. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -3423,7 +3423,7 @@
   <p>prosedur: kerjakan penuh → tandai bab sumber → DPT-L → cocokkan simpulan tiga komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir arsip: (1) faktorkan penuh di ℂ: x³ − 8x² + 25x − 26 (ada satu akar nyata — sisanya pasangan); (2) kubik nyata dengan akar 1 ± i√3 dan pimpinan 2 → tulis kanonik dan bentuk hasil kembangnya; (3) tentukan a dan b agar (x + 2)² menjadi faktor dari x⁴ + 2x³ + ax² + 8x + b (dua syarat, dua variabel); (4) tanpa menghitung penuh: dari P = 2(x − 3)(x² + 1)² — sebutkan jumlah seluruh akar di ℂ lalu jumlah akar NYATAnya saja; (5) audit: "Karena semua kandidat habis, persamaannya tidak punya penyelesaian" — tulis ulang tiga komponen lengkapnya.</p>
+  <p>contoh terhitung: memfaktorkan x³ − 2x² + 4x − 8 dengan pengelompokan memberi (x − 2)(x² + 4) di ℝ dan (x − 2)(x − 2i)(x + 2i) di ℂ; latihan: lima butir arsip: (1) faktorkan penuh di ℂ: x³ − 8x² + 25x − 26; (2) kubik nyata berakar 1 ± i√3 dengan pimpinan 2; (3) tentukan a dan b agar (x + 2)² faktor dari x⁴ + 2x³ + ax² + 8x + b; (4) jumlah seluruh akar di ℂ dan akar nyata dari P = 2(x − 3)(x² + 1)²; (5) audit kalimat "Karena semua kandidat habis, persamaannya tidak punya penyelesaian".</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh butir memakai alat buku ini saja; kelanjutan grafik/fungsi → Buku 06.</p>
