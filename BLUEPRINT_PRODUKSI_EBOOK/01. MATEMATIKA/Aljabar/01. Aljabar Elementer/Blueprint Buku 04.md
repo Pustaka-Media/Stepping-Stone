@@ -651,7 +651,7 @@
   <p>prosedur: selesaikan rentang → daftar syarat konteks → irisan → tulis (rentang real / daftar bulat / himpunan kosong) → jawab kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>“paling sedikit 3 dan paling banyak 10” dengan konteks jumlah barang → {3, 4, …, 10}; rentang aljabar −2 kurang dari x kurang dari 5 dengan konteks bilangan bulat → {−1, 0, 1, 2, 3, 4}; bilangan bulat positif yang tidak lebih dari 4,5 → {1, 2, 3, 4}.</p>
+  <p>contoh terhitung: “paling sedikit 3 dan paling banyak 10” pada konteks jumlah barang bulat memberi {3, 4, 5, 6, 7, 8, 9, 10}; rentang −2 < x < 5 untuk x bulat memberi {−1, 0, 1, 2, 3, 4}; bilangan bulat positif yang tidak lebih dari 4,5 adalah {1, 2, 3, 4}; latihan: saring himpunan bilangan bulat dari rentang −1,5 ≤ x < 3 dan 2 < x ≤ 6,5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>konteks dibaca dari kalimat soal, bukan aturan umum baku; penulisan daftar hanya bila konteks diskrit.</p>
@@ -965,7 +965,7 @@
   <p>rujuk sifat kuadrat Bab 5E → identifikasi tanda a → baca tanda hasil → periksa p dan satu titik lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>−4(x − 1)² ≥ 0 memberi {1}; −(x + 2)²/3 kurang dari 0 memberi ℝ \ {−2}; (3x + 6)²/4 ≤ 0 memberi {−2}.</p>
+  <p>contoh terhitung: −4(x − 1)² ≥ 0 bernilai ≤ 0 untuk semua x dan hanya sama dengan 0 saat x = 1, sehingga solusinya {1}; −(x + 2)²/3 < 0 berlaku untuk semua x kecuali x = −2, yakni ℝ \ {−2}; (3x + 6)²/4 ≤ 0 memberi {−2}; latihan: selesaikan −2(x − 5)² > 0 dan −(x + 3)²/5 ≥ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut konstanta positif, bukan variabel; empat kesimpulan untuk a lebih dari 0 cukup dirujuk ke Bab 5E.</p>
@@ -1028,7 +1028,7 @@
   <p>prosedur per butir: kanonik → D → cabang teknik → baca → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: (1) x² + 9 kurang dari 6x — D = 0 (Bab 5E); (2) −2x² + 8x ≤ 6 — dua akar (Bab 6B); (3) −(x − 3)²/2 ≥ 0 — D = 0 (Bab 6C); (4) (x + 2)(x − 5) ≥ 7 — kanan belum nol (Bab 5B); (5) 4x² + 1 lebih dari 0 — D kurang dari 0 (Bab 6D); (6) x² − 4x + 8 kurang dari 0 — D kurang dari 0 (Bab 6D). Tulis himpunan solusi dan pemeriksaan, bukan uraian ulang peta.</p>
+  <p>contoh terhitung: x² + 9 < 6x → x² − 6x + 9 < 0 → (x − 3)² < 0 → Ø (tidak ada kuadrat real negatif); −2x² + 8x ≤ 6 → 2x² − 8x + 6 ≥ 0 → 2(x − 1)(x − 3) ≥ 0 → (−∞, 1] ∪ [3, ∞) (uji x = 2 memberi −2(4) + 16 = 8 > 6, gugur); latihan: selesaikan (1) −(x − 3)²/2 ≥ 0, (2) (x + 2)(x − 5) ≥ 8, (3) 4x² + 1 > 0, dan (4) x² − 4x + 8 < 0 beserta uji titik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk nyata real; akar bulat tidak diwajibkan — bila D lebih dari 0 tidak terfaktor, tulis akar dengan rumus Buku 03 bila perlu.</p>
@@ -1155,7 +1155,7 @@
   <p>aturan: (x − p)^genap → tanda tidak berubah; (x − p)^ganjil → tanda berubah; prosedur: catat pangkat tiap akar → tandai baris senarai (ubah/tetap) → lanjutkan uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perhatikan (x − 2)³(x + 1)² ≥ 0: prediksi dulu perilaku tanda di x = 2 dan x = −1, lalu buktikan dengan senarai; bandingkan dengan (x − 2)²(x + 1) ≥ 0.</p>
+  <p>contoh terhitung: pada (x − 2)³(x + 1)² ≥ 0, titik batas adalah x = −1 (pangkat genap 2, tanda tidak berbalik) dan x = 2 (pangkat ganjil 3, tanda berbalik): uji x = −2 memberi (−64)(1) < 0, x = 0 memberi (−8)(1) < 0, x = 3 memberi (1)(16) > 0, dan kedua titik batas nol ikut karena ≥ 0, sehingga solusinya {−1} ∪ [2, ∞); latihan: selesaikan (x − 2)²(x + 1) ≥ 0 dan (x + 3)³(x − 1)² < 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat bulat ≥ 1; pecahan pangkat tidak dijangkau.</p>
@@ -1312,7 +1312,7 @@
   <p>prosedur: akar A = 0 → daftar titik pembilang; akar B = 0 → daftar titik terlarang; gabungkan keduanya terurut → senarai → baca → saring titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buat senarai dan tulis solusi: x(x − 2)/(x + 1) ≥ 0 — tentukan status x = 2, x = 0, dan x = −1 satu per satu.</p>
+  <p>contoh terhitung: pada x(x − 2)/(x + 1) ≥ 0, titik pembilang x = 0 dan x = 2 ikut (hasil pecahan 0), sedangkan titik penyebut x = −1 dilarang; uji selang (−∞, −1) di x = −2 memberi (−2)(−4)/(−1) = −8 < 0, selang (−1, 0] di x = −0,5 memberi (−0,5)(−2,5)/0,5 = 2,5 > 0, selang [0, 2] di x = 1 memberi −0,5 < 0, dan [2, ∞) di x = 3 memberi 0,75 > 0, sehingga solusinya (−1, 0] ∪ [2, ∞); latihan: tentukan solusi (x − 3)(x + 2)/(x − 1) ≤ 0 beserta status ketiga titik batasnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>aturan ini berlaku setelah bentuk satu pecahan vs nol (Bab 8B).</p>
@@ -1846,7 +1846,7 @@
   <p>prosedur: tulis titik belah urut → buat segmen → bongkar mutlak tiap segmen (pakai tanda pasti) → selesaikan → irisan segmen → gabung hasil lolos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan: |x − 1| + |x − 4| kurang dari 5 (titik belah 1 dan 4: tiga segmen); |x + 2| + |x − 3| ≥ 7; perhatikan: |x − 1| + |x − 4| kurang dari 1 (mengapa hampa bila dibaca dari geometri). Bandingkan |x − 1| + |x − 4| = 3, yang bersolusi seluruh [1, 4]; untuk versi kurang dari 5 hasilnya (0, 5), sedangkan versi kurang dari 1 tidak memiliki solusi.</p>
+  <p>contoh terhitung: pada |x − 1| + |x − 4| < 5, titik belah 1 dan 4 membagi garis bilangan menjadi tiga segmen: untuk x < 1 menjadi (1 − x) + (4 − x) < 5 → 5 − 2x < 5 → x > 0 memberi (0, 1); pada [1, 4] menjadi (x − 1) + (4 − x) = 3 < 5 (selalu benar); untuk x > 4 menjadi 2x − 5 < 5 → x < 5 memberi (4, 5); gabungannya (0, 5), sedangkan |x − 1| + |x − 4| < 1 → Ø karena jarak minimum antar-titik 1 dan 4 adalah 3; latihan: selesaikan |x + 2| + |x − 3| ≥ 7 dan |x − 2| + |x − 6| ≤ 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>subbab ini membahas tepat dua nilai mutlak yang dijumlahkan; cakupan resmi paling banyak dua kemunculan nilai mutlak, termasuk dua yang berhadapan, dijumlahkan, atau bertumpuk. Tiga atau lebih di luar latihan wajib dan peta metode Bab 18A; perluasan mandiri cukup disebut memakai segmentasi serupa, tanpa contoh atau pembahasan wajib.</p>
@@ -2470,7 +2470,7 @@
   <p>prosedur: baca → petakan penghubung → kerjakan → satukan → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: "x ≥ 2 dan x kurang dari 7" → tulis rentangnya; "x ≤ −3 atau x ≥ −3" (apa hasilnya, buktikan); |x − 1| lebih dari 4 atau x kurang dari 0 (gabungkan hasilnya); " −2 kurang dari x kurang dari 2 dan x ≠ 0" (iris dengan titik larang); tentukan penghubung tanpa menyelesaikan dulu, lalu selesaikan: "semua x yang memenuhi salah satu: |x| kurang dari 1 atau x = 4".</p>
+  <p>contoh terhitung: “x ≥ 2 dan x < 7” beririsan menjadi [2, 7); “|x − 1| > 4 atau x < 0” memberi ((−∞, −3) ∪ (5, ∞)) ∪ (−∞, 0) = (−∞, 0) ∪ (5, ∞); “−2 < x < 2 dan x ≠ 0” memberi (−2, 0) ∪ (0, 2); latihan: selesaikan (1) “x ≤ −3 atau x ≥ −3” beserta pembuktiannya, dan (2) “semua x yang memenuhi |x| < 1 atau x = 4”.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penghubung di antara pertidaksamaan satu variabel; sistem campuran dua variabel → Buku 07.</p>
@@ -2821,7 +2821,7 @@
   <p>tulis operasi pada kedua ruas → pindahkan dengan menambah lawan → bila membagi negatif, balik tanda → cek satu titik di luar dan di dalam solusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>temukan dan perbaiki: 7 − 2x kurang dari 3 ditulis 7 − 2x kurang dari 3 → 2x kurang dari 3 − 7 (perhatikan langkah dua); 5 lebih dari 4 − x → x lebih dari 4 − 5? (perbaiki dua-duanya); selesaikan dengan benar: 10 − 4x ≥ 2 + x.</p>
+  <p>contoh terhitung: pada 7 − 2x < 3, langkah keliru “−2x < −4 → 2x < −4” mengabaikan pembalikan tanda saat membagi −2; langkah benar: −2x < −4 → x > 2, yakni (2, ∞) (uji x = 3: 7 − 6 = 1 < 3 ✓); pada 10 − 4x ≥ 2 + x → 8 ≥ 5x → x ≤ 8/5, yakni (−∞, 8/5]; latihan: temukan dan perbaiki kesalahan tanda pada 5 > 4 − x → x > −1, lalu selesaikan 9 − 3x ≤ 2x − 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya linear satu variabel; aturan pembalikan untuk kuadrat dan pecahan dibahas Bab 5–8.</p>
@@ -2884,7 +2884,7 @@
   <p>cari titik nol pembilang dan penyebut → tandai penyebut sebagai bolong → pakai ≤ atau ≥ untuk mengisi titik → uji satu nilai per interval → tulis irisan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>periksa jawaban x ≥ 4 untuk x − 1 lebih dari 3: titik 4 tidak ikut, hasil benar x lebih dari 4. Audit jawaban x ≤ 2 untuk (x − 2)/(x + 5) ≤ 0: x = −5 harus dibuang karena penyebut nol, dan seluruh x kurang dari −5 tidak termasuk karena pecahan positif (uji x = −6 memberi 8 lebih dari 0). Jawaban benar −5 kurang dari x ≤ 2; x = 2 tetap ikut karena pembilang nol dan penyebut 7. Audit |x + 1| ≥ 0 yang ditulis x ≠ −1: jawaban benar seluruh ℝ.</p>
+  <p>contoh terhitung: audit x ≤ 2 untuk (x − 2)/(x + 5) ≤ 0: titik x = −5 wajib dibuang karena penyebut nol, dan uji x = −6 memberi (−8)/(−1) = 8 > 0 (gugur), sedangkan x = 2 memberi 0/7 = 0 ≤ 0 (ikut), sehingga jawaban benar adalah (−5, 2]; audit |x + 1| ≥ 0 yang ditulis x ≠ −1 keliru karena |0| = 0 ≥ 0, sehingga jawaban benar adalah seluruh ℝ; latihan: audit klaim “x ≥ 4” untuk x − 1 > 3 dan “(x − 1)/(x + 3) < 0 memberi (−∞, 1)”.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya status titik pada tiga contoh; kaidah senarai tanda lengkap tetap di Bab 5 dan 8.</p>
@@ -3044,7 +3044,7 @@
   <p>baca variabel dan domain → tentukan jenis keluaran → uji satu kandidat → nyatakan jika soal memerlukan perangkat di luar buku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>bandingkan x lebih dari 2 dengan x + y lebih dari 2: x = 3 cukup menentukan kasus pertama, sedangkan kasus kedua masih memerlukan y. Untuk 2 ≤ x ≤ 6 dan x bulat kecuali 4, tulis {2, 3, 5, 6}.</p>
+  <p>contoh terhitung: pada x > 2 (satu variabel), uji x = 3 sudah cukup menentukan (3 > 2, benar) dan himpunan solusinya (2, ∞); sebaliknya pada x + y > 2 (dua variabel), nilai x = 3 belum menentukan tanpa nilai y (y = 0 memberi 3 > 2 benar, y = −2 memberi 1 > 2 salah); untuk syarat “2 ≤ x ≤ 6, x bulat, x ≠ 4” solusinya {2, 3, 5, 6}; latihan: tentukan apakah hasil berikut berbentuk interval, himpunan diskret, atau pasangan terurut: (1) x² − 9 ≤ 0, (2) 1 ≤ x ≤ 5 dengan x bulat ganjil, dan (3) 2x − y < 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pertidaksamaan multivariabel dan optimasi tidak diselesaikan di sini; optimasi dirujuk ke Matematika Terapan; peta rumpun: Buku 01 Bab 19E. Nilai mutlak mengikuti batas Bab 10E dan Bab 11B: paling banyak dua kemunculan dalam latihan wajib; tiga atau lebih hanya arah perluasan, bukan materi yang diuji.</p>
