@@ -630,7 +630,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih λ, susun A−λI, lalu selesaikan (A−λI)v=0. Pastikan solusinya tak nol dan substitusikan kembali ke Av=λv.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A=[0,−2;2,0] dan λ=2i. Langkah 1: A−2iI memberi persamaan −2ix−2y=0. Langkah 2: ambil y=−i dan x=1. Hasil akhir: v=(1,−i) dan Av=2iv. Verifikasi: Av=(2i,2)=2i(1,−i). Latihan: tentukan kernel A+2iI.</p>
+<p>Contoh terhitung: A=[1,−2;2,1] dan λ=1+2i. Langkah 1: A−(1+2i)I memberi persamaan −2ix−2y=0. Langkah 2: ambil y=−i dan x=1. Hasil akhir: v=(1,−i) dan Av=(1+2i)v. Verifikasi: Av=(1+2i,2−i)=(1+2i)(1,−i). Latihan: tentukan kernel A−(1−2i)I.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terbatas pada aljabar kompleks dan kernel; teori fungsi kompleks serta holomorfi tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -645,9 +645,9 @@
 <h4>Poin bahasan</h4>
 <p>Konjugasi mempertahankan persamaan eigen ketika semua entri matriks real. Karena itu, konjugat nilai dan vektor eigen juga membentuk pasangan eigen.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika A real dan Av=λv, maka A z̄=λ̄ z̄; akibatnya λ̄ juga nilai eigen A.</p>
+<p>Jika A real dan Av=λv, maka A v̄=λ̄ v̄; akibatnya λ̄ juga nilai eigen A.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Konjugasikan kedua sisi Av=λv. Gunakan Ā=A, lalu periksa A z̄=λ̄ z̄ dan z̄≠0.</p>
+<p>Konjugasikan kedua sisi Av=λv. Gunakan Ā=A, lalu periksa A v̄=λ̄ v̄ dan v̄≠0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: A=[1,−4;1,1], λ=1+2i, dan v=(2i,1). Langkah 1: Av=(−4+2i,2i+1). Langkah 2: (1+2i)v=(−4+2i,1+2i). Hasil akhir: Av=λv, sehingga λ̄=1−2i dan v̄=(−2i,1) juga pasangan eigen. Verifikasi: A real, jadi konjugasi persamaan sah. Latihan: uji pasangan tersebut langsung.</p>
 <h4>Batas Cakupan</h4>
@@ -832,7 +832,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bahasan ini mencakup operator linear pada ruang berdimensi hingga, bukan pengujian numerik atau galat pembulatan.</p>
 <h4>Keterkaitan</h4>
-<p>Restriksi menjadi dasar pembentukan blok pada subbab B. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.A; Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5, §5.4.</p>
+<p>Restriksi menjadi dasar pembentukan blok pada subbab B. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.A; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>B. Basis diawali subruang invariant</h3></summary>
@@ -851,7 +851,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bentuk segitiga ini hanya menjamin invariansi subruang awal; belum menyatakan pelengkapnya invariant.</p>
 <h4>Keterkaitan</h4>
-<p>Bentuk blok ini menjelaskan mengapa pelengkap perlu diuji tersendiri pada subbab C. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.C; Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5, §5.4.</p>
+<p>Bentuk blok ini menjelaskan mengapa pelengkap perlu diuji tersendiri pada subbab C. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.C; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>C. Pelengkap aljabar tidak otomatis invariant</h3></summary>
@@ -870,7 +870,7 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menguji invariansi pelengkap aljabar, bukan mencari seluruh pelengkap invariant suatu subruang.</p>
 <h4>Keterkaitan</h4>
-<p>Pembedaan ini menjelaskan syarat dua blok nol pada subbab D. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.A; Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5, §5.2.</p>
+<p>Pembedaan ini menjelaskan syarat dua blok nol pada subbab D. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.A; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
 </details>
 <details>
 <summary><h3>D. Jumlah langsung invariant dan blok diagonal</h3></summary>
@@ -889,7 +889,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan berlaku bila kedua subruang invariant dan jumlahnya langsung mencakup seluruh ruang V.</p>
 <h4>Keterkaitan</h4>
-<p>Gagasan ini mendasari dekomposisi ruang menjadi subruang invariant. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.D; Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5, §5.2.</p>
+<p>Gagasan ini mendasari dekomposisi ruang menjadi subruang invariant. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.D; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
 </details>
 <details>
 <summary><h3>E. Kernel dan image polinomial A invariant</h3></summary>
@@ -908,7 +908,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hasil ini berlaku bagi polinomial dalam A; hasil serupa tidak otomatis berlaku bagi operator lain yang tidak komutatif dengan A.</p>
 <h4>Keterkaitan</h4>
-<p>Konstruksi ini berguna dalam pemisahan subruang dan teorema Cayley–Hamilton. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.B; Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5, §5.4.</p>
+<p>Konstruksi ini berguna dalam pemisahan subruang dan teorema Cayley–Hamilton. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>F. Subruang siklik dari orbit satu vektor</h3></summary>
@@ -927,7 +927,7 @@
 <h4>Batas Cakupan</h4>
 <p>Orbit yang dibahas bersifat aljabar eksak; metode Krylov numerik dan analisis kestabilan berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Subruang siklik menghubungkan orbit operator dengan vektor eigen tergeneralisasi. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §8.A; Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5, §5.4.</p>
+<p>Subruang siklik menghubungkan orbit operator dengan vektor eigen tergeneralisasi. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §8.A; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 </details>
 <details>
@@ -1003,7 +1003,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil pasangan eigen (λ,v) dengan v≠0. Gunakan Nʳv=λʳv dan Nʳ=0, lalu simpulkan λʳ=0 sehingga λ=0 atas medan ℝ atau ℂ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: N=[[0,0,1],[0,0,0],[0,0,0]]. Langkah 1: N²=0, jadi setiap nilai eigen λ memenuhi λ²v=0. Langkah 2: karena v≠0, λ²=0 dan λ=0. Hasil akhir: spektrum N hanya {0}; N tetap bukan operator nol. Verifikasi: Ne₃=e₁≠0. Latihan: buktikan hasil yang sama jika N³=0.</p>
+<p>Contoh terhitung: N=[[0,2,0],[0,0,0],[0,0,0]]. Langkah 1: N²=0, jadi setiap nilai eigen λ memenuhi λ²v=0. Langkah 2: karena v≠0, λ²=0 dan λ=0. Hasil akhir: spektrum N hanya {0}; N tetap bukan operator nol. Verifikasi: Ne₂=2e₁≠0. Latihan: buktikan hasil yang sama jika N³=0.</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan berlaku atas ℝ atau ℂ; perhitungan ini tidak menentukan banyaknya vektor eigen maupun diagonalisasi.</p>
 <h4>Keterkaitan</h4>
@@ -1022,7 +1022,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan basis eigen untuk menulis N=PDP⁻¹. Setiap entri diagonal D bernilai nol menurut subbab D, sehingga D=0 dan N=P0P⁻¹=0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: N=[[0,0,1],[0,0,0],[0,0,0]]. Langkah 1: N²=0, tetapi Ne₃=e₁≠0. Langkah 2: jika N dapat didiagonalkan, nilai eigen yang seluruhnya nol memberi D=diag(0,0,0). Hasil akhir: N=PDP⁻¹=0 akan bertentangan dengan Ne₃≠0. Verifikasi: N tidak dapat didiagonalkan. Latihan: tentukan apakah operator nol pada ℝ² dapat didiagonalkan.</p>
+<p>Contoh terhitung: N=[[1,1],[−1,−1]]. Langkah 1: N²=0, tetapi Ne₁=(1,−1)≠0. Langkah 2: jika N dapat didiagonalkan, nilai eigen yang seluruhnya nol memberi D=diag(0,0). Hasil akhir: N=PDP⁻¹=0 akan bertentangan dengan Ne₁≠0. Verifikasi: N tidak dapat didiagonalkan. Latihan: tentukan apakah operator nol pada ℝ² dapat didiagonalkan.</p>
 <h4>Batas Cakupan</h4>
 <p>Kesetaraan ini khusus untuk operator nilpoten pada ruang berdimensi hingga; operator umum memerlukan syarat diagonalisasi lain.</p>
 <h4>Keterkaitan</h4>
@@ -1049,7 +1049,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ruang ker pangkat memuat nol, tetapi istilah vektor eigen tergeneralisasi di sini hanya berlaku bagi vektor tak nol.</p>
 <h4>Keterkaitan</h4>
-<p>Rantai vektor tergeneralisasi dibahas lebih lanjut pada bab tentang bentuk Jordan. Sumber: Sheldon H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.A.</p>
+<p>Rantai vektor tergeneralisasi dibahas lebih lanjut pada bab tentang bentuk Jordan. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.A.</p>
 </details>
 <details>
 <summary><h3>B. Kesamaan dua kernel berurutan memaksa stabil</h3></summary>
@@ -1064,7 +1064,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Andaikan Kʳ⁺²v=0; maka Kv∈ker Kʳ⁺¹=ker Kʳ, sehingga v∈ker Kʳ⁺¹. Ulangi argumen itu untuk pangkat selanjutnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: ambil N=[[0,1,0],[0,0,1],[0,0,0]]. Langkah 1: ker N² terdiri atas v dengan koordinat ketiga nol. Langkah 2: ker N³=ℝ³. Hasil akhir: ker N²≠ker N³, tetapi ker N³=ker N⁴. Verifikasi: N³=0, jadi semua pangkat sesudahnya juga nol. Latihan: hitung ker N.</p>
+<p>Contoh terhitung: ambil N=[[0,2,1],[0,0,3],[0,0,0]]. Langkah 1: N²=[[0,0,6],[0,0,0],[0,0,0]], sehingga ker N² terdiri atas v dengan koordinat ketiga nol. Langkah 2: ker N³=ℝ³. Hasil akhir: ker N²≠ker N³, tetapi ker N³=ker N⁴. Verifikasi: N³=0, jadi semua pangkat sesudahnya juga nol. Latihan: hitung ker N.</p>
 <h4>Batas Cakupan</h4>
 <p>Argumen berlaku bagi setiap operator linear pada ruang yang sama; tidak menyatakan kapan kesamaan awal terjadi.</p>
 <h4>Keterkaitan</h4>
@@ -1182,7 +1182,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Batasi A pada G_λ dan tulis restriksi sebagai λI+N dengan N nilpoten. Polinomial karakteristik restriksi adalah (t−λ) pangkat dim G_λ; bandingkan faktor tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A=[6,1,0;0,6,1;0,0,−2]. Langkah 1: χₐ(t)=(t−6)²(t+2). Langkah 2: G₆=span(e₁,e₂), sebab (A−6I)² mematikan kedua vektor itu; G₋₂=span(e₃). Hasil akhir: dim G₆=2 dan dim G₋₂=1. Verifikasi: jumlah dimensi 3 dan pangkat faktor cocok dengan χₐ. Latihan: hitung dimensi ruang eigen biasa untuk λ=6.</p>
+<p>Contoh terhitung: A=[6,1,0;0,6,0;0,0,−2]. Langkah 1: χₐ(t)=(t−6)²(t+2). Langkah 2: G₆=span(e₁,e₂), sebab (A−6I)² mematikan kedua vektor itu; G₋₂=span(e₃). Hasil akhir: dim G₆=2 dan dim G₋₂=1. Verifikasi: jumlah dimensi 3 dan pangkat faktor cocok dengan χₐ. Latihan: hitung dimensi ruang eigen biasa untuk λ=6.</p>
 <h4>Batas Cakupan</h4>
 <p>Pernyataan berlaku pada dimensi hingga dengan polinomial karakteristik terurai; perhitungan ukuran blok Jordan tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
@@ -1216,11 +1216,11 @@
 <h4>Poin bahasan</h4>
 <p>Polinomial karakteristik yang tidak split dapat menghilangkan nilai eigen dalam medan dasar. Perluasan ke ℂ dapat memulihkan dekomposisi, tetapi mengubah medan ruang vektor.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk R=[0,−1;1,0] atas ℝ, χᵣ(t)=t²+1 tidak memiliki akar real; atas ℂ, nilainya i dan −i.</p>
+<p>Untuk R=[2,−1;1,2] atas ℝ, χᵣ(t)=t²−4t+5 tidak memiliki akar real; atas ℂ, nilainya 2+i dan 2−i.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung polinomial karakteristik dan periksa akar dalam medan dasar. Jika tidak split, jangan klaim dekomposisi real menurut nilai eigen; perluas ke ℂ atau gunakan blok real.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: R=[0,−1;1,0] atas ℂ². Langkah 1: χᵣ(t)=t²+1=(t−i)(t+i). Langkah 2: v₁=(1,−i) memenuhi Rv₁=iv₁, dan v₂=(1,i) memenuhi Rv₂=−iv₂. Hasil akhir: ℂ²=Eᵢ⊕E₋ᵢ. Verifikasi: v₁ dan v₂ bebas linear karena determinan matriks kolomnya 2i≠0. Latihan: tunjukkan R tidak memiliki nilai eigen real.</p>
+<p>Contoh terhitung: R=[2,−1;1,2] atas ℂ². Langkah 1: χᵣ(t)=t²−4t+5=(t−2−i)(t−2+i). Langkah 2: v₁=(1,−i) memenuhi Rv₁=(2+i)v₁, dan v₂=(1,i) memenuhi Rv₂=(2−i)v₂. Hasil akhir: ℂ²=E₂₊ᵢ⊕E₂₋ᵢ. Verifikasi: v₁ dan v₂ bebas linear karena determinan matriks kolomnya 2i≠0. Latihan: tunjukkan R tidak memiliki nilai eigen real.</p>
 <h4>Batas Cakupan</h4>
 <p>Perluasan medan hanya dibahas untuk menjelaskan dekomposisi; klasifikasi lengkap bentuk kanonik real berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -1342,7 +1342,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Faktorkan χₐ di 𝔽, uraikan ruang menjadi subruang primer, lalu pilih rantai vektor umum pada tiap subruang. Gabungkan rantai itu sebagai basis untuk memperoleh J.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A=[[0,−1],[1,0]] memiliki χₐ(t)=t²+1. Langkah 1: Di ℂ, faktorkan χₐ=(t−i)(t+i), sehingga nilai eigennya i dan −i. Langkah 2: Kedua nilai eigen berbeda, jadi bloknya J₁(i) dan J₁(−i). Hasil akhir: A serupa di ℂ dengan diag(i,−i). Verifikasi: polinom karakteristik J sama dengan χₐ. Latihan: tentukan nilai eigen A pada ℝ.</p>
+<p>Contoh terhitung: A=[[0,−1,0],[1,0,0],[0,0,3]] memiliki χₐ(t)=(t²+1)(t−3). Langkah 1: Di ℂ, faktorkan χₐ=(t−i)(t+i)(t−3), sehingga nilai eigennya i, −i, dan 3. Langkah 2: Ketiga nilai eigen berbeda, jadi bloknya J₁(i), J₁(−i), dan J₁(3). Hasil akhir: A serupa di ℂ dengan diag(i,−i,3). Verifikasi: polinom karakteristik J sama dengan χₐ. Latihan: tentukan nilai eigen A pada ℝ.</p>
 <h4>Batas Cakupan</h4>
 <p>Teorema ini tidak menjamin blok skalar Jordan atas medan yang tidak memuat semua akar polinomial karakteristik.</p>
 <h4>Keterkaitan</h4>
@@ -1399,7 +1399,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan medan terlebih dahulu; jika bekerja di ℂ, gunakan nilai eigen dan blok Jordan skalar. Jika bekerja di ℝ, pasangkan nilai eigen konjugat dan gunakan representasi real yang sesuai.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: R=[[0,−2],[2,0]] bekerja di ℝ. Langkah 1: det(tI−R)=t²+4, sehingga nilai eigennya 2i dan −2i di ℂ. Langkah 2: R sendiri sama dengan C(2i), dengan a=0 dan b=2. Hasil akhir: bentuk realnya satu blok berukuran dua, bukan diagonal real. Verifikasi: C(2i) memiliki polinom t²+4. Latihan: tentukan nilai eigennya di ℝ dan ℂ.</p>
+<p>Contoh terhitung: R=[[3,−2],[2,3]] bekerja di ℝ. Langkah 1: det(tI−R)=t²−6t+13, sehingga nilai eigennya 3+2i dan 3−2i di ℂ. Langkah 2: R sendiri sama dengan C(3+2i), dengan a=3 dan b=2. Hasil akhir: bentuk realnya satu blok berukuran dua, bukan diagonal real. Verifikasi: C(3+2i) memiliki polinom t²−6t+13. Latihan: tentukan nilai eigennya di ℝ dan ℂ.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini tidak mengembangkan bentuk kanonik real lengkap atau bentuk rasional untuk medan yang tidak split.</p>
 <h4>Keterkaitan</h4>
@@ -1662,7 +1662,7 @@
 <h4>Batas Cakupan</h4>
 <p>Keberadaan dibahas untuk matriks berdimensi hingga atas medan; bentuk Jordan belum diperlukan pada bagian ini.</p>
 <h4>Keterkaitan</h4>
-<p>Definisi ini menjadi dasar argumen divisibilitas pada subbab berikutnya dan melengkapi penggunaan Cayley–Hamilton. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, §5.1 dan §5.4; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, §5.2.</p>
+<p>Definisi ini menjadi dasar argumen divisibilitas pada subbab berikutnya dan melengkapi penggunaan Cayley–Hamilton. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.1 dan §5.4; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, §5.2.</p>
 </details>
 <details>
 <summary><h3>B. Divisibilitas dan keunikan polinomial minimal</h3></summary>
@@ -1681,7 +1681,7 @@
 <h4>Batas Cakupan</h4>
 <p>Argumen memakai pembagian polinomial atas medan dan tidak mengasumsikan bahwa polinomial terfaktorkan linear.</p>
 <h4>Keterkaitan</h4>
-<p>Divisibilitas ini memberi hubungan penting antara m_A dan χ_A, yang akan dipakai untuk membandingkan akar serta derajatnya. Sumber: Axler, <em>Linear Algebra Done Right</em>, §5.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, §5.4.</p>
+<p>Divisibilitas ini memberi hubungan penting antara m_A dan χ_A, yang akan dipakai untuk membandingkan akar serta derajatnya. Sumber: Axler, <em>Linear Algebra Done Right</em>, §5.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>C. Polinomial minimal versus karakteristik</h3></summary>
@@ -1719,7 +1719,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus digunakan saat matriks memiliki bentuk Jordan atas medan yang memuat semua nilai eigennya.</p>
 <h4>Keterkaitan</h4>
-<p>Ukuran blok terbesar menjelaskan mengapa pangkat faktor membedakan matriks yang akarnya sama. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, §7.1–§7.2; Axler, <em>Linear Algebra Done Right</em>, §8.D.</p>
+<p>Ukuran blok terbesar menjelaskan mengapa pangkat faktor membedakan matriks yang akarnya sama. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.1–§7.2; Axler, <em>Linear Algebra Done Right</em>, §8.D.</p>
 </details>
 <details>
 <summary><h3>E. Dapat didiagonalkan iff minimal split tanpa pengulangan</h3></summary>
@@ -1852,7 +1852,7 @@
 <h4>Poin bahasan</h4>
 <p>Hasil kali dalam kompleks bersifat linear pada slot pertama dan konjugat-linear pada slot kedua. Konjugasi menjamin nilai ⟨u,u⟩ real dan positif untuk u ≠ 0.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk u,v ∈ ℂⁿ, ⟨u,v⟩ = Σⱼ uⱼz̄ⱼᵥ, dengan z̄ⱼᵥ menyatakan konjugat vⱼ; ⟨v,u⟩ = overline(⟨u,v⟩).</p>
+<p>Untuk u,v ∈ ℂⁿ, ⟨u,v⟩ = Σⱼ uⱼv̄ⱼ, dengan v̄ⱼ menyatakan konjugat vⱼ; ⟨v,u⟩ = overline(⟨u,v⟩).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Substitusikan skalar pada setiap slot secara terpisah, gunakan konjugasi saat skalar berada di slot kedua, lalu periksa simetri konjugat dan positivitas.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1879,7 +1879,7 @@
 <h4>Batas Cakupan</h4>
 <p>Normalisasi hanya berlaku bagi vektor taknol; pembahasan ini tidak mencakup norma yang berasal dari hasil kali dalam berbobot.</p>
 <h4>Keterkaitan</h4>
-<p>Ortonormalitas kolom menjadi kriteria utama untuk matriks uniter pada subbab D. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.5; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §7.1.</p>
+<p>Ortonormalitas kolom menjadi kriteria utama untuk matriks uniter pada subbab D. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.2.</p>
 </details>
 <details>
 <summary><h3>C. Adjoint dan conjugate transpose</h3></summary>
@@ -1894,7 +1894,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Konjugasikan setiap entri matriks, transpose hasilnya, pastikan ukuran sesuai, lalu substitusikan vektor untuk memeriksa identitas adjoint.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A = [2, 1+i; i, 3] dan u = (1,i), v = (i,1). Langkah 1: A* = [2, −i; 1−i, 3]. Langkah 2: Au = (1+2i, 2+3i), sehingga ⟨Au,v⟩ = 5+i. Hasil akhir: A*u = (2−i, 4−i) dan ⟨u,A*v⟩ = 5+i. Verifikasi: kedua ruas sama. Latihan: hitung A*A.</p>
+<p>Contoh terhitung: A = [2, 1+i; i, 3] dan u = (1,i), v = (i,1). Langkah 1: A* = [2, −i; 1−i, 3] dan Au = (1+i, 4i), sehingga ⟨Au,v⟩ = (1+i)(−i)+4i(1) = 1+3i. Langkah 2: A*v = (i, 4+i). Hasil akhir: ⟨u,A*v⟩ = 1(−i)+i(4−i) = 1+3i. Verifikasi: kedua ruas bernilai 1+3i. Latihan: hitung A*A.</p>
 <h4>Batas Cakupan</h4>
 <p>Rumus matriks ini menggunakan basis koordinat ortonormal dan hasil kali dalam standar; basis atau hasil kali dalam lain memerlukan perumusan tersendiri.</p>
 <h4>Keterkaitan</h4>
@@ -1917,7 +1917,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pernyataan inverse dua sisi berlaku untuk matriks persegi; matriks persegi panjang dengan U*U = I belum tentu memenuhi UU* = I.</p>
 <h4>Keterkaitan</h4>
-<p>Matriks uniter mempertahankan hasil kali dalam dan menjadi alat perubahan basis ortonormal. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.5; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.A.</p>
+<p>Matriks uniter mempertahankan hasil kali dalam dan menjadi alat perubahan basis ortonormal. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.A.</p>
 </details>
 <details>
 <summary><h3>E. Real ortogonal sebagai kasus khusus</h3></summary>
@@ -1932,11 +1932,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan QᵀQ = I pada ⟨Qu,Qv⟩ = uᵀQᵀQv, lalu simpulkan bahwa hasil kali dalam dan norma dipertahankan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Q = (1/5)[3, −4; 4, 3]. Langkah 1: QᵀQ = (1/25)[25, 0; 0, 25] = I. Langkah 2: untuk x = (1,2), Qx = (−1,10)/5. Hasil akhir: ‖Qx‖² = 101/25 = ‖x‖². Verifikasi: Q mempertahankan norma. Latihan: periksa Q untuk x = (2,−1).</p>
+<p>Contoh terhitung: Q = (1/5)[3, −4; 4, 3]. Langkah 1: QᵀQ = (1/25)[25, 0; 0, 25] = I. Langkah 2: untuk x = (1,2), Qx = (−5,10)/5 = (−1,2). Hasil akhir: ‖Qx‖² = (−1)²+2² = 5 = ‖x‖². Verifikasi: Q mempertahankan norma. Latihan: periksa Q untuk x = (2,−1).</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan Q⁻¹ = Qᵀ memerlukan ortogonalitas; transpose matriks real umum tidak otomatis merupakan inversenya.</p>
 <h4>Keterkaitan</h4>
-<p>Kasus real ini menghubungkan perubahan basis ortogonal dengan uniter pada ruang kompleks. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §7.1.</p>
+<p>Kasus real ini menghubungkan perubahan basis ortogonal dengan uniter pada ruang kompleks. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.2.</p>
 </details>
 <details>
 <summary><h3>F. Gram–Schmidt kompleks dengan konvensi slot</h3></summary>
@@ -1951,7 +1951,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambil vektor pertama, normalkan bila perlu, hitung koefisien ⟨v,u⟩/⟨u,u⟩, kurangi proyeksi, lalu uji ortogonalitas residu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: ambil v₁ = (1,i) dan v₂ = (i,1) di ℂ². Langkah 1: ⟨v₂,v₁⟩ = i−i = 0. Langkah 2: ‖v₁‖ = ‖v₂‖ = √2. Hasil akhir: u₁ = v₁/√2 dan u₂ = v₂/√2. Verifikasi: ⟨u₂,u₁⟩ = 0 dan kedua norma satu. Latihan: ortogonalkan (1,0) dan (1,i).</p>
+<p>Contoh terhitung: ambil v₁ = (1,i) dan v₂ = (1,0) di ℂ². Langkah 1: ⟨v₂,v₁⟩ = 1 dan ⟨v₁,v₁⟩ = 2, sehingga koefisien proyeksinya 1/2 dan w₂ = v₂ − (1/2)v₁ = (1/2, −i/2). Langkah 2: normalisasi memberi u₁ = (1,i)/√2 dan u₂ = (1,−i)/√2. Hasil akhir: {u₁, u₂} ortonormal. Verifikasi: ⟨u₂,u₁⟩ = 0 dan ‖u₁‖ = ‖u₂‖ = 1. Latihan: ortogonalkan (1,1) dan (i,0).</p>
 <h4>Batas Cakupan</h4>
 <p>Prosedur memerlukan vektor masukan bebas linear agar residu berikutnya tidak nol; pembahasan dibatasi pada ruang berdimensi hingga.</p>
 <h4>Keterkaitan</h4>
@@ -2092,7 +2092,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan ⟨Hv,v⟩=⟨v,Hv⟩ untuk membuktikan realitas λ. Kemudian terapkan identitas adjoint pada dua eigenvektor dan sederhanakan menggunakan λ≠μ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: H=[[2,−i],[i,2]]. Langkah 1: Untuk v=[−i,1]ᵀ, diperoleh Hv=3v; untuk w=[i,1]ᵀ, Hw=w. Langkah 2: ⟨v,w⟩=(i)(i)+1=0, dengan konvensi konjugat pada slot pertama. Hasil akhir: nilai eigennya 3 dan 1, keduanya real, dan v tegak lurus w. Verifikasi: kedua persamaan eigen terpenuhi langsung. Latihan: Buktikan kedua vektor tetap ortogonal setelah dinormalisasi.</p>
+<p>Contoh terhitung: H=[[2,−i],[i,2]]. Langkah 1: Untuk v=[−i,1]ᵀ, diperoleh Hv=3v; untuk w=[i,1]ᵀ, Hw=w. Langkah 2: ⟨v,w⟩=(−i)(−i)+1(1)=−1+1=0, sesuai konvensi konjugat pada slot kedua. Hasil akhir: nilai eigennya 3 dan 1, keduanya real, dan v tegak lurus w. Verifikasi: kedua persamaan eigen terpenuhi langsung. Latihan: Buktikan kedua vektor tetap ortogonal setelah dinormalisasi.</p>
 <h4>Batas Cakupan</h4>
 <p>Pernyataan berlaku untuk H Hermitian dan vektor eigen tak nol dengan hasil kali dalam kompleks standar.</p>
 <h4>Keterkaitan</h4>
@@ -2149,7 +2149,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa AA*=A*A menggunakan adjoint yang sesuai dengan medan. Nyatakan teorema kompleks secara terpisah, lalu uji klaim real dengan mencari matriks normal tanpa nilai eigen real.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: R=[[0,−2],[2,0]]. Langkah 1: Karena Rᵀ=−R, diperoleh RRᵀ=RᵀR=4I. Langkah 2: Polinom karakteristiknya λ²+4, yang tidak memiliki akar real. Hasil akhir: R normal atas ℝ, tetapi tidak dapat didiagonalkan atas ℝ. Verifikasi: matriks diagonal real hanya memiliki nilai eigen real. Latihan: Tentukan nilai eigen R atas ℂ dan matriks diagonal kompleks yang bersesuaian.</p>
+<p>Contoh terhitung: R=[[1,−3],[3,1]]. Langkah 1: Rᵀ=[[1,3],[−3,1]], sehingga diperoleh RRᵀ=RᵀR=10I. Langkah 2: Polinom karakteristiknya λ²−2λ+10, yang tidak memiliki akar real. Hasil akhir: R normal atas ℝ, tetapi tidak dapat didiagonalkan atas ℝ. Verifikasi: matriks diagonal real hanya memiliki nilai eigen real. Latihan: Tentukan nilai eigen R atas ℂ dan matriks diagonal kompleks yang bersesuaian.</p>
 <h4>Batas Cakupan</h4>
 <p>Uraian membatasi diri pada perbedaan medan dan contoh; pembuktian penuh teorema normal serta algoritme numerik tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -2347,7 +2347,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan medan dan uji simetri atau sifat Hermitian. Gunakan teorema spektral hanya jika syaratnya terpenuhi, lalu uji tanda xᵀAx atau z*Az.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A=[[1,4],[0,1]] atas ℝ. Langkah 1: A tidak simetris, sedangkan χ_A(t)=(t−1)². Langkah 2: untuk x=(1,−1), xᵀAx=−2. Hasil akhir: nilai eigen positif tidak menjamin bentuk kuadrat positif, dan teorema spektral simetris tidak berlaku. Verifikasi: xᵀAx=1−4=−3. Latihan: uji tanda pada (1,0).</p>
+<p>Contoh terhitung: A=[[1,6],[0,2]] atas ℝ. Langkah 1: A tidak simetris, sedangkan χ_A(t)=(t−1)(t−2) dengan semua nilai eigen positif. Langkah 2: untuk x=(1,−1), Ax=(−5,−2) sehingga xᵀAx=−3. Hasil akhir: nilai eigen positif tidak menjamin bentuk kuadrat positif, dan teorema spektral simetris tidak berlaku. Verifikasi: xᵀAx=1−6+2=−3. Latihan: uji tanda pada (1,0).</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini mengaudit hipotesis simetri dan tanda bentuk; klasifikasi definit positif secara umum tidak dikembangkan.</p>
 <h4>Keterkaitan</h4>
