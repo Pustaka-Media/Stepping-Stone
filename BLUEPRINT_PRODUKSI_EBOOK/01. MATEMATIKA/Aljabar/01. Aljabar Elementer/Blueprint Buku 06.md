@@ -283,7 +283,7 @@
   <p>real; akar indeks ganjil terdefinisi pada semua real (cukup disebut, tidak dipakai berulang).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai ketidaksamaan Buku 04 sebagai alat. Sumber: OpenStax, College Algebra 2e (2021), §5.6.</p>
+  <p>memakai ketidaksamaan Buku 04 sebagai alat. Sumber: OpenStax, College Algebra 2e (2021), §3.2.</p>
 
   </details>
 
@@ -557,7 +557,7 @@
   <p>prosedur: kenali arah soal → jalankan rencana → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: parabola f(x) = −x² + 4 memotong sumbu-y di (0, 4) dan memotong sumbu-x di (−2, 0) serta (2, 0); latihan: (1) lengkapi sketsa f(x) = −x² + 4; (2) gambar f(x) = x pada −1 ≤ x kurang dari 2; (3) sebutkan dua alasan grafik lingkaran bukan fungsi; (4) baca f(0), akar f(x) = 3, domain, dan rentang dari grafik; (5) tafsirkan titik (−1, 4) pada grafik g; (6) gambar fungsi dengan D = {−1, 0, 1} dan hasil {2, 2, 5}.</p>
+  <p>contoh terhitung: parabola f(x) = −x² + 4 memotong sumbu-y di (0, 4) dan memotong sumbu-x di (−2, 0) serta (2, 0); latihan: (1) lengkapi sketsa f(x) = −x² + 4; (2) gambar f(x) = x pada −1 ≤ x kurang dari 2; (3) sebutkan dua alasan grafik lingkaran bukan fungsi; (4) baca f(0), akar f(x) = 3, domain, dan rentang dari grafik; (5) tafsirkan titik (−1, 4) pada grafik g; (6) gambar fungsi pada D = {−1, 0, 1} dengan pasangan {(−1, 2), (0, 2), (1, 5)} (rentang {2, 5}).</p>
 
   <h4>Batas Cakupan</h4>
   <p>gambar yang diberikan digambar/deskripsikan dalam soal; tanpa analisis turunan.</p>
@@ -937,7 +937,7 @@
   <p>prosedur: baca bentuk akhir → daftar operasi → urutkan → gambar → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk g(x) = 3(x + 1)² − 5 sebagai transformasi f(x) = x², parameternya adalah h = −1 (karena x − h = x − (−1), geser kiri 1), a = 3 (skala tegak 3), dan k = −5 (turun 5) sehingga puncak barunya (−1, −5); latihan: (1) bandingkan f(x) − 4 dan f(x − 4) untuk f(x) = x²; (2) urutkan dua operasi pada −x² + 1; (3) tulis aturan |x| dengan puncak (−3, 2); (4) tandai titik minimum |x − 1| + 2; (5) urutkan dua langkah dari f(x) = x ke f(2x − 2); (6) ulangi identifikasi parameter h, k, a pada −2(x − 3)² + 4.</p>
+  <p>contoh terhitung: untuk g(x) = 3(x + 1)² − 5 sebagai transformasi f(x) = x², parameternya adalah h = −1 (karena x − h = x − (−1), geser kiri 1), a = 3 (skala tegak 3), dan k = −5 (turun 5) sehingga puncak barunya (−1, −5); latihan: (1) bandingkan f(x) − 4 dan f(x − 4) untuk f(x) = x²; (2) urutkan dua operasi pada −x² + 1; (3) tulis aturan |x| dengan puncak (−3, 2); (4) tandai titik minimum |x − 1| + 2; (5) urutkan dua langkah transformasi datar dari f(x) = |x| ke |2x − 2|; (6) ulangi identifikasi parameter h, k, a pada −2(x − 3)² + 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh operasi memakai konstanta real; tanpa turunan.</p>
@@ -2244,7 +2244,7 @@
   <p>domain asal seluruh real, kecuali soal menyatakan pembatasan lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>contoh terbersih untuk prosedur Bab 13A dan identitas Bab 12D. Sumber: OpenStax, College Algebra 2e (2021), §5.7.</p>
+  <p>contoh terbersih untuk prosedur Bab 13A dan identitas Bab 12D. Sumber: OpenStax, College Algebra 2e (2021), §3.7.</p>
 
   </details>
 
@@ -2591,7 +2591,7 @@
   <p>kedua fungsi harus terdefinisi pada masukan yang dipakai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menghubungkan faktorisasi polinomial Buku 05 dengan nilai nol fungsi. Sumber: OpenStax, Intermediate Algebra 2e (2020), §10.1.</p>
+  <p>menghubungkan faktorisasi polinomial Buku 05 dengan nilai nol fungsi. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
 
   </details>
 
@@ -2932,7 +2932,7 @@
   <p>catat D = {x: Q(x) ≠ 0} → gunakan data tanda yang tersedia → tandai titik grafik yang sah → beri titik terbuka untuk larangan → tulis interval.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk h(x) = (x² − 4)/(x − 2) yang bernilai x + 2 pada x ≠ 2, grafiknya berupa garis dengan lubang di (2, 4) dan akar di (−2, 0), sehingga {x : h(x) ≥ 0} = [−2, 2) ∪ (2, ∞); latihan: untuk k(x) = 1/(x² − 4) yang positif pada (−∞, −2) ∪ (2, ∞) dan negatif pada (−2, 2), jelaskan mengapa ±2 bukan nol fungsi.</p>
+  <p>contoh terhitung: untuk h(x) = (x² − 25)/(x − 5) yang bernilai x + 5 pada x ≠ 5, grafiknya berupa garis dengan lubang di (5, 10) dan akar di (−5, 0), sehingga {x : h(x) ≥ 0} = [−5, 5) ∪ (5, ∞); latihan: untuk k(x) = 1/(x² − 4) yang positif pada (−∞, −2) ∪ (2, ∞) dan negatif pada (−2, 2), jelaskan mengapa ±2 bukan nol fungsi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>konstruksi tanda pecahan dirujuk ke Buku 04 Bab 8; di sini hanya pembacaan grafik/domain, tanpa limit atau pembuktian asimtot.</p>
@@ -3095,7 +3095,7 @@
   <p>senarai tanda telah diberikan; aturan paritas: Buku 04 Bab 7D. Tanpa konstruksi ulang tanda, turunan, atau klaim sketsa unik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggunakan pembacaan tanda Bab 17B dan arah ujung Bab 18A–18B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.6.</p>
+  <p>menggunakan pembacaan tanda Bab 17B dan arah ujung Bab 18A–18B. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -3279,7 +3279,7 @@
   <p>domain → batas terbuka/tertutup → titik nilai sah → sketsa tiap komponen terpisah → cek tanda radikand.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada f(x) = 1/(√(x − 2) − 1), domain [2, 3) ∪ (3, ∞) memandu sketsa dengan titik ujung tertutup sah (2, −1) dan asimptot tegak pada x = 3; latihan: buat sketsa domain f(x) = √((x − 1)/(x + 2)) (x = 1 tertutup, x = −2 terlarang) dan domain 1/√(x² − 4) pada dua selangnya.</p>
+  <p>contoh terhitung: pada f(x) = 1/(√(x + 4) − 3), domain [−4, 5) ∪ (5, ∞) memandu sketsa dengan titik ujung tertutup sah (−4, −1/3) dan asimptot tegak pada x = 5; latihan: buat sketsa domain f(x) = √((x − 1)/(x + 2)) (x = 1 tertutup, x = −2 terlarang) dan domain 1/√(x² − 4) pada dua selangnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>sketsa kualitatif tanpa turunan atau limit; titik tambahan dihitung hanya di domain.</p>
