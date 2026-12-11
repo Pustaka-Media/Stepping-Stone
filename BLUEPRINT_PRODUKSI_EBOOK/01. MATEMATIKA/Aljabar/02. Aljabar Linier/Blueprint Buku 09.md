@@ -1181,7 +1181,7 @@
   <p>Gunakan keunikan ekspansi untuk memperoleh \([au+bv]_B=a[u]_B+b[v]_B\). Verifikasi \(\rho_B\kappa_B(v)=v\) dan \(\kappa_B\rho_B(c)=c\); keduanya saling invers dan bijektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dengan \(B=((1,2),(0,1))\) di \(\mathbb{R}^2\), hitung peta koordinat pada \(v=(2,5)\). Langkah 1: Selesaikan \(c_1(1,2)+c_2(0,1)=(2,5)\) sehingga \(c_1=2, c_2=1\). Langkah 2: Karena \([v]_B=(2,1)^{\mathsf T}\) tunggal, peta \(v\mapsto[v]_B\) bijektif. Hasil akhir: \(\Phi_B(2,5)=(2,1)^{\mathsf T}\). Verifikasi: \(2(1,2)+1(0,1)=(2,5)\). Latihan: Tentukan \(\Phi_B(u+w)\) untuk \(u=(1,0), w=(0,1)\) dan bandingkan dengan \(\Phi_B(u)+\Phi_B(w)\).</p>
+  <p>Contoh terhitung: Dengan \(B=((1,2),(0,1))\) di \(\mathbb{R}^2\), hitung peta koordinat pada \(v=(2,5)\). Langkah 1: Selesaikan \(c_1(1,2)+c_2(0,1)=(2,5)\) sehingga \(c_1=2, c_2=1\). Langkah 2: Karena \([v]_B=(2,1)^{\mathsf T}\) tunggal, peta \(v\mapsto[v]_B\) bijektif. Hasil akhir: \(\kappa_B(2,5)=(2,1)^{\mathsf T}\). Verifikasi: \(2(1,2)+1(0,1)=(2,5)\). Latihan: Tentukan \(\kappa_B(u+w)\) untuk \(u=(1,0), w=(0,1)\) dan bandingkan dengan \(\kappa_B(u)+\kappa_B(w)\).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hasil berlaku pada ruang berdimensi hingga yang memiliki basis; matriks pemetaan linear umum dan komposisi dibahas tersendiri.</p>
@@ -1906,7 +1906,7 @@
   <p>Selesaikan \(T(v)=0_W\) untuk kernel dan cari semua citra untuk image. Tentukan basis keduanya, hitung banyak vektornya, dan nyatakan ruang ambien agar tidak tertukar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: \(T:\mathbb R^3\to\mathbb R^2,\ T(x,y,z)=(x+y,y+z)\). Langkah 1: \(T(v)=0\) memberi \(x=z=-y\); jadi \(\ker T=\operatorname{span}\{(-1,1,-1)\}\), nullitas \(1\). Langkah 2: \(T(e_1)=(1,0)\), \(T(e_2)=(1,1)\) bebas dan merentang \(\mathbb R^2\). Hasil akhir: rank \(2\), nullitas \(1\). Verifikasi: \(2+1=3\). Latihan: Cari kernel, rank, dan nullitas \(S(x,y)=(x+y,2x+2y)\).</p>
+  <p>Contoh terhitung: Tentukan rank dan nullitas peta \(T:\mathbb{R}^3\to\mathbb{R}^2\) dengan \(T(x,y,z)=(x-2y,2y+z)\). Langkah 1: Selesaikan \(x-2y=0\) dan \(2y+z=0\), memberi \(\ker T=\operatorname{span}\{(2,1,-2)\}\) sehingga \(\operatorname{nullity}(T)=1\). Langkah 2: Citra \(T(1,0,0)=(1,0)\) dan \(T(0,0,1)=(0,1)\) membentuk basis \(\mathbb{R}^2\), sehingga \(\operatorname{rank}(T)=2\). Hasil akhir: \(\operatorname{nullity}(T)=1\) dan \(\operatorname{rank}(T)=2\). Verifikasi: \(\operatorname{nullity}(T)+\operatorname{rank}(T)=1+2=3=\dim\mathbb{R}^3\). Latihan: Hitung rank dan nullitas \(S(x,y,z)=(x+y-z,2x+2y-2z)\).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rank dan nullitas dibahas untuk ruang asal berdimensi hingga; dasar matriks dan sistem linear ada di Buku 08.</p>
@@ -2527,7 +2527,7 @@
   <p>Gunakan kebijektifan untuk prapeta tunggal; tetapkan x=T⁻¹(w₁), y=T⁻¹(w₂), lalu pakai linearitas T dan keunikan prapeta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: T(x,y)=(x+y,y). Langkah 1: (a,b)=T(x,y) memberi y=b dan x=a−b. Langkah 2: T⁻¹(a,b)=(a−b,b). Hasil akhir: T⁻¹(a,b)=(a−b,b). Verifikasi: T(T⁻¹(a,b))=(a,b) dan T⁻¹(T(x,y))=(x,y). Latihan: Buktikan T⁻¹(αw₁+βw₂)=αT⁻¹(w₁)+βT⁻¹(w₂).</p>
+  <p>Contoh terhitung: Tinjau bijeksi linear T:ℝ²→ℝ² dengan T(x,y)=(2x+y,x+y). Langkah 1: Selesaikan 2x+y=a dan x+y=b sehingga x=a−b dan y=−a+2b; fungsi inversnya T⁻¹(a,b)=(a−b,−a+2b). Langkah 2: Periksa T⁻¹(ca+a′,cb+b′)=(c(a−b)+(a′−b′),c(−a+2b)+(−a′+2b′))=cT⁻¹(a,b)+T⁻¹(a′,b′). Hasil akhir: T⁻¹ linear dan matriksnya [[1,−1],[−1,2]]. Verifikasi: T(T⁻¹(a,b))=(2(a−b)+(−a+2b),(a−b)+(−a+2b))=(a,b). Latihan: Tentukan invers T(x,y)=(3x−y,x) dan buktikan linearitasnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Invers linear memerlukan peta asal linear dan bijektif; tanpa bijektivitas, invers fungsi pada seluruh kodomain tidak ada.</p>
@@ -2600,7 +2600,7 @@
   <p>Dibahas peta linear antarruang berdimensi hingga yang ditentukan citra basis; ruang berdimensi tak hingga dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konstruksi memakai basis dan kebebasan linear, lalu mendukung klasifikasi Subbab D. Sumber: Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3; Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
+  <p>Konstruksi memakai basis dan kebebasan linear, lalu mendukung klasifikasi Subbab D. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
 
   </details>
 
@@ -2630,7 +2630,7 @@
   <p>Koordinat memakai basis (1,t,t²); perubahan basis polinomial tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pemetaan menghubungkan basis, koordinat, dan dimensi untuk klasifikasi Subbab D. Sumber: Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.C.</p>
+  <p>Pemetaan menghubungkan basis, koordinat, dan dimensi untuk klasifikasi Subbab D. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.C.</p>
 
   </details>
 
@@ -2660,7 +2660,7 @@
   <p>Isomorfisme menghubungkan U, bukan seluruh ℝ³, dengan ℝ²; bentuk matriks subruang dan penyelesaian sistem tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh menghubungkan subruang dengan koordinat dan menunjukkan dimensi ditentukan struktur, bukan koordinat ambien. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
+  <p>Contoh menghubungkan subruang dengan koordinat dan menunjukkan dimensi ditentukan struktur, bukan koordinat ambien. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
 
   </details>
 
@@ -2690,7 +2690,7 @@
   <p>Berlaku bagi ruang berdimensi hingga atas medan sama; dimensi sama tidak berarti ruangnya identik, dan ruang tak hingga dikecualikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Teorema merangkum konstruksi basis Subbab A dan koordinat Subbab B. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4; Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5.</p>
+  <p>Teorema merangkum konstruksi basis Subbab A dan koordinat Subbab B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5.</p>
 
   </details>
 
@@ -2720,7 +2720,7 @@
   <p>Dimensi menjadi kriteria lengkap hanya untuk ruang berdimensi hingga atas medan sama; ruang tak hingga tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab memakai klasifikasi D dan menghubungkannya dengan uji injektivitas serta kesurjektifan peta linear. Sumber: Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5; Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
+  <p>Subbab memakai klasifikasi D dan menghubungkannya dengan uji injektivitas serta kesurjektifan peta linear. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
 
   </details>
 
@@ -2750,7 +2750,7 @@
   <p>Pelestarian kebebasan citra basis memerlukan injektivitas; hasil bagi dan ruang dual tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Hasil ini memakai isomorfisme dan kebebasan linear untuk memindahkan subruang tanpa mengubah dimensinya. Sumber: Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3; Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.B.</p>
+  <p>Hasil ini memakai isomorfisme dan kebebasan linear untuk memindahkan subruang tanpa mengubah dimensinya. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.B.</p>
 
   </details>
 
@@ -2871,7 +2871,7 @@
   <p>Pilih basis U lalu perluas menjadi basis V. Kelas vektor tambahan merentang quotient; jika kombinasinya berada di U, keunikan representasi basis V memaksa semua koefisiennya nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: E:P₂→ℝ², E(p)=(p(0),p(1)). Langkah 1: E(a+bt+ct²)=0 memberi a=0, b=−c, jadi ker E=span{t²−t}. Langkah 2: Dim P₂=3 dan dim ker E=1. Hasil akhir: dim(P₂/ker E)=2. Verifikasi: Basis quotient ialah 1+ker E dan t+ker E; kelasnya bebas dan merentang. Latihan: Tentukan dim(ℝ²/U) dan basisnya untuk U=span{(1,1)}.</p>
+  <p>Contoh terhitung: Di V=ℝ³, tinjau subruang U={(x,y,z)∈ℝ³:x+y+z=0}. Langkah 1: Basis U adalah u₁=(1,−1,0) dan u₂=(1,0,−1) sehingga dim U=2. Langkah 2: Perluas menjadi basis ℝ³ dengan menambah v₁=(0,0,1), karena det[[1,1,0],[−1,0,0],[0,−1,1]]=1≠0. Hasil akhir: {(0,0,1)+U} merupakan basis ℝ³/U, sehingga dim(ℝ³/U)=3−2=1. Verifikasi: Untuk sembarang (x,y,z)∈ℝ³, (x,y,z)−(x+y+z)(0,0,1)=(x,y,−x−y)∈U. Latihan: Tentukan basis dan dimensi ℝ³/W untuk W=span{(1,1,1)}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus berlaku di sini untuk V berdimensi hingga; kelas vektor basis U menjadi nol dan tidak masuk basis quotient.</p>
@@ -3058,7 +3058,7 @@
   <p>J(v) linear terhadap f dan J linear terhadap v. Jika J(v)=0, evaluasi pada basis dual menunjukkan semua koordinat v nol. Jadi J injektif; dimensi hingga memberi surjektivitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Pada ℝ³, tetapkan v=(1,−2,3) dan f(x,y,z)=x−y+2z∈(ℝ³)*. Langkah 1: Hitung J(v)(f)=f(v)=1−(−2)+6=9. Langkah 2: Karena ev_v tidak bergantung basis dan dim(ℝ³)=dim(ℝ³)**=3, J merupakan isomorfisme alami. Hasil akhir: J(1,−2,3)(f)=9. Verifikasi: Untuk e₁*,e₂*,e₃* basis dual standar, J(v)(eᵢ*)=vᵢ mengembalikan (1,−2,3). Latihan: Hitung J(2,0,−1)(g) untuk g(x,y,z)=3x+y−z.</p>
+  <p>Contoh terhitung: Pada ℝ³, tetapkan v=(1,−2,3) dan f(x,y,z)=x−y+2z∈(ℝ³)*. Langkah 1: Hitung J(v)(f)=f(v)=1−(−2)+6=9. Langkah 2: Karena J(v) tidak bergantung basis dan dim(ℝ³)=dim(ℝ³)**=3, J merupakan isomorfisme alami. Hasil akhir: J(1,−2,3)(f)=9. Verifikasi: Untuk e₁*,e₂*,e₃* basis dual standar, J(v)(eᵢ*)=vᵢ mengembalikan (1,−2,3). Latihan: Hitung J(2,0,−1)(g) untuk g(x,y,z)=3x+y−z.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Surjektivitas dijamin di dimensi hingga. J tak memerlukan basis, berbeda dari identifikasi sebarang V dengan V*.</p>
@@ -3251,7 +3251,7 @@
   <p>Masukan bergantung linear dapat menghasilkan residu nol yang tak boleh dinormalisasi. Dibahas prosedur eksak, bukan algoritme numerik seperti QR atau dekomposisi nilai singular.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Gram–Schmidt memakai norma dan ortogonalitas pada Subbab B serta koefisien ortogonal pada Subbab D; hasilnya berguna untuk menyusun basis ortonormal bagi proyeksi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; Howard Anton dan Chris Rorres, <em>Elementary Linear Algebra: Applications Version</em>, edisi ke-11 (2014), §6.3.</p>
+  <p>Gram–Schmidt memakai norma dan ortogonalitas pada Subbab B serta koefisien ortogonal pada Subbab D; hasilnya berguna untuk menyusun basis ortonormal bagi proyeksi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.4; Howard Anton dan Chris Rorres, <em>Elementary Linear Algebra: Applications Version</em>, edisi ke-11 (2014), §6.3.</p>
 
   </details>
 
@@ -3279,7 +3279,7 @@
 <h4>Batas Cakupan</h4>
 <p>Dibahas ruang hasil kali dalam berdimensi hingga, bukan annihilator ruang dual. Dimensi tak hingga memerlukan struktur tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Komplemen ortogonal menghubungkan hasil kali dalam dan subruang serta mendasari proyeksi dan dekomposisi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.1.</p>
+<p>Komplemen ortogonal menghubungkan hasil kali dalam dan subruang serta mendasari proyeksi dan dekomposisi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
 </details>
 <details>
 <summary><h3>B. Proyeksi dari basis ortogonal</h3></summary>
@@ -3317,7 +3317,7 @@
 <h4>Batas Cakupan</h4>
 <p>Dibedakan proyeksi ortogonal dari peta idempoten umum. Kesimetrian matriks dan proyeksi pada basis tak ortogonal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menghubungkan rumus B dengan dekomposisi D dan membedakannya dari proyeksi aljabar umum. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.2; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.2.</p>
+<p>Subbab ini menghubungkan rumus B dengan dekomposisi D dan membedakannya dari proyeksi aljabar umum. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.3; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.3.</p>
 </details>
 <details>
 <summary><h3>D. Dekomposisi V=U⊕U⊥ pada dimensi hingga</h3></summary>
@@ -3493,7 +3493,7 @@
   <p>Catat basis tiap matriks, ubah koordinat keluaran peta pertama ke basis masukan peta kedua, lalu kalikan sesuai urutan komposisi. Uji hasil pada vektor untuk memastikan konsistensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil \(T=I\), \(S(x,y)=x\), dan \(B=((1,1),(1,-1))\). Langkah 1: Dengan masukan \(T\) standar dan keluaran berbasis \(B\), \([T]=\tfrac12\begin{bmatrix}1&1\\1&-1\end{bmatrix}\); \([S]_{\mathrm{standar}\leftarrow B}=\begin{bmatrix}1&1\end{bmatrix}\). Langkah 2: Karena basis perantara sama, \(P_{B\leftarrow B}=I_2\). Hasil akhir: \([S\circ T]_{\mathrm{standar}\leftarrow\mathrm{standar}}=\begin{bmatrix}1&0\end{bmatrix}\). Verifikasi: \(S(T(x,y))=x\). Latihan: Gunakan basis standar sebagai masukan \(S\) dan tentukan perubahan koordinat yang diperlukan.</p>
+  <p>Contoh terhitung: Ambil \(T(x,y)=(x+y,2y)\) dan \(S(x,y)=(x,x-y)\) dengan basis standar \(E=((1,0),(0,1))\) dan \(B=((1,1),(0,1))\). Langkah 1: \([T]_{B\leftarrow E}=\begin{bmatrix}1&1\\-1&1\end{bmatrix}\) karena \(T(1,0)=(1,0)=1(1,1)-1(0,1)\) dan \(T(0,1)=(1,2)=1(1,1)+1(0,1)\), sedangkan \([S]_{E\leftarrow E}=\begin{bmatrix}1&0\\1&-1\end{bmatrix}\). Langkah 2: Sisipkan matriks transisi \(P_{E\leftarrow B}=\begin{bmatrix}1&0\\1&1\end{bmatrix}\), sehingga \([S\circ T]_{E\leftarrow E}=[S]_{E\leftarrow E}P_{E\leftarrow B}[T]_{B\leftarrow E}=\begin{bmatrix}1&0\\1&-1\end{bmatrix}\begin{bmatrix}1&1\\0&2\end{bmatrix}=\begin{bmatrix}1&1\\1&-1\end{bmatrix}\). Hasil akhir: \([S\circ T]_{E\leftarrow E}=\begin{bmatrix}1&1\\1&-1\end{bmatrix}\). Verifikasi: \((S\circ T)(x,y)=S(x+y,2y)=(x+y,x-y)\). Latihan: Ulangi jika basis masukan \(S\) diubah menjadi \(B\).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Komposisi peta linear dan perubahan basis pada ruang perantara; perkalian matriks saja tidak memastikan komposisi yang tepat.</p>
