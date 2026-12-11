@@ -95,7 +95,7 @@
   <p>Contoh mengilustrasikan, bukan membuktikan aksioma umum; penutupan tetap perlu diperiksa dari definisi himpunan dan operasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Aksioma ini mendasari kombinasi linear dan pemeriksaan linearitas pemetaan. Sumber: <em>Introduction to Linear Algebra</em>, Gilbert Strang, edisi ke-5 (2016), §3.1; <em>Linear Algebra</em>, Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, edisi ke-5 (2022), §1.2.</p>
+  <p>Aksioma ini mendasari kombinasi linear dan pemeriksaan linearitas pemetaan. Sumber: <em>Introduction to Linear Algebra</em>, Gilbert Strang, edisi ke-5 (2016), §3.1; <em>Linear Algebra</em>, Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, edisi ke-5 (2019), §1.2.</p>
 
   </details>
 
@@ -125,7 +125,7 @@
   <p>Mengenalkan operasi dasar pada polinomial, matriks, dan fungsi; diferensiasi, integrasi, serta teori matriks lanjutan tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ruang berlainan bentuk menjadi landasan kombinasi linear, basis, dan dimensi. Sumber: <em>Linear Algebra</em>, Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, edisi ke-5 (2022), §1.2; <em>Linear Algebra and Its Applications</em>, David C. Lay, Steven R. Lay, dan Judi J. McDonald, edisi ke-5 (2016), §4.1.</p>
+  <p>Contoh ruang berlainan bentuk menjadi landasan kombinasi linear, basis, dan dimensi. Sumber: <em>Linear Algebra</em>, Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, edisi ke-5 (2019), §1.2; <em>Linear Algebra and Its Applications</em>, David C. Lay, Steven R. Lay, dan Judi J. McDonald, edisi ke-5 (2016), §4.1.</p>
 
   </details>
 
@@ -155,7 +155,7 @@
   <p>Kesimpulan bergantung pada himpunan dan operasinya; perubahan salah satunya menghasilkan struktur berbeda. Tidak mengklasifikasikan semua himpunan bukan ruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Saksi kegagalan membantu membedakan ruang vektor dari himpunan afin dan menguji subruang. Sumber: <em>Linear Algebra</em>, Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, edisi ke-5 (2022), §1.2; <em>Linear Algebra and Its Applications</em>, David C. Lay, Steven R. Lay, dan Judi J. McDonald, edisi ke-5 (2016), §4.1.</p>
+  <p>Saksi kegagalan membantu membedakan ruang vektor dari himpunan afin dan menguji subruang. Sumber: <em>Linear Algebra</em>, Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, edisi ke-5 (2019), §1.2; <em>Linear Algebra and Its Applications</em>, David C. Lay, Steven R. Lay, dan Judi J. McDonald, edisi ke-5 (2016), §4.1.</p>
 
   </details>
 
@@ -312,7 +312,7 @@
   <p>Dibahas syarat Aᵀ=A, bukan nilai eigen atau definit matriks; ukuran semua matriks harus sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subruang matriks simetris dapat dikaji melalui pembangun, basis, dan dimensi. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.2–§1.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
+  <p>Subruang matriks simetris dapat dikaji melalui pembangun, basis, dan dimensi. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.2–§1.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
 
   </details>
 
@@ -327,7 +327,7 @@
   <p>Menunjukkan gabungan dua subruang tidak selalu subruang dan menentukan syarat tepatnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>U∪W memuat anggota U atau W, tetapi belum tentu jumlahnya; kegagalan penutupan membantah sifat subruang. Gabungan subruang tepat jika salah satunya termuat dalam yang lain.</p>
+  <p>U∪W memuat anggota U atau W, tetapi belum tentu jumlahnya; kegagalan penutupan membantah sifat subruang. Gabungan dua subruang merupakan subruang tepat jika salah satunya termuat dalam yang lain.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk U,W≤V, U∪W={x:x∈U atau x∈W}, sedangkan U+W={u+w:u∈U,w∈W}. Selalu U∪W⊆U+W.</p>
@@ -499,7 +499,7 @@
   <p>Membahas polinomial berderajat berhingga, bukan deret formal atau fungsi analitik; ketiadaan pembangkit hingga dibahas pada materi dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini membedakan pembangkit tak hingga dari kombinasi berhingga dan menyiapkan pembahasan dimensi. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.3; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.A.</p>
+  <p>Contoh ini membedakan pembangkit tak hingga dari kombinasi berhingga dan menyiapkan pembahasan dimensi. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.3; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.A.</p>
 
   </details>
 
@@ -566,7 +566,7 @@
   <p>Satu relasi nontrivial menjadi saksi dependensi; banyaknya vektor saja bukan bukti tanpa teorema dimensi yang sesuai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dependensi memungkinkan anggota dihilangkan tanpa mengubah span, terkait pembentukan basis pada Bab 5. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.5.</p>
+  <p>Dependensi memungkinkan anggota dihilangkan tanpa mengubah span, terkait pembentukan basis pada Bab 5. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.5.</p>
 
   </details>
 
@@ -596,7 +596,7 @@
   <p>Kasus batas diturunkan dari definisi; daftar berulang tetap diperlakukan sebagai daftar, bukan himpunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konvensi daftar kosong bebas mendukung basis ruang nol dan dimensi nol pada Bab 5. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3 dan §4.5; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.5–§1.6.</p>
+  <p>Konvensi daftar kosong bebas mendukung basis ruang nol dan dimensi nol pada Bab 5. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3 dan §4.5; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.5–§1.6.</p>
 
   </details>
 
@@ -680,7 +680,7 @@
   <p>Kurangkan dua representasi; kebebasan memberi aᵢ = bᵢ untuk setiap i. Sebaliknya, terapkan keunikan pada vektor nol dan representasi trivialnya untuk memperoleh relasi nol trivial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Cari representasi (2,3,5) dari v₁ = (1,0,1), v₂ = (0,1,1). Langkah 1: 2v₁ + 3v₂ = (2,3,5). Langkah 2: (a,b,a+b) = (2,3,5) memberi a = 2, b = 3; komponen ketiga terpenuhi. Hasil akhir: Representasinya 2v₁ + 3v₂ dan unik. Verifikasi: Selisih dua representasi ialah relasi nol; kebebasan memaksa koefisien sama. Latihan: Cari koordinat (4,−1,3) terhadap v₁,v₂ atau buktikan tidak berada dalam span.</p>
+  <p>Contoh terhitung: Tentukan koefisien tunggal bagi \(v=(3,5,-1)\) dalam \(\operatorname{span}\{(1,2,0),(0,1,1)\}\). Langkah 1: Daftar \((1,2,0),(0,1,1)\) bebas linear. Langkah 2: Persamaan \(c_1(1,2,0)+c_2(0,1,1)=(3,5,-1)\) memberi \(c_1=3\) dan \(c_2=-1\). Hasil akhir: Koefisien tunggalnya \((3,-1)\). Verifikasi: \(3(1,2,0)-(0,1,1)=(3,5,-1)\). Latihan: Ulangi untuk \(w=(2,7,3)\) pada daftar yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Keunikan berlaku bagi daftar tertentu dan vektor dalam span-nya; daftar itu belum tentu membangun seluruh ruang ambien.</p>
@@ -910,7 +910,7 @@
   <p>Basis hasil tidak tunggal; prosedur berlaku untuk daftar pembangkit hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Prosedur memakai kebebasan dan rentang, lalu mengantar pada definisi dimensi melalui basis. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6.</p>
+  <p>Prosedur memakai kebebasan dan rentang, lalu mengantar pada definisi dimensi melalui basis. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6.</p>
 
   </details>
 
@@ -970,7 +970,7 @@
   <p>Dimensi menghitung vektor basis, bukan entri atau koefisien; definisi ini untuk ruang berbasis hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dimensi yang bebas dari pilihan basis memungkinkan perbandingan ukuran ruang dan mendasari teorema dimensi subruang. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6.</p>
+  <p>Dimensi yang bebas dari pilihan basis memungkinkan perbandingan ukuran ruang dan mendasari teorema dimensi subruang. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.4; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6.</p>
 
   </details>
 
@@ -1000,7 +1000,7 @@
   <p>Kesimpulan \(U=V\) memerlukan inklusi, dimensi hingga, dan medan sama; kesamaan dimensi saja tak cukup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dimensi dihitung relatif terhadap medan skalar; kriteria inklusi membantu membandingkan ruang dengan subruangnya. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.2.</p>
+  <p>Dimensi dihitung relatif terhadap medan skalar; kriteria inklusi membantu membandingkan ruang dengan subruangnya. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.2.</p>
 
   </details>
 
@@ -1091,7 +1091,7 @@
   <p>Susun anggota basis sebagai kolom \(P_B\), kalikan dengan koordinat, lalu periksa hasil melalui kombinasi linear kolom-kolomnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: \(B=((1,1),(1,-1))\), \(c=(2,1)^{\mathsf T}\). Langkah 1: \(P_Bc=\begin{bmatrix}1&amp;1\\1&amp;-1\end{bmatrix}\begin{bmatrix}2\\1\end{bmatrix}\). Langkah 2: Hasilnya \(\begin{bmatrix}3\\1\end{bmatrix}\). Hasil akhir: \(v=(3,1)\). Verifikasi: \(2(1,1)+(1,-1)=(3,1)\). Latihan: Rekonstruksikan koordinat \((1,3)^{\mathsf T}\) terhadap \(B\).</p>
+  <p>Contoh terhitung: Diketahui \(B=((2,1),(1,1))\) di \(\mathbb{R}^2\) dan \([v]_B=(3,-2)^{\mathsf T}\). Langkah 1: Hitung \(v=3(2,1)-2(1,1)\). Langkah 2: Jumlahkan per komponen menjadi \((6-2,3-2)=(4,1)\). Hasil akhir: \(v=(4,1)\). Verifikasi: \(3(2,1)-2(1,1)=(4,1)\) cocok. Latihan: Rekonstruksi \(w\) jika \([w]_B=(-1,4)^{\mathsf T}\) pada basis yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>\(P_B\) berukuran \(m\times n\); invers dua sisi hanya mungkin jika \(m=n\) dan matriks tak singular. Perubahan basis dibahas tersendiri.</p>
@@ -1127,7 +1127,7 @@
   <p>Koordinat ditentukan dari kesamaan polinomial, bukan nilai pada sejumlah titik; perubahan basis dibahas tersendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini menerapkan koordinat pada Subbab A dan rekonstruksi pada Subbab B dalam ruang polinomial. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6.</p>
+  <p>Contoh ini menerapkan koordinat pada Subbab A dan rekonstruksi pada Subbab B dalam ruang polinomial. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6.</p>
 
   </details>
 
@@ -1151,7 +1151,7 @@
   <p>Periksa keanggotaan melalui kombinasi basis, cocokkan komponen untuk menentukan koefisien, lalu substitusikan kembali untuk memeriksa semuanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: \(v=(2,3,5)\), \(B=((1,0,1),(0,1,1))\). Langkah 1: Cocokkan \(a(1,0,1)+b(0,1,1)=v\), sehingga \(a=2,b=3\). Langkah 2: Periksa \(a+b=5\). Hasil akhir: \([v]_B=(2,3)^{\mathsf T}\). Verifikasi: \(2(1,0,1)+3(0,1,1)=(2,3,5)\). Latihan: Periksa apakah \((1,2,4)\in V\); jika ya, tentukan koordinatnya.</p>
+  <p>Contoh terhitung: Pada subruang \(U=\{(x,y,z)\in\mathbb{R}^3:x+y-z=0\}\) dengan basis \(B=((1,0,1),(0,1,1))\), tentukan \([v]_B\) untuk \(v=(4,-1,3)\). Langkah 1: Cek \(4+(-1)-3=0\), sehingga \(v\in U\). Langkah 2: Samakan \(c_1(1,0,1)+c_2(0,1,1)=(4,-1,3)\) hingga \(c_1=4,c_2=-1\). Hasil akhir: \([v]_B=(4,-1)^{\mathsf T}\in\mathbb{R}^2\). Verifikasi: \(4(1,0,1)-(0,1,1)=(4,-1,3)\). Latihan: Tentukan \([(2,3,5)]_B\) pada subruang yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Matriks kolom basis berukuran \(3\times2\), tanpa invers dua sisi; cakupan terbatas pada koordinat subruang, bukan proyeksi.</p>
@@ -1181,13 +1181,13 @@
   <p>Gunakan keunikan ekspansi untuk memperoleh \([au+bv]_B=a[u]_B+b[v]_B\). Verifikasi \(\rho_B\kappa_B(v)=v\) dan \(\kappa_B\rho_B(c)=c\); keduanya saling invers dan bijektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: \(V=\mathbb{R}^2\), \(B=((1,1),(1,-1))\). Langkah 1: \((3,1)=2(1,1)+(1,-1)\), jadi \(\kappa_B(3,1)=(2,1)^{\mathsf T}\). Langkah 2: \(\rho_B((2,1)^{\mathsf T})=2(1,1)+(1,-1)\). Hasil akhir: Rekonstruksi memberi \((3,1)\). Verifikasi: \(\rho_B(\kappa_B(3,1))=(3,1)\). Latihan: Tentukan \(\kappa_B((3,1)+(1,3))\) dengan linearitas.</p>
+  <p>Contoh terhitung: Dengan \(B=((1,2),(0,1))\) di \(\mathbb{R}^2\), hitung peta koordinat pada \(v=(2,5)\). Langkah 1: Selesaikan \(c_1(1,2)+c_2(0,1)=(2,5)\) sehingga \(c_1=2, c_2=1\). Langkah 2: Karena \([v]_B=(2,1)^{\mathsf T}\) tunggal, peta \(v\mapsto[v]_B\) bijektif. Hasil akhir: \(\Phi_B(2,5)=(2,1)^{\mathsf T}\). Verifikasi: \(2(1,2)+1(0,1)=(2,5)\). Latihan: Tentukan \(\Phi_B(u+w)\) untuk \(u=(1,0), w=(0,1)\) dan bandingkan dengan \(\Phi_B(u)+\Phi_B(w)\).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hasil berlaku pada ruang berdimensi hingga yang memiliki basis; matriks pemetaan linear umum dan komposisi dibahas tersendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Peta koordinat merangkum Subbab A–D dan mengisomorfkan ruang berdimensi \(n\) dengan \(\mathbb{F}^n\). Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
+  <p>Peta koordinat merangkum Subbab A–D dan mengisomorfkan ruang berdimensi \(n\) dengan \(\mathbb{F}^n\). Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
 
   </details>
 
@@ -1248,7 +1248,7 @@
 <p>Pisahkan kombinasi linear gabungan pembangkit menjadi bagian di \(U\) dan \(W\), dan tulis \(u+w\) memakai pembangkit tersebut. Uji kebebasan gabungan; singkirkan unsur bergantung.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Di \(\mathbb{R}^3\), \(U=\operatorname{span}\{e_1,e_2\}\), \(W=\operatorname{span}\{e_2,e_3\}\). Langkah 1: Gabungan pembangkit merentang \(e_1,e_2,e_3\). Langkah 2: Ketiga vektor itu bebas linear. Hasil akhir: \(U+W=\mathbb{R}^3\), berbasis \(\{e_1,e_2,e_3\}\). Verifikasi: \((x,y,z)=(x,y,0)+(0,0,z)\), dengan suku di \(U\) dan \(W\). Latihan: Tentukan \(P+Q\) untuk \(P=\operatorname{span}\{e_1\}\), \(Q=\operatorname{span}\{e_2\}\).</p>
+<p>Contoh terhitung: Misalkan \(U=\operatorname{span}\{(1,1,0)\}\) dan \(W=\operatorname{span}\{(0,1,1)\}\) di \(\mathbb{R}^3\). Langkah 1: Gabungkan pembangkit menjadi \(S=\{(1,1,0),(0,1,1)\}\). Langkah 2: Karena kedua vektor tidak saling berkelipatan, \(S\) bebas linear. Hasil akhir: Basis \(U+W\) ialah \(\{(1,1,0),(0,1,1)\}\). Verifikasi: Setiap vektor \(u+w=a(1,1,0)+b(0,1,1)\) berada di \(\operatorname{span}(S)\). Latihan: Tentukan basis \(U+W\) bagi \(U=\operatorname{span}\{(1,0,1),(0,1,1)\}\) dan \(W=\operatorname{span}\{(1,1,2)\}\).</p>
 
 <h4>Batas Cakupan</h4>
 <p>\(U+W\) selalu subruang, tetapi \(U\cup W\) umumnya bukan. Gabungan basis menjadi basis jumlah hanya jika bebas linear.</p>
@@ -1278,7 +1278,7 @@
 <p>Selesaikan \(A\alpha-B\beta=0\), petakan solusi melalui \(x=A\alpha\), lalu ambil basis rentang vektor hasil pemetaan dengan menghapus ketergantungan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: \(U=\operatorname{span}\{e_1,e_2\}\), \(W=\operatorname{span}\{e_2,e_3\}\) di \(\mathbb{R}^3\). Langkah 1: Samakan \((a,b,0)=(0,c,d)\). Langkah 2: Diperoleh \(a=d=0,\ b=c\). Hasil akhir: Vektor irisan \((0,b,0)\), sehingga basisnya \(\{e_2\}\). Verifikasi: \(e_2\) ada pada kedua basis dan setiap solusi memberi kelipatannya. Latihan: Cari basis irisan \(\operatorname{span}\{(1,0,1),(0,1,0)\}\) dan \(\operatorname{span}\{(1,1,1),(0,0,1)\}\).</p>
+<p>Contoh terhitung: Di \(\mathbb{R}^3\), misalkan \(U=\operatorname{span}\{(1,1,0),(0,1,1)\}\) dan \(W=\operatorname{span}\{(1,0,1),(1,2,1)\}\). Langkah 1: Tulis \(A\alpha=(\alpha_1,\alpha_1+\alpha_2,\alpha_2)\) dan \(B\beta=(\beta_1+\beta_2,2\beta_2,\beta_1+\beta_2)\). Langkah 2: Sistem \(A\alpha-B\beta=0\) memberi \(\alpha_1=\alpha_2=\beta_1+\beta_2\) dan \(2\alpha_1=2\beta_2\), sehingga \(\beta_2=\alpha_1\), \(\beta_1=0\), dan \(x=A\alpha=\alpha_1(1,2,1)\). Hasil akhir: \(U\cap W=\operatorname{span}\{(1,2,1)\}\). Verifikasi: \((1,2,1)=(1,1,0)+(0,1,1)\in U\) dan \((1,2,1)=0(1,0,1)+1(1,2,1)\in W\). Latihan: Cari basis irisan \(\operatorname{span}\{(1,0,1),(0,1,0)\}\) dan \(\operatorname{span}\{(1,1,1),(0,0,1)\}\).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Basis ruang solusi koefisien belum tentu basis irisan; solusi harus dipetakan melalui \(A\alpha\). Metode ini memakai sistem linear.</p>
@@ -1314,7 +1314,7 @@
 <p>Rumus berlaku bagi dua subruang berdimensi hingga dalam ruang dan medan yang sama; tidak mendefinisikan dimensi \(U\cup W\).</p>
 
 <h4>Keterkaitan</h4>
-<p>Rumus ini mendasari batas dimensi irisan pada subbab E dan jumlah langsung pada Bab 9A; buktinya memakai perluasan basis. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
+<p>Rumus ini mendasari batas dimensi irisan pada subbab E dan jumlah langsung pada Bab 9A; buktinya memakai perluasan basis. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
 
 </details>
 
@@ -1344,7 +1344,7 @@
 <p>Batas bawah tidak menentukan dimensi tepat atau basis; vektor tak nol terjamin hanya jika batas bawah positif.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menerapkan rumus dimensi jumlah subbab D dan batas dimensi ruang ambien untuk menguji kemungkinan irisan trivial. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
+<p>Subbab ini menerapkan rumus dimensi jumlah subbab D dan batas dimensi ruang ambien untuk menguji kemungkinan irisan trivial. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
 
 </details>
 
@@ -1374,7 +1374,7 @@
 <p>Ketidakunikan berlaku pada pasangan komponen, bukan hasil jumlah; pembahasan ini mencakup dua subruang.</p>
 
 <h4>Keterkaitan</h4>
-<p>Kriteria ketunggalan mendasari jumlah langsung pada Bab 9A dan tampak pada rumus dimensi saat irisan nol. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6.</p>
+<p>Kriteria ketunggalan mendasari jumlah langsung pada Bab 9A dan tampak pada rumus dimensi saat irisan nol. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6.</p>
 
 </details>
 
@@ -1531,7 +1531,7 @@
   <p>Proyeksi sepanjang pelengkap tidak harus ortogonal atau bermatriks simetris; proyeksi ortogonal memerlukan hasil kali dalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi ini memakai keunikan dekomposisi pada Subbab B dan pelengkap pada Subbab C, serta menghubungkan jumlah langsung dengan pemetaan linear. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.1; Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.2.</p>
+  <p>Definisi ini memakai keunikan dekomposisi pada Subbab B dan pelengkap pada Subbab C, serta menghubungkan jumlah langsung dengan pemetaan linear. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
 
   </details>
 
@@ -1568,7 +1568,7 @@
   <p>Fokus pada definisi dan bukti langsung; beberapa uji vektor tak membuktikan linearitas seluruh ruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi ini mendasari kernel dan jangkauan. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
+  <p>Definisi ini mendasari kernel dan jangkauan. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
 
   </details>
 
@@ -1598,7 +1598,7 @@
   <p>Dibahas syarat perlu dan contoh tandingan; peta afin dan klasifikasi nonlinear tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Uji ini melengkapi definisi linearitas Subbab A dan mengawali kajian kernel. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
+  <p>Uji ini melengkapi definisi linearitas Subbab A dan mengawali kajian kernel. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
 
   </details>
 
@@ -1628,7 +1628,7 @@
   <p>Fokus pada evaluasi titik tetap dan satu koefisien di \(P_2(\mathbb R)\), bukan turunan atau integral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini menerapkan linearitas pada polinomial; peta bernilai skalar berkaitan dengan ruang dual. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.2 dan §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §1.B dan §3.A.</p>
+  <p>Contoh ini menerapkan linearitas pada polinomial; peta bernilai skalar berkaitan dengan ruang dual. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.2 dan §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §1.B dan §3.A.</p>
 
   </details>
 
@@ -1658,7 +1658,7 @@
   <p>Berlaku bagi basis berdimensi hingga; citra himpunan pembangkit bergantung linear harus mematuhi relasi ketergantungannya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penentuan melalui basis mendasari representasi matriks dan perbandingan ruang berdimensi hingga. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6 dan §2.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.B dan §3.C.</p>
+  <p>Penentuan melalui basis mendasari representasi matriks dan perbandingan ruang berdimensi hingga. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6 dan §2.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.B dan §3.C.</p>
 
   </details>
 
@@ -1688,7 +1688,7 @@
   <p>Dibahas struktur ruang peta; komposisi berbeda dari penjumlahan titik demi titik dan tak selalu internal pada \(L(V,W)\).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Untuk dimensi hingga, basis kedua ruang menentukan dimensi ruang peta; jika \(W=\mathbb F\), terkait ruang dual. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.2 dan §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §1.B dan §3.A.</p>
+  <p>Untuk dimensi hingga, basis kedua ruang menentukan dimensi ruang peta; jika \(W=\mathbb F\), terkait ruang dual. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.2 dan §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §1.B dan §3.A.</p>
 
   </details>
 
@@ -1718,7 +1718,7 @@
   <p>Perbandingan medan untuk konjugasi; keholomorfan dan persamaan Cauchy–Riemann tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini menegaskan pentingnya menyebut medan saat membahas basis dan dimensi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §1.B dan §3.A; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.2 dan §2.1.</p>
+  <p>Contoh ini menegaskan pentingnya menyebut medan saat membahas basis dan dimensi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §1.B dan §3.A; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.2 dan §2.1.</p>
 
   </details>
 
@@ -1845,7 +1845,7 @@
   <p>Dibahas syarat evaluasi melalui koefisien, tanpa teorema turunan atau teori akar tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini memperluas kernel dari ruang koordinat ke ruang vektor fungsi dan polinomial. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.B.</p>
+  <p>Contoh ini memperluas kernel dari ruang koordinat ke ruang vektor fungsi dan polinomial. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.B.</p>
 
   </details>
 
@@ -1942,7 +1942,7 @@
   <p>\(V\) harus berdimensi hingga; \(W\) boleh tak hingga karena image direntang oleh citra basis \(V\).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bukti memakai perluasan basis dan mendasari kriteria bijeksi pada Subbab C–E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.5; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6.</p>
+  <p>Bukti memakai perluasan basis dan mendasari kriteria bijeksi pada Subbab C–E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.5; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6.</p>
 
   </details>
 
@@ -1972,7 +1972,7 @@
   <p>Kriteria kernel berlaku tanpa syarat dimensi; kesetaraan dengan rank maksimum memakai rank–nullity untuk ruang asal berdimensi hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kriteria ini menguji injektivitas tanpa memeriksa semua pasangan vektor dan dipakai pada Subbab E. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.2; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.1.</p>
+  <p>Kriteria ini menguji injektivitas tanpa memeriksa semua pasangan vektor dan dipakai pada Subbab E. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.2; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.1.</p>
 
   </details>
 
@@ -2062,7 +2062,7 @@
   <p>Argumen dimensi mengasumsikan ruang berdimensi hingga; komposisi mensyaratkan kodomain \(T\) sesuai dengan ruang asal \(S\).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Batas rank berkaitan dengan komposisi peta linear dan perkalian matriks setelah basis dipilih. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.2; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.3.</p>
+  <p>Batas rank berkaitan dengan komposisi peta linear dan perkalian matriks setelah basis dipilih. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.2; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.3.</p>
 
   </details>
 
@@ -2183,7 +2183,7 @@
   <p>Kolom matriks adalah koordinat citra basis domain; kombinasinya menghasilkan koordinat seluruh citra \(T\). Koordinat kodomain mempertahankan dimensi, maka rank matriks sama dengan dimensi citra.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Gunakan matriks \(\begin{bmatrix}2&amp;0\\1&amp;-1\end{bmatrix}\) dari A. Langkah 1: Determinannya \(2(-1)-0(1)=-2\ne0\). Langkah 2: Matriks invertibel, sehingga kolomnya bebas linear dan ruang kolom berdimensi dua. Hasil akhir: Rank representasi dan \(\dim(\operatorname{im}T)\) adalah \(2\). Verifikasi: \(T(1,1)=(3,1)\) dan \(T(1,-1)=(-1,-1)\) bukan kelipatan. Latihan: Tentukan rank \(\begin{bmatrix}1&amp;2&amp;3\\2&amp;4&amp;6\end{bmatrix}\) dan dimensi citranya.</p>
+  <p>Contoh terhitung: Gunakan matriks \(\begin{bmatrix}2&amp;0\\1&amp;-1\end{bmatrix}\) dari A. Langkah 1: Determinannya \(2(-1)-0(1)=-2\ne0\). Langkah 2: Matriks dapat dibalik, sehingga kolomnya bebas linear dan ruang kolom berdimensi dua. Hasil akhir: Rank representasi dan \(\dim(\operatorname{im}T)\) adalah \(2\). Verifikasi: \(T(1,1)=(3,1)\) dan \(T(1,-1)=(-1,-1)\) bukan kelipatan. Latihan: Tentukan rank \(\begin{bmatrix}1&amp;2&amp;3\\2&amp;4&amp;6\end{bmatrix}\) dan dimensi citranya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kesamaan rank berlaku untuk matriks persegi maupun tidak persegi; determinan hanya membantu pada contoh persegi, bukan definisi rank transformasi.</p>
@@ -2219,7 +2219,7 @@
   <p>Rumus berlaku untuk ruang berdimensi hingga atas medan yang sama; dimensi ruang seluruh transformasi berbeda dari dimensi citra atau rank satu transformasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Untuk \(W=\mathbb{F}\), \(\mathcal{L}(V,\mathbb{F})\) adalah ruang dual \(V\), penghubung ke Bab 18B. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6.</p>
+  <p>Untuk \(W=\mathbb{F}\), \(\mathcal{L}(V,\mathbb{F})\) adalah ruang dual \(V\), penghubung ke Bab 18B. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.2.</p>
 
   </details>
 
@@ -2313,10 +2313,10 @@
   <p>Contoh terhitung: M_lama=[[1,2],[0,1]], R=[[1,1],[1,−1]], S=[[1,1],[0,1]]. Langkah 1: S⁻¹=[[1,−1],[0,1]] dan M_lama R=[[3,−1],[1,−1]]. Langkah 2: S⁻¹M_lama R=[[2,0],[1,−1]]. Hasil akhir: M_baru=[[2,0],[1,−1]]. Verifikasi: Masukan baru (1,0) menjadi (1,1) di domain lama; keluarannya (3,1), lalu menjadi (2,1) di kodomain baru. Latihan: Hitung keluaran baru untuk masukan (0,1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Berlaku bagi pemetaan antarruang berdimensi hingga dengan perubahan basis invertibel; konjugasi dibahas pada Subbab 14D.</p>
+  <p>Berlaku bagi pemetaan antarruang berdimensi hingga dengan perubahan basis dapat dibalik; konjugasi dibahas pada Subbab 14D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Rumus ini menggabungkan representasi pemetaan linear dan transisi pada Subbab 14A–14B. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.7.</p>
+  <p>Rumus ini menggabungkan representasi pemetaan linear dan transisi pada Subbab 14A–14B. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.7.</p>
 
   </details>
 
@@ -2346,7 +2346,7 @@
   <p>Dibahas perubahan representasi tanpa basis khusus; eigenvektor, diagonalisasi, dan bentuk kanonik tidak termasuk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Rumus ini mengkhususkan Subbab 14C dengan matriks transisi sama di kedua sisi; pemilihan basis untuk bentuk khusus dibahas lebih lanjut. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.7.</p>
+  <p>Rumus ini mengkhususkan Subbab 14C dengan matriks transisi sama di kedua sisi; pemilihan basis untuk bentuk khusus dibahas lebih lanjut. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.7.</p>
 
   </details>
 
@@ -2391,10 +2391,10 @@
   <p>Mengaudit arah transisi dan representasi melalui rekonstruksi, komposisi balik, dan rank.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Koordinat benar merekonstruksi vektor yang sama, dan transisi balik memberi identitas. Rank representasi pemetaan linear tetap karena perubahan basis invertibel.</p>
+  <p>Koordinat benar merekonstruksi vektor yang sama, dan transisi balik memberi identitas. Rank representasi pemetaan linear tetap karena perubahan basis dapat dibalik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika P=P_C←B, maka P_B←C P=Iₙ. Representasi terkait lewat perkalian kiri dan kanan dengan matriks invertibel, sehingga rank—dimensi ruang kolom—tetap.</p>
+  <p>Jika P=P_C←B, maka P_B←C P=Iₙ. Representasi terkait lewat perkalian kiri dan kanan dengan matriks dapat dibalik, sehingga rank—dimensi ruang kolom—tetap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji hasil kali transisi dengan invers terhadap identitas, rekonstruksi vektor pada kedua basis, lalu bandingkan rank representasi sebelum dan sesudah perubahan.</p>
@@ -2473,7 +2473,7 @@
   <p>Basis representasi ditentukan; basis perantara berbeda memerlukan matriks perubahan basis sebelum perkalian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Rumus ini menghubungkan komposisi pada Subbab A dengan koordinat dan perubahan basis. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.2.</p>
+  <p>Rumus ini menghubungkan komposisi pada Subbab A dengan koordinat dan perubahan basis. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.2.</p>
 
   </details>
 
@@ -2533,7 +2533,7 @@
   <p>Invers linear memerlukan peta asal linear dan bijektif; tanpa bijektivitas, invers fungsi pada seluruh kodomain tidak ada.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Invers linear membantu menentukan isomorfisme ruang berhingga dimensi dan membalik perubahan koordinat. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
+  <p>Invers linear membantu menentukan isomorfisme ruang berhingga dimensi dan membalik perubahan koordinat. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.D.</p>
 
   </details>
 
@@ -2787,7 +2787,7 @@
   <p>Elemen V/U ialah kelas, bukan wakil tertentu; satu kelas dapat memiliki banyak wakil. Koordinat quotient belum dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kesamaan kelas menjadi dasar pembuktian operasi quotient pada Subbab B tidak bergantung pada wakil. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.E; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.4.</p>
+  <p>Kesamaan kelas menjadi dasar pembuktian operasi quotient pada Subbab B tidak bergantung pada wakil. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.E; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.4.</p>
 
   </details>
 
@@ -2817,7 +2817,7 @@
   <p>Operasi quotient harus dibuktikan bebas dari wakil; representasi matriksnya tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Operasi yang terdefinisi dengan baik memungkinkan peta linear turun melalui quotient pada Subbab C. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.E; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.4.</p>
+  <p>Operasi yang terdefinisi dengan baik memungkinkan peta linear turun melalui quotient pada Subbab C. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.E; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.4.</p>
 
   </details>
 
@@ -2847,7 +2847,7 @@
   <p>U⊆ker T menjamin peta turun terdefinisi, bukan injektif atau surjektif ke W; kernel dan citranya dibahas pada teorema isomorfisme pertama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Untuk U=ker T, peta turun menjadi bijeksi dari quotient ke citra T pada Subbab E. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
+  <p>Untuk U=ker T, peta turun menjadi bijeksi dari quotient ke citra T pada Subbab E. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.A.</p>
 
   </details>
 
@@ -2877,7 +2877,7 @@
   <p>Rumus berlaku di sini untuk V berdimensi hingga; kelas vektor basis U menjadi nol dan tidak masuk basis quotient.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dimensi quotient menghitung arah tersisa dan mendukung teorema isomorfisme pertama pada Subbab E. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
+  <p>Dimensi quotient menghitung arah tersisa dan mendukung teorema isomorfisme pertama pada Subbab E. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C.</p>
 
   </details>
 
@@ -2901,13 +2901,13 @@
   <p>T̃ terdefinisi dan linear karena ker T⊆ker T. Jika T̃(v+ker T)=0, v∈ker T sehingga kelasnya nol. Setiap y∈im T berbentuk T(v)=T̃(v+ker T); jadi T̃ bijektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: E:P₂→ℝ², E(p)=(p(0),p(1)). Langkah 1: ker E=span{t²−t}. Langkah 2: E(r+(s−r)t)=(r,s), jadi im E=ℝ². Hasil akhir: P₂/ker E≅ℝ² melalui p+ker E↦(p(0),p(1)). Verifikasi: Kernel tepat ker E dan setiap pasangan tercapai. Latihan: Untuk D(p)=p′ pada P₂, tentukan ker D dan isomorfisme quotientnya.</p>
+  <p>Contoh terhitung: Tinjau T:ℝ³→ℝ² dengan T(x,y,z)=(x+y,y−z). Langkah 1: ker T={(−t,t,t):t∈ℝ}=span{(−1,1,1)} berdimensi 1, dan im T=ℝ² karena T(1,0,0)=(1,0) serta T(1,0,−1)=(1,1) bebas linear. Langkah 2: Peta T̃((x,y,z)+ker T)=(x+y,y−z) terdefinisi baik dan bijektif ke ℝ². Hasil akhir: ℝ³/ker T≅ℝ² dengan dimensi 3−1=2. Verifikasi: Jika (x,y,z)−(x′,y′,z′)=t(−1,1,1), maka T(x,y,z)=T(x′,y′,z′). Latihan: Terapkan teorema ini pada S:P₁(ℝ)→ℝ, S(a+bt)=a+2b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kodomain isomorfisme ialah im T, bukan seluruh W kecuali T surjektif; V tidak harus berdimensi hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Teorema ini menyatukan kelas quotient, peta turun, kernel, dan citra dari Subbab A–D. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.E.</p>
+  <p>Teorema ini menyatukan kelas quotient, peta turun, kernel, dan citra dari Subbab A–D. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.E.</p>
 
   </details>
 
@@ -2944,7 +2944,7 @@
   <p>Dibahas dual aljabar, bukan hasil kali dalam, kontinuitas, atau dual topologis berdimensi tak hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ruang dual mendasari basis dual pada Subbab B dan merupakan ruang pemetaan linear ke 𝔽. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.F.</p>
+  <p>Ruang dual mendasari basis dual pada Subbab B dan merupakan ruang pemetaan linear ke 𝔽. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.F.</p>
 
   </details>
 
@@ -2974,7 +2974,7 @@
   <p>Terbatas pada dimensi hingga; basis dual bergantung pada basis asal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Basis dual memakai teori basis dan dimensi, serta membantu menyatakan matriks pemetaan dual pada Subbab C. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6 dan §2.6; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4.</p>
+  <p>Basis dual memakai teori basis dan dimensi, serta membantu menyatakan matriks pemetaan dual pada Subbab C. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6 dan §2.6; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4.</p>
 
   </details>
 
@@ -3004,7 +3004,7 @@
   <p>Transpose aljabar bukan transpose konjugat; rumus memakai basis dan basis dual yang sesuai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Hasil ini menghubungkan komposisi pemetaan dengan transpose matriks dan memakai basis dual Subbab B. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.2 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.C dan §3.F.</p>
+  <p>Hasil ini menghubungkan komposisi pemetaan dengan transpose matriks dan memakai basis dual Subbab B. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.2 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §3.C dan §3.F.</p>
 
   </details>
 
@@ -3034,7 +3034,7 @@
   <p>Rumus berlaku untuk dimensi hingga; U° bukan otomatis komplemen ortogonal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Annihilator memakai basis dual Subbab B dan dapat dibandingkan dengan komplemen ortogonal setelah hasil kali dalam ditetapkan. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.3 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C dan §3.F.</p>
+  <p>Annihilator memakai basis dual Subbab B dan dapat dibandingkan dengan komplemen ortogonal setelah hasil kali dalam ditetapkan. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.3 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C dan §3.F.</p>
 
   </details>
 
@@ -3058,13 +3058,13 @@
   <p>J(v) linear terhadap f dan J linear terhadap v. Jika J(v)=0, evaluasi pada basis dual menunjukkan semua koordinat v nol. Jadi J injektif; dimensi hingga memberi surjektivitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Di ℝ², v=(3,1), f(x,y)=2x−y. Langkah 1: J(v)(f)=f(v). Langkah 2: f(3,1)=6−1=5. Hasil akhir: J(3,1)(f)=5. Verifikasi: J(3,1)(αf+g)=αf(3,1)+g(3,1). Latihan: Hitung J(1,−2)(g) untuk g(x,y)=x+3y.</p>
+  <p>Contoh terhitung: Pada ℝ³, tetapkan v=(1,−2,3) dan f(x,y,z)=x−y+2z∈(ℝ³)*. Langkah 1: Hitung J(v)(f)=f(v)=1−(−2)+6=9. Langkah 2: Karena ev_v tidak bergantung basis dan dim(ℝ³)=dim(ℝ³)**=3, J merupakan isomorfisme alami. Hasil akhir: J(1,−2,3)(f)=9. Verifikasi: Untuk e₁*,e₂*,e₃* basis dual standar, J(v)(eᵢ*)=vᵢ mengembalikan (1,−2,3). Latihan: Hitung J(2,0,−1)(g) untuk g(x,y,z)=3x+y−z.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Surjektivitas dijamin di dimensi hingga. J tak memerlukan basis, berbeda dari identifikasi sebarang V dengan V*.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Injektivitas memakai fungsional basis dual Subbab B; isomorfisme mengikuti kesamaan dimensi hingga. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C dan §3.F.</p>
+  <p>Injektivitas memakai fungsional basis dual Subbab B; isomorfisme mengikuti kesamaan dimensi hingga. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C dan §3.F.</p>
 
   </details>
 
@@ -3094,7 +3094,7 @@
   <p>Identitas berlaku bagi annihilator aljabar; ° bukan komplemen ortogonal tanpa hasil kali dalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Identitas memakai definisi annihilator Subbab D dan linearitas fungsional Subbab A. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.3 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C dan §3.F.</p>
+  <p>Identitas memakai definisi annihilator Subbab D dan linearitas fungsional Subbab A. Sumber: Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.3 dan §2.6; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §2.C dan §3.F.</p>
 
   </details>
 
@@ -3251,7 +3251,7 @@
   <p>Masukan bergantung linear dapat menghasilkan residu nol yang tak boleh dinormalisasi. Dibahas prosedur eksak, bukan algoritme numerik seperti QR atau dekomposisi nilai singular.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Gram–Schmidt memakai norma dan ortogonalitas pada Subbab B serta koefisien ortogonal pada Subbab D; hasilnya berguna untuk menyusun basis ortonormal bagi proyeksi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; Howard Anton dan Chris Rorres, <em>Elementary Linear Algebra: Applications Version</em>, edisi ke-11 (2014), §6.2.</p>
+  <p>Gram–Schmidt memakai norma dan ortogonalitas pada Subbab B serta koefisien ortogonal pada Subbab D; hasilnya berguna untuk menyusun basis ortonormal bagi proyeksi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; Howard Anton dan Chris Rorres, <em>Elementary Linear Algebra: Applications Version</em>, edisi ke-11 (2014), §6.3.</p>
 
   </details>
 
@@ -3259,6 +3259,9 @@
 
 <details>
 <summary><h2>Bab 20: Komplemen dan proyeksi ortogonal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membahas komplemen ortogonal, rumus dan sifat proyeksi ortogonal, serta dekomposisi ortogonal ruang hasil kali dalam real berdimensi hingga.</p>
+
 <details>
 <summary><h3>A. Komplemen ortogonal sebagai subruang</h3></summary>
 <p><strong>Catatan:</strong> Cukup uji ortogonalitas pada basis U, berkat linearitas hasil kali dalam.</p>
@@ -3276,7 +3279,7 @@
 <h4>Batas Cakupan</h4>
 <p>Dibahas ruang hasil kali dalam berdimensi hingga, bukan annihilator ruang dual. Dimensi tak hingga memerlukan struktur tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Komplemen ortogonal menghubungkan hasil kali dalam dan subruang serta mendasari proyeksi dan dekomposisi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
+<p>Komplemen ortogonal menghubungkan hasil kali dalam dan subruang serta mendasari proyeksi dan dekomposisi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.1.</p>
 </details>
 <details>
 <summary><h3>B. Proyeksi dari basis ortogonal</h3></summary>
@@ -3295,14 +3298,14 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus memerlukan basis ortogonal; basis umum perlu diortogonalkan atau ditangani dengan metode lain. Terbatas pada dimensi hingga.</p>
 <h4>Keterkaitan</h4>
-<p>Gram–Schmidt menyediakan basis ortogonal; dekomposisi ortogonal dibahas pada D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.2; Howard Anton dan Chris Rorres, <em>Elementary Linear Algebra: Applications Version</em>, edisi ke-11 (2014), §6.2.</p>
+<p>Gram–Schmidt menyediakan basis ortogonal; dekomposisi ortogonal dibahas pada D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.2; Howard Anton dan Chris Rorres, <em>Elementary Linear Algebra: Applications Version</em>, edisi ke-11 (2014), §6.3.</p>
 </details>
 <details>
 <summary><h3>C. Peta proyeksi ortogonal dan idempoten</h3></summary>
 <p><strong>Catatan:</strong> Idempotensi saja tak menjamin proyeksi ortogonal; ortogonalitas harus dibuktikan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menentukan linearitas, idempotensi, citra, dan inti proyeksi ortogonal.</p>
+<p>Menentukan linearitas, idempotensi, citra, dan kernel proyeksi ortogonal.</p>
 <h4>Poin bahasan</h4>
 <p>Proyeksi ke U mempertahankan U dan memetakan U⊥ ke nol; peta linear, p<sub>U</sub>²=p<sub>U</sub>, im(p<sub>U</sub>)=U, dan ker(p<sub>U</sub>)=U⊥.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -3310,7 +3313,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa linearitas dan bahwa peta bertindak sebagai identitas pada U; citranya U dan idempoten. Intinya U⊥ karena p<sub>U</sub>(v)=0 tepat saat v∈U⊥. Pastikan peta itu proyeksi ortogonal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tentukan citra, inti, dan idempotensi P=(1/2)[[1,1],[1,1]]. Langkah 1: P(x,y)=((x+y)/2,(x+y)/2), sehingga im(P)=span{(1,1)}. Langkah 2: P(x,y)=0 jika x+y=0; perkalian matriks memberi P²=P. Hasil akhir: ker(P)=span{(1,−1)}, P idempoten. Verifikasi: (1,1)·(1,−1)=0. Latihan: Tentukan citra dan inti (1/2)[[1,−1],[−1,1]] serta uji idempotensi.</p>
+<p>Contoh terhitung: Tentukan citra, kernel, dan idempotensi P=(1/2)[[1,1],[1,1]]. Langkah 1: P(x,y)=((x+y)/2,(x+y)/2), sehingga im(P)=span{(1,1)}. Langkah 2: P(x,y)=0 jika x+y=0; perkalian matriks memberi P²=P. Hasil akhir: ker(P)=span{(1,−1)}, P idempoten. Verifikasi: (1,1)·(1,−1)=0. Latihan: Tentukan citra dan kernel (1/2)[[1,−1],[−1,1]] serta uji idempotensi.</p>
 <h4>Batas Cakupan</h4>
 <p>Dibedakan proyeksi ortogonal dari peta idempoten umum. Kesimetrian matriks dan proyeksi pada basis tak ortogonal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -3333,7 +3336,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada dimensi hingga; proyeksi ke subruang tak tertutup pada dimensi tak hingga memerlukan hipotesis tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Dekomposisi ini menunjukkan komplemen ortogonal ditentukan hasil kali dalam, berbeda dari pelengkap aljabar yang dapat bergantung pilihan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §6.2.</p>
+<p>Dekomposisi ini menunjukkan komplemen ortogonal ditentukan hasil kali dalam, berbeda dari pelengkap aljabar yang dapat bergantung pilihan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.2.</p>
 </details>
 <details>
 <summary><h3>E. Dimensi komplemen dan ortogonal ganda</h3></summary>
@@ -3352,7 +3355,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan mengandaikan dimensi hingga dan hasil kali dalam positif definit; argumen dimensi tak berlaku umum pada dimensi tak hingga.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil ini merangkum konsekuensi dimensi dari dekomposisi D dan menjadi landasan kajian struktur spektral. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.5; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.5.</p>
+<p>Hasil ini merangkum konsekuensi dimensi dari dekomposisi D dan menjadi landasan kajian struktur spektral. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.3.</p>
 </details>
 <details>
 <summary><h3>F. Pemeriksaan ortogonalitas bergantung struktur</h3></summary>
@@ -3436,7 +3439,7 @@
   <p>Isomorfisme berlaku sebagai ruang vektor; \(\Phi\) tidak diklaim mempertahankan perkalian polinomial atau matriks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh menerapkan basis, dimensi, dan peta linear pada dua jenis objek. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3 dan §4.5; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.6 dan §2.1.</p>
+  <p>Contoh menerapkan basis, dimensi, dan peta linear pada dua jenis objek. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.3 dan §4.5; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.6 dan §2.1.</p>
 
   </details>
 
@@ -3466,7 +3469,7 @@
   <p>Syarat jumlah langsung dan contoh di \(\mathbb R^2\); jangan ulangi rumus dimensi jumlah dua subruang tanpa memeriksa syarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ketunggalan representasi jumlah langsung berkaitan dengan kebebasan linear dan dimensi. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1 dan §4.5; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §1.3 dan §1.6.</p>
+  <p>Ketunggalan representasi jumlah langsung berkaitan dengan kebebasan linear dan dimensi. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1 dan §4.5; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §1.3 dan §1.6.</p>
 
   </details>
 
@@ -3496,7 +3499,7 @@
   <p>Komposisi peta linear dan perubahan basis pada ruang perantara; perkalian matriks saja tidak memastikan komposisi yang tepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Perubahan basis menghubungkan representasi matriks dengan peta linear yang bebas koordinat. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4 dan §4.7; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2022), §2.3 dan §2.5.</p>
+  <p>Perubahan basis menghubungkan representasi matriks dengan peta linear yang bebas koordinat. Sumber: David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.4 dan §4.7; Stephen H. Friedberg, Arnold J. Insel, Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §2.3 dan §2.5.</p>
 
   </details>
 
