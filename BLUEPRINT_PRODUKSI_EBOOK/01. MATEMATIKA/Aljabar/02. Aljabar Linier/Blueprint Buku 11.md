@@ -55,7 +55,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan Av = 0 dengan v ≠ 0 untuk menguji nilai eigen nol. Hubungkan kernel tak trivial dengan ketakterbalikan dan determinan matriks persegi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A = [[0,0],[0,5]]. Langkah 1: A(1,0)ᵀ = (0,0)ᵀ, sehingga 0 nilai eigen. Langkah 2: det A = 0 × 5 = 0. Hasil akhir: A singular dan ker A = span{(1,0)ᵀ}. Verifikasi: tidak ada invers karena kernel tak trivial. Latihan: tentukan kernel A. Hasil latihan: nyatakan dengan basis.</p>
+<p>Contoh terhitung: A = [[0,0],[0,5]]. Langkah 1: A(1,0)ᵀ = (0,0)ᵀ, sehingga 0 nilai eigen. Langkah 2: det A = 0 × 5 = 0. Hasil akhir: A singular dan ker A = span{(1,0)ᵀ}. Verifikasi: tidak ada invers karena kernel tak trivial. Latihan: tentukan kernel dan nilai eigen dari B = [[0,3],[0,0]].</p>
 <h4>Batas Cakupan</h4>
 <p>Kesetaraan ini berlaku bagi matriks persegi berukuran hingga; tidak menyatakan bahwa setiap matriks singular dapat didiagonalkan.</p>
 <h4>Keterkaitan</h4>
@@ -74,7 +74,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Terapkan peta koordinat pada kedua sisi persamaan eigen, lalu gunakan linearitasnya. Karena peta itu bijektif, v ≠ 0 setara dengan [v]B ≠ 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: pada P₁, tetapkan T(a + bt) = 4a + 2bt dan B = (1,t). Langkah 1: T(1) = 4 dan T(t) = 2t. Langkah 2: [T]B = [[4,0],[0,2]]. Hasil akhir: 1 dan t adalah vektor eigen dengan nilai 4 dan 2. Verifikasi: masing-masing memenuhi persamaan koordinat. Latihan: tulis [T]B.</p>
+<p>Contoh terhitung: pada P₁, tetapkan T(a + bt) = 4a + 2bt dan B = (1,t). Langkah 1: T(1) = 4 dan T(t) = 2t. Langkah 2: [T]B = [[4,0],[0,2]]. Hasil akhir: 1 dan t adalah vektor eigen dengan nilai 4 dan 2. Verifikasi: masing-masing memenuhi persamaan koordinat. Latihan: untuk S(a + bt) = 3a + (a − 2b)t pada basis B = (1,t), tulis [S]B dan uji vektor eigennya.</p>
 <h4>Batas Cakupan</h4>
 <p>Persamaan koordinat memakai basis yang sama untuk domain dan kodomain; perubahan basis pada dua ruang berbeda tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -219,7 +219,7 @@
 <h4>Batas Cakupan</h4>
 <p>Nilai λ dianggap sudah diketahui; pembahasan ini tidak mencari akar polinom karakteristik atau mendiagonalkan A.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil eliminasi menyediakan kolom calon vektor eigen untuk pemeriksaan kebebasan linear. Sumber: David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5, §5.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.D.</p>
+<p>Hasil eliminasi menyediakan kolom calon vektor eigen untuk pemeriksaan kebebasan linear. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D.</p>
 </details>
 <details>
 <summary><h3>B. Mendeteksi kandidat nilai yang salah</h3></summary>
@@ -238,7 +238,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kriteria ini hanya menguji kandidat tertentu; pencarian seluruh nilai eigen melalui determinan dibahas terpisah.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan kernel melengkapi persamaan karakteristik yang menghasilkan kandidat nilai eigen. Sumber: David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5, §5.2; Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5, §6.1.</p>
+<p>Pemeriksaan kernel melengkapi persamaan karakteristik yang menghasilkan kandidat nilai eigen. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.2; Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.1.</p>
 </details>
 <details>
 <summary><h3>C. Ruang eigen untuk nilai berulang</h3></summary>
@@ -257,7 +257,7 @@
 <h4>Batas Cakupan</h4>
 <p>Perbandingan ini hanya menentukan dimensi ruang eigen; bentuk kanonik bagi kasus yang gagal diagonalisasi dibahas kemudian.</p>
 <h4>Keterkaitan</h4>
-<p>Dimensi ruang eigen menjadi syarat penting untuk menilai kemungkinan diagonalisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.D; David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5, §5.3.</p>
+<p>Dimensi ruang eigen menjadi syarat penting untuk menilai kemungkinan diagonalisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.3.</p>
 </details>
 <details>
 <summary><h3>D. Gabungan basis ruang eigen</h3></summary>
@@ -276,7 +276,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penggabungan belum membuktikan bahwa jumlah kolom selalu n; diagonalisasi dibahas pada subbab tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Daftar berlabel menjadi bahan pembentukan matriks P pada proses diagonalisasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5, §6.2; David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5, §5.3.</p>
+<p>Daftar berlabel menjadi bahan pembentukan matriks P pada proses diagonalisasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.2; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.3.</p>
 </details>
 <details>
 <summary><h3>E. Eigen pada ruang polinomial kecil</h3></summary>
@@ -295,7 +295,7 @@
 <h4>Batas Cakupan</h4>
 <p>Contoh dibatasi pada operator diagonal dalam basis monomial; operator diferensial dan ruang polinomial berdimensi lebih tinggi tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Representasi operator pada basis menghubungkan persamaan abstrak dengan matriks yang telah dipelajari. Sumber: David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5, §5.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.D.</p>
+<p>Representasi operator pada basis menghubungkan persamaan abstrak dengan matriks yang telah dipelajari. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D.</p>
 </details>
 </details>
 <details>
@@ -318,7 +318,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berlaku untuk λ yang benar-benar merupakan nilai eigen; karena itu m_geo(λ)≥1.</p>
 <h4>Keterkaitan</h4>
-<p>Perbedaan ukuran ini menjadi dasar kriteria diagonalisasi pada Bab 6. Sumber: David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D.</p>
+<p>Perbedaan ukuran ini menjadi dasar kriteria diagonalisasi pada Bab 6. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D.</p>
 </details>
 <details>
 <summary><h3>B. Independensi vektor eigen untuk nilai berbeda</h3></summary>
@@ -337,7 +337,7 @@
 <h4>Batas Cakupan</h4>
 <p>Teorema ini memilih satu vektor taknol per nilai eigen; teorema tidak menyatakan semua vektor eigen bebas.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil ini membenarkan penggabungan vektor dari ruang eigen berbeda. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.A; David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1.</p>
+<p>Hasil ini membenarkan penggabungan vektor dari ruang eigen berbeda. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.A; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1.</p>
 </details>
 <details>
 <summary><h3>C. Batas geometrik oleh aljabar</h3></summary>
@@ -356,7 +356,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bukti menggunakan basis ruang eigen dan sifat determinan blok segitiga; rincian dasar tersebut diasumsikan telah dipahami.</p>
 <h4>Keterkaitan</h4>
-<p>Batas ini membantu menghitung jumlah arah eigen yang diperlukan untuk diagonalisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D; Stephen H. Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
+<p>Batas ini membantu menghitung jumlah arah eigen yang diperlukan untuk diagonalisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
 </details>
 <details>
 <summary><h3>D. Nilai berbeda cukup tetapi bukan perlu</h3></summary>
@@ -394,7 +394,7 @@
 <h4>Batas Cakupan</h4>
 <p>Istilah defective di sini menyatakan ketiadaan basis eigen; bentuk Jordan dan vektor eigen tergeneralisasi dibahas kemudian.</p>
 <h4>Keterkaitan</h4>
-<p>Kekurangan arah memotivasi pembahasan rantai Jordan pada Bab 13. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.D; Stephen H. Friedberg dkk., <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
+<p>Kekurangan arah memotivasi pembahasan rantai Jordan pada Bab 13. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.D; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
 </details>
 <details>
 <summary><h3>F. Jumlah dua vektor eigen dan kapan tetap eigen</h3></summary>
@@ -413,7 +413,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jika v+w=0, hasilnya nol dan bukan vektor eigen; kesimpulan untuk nilai berbeda mengandaikan v,w taknol.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil ini menerapkan linearitas dan kebebasan vektor eigen untuk nilai berbeda. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.A; David C. Lay dkk., <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1.</p>
+<p>Hasil ini menerapkan linearitas dan kebebasan vektor eigen untuk nilai berbeda. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.A; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1.</p>
 </details>
 </details>
 <details>
@@ -832,7 +832,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bahasan ini mencakup operator linear pada ruang berdimensi hingga, bukan pengujian numerik atau galat pembulatan.</p>
 <h4>Keterkaitan</h4>
-<p>Restriksi menjadi dasar pembentukan blok pada subbab B. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.A; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Restriksi menjadi dasar pembentukan blok pada subbab B. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.A; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>B. Basis diawali subruang invariant</h3></summary>
@@ -851,7 +851,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bentuk segitiga ini hanya menjamin invariansi subruang awal; belum menyatakan pelengkapnya invariant.</p>
 <h4>Keterkaitan</h4>
-<p>Bentuk blok ini menjelaskan mengapa pelengkap perlu diuji tersendiri pada subbab C. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.C; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Bentuk blok ini menjelaskan mengapa pelengkap perlu diuji tersendiri pada subbab C. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.C; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>C. Pelengkap aljabar tidak otomatis invariant</h3></summary>
@@ -870,7 +870,7 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menguji invariansi pelengkap aljabar, bukan mencari seluruh pelengkap invariant suatu subruang.</p>
 <h4>Keterkaitan</h4>
-<p>Pembedaan ini menjelaskan syarat dua blok nol pada subbab D. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.A; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
+<p>Pembedaan ini menjelaskan syarat dua blok nol pada subbab D. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.A; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
 </details>
 <details>
 <summary><h3>D. Jumlah langsung invariant dan blok diagonal</h3></summary>
@@ -889,7 +889,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan berlaku bila kedua subruang invariant dan jumlahnya langsung mencakup seluruh ruang V.</p>
 <h4>Keterkaitan</h4>
-<p>Gagasan ini mendasari dekomposisi ruang menjadi subruang invariant. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.D; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
+<p>Gagasan ini mendasari dekomposisi ruang menjadi subruang invariant. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
 </details>
 <details>
 <summary><h3>E. Kernel dan image polinomial A invariant</h3></summary>
@@ -908,7 +908,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hasil ini berlaku bagi polinomial dalam A; hasil serupa tidak otomatis berlaku bagi operator lain yang tidak komutatif dengan A.</p>
 <h4>Keterkaitan</h4>
-<p>Konstruksi ini berguna dalam pemisahan subruang dan teorema Cayley–Hamilton. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §5.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Konstruksi ini berguna dalam pemisahan subruang dan teorema Cayley–Hamilton. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.B; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>F. Subruang siklik dari orbit satu vektor</h3></summary>
@@ -927,7 +927,7 @@
 <h4>Batas Cakupan</h4>
 <p>Orbit yang dibahas bersifat aljabar eksak; metode Krylov numerik dan analisis kestabilan berada di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Subruang siklik menghubungkan orbit operator dengan vektor eigen tergeneralisasi. Sumber: Axler, <em>Linear Algebra Done Right</em>, edisi ke-4, §8.A; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Subruang siklik menghubungkan orbit operator dengan vektor eigen tergeneralisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.A; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 </details>
 <details>
@@ -1148,7 +1148,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hasil ini mengandaikan dimensi hingga dan polinomial karakteristik terurai atas medan; diagonalizabilitas tidak disyaratkan.</p>
 <h4>Keterkaitan</h4>
-<p>Dekomposisi ini memakai subruang invariant dan menjadi dasar penguraian Jordan. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Dekomposisi ini memakai subruang invariant dan menjadi dasar penguraian Jordan. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.B; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>B. Mengapa jumlah tergeneralisasi bersifat langsung</h3></summary>
@@ -1167,7 +1167,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembuktian memakai identitas Bézout untuk polinomial, tanpa membahas teori ideal atau generalisasi ke modul.</p>
 <h4>Keterkaitan</h4>
-<p>Keunikan komponen ini melandasi dekomposisi ruang tergeneralisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Keunikan komponen ini melandasi dekomposisi ruang tergeneralisasi. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.B; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>C. Dimensi G_λ sama dengan multiplisitas aljabar</h3></summary>
@@ -1186,7 +1186,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pernyataan berlaku pada dimensi hingga dengan polinomial karakteristik terurai; perhitungan ukuran blok Jordan tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Dimensi ini memberi jumlah total ukuran blok bagi setiap nilai eigen. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.B.</p>
+<p>Dimensi ini memberi jumlah total ukuran blok bagi setiap nilai eigen. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.1; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.B.</p>
 </details>
 <details>
 <summary><h3>D. Contoh primary decomposition kecil</h3></summary>
@@ -1597,7 +1597,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung χ_A(t) dari determinan, ganti t dengan A menggunakan evaluasi polinomial, lalu hitung jumlah matriks dan periksa setiap entri hasilnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: ambil C=[[0,1],[-2,3]]. Langkah 1: χ_C(t)=det(tI−C)=t²−3t+2. Langkah 2: C²=[[−2,3],[-6,7]], sehingga C²−3C+2I=[[0,0],[0,0]]. Hasil akhir: χ_C(C)=0. Verifikasi: entri diagonal dan di luar diagonal semuanya nol. Latihan: hitung χ_C dan periksa identitasnya secara langsung.</p>
+<p>Contoh terhitung: ambil C=[[0,1],[-2,3]]. Langkah 1: χ_C(t)=det(tI−C)=t²−3t+2. Langkah 2: C²=[[−2,3],[-6,7]], sehingga C²−3C+2I=[[0,0],[0,0]]. Hasil akhir: χ_C(C)=0. Verifikasi: entri diagonal dan di luar diagonal semuanya nol. Latihan: hitung χ_D dan periksa identitas Cayley–Hamilton secara langsung untuk D = [[1,2],[3,4]].</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh berukuran dua hanya memeriksa satu kasus; perhitungan ini bukan pengganti bukti teorema untuk semua matriks persegi.</p>
 <h4>Keterkaitan</h4>
@@ -1662,7 +1662,7 @@
 <h4>Batas Cakupan</h4>
 <p>Keberadaan dibahas untuk matriks berdimensi hingga atas medan; bentuk Jordan belum diperlukan pada bagian ini.</p>
 <h4>Keterkaitan</h4>
-<p>Definisi ini menjadi dasar argumen divisibilitas pada subbab berikutnya dan melengkapi penggunaan Cayley–Hamilton. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.1 dan §5.4; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, §5.2.</p>
+<p>Definisi ini menjadi dasar argumen divisibilitas pada subbab berikutnya dan melengkapi penggunaan Cayley–Hamilton. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4 dan §7.3; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.B.</p>
 </details>
 <details>
 <summary><h3>B. Divisibilitas dan keunikan polinomial minimal</h3></summary>
@@ -1681,7 +1681,7 @@
 <h4>Batas Cakupan</h4>
 <p>Argumen memakai pembagian polinomial atas medan dan tidak mengasumsikan bahwa polinomial terfaktorkan linear.</p>
 <h4>Keterkaitan</h4>
-<p>Divisibilitas ini memberi hubungan penting antara m_A dan χ_A, yang akan dipakai untuk membandingkan akar serta derajatnya. Sumber: Axler, <em>Linear Algebra Done Right</em>, §5.B; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
+<p>Divisibilitas ini memberi hubungan penting antara m_A dan χ_A, yang akan dipakai untuk membandingkan akar serta derajatnya. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.B; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.4.</p>
 </details>
 <details>
 <summary><h3>C. Polinomial minimal versus karakteristik</h3></summary>
@@ -1700,7 +1700,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kesamaan akar dinyatakan pada medan pemisah; kesamaan akar tidak menyatakan kesamaan kelipatan atau polinomial.</p>
 <h4>Keterkaitan</h4>
-<p>Perbandingan ini menyiapkan pembacaan eksponen dari bentuk blok pada subbab berikutnya. Sumber: Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, §5.2; Axler, <em>Linear Algebra Done Right</em>, §5.B.</p>
+<p>Perbandingan ini menyiapkan pembacaan eksponen dari bentuk blok pada subbab berikutnya. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.3; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.B.</p>
 </details>
 <details>
 <summary><h3>D. Eksponen minimal dari blok terbesar</h3></summary>
@@ -1719,7 +1719,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus digunakan saat matriks memiliki bentuk Jordan atas medan yang memuat semua nilai eigennya.</p>
 <h4>Keterkaitan</h4>
-<p>Ukuran blok terbesar menjelaskan mengapa pangkat faktor membedakan matriks yang akarnya sama. Sumber: Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.1–§7.2; Axler, <em>Linear Algebra Done Right</em>, §8.D.</p>
+<p>Ukuran blok terbesar menjelaskan mengapa pangkat faktor membedakan matriks yang akarnya sama. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.1–§7.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §8.D.</p>
 </details>
 <details>
 <summary><h3>E. Dapat didiagonalkan iff minimal split tanpa pengulangan</h3></summary>
@@ -1738,7 +1738,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kriteria berlaku untuk ruang berdimensi hingga; pengujian selalu dilakukan relatif terhadap medan yang dinyatakan.</p>
 <h4>Keterkaitan</h4>
-<p>Kriteria ini merangkum hubungan polinomial minimal, medan, dan keberadaan basis eigen. Sumber: Axler, <em>Linear Algebra Done Right</em>, §5.D; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, §5.3.</p>
+<p>Kriteria ini merangkum hubungan polinomial minimal, medan, dan keberadaan basis eigen. Sumber: Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §5.D; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §7.3.</p>
 </details>
 </details>
 <details>
@@ -1917,7 +1917,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pernyataan inverse dua sisi berlaku untuk matriks persegi; matriks persegi panjang dengan U*U = I belum tentu memenuhi UU* = I.</p>
 <h4>Keterkaitan</h4>
-<p>Matriks uniter mempertahankan hasil kali dalam dan menjadi alat perubahan basis ortonormal. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.A.</p>
+<p>Matriks uniter mempertahankan hasil kali dalam dan menjadi alat perubahan basis ortonormal. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.5; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.D.</p>
 </details>
 <details>
 <summary><h3>E. Real ortogonal sebagai kasus khusus</h3></summary>
@@ -1955,7 +1955,7 @@
 <h4>Batas Cakupan</h4>
 <p>Prosedur memerlukan vektor masukan bebas linear agar residu berikutnya tidak nol; pembahasan dibatasi pada ruang berdimensi hingga.</p>
 <h4>Keterkaitan</h4>
-<p>Prosedur ini menyediakan basis ortonormal yang berguna untuk merepresentasikan operator dan adjoint. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.5; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.A.</p>
+<p>Prosedur ini menyediakan basis ortonormal yang berguna untuk merepresentasikan operator dan adjoint. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §6.B.</p>
 </details>
 </details>
 <details>
@@ -1978,7 +1978,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bagian ini membuktikan realitas nilai eigen, bukan keberadaan basis eigen atau keortogonalan antarruang eigen.</p>
 <h4>Keterkaitan</h4>
-<p>Realitas nilai eigen menjadi dasar pembahasan keortogonalan pada subbab berikutnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.5.</p>
+<p>Realitas nilai eigen menjadi dasar pembahasan keortogonalan pada subbab berikutnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §7.1.</p>
 </details>
 <details>
 <summary><h3>B. Ortogonalitas vektor eigen dengan nilai berbeda</h3></summary>
@@ -1997,7 +1997,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hasil ini berlaku untuk nilai eigen berbeda; ortonormalisasi dalam satu ruang eigen perlu dilakukan secara terpisah.</p>
 <h4>Keterkaitan</h4>
-<p>Ortogonalitas antarruang eigen memungkinkan penyusunan basis ortonormal pada teorema spektral. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.1.</p>
+<p>Ortogonalitas antarruang eigen memungkinkan penyusunan basis ortonormal pada teorema spektral. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.4.</p>
 </details>
 <details>
 <summary><h3>C. Pernyataan teorema dan arah QDQᵀ</h3></summary>
@@ -2016,7 +2016,7 @@
 <h4>Batas Cakupan</h4>
 <p>Teorema ini khusus untuk matriks persegi real yang simetris; diagonalisasi biasa tidak selalu memiliki Q ortogonal.</p>
 <h4>Keterkaitan</h4>
-<p>Bentuk ini menjadi sasaran konstruksi basis eigen pada subbab berikutnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.2 dan §6.4; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.3.</p>
+<p>Bentuk ini menjadi sasaran konstruksi basis eigen pada subbab berikutnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.2 dan §6.4; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §7.1.</p>
 </details>
 <details>
 <summary><h3>D. Membangun Q pada nilai eigen berulang</h3></summary>
@@ -2035,7 +2035,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ortonormalisasi dilakukan dalam setiap ruang eigen, bukan dengan menggabungkan vektor dari nilai eigen berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Basis yang dibangun di sini mengisi kolom Q dalam teorema spektral. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.2 dan §6.4; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §5.2.</p>
+<p>Basis yang dibangun di sini mengisi kolom Q dalam teorema spektral. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.2 dan §6.4; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.4 dan §6.6.</p>
 </details>
 <details>
 <summary><h3>E. Dekomposisi spektral sebagai jumlah proyektor</h3></summary>
@@ -2054,7 +2054,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jumlah tersebut mengindeks nilai eigen berbeda; tiap proyektor dapat memetakan ke ruang eigen berdimensi lebih dari satu.</p>
 <h4>Keterkaitan</h4>
-<p>Dekomposisi ini mendukung penghitungan fungsi matriks serta pemahaman bentuk kuadrat pada pembahasan lanjutan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Friedberg, Insel, dan Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.6.</p>
+<p>Dekomposisi ini mendukung penghitungan fungsi matriks serta pemahaman bentuk kuadrat pada pembahasan lanjutan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.6.</p>
 </details>
 </details>
 <details>
@@ -2077,7 +2077,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokusnya matriks persegi atas ℂ; simetri Aᵀ=A saja tidak cukup untuk menyimpulkan bahwa A Hermitian.</p>
 <h4>Keterkaitan</h4>
-<p>Konsep adjoint dari Bab 19C menjadi dasar untuk mempelajari sifat spektral pada Bab 21B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.A.</p>
+<p>Konsep adjoint dari Bab 19C menjadi dasar untuk mempelajari sifat spektral pada Bab 21B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §9.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.A.</p>
 </details>
 <details>
 <summary><h3>B. Realitas dan ortogonalitas untuk Hermitian</h3></summary>
@@ -2096,7 +2096,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pernyataan berlaku untuk H Hermitian dan vektor eigen tak nol dengan hasil kali dalam kompleks standar.</p>
 <h4>Keterkaitan</h4>
-<p>Realitas nilai eigen dan ortogonalitas ini mendasari diagonal real pada Bab 21C. Sumber: David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.5; Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4.</p>
+<p>Realitas nilai eigen dan ortogonalitas ini mendasari diagonal real pada Bab 21C. Sumber: Stephen H. Friedberg, Arnold J. Insel, dan Lawrence E. Spence, <em>Linear Algebra</em>, edisi ke-5 (2019), §6.4; Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §9.2.</p>
 </details>
 <details>
 <summary><h3>C. Diagonalisasi uniter matriks Hermitian</h3></summary>
@@ -2115,7 +2115,7 @@
 <h4>Batas Cakupan</h4>
 <p>Teorema berlaku bagi matriks Hermitian persegi atas ℂ; invers U adalah U*, bukan Uᵀ pada umumnya.</p>
 <h4>Keterkaitan</h4>
-<p>Basis ortonormal dari Bab 19D dan sifat Bab 21B menghasilkan bentuk diagonal yang diperlukan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.4; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.B.</p>
+<p>Basis ortonormal dari Bab 19D dan sifat Bab 21B menghasilkan bentuk diagonal yang diperlukan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §9.2; Sheldon Axler, <em>Linear Algebra Done Right</em>, edisi ke-4 (2024), §7.B.</p>
 </details>
 <details>
 <summary><h3>D. Mengapa Hermitian tidak memiliki rantai panjang</h3></summary>
@@ -2265,7 +2265,7 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengklasifikasikan keterbalikan dan diagonalisasi dengan sertifikat yang tepat.</p>
 <h4>Poin bahasan</h4>
-<p>Nilai eigen nol menentukan singularitas, tetapi tidak sendirian menentukan diagonalisasi. Banyaknya vektor eigen bebas linear membedakan matriks diagonal dari blok Jordan.</p>
+<p>Empat kuadran klasifikasi memadukan uji keterbalikan (nilai eigen nol) dan uji diagonalisasi (basis eigen). Audit terpadu mengharuskan dua sertifikat terpisah agar singularitas dan defektivitas tidak tertukar.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk A ∈ 𝔽ⁿˣⁿ, A dapat dibalik jika 0 bukan nilai eigen; A dapat didiagonalkan jika memiliki basis eigen.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2275,7 +2275,7 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini mengklasifikasikan sifat melalui spektrum dan ruang eigen, bukan membahas metode numerik.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan ini menerapkan konsep nilai eigen dan diagonalisasi yang menjadi prasyarat audit pada subbab berikutnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.1–§6.2; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1 dan §5.3.</p>
+<p>Subbab ini memperluas pemisahan konsep dari Bab 6E menjadi protokol audit empat kuadran bagi subbab berikutnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.1–§6.2; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §5.1 dan §5.3.</p>
 </details>
 <details>
 <summary><h3>B. Peta polinomial dengan nilai eigen berbeda</h3></summary>
@@ -2347,7 +2347,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan medan dan uji simetri atau sifat Hermitian. Gunakan teorema spektral hanya jika syaratnya terpenuhi, lalu uji tanda xᵀAx atau z*Az.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A=[[1,6],[0,2]] atas ℝ. Langkah 1: A tidak simetris, sedangkan χ_A(t)=(t−1)(t−2) dengan semua nilai eigen positif. Langkah 2: untuk x=(1,−1), Ax=(−5,−2) sehingga xᵀAx=−3. Hasil akhir: nilai eigen positif tidak menjamin bentuk kuadrat positif, dan teorema spektral simetris tidak berlaku. Verifikasi: xᵀAx=1−6+2=−3. Latihan: uji tanda pada (1,0).</p>
+<p>Contoh terhitung: A=[[3,5],[0,1]] atas ℝ. Langkah 1: A tidak simetris, sedangkan χ_A(t)=(t−3)(t−1) dengan semua nilai eigen positif. Langkah 2: untuk x=(1,−2), Ax=(−7,−2) sehingga xᵀAx=−3. Hasil akhir: nilai eigen positif tidak menjamin bentuk kuadrat positif, dan teorema spektral simetris tidak berlaku. Verifikasi: xᵀAx=3(1)²+5(1)(−2)+1(−2)²=−3. Latihan: uji tanda z*Hz untuk H=[[2,−i],[i,2]] pada z=(1,i).</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini mengaudit hipotesis simetri dan tanda bentuk; klasifikasi definit positif secara umum tidak dikembangkan.</p>
 <h4>Keterkaitan</h4>
