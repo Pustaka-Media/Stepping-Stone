@@ -24,7 +24,7 @@
   <p>relasi; fungsi (aturan satu-hasil); diagram panah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: f layak fungsi ⇔ setiap x ∈ domain memiliki tepat satu nilai keluaran berbeda di kodomain; prosedur: tetapkan domain dan kodomain → baca pasangan (x, y) → pastikan setiap anggota domain punya tepat satu hasil; pasangan identik boleh berulang, satu x dengan dua y berbeda menggugurkan fungsi, dan x tanpa pasangan juga menggugurkan.</p>
+  <p>rumus: f layak fungsi ⇔ setiap x ∈ domain memiliki tepat satu nilai keluaran di kodomain; prosedur: tetapkan domain dan kodomain → baca pasangan (x, y) → pastikan setiap anggota domain punya tepat satu hasil; pasangan identik boleh berulang, satu x dengan dua y berbeda menggugurkan fungsi, dan x tanpa pasangan juga menggugurkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: relasi {(1, 4), (2, 5), (3, 6)} pada D = {1, 2, 3} ke K = ℝ adalah fungsi karena setiap anggota D punya tepat satu pasangan, sedangkan {(1, 4), (1, 5), (2, 6)} bukan fungsi karena masukan 1 memetakan ke dua hasil (4 dan 5); latihan: putuskan apakah {(1, 4), (3, 6)} dengan D = {1, 2, 3} adalah fungsi (periksa masukan 2) dan jelaskan mengapa diagram panah 2 → 5 serta 2 → 7 gagal.</p>
@@ -373,7 +373,7 @@
   <p>gambar disediakan/deskripsikan dalam soal; tanpa turunan — hanya membaca apa yang tersurat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 1D dan Bab 2E; grafik mendetail → Bab 3–6. (Sumber: OpenStax, College Algebra 2e (2021), §5.6.)</p>
+  <p>menggabungkan Bab 1D dan Bab 2E; grafik mendetail → Bab 3–6. (Sumber: OpenStax, College Algebra 2e (2021), §3.2.)</p>
 
   </details>
 
@@ -630,7 +630,7 @@
   <p>dua titik berbeda x (kecuali butir khusus yang menuntut simpulan non-fungsi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 4A; meneruskan Bab 1D (wujud senarai → aturan). Sumber: OpenStax, College Algebra 2e (2021), §5.1.</p>
+  <p>memakai Bab 4A; meneruskan Bab 1D (wujud senarai → aturan). Sumber: OpenStax, College Algebra 2e (2021), §4.1.</p>
 
   </details>
 
@@ -690,7 +690,7 @@
   <p>kuadrat real; data konsisten (dua titik potong ≠ satu titik).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai faktorisasi Buku 05 sekaligus menutupnya sebagai fungsi. (Sumber: OpenStax, College Algebra 2e (2021), §4.1.)</p>
+  <p>memakai faktorisasi Buku 05 sekaligus menutupnya sebagai fungsi. (Sumber: OpenStax, College Algebra 2e (2021), §5.1.)</p>
 
   </details>
 
@@ -714,7 +714,7 @@
   <p>rumus: D = b² − 4ac; prosedur: hitung D → baca status → tentukan arah a → gambar kasar → verifikasi puncak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: parabola f(x) = x² − 1 memotong sumbu-x pada x = 1 dan x = −1; latihan: tanpa menggambar penuh, nyatakan status potong-x: x² − 4x + 4; x² − 4x + 8; −x² + 6x − 5; untuk yang D kurang dari 0: tulis satu kalimat simpulan grafis yang benar (tanpa menghilangkan grafiknya); gambar kasar ketiganya dan cocokkan dengan status.</p>
+  <p>contoh terhitung: untuk f(x) = x² − 1 (a = 1, b = 0, c = −1), diskriminannya D = 0² − 4(1)(−1) = 4 lebih dari 0 sehingga grafik memotong sumbu-x di dua titik (−1, 0) dan (1, 0); latihan: tanpa menggambar penuh, nyatakan status potong-x: x² − 4x + 4; x² − 4x + 8; −x² + 6x − 5; untuk yang D kurang dari 0: tulis satu kalimat simpulan grafis yang benar (tanpa menghilangkan grafiknya); gambar kasar ketiganya dan cocokkan dengan status.</p>
 
   <h4>Batas Cakupan</h4>
   <p>interpretasi D hanya pada kuadrat; simpulan "tanpa potong x" ≠ "tanpa grafik".</p>
@@ -762,7 +762,7 @@
 <details>
 <summary><h2>Bab 5: Transformasi grafik</h2></summary>
 
-<p><strong>Catatan:</strong> Satu fungsi induk bisa memunculkan puluhan gambar hanya dengan menyunting aturannya: menambah di luar menggeser tegak, menambah di dalam menggeser datar, mengalami memperbesar atau membalik — dan bab ini menata seluruh aturan geser-skala-pantul dalam satu urutan kerja, lengkap dengan peringatan tentang kesalahan arah yang paling sering terjadi.</p>
+<p><strong>Catatan:</strong> Satu fungsi induk bisa memunculkan puluhan gambar hanya dengan menyunting aturannya: menambah di luar menggeser tegak, menambah di dalam menggeser datar, mengalikan untuk memperbesar atau membalik — dan bab ini menata seluruh aturan geser-skala-pantul dalam satu urutan kerja, lengkap dengan peringatan tentang kesalahan arah yang paling sering terjadi.</p>
 
   <details>
   <summary><h3>A. Geser tegak: f(x) + k</h3></summary>
@@ -805,7 +805,7 @@
   <p>Pembaca menerapkan geser datar dengan arah yang tepat dan membuktikannya lewat substitusi.</p>
 
   <h4>Poin bahasan</h4>
-  <p>aturan: y = f(x + h) → titik (a, b) menjadi (a − h, b); h lebih dari 0 → kiri; h kurang dari 0 → kanan (berkebalikan dari tanda yang terbaca); bukti titik: f(2) = 5 → fungsi baru di x = 0 memakai f(2) → titik baru (0, 5) = geser 2 ke kiri; puncak parabola pindah sejauh h ke kiri (untuk f(x + h) dengan h positif); membaca bentuk (x − 3)² sebagai f(x) dengan f diganti x → geser 3 kanan; verifikasi wajib: satu titik diuji setelah menerapkan arah; membedakan dari geser tegak: nilai f-nya yang berubah vs nilai hasilnya.</p>
+  <p>aturan: y = f(x + h) → titik (a, b) menjadi (a − h, b); h lebih dari 0 → kiri; h kurang dari 0 → kanan (berkebalikan dari tanda yang terbaca); bukti titik: f(2) = 5 → fungsi baru di x = 0 memakai f(2) → titik baru (0, 5) = geser 2 ke kiri; puncak parabola pindah sejauh h ke kiri (untuk f(x + h) dengan h positif); membaca bentuk (x − 3)² sebagai f(x − 3) dari fungsi induk f(x) = x² → geser 3 kanan; verifikasi wajib: satu titik diuji setelah menerapkan arah; membedakan dari geser tegak: nilai f-nya yang berubah vs nilai hasilnya.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>translasi datar; arah geser.</p>
@@ -853,7 +853,7 @@
   <p>k konstanta ≠ 0; skala tegak TIDAK menggeser mendatar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>langkah pertama transformasi berurutan (subbab E). (Sumber: OpenStax, College Algebra 2e (2021), §3.6.)</p>
+  <p>langkah pertama transformasi berurutan (subbab E). (Sumber: OpenStax, College Algebra 2e (2021), §3.5.)</p>
 
   </details>
 
@@ -937,13 +937,13 @@
   <p>prosedur: baca bentuk akhir → daftar operasi → urutkan → gambar → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk g(x) = 3(x + 1)² − 5 sebagai transformasi f(x) = x², parameternya adalah h = 1 (geser kiri 1), a = 3 (skala tegak 3), dan k = −5 (turun 5) sehingga puncak barunya (−1, −5); latihan: (1) bandingkan f(x) − 4 dan f(x − 4) untuk f(x) = x²; (2) urutkan dua operasi pada −x² + 1; (3) tulis aturan |x| dengan puncak (−3, 2); (4) tandai titik minimum |x − 1| + 2; (5) urutkan dua langkah dari f(x) = x ke f(2x − 2); (6) ulangi identifikasi parameter h, k, a pada −2(x − 3)² + 4.</p>
+  <p>contoh terhitung: untuk g(x) = 3(x + 1)² − 5 sebagai transformasi f(x) = x², parameternya adalah h = −1 (karena x − h = x − (−1), geser kiri 1), a = 3 (skala tegak 3), dan k = −5 (turun 5) sehingga puncak barunya (−1, −5); latihan: (1) bandingkan f(x) − 4 dan f(x − 4) untuk f(x) = x²; (2) urutkan dua operasi pada −x² + 1; (3) tulis aturan |x| dengan puncak (−3, 2); (4) tandai titik minimum |x − 1| + 2; (5) urutkan dua langkah dari f(x) = x ke f(2x − 2); (6) ulangi identifikasi parameter h, k, a pada −2(x − 3)² + 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh operasi memakai konstanta real; tanpa turunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup transformasi; Bab 6 menggambar bentuk yang tidak polos (rasional). Sumber: OpenStax, College Algebra 2e (2021), §3.6.</p>
+  <p>menutup transformasi; Bab 6 menggambar bentuk yang tidak polos (rasional). Sumber: OpenStax, College Algebra 2e (2021), §3.5.</p>
 
   </details>
 
@@ -1200,7 +1200,7 @@
   <p>transformasi memakai aturan Bab 5 tanpa perubahan; tanpa turunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>langsung dari Bab 5; simetri → Bab 9. Sumber: OpenStax, College Algebra 2e (2021), §3.2.</p>
+  <p>langsung dari Bab 5; simetri → Bab 9. Sumber: OpenStax, College Algebra 2e (2021), §3.6.</p>
 
   </details>
 
@@ -1351,7 +1351,7 @@
   <p>rumus: √(x²) = |x|; √(a·b) = √a·√b ⇔ a, b ≥ 0; prosedur: sebelum memisahkan akar hasil kali, periksa tanda kedua faktornya → bila tidak diketahui, pakai |…|.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² − 2 memberi f(3) = 9 − 2 = 7 dan f(1) = −1; latihan: sederhanakan: √(x²) untuk x kurang dari 0; √((x − 2)²) untuk seluruh real (tulis bentuk akhirnya); hitung √(9)·√(4) dan bandingkan dengan √(36); tunjukkan dengan x = −5 mengapa √(x²) = x gagal; apakah √(x² + 6x + 9) = x + 3 untuk seluruh real (uji dua nilai).</p>
+  <p>contoh terhitung: pada f(x) = √(x²), nilai di x = −3 adalah √((−3)²) = √9 = 3 = |−3| (bukan −3), dan √((−4)(−9)) = √36 = 6 sedangkan √(−4)·√(−9) tidak terdefinisi di ℝ; latihan: sederhanakan: √(x²) untuk x kurang dari 0; √((x − 2)²) untuk seluruh real (tulis bentuk akhirnya); hitung √(9)·√(4) dan bandingkan dengan √(36); tunjukkan dengan x = −5 mengapa √(x²) = x gagal; apakah √(x² + 6x + 9) = x + 3 untuk seluruh real (uji dua nilai).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh langkah di atas di atas real; syarat tanda selalu diperiksa sebelum memisahkan akar hasil kali.</p>
@@ -1514,7 +1514,7 @@
   <p>seluruh klaim disertai syarat domain simetris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>konfirmasi visual ada pada sumbu simetri parabola (Bab 4C) dan bentuk V mutlak (Bab 7B). Sumber: OpenStax, College Algebra 2e (2021), §3.1.</p>
+  <p>konfirmasi visual ada pada sumbu simetri parabola (Bab 4C) dan bentuk V mutlak (Bab 7B). Sumber: OpenStax, College Algebra 2e (2021), §3.5.</p>
 
   </details>
 
@@ -1607,7 +1607,7 @@
   <p>seluruh fungsi pada domain simetris kecuali disebut lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup simetri; Bab 10 memakai fungsi-dalam-fungsi. Sumber: OpenStax, College Algebra 2e (2021), §3.1.</p>
+  <p>menutup simetri; Bab 10 memakai fungsi-dalam-fungsi. Sumber: OpenStax, College Algebra 2e (2021), §3.5.</p>
 
   </details>
 
@@ -1707,7 +1707,7 @@
   <p>seluruh nilai masuk berada di domain mesin terkait.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai evaluasi Bab 1C dua tingkat. (Sumber: OpenStax, College Algebra 2e (2021), §3.7.)</p>
+  <p>memakai evaluasi Bab 1C dua tingkat. (Sumber: OpenStax, College Algebra 2e (2021), §3.4.)</p>
 
   </details>
 
@@ -1761,7 +1761,7 @@
   <p>prosedur: tandai bagian dalam → tulis f(u) dan g(x) → susun ulang → cocokkan → (opsional) uji satu titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x + 1 dan g(x) = 2x memberi (f ∘ g)(3) = f(6) = 7, sedangkan (g ∘ f)(3) = g(4) = 8; latihan: bedah lapis (pilih satu pasangan sah lalu verifikasi): √(2x + 7); |x² − 1| + 4; (5 − 3x)⁻¹ gaya pecahan: 1/(5 − 3x); (x² + 1)⁵; untuk f yang terdefinisi pada nilai x²+1, nyatakan (f∘g)(x) bila g(x)=x²+1 dan sebutkan urutan kedua fungsi.</p>
+  <p>contoh terhitung: ekspresi h(x) = (3x − 5)⁴ dapat dibedah menjadi fungsi dalam g(x) = 3x − 5 dan fungsi luar f(u) = u⁴ sehingga (f ∘ g)(x) = f(3x − 5) = (3x − 5)⁴, terverifikasi pada x = 2: g(2) = 1 dan f(1) = 1 = h(2); latihan: bedah lapis (pilih satu pasangan sah lalu verifikasi): √(2x + 7); |x² − 1| + 4; (5 − 3x)⁻¹ gaya pecahan: 1/(5 − 3x); (x² + 1)⁵; untuk f yang terdefinisi pada nilai x²+1, nyatakan (f∘g)(x) bila g(x)=x²+1 dan sebutkan urutan kedua fungsi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh pasangan diverifikasi ulang; jawaban tidak diwajibkan unik.</p>
@@ -1797,7 +1797,7 @@
   <p>seluruh nilai dan domain real; jawaban bedah boleh lebih dari satu selama verifikasi lolos.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup komposisi; Bab 11 memecah rantai untuk kebutuhan tertentu. Sumber: OpenStax, College Algebra 2e (2021), §3.7.</p>
+  <p>menutup komposisi; Bab 11 memecah rantai untuk kebutuhan tertentu. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
 
   </details>
 
@@ -1828,7 +1828,7 @@
   <p>prosedur: tandai sub-bentuk → u = … → tulis ulang → sederhanakan → kembalikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² dan g(x) = x + 2 memberi (f ∘ g)(1) = f(3) = 9, sedangkan (g ∘ f)(1) = g(1) = 3; latihan: sederhanakan dengan substitusi: (2x + 3)² + 5(2x + 3) + 6; (x − 3)⁴ − 4(x − 3)² + 4 (faktorkan sebagai bentuk u² − 4u + 4); tentukan sub-bentuk pada 1/(x + 1) + 2(x + 1) (apakah satu bentuk sama).</p>
+  <p>contoh terhitung: pada (x² + 1)² + 3(x² + 1) + 2, tetapkan u = x² + 1 sehingga ekspresi menjadi u² + 3u + 2 = (u + 1)(u + 2) = (x² + 2)(x² + 3); latihan: sederhanakan dengan substitusi: (2x + 3)² + 5(2x + 3) + 6; (x − 3)⁴ − 4(x − 3)² + 4 (faktorkan sebagai bentuk u² − 4u + 4); tentukan sub-bentuk pada 1/(x + 1) + 2(x + 1) (apakah satu bentuk sama).</p>
 
   <h4>Batas Cakupan</h4>
   <p>penggantian hanya mempercepat — bentuk akhir hasil kembalian wajib diperiksa.</p>
@@ -1894,7 +1894,7 @@
   <p>penggalaman luar hanya sah bila nilai dijangkau f (kasus langsung pada butir); verifikasi wajib.</p>
 
   <h4>Keterkaitan</h4>
-  <p>gerbang langsung ke syarat invers (Bab 12). Sumber: OpenStax, Elementary Algebra 2e (2020), §2.6.</p>
+  <p>gerbang langsung ke syarat invers (Bab 12). Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
 
   </details>
 
@@ -2054,7 +2054,7 @@
   <p>syarat satu-satu dari subbab B tetap berdiri; pertukaran berlaku sebelum perhitungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>rentang f sudah dibangun Bab 2E. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
+  <p>rentang f sudah dibangun Bab 2E. Sumber: OpenStax, College Algebra 2e (2021), §3.7.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menyalin domain f sebagai domain f⁻¹ — yang bertukar adalah D dan R: bila f(x) = 2x + 3 didefinisikan pada seluruh real, f⁻¹(x) = (x − 3)/2 juga domainnya seluruh real KARENA rentang f seluruh real; tetapi bila domain f hanya [0, ∞), f⁻¹ hanya terdefinisi pada [3, ∞) (rentang f), bukan di seluruh real.</p>
@@ -2147,7 +2147,7 @@
   <p>skala sumbu sama agar pantulan 45° terjaga; gambar disediakan/digambar sendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup teori invers; Bab 13 membangun aturannya secara aljabar. (Sumber: OpenStax, College Algebra 2e (2021), §3.4.)</p>
+  <p>menutup teori invers; Bab 13 membangun aturannya secara aljabar. (Sumber: OpenStax, College Algebra 2e (2021), §3.7.)</p>
 
   </details>
 
@@ -2289,7 +2289,7 @@
   <p>Pembaca mencari invers fungsi akar dengan menjaga syarat sebelum menguadratkan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>domain asal x ≥ −1 dan rentang y ≥ 2; tulis y = √(x + 1) + 2, tukar x,y, lalu syarat x ≥ 2 muncul dari akar; isolasi akar sebelum menguadratkan; invers f⁻¹(x) = (x − 2)² − 1 dengan domain x ≥ 2 dan rentang x ≥ −1; memeriksa f(f⁻¹(x)) pada domain invers dan f⁻¹(f(x)) pada domain asal; syarat rentang menjaga agar rumus kuadrat hanya memakai cabang yang sesuai.</p>
+  <p>domain asal x ≥ −1 dan rentang y ≥ 2; tulis y = √(x + 1) + 2, tukar x,y, lalu syarat x ≥ 2 muncul dari akar; isolasi akar sebelum menguadratkan; invers f⁻¹(x) = (x − 2)² − 1 dengan domain x ≥ 2 dan rentang y ≥ −1; memeriksa f(f⁻¹(x)) pada domain invers dan f⁻¹(f(x)) pada domain asal; syarat rentang menjaga agar rumus kuadrat hanya memakai cabang yang sesuai.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>invers fungsi akar; syarat penguadratan; cabang kuadrat.</p>
@@ -2431,7 +2431,7 @@
   <p>f harus satu-satu pada domain yang dipilih; a≠0 untuk transformasi yang dapat dibalik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>membalik operasi tegak Bab 5C dan syarat invers Bab 12. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
+  <p>membalik operasi tegak Bab 5C dan syarat invers Bab 12. Sumber: OpenStax, College Algebra 2e (2021), §3.7.</p>
 
   </details>
 
@@ -2524,7 +2524,7 @@
   <p>fungsi dan domain real; seluruh invers memakai cabang yang dinyatakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup invers; Bab 15 beralih ke operasi titik demi titik pada fungsi. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
+  <p>menutup invers; Bab 15 beralih ke operasi titik demi titik pada fungsi. Sumber: OpenStax, College Algebra 2e (2021), §3.7.</p>
 
   </details>
 
@@ -2615,13 +2615,13 @@
   <p>D_{f/g}={x∈D_f∩D_g:g(x)≠0}; prosedur sesuai urutan irisan-lalu-saring.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk f(x) = x − 1 dan g(x) = √x − 1, hasil bagi (f/g)(x) = (x − 1)/(√x − 1) berdomain irisan [0, ∞) dikurangi akar penyebut √x = 1 → x = 1, yakni [0, 1) ∪ (1, ∞); latihan: tentukan domain (f/g) untuk f(x) = 1/x dan g(x) = x − 2, serta bandingkan domain (x² − 1)/(x − 1) sebelum dan sesudah penyederhanaan.</p>
+  <p>contoh terhitung: untuk f(x) = x − 1 dan g(x) = √x − 1, hasil bagi (f/g)(x) = (x − 1)/(√x − 1) berdomain irisan [0, ∞) dikurangi akar penyebut √x = 1 → x = 1, yakni [0, 1) ∪ (1, ∞); latihan: tentukan domain (f/g) untuk f(x) = 1/x dan g(x) = x − 2, serta bandingkan domain (x² − 9)/(x − 3) sebelum dan sesudah penyederhanaan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut fungsi tidak boleh nol; seluruh larangan domain asal tetap berlaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menerapkan aturan penyebut Bab 2B pada operasi dua fungsi. (Sumber: OpenStax, College Algebra 2e (2021), §3.1.)</p>
+  <p>menerapkan aturan penyebut Bab 2B pada operasi dua fungsi. (Sumber: OpenStax, College Algebra 2e (2021), §3.4.)</p>
 
   <h4>Kesalahan umum</h4>
   <p>mencoret faktor yang sama lalu memasukkan kembali titik yang membuat penyebut asal nol; untuk (x²−1)/(x−1), rumus sederhananya x+1 hanya mewakili fungsi asal pada x≠1, sehingga x=1 tetap dikeluarkan dari domain hasil bagi.</p>
@@ -2648,7 +2648,7 @@
   <p>jika H(x) disederhanakan menjadi R(x), nyatakan H(x)=R(x) hanya untuk x∈D_H; prosedur: D_H → sederhanakan → tulis R dengan D_H → uji titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: operasi 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) berdomain ℝ \ {−1, 0}; meskipun pembilang 1/x · x = 1 bernilai 1, domain hasil tetap wajib mengecualikan x = 0 dari bentuk asalnya; latihan: sederhanakan (x² − 1)/(x − 1) lengkap dengan domainnya, dan jelaskan mengapa bentuk ringkas x + 1 tidak otomatis berlaku di x = 1.</p>
+  <p>contoh terhitung: operasi 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) berdomain ℝ \ {−1, 0}; substitusi x = 0 pada bentuk asal 1/x tetap tak terdefinisi sehingga x = 0 tetap wajib dikeluarkan dari domain hasil; latihan: sederhanakan (x² − 1)/(x − 1) lengkap dengan domainnya, dan jelaskan mengapa bentuk ringkas x + 1 tidak otomatis berlaku di x = 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua operasi dilakukan pada domain tempat ekspresi asal terdefinisi.</p>
@@ -2678,7 +2678,7 @@
   <p>jumlah/selisih/hasil kali memakai irisan; hasil bagi memakai irisan dikurangi nol penyebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk f(x) = √(x + 2) dan g(x) = 1/(x − 1), diperoleh (f + g)(x) = √(x + 2) + 1/(x − 1) berdomain [−2, 1) ∪ (1, ∞) dan (f + g)(2) = 2 + 1 = 3; latihan: (1) domain dan nol (x − 3)√(x + 1); (2) domain (x² − 4)/(√(x + 2) − 2) tanpa memperluas; (3) sederhanakan 1/x − 1/(x + 1) beserta domainnya; (4) jelaskan perbedaan (x² − 1)/(x − 1) dan x + 1 pada ℝ.</p>
+  <p>contoh terhitung: untuk f(x) = √(x + 2) dan g(x) = 1/(x − 1), diperoleh (f + g)(x) = √(x + 2) + 1/(x − 1) berdomain [−2, 1) ∪ (1, ∞) dan (f + g)(2) = 2 + 1 = 3; latihan: (1) domain dan nol (x − 3)√(x + 1); (2) domain (x² − 4)/(√(x + 2) − 2) tanpa memperluas; (3) sederhanakan 1/x − 1/(x + 1) beserta domainnya; (4) jelaskan perbedaan (x² − 4)/(x + 2) dan x − 2 pada ℝ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh fungsi real; domain alami dipakai kecuali dinyatakan berbeda.</p>
@@ -2781,7 +2781,7 @@
   <p>gambar dibaca dengan skala yang dinyatakan; koordinat eksak diperoleh dari aturan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>melanjutkan titik potong sumbu Bab 3D menjadi perpotongan dua grafik. Sumber: OpenStax, College Algebra 2e (2021), §4.2.</p>
+  <p>melanjutkan titik potong sumbu Bab 3D menjadi perpotongan dua grafik. Sumber: OpenStax, College Algebra 2e (2021), §2.2.</p>
 
   </details>
 
@@ -2835,7 +2835,7 @@
   <p>domain bersama → f−g=0 → solusi sah → y → titik potong → cek grafik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: titik potong y = 3x − 1 dan y = x + 5 diperoleh dari 3x − 1 = x + 5 → 2x = 6 → x = 3 dan y = 8, yaitu titik (3, 8); latihan: (1) titik potong y = x² − 1 dan y = 2x + 2; (2) solusi √(x + 3) = x; (3) titik potong y = |x − 1| dan y = 3; (4) jelaskan himpunan perimpitan y = (x² − 1)/(x − 1) dengan y = x + 1.</p>
+  <p>contoh terhitung: titik potong y = 3x − 1 dan y = x + 5 diperoleh dari 3x − 1 = x + 5 → 2x = 6 → x = 3 dan y = 8, yaitu titik (3, 8); latihan: (1) titik potong y = x² − 1 dan y = 2x + 2; (2) solusi √(x + 3) = x; (3) titik potong y = |x − 1| dan y = 3; (4) jelaskan himpunan perimpitan y = (x² − 16)/(x − 4) dengan y = x + 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh soal bernilai real; domain alami dipakai kecuali disebutkan lain.</p>
@@ -2932,7 +2932,7 @@
   <p>catat D = {x: Q(x) ≠ 0} → gunakan data tanda yang tersedia → tandai titik grafik yang sah → beri titik terbuka untuk larangan → tulis interval.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk h(x) = (x² − 1)/(x − 1) yang bernilai x + 1 pada x ≠ 1, grafiknya berupa garis dengan lubang di (1, 2) dan akar di (−1, 0), sehingga {x : h(x) ≥ 0} = [−1, 1) ∪ (1, ∞); latihan: untuk k(x) = 1/(x² − 4) yang positif pada (−∞, −2) ∪ (2, ∞) dan negatif pada (−2, 2), jelaskan mengapa ±2 bukan nol fungsi.</p>
+  <p>contoh terhitung: untuk h(x) = (x² − 4)/(x − 2) yang bernilai x + 2 pada x ≠ 2, grafiknya berupa garis dengan lubang di (2, 4) dan akar di (−2, 0), sehingga {x : h(x) ≥ 0} = [−2, 2) ∪ (2, ∞); latihan: untuk k(x) = 1/(x² − 4) yang positif pada (−∞, −2) ∪ (2, ∞) dan negatif pada (−2, 2), jelaskan mengapa ±2 bukan nol fungsi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>konstruksi tanda pecahan dirujuk ke Buku 04 Bab 8; di sini hanya pembacaan grafik/domain, tanpa limit atau pembuktian asimtot.</p>
@@ -3065,7 +3065,7 @@
   <p>akar dibahas pada faktor linear real; bentuk kurva dekat akar digambar kualitatif tanpa turunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyambung multiplisitas akar Buku 05 dengan senarai tanda per selang Bab 17B. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>menyambung multiplisitas akar Buku 05 dengan senarai tanda per selang Bab 17B. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -3255,7 +3255,7 @@
   <p>semua fungsi dan masukan real; tidak memakai analisis limit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggunakan domain komposisi Bab 10D serta syarat invers akar Bab 13D. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.</p>
+  <p>menggunakan domain komposisi Bab 10D serta syarat invers akar Bab 13D. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
 
   </details>
 
@@ -3346,7 +3346,7 @@
   <p>daftar semua pembatas → selesaikan masing-masing → ambil irisan → tulis domain final sebelum substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada q(x) = 1/(√(x − 2) − 1), penetapan domain sebelum manipulasi memberi x − 2 ≥ 0 dan √(x − 2) ≠ 1 sehingga domainnya [2, 3) ∪ (3, ∞) dan q(11) = 1/2; latihan: tentukan domain p(x) = √(x² − 4)/(x − 3) + 1/(x + 1) dan irisan domain r(x) = √(x² − 4) dengan pembatas soal x ≤ 3.</p>
+  <p>contoh terhitung: pada q(x) = √(4 − x)/(x − 1), penetapan domain sebelum manipulasi memberi 4 − x ≥ 0 dan x − 1 ≠ 0 sehingga domainnya (−∞, 1) ∪ (1, 4] dan q(0) = −2; latihan: tentukan domain p(x) = √(x² − 4)/(x − 3) + 1/(x + 1) dan irisan domain r(x) = √(x² − 4) dengan pembatas soal x ≤ 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bilangan real; semua pembatas yang dinyatakan soal tetap berlaku.</p>
