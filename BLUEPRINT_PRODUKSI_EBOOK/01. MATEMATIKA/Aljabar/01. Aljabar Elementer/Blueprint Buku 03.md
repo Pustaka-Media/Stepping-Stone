@@ -56,7 +56,7 @@
   <p>prosedur: substitusikan tiga bilangan berbeda → bila selalu benar → identitas kandidat (perlu alasan umum); bila ada yang benar dan ada yang salah → kondisional; bila tidak ada yang benar → lanjutkan penyelidikan apakah habis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: uji 2(x + 1) = 2x + 2 pada x = 0, 1, −3 memberi 2 = 2, 4 = 4, −4 = −4 — selalu benar, jadi identitas; uji 2(x + 1) = 2x + 3 pada x = 0 memberi 2 = 3 — salah, jadi kondisional; x − x = 1 menyusut ke 0 = 1 — kontradiksi, tidak berpenyelesaian; latihan: uji 3(x − 1) = 3x − 3 dan 5x + 1 = 5x pada tiga nilai, lalu tentukan status masing-masing.</p>
+  <p>contoh terhitung: uji 2(x + 1) = 2x + 2 pada x = 0, 1, −3 memberi 2 = 2, 4 = 4, −4 = −4 — selalu benar, jadi identitas; uji 2(x + 1) = x + 3 pada x = 0 memberi 2 = 3 (salah) dan pada x = 1 memberi 4 = 4 (benar) — jadi kondisional dengan akar {1}; x − x = 1 menyusut ke 0 = 1 — kontradiksi, tidak berpenyelesaian; latihan: uji 3(x − 1) = 3x − 3 dan 5x + 1 = 5x pada tiga nilai, lalu tentukan status masing-masing.</p>
   <h4>Batas Cakupan</h4>
   <p>pengujian tiga nilai menunjukkan kecenderungan; penegasan identitas tetap memerlukan manipulasi aljabar, bukan sekadar uji.</p>
 
@@ -90,7 +90,7 @@
   <p>buku ini mencari akar bilangan real; akar di luar real mengikuti pagar Buku 02 dan dirujuk ke Buku 05 Bab 14–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai substitusi dari Bab 1B, kini sebagai alat verifikasi resmi. Sumber: OpenStax, Prealgebra 2e (2020), Bab 8.</p>
+  <p>memakai substitusi dari Bab 1B, kini sebagai alat verifikasi resmi. Sumber: OpenStax, Prealgebra 2e (2020), §8.1–§8.3.</p>
 
   </details>
 
@@ -180,7 +180,7 @@
   <p>pemeriksaan menilai kandidat terhadap persamaan awal; bila persamaan awalnya salah terjemahkan dari soal, pemeriksaan tidak menangkapnya — itu urutan Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai teknik Bab 1C; menjadi standar seluruh buku. Sumber: OpenStax, Prealgebra 2e (2020), Bab 8.</p>
+  <p>memakai teknik Bab 1C; menjadi standar seluruh buku. Sumber: OpenStax, Prealgebra 2e (2020), §8.1–§8.3.</p>
 
   </details>
 
@@ -274,7 +274,7 @@
   <p>seluruh suku bentuk pangkat 1; bila ada suku kuadrat → bukan linear (Bab 5).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memperluas Bab 2B. Sumber: OpenStax, Prealgebra 2e (2020), Bab 8.</p>
+  <p>memperluas Bab 2B. Sumber: OpenStax, Prealgebra 2e (2020), §8.1–§8.3.</p>
 
   </details>
 
@@ -286,16 +286,16 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca membuka kurung (termasuk bertanda negatif dan bertingkat) di dalam persamaan lalu melanjutkan ke langkah baku.</p>
+  <p>Pembaca membuka satu lapis kurung (termasuk yang bertanda negatif) di dalam persamaan lalu melanjutkan ke langkah baku.</p>
 
   <h4>Poin bahasan</h4>
-  <p>distributif pada a(b + c); tanda negatif di depan kurung menyebar ke SELURuh suku (−(x − 5) = −x + 5); pada bab ini cukup satu lapis kurung; kurung berlapis dilatih pada Bab 3A atau sebaliknya dengan konsisten; membuka = merapikan, bukan menyelesaikan; pemeriksaan akhir.</p>
+  <p>distributif pada a(b + c); tanda negatif di depan kurung menyebar ke SELURuh suku (−(x − 5) = −x + 5); pada bab ini cukup satu lapis kurung; kurung berlapis dilatih khusus pada Bab 3A; membuka = merapikan, bukan menyelesaikan; pemeriksaan akhir.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>membuka kurung — menghilangkan tanda kurung dengan sifat distributif; suku dalam kurung tetap utuh sampai tanda disebar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: a(b + c) = ab + ac; −(b − c) = −b + c; prosedur: sebarkan tanda → buka kurung bertingkat → gabungkan suku sejenis → jalankan langkah baku.</p>
+  <p>rumus: a(b + c) = ab + ac; −(b − c) = −b + c; prosedur: sebarkan tanda dan pengali → gabungkan suku sejenis → jalankan langkah baku.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: 3(x − 4) = 2x + 1 → 3x − 12 = 2x + 1 → x = 13 (cek: 27 = 27 ✓); 5 − 2(x + 3) = x − 4 → −2x − 1 = x − 4 → x = 1 (cek: −3 = −3 ✓); 2(3x − 1) − 4 = 4(x + 2) → 6x − 6 = 4x + 8 → x = 7 (cek: 36 = 36 ✓); latihan: selesaikan 4(2x − 3) = 6x + 5 dan 9 − (x + 4) = 2(x − 1).</p>
@@ -361,7 +361,7 @@
   <p>koefisien dan konstanta bulat; solusi boleh nonbulat. Latihan pecahan konstanta ada pada Bab 3B; kurung tiga lapis pada Bab 3A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 2; Bab 3 menangani bentuk berkurung-berpecahan yang lebih dalam. (Sumber: OpenStax, Prealgebra 2e (2020), Bab 8.)</p>
+  <p>menutup Bab 2; Bab 3 menangani bentuk berkurung-berpecahan yang lebih dalam. (Sumber: OpenStax, Prealgebra 2e (2020), §8.1–§8.3.)</p>
 
   </details>
 
@@ -636,7 +636,7 @@
   <p>pemodelan tetap satu persamaan; situasi dengan dua harga berbeda yang butuh dua persamaan → Bab 10–11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menerapkan Bab 4A–B pada situasi bersatuan. Sumber: OpenStax, Prealgebra 2e (2020), Bab 9.</p>
+  <p>menerapkan Bab 4A–B pada situasi bersatuan. Sumber: OpenStax, Prealgebra 2e (2020), §9.1 dan §9.4.</p>
 
   </details>
 
@@ -803,7 +803,7 @@
   <p>Pembaca menemukan kandidat akar kuadrat dengan menebak terarah dan memverifikasinya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>menebak dari konstanta (misalnya c = 16 → kandidat ±1, ±2, ±4); menebak dari bentuk (x ± p)²; mengapa kandidat negatif wajib ikut dicoba; uji substitusi sebagai hakim akhir; berhenti menebak bila sudah ketemu semua (kuadrat maksimal dua akar nyata… dua akar menurut pangkat).</p>
+  <p>menebak dari konstanta (misalnya c = 16 → kandidat ±1, ±2, ±4); menebak dari bentuk (x ± p)²; mengapa kandidat negatif wajib ikut dicoba; uji substitusi sebagai hakim akhir; berhenti menebak bila sudah ketemu semua (persamaan kuadrat memiliki paling banyak dua akar real sesuai derajatnya).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kandidat akar — nilai yang diduga sebelum diverifikasi; uji tetap substitusi balik (Bab 1F).</p>
@@ -1168,7 +1168,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca melihat asal rumus kuadrat dari penerapan melengkapkan persegi pada bentuk berhuruf.</p>
+  <p>Pembaca berlatih membagi koefisien a ≠ 1 lalu melengkapkan persegi pada koefisien angka konkret sebagai jembatan menuju penurunan rumus umum berhuruf di Bab 8B.</p>
 
   <h4>Poin bahasan</h4>
   <p>bagi dengan a dulu (a ≠ 0) → koefisien kuadrat 1 → (b/2a)² ditambahkan → kanan menjadi fraksi dengan penyebut 4a² → akar kuadrat dua sisi → muncul ± dan pembilang −b ± √(b² − 4ac); pada titik ini rumus Bab 8 diperkenalkan sebagai hasil langkah ini.</p>
@@ -3006,7 +3006,7 @@
   <p>Pembaca menyaring kandidat akar yang muncul dari pengkuadratan, penyebut, atau substitusi pangkat, dan mencatat alasan gugurnya tanpa menghapus jejak hitungan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>5/(x − 2) = 1 memberi x = 7 yang sah; √(x + 3) = x − 1 wajib x ≥ 1 dan memenuhi kuadrat; x⁴ − 3x² − 4 = 0 menolak u = −1 karena u = x² ≥ 0.</p>
+  <p>5/(x − 2) = 1 memberi x = 7 yang sah; √(x + 5) = x − 1 wajib x ≥ 1 dan memenuhi kuadrat; x⁴ − 3x² − 4 = 0 menolak u = −1 karena u = x² ≥ 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kandidat palsu dan dua lapis pemeriksaan (sudah didefinisikan Bab 14C); catatan gugur — alasan penolakan yang ikut ditulis.</p>
@@ -3377,7 +3377,7 @@
   <p>prosedur refleksi: tulis satu situasi ke persamaan → selesaikan dengan pintu terpilih → jalankan tiga lapis → bandingkan jawaban dengan situasi awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5, y = 2 (cek: 7 ✓, 3 ✓); arah sebaliknya: "jumlah dua bilangan 11 dan hasil kalinya 24" → x + y = 11, xy = 24 → t² − 11t + 24 = 0 → {(3, 8), (8, 3)} (cek ✓); latihan: tulis SENDIRI satu soal yang penyelesaiannya menghasilkan dua kandidat dengan satu ditolak konteks (misalnya panjang yang menjadi negatif), lalu selesaikan dengan tiga lapis pemeriksaan.</p>
+  <p>contoh terhitung: konstruksi sistem simetris berakar (2, 7) dan (7, 2) menghasilkan x + y = 9 dan xy = 14 (cek: 2 + 7 = 9 ✓, 2 · 7 = 14 ✓); arah sebaliknya: "jumlah dua bilangan 11 dan hasil kalinya 24" → x + y = 11, xy = 24 → t² − 11t + 24 = 0 → {(3, 8), (8, 3)} (cek ✓); latihan: tulis SENDIRI satu soal yang penyelesaiannya menghasilkan dua kandidat dengan satu ditolak konteks (misalnya panjang yang menjadi negatif), lalu selesaikan dengan tiga lapis pemeriksaan.</p>
   <h4>Batas Cakupan</h4>
   <p>konstruksi tetap dalam cakupan bentuk buku ini; pertidaksamaan konteks (misal "minimal") → Buku 04.</p>
 
