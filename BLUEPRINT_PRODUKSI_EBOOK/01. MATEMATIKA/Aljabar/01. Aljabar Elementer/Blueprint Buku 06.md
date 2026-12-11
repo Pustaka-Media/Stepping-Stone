@@ -557,7 +557,7 @@
   <p>prosedur: tentukan arah (aturan→grafik atau grafik→aturan) → plot atau baca titik potong dan uji garis tegak → tentukan domain-rentang dengan batas terbuka/tertutup → verifikasi dua titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: parabola f(x) = −x² + 4 memotong sumbu-y di (0, 4) dan memotong sumbu-x di (−2, 0) serta (2, 0); latihan: (1) lengkapi sketsa f(x) = −x² + 4; (2) gambar f(x) = x pada −1 ≤ x kurang dari 2; (3) sebutkan dua alasan grafik lingkaran bukan fungsi; (4) baca f(0), akar f(x) = 3, domain, dan rentang dari grafik; (5) tafsirkan titik (−1, 4) pada grafik g; (6) gambar fungsi pada D = {−1, 0, 1} dengan pasangan {(−1, 2), (0, 2), (1, 5)} (rentang {2, 5}).</p>
+  <p>contoh terhitung: parabola f(x) = −x² + 4 memotong sumbu-y di (0, 4) dan memotong sumbu-x di (−2, 0) serta (2, 0); latihan: (1) lengkapi sketsa f(x) = −x² + 4; (2) gambar f(x) = x pada −1 ≤ x kurang dari 2; (3) sebutkan dua alasan grafik lingkaran bukan fungsi; (4) baca f(0), semua x dengan f(x) = 3, domain, dan rentang dari grafik segmen yang melalui (−1, 3), (0, 2), dan (4, 3) dengan ujung tertutup (−1, 3) dan ujung terbuka (4, 3); (5) tafsirkan titik (−1, 4) pada grafik g; (6) gambar fungsi pada D = {−1, 0, 1} dengan pasangan {(−1, 2), (0, 2), (1, 5)} (rentang {2, 5}).</p>
 
   <h4>Batas Cakupan</h4>
   <p>gambar yang diberikan digambar/deskripsikan dalam soal; tanpa analisis turunan.</p>
@@ -877,7 +877,7 @@
   <p>rumus: (a, b) → (a/k, b) untuk f(kx); prosedur: pilih titik induk → bagi koordinat datarnya dengan k → gambar → cek titik tegak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan efek: f(2x), f(x/2), f(−x); contoh terhitung: dari f(x) = x², fungsi g(x) = f(2x) = 4x² memetakan titik (4, 16) pada f menjadi (2, 16) pada g, dan g(2) = 16; latihan: ubah |x| menjadi |2x| — apa yang terjadi pada lebar "V"-nya.</p>
+  <p>contoh terhitung: dari f(x) = x², fungsi g(x) = f(2x) = 4x² memetakan titik (4, 16) pada f menjadi (2, 16) pada g, dan g(2) = 16; latihan: tentukan efek f(2x), f(x/2), dan f(−x) untuk f(x) = x², lalu ubah |x| menjadi |2x| dan jelaskan perubahan lebar "V"-nya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>k lebih dari 0 untuk skala murni (negatif → pantulan datar); kualitatif + satu titik, tanpa analisis lanjutan.</p>
@@ -1284,7 +1284,7 @@
   <p>prosedur: daftar cabang → eksekusi → saring → cek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada h(x) = −2|x − 1| + 6, puncak berada di (1, 6) dan potong sumbu-x terjadi saat |x − 1| = 3 yaitu di (−2, 0) dan (4, 0); latihan: (1) tulis dua cabang dan sketsa |3x + 6|; (2) evaluasi fungsi bertitik belah tiga daerah pada tiap selang dan dua titik batasnya; (3) tentukan rentang −2|x − 1| + 6; (4) bandingkan banyak akar |x² − 9| = 0 dan |x² − 9| = 16; (5) baca aturan bertitik belah dari grafik datar lalu naik; (6) tentukan b agar |x − b| = 3 berakar −1 dan 7.</p>
+  <p>contoh terhitung: pada h(x) = −2|x − 1| + 6, puncak berada di (1, 6) dan potong sumbu-x terjadi saat |x − 1| = 3 yaitu di (−2, 0) dan (4, 0); latihan: (1) tulis dua cabang dan sketsa |3x + 6|; (2) evaluasi g(x) = { 2 bila x ≤ 0; x + 2 bila 0 kurang dari x kurang dari 3; 5 bila x ≥ 3 } pada x = −1, 0, 2, 3, 5; (3) tentukan rentang −2|x − 1| + 6; (4) bandingkan banyak akar |x² − 9| = 0 dan |x² − 9| = 16; (5) baca aturan bertitik belah dari grafik datar y = 4 untuk x ≤ 1 lalu naik melalui (1, 4) dan (3, 8) untuk x lebih dari 1; (6) tentukan b agar |x − b| = 3 berakar −1 dan 7.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh real kecuali dinyatakan; tanpa turunan.</p>
@@ -2171,7 +2171,7 @@
   <p>prosedur per butir: periksa satu-satu → tukar D/R → eksekusi → verifikasi identitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: membalik himpunan pasangan {(0, 1), (1, 3), (3, 8)} menghasilkan {(1, 0), (3, 1), (8, 3)} yang sah sebagai fungsi karena setiap masukan baru unik, dengan D = {1, 3, 8} dan R = {0, 1, 3}; latihan: (1) uji f(x) = 5 − 2x lalu tentukan D dan R inversnya; (2) tentukan f⁻¹(16) untuk f(x) = x² pada [0, ∞); (3) verifikasi dua arah (x − 1)/3 dan 3x + 1; (4) cerminkan (−2, 5) terhadap y = x; (5) tulis dua pilihan domain potongan untuk |x − 4|.</p>
+  <p>contoh terhitung: membalik himpunan pasangan {(0, 1), (1, 3), (3, 8)} menghasilkan {(1, 0), (3, 1), (8, 3)} yang sah sebagai fungsi karena setiap masukan baru unik, dengan D = {1, 3, 8} dan R = {0, 1, 3}; latihan: (1) uji f(x) = 5 − 2x lalu tentukan D dan R inversnya; (2) tentukan f⁻¹(16) untuk f(x) = x² pada [0, ∞); (3) verifikasi dua arah (x − 1)/3 dan 3x + 1; (4) cerminkan (−2, 5) terhadap y = x; (5) tulis dua pilihan domain potongan untuk |x − 4|; (6) tentukan apakah fungsi balikan f(x) = x² − 6x + 9 pada D = [3, ∞) memenuhi uji garis tegak dan tulis domain inversnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanpa menyebut istilah di luar buku; seluruh balikan diverifikasi.</p>
@@ -2358,7 +2358,7 @@
   <p>alur: cek syarat → tukar x,y → selesaikan → tukar D/R → uji komposisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk f(x) = 5x + 10, isolasi x = 5y + 10 memberi f⁻¹(x) = (x − 10)/5 dengan f(1) = 15 dan f⁻¹(15) = 1; latihan: tentukan invers dan domain untuk (1) g(x) = 4 − 3x; (2) h(x) = 1 + 2/(x − 5); (3) p(x) = √(2x + 6) − 3; (4) q(x) = x² pada x ≥ 0; (5) tulis relasi balik r(x) = x² pada ℝ dan jelaskan mengapa bukan fungsi invers.</p>
+  <p>contoh terhitung: untuk f(x) = 5x + 10, isolasi x = 5y + 10 memberi f⁻¹(x) = (x − 10)/5 dengan f(1) = 15 dan f⁻¹(15) = 1; latihan: tentukan invers dan domain untuk (1) g(x) = 4 − 3x; (2) h(x) = 1 + 2/(x − 5); (3) p(x) = √(2x + 6) − 3; (4) q(x) = x² pada x ≥ 0; (5) tulis relasi balik r(x) = x² pada ℝ dan jelaskan mengapa bukan fungsi invers; (6) tentukan invers k(x) = (x + 1)/(x − 2) lengkap dengan domain dan rentang k⁻¹.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua fungsi real; domain eksplisit pada tiap butir mengendalikan jawabannya.</p>
@@ -2518,7 +2518,7 @@
   <p>pilih salah satu jalur: komposisi → balik urutan; luar → isolasi nilai keluaran; dalam → isolasi masukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk f(x) = x + 4 dan g(x) = 2x, aturan urutan terbalik memberi (f ∘ g)⁻¹(x) = g⁻¹(f⁻¹(x)) = (x − 4)/2, terverifikasi (f ∘ g)(3) = 10 dan (f ∘ g)⁻¹(10) = 3; latihan: (1) cari h⁻¹ untuk h(x) = 5x² − 3 (x ≥ 0); (2) cari p⁻¹ untuk p(x) = √(2x + 6) (x ≥ −3); (3) verifikasi dua arah komposisi invers pada satu titik; (4) buat contoh tandingan untuk invers penjumlahan.</p>
+  <p>contoh terhitung: untuk f(x) = x + 4 dan g(x) = 2x, aturan urutan terbalik memberi (f ∘ g)⁻¹(x) = g⁻¹(f⁻¹(x)) = (x − 4)/2, terverifikasi (f ∘ g)(3) = 10 dan (f ∘ g)⁻¹(10) = 3; latihan: (1) cari h⁻¹ untuk h(x) = 5x² − 3 (x ≥ 0); (2) cari p⁻¹ untuk p(x) = √(2x + 6) (x ≥ −3); (3) verifikasi dua arah komposisi invers pada satu titik; (4) buat contoh tandingan untuk invers penjumlahan; (5) cari invers dari komposisi f(g(x)) untuk f(u) = 3u − 2 dan g(x) = √(x − 1) (x ≥ 1) beserta domain inversnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>fungsi dan domain real; seluruh invers memakai cabang yang dinyatakan.</p>
@@ -2648,7 +2648,7 @@
   <p>jika H(x) disederhanakan menjadi R(x), nyatakan H(x)=R(x) hanya untuk x∈D_H; prosedur: D_H → sederhanakan → tulis R dengan D_H → uji titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: operasi 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) berdomain ℝ \ {−1, 0}; substitusi x = 0 pada bentuk asal 1/x tetap tak terdefinisi sehingga x = 0 tetap wajib dikeluarkan dari domain hasil; latihan: sederhanakan (x² − 49)/(x − 7) lengkap dengan domainnya, dan jelaskan mengapa bentuk ringkas x + 7 tidak otomatis berlaku di x = 7.</p>
+  <p>contoh terhitung: operasi 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) berdomain ℝ \ {−1, 0}; substitusi x = 0 pada bentuk asal 1/x tetap tak terdefinisi sehingga x = 0 tetap wajib dikeluarkan dari domain hasil; latihan: sederhanakan (x² + 5x + 6)/(x + 2) lengkap dengan domainnya, dan jelaskan mengapa bentuk ringkas x + 3 tidak otomatis berlaku di x = −2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua operasi dilakukan pada domain tempat ekspresi asal terdefinisi.</p>
@@ -2805,7 +2805,7 @@
   <p>selesaikan f−g=0 pada D_f∩D_g → hitung akar berbeda yang lolos → jumlah titik potong sama dengan jumlah masukan sah tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: parabola y = x² dan garis y = 4 berpotongan di dua titik (±2, 4), sedangkan y = x² + 1 dan y = 0 memiliki nol titik potong karena x² + 1 ≥ 1 untuk semua x ∈ ℝ; latihan: bandingkan dengan titik potong y = (x² − 64)/(x − 8) dan y = x + 8 pada domain bentuk pertama, serta jelaskan peran akar ganda pada y = (x − 1)² dan y = 0.</p>
+  <p>contoh terhitung: parabola y = x² dan garis y = 4 berpotongan di dua titik (±2, 4), sedangkan y = x² + 1 dan y = 0 memiliki nol titik potong karena x² + 1 ≥ 1 untuk semua x ∈ ℝ; latihan: bandingkan dengan titik potong y = (2x² − 5x − 3)/(x − 3) dan y = 2x + 1 pada domain bentuk pertama, serta jelaskan peran akar ganda pada y = (x − 1)² dan y = 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>diskriminan hanya digunakan ketika selisihnya benar-benar kuadrat; grafik tidak dipakai untuk menyimpulkan nilai eksak.</p>
@@ -2835,7 +2835,7 @@
   <p>domain bersama → f−g=0 → solusi sah → y → titik potong → cek grafik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: titik potong y = 3x − 1 dan y = x + 5 diperoleh dari 3x − 1 = x + 5 → 2x = 6 → x = 3 dan y = 8, yaitu titik (3, 8); latihan: (1) titik potong y = x² − 1 dan y = 2x + 2; (2) solusi √(x + 3) = x; (3) titik potong y = |x − 1| dan y = 3; (4) jelaskan himpunan perimpitan y = (x² − 16)/(x − 4) dengan y = x + 4.</p>
+  <p>contoh terhitung: titik potong y = 3x − 1 dan y = x + 5 diperoleh dari 3x − 1 = x + 5 → 2x = 6 → x = 3 dan y = 8, yaitu titik (3, 8); latihan: (1) titik potong y = x² − 1 dan y = 2x + 2; (2) solusi √(x + 3) = x; (3) titik potong y = |x − 1| dan y = 3; (4) jelaskan himpunan perimpitan y = (x² − 16)/(x − 4) dengan y = x + 4; (5) tentukan semua titik potong y = x² − 2x dan y = 3x − 6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh soal bernilai real; domain alami dipakai kecuali disebutkan lain.</p>
@@ -3149,7 +3149,7 @@
   <p>derajat/koefisien → akar/pangkat → tanda → titik diketahui → sketsa → audit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada y = 2x⁴ − 8x² = 2x²(x − 2)(x + 2), akar berada di −2, 0 (genap), dan 2 sehingga uji tanda memberi y lebih dari 0 pada (−∞, −2) ∪ (2, ∞) dan y kurang dari 0 pada (−2, 0) ∪ (0, 2); latihan: (1) sketsa y = (x − 1)²(x + 2); (2) sketsa y = −(x + 1)³(x − 2)²; (3) lengkapi sketsa −(x + 2)(x − 1)² dengan f(0) = −2; (4) sebutkan dua hal pasti dan satu hal tak pasti dari akar dan derajat saja.</p>
+  <p>contoh terhitung: pada y = 2x⁴ − 8x² = 2x²(x − 2)(x + 2), akar berada di −2, 0 (genap), dan 2 sehingga uji tanda memberi y lebih dari 0 pada (−∞, −2) ∪ (2, ∞) dan y kurang dari 0 pada (−2, 0) ∪ (0, 2); latihan: (1) sketsa y = (x − 1)²(x + 2); (2) sketsa y = −(x + 1)³(x − 2)²; (3) lengkapi sketsa −(x + 2)(x − 1)² dengan f(0) = −2; (4) sebutkan dua hal pasti dan satu hal tak pasti dari akar dan derajat saja; (5) tentukan tanda y = x³ − 9x pada empat selang yang dipisahkan akarnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh fungsi polinomial real; tidak diminta lokasi ekstrem eksak.</p>
@@ -3309,7 +3309,7 @@
   <p>klasifikasikan bentuk → tetapkan syarat ≥0 atau lebih dari 0 → senarai tanda per selang → interval → batas → sketsa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada g(x) = √((x − 2)/(x + 1)), tabel tanda pecahan (x − 2)/(x + 1) ≥ 0 dengan x ≠ −1 memberi domain (−∞, −1) ∪ [2, ∞) dan nilai g(2) = 0; latihan: (1) domain 1/√(x² − 9); (2) domain √(1/(x − 4)); (3) domain 1/(√x − 2); (4) sketsa domain serta titik ujung g(x) tanpa menghubungkan dua komponennya.</p>
+  <p>contoh terhitung: pada g(x) = √((x − 2)/(x + 1)), tabel tanda pecahan (x − 2)/(x + 1) ≥ 0 dengan x ≠ −1 memberi domain (−∞, −1) ∪ [2, ∞) dan nilai g(2) = 0; latihan: (1) domain 1/√(x² − 9); (2) domain √(1/(x − 4)); (3) domain 1/(√x − 2); (4) sketsa domain serta titik ujung g(x) tanpa menghubungkan dua komponennya; (5) tentukan domain f(x) = √(x − 3)/(x² − 16) beserta status titik batas x = 3 dan x = ±4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua fungsi real; tidak ada perluasan domain setelah penyederhanaan.</p>
@@ -3466,7 +3466,7 @@
   <p>domain → aturan/nilai → grafik atau komposisi → invers/perbandingan → audit → simpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk F(x) = √(3x − 1) dan G(x) = 2x + 1, komposisinya (F ∘ G)(x) = √(6x + 2) berdomain [−1/3, ∞), bersifat satu-satu, dan memiliki invers (F ∘ G)⁻¹(x) = (x² − 2)/6 berdomain [0, ∞); latihan: (1) domain, rentang, dan invers √(3x − 1); (2) puncak, akar, dan daerah g ≤ 0 untuk x² − 4x; (3) domain, h(1), dan solusi h(x) = 1 untuk √((x − 1)/(x + 2)); (4) buktikan 1/(x − 2) = 0 tak punya titik potong.</p>
+  <p>contoh terhitung: untuk F(x) = √(3x − 1) dan G(x) = 2x + 1, komposisinya (F ∘ G)(x) = √(6x + 2) berdomain [−1/3, ∞), bersifat satu-satu, dan memiliki invers (F ∘ G)⁻¹(x) = (x² − 2)/6 berdomain [0, ∞); latihan: (1) domain, rentang, dan invers √(3x − 1); (2) puncak, akar, dan daerah g ≤ 0 untuk x² − 4x; (3) domain, h(1), dan solusi h(x) = 1 untuk √((x − 1)/(x + 2)); (4) buktikan 1/(x − 2) = 0 tak punya titik potong; (5) selesaikan pertidaksamaan (x + 1)/(x − 3) ≤ 0 dengan menandai batas terbuka dan tertutup.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh fungsi bernilai real; eksponen-logaritma transenden, kalkulus, dan analisis fungsi kompleks tidak termasuk.</p>
