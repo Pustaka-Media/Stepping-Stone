@@ -751,13 +751,13 @@
   <p>prosedur: tulis koefisien menurut pangkat dalam senarai → bagi tertinggi → kali &amp; kurang → turunkan → ulangi → baca Q dan R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pembagian panjang (2x³ − x² − 4x + 3) ÷ (x − 1) memberi hasil bagi 2x² + x − 3 dan sisa 0; latihan: kerjakan pembagian panjang: (x² + 7x + 12) ÷ (x + 4); (2x³ − 3x² + x − 5) ÷ (x − 2); (x³ − 1) ÷ (x² + x + 1) (bandingkan dengan identitas beda kuadrat kubik — habis atau tidak).</p>
+  <p>contoh terhitung: pembagian panjang (2x³ − x² − 4x + 3) ÷ (x − 1) memberi hasil bagi 2x² + x − 3 dan sisa 0; latihan: kerjakan pembagian panjang: (x² + 7x + 12) ÷ (x + 4); (2x³ − 3x² + x − 5) ÷ (x − 2); (x³ − 1) ÷ (x² + x + 1) (bandingkan dengan identitas selisih kubik — habis atau tidak).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagi bukan 0 dan derajatnya ≥ 0; koefisien real.</p>
 
   <h4>Keterkaitan</h4>
-  <p>struktur bersih Bab 1D dan tanda Bab 3B menopang tiap baris. Sumber: OpenStax, Prealgebra 2e (2020), §10.4.</p>
+  <p>struktur bersih Bab 1D dan tanda Bab 3B menopang tiap baris. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.6.</p>
 
   </details>
 
@@ -847,7 +847,7 @@
   <p>penyederhanaan bentuk pecahan polinomial hanya menyangkut nilai, bukan pembagian polinomial sebagai operasi formal (pembagian formal di gelanggang → rumpun Gelanggang, Lapangan &amp; Galois).</p>
 
   <h4>Keterkaitan</h4>
-  <p>mempersiapkan deteksi faktor di Bab 6. Sumber: OpenStax, Prealgebra 2e (2020), §10.4.</p>
+  <p>mempersiapkan deteksi faktor di Bab 6. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.6.</p>
 
   </details>
 
@@ -977,7 +977,7 @@
   <p>faktor linear bentuk (x − c); faktor non-linear → bukti berantai (Bab 6E).</p>
 
   <h4>Keterkaitan</h4>
-  <p>langsung di atas teorema sisa. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.6.</p>
+  <p>langsung di atas teorema sisa. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -1001,7 +1001,7 @@
   <p>prosedur: uji kandidat c → sintetis → tulis P = (x − c)·Q → lanjutkan pada Q → hasil akhir: hasil kali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: diketahui (x + 1) faktor dari x³ − 2x² − 5x + 6 karena P(−1) = −1 − 2 + 5 + 6 ≠ 0 tidak memenuhi, sedangkan x = 1 memberi 1 − 2 − 5 + 6 = 0 sehingga dibagi (x − 1) menjadi (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2); latihan: faktorkan bertahap: x³ − 4x² + x + 6 (diketahui (x − 2) faktor); x³ − 3x² − 4x + 12 (diketahui x = 2 dan x = −2 keduanya memenuhi); 2x³ − x² − 13x − 6 dengan kandidat c = 3.</p>
+  <p>contoh terhitung: menguji (x + 1) pada P(x) = x³ − 2x² − 5x + 6 memberi P(−1) = −1 − 2 + 5 + 6 = 8 ≠ 0 sehingga (x + 1) bukan faktor, sedangkan x = 1 memberi 1 − 2 − 5 + 6 = 0 sehingga dibagi (x − 1) menjadi (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2); latihan: faktorkan bertahap: x³ − 4x² + x + 6 (diketahui (x − 2) faktor); x³ − 3x² − 4x + 12 (diketahui x = 2 dan x = −2 keduanya memenuhi); 2x³ − x² − 13x − 6 dengan kandidat c = 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kandidat akar diberikan atau diuji ringan; kandidat sistematis → Bab 13.</p>
@@ -1067,7 +1067,7 @@
   <p>seluruh koefisien real; kandidat sistematis disimpan untuk Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup bagian pembagian; Bab 7 merapikan akar &amp; multiplisitas. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.6.</p>
+  <p>menutup bagian pembagian; Bab 7 merapikan akar &amp; multiplisitas. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.4.</p>
 
   </details>
 
@@ -1514,7 +1514,7 @@
   <p>akar rasional dulu; tak ketemu pasangan → tandai (Bab 12 menyediakan kandidat sistematis). Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai pola Buku 02 dan pengalaman Buku 03 Bab 6. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.1.</p>
+  <p>memakai pola Buku 02 dan pengalaman Buku 03 Bab 6. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.2.</p>
 
   </details>
 
@@ -1671,7 +1671,7 @@
   <p>sisipan hanya untuk memunculkan pola; bentuk yang tetap gagal → tandai tak terfaktor (mis. cek D bila menyisakan kuadrat).</p>
 
   <h4>Keterkaitan</h4>
-  <p>pendalaman Bab 10A. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
+  <p>pendalaman Bab 10A. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.</p>
 
   </details>
 
@@ -1686,7 +1686,7 @@
   <p>Pembaca memakai identitas faktorisasi kubik pada bentuk langsung maupun bersisipan koefisien.</p>
 
   <h4>Poin bahasan</h4>
-  <p>a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)(a² − ab + b²); membaca a dan b: dari akar pangkat tiga (9x³ → a = x… perhatikan 9 bukan persegi kubik sempurna — kenali yang bisa); tanda di kuadrat tidak menghasilkan tanda baru (c² + … selalu positif) → faktor kuadrat umumnya tak terfaktor nyata (cek D); berbeda dengan beda kuadrat yang tuntas jadi linear semua; menjaga koefisien a³ mis. 8x³ = (2x)³.</p>
+  <p>a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)(a² − ab + b²); membaca a dan b: dari akar pangkat tiga (9x³ → a = x… perhatikan 9 bukan bilangan kubik sempurna — kenali yang bisa); tanda di kuadrat tidak menghasilkan tanda baru (c² + … selalu positif) → faktor kuadrat umumnya tak terfaktor nyata (cek D); berbeda dengan beda kuadrat yang tuntas jadi linear semua; menjaga koefisien a³ mis. 8x³ = (2x)³.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>identitas kubik (tinjau identitas Buku 02 dari sudut faktorisasi).</p>
@@ -1888,7 +1888,7 @@
   <p>real; notasi akar non-real ditunda ke Bab 15–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup jalur daftar-akar; Bab 12 menyediakan kandidat bila daftar tak tersedia. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
+  <p>menutup jalur daftar-akar; Bab 12 menyediakan kandidat bila daftar tak tersedia. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.5.</p>
 
   </details>
 
@@ -2319,7 +2319,7 @@
   <p>prosedur per butir: pilih pintu → jalankan alur → rekap → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada x⁴ − 10x² + 9, mengenali pola kuadratik y = x² langsung memfaktorkan (x² − 1)(x² − 9) = (x − 1)(x + 1)(x − 3)(x + 3) lebih cepat daripada uji sintetis satu per satu; latihan: enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m dan satu data tambahan → k dan m.</p>
+  <p>contoh terhitung: pada 2x³ − 3x² − 2x + 3, pengelompokan dua-dua memberi x²(2x − 3) − 1(2x − 3) = (2x − 3)(x² − 1) = (2x − 3)(x − 1)(x + 1) jauh lebih cepat daripada menguji daftar kandidat rasional; latihan: enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m dan satu data tambahan → k dan m.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh butir dapat diselesaikan dengan alat Bab 6–13; non-real ditunda ke Bab 16–17.</p>
@@ -2392,7 +2392,7 @@
   <p>akar negatif hanya di bawah radikal konstanta; bentuk akhir selalu a + bi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>bekal operasi Bab 14D–E. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
+  <p>bekal operasi Bab 14D–E. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menyebut bagian imajiner bilangan z = a + bi sebagai "bi" — yang benar Im z = b (bilangan real itu sendiri); saat mencari parameter dari kesetaraan, 2yi = 4i dibandingkan lewat b = 4 → y = 2, bukan membandingkan 2y dengan 4i.</p>
@@ -2485,7 +2485,7 @@
   <p>koefisien real; pembagian → Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai distributif Bab 4B. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
+  <p>memakai distributif Bab 4B. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
@@ -2642,7 +2642,7 @@
   <p>penyebut ≠ 0 (bila 0 → pecahan tak terdefinisi); seluruh hasil akhir a + bi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 15A dan operasi Bab 14. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
+  <p>memakai Bab 15A dan operasi Bab 14. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
 
   </details>
 
@@ -2733,7 +2733,7 @@
   <p>rumus: deg P ≥ 1 (atas ℂ) ⇒ ∃ r ∈ ℂ: P(r) = 0; prosedur pemakaian: identifikasi derajat → pastikan ≥ 1 → simpulkan keberadaan minimal satu akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: menurut Teorema Dasar Aljabar, x⁴ + 16 = 0 (berderajat 4 ≥ 1) dijamin memiliki akar di ℂ, yaitu 2e^(±iπ/4) atau ±√2 ± i√2, meski tidak punya akar real; latihan: nyatakan keberadaan akar untuk: x⁵ − 3x² + 7x − 1; x² + 16; sebutkan contoh polinomial yang di luar syarat teorema (deg 0) dan alasan pengecualiannya.</p>
+  <p>contoh terhitung: menurut Teorema Dasar Aljabar, x⁴ + 16 = 0 (berderajat 4 ≥ 1) dijamin memiliki akar di ℂ, yaitu ±√2 ± i√2 (karena (√2 + i√2)² = 4i sehingga pangkat empatnya −16), meski tidak punya akar real; latihan: nyatakan keberadaan akar untuk: x⁵ − 3x² + 7x − 1; x² + 16; sebutkan contoh polinomial yang di luar syarat teorema (deg 0) dan alasan pengecualiannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>teorema memberi KEBERADAAN, bukan lokasi; penyelesaian yang dimaksud di bilangan kompleks.</p>
@@ -2799,7 +2799,7 @@
   <p>hitungan di atas ℂ; klaim "berapa yang NYATA" → Bab 17 (pasangan).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup aritmetika derajat-akar Bab 7D ke domain kompleks. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
+  <p>menutup aritmetika derajat-akar Bab 7D ke domain kompleks. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>membaca anggaran derajat sebagai jumlah akar nyata — derajat 5 menghitung 5 akar di atas kompleks berpengulangan, dan kuadrat dengan D kurang dari 0 ikut mengisi dua slot-nya; "sisa 3 akar" berarti tiga slot di ℂ, bukan tiga akar nyata yang tersembunyi.</p>
@@ -2892,7 +2892,7 @@
   <p>seluruh jawaban atas ℂ kecuali dinyatakan lain; belum memakai kaitan pasangan (Bab 17).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup teorema; Bab 17 memberi struktur akar non-real. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
+  <p>menutup teorema; Bab 17 memberi struktur akar non-real. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -2962,7 +2962,7 @@
   <p>penggabungan hanya sah untuk pasangan konjugat; koefisien hasil selalu real.</p>
 
   <h4>Keterkaitan</h4>
-  <p>membalik Bab 11D (kuadrat D kurang dari 0) ke sisi kompleks. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
+  <p>membalik Bab 11D (kuadrat D kurang dari 0) ke sisi kompleks. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -3052,7 +3052,7 @@
   <p>permintaan "koefisien real" mewajibkan pasangan lengkap; data tambahan untuk menentukan a.</p>
 
   <h4>Keterkaitan</h4>
-  <p>lanjutan Bab 6B pada domain ℂ. Sumber: OpenStax, College Algebra 2e (2021), §2.4.</p>
+  <p>lanjutan Bab 6B pada domain ℂ. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
