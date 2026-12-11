@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Dari persamaan ke pertidaksamaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab pembuka menggeser pertanyaan: bukan "bilangan mana yang membuatnya sama" melainkan "rentang bilangan mana yang membuatnya lebih besar, lebih kecil, atau sama dengan" — jawabannya karena itu bukan daftar akar melainkan himpunan nilai yang sering tak terhingga. Bersama pergeseran itu datang aturan baru yang paling menentukan: mengalih pertidaksamaan dengan bilangan negatif membalikkan tanda, dan aturan inilah yang menjadi sumber kesalahan paling produktif di seluruh buku.</p>
+<p><strong>Catatan:</strong> Bab pembuka menggeser pertanyaan: bukan "bilangan mana yang membuatnya sama" melainkan "rentang bilangan mana yang membuatnya lebih besar, lebih kecil, atau sama dengan" — jawabannya karena itu bukan daftar akar melainkan himpunan nilai yang sering tak terhingga. Bersama pergeseran itu datang aturan baru yang paling menentukan: mengalikan pertidaksamaan dengan bilangan negatif membalikkan tanda, dan aturan inilah yang menjadi sumber kesalahan paling produktif di seluruh buku.</p>
 
   <details>
   <summary><h3>A. Pertidaksamaan, tandanya, dan pertanyaannya</h3></summary>
@@ -100,7 +100,7 @@
   <details>
   <summary><h3>D. Sifat operasi: tambah, kurang, dan kalikan positif</h3></summary>
 
-  <p><strong>Catatan:</strong> Aturan langkah dipasang bertahap: menambah atau mengurangi bilangan apa pun tidak pernah mengubah tanda ketidaksetaraan, dan mengalih dengan bilangan POSITIF juga tidak — keduanya menjadi operasi aman yang boleh dipakai seenaknya, dengan alasan yang sama seperti pada persamaan: substitusi lama tetap memenuhi dan sebaliknya.</p>
+  <p><strong>Catatan:</strong> Aturan langkah dipasang bertahap: menambah atau mengurangi bilangan apa pun tidak pernah mengubah tanda ketidaksetaraan, dan mengalikan dengan bilangan POSITIF juga tidak — keduanya menjadi operasi aman yang boleh dipakai seenaknya, dengan alasan yang sama seperti pada persamaan: substitusi lama tetap memenuhi dan sebaliknya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -130,15 +130,15 @@
   <details>
   <summary><h3>E. Kalikan dan bagi negatif: tanda wajib dibalik</h3></summary>
 
-  <p><strong>Catatan:</strong> Inti seluruh buku dipasang di sini: mengalih pertidaksamaan dengan bilangan NEGATIF membalikkan tanda — bukan sekadar aturan hafalan, melainkan konsekuensi langsung dari sifat urutan bilangan real: mengalih −1 memutarbalikkan seluruh garis. Subbab ini menanam aturan beserta alasannya sekaligus menandai tempat paling rawan salah di materi selanjutnya.</p>
+  <p><strong>Catatan:</strong> Inti seluruh buku dipasang di sini: mengalikan pertidaksamaan dengan bilangan NEGATIF membalikkan tanda — bukan sekadar aturan hafalan, melainkan konsekuensi langsung dari sifat urutan bilangan real: mengalikan −1 memutarbalikkan seluruh garis. Subbab ini menanam aturan beserta alasannya sekaligus menandai tempat paling rawan salah di materi selanjutnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca membalik tanda ketidaksetaraan setiap kali mengalih dengan bilangan negatif dan menjelaskan alasannya.</p>
+  <p>Pembaca membalik tanda ketidaksetaraan setiap kali mengalikan dengan bilangan negatif dan menjelaskan alasannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>contoh penunjuk: 3 kurang dari 5 tetapi −3 lebih dari −5; aturan: kali/bagi NEGATIF → balik tanda; membalik memakai −1 = mengalih dengan negatif (−x lebih dari −y ⇔ x kurang dari y); alasan urutan: garis diputar; membiasakan menandai pengali sebelum melangkah.</p>
+  <p>contoh penunjuk: 3 kurang dari 5 tetapi −3 lebih dari −5; aturan: kali/bagi NEGATIF → balik tanda; membalik memakai −1 = mengalikan dengan negatif (−x lebih dari −y ⇔ x kurang dari y); alasan urutan: garis diputar; membiasakan menandai pengali sebelum melangkah.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>operasi pembalik — kali/bagi negatif yang mengubah arah tanda; tidak ada simbol baru; ⋛ tetap lambang empat tanda.</p>
@@ -156,14 +156,14 @@
   <p>aturan ini menjadi pemeriksaan utama di Bab 17. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>mengalih dengan bilangan negatif tanpa membalik tanda — penyelesaian tampak rapi tetapi arahnya terbalik.</p>
+  <p>mengalikan dengan bilangan negatif tanpa membalik tanda — penyelesaian tampak rapi tetapi arahnya terbalik.</p>
 
   </details>
 
   <details>
   <summary><h3>F. Operasi yang tidak ekuivalen pada pertidaksamaan</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab menutup dasar dengan daftar operasi berbahaya: mengkuadratkan dua sisi yang tanda-tandanya belum pasti, mengalih dengan variabel yang bisa bernilai negatif, serta menambahkan negatif ke dalam ekspresi yang tidak utuh — semuanya menuntut analisis lebih dulu, dan karenanya ditandai sebagai langkah yang hanya sah setelah kasus-kasus tanda dipisahkan.</p>
+  <p><strong>Catatan:</strong> Subbab menutup dasar dengan daftar operasi berbahaya: mengkuadratkan dua sisi yang tanda-tandanya belum pasti, mengalikan dengan variabel yang bisa bernilai negatif, serta menambahkan negatif ke dalam ekspresi yang tidak utuh — semuanya menuntut analisis lebih dulu, dan karenanya ditandai sebagai langkah yang hanya sah setelah kasus-kasus tanda dipisahkan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -171,7 +171,7 @@
   <p>Pembaca mengenali operasi yang amannya bergantung pada tanda dan menunda langkah itu sampai tanda diketahui.</p>
 
   <h4>Poin bahasan</h4>
-  <p>mengkuadratkan dua sisi: aman bila kedua sisi nonnegatif — tanpa itu bisa terbalik (−3 kurang dari 2 tetapi 9 lebih dari 4); mengalih dengan variabel: tanda variabel belum tentu positif → pecah kasus; mengapa "langsung kuadratkan" tidak boleh; menandai langkah berbahaya sebagai titik analisis (mengarah ke Bab 12 untuk perbandingan dan Bab 9 untuk mutlak).</p>
+  <p>mengkuadratkan dua sisi: aman bila kedua sisi nonnegatif — tanpa itu bisa terbalik (−3 kurang dari 2 tetapi 9 lebih dari 4); mengalikan dengan variabel: tanda variabel belum tentu positif → pecah kasus; mengapa "langsung kuadratkan" tidak boleh; menandai langkah berbahaya sebagai titik analisis (mengarah ke Bab 12 untuk perbandingan dan Bab 9 untuk mutlak).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>operasi bergantung-tanda — aman hanya setelah tanda kedua sisi terkunci; label "setelah dianalisis" sebagai penanda catatan kerja.</p>
@@ -180,7 +180,7 @@
   <p>prosedur: identifikasi operasi → tanyakan: tanda pengali/ekspresi sudah pasti? → ya: jalankan; belum: pecah kasus atau pindah teknik ke bab yang tepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: mengkuadratkan kedua sisi pada x kurang dari 2 memberi x² kurang dari 4 yang keliru melarang x = −5 (padahal −5 kurang dari 2 benar, tetapi (−5)² = 25 tidak kurang dari 4); latihan: tentukan aman atau tidak: mengkuadratkan dua sisi dari x kurang dari 4 bila x bisa negatif; mengalih dengan (x − 1) dari pertidaksamaan; bagi dua sisi dengan −2.</p>
+  <p>contoh terhitung: mengkuadratkan kedua sisi pada x kurang dari 2 memberi x² kurang dari 4 yang keliru melarang x = −5 (padahal −5 kurang dari 2 benar, tetapi (−5)² = 25 tidak kurang dari 4); latihan: tentukan aman atau tidak: mengkuadratkan dua sisi dari x kurang dari 4 bila x bisa negatif; mengalikan dengan (x − 1) dari pertidaksamaan; bagi dua sisi dengan −2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>operasi berbahaya tidak dilarang total — hanya ditunda sampai analisis tanda selesai.</p>
@@ -307,7 +307,7 @@
   <p>prosedur: buka kurung → kumpulkan variabel → pindahkan konstanta → bagi koefisien dengan memperhatikan tandanya → tulis rentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x tidak lebih dari 8 setara dengan x tidak lebih dari 4; nilai uji x = 4 memberi 8 (ikut, karena tidak lebih dari); latihan: selesaikan 3(x − 2) + 1 ≥ 2x + 5; 7 − 2(x + 3) kurang dari 3x; 5x + 2 lebih dari 3x − 4; periksa tiap solusi dengan satu titik.</p>
+  <p>contoh terhitung: pada 3(x − 2) ≥ 2x + 1, sebarkan kurung menjadi 3x − 6 ≥ 2x + 1 lalu kumpulkan variabel menjadi x ≥ 7; uji titik x = 8 memberi 3(6) = 18 ≥ 17 (benar); latihan: selesaikan 3(x − 2) + 1 ≥ 2x + 5; 7 − 2(x + 3) kurang dari 3x; 5x + 2 lebih dari 3x − 4; periksa tiap solusi dengan satu titik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk linear; pecahan konstanta → subbab berikutnya.</p>
@@ -425,7 +425,7 @@
   <p>Pembaca menghilangkan pecahan konstanta dari pertidaksamaan linear dengan pengali positif yang tepat.</p>
 
   <h4>Poin bahasan</h4>
-  <p>memilih persekutuan positif (KPK bertanda positif); mengalih dua sisi → tanda tetap (Bab 1D); hasil berupa bentuk tanpa pecahan → langkah baku; alternatif: kalikan tiap suku dengan penyebut; mengapa penyebut negatif tidak pernah dipilih.</p>
+  <p>memilih persekutuan positif (KPK bertanda positif); mengalikan dua sisi → tanda tetap (Bab 1D); hasil berupa bentuk tanpa pecahan → langkah baku; alternatif: kalikan tiap suku dengan penyebut; mengapa penyebut negatif tidak pernah dipilih.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>persekutuan positif — kelipatan penyebut yang selalu bilangan positif; pilihan aman yang menghindari pembalikan.</p>
@@ -634,7 +634,7 @@
   <details>
   <summary><h3>D. Saringan konteks: bilangan bulat, batas alami</h3></summary>
 
-  <p><strong>Catatan:</strong> Situasi nyata sering menambah syarat yang tidak tertulis dalam pertidaksamaannya: jumlah barang tidak mungkin pecahan, umur tidak negatif, kuota berhenti di bilangan bulat — saringan konteks diperkenalkan sebagai lapis kedua setelah rentang aljabar ditemukan, lengkap dengan kebiasaan menulis ulang solusi sebagai daftar nilai bila konteksnya diskrit.</p>
+  <p><strong>Catatan:</strong> Situasi nyata sering menambah syarat yang tidak tertulis dalam pertidaksamaannya: jumlah barang tidak mungkin pecahan, umur tidak negatif, kuota berhenti di bilangan bulat — saringan konteks diperkenalkan sebagai lapis kedua setelah rentang aljabar ditemukan, lengkap dengan kebiasaan menulis ulang solusi sebagai daftar nilai bila konteksnya diskret.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -642,10 +642,10 @@
   <p>Pembaca menyaring rentang aljabar dengan syarat konteks dan menulis ulang solusi sesuai jenisnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>syarat konteks tertulis vs tersirat (positif, bulat, wajar); irisan rentang aljabar dengan syarat konteks; menulis solusi diskrit sebagai daftar {…} bukan rentang; kasus seluruh rentang gugur konteks → situasi tak mungkin; perbedaan "rentang jawaban aljabar" dari "jawaban situasi".</p>
+  <p>syarat konteks tertulis vs tersirat (positif, bulat, wajar); irisan rentang aljabar dengan syarat konteks; menulis solusi diskret sebagai daftar {…} bukan rentang; kasus seluruh rentang gugur konteks → situasi tak mungkin; perbedaan "rentang jawaban aljabar" dari "jawaban situasi".</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>saringan konteks — penyaring setelah rentang aljabar; solusi diskrit — daftar nilai bulat terpilih dari rentang.</p>
+  <p>saringan konteks — penyaring setelah rentang aljabar; solusi diskret — daftar nilai bulat terpilih dari rentang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur: selesaikan rentang → daftar syarat konteks → irisan → tulis (rentang real / daftar bulat / himpunan kosong) → jawab kalimat.</p>
@@ -654,7 +654,7 @@
   <p>contoh terhitung: pertidaksamaan −1 kurang dari n ≤ 3,5 untuk n bilangan bulat positif hanya menyisakan {1, 2, 3} karena 0 bukan positif dan 3,5 bukan bulat; latihan: "paling sedikit 3 dan paling banyak 10" untuk jumlah barang → {3, 4, …, 10}; rentang aljabar −2 kurang dari x kurang dari 5 dengan konteks bilangan bulat → {−1, 0, 1, 2, 3, 4}; bilangan bulat positif tidak lebih dari 4,5 → {1, 2, 3, 4}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>konteks dibaca dari kalimat soal, bukan aturan umum baku; penulisan daftar hanya bila konteks diskrit.</p>
+  <p>konteks dibaca dari kalimat soal, bukan aturan umum baku; penulisan daftar hanya bila konteks diskret.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai Bab 4B–C; menyejajarkan dengan pemeriksaan konteks Buku 03 Bab 4D. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.</p>
@@ -672,7 +672,7 @@
   <p>Pembaca menyelesaikan rangkaian situasi rentang dengan rangkaian langkah lengkap dan jawaban kontekstual yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>rangkaian lima langkah + saringan konteks bila ada; campuran frasa: "sekurang-kurangnya", "antara", "paling banyak"; menulis tiga wujud untuk rentang dan daftar untuk diskrit; pemeriksaan: apakah titik batas ikut sesuai bahasa soal; jawaban akhir sebagai kalimat.</p>
+  <p>rangkaian lima langkah + saringan konteks bila ada; campuran frasa: "sekurang-kurangnya", "antara", "paling banyak"; menulis tiga wujud untuk rentang dan daftar untuk diskret; pemeriksaan: apakah titik batas ikut sesuai bahasa soal; jawaban akhir sebagai kalimat.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>seluruh perangkat Bab 4; kriteria selesai: pertidaksamaan benar + rentang + saringan + kalimat jawaban.</p>
@@ -784,7 +784,7 @@
   <p>titik uji harus benar-benar berada di rentangnya; akar tepat ditulis sebagai batas (statusnya subbab berikutnya).</p>
 
   <h4>Keterkaitan</h4>
-  <p>kelanjutan langsung Bab 5A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.</p>
+  <p>kelanjutan langsung Bab 5A–B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
 
   </details>
 
@@ -874,7 +874,7 @@
   <p>seluruh bentuk terfaktor rapi di bilangan; bentuk gagal faktor → tandai untuk Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 5; Bab 6 menangani sisa kasus kuadrat. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.</p>
+  <p>menutup Bab 5; Bab 6 menangani sisa kasus kuadrat. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
 
   </details>
 
@@ -918,7 +918,7 @@
   <details>
   <summary><h3>B. Koefisien negatif: positifkan lebih dulu</h3></summary>
 
-  <p><strong>Catatan:</strong> Ketika koefisien x² negatif, dua jalan tersedia — membaca senarai apa adanya (tanda hasil kali otomatis terbalik) atau mengalih seluruh persamaan dengan −1 lebih dulu supaya kuadratnya positif — dan jalan kedua disarankan karena mengembalikan seluruh kasus ke bentuk yang sudah akrab, dengan satu konsekuensi wajib: tanda pertidaksamaan DIBALIK.</p>
+  <p><strong>Catatan:</strong> Ketika koefisien x² negatif, dua jalan tersedia — membaca senarai apa adanya (tanda hasil kali otomatis terbalik) atau mengalikan seluruh persamaan dengan −1 lebih dulu supaya kuadratnya positif — dan jalan kedua disarankan karena mengembalikan seluruh kasus ke bentuk yang sudah akrab, dengan satu konsekuensi wajib: tanda pertidaksamaan DIBALIK.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -926,10 +926,10 @@
   <p>Pembaca menyelesaikan pertidaksamaan dengan koefisien kuadrat negatif melalui pengalian −1 yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>mengapa −x² + … merepotkan dibaca (tanda terbalik di semua rentang); mengalih dengan −1 = operasi negatif → balik tanda (Bab 1E); setelah dipositifkan, seluruh prosedur Bab 5 berlaku utuh; alternatif: baca senarai langsung (boleh, asal sadar arah); menandai baris pembalikan pada catatan kerja.</p>
+  <p>mengapa −x² + … merepotkan dibaca (tanda terbalik di semua rentang); mengalikan dengan −1 = operasi negatif → balik tanda (Bab 1E); setelah dipositifkan, seluruh prosedur Bab 5 berlaku utuh; alternatif: baca senarai langsung (boleh, asal sadar arah); menandai baris pembalikan pada catatan kerja.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>positifkan — mengalih seluruh pertidaksamaan dengan −1 agar koefisien kuadrat lebih dari 0; baris pembalikan tanda sebagai penanda.</p>
+  <p>positifkan — mengalikan seluruh pertidaksamaan dengan −1 agar koefisien kuadrat lebih dari 0; baris pembalikan tanda sebagai penanda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>rumus: bila a kurang dari 0 → −(ax² + bx + c ⋛ 0) → (−a)x² + (−b)x + (−c) ⋚ 0 dengan tanda terbalik; prosedur: pindahkan → positifkan (balik tanda) → faktor → senarai → baca.</p>
@@ -1048,7 +1048,7 @@
   <details>
   <summary><h3>A. Prinsip yang sama, rentang yang lebih banyak</h3></summary>
 
-  <p><strong>Catatan:</strong> Seluruh Bab 5 diperumus ulang menjadi satu hukum: hasil kali berhanya berubah di titik nol faktornya, berapa pun pangkat dan jumlah faktornya — sehingga pada pertidaksamaan derajat n cukup memotong garis di semua akar, dan di antara potongan mana pun tanda dijamin konstan. Hukum inilah yang membuat analisis interval bekerja untuk pangkat 10 sekalipun.</p>
+  <p><strong>Catatan:</strong> Seluruh Bab 5 diperumus ulang menjadi satu hukum: hasil kali hanya berubah di titik nol faktornya, berapa pun pangkat dan jumlah faktornya — sehingga pada pertidaksamaan derajat n cukup memotong garis di semua akar, dan di antara potongan mana pun tanda dijamin konstan. Hukum inilah yang membuat analisis interval bekerja untuk pangkat 10 sekalipun.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1273,7 +1273,7 @@
   <p>Pembaca mengubah pertidaksamaan pecahan menjadi pertidaksamaan hasil kali yang setara.</p>
 
   <h4>Poin bahasan</h4>
-  <p>aturan setara: A/B lebih dari 0 ⇔ A·B lebih dari 0 dengan syarat domain; A/B ≥ 0 ⇔ (A·B ≥ 0 dan B ≠ 0) — dua bagian ini harus ditulis bersama; mengapa mengalih dengan penyebut (metode Bab 3) TIDAK aman di sini (penyebut bisa negatif); kapan hasil kali positif: pembilang dan penyebut se-tanda; setelah aturan ini, jalur seluruhnya adalah Bab 5–7.</p>
+  <p>aturan setara: A/B lebih dari 0 ⇔ A·B lebih dari 0 dengan syarat domain; A/B ≥ 0 ⇔ (A·B ≥ 0 dan B ≠ 0) — dua bagian ini harus ditulis bersama; mengapa mengalikan dengan penyebut (metode Bab 3) TIDAK aman di sini (penyebut bisa negatif); kapan hasil kali positif: pembilang dan penyebut se-tanda; setelah aturan ini, jalur seluruhnya adalah Bab 5–7.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>aturan tanda pecahan — penerjemahan ke hasil kali; setara bersyarat — keduanya wajib disertai syarat domain.</p>
@@ -1325,7 +1325,7 @@
   <details>
   <summary><h3>D. Bentuk pecahan versus konstanta</h3></summary>
 
-  <p><strong>Catatan:</strong> Ketika pecahan berhadapan dengan bilangan biasa, langkah pertama bukan mengalih melainkan menyamakan: seluruh suku dipindahkan ke satu sisi lalu digabungkan menjadi satu pecahan tunggal — karena hanya bentuk "satu pecahan vs nol" yang boleh masuk aturan tanda; subbab menjadikan penggabungan ini satu-satunya jalan baku, jauh lebih aman daripada melompati langsung ke hasil kali.</p>
+  <p><strong>Catatan:</strong> Ketika pecahan berhadapan dengan bilangan biasa, langkah pertama bukan mengalikan melainkan menyamakan: seluruh suku dipindahkan ke satu sisi lalu digabungkan menjadi satu pecahan tunggal — karena hanya bentuk "satu pecahan vs nol" yang boleh masuk aturan tanda; subbab menjadikan penggabungan ini satu-satunya jalan baku, jauh lebih aman daripada melompati langsung ke hasil kali.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1499,7 +1499,7 @@
   <p>rumus: |isi| kurang dari a → −a kurang dari isi kurang dari a (dengan a lebih dari 0); prosedur: pastikan kanan lebih dari 0 → buka rantai → selesaikan dua batas → tulis rantai → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |x − 2| lebih kecil dari 3 berarti −3 lebih kecil dari x − 2 lebih kecil dari 3, sehingga −1 lebih kecil dari x lebih kecil dari 5; latihan: selesaikan: |x| lebih kecil dari 4; |x| ≤ 0,5; |x| lebih kecil dari 0 (baca dulu sebelum menulis apa pun); tulis tiga wujud untuk tiap jawaban.</p>
+  <p>contoh terhitung: untuk |x| kurang dari 7, rentang terjepitnya adalah −7 kurang dari x kurang dari 7 atau (−7, 7); uji titik tengah x = 0 memberi |0| = 0 kurang dari 7 (benar); latihan: selesaikan: |x| lebih kecil dari 4; |x| ≤ 0,5; |x| lebih kecil dari 0 (baca dulu sebelum menulis apa pun); tulis tiga wujud untuk tiap jawaban.</p>
 
   <h4>Batas Cakupan</h4>
   <p>isi mutlak masih konstanta-ber-variabel tunggal polos; isi linear → Bab 10B.</p>
@@ -1529,7 +1529,7 @@
   <p>rumus: |isi| lebih dari a → isi kurang dari −a atau isi lebih dari a (a lebih dari 0); prosedur: pastikan kanan lebih dari 0 → pecah dua cabang → selesaikan masing-masing → tulis dua rentang + "atau" → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |3 − 8| = |−5| = 5, yaitu jarak 3 dan 8; latihan: selesaikan: |x| lebih dari 3; |x| ≥ 3; |x| lebih dari 0 (apa artinya bila nol sendiri dilarang); tulis sebagai dua segmen terpisah pada garis bilangan.</p>
+  <p>contoh terhitung: pertidaksamaan |x| lebih dari 4 dipecah menjadi dua ekor terpisah x kurang dari −4 atau x lebih dari 4 atau (−∞, −4) ∪ (4, ∞); uji x = −5 memberi |−5| = 5 lebih dari 4 (benar) dan x = 0 memberi 0 tidak lebih dari 4 (salah); latihan: selesaikan: |x| lebih dari 3; |x| ≥ 3; |x| lebih dari 0 (apa artinya bila nol sendiri dilarang); tulis sebagai dua segmen terpisah pada garis bilangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>a lebih dari 0 tetap syarat; isi linear → Bab 10B; penggabungan dua rentang → logika "dan/atau" Bab 14.</p>
@@ -1659,7 +1659,7 @@
   <p>rumus: kuadratkan dua sisi → (isi kiri)² ≥ (isi kanan)² → bentuk biasa → selesaikan; prosedur: kenali dua pusat → kuadratkan (atau baca jarak langsung) → linear → uji titik tengah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |x − 2| kurang dari |x − 6| menyatakan x lebih dekat ke 2 daripada ke 6; titik tengah keduanya adalah (2 + 6)/2 = 4, sehingga solusinya x kurang dari 4; latihan: selesaikan: |x − 1| kurang dari |x − 5| (kubalah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| lebih dari |x|. untuk |x − 1| ≥ |x + 3|, titik tengah −1 termasuk dan hasil x ≤ −1; bandingkan versi kurang dari dengan hasil x lebih dari −1.</p>
+  <p>contoh terhitung: |x − 2| kurang dari |x − 6| menyatakan x lebih dekat ke 2 daripada ke 6; titik tengah keduanya adalah (2 + 6)/2 = 4, sehingga solusinya x kurang dari 4; latihan: selesaikan: |x − 1| kurang dari |x − 5| (ujilah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| lebih dari |x|. untuk |x − 1| ≥ |x + 3|, titik tengah −1 termasuk dan hasil x ≤ −1; bandingkan versi kurang dari dengan hasil x lebih dari −1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kedua sisi bentuk mutlak polos; bila salah satu sisi konstanta → pakai rumus induk Bab 9 saja. Konsep jarak |a − b| sudah dibangun di Buku 01 Bab 10E; di sini hanya penerapannya untuk membandingkan jarak dalam pertidaksamaan dua nilai mutlak.</p>
@@ -1672,7 +1672,7 @@
   <details>
   <summary><h3>B. Koefisien di dalam mutlak: akar bentuk ax + b</h3></summary>
 
-  <p><strong>Catatan:</strong> Begitu koefisien x berbeda dari satu, pusatnya pindah ke −b/a dan lebarnya ikut ikut terbagi a — tetapi alih-alih menghafal rumus baru, subbab ini menempatkan akar −b/a sebagai titik awal yang membuat bentuk ax + b kembali terbaca sebagai jarak yang sudah akrab.</p>
+  <p><strong>Catatan:</strong> Begitu koefisien x berbeda dari satu, pusatnya pindah ke −b/a dan lebarnya ikut terbagi a — tetapi alih-alih menghafal rumus baru, subbab ini menempatkan akar −b/a sebagai titik awal yang membuat bentuk ax + b kembali terbaca sebagai jarak yang sudah akrab.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1906,7 +1906,7 @@
   <p>prosedur pemeriksaan: 5 langkah (kanan, wujud, irisan, larang, uji) dijalankan pada setiap jawaban mutlak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pertidaksamaan |2x − 1| ≥ −5 langsung bersolusi seluruh ℝ karena ruas kiri selalu ≥ 0 sehingga otomatis ≥ −5 tanpa perlu memecah kasus; latihan: empat butir pengecoh: |x − 2| ≥ −3 (langsung tulis solusi dan alasan); |x − 4|/|x − 1| kurang dari 1 (perhatikan titik larang pada penyebutnya); perbaiki jawaban yang ditulis "−5 kurang dari x kurang dari 5" untuk |x| lebih dari 5; temukan kesalahan pada solusi |2x + 6| ≤ 4 yang ditulis x ≤ −1 tanpa batas kiri.</p>
+  <p>contoh terhitung: pertidaksamaan |2x − 1| ≥ −5 langsung bersolusi seluruh ℝ karena ruas kiri selalu ≥ 0 sehingga otomatis ≥ −5 tanpa perlu memecah kasus; latihan: empat butir pengecoh: |x − 2| ≥ −3 (langsung tulis solusi dan alasan); |x − 4|/|x − 1| kurang dari 1 (perhatikan titik larang pada penyebutnya); perbaiki jawaban yang ditulis "−7 kurang dari x kurang dari 7" untuk |x| lebih dari 7; temukan kesalahan pada solusi |2x + 6| ≤ 4 yang ditulis x ≤ −1 tanpa batas kiri.</p>
 
   <h4>Batas Cakupan</h4>
   <p>butir sengaja mengandung satu kesalahan nyata yang wajib ditemukan; jawaban akhir tetap harus lolos daftar periksa.</p>
@@ -2063,7 +2063,7 @@
   <p>n ganjil: √[n]{u} ⋛ v ⇔ u ⋛ v^n untuk u, v real. n genap: jika u ≥ 0 dan v ≥ 0, √[n]{u} ⋛ v ⇔ u ⋛ v^n; jika v kurang dari 0 gunakan keputusan tanda pada Poin bahasan. Bila v bergantung x, pisahkan daerah v ≥ 0 dan v kurang dari 0 lalu gabungkan hasil sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada √(5x − 4) ≤ 3, syarat radikan 5x − 4 ≥ 0 (x ≥ 4/5) diiriskan dengan hasil kuadrat 5x − 4 ≤ 9 (x ≤ 13/5) menghasilkan [4/5, 13/5]; latihan: selesaikan √(5x − 4) ≤ 3 dengan syarat 5x − 4 ≥ 0 dan 5x − 4 ≤ 9, sehingga 4/5 ≤ x ≤ 13/5; √[3]{x + 1} lebih dari 2 menjadi x lebih dari 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} kurang dari −2 menjadi x kurang dari −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x lebih dari −1 (x ≥ 0) dengan √x kurang dari −1 (∅).</p>
+  <p>contoh terhitung: pada √(5x − 4) ≤ 3, syarat radikan 5x − 4 ≥ 0 (x ≥ 4/5) diiriskan dengan hasil kuadrat 5x − 4 ≤ 9 (x ≤ 13/5) menghasilkan [4/5, 13/5]; latihan: selesaikan √(3x + 1) ≤ 4 dengan syarat 3x + 1 ≥ 0 dan 3x + 1 ≤ 16, sehingga −1/3 ≤ x ≤ 5; √[3]{x + 1} lebih dari 2 menjadi x lebih dari 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} kurang dari −2 menjadi x kurang dari −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x lebih dari −1 (x ≥ 0) dengan √x kurang dari −1 (∅).</p>
 
   <h4>Batas Cakupan</h4>
   <p>latihan berindeks 2 dan 3; setiap radikal genap membawa syarat domain sendiri. Tidak menambah nilai mutlak tanpa dasar; (√u)² = u untuk u ≥ 0, sedangkan √(u²) = |u|.</p>
@@ -2338,7 +2338,7 @@
   <p>Pembaca mengesahkan "dan" = irisan dan memakai sifatnya untuk memeriksa jawaban.</p>
 
   <h4>Poin bahasan</h4>
-  <p>definisi: A dan B → x harus memenuhi A dan B → irisan; sifat: hasil ≤ masing-masing; membaca ulang penyelesaian Bab 13 dengan nama resmi; menulis dengan simbol ∩ dan kata "dan"; pemeriksaan cepat: bila "hasil" lebih luas dari salah satu syaratnya, pasti keliru; kapan irisan justru sama dengan salah satu (syarat lebih lemah mengandung yang kuat).</p>
+  <p>definisi: A dan B → x harus memenuhi A dan B → irisan; sifat: hasil himpunan merupakan himpunan bagian (⊆) dari masing-masing syarat; membaca ulang penyelesaian Bab 13 dengan nama resmi; menulis dengan simbol ∩ dan kata "dan"; pemeriksaan cepat: bila "hasil" lebih luas dari salah satu syaratnya, pasti keliru; kapan irisan justru sama dengan salah satu (syarat lebih lemah mengandung yang kuat).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>konjungsi — penghubung "dan"; irisan setara; sifat menyempit.</p>
@@ -2368,7 +2368,7 @@
   <p>Pembaca mengesahkan "atau" = gabungan dan menulis hasilnya konsisten.</p>
 
   <h4>Poin bahasan</h4>
-  <p>definisi: A atau B → cukup salah satu → gabungan; sifat: hasil ≥ masing-masing; kasus dua ekor mutlak (Bab 9D) sebagai "atau" pertama; menulis gabungan dua rentang: disambung bila bertemu, tetap terpisah (dengan "atau") bila berjauhan; notasi ∪; mengapa tidak pernah mengiris ketika kata di soal "atau".</p>
+  <p>definisi: A atau B → cukup salah satu → gabungan; sifat: hasil himpunan memuat (⊇) masing-masing syarat; kasus dua ekor mutlak (Bab 9D) sebagai "atau" pertama; menulis gabungan dua rentang: disambung bila bertemu, tetap terpisah (dengan "atau") bila berjauhan; notasi ∪; mengapa tidak pernah mengiris ketika kata di soal "atau".</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>disjungsi — penghubung "atau"; gabungan setara; sifat melebar.</p>
@@ -2550,7 +2550,7 @@
   <details>
   <summary><h3>C. Situasi campuran: mutlak dengan syarat konteks</h3></summary>
 
-  <p><strong>Catatan:</strong> Situasi paling realistis justru yang paling berlapis: satu syarat berbentuk toleransi (mutlak), ditambah syarat konteks seperti bilangan bulat atau rentang produksi — bab ini melatih menumpuk keduanya: mesin mutlak lebih dulu, baru saringan konteks, lalu penulisan daftar bila hasil akhirnya diskrit.</p>
+  <p><strong>Catatan:</strong> Situasi paling realistis justru yang paling berlapis: satu syarat berbentuk toleransi (mutlak), ditambah syarat konteks seperti bilangan bulat atau rentang produksi — bab ini melatih menumpuk keduanya: mesin mutlak lebih dulu, baru saringan konteks, lalu penulisan daftar bila hasil akhirnya diskret.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2558,7 +2558,7 @@
   <p>Pembaca menyelesaikan situasi berlapis: syarat mutlak + syarat konteks, sampai jawaban akhir yang tepat wujudnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>mengenali frasa toleransi → mutlak (Bab 11C); syarat konteks kedua (bulat/positif/kuota) sebagai baris tambahan sistem; urutan: mutlak → rentang → iriskan konteks → tulis (rentang real / daftar bulat / hampa); kasus konteks menghabiskan seluruh rentang; memeriksa titik batas terhadap bahasa situasi; penulisan daftar {…} bila diskrit.</p>
+  <p>mengenali frasa toleransi → mutlak (Bab 11C); syarat konteks kedua (bulat/positif/kuota) sebagai baris tambahan sistem; urutan: mutlak → rentang → iriskan konteks → tulis (rentang real / daftar bulat / hampa); kasus konteks menghabiskan seluruh rentang; memeriksa titik batas terhadap bahasa situasi; penulisan daftar {…} bila diskret.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>situasi berlapis — mutlak + konteks; jawaban akhir sesuai tipe data.</p>
@@ -2570,7 +2570,7 @@
   <p>contoh terhitung: panjang kabel 20 m ± 0,5 m dengan syarat panjang harus kelipatan 0,5 m memberi rentang aljabar [19,5; 20,5] dan himpunan diskret {19,5; 20,0; 20,5}; latihan: selesaikan: bobot kemasan 500 g ± 2 g lalu hanya kemasan bilangan gram bulat yang boleh dikirim → daftar penerimaan; jarak suku cadang tidak lebih dari 3 km dari titik A lalu stok hanya tersedia untuk jarak kelipatan 0,5 km → daftar; kasus hasil irisan hampa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>konteks dibaca dari soal; daftar hanya bila diskrit.</p>
+  <p>konteks dibaca dari soal; daftar hanya bila diskret.</p>
 
   <h4>Keterkaitan</h4>
   <p>menumpuk Bab 9–11 di atas Bab 4D. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.</p>
@@ -2580,7 +2580,7 @@
   <details>
   <summary><h3>D. Memilih wujud jawaban akhir</h3></summary>
 
-  <p><strong>Catatan:</strong> Setelah sistem dan saringan selesai, satu keputusan penulisan terakhir tetap harus dibuat: rentang real dirapikan menjadi rantai, daftar diskrit ditulis dengan kurung kurawal, kasus menutup seluruh bilangan ditulis "semua nilai", dan kasus hampa ditulis ∅ — subbab menetapkan korespondensi satu-satu antara jenis hasil dan wujud tulisannya supaya jawaban tidak pernah "benar tapi aneh".</p>
+  <p><strong>Catatan:</strong> Setelah sistem dan saringan selesai, satu keputusan penulisan terakhir tetap harus dibuat: rentang real dirapikan menjadi rantai, daftar diskret ditulis dengan kurung kurawal, kasus menutup seluruh bilangan ditulis "semua nilai", dan kasus hampa ditulis ∅ — subbab menetapkan korespondensi satu-satu antara jenis hasil dan wujud tulisannya supaya jawaban tidak pernah "benar tapi aneh".</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2588,13 +2588,13 @@
   <p>Pembaca memilih wujud penulisan yang sesuai untuk tiap jenis hasil akhir.</p>
 
   <h4>Poin bahasan</h4>
-  <p>hasil rentang nyambung → satu rantai; dua segmen → "atau" dua rentang; rentang penuh (-∞, ∞) → "semua bilangan real"; kosong → ∅ / "tanpa penyelesaian"; diskrit → daftar {…}; alasan ketidakkonsistenan menimbulkan kebingungan pemeriksa; translasi antar wujud (rantai ↔ interval ↔ daftar) bolak-balik.</p>
+  <p>hasil rentang nyambung → satu rantai; dua segmen → "atau" dua rentang; rentang penuh (-∞, ∞) → "semua bilangan real"; kosong → ∅ / "tanpa penyelesaian"; diskret → daftar {…}; alasan ketidakkonsistenan menimbulkan kebingungan pemeriksa; translasi antar wujud (rantai ↔ interval ↔ daftar) bolak-balik.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>korespondensi hasil–wujud; empat wujud penyelesaian utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: tentukan jenis hasil (rentang/ganda/penuh/kosong/diskrit) → pilih wujudnya → tulis → translasi cepat ke wujud lain untuk pemeriksaan.</p>
+  <p>prosedur: tentukan jenis hasil (rentang/ganda/penuh/kosong/diskret) → pilih wujudnya → tulis → translasi cepat ke wujud lain untuk pemeriksaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: hasil (1, 4) ∪ (4, 7) memiliki satu titik bolong di 4, sehingga tidak boleh dipadatkan menjadi (1, 7) dan wajib ditulis sebagai gabungan dua interval atau {x | 1 kurang dari x kurang dari 7, x ≠ 4}; latihan: tulis ulang dalam dua wujud lain: −3 kurang dari x ≤ 9; {−2, 0, 2, 4}; "semua bilangan real"; tentukan wujud yang tepat untuk irisan (2, 5) ∪ (5, 8): apakah boleh disambung jadi (2, 8).</p>
@@ -2618,7 +2618,7 @@
   <p>Pembaca menyelesaikan rangkaian situasi penuh dari kalimat sampai wujud jawaban akhir.</p>
 
   <h4>Poin bahasan</h4>
-  <p>rantai penuh: baca → pecah syarat → kenali penghubung → terjemahkan → selesaikan per baris → satukan (irisan/gabungan) → saring konteks → pilih wujud → uji titik ganda; kasus hampa di tengah; kasus diskrit; kasus gabungan menutup seluruh garis; pengecekan batas ekstrem terhadap bahasa soal.</p>
+  <p>rantai penuh: baca → pecah syarat → kenali penghubung → terjemahkan → selesaikan per baris → satukan (irisan/gabungan) → saring konteks → pilih wujud → uji titik ganda; kasus hampa di tengah; kasus diskret; kasus gabungan menutup seluruh garis; pengecekan batas ekstrem terhadap bahasa soal.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>seluruh rantai buku sebagai satu prosedur; kriteria selesai 5 lapis (terjemahan, mesin, penghubung, konteks, wujud).</p>
@@ -3074,7 +3074,7 @@
   <p>prosedur: kenali bentuk yang memiliki lebih dari satu jalur → pilih jalur utama (peta subbab) → kerjakan → verifikasi singkat dengan jalur cadangan bila waktu memungkinkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: menyelesaikan |x − 2| ≥ |x + 4| lebih cepat dan aman melalui tafsir jarak (titik tengah −1, lebih dekat ke −4 berarti x ≤ −1) ketimbang memecah empat kasus mutlak; latihan: tentukan jalur utama lalu kerjakan: |3x − 9| kurang dari 6 (dua jalur: mana?); |x − 1| ≥ |x + 3| (jarak atau kuadrat?); (2x − 4)² ≤ 16 (konversi mutlak dulu?); bandingkan hasil dua jalur pada satu butir.</p>
+  <p>contoh terhitung: menyelesaikan |x − 2| ≥ |x + 4| lebih cepat dan aman melalui tafsir jarak (titik tengah −1, lebih dekat ke −4 berarti x ≤ −1) ketimbang memecah empat kasus mutlak; latihan: tentukan jalur utama lalu kerjakan: |3x − 9| kurang dari 6 (dua jalur: mana?); |x + 2| ≥ |x − 6| (jarak atau kuadrat?); (2x − 4)² ≤ 16 (konversi mutlak dulu?); bandingkan hasil dua jalur pada satu butir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kedua jalur yang sah selalu menghasilkan hasil sama — bila beda, ada kesalahan di salah satunya.</p>
@@ -3192,7 +3192,7 @@
   <p>Pembaca menjalankan delapan langkah universal sebelum menyatakan jawaban final.</p>
 
   <h4>Poin bahasan</h4>
-  <p>8 langkah: (1) pertanyaan aslinya ditanyakan apa (tanda mana? rentang/diskrit?); (2) bentuk terbaca benar (peta Bab 18A); (3) seluruh langkah setara (tanda, kanonik, domain); (4) solusi diuji satu titik dalam; (5) titik batas diperiksa statusnya; (6) konteks/saringan dijalankan bila ada; (7) wujud jawaban sesuai penghubung (irisan/gabungan/semua/hampa); (8) tulisan final konsisten antar wujud + bahasa soal terjawab; kesalahan yang paling sering lolos: langkah 1 dan 7.</p>
+  <p>8 langkah: (1) pertanyaan aslinya ditanyakan apa (tanda mana? rentang/diskret?); (2) bentuk terbaca benar (peta Bab 18A); (3) seluruh langkah setara (tanda, kanonik, domain); (4) solusi diuji satu titik dalam; (5) titik batas diperiksa statusnya; (6) konteks/saringan dijalankan bila ada; (7) wujud jawaban sesuai penghubung (irisan/gabungan/semua/hampa); (8) tulisan final konsisten antar wujud + bahasa soal terjawab; kesalahan yang paling sering lolos: langkah 1 dan 7.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>delapan langkah universal; kunci "jawaban final".</p>
@@ -3261,7 +3261,7 @@
   <p>prosedur: tentukan titik sekarang (mana yang sudah dikuasai) → pilih langkah berikutnya dari peta → bila kena batas → rujuk sesuai daftar Bab 18B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pertidaksamaan linear, kuadrat, pecahan, dan mutlak satu variabel diselesaikan tuntas di Buku 04, sedangkan sistem dua variabel (seperti 2x + y ≤ 6) dan fungsi eksponen (2ˣ lebih dari 8) dirujuk ke buku lanjutan; latihan: tentukan rujukan: butir eksponen 2ˣ lebih dari 50 (ke mana?); butir "maksimumkan luas dengan keliling tetap" (ke mana?); butir faktorisasi polinomial derajat 4 (bisa di sini? bila perlu kembali ke mana?); peran grafik fungsi dalam memeriksa solusi mutlak.</p>
+  <p>contoh terhitung: pertidaksamaan satu variabel seperti 2x − 4 ≤ 6 diselesaikan tuntas di Buku 04 menjadi x ≤ 5; sebaliknya, 2x + y ≤ 6 melibatkan dua variabel (pasangan (1, 2) memberi 2(1) + 2 = 4 ≤ 6 pada bidang koordinat) dan 2ˣ lebih dari 8 (uji x = 3 memberi 2³ = 8 sebagai batas) memerlukan grafik dua dimensi atau logaritma pada buku lanjutan; latihan: tentukan rujukan: butir eksponen 2ˣ lebih dari 50 (ke mana?); butir "maksimumkan luas dengan keliling tetap" (ke mana?); butir faktorisasi polinomial derajat 4 (bisa di sini? bila perlu kembali ke mana?); peran grafik fungsi dalam memeriksa solusi mutlak.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta mengikuti batas yang sudah ditetapkan (Bab 18B); tidak ada rujukan baru di luar daftar.</p>
