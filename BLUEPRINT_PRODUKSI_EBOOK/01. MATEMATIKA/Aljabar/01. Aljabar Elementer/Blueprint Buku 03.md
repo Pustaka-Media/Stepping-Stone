@@ -76,7 +76,7 @@
   <p>Pembaca menentukan apakah suatu bilangan adalah akar persamaan dan menuliskan himpunan penyelesaian dengan notasi yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>substitusi sebagai uji tunggal kebenaran akar; menulis penyelesaian sebagai { … } atau x = …; persamaan dengan satu akar, banyak akar, dan tanpa akar; istilah pembakar tidak dipakai — cukup akar/pengganti; mengecek akar hasil temuan orang lain.</p>
+  <p>substitusi sebagai uji tunggal kebenaran akar; menulis penyelesaian sebagai { … } atau x = …; persamaan dengan satu akar, banyak akar, dan tanpa akar; istilah pembuat nol tidak dipakai — cukup akar/pengganti; mengecek akar hasil temuan orang lain.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>akar persamaan — bilangan yang membuat persamaan benar setelah disubstitusikan; himpunan penyelesaian — kumpulan seluruh akar; notasi { } untuk daftar akar.</p>
@@ -289,7 +289,7 @@
   <p>Pembaca membuka satu lapis kurung (termasuk yang bertanda negatif) di dalam persamaan lalu melanjutkan ke langkah baku.</p>
 
   <h4>Poin bahasan</h4>
-  <p>distributif pada a(b + c); tanda negatif di depan kurung menyebar ke SELURuh suku (−(x − 5) = −x + 5); pada bab ini cukup satu lapis kurung; kurung berlapis dilatih khusus pada Bab 3A; membuka = merapikan, bukan menyelesaikan; pemeriksaan akhir.</p>
+  <p>distributif pada a(b + c); tanda negatif di depan kurung menyebar ke seluruh suku (−(x − 5) = −x + 5); pada bab ini cukup satu lapis kurung; kurung berlapis dilatih khusus pada Bab 3A; membuka = merapikan, bukan menyelesaikan; pemeriksaan akhir.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>membuka kurung — menghilangkan tanda kurung dengan sifat distributif; suku dalam kurung tetap utuh sampai tanda disebar.</p>
@@ -832,7 +832,7 @@
   <p>Pembaca menolak akar real untuk persamaan kuadrat berdiskriminan negatif dan menyebut tempat jawabannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>kuadrat bilangan real ≥ 0 → x² = −k (k lebih dari 0) mustahil; menyusun ke kanonik lalu membaca bentuk ax² + c = 0; mengapa sekali "sudah dijawab" keliru; rujukan Buku 05 Bab 14–17 untuk bilangan kompleks; membedakan "tidak ada akar real" dari " salah hitung".</p>
+  <p>kuadrat bilangan real ≥ 0 → x² = −k (k lebih dari 0) mustahil; menyusun ke kanonik lalu membaca bentuk ax² + c = 0; mengapa sekali "sudah dijawab" keliru; rujukan Buku 05 Bab 14–17 untuk bilangan kompleks; membedakan "tidak ada akar real" dari "salah hitung".</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>tanpa akar real — status persamaan yang himpunan penyelesaiannya kosong di R; diskriminan negatif baru diresmikan di Bab 8 (di sini baru dikenali dari kasus x² = k).</p>
@@ -1163,24 +1163,24 @@
   <details>
   <summary><h3>D. Jembatan menuju rumus kuadrat</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab menunjukkan bahwa langkah yang sama dapat dijalankan pada huruf: menerapkan melengkapkan persegi pada ax² + bx + c = 0 menjadikan seluruh isi terungkap dalam bentuk yang kanan-nya menyimpan koefisien a, b, c — persis di situ rumus kuadrat lahir; jembatan ini membuat rumus berikutnya terbaca sebagai konsekuensi, bukan hafalan.</p>
+  <p><strong>Catatan:</strong> Subbab melatih langkah persiapan sebelum penurunan rumus berhuruf di Bab 8B: ketika koefisien utama a ≠ 1, seluruh persamaan dibagi a lebih dulu agar koefisien kuadrat menjadi 1, lalu dilengkapkan hingga bentuk (x + p)² = k — membuktikan pola aljabarnya secara konkret pada angka.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca berlatih membagi koefisien a ≠ 1 lalu melengkapkan persegi pada koefisien angka konkret sebagai jembatan menuju penurunan rumus umum berhuruf di Bab 8B.</p>
+  <p>Pembaca berlatih membagi koefisien a ≠ 1 lalu melengkapkan persegi pada koefisien angka konkret hingga bentuk (x + p)² = k sebagai jembatan menuju penurunan rumus umum berhuruf di Bab 8B.</p>
 
   <h4>Poin bahasan</h4>
-  <p>bagi dengan a dulu (a ≠ 0) → koefisien kuadrat 1 → (b/2a)² ditambahkan → kanan menjadi fraksi dengan penyebut 4a² → akar kuadrat dua sisi → muncul ± dan pembilang −b ± √(b² − 4ac); pada titik ini rumus Bab 8 diperkenalkan sebagai hasil langkah ini.</p>
+  <p>membagi kedua sisi dengan a (a ≠ 0, a ≠ 1) agar koefisien x² menjadi 1; memindahkan konstanta ke ruas kanan; melengkapkan kuadrat dengan menambah setengah koefisien x yang dikuadratkan ke kedua sisi hingga berbentuk (x + p)² = k.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>istilah diskriminan baru diberi nama di Bab 8; di sini baru fraksinya muncul alami.</p>
+  <p>bentuk siap-akar (x + p)² = k dari koefisien a ≠ 1; penurunan simbolik penuh berhuruf a, b, c dan istilah diskriminan baru dibuka pada Bab 8.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur ringkas: (1) bagi a → (2) lengkapi persegi → (3) akar kuadrat → (4) pecah ± → hasil = rumus kuadrat.</p>
+  <p>prosedur jembatan: (1) bagi seluruh persamaan dengan a → (2) pindahkan konstanta → (3) tambah (koefisien x / 2)² ke kedua sisi → (4) tulis sebagai (x + p)² = k.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk a = 1, b = 6, c = 5: x² + 6x + 5 = 0 → (x + 3)² = 4 → x = −3 ± 2 → {−5, −1} (cek: 0 = 0 ✓); empat langkah umum — bagi a, lengkapi persegi, akar kuadrat, pecah ± — menghasilkan x = (−b ± √(b² − 4ac))/(2a); angka tadi lewat rumus: (−6 ± √16)/2 = (−6 ± 4)/2 ✓ cocok; latihan: jalankan dua langkah pertama pada 2x² + 8x + 3 = 0 sampai bentuk (x + p)² = k.</p>
+  <p>contoh terhitung: 2x² + 8x + 3 = 0 → bagi 2: x² + 4x + 3/2 = 0 → x² + 4x = −3/2 → tambah 4: (x + 2)² = 5/2 (cek: x² + 4x + 4 − 5/2 = x² + 4x + 3/2 ✓); latihan: bawa 3x² − 12x + 5 = 0 dan 2x² − 6x − 1 = 0 hingga bentuk (x + p)² = k.</p>
   <h4>Batas Cakupan</h4>
   <p>pembuktian berhenti di bentuk kuadratkan sebelum akar diambil; kelengkapan hasil ditampilkan Bab 8B.</p>
 
@@ -1329,7 +1329,7 @@
   <p>syarat diskriminan — hubungan D dengan kasus yang diinginkan; parameter hanya sebagai bilangan diberikan (bukan soal analisis parameter penuh).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: tulis D dalam koefisien → samakan dengan tanda yang diminta → putuskan; untuk syarat: hitung D berpikat p → atur tandanya sesuai permintaan.</p>
+  <p>prosedur: tulis D dalam koefisien → samakan dengan tanda yang diminta → putuskan; untuk syarat: hitung D berparameter p → atur tandanya sesuai permintaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: 3x² − 6x + 3 = 0 → D = 36 − 36 = 0 → akar kembar x = 1 tanpa menyelesaikan penuh; x² − 4x + m = 0 berakar kembar bila D = 16 − 4m = 0 → m = 4; x² + px + 9 = 0 terfaktor di bilangan bulat perlu D = p² − 36 kuadrat sempurna: p = ±6 memberi (x ± 3)² dan p = ±10 memberi D = 64 → (x ± 1)(x ± 9); latihan: tentukan m agar 2x² − 8x + m = 0 kembar; dan k agar x² + kx + 4 = 0 terfaktor bulat.</p>
@@ -1574,7 +1574,7 @@
   <p>prosedur: susun kanonik → baca a, b, c → hitung −b/a dan c/a → (bila perlu) cocokkan dengan bentuk lain yang setara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 4x² − 4x = −1 → 4x² − 4x + 1 = 0 → Σ = 4/4 = 1, Π = 1/4 (akar kembar 1/2: jumlah 1 ✓, hasil kali 1/4 ✓); −x² + 5x − 6 = 0 dikalikan −1 → x² − 5x + 6 = 0 → Σ = 5, Π = 6 — identik dengan x² − 5x + 6 = 0 sebab pengalian skala tidak mengubah akar; latihan: hitung Σ dan Π: 2x² = 3x − 1 (susun dulu); −2x² + 8x − 5 = 0.</p>
+  <p>contoh terhitung: 4x² − 4x = −1 → 4x² − 4x + 1 = 0 → Σ = 4/4 = 1, Π = 1/4 (akar kembar 1/2: jumlah 1 ✓, hasil kali 1/4 ✓); −x² + 7x − 10 = 0 dikalikan −1 → x² − 7x + 10 = 0 → Σ = 7, Π = 10 — identik dengan x² − 7x + 10 = 0 sebab pengalian skala tidak mengubah akar; latihan: hitung Σ dan Π: 2x² = 3x − 1 (susun dulu); −2x² + 8x − 5 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>pengalian hanya dengan bilangan ≠ 0; bentuk dengan pecahan koefisien boleh langsung dibaca tanpa diseragamkan asal konsisten.</p>
 
@@ -1603,7 +1603,7 @@
   <p>prosedur anti-salah: tulis −b/a → substitusi → sederhanakan; tulis c/a → substitusi → sederhanakan; bandingkan dengan hasil faktorisasi bila memungkinkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada 2x² − 6x + 4 = 0, tulisan "jumlah akar 6 dan hasil kali 4" salah — benarnya Σ = 3 dan Π = 2 (faktorisasi (2x − 2)(x − 2) memberi akar 1 dan 2 → 1 + 2 = 3 ✓, 1·2 = 2 ✓); 3x² + 6x − 9 = 0: Σ = −6/3 = −2, Π = −9/3 = −3 (akar −3 dan 1 ✓); latihan: temukan kesalahan "Σ = −5, Π = 6" untuk x² − 5x + 6 = 0, lalu hitung benar Σ dan Π untuk 4x² + 4x − 3 = 0.</p>
+  <p>contoh terhitung: pada 2x² − 6x + 4 = 0, tulisan "jumlah akar 6 dan hasil kali 4" salah — benarnya Σ = 3 dan Π = 2 (faktorisasi (2x − 2)(x − 2) memberi akar 1 dan 2 → 1 + 2 = 3 ✓, 1·2 = 2 ✓); 3x² + 6x − 9 = 0: Σ = −6/3 = −2, Π = −9/3 = −3 (akar −3 dan 1 ✓); latihan: temukan kesalahan "Σ = −1, Π = −12" untuk x² − x − 12 = 0, lalu hitung benar Σ dan Π untuk 4x² + 4x − 3 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>kesalahan dibaca dari rasio, bukan dari tebakan hasil; pemeriksaan dengan akar nyata menjadi penutup.</p>
 
@@ -1961,12 +1961,12 @@
   <details>
   <summary><h3>B. Menyusun ulang bentuk lanjutan dari x + y dan xy</h3></summary>
 
-  <p><strong>Catatan:</strong> Ketika yang diberikan bukan x + y dan xy secara langsung melainkan bentuk turunan seperti x² + y², x² + xy + y², atau persamaan yang belum tersusun rapi, pekerjaan pertama adalah menyusun ulang dengan identitas — baru kemudian nilai sum/prod dipasangkan; subbab ini melatih membaca bentuk diseberangkan sebagai data, bukan sebagai hambatan.</p>
+  <p><strong>Catatan:</strong> Ketika yang diberikan bukan x + y dan xy secara langsung melainkan bentuk turunan seperti x² + y², x² + xy + y², atau persamaan yang belum tersusun rapi, pekerjaan pertama adalah menyusun ulang dengan identitas — baru kemudian nilai sum/prod dipasangkan; subbab ini melatih membaca bentuk simetris turunan sebagai data, bukan sebagai hambatan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mengekspresikan bentuk diseberangkan dalam jumlah dan hasil kali lalu melanjutkan ke teknik Bab 12A.</p>
+  <p>Pembaca mengekspresikan bentuk simetris turunan dalam jumlah dan hasil kali lalu melanjutkan ke teknik Bab 12A.</p>
 
   <h4>Poin bahasan</h4>
   <p>identitas x² + y² = (x + y)² − 2xy; bentuk x² + xy + y² = (x + y)² − xy; membaca persamaan tak tersusun menjadi sum/prod; substitusi nilai sekaligus menghitung bentuk turunan; kapan bentuk tidak bisa dipecah jadi sum/prod.</p>
@@ -2521,7 +2521,7 @@
   <p>kandidat dari pembagian suku terakhir (positif dan negatif); substitusi cepat: satu-satu suku dihitung; setelah satu akar r ketemu → keluarkan (x − r) sebagai faktor (pembagian singkat/panjang sebagai alat bantu) → derajat turun → lanjutkan; kapan berhenti (derajat 2 → mesin kuadrat); mengapa akar bulat paling mungkin pada koefisien bulat rapi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>uji kandidat — substitusi angka untuk memeriksa keakraban akar; faktor linear setelah akar ketemu — mengurangi derajat.</p>
+  <p>uji kandidat — substitusi angka untuk memeriksa kebenaran kandidat akar; faktor linear setelah akar ketemu — mengurangi derajat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur: tulis kanonik → pilih kandidat (pembagian suku terakhir) → substitusi → bila nol → akar → pecah faktor (x − r) → sisa berderajat turun → ulangi atau pakai kuadrat.</p>
@@ -2977,7 +2977,7 @@
   <p>Pembaca menemukan akar yang terbuang saat persamaan dibagi dengan variabel, saat tanda ± tidak ditulis, dan saat faktor x diabaikan, kemudian memulihkan himpunan penyelesaian lengkap.</p>
 
   <h4>Poin bahasan</h4>
-  <p>x² − 9 = 0 memiliki ±3, bukan hanya 3; 3x² − 6x = 0 memiliki x = 0 dan x = 2; 2x − x² = 0 memiliki x = 0 dan x = 2; pembagian dengan x hanya sah bila x ≠ 0 dipisahkan.</p>
+  <p>x² − 9 = 0 memiliki ±3, bukan hanya 3; 3x² − 6x = 0 memiliki x = 0 dan x = 2; 4x − x² = 0 memiliki x = 0 dan x = 4; pembagian dengan x hanya sah bila x ≠ 0 dipisahkan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>akar hilang — solusi asal yang terbuang oleh langkah tidak ekuivalen; derajat memberi batas atas jumlah akar berbeda pada polinomial tak nol.</p>
@@ -2986,7 +2986,7 @@
   <p>pindahkan semua suku ke kiri → faktorkan, jangan membagi dengan variabel → nolkan tiap faktor → gabungkan akar → cek derajat dan substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = 0 ditulis "x = 3" — salah, akar hilang; benarnya (x − 3)(x + 3) = 0 → {−3, 3}; 3x² − 6x = 0 dibagi x menjadi x = 2 — x = 0 hilang; benarnya 3x(x − 2) = 0 → {0, 2}; 2x − x² = 0 ditulis x = 2 saja — benarnya x(2 − x) = 0 → {0, 2}; membagi variabel = membuang akar nol; latihan: perbaiki "2x² − 18 = 0 ditulis x = 3" dan "x² = 5x ditulis x = 5".</p>
+  <p>contoh terhitung: x² − 9 = 0 ditulis "x = 3" — salah, akar hilang; benarnya (x − 3)(x + 3) = 0 → {−3, 3}; 3x² − 6x = 0 dibagi x menjadi x = 2 — x = 0 hilang; benarnya 3x(x − 2) = 0 → {0, 2}; 4x − x² = 0 ditulis x = 4 saja — benarnya x(4 − x) = 0 → {0, 4}; membagi variabel = membuang akar nol; latihan: perbaiki "2x² − 18 = 0 ditulis x = 3" dan "x² = 5x ditulis x = 5".</p>
   <h4>Batas Cakupan</h4>
   <p>hanya persamaan polinomial sampai derajat dua; akar kembar dan diskriminan dibahas Bab 5–9, sedangkan derajat lebih tinggi di Bab 15–17.</p>
 
@@ -3138,7 +3138,7 @@
   <p>prosedur evaluasi: baca daftar jenis → coba satu soal per jenis → tandai lulus/ulang → arahkan ke bab sumber yang lemah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: satu butir per jenis sebagai uji diri: 2x + 3 = 7 → {2} (linear); x² − 5x + 6 = 0 → {2, 3} (kuadrat); { x + y = 7, xy = 12 } → (3, 4) dan (4, 3) (sistem simetris); x³ = 8 → {2} (pangkat-n) — masing-masing diselesaikan dengan pintu babnya sendiri; latihan: uji diri satu soal per jenis — linear berpecahan; kuadrat dengan parameter ringan; sistem simetris; pangkat-n berfaktor — tandai lulus/ulang per butir.</p>
+  <p>contoh terhitung: satu butir per jenis sebagai uji diri: 2x + 3 = 7 → {2} (linear); x² − 6x + 8 = 0 → {2, 4} (kuadrat); { x + y = 10, xy = 24 } → (4, 6) dan (6, 4) (sistem simetris); x³ = 8 → {2} (pangkat-n) — masing-masing diselesaikan dengan pintu babnya sendiri; latihan: uji diri satu soal per jenis — linear berpecahan; kuadrat dengan parameter ringan; sistem simetris; pangkat-n berfaktor — tandai lulus/ulang per butir.</p>
   <h4>Batas Cakupan</h4>
   <p>daftar hanya mencakup isi buku ini; kegagalan butir = tanda kembali ke bab, bukan tanda buku ini gagal.</p>
 
