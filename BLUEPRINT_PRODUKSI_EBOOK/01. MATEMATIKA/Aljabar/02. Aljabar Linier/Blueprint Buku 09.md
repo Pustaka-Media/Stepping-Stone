@@ -1779,7 +1779,7 @@
   <p>Karena \(T(0_V)=0_W\), nol berada di ruang hasil. Jika \(T(u),T(v)\in\operatorname{im}(T)\), maka \(aT(u)+bT(v)=T(au+bv)\); kombinasi linear itu juga berada di ruang hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: \(T(x,y,z)=(x+y,y+z)\). Tunjukkan \((2,3)\in\operatorname{im}(T)\). Langkah 1: Pilih saksi \((2,0,3)\). Langkah 2: \(T(2,0,3)=(2,3)\). Hasil akhir: \((2,3)\in\operatorname{im}(T)\). Verifikasi: Saksi berada di domain; bahkan \(T(a,0,b)=(a,b)\), jadi \(\operatorname{im}(T)=\mathbb{R}^2\). Latihan: Apakah \((1,0)\) berada di ruang hasil \(S(x,y)=(x+y,x+y)\)?</p>
+  <p>Contoh terhitung: Tentukan basis ruang hasil bagi \(T:\mathbb{R}^3\to\mathbb{R}^2\) dengan \(T(x,y,z)=(x-y,2y+z)\). Langkah 1: Hitung citra basis standar, yakni \(T(1,0,0)=(1,0)\), \(T(0,1,0)=(-1,2)\), dan \(T(0,0,1)=(0,1)\). Langkah 2: Karena \((-1,2)=-(1,0)+2(0,1)\), vektor kedua dapat dihapus sehingga tersisa \((1,0)\) dan \((0,1)\) yang bebas linear. Hasil akhir: \(\operatorname{im}T=\mathbb{R}^2\) dengan basis \(\{(1,0),(0,1)\}\). Verifikasi: Untuk sembarang \((a,b)\in\mathbb{R}^2\), pilih \((a,0,b)\in\mathbb{R}^3\) agar \(T(a,0,b)=(a,b)\). Latihan: Tentukan basis \(\operatorname{im}S\) bagi \(S(x,y,z)=(x+2y,2x+4y,z)\).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dibahas ruang hasil sebagai subruang kodomain; basis dan dimensinya dibahas berikutnya.</p>
@@ -2153,7 +2153,7 @@
   <p>Evaluasi tiap polinomial basis di \(0,1\), susun hasil sebagai kolom, lalu verifikasi dengan polinomial umum \(p(t)=a+bt+ct^2\).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Evaluasi \(p(t)=1+2t+3t^2\) di \(0,1\). Langkah 1: Koefisien relatif terhadap \((1,t,t^2)\) adalah \((1,2,3)^{\mathsf T}\). Langkah 2: \(\begin{bmatrix}1&amp;0&amp;0\\1&amp;1&amp;1\end{bmatrix}\begin{bmatrix}1\\2\\3\end{bmatrix}=(1,6)^{\mathsf T}\). Hasil akhir: \(E(p)=(1,6)\). Verifikasi: \(p(0)=1,\ p(1)=1+2+3=6\). Latihan: Bentuk matriks evaluasi di \(1,2\), lalu hitung citra \(2-t+t^2\).</p>
+  <p>Contoh terhitung: Tentukan matriks peta evaluasi \(E:P_2(\mathbb{R})\to\mathbb{R}^2\), \(E(p)=(p(1),p(2))\), terhadap basis standar \(B=(1,t,t^2)\) dan \(C=((1,0),(0,1))\). Langkah 1: Hitung \(E(1)=(1,1)\), \(E(t)=(1,2)\), dan \(E(t^2)=(1,4)\). Langkah 2: Susun ketiga vektor itu sebagai kolom matriks. Hasil akhir: \([E]_{C\leftarrow B}=\begin{bmatrix}1&1&1\\1&2&4\end{bmatrix}\). Verifikasi: Untuk \(p(t)=2-t+3t^2\), \([E]_{C\leftarrow B}(2,-1,3)^{\mathsf T}=(4,12)^{\mathsf T}=(p(1),p(2))^{\mathsf T}\). Latihan: Tentukan matriks evaluasi \(F(p)=(p(-1),p(1))\) pada pasangan basis yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dibahas evaluasi polinomial berderajat paling tinggi dua pada dua titik; \(P_2(\mathbb{R})\) bukan \(\mathbb{R}^3\), tetapi terhubung melalui koordinat basis polinomial.</p>
@@ -3279,7 +3279,7 @@
 <h4>Batas Cakupan</h4>
 <p>Dibahas ruang hasil kali dalam berdimensi hingga, bukan annihilator ruang dual. Dimensi tak hingga memerlukan struktur tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Komplemen ortogonal menghubungkan hasil kali dalam dan subruang serta mendasari proyeksi dan dekomposisi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §4.1.</p>
+<p>Komplemen ortogonal menghubungkan hasil kali dalam dan subruang serta mendasari proyeksi dan dekomposisi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.1; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.1.</p>
 </details>
 <details>
 <summary><h3>B. Proyeksi dari basis ortogonal</h3></summary>
@@ -3317,7 +3317,7 @@
 <h4>Batas Cakupan</h4>
 <p>Dibedakan proyeksi ortogonal dari peta idempoten umum. Kesimetrian matriks dan proyeksi pada basis tak ortogonal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menghubungkan rumus B dengan dekomposisi D dan membedakannya dari proyeksi aljabar umum. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.3; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.3.</p>
+<p>Subbab ini menghubungkan rumus B dengan dekomposisi D dan membedakannya dari proyeksi aljabar umum. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.2; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.3.</p>
 </details>
 <details>
 <summary><h3>D. Dekomposisi V=U⊕U⊥ pada dimensi hingga</h3></summary>
