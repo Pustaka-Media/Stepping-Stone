@@ -253,7 +253,7 @@
   <p>berlaku untuk semua bilangan real; tidak ada syarat tambahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>langsung dari definisi Bab 1B. (Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.)</p>
+  <p>langsung dari definisi Bab 1B. (Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2 dan §6.5.)</p>
 
   </details>
 
@@ -316,7 +316,7 @@
   <p>pembagian dengan basis hanya sah bila basis ≠ 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menghubungkan Bab 2A–B dan membuka pintu Bab 3. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>menghubungkan Bab 2A–B dan membuka pintu Bab 3. Sumber: OpenStax, Prealgebra 2e (2020), §10.2 dan §10.5.</p>
 
   </details>
 
@@ -346,7 +346,7 @@
   <p>syarat dinyatakan, bukan diselesaikan menjadi pertidaksamaan (arah ke Buku 04).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai syarat dari Bab 2B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
+  <p>memakai syarat dari Bab 2B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -395,7 +395,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca menurunkkan a⁻ⁿ = 1/aⁿ dari pola pembagian dan memakainya pada kasus dasar.</p>
+  <p>Pembaca menurunkan a⁻ⁿ = 1/aⁿ dari pola pembagian dan memakainya pada kasus dasar.</p>
 
   <h4>Poin bahasan</h4>
   <p>kelanjutan deret setelah a⁰; kebalikan bilangan sebagai hasil langkah pembagian; a⁻¹ = 1/a sebagai kasus khusus; syarat a ≠ 0.</p>
@@ -630,7 +630,7 @@
   <p>penulisan tanpa kurung pada basis negatif mengikuti konvensi: −2³ tetap −(2³) selama tanda di luar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai konvensi eksponen negatif Bab 3 langsung tanpa batas tambahan. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>memakai konvensi eksponen negatif Bab 3 langsung tanpa batas tambahan. Sumber: OpenStax, Prealgebra 2e (2020), §10.2 dan §10.5.</p>
 
   </details>
 
@@ -720,7 +720,7 @@
   <p>tanda negatif hanya pada bilangan dasar; tanda hasil mengikuti aturan ganjil-genap, bukan jumlah eksponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 1E dengan Bab 4A. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>menggabungkan Bab 1E dengan Bab 4A. Sumber: OpenStax, Prealgebra 2e (2020), §10.2 dan §10.5.</p>
 
   </details>
 
@@ -817,7 +817,7 @@
   <p>penyebut (pangkat pembagi) tidak boleh nol; seluruh bentuk akhir disusun eksponen positif bila diminta.</p>
 
   <h4>Keterkaitan</h4>
-  <p>membuktikan keutuhan sistem konvensi Bab 1–3. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>membuktikan keutuhan sistem konvensi Bab 1–3. Sumber: OpenStax, Prealgebra 2e (2020), §10.5.</p>
 
   </details>
 
@@ -907,7 +907,7 @@
   <p>perbaikan berbasis bentuk; nilai angka dihitung bila diminta.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 5; Bab 6 menangani pangkat dari pangkat. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>menutup Bab 5; Bab 6 menangani pangkat dari pangkat. Sumber: OpenStax, Prealgebra 2e (2020), §10.5.</p>
 
   </details>
 
@@ -974,7 +974,7 @@
   <p>syarat basis tidak nol berlaku bila eksponen luar negatif atau nol menyentuh pembagian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 2B dan Bab 3A dengan aturan baru. (Sumber: OpenStax, Prealgebra 2e (2020), §10.2.)</p>
+  <p>menggabungkan Bab 2B dan Bab 3A dengan aturan baru. (Sumber: OpenStax, Prealgebra 2e (2020), §10.2 dan §10.5.)</p>
 
   </details>
 
@@ -1064,7 +1064,7 @@
   <p>seluruh faktor satu basis pada tiap langkah; campuran beda basis baru bisa setelah Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 6; Bab 7 membuka sebaran faktor ke dalam kurung. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>menutup Bab 6; Bab 7 membuka sebaran faktor ke dalam kurung. Sumber: OpenStax, Prealgebra 2e (2020), §10.2 dan §10.5.</p>
 
   </details>
 
@@ -1221,7 +1221,7 @@
   <p>x tetap sebagai simbol (hasil dibiarkan bervariabel); penjumlahan di dalam kurung tetap keluar cakupan aturan sebar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 7A–C dengan konvensi eksponen Bab 3. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
+  <p>menggabungkan Bab 7A–C dengan konvensi eksponen Bab 3. Sumber: OpenStax, Prealgebra 2e (2020), §10.2 dan §10.5.</p>
 
   </details>
 
@@ -1532,7 +1532,7 @@
   <p>prosedur: (1) kerjakan pangkat berlapis → (2) kalikan/bagi bagian pendek → (3) jumlah/kurang eksponen 10 → (4) normalisasi akhir → (5) cek besaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 × 10³)(4 × 10²) ÷ (8 × 10⁴): bagian kali → 8 × 10⁵; bagian bagi → 8 × 10⁵ ÷ 8 × 10⁴ = 1 × 10¹ = 10 — tiap bagian satu langkah tercatat; latihan: kerjakan (6 × 10⁴)(5 × 10⁻²) : (3 × 10³) dengan catatan langkah dua bagian.</p>
+  <p>contoh terhitung: (2 × 10³)(4 × 10²) ÷ (8 × 10⁴): bagian kali → 8 × 10⁵; bagian bagi → (8 × 10⁵) ÷ (8 × 10⁴) = 1 × 10¹ = 10 — tiap bagian satu langkah tercatat; latihan: kerjakan (6 × 10⁴)(5 × 10⁻²) : (3 × 10³) dengan catatan langkah dua bagian.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk masuk akal dikerjakan dalam notasi ilmiah; hasil akhir wajib normal.</p>
@@ -1562,7 +1562,7 @@
   <p>identifikasi operasi → gunakan aturan Bab 9A–9C → normalkan → periksa perkiraan besar hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (5 × 10²)(2 × 10) = 10³ adalah operasi dua bilangan; 10ˣ = 1.000 diselesaikan dengan mencari eksponen x = 3, bukan operasi dua bilangan sejenis; latihan: kelompokkan (7 × 10⁴)/(7 × 10²), (10³)², dan 10ˣ = 1.000.000 — mana operasi bilangan dan mana persoalan eksponen variabel.</p>
+  <p>contoh terhitung: (5 × 10²)(2 × 10¹) = 10 × 10³ = 10⁴ adalah operasi dua bilangan; 10ˣ = 1.000 diselesaikan dengan mencari eksponen x = 3, bukan operasi dua bilangan sejenis; latihan: kelompokkan (7 × 10⁴)/(7 × 10²), (10³)², dan 10ˣ = 1.000.000 — mana operasi bilangan dan mana persoalan eksponen variabel.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak mengajarkan fungsi eksponen atau logaritma; peta rumpun dirujuk ke Buku 01 Bab 19E.</p>
@@ -1582,7 +1582,7 @@
   <details>
   <summary><h3>A. Akar sebagai operasi kebalikan kuadrat</h3></summary>
 
-  <p><strong>Catatan:</strong> Akar kuadrat diperkenalkan sebagai pertanyaan balik dari pemangkatan: bila a² diketahui, bilangan apakah yang menyusunnya? Hubungan kebalikan ini dipasang sejak awal agar akar tidak diperlakukan sebagai tombol calculator yang maknanya disembunyikan.</p>
+  <p><strong>Catatan:</strong> Akar kuadrat diperkenalkan sebagai pertanyaan balik dari pemangkatan: bila a² diketahui, bilangan apakah yang menyusunnya? Hubungan kebalikan ini dipasang sejak awal agar akar tidak diperlakukan sebagai tombol kalkulator yang maknanya disembunyikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1885,7 +1885,7 @@
   <p>contoh terhitung: √3 · √12 = √36 = 6 (bilangan bulat); √10/√2 = √5 ≈ 2,236 (bukan bulat); √8 · √2 = √16 = 4; latihan: satukan √5 · √20 dan √54/√6, lalu tentukan apakah hasilnya bilangan bulat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya akar kuadrat yang disatukan; akar berindeks lain tidak ada di buku ini.</p>
+  <p>hanya akar kuadrat yang disatukan; akar berindeks lain baru diperkenalkan bersama pangkat pecahan pada Bab 15.</p>
 
   <h4>Keterkaitan</h4>
   <p>menjadi persiapan langsung Bab 12. Sumber: OpenStax, Prealgebra 2e (2020), §5.7.</p>
@@ -2763,7 +2763,7 @@
   <p>rumus: jika a₁ kurang dari x kurang dari b₁ dan a₂ kurang dari x₂ kurang dari b₂ → a₁ + a₂ kurang dari hasil kurang dari b₁ + b₂; prosedur: apit tiap suku → jumlahkan ujung sejajar → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √50 + √20 = 5√2 + 2√5 ≈ 11,54 — diapit 11 < hasil < 13 sebab 7 < 5√2 < 8 dan 4 < 2√5 < 5, sehingga 7 + 4 < hasil < 8 + 5; √10 + √15 ≈ 7,03 lebih besar dari 7; latihan: tentukan apitan hasil √40 + √60, dan perkirakan apakah √20 + √30 lebih besar dari 9.</p>
+  <p>contoh terhitung: √50 + √20 = 5√2 + 2√5 ≈ 11,54 — diapit 11 < hasil < 13 sebab 7 < 5√2 < 8 dan 4 < 2√5 < 5, sehingga 7 + 4 < hasil < 8 + 5; √10 + √15 ≈ 7,04 lebih besar dari 7; latihan: tentukan apitan hasil √40 + √60, dan perkirakan apakah √20 + √30 lebih besar dari 9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemagaran menghasilkan batas, bukan nilai persis; bila perkiraan mendekati ambang → gunakan teknik perbandingan subbab sebelumnya.</p>
@@ -2901,7 +2901,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Hitung cepat kuadrat di sekitar bulat bilangan bulat</h3></summary>
+  <summary><h3>D. Hitung cepat kuadrat di sekitar bilangan bulat</h3></summary>
 
   <p><strong>Catatan:</strong> Aplikasi langsung: bilangan seperti 99 atau 101 ditulis ulang sebagai (100 − 1) atau (100 + 1), lalu rumus pangkat dua mengerjakan sisanya — menunjukkan identitas bukan sekadar hafalan latihan tetapi alat mempersingkat perhitungan yang dilakukan orang matematis lama.</p>
 
@@ -3213,7 +3213,7 @@
   <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: pecah 9x² − 25 dan 81 − t², lalu kalikan balik salah satu hasilnya untuk memastikan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya beda dua kuadrat murni; tanda pada kedua suku wajib berlawanan. Hanya berlaku untuk trinomial kuadrat sempurna yang memiliki suku tengah ±2ab; koefisien tak cocok dibiarkan.</p>
+  <p>hanya beda dua kuadrat murni; bentuk penjumlahan kuadrat a² + b² tidak dapat dipecah di atas bilangan real. Fokus hanya pada pengenalan dan pembalikan identitas selisih kuadrat, sedangkan penyelesaian persamaan kuadrat berada di Buku 03.</p>
 
   <h4>Keterkaitan</h4>
   <p>kebalikan dari identitas Bab 17A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
@@ -3243,7 +3243,7 @@
   <p>contoh terhitung: 4x² − 49 = (2x)² − 7² = (2x − 7)(2x + 7); 16a⁴ − 81 = (4a²)² − 9² = (4a² − 9)(4a² + 9) — kuadrat tersembunyi pada tiap suku; 3x² − 12 = 3(x − 2)(x + 2); latihan: pecah 25p² − 36, 81m⁴ − 16, dan 2y² − 50 (faktor bersama dulu, baru pola tersisa).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>pola harus benar-benar beda dua kuadrat setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya. Terbatas pada jumlah dan selisih dua pangkat tiga murni; faktor kuadrat yang tersisa tidak dipecah lebih lanjut di atas bilangan real.</p>
+  <p>pola harus benar-benar beda dua kuadrat setelah langkah awal; berlaku untuk suku berkoefisien kuadrat sempurna dan variabel berpangkat genap. Faktor kuadrat yang tersisa dalam bentuk jumlah seperti 4a² + 9 tidak dipecah lebih lanjut di atas bilangan real.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai teknik Bab 19A dan penyusunan Bab 18. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
@@ -3273,7 +3273,7 @@
   <p>contoh terhitung: 2x³ − 50x = 2x(x² − 25) = 2x(x − 5)(x + 5) — faktor bersama 2x dulu, baru selisih kuadrat; 3a³ − 12a² + 12a = 3a(a² − 4a + 4) = 3a(a − 2)²; latihan: pecah 5m³ − 45m dan 4p³ − 16p² + 16p, lalu lihat apakah sisa masih dapat dipecah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real. Berlaku hanya saat faktor penyebut tak nol dinyatakan eksplisit; bentuk rasional lanjutan dibahas di Buku 05.</p>
+  <p>berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real. Berhenti pada pemfaktoran identitas Bab 17–18 setelah faktor bersama dikeluarkan; pencarian pasangan faktor trinomial kuadrat umum dibahas pada Buku 05.</p>
 
   <h4>Keterkaitan</h4>
   <p>memakai kuadrat sempurna Bab 17E dan kubik Bab 18C–D. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.5.</p>
@@ -3303,7 +3303,7 @@
   <p>contoh terhitung: (x² − 16)/(x² + 8x + 16) = (x − 4)(x + 4)/((x + 4)²) = (x − 4)/(x + 4) untuk x ≠ −4; 75² − 74² = (75 − 74)(75 + 74) = 149, cocok dengan 5.625 − 5.476 = 149 ✓; latihan: sederhanakan (y² − 9)/(y² − 6y + 9) dengan syaratnya, dan hitung 51² − 49² dengan rumus selisih kuadrat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>pembatalan hanya pada faktor perkalian; penyebut tidak nol. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
+  <p>pembatalan hanya pada faktor perkalian dan berlaku hanya saat faktor penyebut tak nol dinyatakan eksplisit; penyederhanaan ekspresi rasional polinomial umum dibahas pada Buku 05 Bab 9.</p>
 
   <h4>Keterkaitan</h4>
   <p>teknik pecahan dari Bab 14 dan identitas Bab 17. (Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.)</p>
@@ -3363,7 +3363,7 @@
   <p>contoh terhitung: "a² − 16 = (a − 4)²" salah — benarnya (a − 4)(a + 4); "(a² − 16)/(a − 4) = a − 4" salah — penyederhanaan yang benar a + 4 dengan syarat a ≠ 4; "2x + 4 = 2(x + 2)" benar; latihan: kerjakan dan perbaiki "x² − 25 = (x − 5)²", "y² + 12y + 36 = (y + 6)²", dan "4p − 8 = 4(p − 3)".</p>
 
   <h4>Batas Cakupan</h4>
-  <p>verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
+  <p>verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi. Subbab ini menguji kesamaan aljabar dari identitas yang sudah dibentuk, bukan mencari akar penyelesaian persamaan kuadrat yang dibahas pada Buku 03 Bab 6.</p>
 
   <h4>Keterkaitan</h4>
   <p>pasangan Bab 17F dan 18F, kini pada arah memecah. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.5.</p>
@@ -3406,7 +3406,7 @@
   <p>hanya diagnosis tanda pada empat contoh; sifat distributif dan aturan pangkat lengkap tetap di Bab 3, 10, 17, dan 18; nilai mutlak dibahas Bab 10D, bukan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 3, 10D, 17B, 18B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
+  <p>merangkum Bab 3, 10D, 17B, 18B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2, §6.4, §6.7, dan §9.1–§9.5.</p>
 
   </details>
 
@@ -3436,7 +3436,7 @@
   <p>hanya bentuk yang seluruh komponennya berada di bawah satu operasi perkalian atau pembagian yang boleh diuraikan; penjumlahan di dalam akar atau pangkat tidak boleh dipecah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>sintesis Bab 7F, 11E, 17F, 18F. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
+  <p>sintesis Bab 7F, 11E, 17F, 18F. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2, §6.4, §6.7, dan §9.1–§9.5.</p>
 
   </details>
 
@@ -3493,7 +3493,7 @@
   <p>contoh terhitung: "10/(2 + 3) = 10/2 + 10/3" salah — 2 ≠ 8,33; "√8 + √2 = √10" salah — 3√2 ≈ 4,24 ≠ 3,16; "(x² − 4)/(x − 2) = x² − 4" salah — benarnya x + 2 untuk x ≠ 2; "5/√4 = 5/2" benar; latihan: kerjakan "12/(3 + 1) = 12/3 + 12/1", "√18 + √8 = √26", dan "(y² − 25)/(y + 5) = y² − 25".</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya penyederhanaan bentuk, bukan penyelesaian persamaan; domain dan larangan penyebut nol mengikuti Bab 16.</p>
+  <p>hanya penyederhanaan bentuk, bukan penyelesaian persamaan; domain dan larangan penyebut nol mengikuti Bab 3E, 14A, dan 19D.</p>
 
   <h4>Keterkaitan</h4>
   <p>menutup seluruh kubu kesalahan buku ini. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4 dan §9.3.</p>
