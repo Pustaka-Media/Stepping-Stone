@@ -147,7 +147,7 @@
   <p>rumus: (−a)ⁿ = (−1)ⁿaⁿ; untuk a lebih dari 0: n genap → (−a)ⁿ = aⁿ dan hasilnya positif, n ganjil → (−a)ⁿ = −aⁿ dan hasilnya negatif; prosedur: baca posisi kurung → cek paritas n → tentukan tanda → hitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung (−2)³ = −8, −2³ = −8, (−2)⁴ = 16, dan −2⁴ = −16; tentukan tanda serta nilai (−5)⁶ dan −5⁶ tanpa menukar posisi kurung.</p>
+  <p>Contoh terhitung: (−2)³ = (−2)(−2)(−2) = −8 dan −2³ = −(2·2·2) = −8, sedangkan pada pangkat genap (−2)⁴ = 16 berbeda dengan −2⁴ = −16; latihan: tentukan tanda serta nilai (−5)⁶ dan −5⁶ tanpa menukar posisi kurung.</p>
 
   <h4>Batas Cakupan</h4>
   <p>aturan ini murni dari membuka perkalian berulang; aturan tanda pangkat lanjutan mengikuti sifat (ab)ⁿ pada Bab 7.</p>
@@ -1215,7 +1215,7 @@
   <p>prosedur: (1) sebar eksponen ke semua faktor termasuk tanda → (2) hitung tiap pangkat → (3) sederhanakan pecahan hasil → (4) tentukan tanda akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−3/4)³ = −27/64 (pangkat ganjil mempertahankan tanda); (−2x)² = 4x² untuk setiap x; (10⁻¹)² = 10⁻² = 1/100; latihan: kerjakan (−2/5)³, (−3y)², dan (10⁻²)³ dengan langkah bertahap.</p>
+  <p>contoh terhitung: (−3/4)³ = −27/64 (pangkat ganjil mempertahankan tanda); (−2x)² = 4x² untuk setiap x; (10⁻¹)² = 10⁻² = 1/100; latihan: kerjakan (−3/5)³, (−3y)², dan (10⁻²)³ dengan langkah bertahap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>x tetap sebagai simbol (hasil dibiarkan bervariabel); penjumlahan di dalam kurung tetap keluar cakupan aturan sebar.</p>
@@ -1659,7 +1659,7 @@
   <p>prosedur: cari k² terbesar yang masih ≤ radikan dan (k+1)² yang sudah lebih dari radikan → tulis apitan k kurang dari √n kurang dari k+1 → simpulkan bilangan bulat pengapitnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √50 diapit 7 < √50 < 8 sebab 7² = 49 dan 8² = 64, nilai √50 ≈ 7,07; √80 diapit 8 < √80 < 9; latihan: tentukan bilangan bulat pengapit √90 dan √130, lalu perkirakan nilai √70 lebih dekat ke 8 atau ke 9.</p>
+  <p>contoh terhitung: √40 diapit 6 < √40 < 7 sebab 6² = 36 dan 7² = 49, nilai √40 ≈ 6,32; √80 diapit 8 < √80 < 9; latihan: tentukan bilangan bulat pengapit √90 dan √130, lalu perkirakan nilai √70 lebih dekat ke 8 atau ke 9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>apitan cukup untuk keperluan menimbang; pendekatan desimal ketat tidak diminta kecuali dengan alat hitung yang diizinkan soal.</p>
@@ -3360,7 +3360,7 @@
   <p>prosedur: faktorkan → kalikan balik → bandingkan dengan bentuk asli → bila beda → telusuri langkah yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: "x² − 9 = (x − 3)²" salah — benarnya (x − 3)(x + 3); "(x² − 9)/(x − 3) = x − 3" salah — penyederhanaan yang benar x + 3 dengan syarat x ≠ 3; "2x + 4 = 2(x + 2)" benar; latihan: kerjakan dan perbaiki "x² − 25 = (x − 5)²", "y² + 10y + 25 = (y + 5)²", dan "4p − 8 = 4(p − 3)".</p>
+  <p>contoh terhitung: "a² − 16 = (a − 4)²" salah — benarnya (a − 4)(a + 4); "(a² − 16)/(a − 4) = a − 4" salah — penyederhanaan yang benar a + 4 dengan syarat a ≠ 4; "2x + 4 = 2(x + 2)" benar; latihan: kerjakan dan perbaiki "x² − 25 = (x − 5)²", "y² + 12y + 36 = (y + 6)²", dan "4p − 8 = 4(p − 3)".</p>
 
   <h4>Batas Cakupan</h4>
   <p>verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
@@ -3520,7 +3520,7 @@
   <p>pilih metode silang → hitung ulang dari hasil → bandingkan dengan data awal → bila selisih, telusuri baris pertama yang berbeda → tulis vonis lolos atau gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √72 = 6√2 lolos uji kuadrat balik (6√2)² = 72 ✓; "(x + 4)² = x² + 16" tertangkap substitusi x = 1: 25 ≠ 17; 8^(2/3) = 4 lolos dua jalan: (∛8)² = 4 dan ∛(8²) = 4; latihan: periksa √48 = 4√3, (a − 3)² = a² − 9, dan 27^(2/3) = 9 — tentukan mana yang lolos dan mana yang tertangkap.</p>
+  <p>contoh terhitung: √98 = 7√2 lolos uji kuadrat balik (7√2)² = 98 ✓; "(x + 4)² = x² + 16" tertangkap substitusi x = 1: 25 ≠ 17; 8^(2/3) = 4 lolos dua jalan: (∛8)² = 4 dan ∛(8²) = 4; latihan: periksa √48 = 4√3, (a − 3)² = a² − 9, dan 16^(3/4) = 8 — tentukan mana yang lolos dan mana yang tertangkap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan tidak menggantikan penurunan rumus; hanya tiga contoh di atas yang diaudit, sementara bank soal lain memakai prosedur yang sama.</p>
@@ -3587,7 +3587,7 @@
   <p>baca tujuan soal → tentukan bentuk sasaran → ubah dengan aturan yang sah → periksa syarat dan nilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 27^(2/3) = 9 ditulis sebagai 9; √72 = 6√2; x² − 9 = (x − 3)(x + 3); penyebut memakai bentuk faktor untuk membatalkan faktor bersama dengan syarat penyebut tidak nol; latihan: tulis 125^(2/3) sebagai bilangan bulat, √50 sebagai 5√2, y² − 16 sebagai (y − 4)(y + 4), lalu sebutkan syarat saat memakai bentuk faktor dalam penyebut.</p>
+  <p>contoh terhitung: 64^(2/3) = 16 ditulis sebagai 16; √72 = 6√2; x² − 49 = (x − 7)(x + 7); penyebut memakai bentuk faktor untuk membatalkan faktor bersama dengan syarat penyebut tidak nol; latihan: tulis 125^(2/3) sebagai bilangan bulat, √50 sebagai 5√2, y² − 16 sebagai (y − 4)(y + 4), lalu sebutkan syarat saat memakai bentuk faktor dalam penyebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak menyelesaikan teori polinomial umum atau memetakan ulang buku lain; peta lengkap: Buku 01 Bab 19E.</p>
