@@ -27,7 +27,7 @@
   <p>prosedur: baca situasi → tunjuk bagian yang pasti artinya → tunjuk bagian yang bisa ditafsirkan → catat tafsir yang berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>bandingkan dua kalimat: "tiga kali n, lalu ditambah empat" → 3n + 4 dan "tiga kali jumlah n dan empat" → 3(n + 4); untuk n = 5 hasilnya 19 dan 27, sehingga tanda kurung harus mengikuti makna kalimat.</p>
+  <p>Contoh terhitung: Bandingkan "tiga kali n, lalu ditambah empat" → 3n + 4 dengan "tiga kali jumlah n dan empat" → 3(n + 4); untuk n = 5 hasilnya 3(5) + 4 = 19 dan 3(5 + 4) = 27, sehingga tanda kurung mengikuti makna kalimat. Latihan: Terjemahkan "dua kali m dikurangi lima" dan "dua kali selisih m dan lima", lalu hitung keduanya untuk m = 6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>baru meninjau cara menulis, belum menyelesaikan hitungan apa pun; pendekatan situasi konkret bukan model matematis yang lengkap.</p>
@@ -60,7 +60,7 @@
   <p>prosedur membaca: kenali tanda → tentukan sisi kiri dan kanan → susun kalimat ulang dengan kata-kata sendiri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>ubah "7 + 5 = 12" menjadi kalimat lisan, lalu tulis ulang kalimat "jumlah dua bilangan itu sama dengan sepuluh" memakai simbol.</p>
+  <p>Contoh terhitung: Kalimat "hasil kali empat dan tujuh sama dengan dua puluh delapan" ditulis 4 · 7 = 28, dan "lima kurang dari dua belas" ditulis 5 < 12. Latihan: Ubah "7 + 5 = 12" menjadi kalimat lisan, lalu tulis ulang kalimat "jumlah a dan b sama dengan sepuluh" memakai simbol.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya mengenalkan makna baca simbol; aturan operasi lanjutan menjadi milik Bab 5.</p>
@@ -123,7 +123,7 @@
   <p>prosedur membaca: mulai dari dalam ke luar dan dari kiri ke kanan, tandai setiap tanda operasi sebelum menafsirkannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>kelompokkan mana yang ekspresi dan mana yang bukan dari daftar: 2x + 1, x + 2 = 5, 7, "x lebih besar 3".</p>
+  <p>Contoh terhitung: Dari daftar 2x + 1, x + 2 = 5, 7, dan "x lebih besar 3": 2x + 1 dan 7 adalah ekspresi (tidak memuat tanda hubung pernyataan), sedangkan x + 2 = 5 adalah persamaan dan "x lebih besar 3" adalah pertidaksamaan. Latihan: Kelompokkan mana yang ekspresi dari daftar 5y − 4, 2a = 8, 12, dan m > 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>ekspresi belum diperbolehkan berisi tanda pernyataan; aturan penyusunan lanjutan mengikuti Bab 13 dan Bab 15.</p>
@@ -183,7 +183,7 @@
   <p>prosedur memilih buku: baca judul → cocokkan dengan jenis persoalan → baca label Batas &amp; asumsi pada brief terkait.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan buku tujuan untuk empat persoalan: menyederhanakan 3(x+2), menyelesaikan 3x+2=11, menentukan akar polinomial, menggambar grafik y = x² − 1.</p>
+  <p>Contoh terhitung: Persoalan menyederhanakan 3(x + 2) → 3x + 6 ditangani di Buku 01 (manipulasi ekspresi), menyelesaikan 3x + 2 = 11 (x = 3) masuk Buku 03, menentukan akar polinomial masuk Buku 05, dan menggambar grafik y = x² − 1 masuk Buku 06. Latihan: Tentukan buku tujuan untuk: (a) menghitung |−7|, (b) menyederhanakan 2⁵ · 2³, dan (c) menyelesaikan 4k − 1 > 7.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta ini bersifat penunjuk arah, bukan materi buku lain; detail isi buku lain tidak dibahas di sini.</p>
@@ -231,7 +231,7 @@
   </details>
 
   <details>
-  <summary><h3>B. Bilangan cacah dan bilangan bulat (ℕ dan ℤ)</h3></summary>
+  <summary><h3>B. Bilangan asli, bilangan cacah, dan bilangan bulat (ℕ dan ℤ)</h3></summary>
 
   <p><strong>Catatan:</strong> Subbab menetapkan isi ℕ dan ℤ beserta titik perdebatannya: apakah nol termasuk bilangan cacah dan mengapa bilangan negatif menyusul setelah bilangan positif; kejelasan ini mencegah salah klasifikasi saat bekerja dengan tanda.</p>
 
@@ -283,7 +283,7 @@
   <p>prosedur: tulis bilangan sebagai p/q dengan p, q bulat → periksa q ≠ 0 → simpulkan keanggotaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tunjukkan 5, −3/4, dan 0,25 = 1/4 semuanya anggota ℚ, sedangkan bentuk dengan penyebut 0 tidak mendefinisikan bilangan apa pun.</p>
+  <p>Contoh terhitung: Bilangan 5 = 5/1 ∈ ℚ, −3/4 ∈ ℚ, dan 0,6 = 3/5 ∈ ℚ karena semuanya dapat ditulis sebagai p/q dengan p, q ∈ ℤ dan q ≠ 0; sebaliknya, 7/0 bukan anggota ℚ sebab pembagian oleh 0 tak terdefinisi. Latihan: Tentukan apakah −9, 0,125, √2, dan 4/0 termasuk anggota ℚ beserta satu kalimat alasan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>belum membahas bentuk desimal berulang atau penyederhanaan; operasi pecahan lanjut di Bab 7.</p>
@@ -823,7 +823,7 @@
   <p>rumus: a(b + c) = ab + ac; a(b − c) = ab − ac; prosedur sebar: kalikan faktor ke setiap suku, bawa tanda suku masing-masing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buka 3(x + 5), −2(x − 4), dan 7(2x − 3), lalu periksa dengan memasukkan x = 1 ke kedua bentuk.</p>
+  <p>Contoh terhitung: Dengan distributif, 3(x + 5) = 3x + 15 dan −2(x − 4) = −2x + 8; uji x = 1: −2(1 − 4) = −2(−3) = 6 dan −2(1) + 8 = 6 (sama). Latihan: Buka 5(p + 2) dan −4(2q − 3), lalu periksa keduanya dengan menyubstitusi p = 1 dan q = 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya sebar faktor ke penjumlahan/pengurangan; aturan perkalian dua binomial lengkap disusun ketika polinomial dibahas di Buku 05.</p>
@@ -1082,7 +1082,7 @@
   <p>prosedur pemeriksaan: ganti variabel (bila ada) dengan angka mudah → hitung dua bentuk → bila beda, salah satu pembukaan kurung bermasalah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>uji pembukaan 5 − (2 − x) dengan x = 3 pada kedua bentuk: 5 − (2 − x) dan 5 − 2 + x.</p>
+  <p>Contoh terhitung: Pada 5 − (2 − x) untuk x = 3, bentuk asli memberi 5 − (2 − 3) = 5 − (−1) = 6, dan bentuk hasil buka kurung 5 − 2 + x memberi 5 − 2 + 3 = 6 (cocok, sedangkan 5 − 2 − x keliru menjadi 0). Latihan: Uji pembukaan 8 − (4 − y) dengan y = 5 pada bentuk asli dan bentuk hasil buka kurung.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan dengan satu nilai menemukan kecocokan, bukan membuktikan identitas; pembuktian identitas ada pada bab penyederhanaan.</p>
@@ -1342,7 +1342,7 @@
   <p>prosedur: periksa apakah pola siklus ada → bila ada, rasional; bila pola berubah tanpa siklus, tidak rasional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 0,454545… = 45/99 = 5/11 dan 0,271271271… = 271/999 keduanya rasional sebab pola berulangnya siklis; 0,101001000100001… irasional sebab polanya memanjang tanpa siklus tetap; latihan: tentukan sifat 0,142857142857…, 0,23233233323333…, dan 0,101001000100001… beserta alasannya.</p>
+  <p>contoh terhitung: 0,454545… = 45/99 = 5/11 dan 0,271271271… = 271/999 keduanya rasional sebab pola berulangnya siklis; 0,101001000100001… irasional sebab polanya memanjang tanpa siklus tetap; latihan: tentukan sifat 0,142857142857…, 0,23233233323333…, dan 0,12112111211112… beserta alasannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penilaian pola didasarkan pada bentuk yang ditulis/diberikan; bukti kelanjutan desimal pembagian tidak dikerjakan.</p>
@@ -1405,7 +1405,7 @@
   <p>prosedur: kerjakan operasinya lebih dulu → cocokkan hasil dengan bentuk yang dikenali → baru simpulkan sifatnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √3·√12 = √36 = 6 rasional (hasilnya bilangan bulat); √3 + √3 = 2√3 ≈ 3,464 tetap irasional; 7·√5 ≈ 15,652 juga irasional; jadi operasi campuran tidak selalu mempertahankan sifat awal; latihan: tentukan sifat hasil √2·√2, √2 + 1, dan √2·3 satu per satu dengan alasan singkat.</p>
+  <p>contoh terhitung: dari definisi akar kuadrat, √2 · √2 = 2 (rasional), dan dengan sifat asosiatif serta lawan aditif, (3 + √5) + (1 − √5) = 4 (rasional); sebaliknya, √2 + 1 ≈ 2,414 dan 3 · √5 ≈ 6,708 tetap irasional; jadi operasi campuran harus diperiksa dari bentuk akhirnya; latihan: tentukan sifat hasil √3 · √3, (2 − √7) + √7, dan √3 + 4 dengan alasan singkat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya operasi yang hasilnya bisa disederhanakan dengan aturan pangkat yang sudah diketahui; aturan pangkat lanjut milik Buku 02.</p>
@@ -1565,7 +1565,7 @@
   <p>prosedur: estimasi → hitung bertahap → cocokkan → bila tidak cocok, periksa ulang langkah dari atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3,14159 dibulatkan ke dua desimal menjadi 3,14; latihan: kerjakan (19,8 · 4,1) − 2,7 dengan estimasi lebih dulu, lalu tulis catatan kecocokannya.</p>
+  <p>Contoh terhitung: Untuk (20,3 · 4,8) − 3,5, estimasi memberi 20 · 5 − 4 = 96; hitungan tepat memberi 97,44 − 3,5 = 93,94 yang masih dekat dengan pagar estimasi. Latihan: Kerjakan (19,8 · 4,1) − 2,7 dengan estimasi lebih dulu, lalu tulis catatan kecocokannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>soal dibatasi operasi yang sudah dibahas (jumlah, kurang, kali, bagi pecahan); persamaan dan pertidaksamaan tidak dipakai.</p>
@@ -1815,7 +1815,7 @@
   <p>hitung isi mutlak → ambil besar nonnegatif → selesaikan operasi di luar mutlak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung |−4 + 1| + |2 − 7| = 8; bandingkan |−2 − 3| = 5 dengan |−2| − |3| = −1; cari jarak −3 dan 4.</p>
+  <p>Contoh terhitung: |−4 + 1| + |2 − 7| = |−3| + |−5| = 3 + 5 = 8; jarak −3 dan 4 adalah |−3 − 4| = 7; sedangkan |−2 − 3| = 5 berbeda dari |−2| − |3| = −1. Latihan: Hitung |−6 + 2| + |1 − 9|, cari jarak antara −5 dan 2, lalu bandingkan |−4 − 5| dengan |−4| − |5|.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya evaluasi bilangan; penyelesaian persamaan dan pertidaksamaan nilai mutlak dirujuk ke Buku 04 Bab 9–11.</p>
@@ -1972,7 +1972,7 @@
   <p>prosedur memilih: ada tanda = atau tanda urutan dengan variabel → penyelesaian; tidak ada → penyederhanaan atau evaluasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>kelompokkan: 3x + 2, 3x + 2 = 11, 3x + 2 lebih dari 11, dan 3(2 + 4); tentukan permintaan tiap butir (sederhanakan, selesaikan, atau nilai).</p>
+  <p>Contoh terhitung: Dari daftar 4p − 5, 4p − 5 = 15, 4p − 5 > 15, dan 3(2 + 4): 4p − 5 adalah ekspresi (disederhanakan/dievaluasi), 3(2 + 4) = 18 ekspresi numerik (dinilai), 4p − 5 = 15 adalah persamaan (diselesaikan), dan 4p − 5 > 15 adalah pertidaksamaan. Latihan: Kelompokkan 6m + 1, 6m + 1 = 19, 5(3 − 1), dan 6m + 1 < 19 serta tulis permintaan tiap butir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyelesaian persamaan sendiri tidak dikerjakan — seluruh materinya di Buku 03; pertidaksamaan di Buku 04.</p>
@@ -2099,7 +2099,7 @@
   <p>prosedur: tandai penanda → tulis tiap bagian sebagai suku → kelompokkan atau keluarkan faktor sesuai artinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>dua kantong masing-masing berisi n apel dan satu kantong berisi 3 apel → 2n + 3; bandingkan dengan dua kantong berisi n dan 3 apel → n + 3. Uji keduanya untuk n = 4.</p>
+  <p>Contoh terhitung: Dua kantong masing-masing berisi n apel dan satu kantong berisi 3 apel ditulis 2n + 3; dua kantong yang berisi n dan 3 apel ditulis n + 3; pada n = 4 nilainya berbeda: 2(4) + 3 = 11 dan 4 + 3 = 7. Latihan: Tulis ekspresi untuk "3 kotak masing-masing berisi k buku ditambah 5 buku" dan bandingkan nilainya dengan k + 5 saat k = 6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>model berhenti pada penyusunan ekspresi; menentukan nilai n membutuhkan persamaan → Buku 03.</p>
@@ -2162,7 +2162,7 @@
   <p>prosedur: tulis kegiatan pertama → tandai hasilnya → rangkai kegiatan kedua pada hasil itu → uji dengan angka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis ekspresi untuk "ambil uang n rupiah lalu belanja 15 ribu", lalu uji untuk n = 50 ribu apakah hasilnya masuk akal.</p>
+  <p>Contoh terhitung: "Bawa uang m ribu rupiah, terima tambahan 20 ribu, lalu belanja 12 ribu" ditulis m + 20 − 12 = m + 8; untuk m = 30 hasilnya 30 + 8 = 38 ribu (masuk akal). Latihan: Tulis ekspresi untuk "ambil uang n ribu rupiah lalu belanja 15 ribu", lalu uji untuk n = 50 apakah hasilnya masuk akal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>situasi memakai operasi yang sudah dibahas (jumlah, kurang, kali, bagi, pangkat sebagai notasi); model persis satu persamaan tidak dituju.</p>
@@ -2259,7 +2259,7 @@
   <p>rumus ringkas: (1) kelompok bertanda kurung → (2) perkalian/pembagian → (3) penjumlahan/pengurangan; dalam tingkat yang sama: kiri ke kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2 + 3)·4 = 5·4 = 20, sebab kurung dikerjakan lebih dulu; latihan: hitung 6 + 4 · 3: 2 − 5 dan 12: 3 + 6 · 2 dengan menulis tiap langkahnya.</p>
+  <p>Contoh terhitung: Pada ekspresi bebas kurung 8 + 6 · 5 ÷ 3 − 4, perkalian/pembagian dikerjakan kiri ke kanan lebih dulu: 8 + 30 ÷ 3 − 4 = 8 + 10 − 4 = 14. Latihan: Hitung 6 + 4 · 3 ÷ 2 − 5 dan 12 ÷ 3 + 6 · 2 dengan menulis tiap langkahnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>ekspresi bebas kurung untuk tahap pertama; pangkat baru disentuh sebagai penanda bila muncul, bukan untuk latihan aturan.</p>
@@ -2289,7 +2289,7 @@
   <p>prosedur: kerjakan isi tiap kurung → hasilkan ekspresi baru tanpa kurung → lanjutkan konvensi Bab 13A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3(x + 2) pada x = 4 bernilai 3·6 = 18, sama dengan 3x + 6 = 12 + 6 = 18; latihan: hitung (5 + 3) · 2 dan 5 + 3 · 2, lalu hitung 4 · (7 − 3): 2 dan bandingkan dengan 4 · 7 − 3: 2.</p>
+  <p>Contoh terhitung: Bandingkan 3 · (4 + 2) dan 3 · 4 + 2: versi berkurung dihitung 3 · 6 = 18, sedangkan versi tanpa kurung mengikuti prioritas perkalian menjadi 12 + 2 = 14. Latihan: Hitung (5 + 3) · 2 dan 5 + 3 · 2, lalu hitung 4 · (7 − 3) ÷ 2 dan bandingkan dengan 4 · 7 − 3 ÷ 2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>isi kurung berupa ekspresi yang sudah bisa dinilai saat itu juga; nilai variabel baru diatur di Bab 18.</p>
@@ -2349,7 +2349,7 @@
   <p>prosedur: tulis ekspresi → kerjakan operasi prioritas tertinggi yang tersisa → tulis hasil baru → ulangi sampai satu angka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 20 − 2·(3 + 4) dikerjakan bertahap: kurung → 7, perkalian → 14, pengurangan → 20 − 14 = 6; latihan: evaluasi 18 − 3 · 4 + 10: 2 dengan catatan langkah, lalu evaluasi ((6 + 2) · 3 − 4): 5.</p>
+  <p>contoh terhitung: 20 − 2·(3 + 4) dikerjakan bertahap: kurung → 7, perkalian → 14, pengurangan → 20 − 14 = 6; latihan: evaluasi 18 − 3 · 4 + 10 ÷ 2 dengan catatan langkah, lalu evaluasi ((6 + 2) · 3 − 4) ÷ 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bilangan dinyatakan; substitusi variabel baru masuk pada Bab 18.</p>
@@ -2446,7 +2446,7 @@
   <p>rumus: a(b + c) = ab + ac dan a(b − c) = ab − ac; prosedur: kalikan faktor ke tiap suku → tulis hasil dengan tanda suku masing-masing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buka 4(x + 3), 2(5 − y), dan 7(2x − 3) − 4, lalu periksa salah satunya dengan x = 2.</p>
+  <p>Contoh terhitung: Dengan distributif, 4(x + 3) = 4x + 12 dan −3(2y − 5) = −6y + 15; verifikasi untuk x = 2: 4(2 + 3) = 20 dan 4(2) + 12 = 20. Latihan: Buka 2(5 − y) dan 6(3m + 1) − 4, lalu periksa hasilnya dengan y = 1 dan m = 2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>faktor berupa bilangan (boleh pecahan); perkalian dua faktor variabel di dalam kurung dibatasi cakupan Buku 05.</p>
@@ -2566,7 +2566,7 @@
   <p>prosedur: buka dengan hati-hati → substitusi angka ke bentuk sebelum dan sesudah → bila beda → telusuri baris sebaran yang bermasalah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>uji pembukaan 6 − 2(x − 3) dengan x = 0 pada kedua bentuk; tentukan langkah mana yang bila dilewat membuat hasilnya meleset.</p>
+  <p>Contoh terhitung: Pembukaan 6 − 2(x − 3) = 6 − 2x + 6 = 12 − 2x; uji x = 0: bentuk asli 6 − 2(0 − 3) = 6 + 6 = 12, cocok dengan 12 − 2(0) = 12 (jika tanda −2 · (−3) lupa dibalik, hasilnya keliru menjadi 0). Latihan: Buka 9 − 3(a − 2) lalu uji dengan a = 1 pada kedua bentuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya diagnosis distribusi tanda pada kurung, tanpa katalog kesalahan bilangan Bab 6E atau daftar lintas bab Bab 19C; satu nilai substitusi dapat menyangkal kesetaraan, bukan membuktikannya.</p>
@@ -2693,7 +2693,7 @@
   <p>prosedur: jalankan uji identitas → bila gagal → tulis ulang urutkan tanpa menggabung → bila lolos → kerjakan Bab 15B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah pada empat pernyataan penggabungan, termasuk 2x + 3x² = 5x² dan 7 + y = 7y, beserta pembetulannya.</p>
+  <p>Contoh terhitung: Pernyataan 2x + 3x² = 5x² salah (pangkat berbeda, tetap 2x + 3x²); pernyataan 7 + y = 7y juga salah (konstanta dan variabel tak sejenis, tetap 7 + y). Latihan: Nilai benar/salah serta betulkan jika salah: (a) 4a + 2b = 6ab dan (b) 5m² − 2m² = 3m².</p>
 
   <h4>Batas Cakupan</h4>
   <p>penolakannya bersyarat identitas; bila variabelnya bisa disamakan lewat aturan lain, itu pekerjaan bab/buku berbeda.</p>
@@ -2783,7 +2783,7 @@
   <p>prosedur baku Bab 15F dijalankan dua putaran bila perlu: buka → gabung → cek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>sederhanakan 5 − 2(3 − (2x − 1)) + 4(x + 2) dan 3(x − 2) − 2(1 − x) + 7, dengan catatan langkah dan cek substitusi x = 1.</p>
+  <p>Contoh terhitung: 3(x − 2) − 2(1 − x) + 7 = 3x − 6 − 2 + 2x + 7 = 5x − 1; verifikasi x = 1: 3(−1) − 2(0) + 7 = 4 dan 5(1) − 1 = 4. Latihan: Sederhanakan 5 − 2(3 − (2x − 1)) + 4(x + 2) dengan catatan langkah, lalu periksa hasilnya pada x = 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak ada persamaan yang diselesaikan; hasil berupa ekspresi tersederhana. Persamaan, pertidaksamaan, polinomial, dan fungsi masing-masing ada di Buku 03–06.</p>
@@ -2910,7 +2910,7 @@
   <p>rumus: (a·k)/(b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan identik → sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4·x)/(6·x) = 4/6 = 2/3 untuk setiap x ≠ 0; (5·(x − 1))/(3·(x − 1)) = 5/3 dengan syarat x ≠ 1; (x + 2)/(x + 2) = 1 hanya untuk x ≠ −2; latihan: sederhanakan (9w)/(15w) untuk w ≠ 0, lalu putuskan apakah (x + 2)/(x + 2) selalu sama dengan 1 — dengan syarat apa.</p>
+  <p>Contoh terhitung: (3x + 6)/(9x) = 3(x + 2)/(3 · 3x) = (x + 2)/(3x) untuk x ≠ 0, dan (5(x − 1))/(3(x − 1)) = 5/3 dengan syarat x ≠ 1; sebaliknya, pencoretan suku (2 + 3)/(5 + 3) ≠ 2/5 karena 5/8 ≠ 2/5. Latihan: Sederhanakan (9w)/(15w) untuk w ≠ 0, lalu putuskan apakah (x + 2)/(x + 2) selalu sama dengan 1 — dengan syarat apa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>faktorisasi memakai pemisahan faktor sederhana; faktorisasi polinomial sistematis menjadi milik Buku 05 dan Buku 38.</p>
@@ -2940,7 +2940,7 @@
   <p>catat larangan → coret faktor bersama yang tak nol → uji satu nilai yang sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>sederhanakan 4x/(6x²) = 2/(3x), x ≠ 0; 3(x + 1)/(6(x + 1)) = 1/2, x ≠ −1; jelaskan mengapa nilai terlarang tetap dikeluarkan.</p>
+  <p>Contoh terhitung: (4x)/(6x²) = (2x · 2)/(2x · 3x) = 2/(3x) dengan syarat x ≠ 0, dan 3(x + 1)/(6(x + 1)) = 1/2 dengan syarat x ≠ −1 (nilai terlarang tetap dicatat karena ekspresi awal tidak terdefinisi di sana). Latihan: Sederhanakan (8y)/(12y²) dan 4(t − 2)/(20(t − 2)) beserta syarat penyebutnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>faktor sudah tampak; tanpa faktorisasi polinomial umum atau operasi antarpecahan, yang dibahas pada Buku 05.</p>
@@ -3185,16 +3185,16 @@
   <p>Pembaca mensubstitusikan nilai negatif dengan penulisan kurung yang benar dan menjelaskan akibat tanpa kurung.</p>
 
   <h4>Poin bahasan</h4>
-  <p>−x untuk x = −3 menjadi −(−3) = 3; tanpa kurung menjadi −3 − 3; keharusan kurung pada eksponen dan operasi majemuk; memeriksa dengan membaca ulang langkah.</p>
+  <p>−x untuk x = −3 ditulis −(−3) = 3 (tanpa kurung penulisan −-3 tidak sah); pada pangkat, (−3)² = 9 berbeda dengan −3² = −9; memeriksa dengan membaca ulang langkah.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kurung substitusi — tanda kurung penampung nilai negatif; bukan operasi perkalian dua.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: ganti x dengan (nilai) → buka mengikuti aturan kurung → evaluasi. Contoh pola: f(x) = x − 7 dengan x = −2 ditulis (−2) − 7.</p>
+  <p>prosedur: ganti x dengan (nilai) → buka mengikuti aturan kurung → evaluasi. Contoh pola: x − 7 dengan x = −2 ditulis (−2) − 7 = −9.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 4 − x untuk x = −6: 4 − (−6) = 10, dan untuk x = 6: 4 − 6 = −2; x² + x untuk x = −3: (−3)² + (−3) = 9 − 3 = 6; tanpa kurung, −3² = −9 berbeda dari (−3)² = 9; latihan: hitung 7 − y untuk y = −5 dan 2n² untuk n = −4, lalu bandingkan −4² dengan (−4)².</p>
+  <p>Contoh terhitung: Pada 4 − x, x = −6 menghasilkan 4 − (−6) = 10, sedangkan x = 6 menghasilkan 4 − 6 = −2; pada x² + x untuk x = −3 diperoleh (−3)² + (−3) = 9 − 3 = 6 (tanpa kurung, −3² = −9 keliru). Latihan: Hitung 7 − y untuk y = −5 dan 2n² untuk n = −4, lalu bandingkan −4² dengan (−4)².</p>
 
   <h4>Batas Cakupan</h4>
   <p>fokus pada penulisan; pemahaman fungsi tetap ditunda ke Buku 06.</p>
@@ -3284,7 +3284,7 @@
   <p>catat x dan y → periksa penyebut → ganti tiap huruf dengan bilangan dalam kurung → hitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>untuk x = −2, y = 3 hitung 2x + 3y = 5 dan x² − xy = 10; evaluasi (x + y)/(x − y) = −1/5, lalu jelaskan mengapa x = y tidak sah.</p>
+  <p>Contoh terhitung: Untuk x = −3 dan y = 4, diperoleh 2x + 3y = 2(−3) + 3(4) = 6, x² − xy = (−3)² − (−3)(4) = 21, dan (x + y)/(x − y) = (−3 + 4)/(−3 − 4) = −1/7 (x = y tidak sah karena penyebut menjadi 0). Latihan: Untuk a = −1 dan b = 5, hitung 3a + 2b, a² − ab, serta (a + b)/(a − b).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya evaluasi pada pasangan tertentu; bukan sistem persamaan; domain dan fungsi formal pada Buku 06.</p>
@@ -3351,7 +3351,7 @@
   <p>prosedur: baca dengan konvensi → tulis ulang secara eksplisit → bandingkan dua tafsir mungkin → bila masih dua, konfirmasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: dari tulisan "1/2x", dua tafsir yang mungkin adalah (1/2)x dan 1/(2x); untuk x = 8 hasilnya 4 dan 1/16 — jauh berbeda, sehingga tulisan eksplisit (1/2)x atau 1/(2x) wajib dipakai; latihan: dari tulisan "5/m + 2", tulis dua tafsir yang mungkin, tentukan mana yang butuh klarifikasi, lalu tulis ulang versi eksplisitnya.</p>
+  <p>Contoh terhitung: Dari tulisan "3/4p", dua tafsir yang mungkin adalah (3/4)p dan 3/(4p); untuk p = 6 hasilnya 9/2 dan 1/8 — jauh berbeda, sehingga tulisan eksplisit (3/4)p atau 3/(4p) wajib dipakai. Latihan: Dari tulisan "5/m + 2", tulis dua tafsir yang mungkin, tentukan mana yang butuh klarifikasi, lalu tulis ulang versi eksplisitnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>membaca mengikuti konvensi yang diajarkan di buku ini; konvensi bidang lain tidak dicampur.</p>
@@ -3381,7 +3381,7 @@
   <p>prosedur: kerjakan → tinjau lima kategori satu per satu → perbaiki yang terdeteksi → ulangi pemeriksaan substitusi akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: tiga hasil kerja sengaja salah: (a) 2x + 3x² disederhanakan menjadi 5x² (salah — suku bukan sejenis, hasilnya tetap 2x + 3x²); (b) −(x − 4) = −x − 4 (salah — benarnya −x + 4); (c) 1/2x dibaca (1/2)x tanpa klarifikasi (salah — ambigu); latihan: berikan hasil kerja yang sengaja memuat satu kesalahan tiap kategori; temukan dan perbaiki semuanya.</p>
+  <p>Contoh terhitung: Tiga hasil kerja sengaja salah: (a) 4y + 5y² disederhanakan menjadi 9y² (salah — pangkat berbeda, tetap 4y + 5y²); (b) −(m − 6) = −m − 6 (salah — benarnya −m + 6); (c) 2/3k dibaca (2/3)k tanpa kurung (salah — ambigu). Latihan: Perbaiki tiga kesalahan berikut: 3a + 2a² = 5a², −(p − 7) = −p − 7, dan 4/5n.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesalahan yang diperiksa hanya dalam lingkup buku ini; kesalahan substansi konsep dilaporkan dan dirujuk sesuai babnya.</p>
