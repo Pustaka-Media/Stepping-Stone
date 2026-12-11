@@ -153,7 +153,7 @@
   <p>prosedur: baca ekspresi per bagian → tulis kalimat → baca ulang → cocokkan urutan tanda dengan tulisan awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada 4x + 3 dengan x = 2, nilainya 4·2 + 3 = 11; latihan: tulis kalimat untuk (x − 4)/2 dan tulis simbol untuk "setengah dari selisih bilangan itu dengan empat".</p>
+  <p>contoh terhitung: Ekspresi 4x + 3 dibaca "empat kali suatu bilangan x, lalu ditambah tiga", sedangkan 4(x + 3) dibaca "empat kali jumlah suatu bilangan x dan tiga"; penulisan ulang menjaga urutan operasi tanpa menghitung nilainya; latihan: tulis kalimat untuk (x − 4)/2 dan tulis simbol untuk "setengah dari selisih bilangan itu dengan empat".</p>
 
   <h4>Batas Cakupan</h4>
   <p>kalimat hanya menyampaikan makna ekspresi; belum diminta menyelesaikan nilai apa pun.</p>
@@ -1429,7 +1429,7 @@
   <p>Pembaca menguji ulang tiga klaim penampilan palsu dan menggantinya dengan simpulan yang berdasar definisi.</p>
 
   <h4>Poin bahasan</h4>
-  <p>desimal panjang ≠ irasional; akar ≠ selalu irasional; pecahan besar ≠ selalu lebih besar; penampilan seperti.000 di ekor bilangan tidak mengubah keanggotaan.</p>
+  <p>desimal panjang ≠ irasional; akar ≠ selalu irasional; pecahan besar ≠ selalu lebih besar; penampilan seperti ,000 di ekor bilangan (misalnya 5,000) tidak mengubah keanggotaan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>tidak ada simbol baru; definisi ℚ dan irasional dipakai ulang sebagai alat uji.</p>
@@ -1505,7 +1505,7 @@
   <p>prosedur: ganti tiap bilangan dengan bilangan mudah di sekitarnya → kerjakan hitungan kasar → catat sebagai rentang hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 4,6 dibulatkan ke satuan terdekat menjadi 5, dan 19,8 × 4,1 diperkirakan 20 × 4 = 80; latihan: perkirakan hasil 19,8 · 4,1 sebelum menghitung, lalu cocokkan hasil tepatnya dengan perkiraan itu.</p>
+  <p>contoh terhitung: 4,6 dibulatkan ke satuan terdekat menjadi 5, dan 19,8 × 4,1 diperkirakan 20 × 4 = 80; latihan: perkirakan hasil 31,2 · 2,9 sebelum menghitung, lalu cocokkan hasil tepatnya dengan perkiraan itu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>estimasi hanya untuk pemeriksaan dan penyaringan; nilai tepat tetap dihitung ketika diminta.</p>
@@ -1623,7 +1623,7 @@
   <p>Pembaca menjelaskan nilai mutlak sebagai jarak dan menuliskan nilai mutlak beberapa bilangan dengan benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>jarak dari 0 selalu nonnegatif; −4 dan 4 berjarak sama dari 0; membaca |baca| sebagai "jarak bilangan itu dari nol".</p>
+  <p>jarak dari 0 selalu nonnegatif; −4 dan 4 berjarak sama dari 0; membaca |a| sebagai "jarak bilangan itu dari nol".</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>|a| — nilai mutlak a, jarak a dari titik 0 pada garis bilangan.</p>
@@ -2476,7 +2476,7 @@
   <p>rumus: −(a + b) = −a − b; −(a − b) = −a + b; prosedur: tulis −1(…) → sebar → sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: −(x − 7) pada x = 2 bernilai −(−5) = 5, sama dengan −x + 7 = 5; latihan: buka −(x − 7), −(3x + 5), dan −(−2x + 4), lalu uji dengan substitusi ke dua bentuk.</p>
+  <p>contoh terhitung: −(x − 7) pada x = 2 bernilai −(−5) = 5, sama dengan −x + 7 = 5; latihan: buka −(x − 9), −(3x + 5), dan −(−2x + 4), lalu uji dengan substitusi ke dua bentuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>berlaku untuk kurung satu lapis; lapisan ganda dikerjakan berurutan di Bab 14D.</p>
@@ -2572,7 +2572,7 @@
   <p>hanya diagnosis distribusi tanda pada kurung, tanpa katalog kesalahan bilangan Bab 6E atau daftar lintas bab Bab 19C; satu nilai substitusi dapat menyangkal kesetaraan, bukan membuktikannya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 14; Bab 15 mulai menggabungkan suku hasil pembukaan. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.4.</p>
+  <p>menutup Bab 14; Bab 15 mulai menggabungkan suku hasil pembukaan. Sumber: OpenStax, Elementary Algebra 2e (2020), §1.9.</p>
 
   </details>
 
@@ -3441,7 +3441,7 @@
   <p>prosedur memilih buku: kenali jenis persoalan → cocokkan peta → konfirmasi dengan judul bab target.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: enam persoalan dipetakan ke buku tujuan: aturan pangkat 2³·2⁴ → Buku 02; menyelesaikan 2x − 6 = 0 → Buku 03; |x + 1| = 7 → Buku 04; faktorisasi x² − 9 → Buku 05; nilai terbesar y = 3 − x² → Buku 06; rerata nilai ujian dan luas segitiga dari tiga sisinya dirujuk ke cabang Statistika dan Geometri; latihan: petakan enam persoalan campuran lain ke buku tujuannya, termasuk dua yang harus dirujuk ke cabang lain.</p>
+  <p>contoh terhitung: enam persoalan dipetakan ke buku tujuan: aturan pangkat 2³·2⁴ → Buku 02; menyelesaikan 2x − 6 = 0 → Buku 03; |x + 1| = 7 → Buku 04 (persamaan dan pertidaksamaan nilai mutlak); faktorisasi x² − 9 → Buku 05; nilai terbesar y = 3 − x² → Buku 06; rerata nilai ujian dan luas segitiga dari tiga sisinya dirujuk ke cabang Statistika dan Geometri; latihan: petakan enam persoalan campuran lain ke buku tujuannya, termasuk dua yang harus dirujuk ke cabang lain.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta bersifat penunjuk; detail materi buku lain tidak dibahas — baca di bukunya.</p>
@@ -3501,7 +3501,7 @@
   <p>prosedur situasi: petakan ketentuan → tulis ekspresi → sederhanakan → substitusi &amp; evaluasi → cek estimasi → catat rujukan bila ada bagian di luar cakupan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk Dari situasi kas 2(s − 15) + (s + 40), penyederhanaan memberi 3s + 10; evaluasi untuk s = 20 menghasilkan 70 (masuk akal terhadap estimasi 3·20 + 10 = 70), dan untuk s = −10 menghasilkan −20; bagian mencari nilai s agar 3s + 10 = 0 diserahkan ke Buku 03. Latihan: Untuk ekspresi saldo 4(k − 5) − (k − 12), sederhanakan, evaluasi untuk k = 8 dan k = −2, periksa dengan estimasi, lalu tandai bagian mana yang butuh Buku 03 bila sisa diminta nol.</p>
+  <p>contoh terhitung: Dari situasi kas 2(s − 15) + (s + 40), penyederhanaan memberi 3s + 10; evaluasi untuk s = 20 menghasilkan 70 (masuk akal terhadap estimasi 3·20 + 10 = 70), dan untuk s = −10 menghasilkan −20; bagian mencari nilai s agar 3s + 10 = 0 diserahkan ke Buku 03. Latihan: Untuk ekspresi saldo 4(k − 5) − (k − 12), sederhanakan, evaluasi untuk k = 8 dan k = −2, periksa dengan estimasi, lalu tandai bagian mana yang butuh Buku 03 bila sisa diminta nol.</p>
 
   <h4>Batas Cakupan</h4>
   <p>situasi diselesaikan sampai batas yang bisa ditulis dan dievaluasi; penemuan nilai khusus dirujuk ke persamaan Buku 03.</p>
