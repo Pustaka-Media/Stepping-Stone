@@ -1420,7 +1420,7 @@
 <details>
 <summary><h2>Bab 9: Notasi ilmiah dan aturan pangkat yang bekerja di dalamnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menautkan buku dengan notasi ilmiah dari buku sebelumnya: aturan pangkat yang sudah dibuktikan kini dipakai mengalikan dan membagi perkalian bilangan berpangkat sepuluh. Seluruh langkah dijalankan transparan — faktor kecil dan faktor sepuluh diurungkan berurutan — sampai kebiasaan itu menjadi cepat tanpa kehilangan jejak alasan.</p>
+<p><strong>Catatan:</strong> Bab ini menautkan buku dengan notasi ilmiah dari buku sebelumnya: aturan pangkat yang sudah dibuktikan kini dipakai mengalikan dan membagi perkalian bilangan berpangkat sepuluh. Seluruh langkah dijalankan transparan — faktor kecil dan faktor sepuluh dikerjakan berurutan — sampai kebiasaan itu menjadi cepat tanpa kehilangan jejak alasan.</p>
 
   <details>
   <summary><h3>A. Mengalikan pangkat sepuluh: aturan Bab 4 langsung terpakai</h3></summary>
@@ -2102,7 +2102,7 @@
   <p>prosedur: faktor kuadrat di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √18 = 3√2, jadi bentuk √18 belum sederhana sedangkan 3√2 sudah; 7/√3 = 7√3/3 setelah penyebut dirasionalkan; latihan: nilai √45, √(3/4), dan 5/√2 — tentukan mana yang sudah sederhana dan kerjakan yang belum.</p>
+  <p>contoh terhitung: √18 = 3√2, jadi bentuk √18 belum sederhana sedangkan 3√2 sudah; 4√18/6 = (4 · 3√2)/6 = 2√2 karena faktor kuadrat dikeluarkan dan pecahannya disederhanakan; latihan: nilai √45, √(3/4), dan 6√8/4 — tentukan mana yang sudah sederhana dan kerjakan yang belum.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kriteria ini berlaku untuk keperluan buku ini dan dipakai konsisten di seluruh latihannya.</p>
@@ -2132,7 +2132,7 @@
   <p>prosedur perbaikan: faktorkan ulang radikan → tentukan faktor kuadrat sebenarnya → keluarkan akarnya → cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: klaim "√(4x) = 4√x" salah — benarnya √(4x) = 2√x sebab 4 = 2²; "√75 = 5√3" benar; "√(25 · 6) = 5√6" benar; latihan: periksa klaim "√(9y) = 9√y" dan "√(49 · 3) = 7√3", lalu perbaiki yang salah.</p>
+  <p>contoh terhitung: untuk x ≥ 0, klaim "√(4x) = 4√x" salah — benarnya √(4x) = 2√x sebab 4 = 2²; "√75 = 5√3" benar; "√(25 · 6) = 5√6" benar; latihan: untuk y ≥ 0, periksa klaim "√(9y) = 9√y" dan "√(49 · 3) = 7√3", lalu perbaiki yang salah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesalahan dinilai dari ketepatan langkah; hasil akhir wajib memenuhi kriteria Bab 12E.</p>
@@ -2190,13 +2190,13 @@
   <p>Pembaca menjumlahkan dan mengurangkan dua bentuk akar sejenis dengan mengoperasikan koefisiennya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>menjaga radikan, mengoper koefisien; mengeluarkan √n sebagai faktor bersama sebagai alasan aturan; koefisien 1 tersirat; hasil nol menghapus suku.</p>
+  <p>menjaga radikan, mengoperasikan koefisien; mengeluarkan √n sebagai faktor bersama sebagai alasan aturan; koefisien 1 tersirat; hasil nol menghapus suku.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>a√n + b√n = (a + b)√n; koefisien negatif tetap membawa tandanya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: a√n ± b√n = (a ± b)√n; prosedur: pastikan sejenis → oper koefisien → tulis ulang dengan radikan sama.</p>
+  <p>rumus: a√n ± b√n = (a ± b)√n; prosedur: pastikan sejenis → operasikan koefisien → tulis ulang dengan radikan sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: 3√2 + 7√2 = 10√2; 9√5 − 4√5 = 5√5; 6√3 − 6√3 = 0; latihan: hitung 8√7 + 2√7, 10√6 − 3√6, dan 4√11 − 4√11.</p>
@@ -2564,13 +2564,13 @@
   <p>Pembaca menjalankan sifat pangkat lama pada eksponen pecahan dengan langkah yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>mengalikan basis sama: jumlah eksponen pecahan; membagi: selisih; memangkat pangkat: kali; membagi pangkat pecahan serupa (pangkat fasih); mengecek hasil dengan bentuk akar.</p>
+  <p>mengalikan basis sama: jumlah eksponen pecahan; membagi: selisih; memangkat pangkat: kali; membagi pangkat pecahan berbasis sama; mengecek hasil dengan bentuk akar.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>seluruh sifat Bab 4–6 dinyatakan berlaku; tidak ada sifat baru untuk eksponen pecahan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: a^(m/n)·a^(p/q) = a^(m/n + p/q); (a^(m/n))^k = a^(mk/n); prosedur: pastikan basis sama → oper eksponen sebagai pecahan → sederhanakan hasil eksponennya.</p>
+  <p>rumus: a^(m/n)·a^(p/q) = a^(m/n + p/q); (a^(m/n))^k = a^(mk/n); prosedur: pastikan basis sama → operasikan eksponen sebagai pecahan → sederhanakan hasil eksponennya.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: 4^(1/2) · 4^(1/4) = 4^(3/4) = (∜4)³ = 2^(3/2) ≈ 2,83; (9^(1/3))³ = 9¹ = 9; 8^(2/3) ÷ 8^(1/3) = 8^(1/3) = 2; latihan: hitung 25^(1/2) · 25^(1/2), sederhanakan (8^(1/3))⁴, dan kerjakan 27^(2/3) ÷ 27^(1/3).</p>
@@ -2667,7 +2667,7 @@
   <p>apit bawah-atas dari radikan; akar dari dua ujung apitan; memperkirakan posisi relatif terhadap titik tengah; menulis perkiraan sebagai perbandingan (lebih dekat ke …); pemanfaatan dalam memvalidasi hasil hitung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>apitan akar — ketikan dua bilangan bulat pengapit yang keduanya dikuadratkan; perkiraan bertanda " kurang dari " lebih aman daripada desimal keliru.</p>
+  <p>apitan akar — pasangan dua bilangan bulat pengapit yang keduanya dikuadratkan; perkiraan bertanda " kurang dari " lebih aman daripada desimal keliru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>rumus: k² kurang dari n kurang dari (k+1)² → k kurang dari √n kurang dari k+1; prosedur: temukan k → bandingkan jarak n ke k² dan (k+1)² → simpulkan perkiraan.</p>
@@ -3540,7 +3540,7 @@
   <details>
   <summary><h3>A. Peta kemampuan akhir: apa yang kini bisa dikerjakan</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab menyusun ringkasan tujuan seluruh bab dalam bentuk kemampuan nyata: mengoperasi pangkat, menilai akar, memfaktorkan, menghitung kuadrat binomial — daftar yang berfungsi sebagai peta belajar dan bahan evaluasi diri pertama sebelum masuk ke batas cakupan.</p>
+  <p><strong>Catatan:</strong> Subbab menyusun ringkasan tujuan seluruh bab dalam bentuk kemampuan nyata: mengoperasikan pangkat, menilai akar, memfaktorkan, menghitung kuadrat binomial — daftar yang berfungsi sebagai peta belajar dan bahan evaluasi diri pertama sebelum masuk ke batas cakupan.</p>
 
   <p><strong>Brief:</strong></p>
 
