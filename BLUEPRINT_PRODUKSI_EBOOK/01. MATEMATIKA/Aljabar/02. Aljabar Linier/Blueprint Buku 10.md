@@ -149,7 +149,7 @@
   <p>Pastikan penyebut tidak nol, lalu kalikan pembilang dan penyebut dengan konjugatnya. Sederhanakan penyebut menjadi bilangan real, susun pembilang dalam bentuk baku, lalu uji dengan perkalian balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: hitung (5−i)/(2+3i). Langkah 1: kalikan pembilang dan penyebut dengan 2−3i. Langkah 2: pembilang menjadi (5−i)(2−3i)=7−17i, sedangkan penyebut menjadi 2²+3²=13. Hasil akhir: 7/13−17i/13. Verifikasi: hasil tersebut dikalikan dengan 2+3i menghasilkan (140+130i−51i+51)/169? Periksa langsung: pembilangnya (7−17i)(2+3i)=65−13i, sehingga setelah dibagi 13 diperoleh 5−i. Latihan: hitung (1+4i)/(3−2i).</p>
+  <p>Contoh terhitung: hitung (5−i)/(2+3i). Langkah 1: kalikan pembilang dan penyebut dengan konjugat penyebut 2−3i. Langkah 2: pembilang menjadi (5−i)(2−3i)=7−17i dan penyebut menjadi 2²+3²=13. Hasil akhir: 7/13−17i/13. Verifikasi: (7/13−17i/13)(2+3i)=[(7−17i)(2+3i)]/13=(65−13i)/13=5−i. Latihan: hitung (1+4i)/(3−2i).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bagian ini membahas pembagian dengan penyebut taknol melalui konjugat, bukan definisi lengkap modulus atau sifat geometrisnya.</p>
@@ -243,7 +243,7 @@
   <p>Untuk z,w∈ℂ berlaku |zw|=|z||w|; jika z≠0, maka |1/z|=1/|z| dan |w/z|=|w|/|z|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan (zw)̄=z̄w̄ untuk menghitung kuadrat modulus hasil kali. Ambil akar tak negatif pada kedua ruas, lalu gunakan |z|>0 untuk membuktikan rumus invers.</p>
+  <p>Gunakan (zw)̄=z̄w̄ untuk menghitung kuadrat modulus hasil kali. Ambil akar tak negatif pada kedua ruas, lalu gunakan |z|&gt;0 untuk membuktikan rumus invers.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: hitung modulus (2−i)/(1+2i). Langkah 1: |2−i|=√5 dan |1+2i|=√5. Langkah 2: gunakan hukum modulus pembagian karena penyebut tak nol. Hasil akhir: |(2−i)/(1+2i)|=√5/√5=1. Verifikasi: hasil bagi itu sama dengan −i, yang bermodulus 1. Latihan: hitung |(3+4i)/(2−i)|.</p>
@@ -276,7 +276,7 @@
   <p>Kembangkan |z+w|² dan gunakan Re(z w̄)≤|z w̄|=|z||w|. Bandingkan dengan (|z|+|w|)², lalu ambil akar tak negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: taksir |(2+i)+(−1+3i)|. Langkah 1: jumlahkan bilangan, diperoleh 1+4i, sehingga modulusnya √17. Langkah 2: jumlahkan batas modulus, yaitu √5+√10. Hasil akhir: √17≤√5+√10. Verifikasi: kuadrat ruas kanan adalah 15+2√50=15+10√2>17. Latihan: tentukan kapan kesamaan terjadi untuk z=3−6i dan w=−1+2i.</p>
+  <p>Contoh terhitung: taksir |(2+i)+(−1+3i)|. Langkah 1: jumlahkan bilangan, diperoleh 1+4i, sehingga modulusnya √17. Langkah 2: jumlahkan batas modulus, yaitu √5+√10. Hasil akhir: √17≤√5+√10. Verifikasi: kuadrat ruas kanan adalah 15+2√50=15+10√2&gt;17. Latihan: tentukan kapan kesamaan terjadi untuk z=3−6i dan w=−1+2i.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ketaksamaan berlaku untuk dua bilangan kompleks dan dapat diperluas berulang kali; kasus integral belum dibahas di sini.</p>
@@ -493,7 +493,7 @@
   <p>Gunakan p(z̄)=p(z)̄ untuk menunjukkan bahwa akar nonreal z disertai akar z̄. Setelah itu, nyatakan faktorisasi linear atas ℂ dengan memperhitungkan derajat dan multiplisitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: faktorkan p(z)=z³−2z²+2z−2. Langkah 1: substitusi z=1+i memberi p(1+i)=0, sehingga 1+i adalah akar. Langkah 2: karena koefisien p real, 1−i juga akar; pembagian oleh (z−1−i)(z−1+i)=z²−2z+2 menyisakan faktor z−1. Hasil akhir: p(z)=(z−1)(z²−2z+2). Verifikasi: pengembangan memberi z³−2z²+2z−2. Latihan: faktorkan z³−4z²+5z−2.</p>
+  <p>Contoh terhitung: faktorkan p(z)=z³−3z²+4z−2. Langkah 1: substitusi z=1+i memberi (1+i)³−3(1+i)²+4(1+i)−2=(−2+2i)−6i+(4+4i)−2=0, sehingga 1+i adalah akar. Langkah 2: karena koefisien p real, 1−i juga akar; pembagian oleh (z−1−i)(z−1+i)=z²−2z+2 menyisakan faktor z−1. Hasil akhir: p(z)=(z−1)(z²−2z+2). Verifikasi: pengembangan (z−1)(z²−2z+2) menghasilkan z³−3z²+4z−2. Latihan: faktorkan z³−4z²+5z−2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teorema dasar aljabar dinyatakan untuk polinomial tak konstan; pembuktian teorema dan metode numerik pencarian akar tidak dibahas.</p>
@@ -524,7 +524,7 @@
   <p>Modulus menyatakan jarak titik kompleks dari titik asal, sedangkan fase menentukan arah titik tersebut. Tanda bagian real dan imajiner harus diperiksa sebelum memilih sudut.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk z=x+iy≠0, r=|z|=√(x²+y²)>0 dan z=r(cos θ+i sin θ), dengan θ salah satu argumen z.</p>
+  <p>Untuk z=x+iy≠0, r=|z|=√(x²+y²)&gt;0 dan z=r(cos θ+i sin θ), dengan θ salah satu argumen z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung r dari koordinat, lalu tentukan kuadran berdasarkan tanda x dan y. Pilih θ yang sesuai, tulis bentuk polar, kemudian periksa kembali bahwa r cos θ=x dan r sin θ=y.</p>
@@ -810,7 +810,7 @@
   <p>Contoh terhitung: hitung Σ(k=0 hingga 5)i^k. Langkah 1: ambil q=i dan n=6; karena i≠1, gunakan rumus jumlah geometri. Langkah 2: i^6=−1, sehingga jumlahnya (1−(−1))/(1−i)=2/(1−i). Hasil akhir: 1+i. Verifikasi: pengelompokan suku memberi (1−1)+(i−i)+1+i=1+i. Latihan: hitung Σ(k=0 hingga 3)(−i)^k.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Hanya jumlah berhingga yang dibahas; syarat |q|<1 diperlukan untuk kajian deret geometri tak hingga, bukan di sini.</p>
+  <p>Hanya jumlah berhingga yang dibahas; syarat |q|&lt;1 diperlukan untuk kajian deret geometri tak hingga, bukan di sini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rumus ini membantu membuktikan penyaringan akar persatuan pada Bab 7D. Sumber: Zill &amp; Shanahan, <em>Complex Analysis: A First Course with Applications</em>, edisi ke-3, §1.4; Brown &amp; Churchill, <em>Complex Variables and Applications</em>, Bab 3.</p>
@@ -1248,7 +1248,7 @@
   <p>Tulis sinus atau cosinus dengan eksponensial, samakan kedua suku untuk mencari nol, lalu gunakan hasilnya sebagai penyebut. Keluarkan nol penyebut dari domain rasio.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: tentukan domain tan z dan nilai tan(π/4+i ln 2). Langkah 1: tan z=sin z/cos z, sehingga domainnya ℂ tanpa titik π/2+kπ. Langkah 2: gunakan tan(x+iy)=(sin 2x+i sinh 2y)/(cos 2x+cosh 2y); untuk x=π/4, y=ln 2, hasilnya i sinh(2 ln 2)/cosh(2 ln 2)=i·15/17. Hasil akhir: tan z=15i/17. Verifikasi: cos(2x)+cosh(2y)=0+17/4≠0. Latihan: tentukan domain cot z.</p>
+  <p>Contoh terhitung: tentukan domain tan z dan nilai tan(π/4+i ln 2). Langkah 1: tan z=sin z/cos z, sehingga domainnya ℂ tanpa titik π/2+kπ (k∈ℤ). Langkah 2: gunakan tan(x+iy)=(sin 2x+i sinh 2y)/(cos 2x+cosh 2y); untuk x=π/4 dan y=ln 2, diperoleh (sin(π/2)+i sinh(2 ln 2))/(cos(π/2)+cosh(2 ln 2))=(1+15i/8)/(17/8). Hasil akhir: tan(π/4+i ln 2)=8/17+15i/17. Verifikasi: cos(2x)+cosh(2y)=0+17/8≠0. Latihan: tentukan domain cot z dan hitung cot(π/4+i ln 2).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menetapkan nol dan domain fungsi rasional trigonometri; klasifikasi orde pole dan perhitungan residu dibahas kemudian.</p>
@@ -1375,7 +1375,7 @@
   <p>Nyatakan z dalam koordinat polar dan pilih Arg pada interval yang ditetapkan. Untuk memeriksa kontinuitas, bandingkan limit fase dari dua sisi cut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: bandingkan nilai utama di dekat −2. Langkah 1: untuk z=−2+iε dengan ε>0 kecil, argumen mendekati π. Langkah 2: untuk z=−2−iε, argumen mendekati −π, sedangkan nilai tepat pada −2 memakai Arg(−2)=π. Hasil akhir: limit Log dari atas ialah ln 2+iπ, sedangkan dari bawah ialah ln 2−iπ. Verifikasi: kedua nilai berbeda 2πi. Latihan: tentukan Arg utama dari −1−i.</p>
+  <p>Contoh terhitung: bandingkan nilai utama di dekat −2. Langkah 1: untuk z=−2+iε dengan ε&gt;0 kecil, argumen mendekati π. Langkah 2: untuk z=−2−iε, argumen mendekati −π, sedangkan nilai tepat pada −2 memakai Arg(−2)=π. Hasil akhir: limit Log dari atas ialah ln 2+iπ, sedangkan dari bawah ialah ln 2−iπ. Verifikasi: kedua nilai berbeda 2πi. Latihan: tentukan Arg utama dari −1−i.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai utama ditetapkan untuk z≠0, tetapi tidak mendefinisikan fungsi kontinu pada seluruh bidang berlubang.</p>
@@ -1559,7 +1559,7 @@
   <p>Pada D=ℂ\{x∈ℝ:x≤0}, akar utama ditulis √z=exp(Log z/2); kedua solusi persamaan w²=z ialah √z dan −√z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis z=ρe^(iθ), dengan ρ>0 dan θ=Arg z∈(−π,π). Akar utama ialah √ρe^(iθ/2); periksa kuadrannya dan kuadratkan untuk memastikan hasil.</p>
+  <p>Tulis z=ρe^(iθ), dengan ρ&gt;0 dan θ=Arg z∈(−π,π). Akar utama ialah √ρe^(iθ/2); periksa kuadrannya dan kuadratkan untuk memastikan hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: tentukan akar kuadrat utama z=−3−4i. Langkah 1: |z|=5, sehingga bagian real akar utama ialah √((5−3)/2)=1. Langkah 2: bagian imajiner negatif dan bermodulus √((5+3)/2)=2. Hasil akhir: √(−3−4i)=1−2i; akar lainnya −1+2i. Verifikasi: (1−2i)²=−3−4i. Latihan: tentukan akar utama 5+12i.</p>
@@ -1622,7 +1622,7 @@
   <p>Pilih z yang tidak berada pada potongan cabang. Hitung z^a dengan Log utama, tentukan kembali argumen utama hasilnya, lalu bandingkan pangkat bersarang dengan z^(ab).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: uji (z^(1/2))²=z untuk z=−1+i pada cabang utama. Langkah 1: Arg z=3π/4, sehingga √z=√(√2)e^(3πi/8). Langkah 2: kuadratkan, maka (√z)²=√2e^(3πi/4)=−1+i. Hasil akhir: identitas ini berlaku untuk contoh tersebut. Verifikasi: kuadrat akar mengembalikan z karena argumen setengahnya tidak melampaui batas cabang. Latihan: uji √(z²)=z untuk z=−1+i.</p>
+  <p>Contoh terhitung: uji (z²)^(1/2)=z untuk z=−1+i pada cabang utama. Langkah 1: z=−1+i=√2e^(3πi/4) sehingga z²=2e^(3πi/2)=−2i dengan argumen utama Arg(z²)=−π/2. Langkah 2: akar utama memberi (z²)^(1/2)=√2e^(−πi/4)=1−i=−z. Hasil akhir: (z²)^(1/2)=1−i≠−1+i, membuktikan identitas gagal. Verifikasi: argumen 3π/2 keluar dari selang utama (−π,π] sehingga bergeser −2π. Latihan: uji (z^(1/2))²=z untuk z=−1+i pada cabang utama dan bandingkan hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pemeriksaan dibatasi pada pangkat utama dan titik di luar potongan cabang; tidak menetapkan identitas untuk semua eksponen atau domain.</p>
@@ -1876,7 +1876,7 @@
   <p>Tentukan titik dan domain fungsi terlebih dahulu. Pilih aturan yang sesuai, periksa bahwa penyebut tidak nol atau komposisi terdefinisi, lalu substitusikan nilai dan sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: turunkan q(z)=(z²+1)/(z−2) pada z=3+i. Langkah 1: aturan hasil bagi memberi q′(z)=[2z(z−2)−(z²+1)]/(z−2)²=(z²−4z−1)/(z−2)². Langkah 2: pada z=3+i, pembilangnya −4+2i dan penyebutnya 1+4i. Hasil akhir: q′(3+i)=(4+18i)/17. Verifikasi: pembagian dengan 1+4i menghasilkan nilai tersebut. Latihan: hitung q′(1+i).</p>
+  <p>Contoh terhitung: turunkan q(z)=(z²+1)/(z−2) pada z=3+i. Langkah 1: aturan hasil bagi memberi q′(z)=[2z(z−2)−(z²+1)]/(z−2)²=(z²−4z−1)/(z−2)². Langkah 2: pada z=3+i, pembilangnya (3+i)²−4(3+i)−1=(8+6i)−12−4i−1=−5+2i dan penyebutnya (1+i)²=2i. Hasil akhir: q′(3+i)=(−5+2i)/(2i)=1+5i/2. Verifikasi: perkalian (1+5i/2)(2i)=−5+2i cocok dengan pembilang. Latihan: hitung q′(1+i).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aturan hasil bagi berlaku hanya saat g(a)≠0; aturan rantai memerlukan g terdiferensial di a dan f terdiferensial di g(a).</p>
@@ -2063,7 +2063,7 @@
   <p>Hitung turunan parsial dan cari titik yang memenuhi CR. Di titik itu, hitung limit hasil bagi selisih, lalu periksa apakah CR berlaku di seluruh lingkungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: f(z)=|z|²=x²+y². Langkah 1: u_x=2x, u_y=2y, sedangkan v_x=v_y=0; CR hanya berlaku saat x=y=0. Langkah 2: untuk h≠0, [f(h)−f(0)]/h=|h|²/h=conj(h), yang menuju 0. Hasil akhir: f′(0)=0, tetapi f tidak holomorf di lingkungan asal. Verifikasi: setiap lingkungan asal memuat titik bukan asal tempat CR gagal. Latihan: uji f(z)=|z|⁴ di asal.</p>
+  <p>Contoh terhitung: uji f(z)=x³−iy³ pada a=0. Langkah 1: u_x=3x², u_y=0, v_x=0, v_y=−3y²; di (0,0) seluruh turunan parsial nol sehingga CR terpenuhi dan f′(0)=0. Langkah 2: di titik sekitar (1,0), u_x=3≠v_y=0 sehingga CR gagal pada setiap lingkungan buka dari 0. Hasil akhir: f terdiferensialkan di 0 tetapi tidak holomorf di 0. Verifikasi: CR gagal pada semua titik dengan x²≠−y² (yakni selain asal). Latihan: uji g(z)=x²−iy² pada a=0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh ini membedakan turunan di satu titik dari holomorfi lokal; contoh ini tidak membantah kriteria cukup dengan turunan parsial kontinu.</p>
@@ -2347,7 +2347,7 @@
   <p>Identifikasi domain tempat f holomorf, lalu tentukan apakah domain memiliki lubang. Jika domain simply connected, terapkan teorema Cauchy pada loop tertutup di dalamnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: tinjau f(z)=1/(z−2) pada D=ℂ\{2} dan γ(t)=2+eⁱᵗ, 0≤t≤2π. Langkah 1: D berlubang, sehingga tidak simply connected. Langkah 2: dz=ieⁱᵗdt dan f(γ(t))=e⁻ⁱᵗ. Hasil akhir: ∮γ f(z) dz=∫₀²π i dt=2πi. Verifikasi: nilai tak nol menunjukkan mengapa syarat simply connected penting. Latihan: periksa apakah cakram |z|<3 simply connected.</p>
+  <p>Contoh terhitung: uji ∮_γ dz/(z²+1) pada domain tak terhubung sederhana ℂ\{i,−i} sepanjang lingkaran γ:|z−i|=1 berlawanan arah jarum jam. Langkah 1: tuliskan 1/(z²+1)=[1/(z+i)]/(z−i), dengan g(z)=1/(z+i) holomorf pada cakram |z−i|≤1. Langkah 2: formula integral Cauchy memberi ∮_γ g(z)/(z−i) dz = 2πi·g(i) = 2πi/(2i) = π. Hasil akhir: integral bernilai π≠0 meski f holomorf di sepanjang γ. Verifikasi: kutub z=i terkurung di dalam γ sehingga domain tidak simply connected terhadap kontur. Latihan: hitung ∮_{|z|=3} dz/(z²+1) dan bandingkan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Topologi yang diperlukan dibatasi pada konsep loop dan lubang. Pembuktian umum melalui homotopi dan konstruksi antiturunan tidak dibahas di sini.</p>
@@ -2601,7 +2601,7 @@
   <p>Tentukan pusat dan disk holomorfi, lalu hitung turunan f di pusat untuk memperoleh koefisien. Nyatakan radius sedikitnya sejauh disk itu dijamin bebas singularitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: kembangkan f(z)=1/(2−z) di pusat a=0. Langkah 1: tulis f(z)=½·1/(1−z/2). Langkah 2: gunakan deret geometri, sehingga f(z)=Σₙ₌₀∞zⁿ/2ⁿ untuk |z|&lt;2. Hasil akhir: koefisien z³ adalah 1/16 dan radius konvergensinya 2. Verifikasi: singularitas terdekat berada di z=2. Latihan: tentukan tiga koefisien awal bagi 1/(3−z).</p>
+  <p>Contoh terhitung: kembangkan f(z)=1/(2−z) di pusat a=0. Langkah 1: tulis f(z)=½·1/(1−z/2). Langkah 2: gunakan deret geometri, sehingga f(z)=Σₙ₌₀∞ zⁿ/2ⁿ⁺¹ untuk |z|&lt;2. Hasil akhir: koefisien z³ adalah 1/16 dan radius konvergensinya 2. Verifikasi: singularitas terdekat berada di z=2 dan 1/2⁴=1/16. Latihan: tentukan tiga koefisien awal bagi 1/(3−z).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bagian ini membahas representasi Taylor fungsi holomorf kompleks, bukan deret formal atau semua fungsi halus bernilai real.</p>
@@ -2749,16 +2749,16 @@
   <p>Pembaca mampu menentukan orde nol fungsi holomorf dan menjelaskan keterisolasian nolnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Orde nol di \(a\) ditentukan oleh pangkat terkecil dengan koefisien Taylor tak nol. Pada domain terhubung, nol fungsi holomorf tak identik nol bersifat terisolasi.</p>
+  <p>Orde nol di a ditentukan oleh pangkat terkecil dengan koefisien Taylor tak nol. Pada domain terhubung, nol fungsi holomorf tak identik nol bersifat terisolasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Nol \(a\) berorde \(m\) jika \(f(z)=(z-a)^m g(z)\), dengan \(m\ge1\), \(g\) holomorf, dan \(g(a)\ne0\).</p>
+  <p>Nol a berorde m jika f(z)=(z-a)ᵐ g(z), dengan m≥1, g holomorf, dan g(a)≠0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kembangkan \(f\) dalam deret Taylor di \(a\), lalu cari indeks pertama \(m\) dengan \(f^{(m)}(a)\ne0\). Faktorkan \((z-a)^m\) dan gunakan kontinuitas \(g\).</p>
+  <p>Kembangkan f dalam deret Taylor di a, lalu cari indeks pertama m dengan f⁽ᵐ⁾(a)≠0. Faktorkan (z-a)ᵐ dan gunakan kontinuitas g.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: tentukan orde nol \(f(z)=(z-2)^3(e^z+1)\) di \(z=2\). Langkah 1: tulis \(f(z)=(z-2)^3g(z)\), dengan \(g(z)=e^z+1\). Langkah 2: hitung \(g(2)=e^2+1\ne0\). Hasil akhir: \(z=2\) adalah nol berorde 3. Verifikasi: faktor \(g\) tetap tak nol di lingkungan cukup kecil sekitar 2. Latihan: tentukan orde nol \(z^2(z+4)\) di 0.</p>
+  <p>Contoh terhitung: tentukan orde nol f(z)=(z-2)³(eᶻ+1) di z=2. Langkah 1: tulis f(z)=(z-2)³g(z), dengan g(z)=eᶻ+1. Langkah 2: hitung g(2)=e²+1≠0. Hasil akhir: z=2 adalah nol berorde 3. Verifikasi: faktor g tetap tak nol di lingkungan cukup kecil sekitar 2. Latihan: tentukan orde nol z²(z+4) di 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hasil keterisolasian berlaku untuk fungsi holomorf tak identik nol pada domain terhubung, bukan fungsi identik nol.</p>
@@ -2782,13 +2782,13 @@
   <p>Singularitas removable terjadi bila fungsi pada disk berlubang memiliki limit berhingga di pusat. Nilai limit itu menghasilkan perluasan holomorf yang unik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika \(f\) holomorf pada \(0&lt;|z-a|&lt;r\) dan \(\lim_{z\to a}f(z)=L\in\mathbb C\), singularitas \(a\) removable.</p>
+  <p>Jika f holomorf pada 0&lt;|z-a|&lt;r dan lim<sub>z→a</sub>f(z)=L∈ℂ, singularitas a removable.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung limit di pusat atau periksa deret Laurent. Jika principal part kosong, tetapkan nilai fungsi di pusat sama dengan limit untuk memperoleh perluasan holomorf.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: perluas \(f(z)=(e^z-1)/z\) di \(z=0\). Langkah 1: untuk \(z\ne0\), gunakan \(e^z=1+z+z^2/2+\cdots\). Langkah 2: bagi deret dengan \(z\), sehingga \(f(z)=1+z/2+z^2/6+\cdots\). Hasil akhir: definisikan \(f(0)=1\). Verifikasi: deret yang diperoleh konvergen di sekitar 0 dan memberi fungsi holomorf. Latihan: cari nilai perluasan \((\cos z-1)/z^2\) di 0.</p>
+  <p>Contoh terhitung: perluas f(z)=(eᶻ-1)/z di z=0. Langkah 1: untuk z≠0, gunakan eᶻ=1+z+z²/2+⋯. Langkah 2: bagi deret dengan z, sehingga f(z)=1+z/2+z²/6+⋯. Hasil akhir: definisikan f(0)=1. Verifikasi: deret yang diperoleh konvergen di sekitar 0 dan memberi fungsi holomorf. Latihan: cari nilai perluasan (cos z-1)/z² di 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas singularitas terisolasi dengan limit berhingga; klasifikasi pole dan singularitas esensial dibahas terpisah.</p>
@@ -2812,13 +2812,13 @@
   <p>Pole berorde hingga memiliki sejumlah terbatas pangkat negatif dalam deret Laurent. Orde pole adalah besar pangkat negatif paling besar dengan koefisien tak nol.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>\(a\) pole berorde \(m\ge1\) jika \(f(z)=(z-a)^{-m}g(z)\), dengan \(g\) holomorf dan \(g(a)\ne0\).</p>
+  <p>a pole berorde m≥1 jika f(z)=(z-a)⁻ᵐg(z), dengan g holomorf dan g(a)≠0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Faktorkan fungsi di sekitar \(a\), batalkan faktor yang sama, lalu periksa faktor holomorf tersisa di pusat. Pangkat penyebut tersisa menentukan orde pole.</p>
+  <p>Faktorkan fungsi di sekitar a, batalkan faktor yang sama, lalu periksa faktor holomorf tersisa di pusat. Pangkat penyebut tersisa menentukan orde pole.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: tentukan pole \(f(z)=(z+1)/(z-i)^3\) di \(z=i\). Langkah 1: tulis \(f(z)=(z-i)^{-3}(z+1)\). Langkah 2: nilai faktor holomorf di pusat ialah \(i+1\ne0\). Hasil akhir: \(i\) pole berorde 3. Verifikasi: pembilang tidak mempunyai faktor \(z-i\), sehingga tidak ada pembatalan yang menurunkan orde. Latihan: tentukan orde pole \(1/(z+2)^4\) di \(-2\).</p>
+  <p>Contoh terhitung: tentukan pole f(z)=(z+1)/(z-i)³ di z=i. Langkah 1: tulis f(z)=(z-i)⁻³(z+1). Langkah 2: nilai faktor holomorf di pusat ialah i+1≠0. Hasil akhir: i pole berorde 3. Verifikasi: pembilang tidak mempunyai faktor z-i, sehingga tidak ada pembatalan yang menurunkan orde. Latihan: tentukan orde pole 1/(z+2)⁴ di -2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya pole berorde positif hingga yang dibahas; rumus residu untuk pole berorde tinggi tidak diturunkan di sini.</p>
@@ -2842,13 +2842,13 @@
   <p>Singularitas esensial memiliki tak hingga banyak suku pangkat negatif tak nol pada deret Laurent. Karena itu, singularitas tersebut bukan removable maupun pole.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Singularitas terisolasi \(a\) esensial jika principal part deret Laurent \(f(z)=\sum_{n=-\infty}^{\infty}c_n(z-a)^n\) tak berhingga.</p>
+  <p>Singularitas terisolasi a esensial jika principal part deret Laurent f(z)=Σ<sub>n=-∞</sub><sup>∞</sup>cₙ(z-a)ⁿ tak berhingga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kembangkan fungsi pada annulus berlubang di sekitar \(a\). Periksa koefisien pangkat negatif; jika tak hingga banyak yang tak nol, klasifikasikan \(a\) sebagai singularitas esensial.</p>
+  <p>Kembangkan fungsi pada annulus berlubang di sekitar a. Periksa koefisien pangkat negatif; jika tak hingga banyak yang tak nol, klasifikasikan a sebagai singularitas esensial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: klasifikasikan singularitas \(f(z)=e^{2/z}\) di 0. Langkah 1: gunakan deret eksponensial untuk memperoleh \(e^{2/z}=\sum_{n=0}^{\infty}2^n z^{-n}/n!\). Langkah 2: setiap koefisien \(2^n/n!\) tak nol. Hasil akhir: 0 esensial. Verifikasi: deret memuat tak hingga pangkat negatif, bukan principal part berhingga. Latihan: klasifikasikan singularitas \(e^{1/z^2}\) di 0.</p>
+  <p>Contoh terhitung: klasifikasikan singularitas f(z)=e²⁄ᶻ di 0. Langkah 1: gunakan deret eksponensial untuk memperoleh e²⁄ᶻ=Σ<sub>n=0</sub><sup>∞</sup>2ⁿ z⁻ⁿ/n!. Langkah 2: setiap koefisien 2ⁿ/n! tak nol. Hasil akhir: 0 esensial. Verifikasi: deret memuat tak hingga pangkat negatif, bukan principal part berhingga. Latihan: klasifikasikan singularitas e¹⁄ᶻ² di 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokusnya klasifikasi deret Laurent; teorema Picard dan perilaku nilai fungsi di sekitar singularitas tidak dibuktikan.</p>
@@ -2872,13 +2872,13 @@
   <p>Orde nol pembilang dan penyebut menentukan perilaku quotient setelah faktor bersama dibatalkan. Klasifikasi singularitas terisolasi mensyaratkan fungsi tunggal pada seluruh disk berlubang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika \(f,g\) berorde \(m,n\) di \(a\), maka \(f/g\) berorde \(m-n\) setelah faktor holomorf tak nol dipisahkan.</p>
+  <p>Jika f,g berorde m,n di a, maka f/g berorde m-n setelah faktor holomorf tak nol dipisahkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan orde pembilang dan penyebut secara terpisah, lalu kurangi orde penyebut dari orde pembilang. Periksa bahwa quotient tunggal dan holomorf pada disk berlubang penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: klasifikasikan \(f(z)=(1-\cos z)/z^2\) di 0. Langkah 1: deret Taylor memberi \(1-\cos z=z^2/2-z^4/24+\cdots\). Langkah 2: bagi dengan \(z^2\), sehingga \(f(z)=1/2-z^2/24+\cdots\). Hasil akhir: singularitas removable dengan perluasan \(f(0)=1/2\). Verifikasi: orde pembilang dan penyebut sama-sama 2. Latihan: tentukan perluasan \(z^4/z^2\) di 0.</p>
+  <p>Contoh terhitung: klasifikasikan f(z)=(1-cos z)/z² di 0. Langkah 1: deret Taylor memberi 1-cos z=z²/2-z⁴/24+⋯. Langkah 2: bagi dengan z², sehingga f(z)=1/2-z²/24+⋯. Hasil akhir: singularitas removable dengan perluasan f(0)=1/2. Verifikasi: orde pembilang dan penyebut sama-sama 2. Latihan: tentukan perluasan z⁴/z² di 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Logaritma kompleks tidak holomorf tunggal pada disk berlubang penuh sekitar 0, sehingga titik cabangnya tidak diklasifikasikan sebagai pole terisolasi.</p>
@@ -2921,7 +2921,7 @@
   <p>Pembahasan terbatas pada singularitas terisolasi dan deret Laurent yang berlaku pada anulus sekitar pusat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koefisien lokal ini menjadi dasar rumus pole dan teorema residu pada subbab berikutnya. Sumber: Zill &amp; Shanahan, <em>Complex Analysis</em>, §6.3; Brown &amp; Churchill, <em>Complex Variables and Applications</em>, Bab 6.</p>
+  <p>Residu merangkum bagian utama deret Laurent dari Bab 17D dan menjadi masukan teorema residu pada Subbab 19E. Sumber: Dennis G. Zill &amp; Patrick D. Shanahan, <em>Complex Analysis: A First Course with Applications</em>, edisi ke-3 (2015), §6.3 dan §6.5; James Ward Brown &amp; Ruel V. Churchill, <em>Complex Variables and Applications</em>, edisi ke-9 (2014), Bab 6.</p>
 
   </details>
 
@@ -3289,7 +3289,7 @@
   <p>Bangun normalisasi N untuk tripel asal dan M untuk tripel tujuan. Karena keduanya mengirim titik bersesuaian ke 0, 1, ∞, peta yang dicari ialah M⁻¹∘N.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Cari peta yang mengirim 0, 1, 2 berturut-turut ke 1, 0, ∞. Langkah 1: Normalisasi asalnya ialah N(z)=z/(2−z). Langkah 2: Normalisasi tujuan ialah M(w)=−w/(w−1), sebab 1, 0, ∞ dikirim ke 0, 1, ∞. Hasil akhir: T=M⁻¹∘N=1−z/(2−z)=(2−2z)/(2−z). Verifikasi: T(0)=1, T(1)=0, dan T(2)=∞. Latihan: bangun peta untuk tripel lain yang berbeda.</p>
+  <p>Contoh terhitung: cari peta yang mengirim 0, 1, 2 berturut-turut ke 1, 0, ∞. Langkah 1: normalisasi asalnya ialah N(z)=z/(2−z) yang mengirim 0, 1, 2 ke 0, 1, ∞. Langkah 2: normalisasi tujuan ialah M(w)=1−w, sebab 1, 0, ∞ dikirim ke 0, 1, ∞ (dengan M⁻¹(u)=1−u). Hasil akhir: T=M⁻¹∘N=1−z/(2−z)=(2−2z)/(2−z). Verifikasi: T(0)=1, T(1)=0, dan T(2)=∞. Latihan: bangun peta yang mengirim −1, 0, 1 ke 0, 1, ∞.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ketiga titik pada setiap tripel harus berbeda; kasus yang melibatkan ∞ ditangani dengan rumus limit atau bentuk homogen.</p>
@@ -3476,7 +3476,7 @@
   <p>Substitusikan tiga titik untuk memperoleh koefisien, lalu hitung determinan matriksnya. Susun invers dengan menyelesaikan w=T(z), kemudian uji komposisi dan titik yang dikirim ke ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: bangun dan balikkan N(z)=z/(2−z). Langkah 1: matriks koefisiennya [1,0;−1,2] berdeterminan 2, dan N(0)=0, N(1)=1, N(2)=∞. Langkah 2: dari w=z/(2−z), diperoleh z=2w/(1+w). Hasil akhir: N⁻¹(w)=2w/(1+w), dengan N⁻¹(−1)=∞ pada ℂ̂. Verifikasi: substitusi memberi N(N⁻¹(w))=w untuk w≠−1. Latihan: tentukan citra 3. Verifikasi juga citra batas: |3|²=9.</p>
+  <p>Contoh terhitung: bangun peta Möbius T yang mengirim −1, 0, 1 berturut-turut ke 0, i, ∞ beserta inversnya. Langkah 1: bentuk T(z)=k(z+1)/(z−1); syarat T(0)=−k=i memberi k=−i, sehingga T(z)=i(z+1)/(1−z). Langkah 2: dari w=i(z+1)/(1−z), diperoleh w−wz=iz+i, maka z=(w−i)/(w+i). Hasil akhir: T(z)=i(z+1)/(1−z) dan T⁻¹(w)=(w−i)/(w+i). Verifikasi: T(2)=−3i dan T⁻¹(−3i)=(−4i)/(−2i)=2. Latihan: tentukan T(i) dan periksa dengan T⁻¹(T(i)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memakai bidang kompleks diperluas untuk nilai tak hingga, tanpa mengkaji klasifikasi rinci citra lingkaran.</p>
@@ -3542,7 +3542,7 @@
   <p>Subbab ini tidak membahas integral vektor real, persamaan diferensial parsial, FFT, SVD, atau geometri kompleks tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Bab ini menutup Buku 10 dan menyiapkan penggunaan medan kompleks serta konjugasi pada aljabar linear Buku 11. Sumber: Zill &amp; Shanahan, <em>Complex Analysis: A First Course with Applications</em>, §1.1; Brown &amp; Churchill, <em>Complex Variables and Applications</em>, Bab 1.</p>
+  <p>Subbab ini menutup buku dengan menegaskan batas materi analisis kompleks dan prasyaratnya menuju teori nilai eigen. Sumber: Dennis G. Zill &amp; Patrick D. Shanahan, <em>Complex Analysis: A First Course with Applications</em>, edisi ke-3 (2015), §1.1; Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §6.1.</p>
 
   </details>
 
