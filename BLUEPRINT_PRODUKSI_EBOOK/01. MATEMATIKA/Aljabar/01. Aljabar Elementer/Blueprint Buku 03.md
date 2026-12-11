@@ -97,7 +97,7 @@
   <details>
   <summary><h3>D. Operasi ekuivalen: menjaga keseimbangan</h3></summary>
 
-  <p><strong>Catatan:</strong> Aturan langkah dipasang: menambah atau mengurangi bilangan yang sama di kedua sisi, serta mengalih atau membagi dengan bilangan tidak nol, tidak mengubah akar persamaan — keempat operasi ini menjadi senjata resmi penyelesaian, dan sifat keekivalannya dibuktikan dengan alasan substitusi, bukan sekadar "boleh dipindah".</p>
+  <p><strong>Catatan:</strong> Aturan langkah dipasang: menambah atau mengurangi bilangan yang sama di kedua sisi, serta mengalikan atau membagi dengan bilangan tidak nol, tidak mengubah akar persamaan — keempat operasi ini menjadi senjata resmi penyelesaian, dan sifat keekivalannya dibuktikan dengan alasan substitusi, bukan sekadar "boleh dipindah".</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -404,15 +404,15 @@
   <details>
   <summary><h3>B. Pecahan dengan penyebut bilangan</h3></summary>
 
-  <p><strong>Catatan:</strong> Pecahan yang penyebutnya angka tetap — bukan variabel — tidak membuat persamaan non-linear; cukup mengalih dua sisi dengan persekutuan penyebut sehingga pecahan hilang dalam satu langkah, dan langkah ini aman karena pengalinya pasti tidak nol.</p>
+  <p><strong>Catatan:</strong> Pecahan yang penyebutnya angka tetap — bukan variabel — tidak membuat persamaan non-linear; cukup mengalikan dua sisi dengan persekutuan penyebut sehingga pecahan hilang dalam satu langkah, dan langkah ini aman karena pengalinya pasti tidak nol.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca menghilangkan pecahan konstanta dari persamaan linear dengan mengalih dua sisi ke persekutuan penyebutnya.</p>
+  <p>Pembaca menghilangkan pecahan konstanta dari persamaan linear dengan mengalikan dua sisi ke persekutuan penyebutnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>penyebut angka tetap → pengali pasti ≠ 0 (aman menurut Bab 1D); memilih persekutuan sederhana; mengalih seluruh sisi, bukan hanya suku berpecahan; hasil berupa bentuk tanpa pecahan; keuntungan: langkah baku langsung jalan.</p>
+  <p>penyebut angka tetap → pengali pasti ≠ 0 (aman menurut Bab 1D); memilih persekutuan sederhana; mengalikan seluruh sisi, bukan hanya suku berpecahan; hasil berupa bentuk tanpa pecahan; keuntungan: langkah baku langsung jalan.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>persekutuan penyebut — bilangan habis dibagi semua penyebut (cukup KPK); pecahan konstanta — pecahan yang penyebutnya bilangan tanpa variabel.</p>
@@ -433,7 +433,7 @@
   <details>
   <summary><h3>C. Pecahan dalam bentuk pecahan</h3></summary>
 
-  <p><strong>Catatan:</strong> Bentuk (ax + b)/c = d dan turunannya diselesaikan dua cara: keluarkan penyebut dengan mengalih, atau kerjakan pecahan kanan-kiri bersamaan — keduanya menghasilkan bentuk kanonik yang sama; pilihan hanya soal kepraktisan, dan latihan membandingkan keduanya menanam fleksibilitas.</p>
+  <p><strong>Catatan:</strong> Bentuk (ax + b)/c = d dan turunannya diselesaikan dua cara: keluarkan penyebut dengan mengalikan, atau kerjakan pecahan kanan-kiri bersamaan — keduanya menghasilkan bentuk kanonik yang sama; pilihan hanya soal kepraktisan, dan latihan membandingkan keduanya menanam fleksibilitas.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1565,7 +1565,7 @@
   <p>Pembaca memakai Vieta pada bentuk belum kanonik dan menjelaskan invarians akar terhadap pengalian konstanta.</p>
 
   <h4>Poin bahasan</h4>
-  <p>pindahkan semua suku sebelum membaca a, b, c; mengalih bentuk ≠ mengubah akar; mengalikan seluruh persamaan dengan konstanta non-nol: akar tidak berubah → koefisien berubah tetapi −b/a dan c/a tetap; mengecek dua bentuk setara memberi Σ dan Π sama; kapan seragamkan dulu wajib (bentuk tidak tertata).</p>
+  <p>pindahkan semua suku sebelum membaca a, b, c; mengalikan bentuk ≠ mengubah akar; mengalikan seluruh persamaan dengan konstanta non-nol: akar tidak berubah → koefisien berubah tetapi −b/a dan c/a tetap; mengecek dua bentuk setara memberi Σ dan Π sama; kapan seragamkan dulu wajib (bentuk tidak tertata).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>kanonik sama dengan bentuk yang siap dibaca Vieta; pengalian skala — kalikan seluruh persamaan dengan bilangan ≠ 0.</p>
@@ -2079,7 +2079,7 @@
 <details>
 <summary><h2>Bab 13: Persamaan berpecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini masuk ke wilayah yang secara lahiriah melanggar aturan keekivalen: variabel bersemayam di penyebut, sehingga mengalih dua sisi dengan penyebut berisi variabel adalah operasi yang amannya bergantung pada syarat — dan syarat itulah yang memutuskan apakah kandidat akar diterima atau justru menjadi tamu yang harus diusir.</p>
+<p><strong>Catatan:</strong> Bab ini masuk ke wilayah yang secara lahiriah melanggar aturan keekivalen: variabel bersemayam di penyebut, sehingga mengalikan dua sisi dengan penyebut berisi variabel adalah operasi yang amannya bergantung pada syarat — dan syarat itulah yang memutuskan apakah kandidat akar diterima atau justru menjadi tamu yang harus diusir.</p>
 
   <details>
   <summary><h3>A. Bentuk persamaan pecahan dan syarat penyebut</h3></summary>
@@ -2111,14 +2111,14 @@
   </details>
 
   <details>
-  <summary><h3>B. Mengalih dengan penyebut berisi variabel</h3></summary>
+  <summary><h3>B. Mengalikan dengan penyebut berisi variabel</h3></summary>
 
   <p><strong>Catatan:</strong> Teknik utama diperkenalkan dengan label yang jelas: kalikan dua sisi dengan penyebut — operasi ini aman hanya karena penyebut yang diketahui tidak nol menurut syarat Bab 13A; keluaran akhirnya persamaan biasa (linear atau kuadrat) yang sudah sepenuhnya dikuasai, sehingga persamaan pecahan sesungguhnya hanya membutuhkan pintu masuk dan pintu keluar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca menyelesaikan persamaan pecahan dengan mengalih dua sisi ke ekspresi penyebut terpilih.</p>
+  <p>Pembaca menyelesaikan persamaan pecahan dengan mengalikan dua sisi ke ekspresi penyebut terpilih.</p>
 
   <h4>Poin bahasan</h4>
   <p>satu penyebut: kalikan dua sisi dengannya; dua penyebut beda: kalikan dengan persekutuannya (bentuk faktor); mengapa aman (syarat ≠ 0); hasil berupa persamaan tanpa pecahan → mesin lama; belum boleh menyimpulkan sebelum syarat dicek.</p>
@@ -2142,7 +2142,7 @@
   <details>
   <summary><h3>C. Kandidat gugur: akar yang membuat penyebut nol</h3></summary>
 
-  <p><strong>Catatan:</strong> Jantung bab ini: setiap kandidat akar wajib diuji bukan hanya ke persamaan asli, tetapi juga ke syarat penyebut — kandidat yang membuat penyebut nol gugur meski lolos hitungan setelah pengalian; penyebabnya sudah dikenal: mengalih dengan penyebut variabel adalah operasi yang bisa menambahkan kandidat palsu.</p>
+  <p><strong>Catatan:</strong> Jantung bab ini: setiap kandidat akar wajib diuji bukan hanya ke persamaan asli, tetapi juga ke syarat penyebut — kandidat yang membuat penyebut nol gugur meski lolos hitungan setelah pengalian; penyebabnya sudah dikenal: mengalikan dengan penyebut variabel adalah operasi yang bisa menambahkan kandidat palsu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2211,7 +2211,7 @@
   <p>Pembaca menyelesaikan persamaan pecahan multi-penyebut dengan urutan kerja yang tertulis dan hasil tersaring.</p>
 
   <h4>Poin bahasan</h4>
-  <p>menyusun persekutuan penyebut (faktorisasi bila perlu); mengalih dua sisi sekali dengan pengali lengkap; membentuk persamaan kanonik hasil pengalian; jenis persamaan hasil (linear/kuadrat) menentukan mesin akhir; saringan dua lapis tetap wajib; urutan satu operasi per baris.</p>
+  <p>menyusun persekutuan penyebut (faktorisasi bila perlu); mengalikan dua sisi sekali dengan pengali lengkap; membentuk persamaan kanonik hasil pengalian; jenis persamaan hasil (linear/kuadrat) menentukan mesin akhir; saringan dua lapis tetap wajib; urutan satu operasi per baris.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>persekutuan lengkap — kelipatan seluruh penyebut; seluruh istilah subbab sebelumnya.</p>
@@ -3090,7 +3090,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca menjalankan uji akhir lengkap — substitusi ke persamaan awal, pemeriksaan domain, radikand, dan penyebut, serta kelengkapan akar — sebelum menyatakan jawaban final.</p>
+  <p>Pembaca menjalankan uji akhir lengkap — substitusi ke persamaan awal, pemeriksaan domain, radikan, dan penyebut, serta kelengkapan akar — sebelum menyatakan jawaban final.</p>
 
   <h4>Poin bahasan</h4>
   <p>x + y = 6 dan xy = 8 memberi (2, 4) dan (4, 2); √(4 − x) = x − 2 menuntut x ≤ 4 dan x ≥ 2, lalu x = 0 atau 4; hanya x = 4 yang memenuhi.</p>
