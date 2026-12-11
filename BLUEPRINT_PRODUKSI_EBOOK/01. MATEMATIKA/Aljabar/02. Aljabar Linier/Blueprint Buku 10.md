@@ -1345,7 +1345,7 @@
   <p>Tulis z dalam bentuk polar, lalu samakan modulus dan argumen pada e^w=z. Masukkan seluruh kelipatan 2π pada fase dan nyatakan k∈ℤ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: tentukan semua w jika e^w=−4i. Langkah 1: tulis −4i=4e^{i(−π/2+2πk)} untuk k∈ℤ. Langkah 2: samakan modulus dan fase, sehingga Re(w)=ln 4 dan Im(w)=−π/2+2πk. Hasil akhir: w=ln 4+i(−π/2+2πk), k∈ℤ. Verifikasi: eksponensialnya 4e^{i(−π/2+2πk)}=−4i. Latihan: tentukan semua w jika e^w=3i.</p>
+  <p>Contoh terhitung: selesaikan e^w=−2√3+2i. Langkah 1: modulus |−2√3+2i|=4 dan argumen utamanya 5π/6. Langkah 2: seluruh nilai logaritma ialah ln 4+i(5π/6+2kπ) dengan k∈ℤ. Hasil akhir: w=ln 4+i(5π/6+2kπ), k∈ℤ. Verifikasi: e^(ln 4)·e^(i(5π/6+2kπ))=4(−√3/2+i/2)=−2√3+2i. Latihan: tentukan semua w jika e^w=−1+i√3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus berlaku untuk z≠0; logaritma kompleks di sini berarti himpunan nilai, bukan cabang tunggal.</p>
@@ -1653,7 +1653,7 @@
   <p>Lingkungan terbuka berjari-jari r berpusat di a terdiri atas titik yang berjarak kurang dari r dari a. Domain adalah himpunan terbuka dan terhubung, sedangkan disk berlubang tidak memuat pusatnya.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>D(a,r)={z∈ℂ:|z−a|&lt;r}; disk berlubang D*(a,r)=D(a,r)\\{a}. Himpunan terbuka memuat suatu lingkungan setiap titiknya.</p>
+  <p>D(a,r)={z∈ℂ:|z−a|&lt;r}; disk berlubang D*(a,r)=D(a,r)\{a}. Himpunan terbuka memuat suatu lingkungan setiap titiknya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menguji keanggotaan, hitung |z−a| dan bandingkan dengan r. Periksa secara terpisah apakah pusat dikeluarkan, lalu uji keterbukaan dan keterhubungan sebelum menyebut himpunan domain.</p>
@@ -1837,16 +1837,16 @@
   <p>Pembaca mampu membuktikan bahwa fungsi konjugasi tidak terdiferensial kompleks di titik mana pun pada ℂ.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk f(z)=\bar z, perubahan nilai fungsi terhadap h adalah \bar h. Kuosiennya bergantung pada arah h, sehingga limit kompleks gagal meskipun f kontinu.</p>
+  <p>Untuk f(z)=z̄, perubahan nilai fungsi terhadap h adalah h̄. Kuosiennya bergantung pada arah h, sehingga limit kompleks gagal meskipun f kontinu.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Konjugat z=x+iy adalah \bar z=x−iy; kuosien turunan f(z)=\bar z di a ialah \overline{h}/h untuk h≠0.</p>
+  <p>Konjugat z=x+iy adalah z̄=x−iy; kuosien turunan f(z)=z̄ di a ialah h̄/h untuk h≠0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tuliskan kuosien dengan h real bukan nol, lalu hitung kembali untuk h imajiner bukan nol. Bandingkan kedua hasil; jika berbeda, limit kompleks tidak ada.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: uji f(z)=\bar z di a=2−3i. Langkah 1: untuk h=t∈ℝ\{0}, kuosien [f(a+t)−f(a)]/t bernilai 1. Langkah 2: untuk h=it dengan t∈ℝ\{0}, kuosiennya bernilai −1. Hasil akhir: f′(a) tidak ada karena kedua arah memberi nilai berbeda. Verifikasi: perhitungan tidak bergantung pada a. Latihan: ulangi dengan a=−4+i.</p>
+  <p>Contoh terhitung: uji f(z)=z̄ di a=2−3i. Langkah 1: untuk h=t∈ℝ\{0}, kuosien [f(a+t)−f(a)]/t bernilai 1. Langkah 2: untuk h=it dengan t∈ℝ\{0}, kuosiennya bernilai −1. Hasil akhir: f′(a) tidak ada karena kedua arah memberi nilai berbeda. Verifikasi: perhitungan tidak bergantung pada a. Latihan: ulangi dengan a=−4+i.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kesimpulan hanya menyangkut turunan kompleks; fungsi konjugasi tetap kontinu dan linear terhadap skalar real, tetapi tidak kompleks-linear.</p>
@@ -1936,7 +1936,7 @@
   <p>Tentukan domain terbuka yang sedang dibahas, lalu periksa keberadaan turunan pada setiap titiknya. Jangan menyimpulkan holomorfisitas lingkungan hanya dari limit di satu titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: ambil f(z)=|z|²=z\bar z dan uji di a=0. Langkah 1: untuk h≠0, kuosien [f(h)−f(0)]/h=|h|²/h=\bar h. Langkah 2: ketika h→0, \bar h→0. Hasil akhir: f′(0)=0, tetapi f tidak holomorf pada lingkungan 0. Verifikasi: di a≠0, kuosiennya \bar a+\bar h, sehingga limit bergantung pada a dan tidak sama untuk semua arah. Latihan: tentukan titik tempat f terdiferensial.</p>
+  <p>Contoh terhitung: ambil f(z)=|z|²=zz̄ dan uji di a=0. Langkah 1: untuk h≠0, kuosien [f(h)−f(0)]/h=|h|²/h=h̄. Langkah 2: ketika h→0, h̄→0. Hasil akhir: f′(0)=0, tetapi f tidak holomorf pada lingkungan 0. Verifikasi: di a≠0, kuosiennya ā+h̄, sehingga limit bergantung pada a dan tidak sama untuk semua arah. Latihan: tentukan titik tempat f terdiferensial.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh ini membedakan sifat satu titik dari sifat pada domain; kesetaraan holomorfisitas dan analitisitas dibahas pada bab deret.</p>
@@ -3108,7 +3108,7 @@
   <p>Tak hingga diperlakukan sebagai titik bidang diperluas, bukan bilangan kompleks biasa yang dapat dipakai dalam operasi aritmetika sembarang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Nilai pada pole dan ∞ membantu menelaah citra garis dan lingkaran pada subbab D. Sumber: Zill &amp; Shanahan, <em>Complex Analysis</em>, §7.2; Stein &amp; Shakarchi, <em>Complex Analysis</em>, §3.6.</p>
+  <p>Nilai pada pole dan ∞ membantu menelaah citra garis dan lingkaran pada subbab D. Sumber: Zill &amp; Shanahan, <em>Complex Analysis</em>, §7.2; James Ward Brown &amp; Ruel V. Churchill, <em>Complex Variables and Applications</em>, edisi ke-9 (2014), Bab 8.</p>
 
   </details>
 
