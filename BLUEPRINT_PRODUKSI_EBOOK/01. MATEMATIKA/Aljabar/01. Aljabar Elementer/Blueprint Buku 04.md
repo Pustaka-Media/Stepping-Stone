@@ -18,7 +18,7 @@
   <p>Pembaca mengenali pertidaksamaan dari tanda-tandanya, menyebut bagian-bagiannya, dan merumuskan pertanyaannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>empat tanda: kurang dari, lebih dari, ≤, ≥; sisi kiri dan kanan seperti persamaan; membedakan persamaan (=) dari pertidaksamaan; yang dicari: rentang/daftar nilai, bukan akar tunggal; membaca pertidaksamaan dengan bahasa lisan ("x lebih kecil dari…", "tidak lebih dari…" → ≥).</p>
+  <p>empat tanda: kurang dari, lebih dari, ≤, ≥; sisi kiri dan kanan seperti persamaan; membedakan persamaan (=) dari pertidaksamaan; yang dicari: rentang/daftar nilai, bukan akar tunggal; membaca pertidaksamaan dengan bahasa lisan ("x lebih kecil dari…", "tidak lebih dari…" → ≤).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>pertidaksamaan — kalimat bersisi dengan tanda ketidaksetaraan; tanda ketidaksetaraan — kurang dari, lebih dari, ≤, ≥; rentang penyelesaian — kumpulan seluruh nilai yang memenuhi.</p>
@@ -27,7 +27,7 @@
   <p>prosedur membaca: sebutkan sisi kiri → tanda → sisi kanan → rumuskan pertanyaan (rentang apa yang dicari).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x + 4 = 9 berpenyelesaian x = 5, sebab 5 + 4 = 9; latihan: tulis ulang sebagai notasi pertidaksamaan: "bilangan kurang dari 7"; "hasil bagi tidak kurang dari 2"; "x lebih kecil dari −3" — satu tanda tepat untuk tiap kalimat.</p>
+  <p>contoh terhitung: kalimat "x tidak lebih dari 5" ditulis sebagai x ≤ 5 (bilangan 5, 2, dan −1 memenuhi karena masing-masing kurang dari atau sama dengan 5, sedangkan 6 tidak memenuhi); latihan: tulis ulang sebagai notasi pertidaksamaan: "bilangan kurang dari 7"; "hasil bagi tidak kurang dari 2"; "x lebih kecil dari −3" — satu tanda tepat untuk tiap kalimat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh buku bekerja pada bilangan real; pertidaksamaan dua variabel tidak diangkat (Bab 18).</p>
@@ -57,13 +57,13 @@
   <p>prosedur: substitusikan bilangan → nilai tanda → benar/salah → kumpulkan yang benar → akui daftar tidak selesai → tulis dengan notasi rentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3x = 12 berpenyelesaian x = 4, sebab 3·4 = 12; latihan: apakah 3, −1, dan 2,5 memenuhi 2x − 1 lebih dari 5? tulis himpunan penyelesaian 3 lebih dari x dengan satu kalimat dan satu notasi himpunan.</p>
+  <p>contoh terhitung: untuk pertidaksamaan 2x + 1 lebih dari 5, uji x = 3 menghasilkan 7 lebih dari 5 (memenuhi), sedangkan x = 2 menghasilkan 5 tidak lebih dari 5 (tidak memenuhi), sehingga himpunan penyelesaiannya {x | x lebih dari 2}; latihan: apakah 3, −1, dan 2,5 memenuhi 2x − 1 lebih dari 5? tulis himpunan penyelesaian 3 lebih dari x dengan satu kalimat dan satu notasi himpunan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pengujian beberapa titik menunjukkan arah; penulisan lengkap rentang menyusul setelah teknik ada (Bab 2).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai substitusi sebagai uji kebenaran, kini untuk menguji arah bukan kesamaan. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.5.)</p>
+  <p>memakai substitusi sebagai uji kebenaran, kini untuk menguji arah bukan kesamaan. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.5.</p>
 
   </details>
 
@@ -87,7 +87,7 @@
   <p>prosedur: tentukan batas nilai → tandai titik (bolong/bulat) → arahkan ke wilayah pemenuhi → tulis ulang sebagai rentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x − 6 = 2 berpenyelesaian x = 8, sebab 8 − 6 = 2; latihan: lukiskan: x ≤ 3; x lebih dari −2; −1 kurang dari x ≤ 5; tulis ulang lukisan "titik bulat di 0, panah ke kanan" menjadi pertidaksamaan.</p>
+  <p>contoh terhitung: pertidaksamaan x ≥ −2 digambar pada garis bilangan dengan titik bulat penuh di −2 dan panah mengarah ke kanan, menandakan −2 ikut serta bersama semua bilangan lebih besar; latihan: lukiskan: x ≤ 3; x lebih dari −2; −1 kurang dari x ≤ 5; tulis ulang lukisan "titik bulat di 0, panah ke kanan" menjadi pertidaksamaan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>garis bilangan satu variabel saja; dua variabel tidak diangkat di buku ini.</p>
@@ -117,7 +117,7 @@
   <p>rumus: bila L ⋛ R → L + c ⋛ R + c (semua c); L · c ⋛ R · c dan L / c ⋛ R / c untuk c lebih dari 0 (⋛ berarti salah satu dari empat tanda); prosedur: pilih operasi → jalankan dua sisi → tanda tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x + 4 = 9 berpenyelesaian x = 5, sebab 5 + 4 = 9; latihan: selesaikan 2x + 3 kurang dari 11 dengan tiga langkah aman dan tandai tiap operasinya; bagi dua sisi 5x lebih dari 20 dengan bilangan positif.</p>
+  <p>contoh terhitung: menyelesaikan 3x − 4 kurang dari 11 dengan menambah 4 pada kedua sisi menjadi 3x kurang dari 15, lalu membagi dengan +3 menghasilkan x kurang dari 5 tanpa membalik tanda; latihan: selesaikan 2x + 3 kurang dari 11 dengan tiga langkah aman dan tandai tiap operasinya; bagi dua sisi 5x lebih dari 20 dengan bilangan positif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>syarat pengali positif adalah mutlak; kasus negatif masuk subbab berikutnya.</p>
@@ -147,7 +147,7 @@
   <p>rumus: bila L ⋛ R dan c kurang dari 0 → L · c ⋚ R · c dengan ⋚ = kebalikan tanda ( kurang dari ↔ lebih dari; ≤ ↔ ≥ ); prosedur: identifikasi tanda pengali → bila negatif → balik tanda → lanjutkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3x = 12 berpenyelesaian x = 4, sebab 3·4 = 12; latihan: selesaikan −2x + 1 lebih dari 7 dan −3x ≤ 9 (tandai baris pembalikan tanda); jelaskan mengapa membagi dengan −4 mengubah lebih dari menjadi kurang dari.</p>
+  <p>contoh terhitung: menyelesaikan −4x ≤ 12 dengan membagi kedua sisi oleh bilangan negatif −4 membalik arah tanda menjadi x ≥ −3; uji x = 0 memberi 0 ≤ 12 (benar); latihan: selesaikan −2x + 1 lebih dari 7 dan −3x ≤ 9 (tandai baris pembalikan tanda); jelaskan mengapa membagi dengan −4 mengubah lebih dari menjadi kurang dari.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembalikan hanya untuk kelipatan negatif; nol tidak pernah jadi pengali (bagi nol tetap dilarang).</p>
@@ -180,7 +180,7 @@
   <p>prosedur: identifikasi operasi → tanyakan: tanda pengali/ekspresi sudah pasti? → ya: jalankan; belum: pecah kasus atau pindah teknik ke bab yang tepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: tentukan aman atau tidak: mengkuadratkan dua sisi dari x kurang dari 4 bila x bisa negatif; mengalih dengan (x − 1) dari pertidaksamaan; bagi dua sisi dengan −2.</p>
+  <p>contoh terhitung: mengkuadratkan kedua sisi pada x kurang dari 2 memberi x² kurang dari 4 yang keliru melarang x = −5 (padahal −5 kurang dari 2 benar, tetapi (−5)² = 25 tidak kurang dari 4); latihan: tentukan aman atau tidak: mengkuadratkan dua sisi dari x kurang dari 4 bila x bisa negatif; mengalih dengan (x − 1) dari pertidaksamaan; bagi dua sisi dengan −2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>operasi berbahaya tidak dilarang total — hanya ditunda sampai analisis tanda selesai.</p>
@@ -223,7 +223,7 @@
   <p>pangkat tertinggi satu; bentuk mutlak/kuadrat → bab masing-masing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai operasi aman Bab 1D–E. (Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.)</p>
+  <p>memakai operasi aman Bab 1D–E. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.</p>
 
   </details>
 
@@ -244,10 +244,10 @@
   <p>langkah baku — urutan sama dengan persamaan linear; percabangan pembagian — keputusan tanda dari tanda pembagi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: ax + b ⋛ 0 → ax ⋛ −b → (bila a lebih dari 0) x ⋚ −b/a, (bila a kurang dari 0) x ⋛ −b/a dengan tanda terbalik; prosedur: kanonik → pindahkan → bagi → periksa tanda koefisien → tulis rentang.</p>
+  <p>rumus: ax + b ⋛ 0 → ax ⋛ −b → (bila a lebih dari 0) x ⋛ −b/a, (bila a kurang dari 0) x ⋚ −b/a dengan tanda terbalik; prosedur: kanonik → pindahkan → bagi → periksa tanda koefisien → tulis rentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: selesaikan 4x − 8 ≥ 12; −3x + 6 kurang dari 0; −5x − 10 ≥ 15 (tandai baris pembalikan tanda); periksa dengan satu titik.</p>
+  <p>contoh terhitung: membawa −3x + 12 ≤ 0 ke bentuk kanonik memberi −3x ≤ −12; karena koefisien x negatif (−3), pembagian menghasilkan x ≥ 4; latihan: selesaikan 4x − 8 ≥ 12; −3x + 6 kurang dari 0; −5x − 10 ≥ 15 (tandai baris pembalikan tanda); periksa dengan satu titik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>a ≠ 0 mutlak; hasil pecahan tetap sah.</p>
@@ -277,7 +277,7 @@
   <p>prosedur: selesaikan langkah baku → baca ulang tanda akhir → tentukan status batas → lukis/tulis dengan titik bolong/bulat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: tentukan status batas: −2x kurang dari 8 (apakah −4 ikut?); −2x ≤ 8 (bandingkan); tulis kedua solusi dengan notasi rentang dan lukisan garis bilangan.</p>
+  <p>contoh terhitung: pada x − 1 lebih dari 3 diperoleh x lebih dari 4 sehingga batas 4 tidak ikut (titik bolong, ditulis (4, ∞)), berbeda dengan x − 1 ≥ 3 yang menyertakan 4 (titik penuh, [4, ∞)); latihan: tentukan status batas: −2x kurang dari 8 (apakah −4 ikut?); −2x ≤ 8 (bandingkan); tulis kedua solusi dengan notasi rentang dan lukisan garis bilangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>status ketat melekat pada tanda, bukan pada besar nilai; operasi langkah tidak mengubahnya.</p>
@@ -337,7 +337,7 @@
   <p>prosedur: hasil langkah → tulis pertidaksamaan rentang → tambahkan kalimat bila diminta → lukis dengan titik bolong/bulat → uji satu titik di dalam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: tulis tiga wujud untuk solusi dari −4x ≤ 12; dari 2x − 1 lebih dari 9; tentukan wujud mana yang tidak setara: "x lebih besar dari 2" vs "x tidak kurang dari 2".</p>
+  <p>contoh terhitung: solusi x ≥ −3 ditulis dalam tiga wujud: notasi pertidaksamaan x ≥ −3, notasi himpunan {x | x ≥ −3, x ∈ ℝ}, dan notasi interval [−3, ∞); latihan: tulis tiga wujud untuk solusi dari −4x ≤ 12; dari 2x − 1 lebih dari 9; tentukan wujud mana yang tidak setara: "x lebih besar dari 2" vs "x tidak kurang dari 2".</p>
 
   <h4>Batas Cakupan</h4>
   <p>rentang bilangan real; bilangan bulat dalam konteks → Bab 4 dan Bab 16.</p>
@@ -373,7 +373,7 @@
   <p>seluruh bentuk linear; butir terakhir memaksa membaca hasil langkah (0 ⋛ c) dengan jujur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup linear murni; Bab 3 menambah rintangan berkurung-berpecahan. (Sumber: OpenStax, College Algebra 2e (2021), §2.7.)</p>
+  <p>menutup linear murni; Bab 3 menambah rintangan berkurung-berpecahan. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
 
   </details>
 
@@ -404,7 +404,7 @@
   <p>rumus: −(b − c) = −b + c; prosedur: sebarkan → gabungkan suku sejenis → langkah baku (percabangan hanya saat membagi koefisien).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 5 pada x + 4 = 9 memberi 5 + 4 = 9 (benar), sedangkan x = 4 memberi 8 (salah); latihan: selesaikan −(x − 4) lebih dari 2 dengan dua cara tulisan (buka dulu; atau alih seluruh ke kiri) dan buktikan solusinya sama; −2(x + 3) ≤ 5 − x; 4 − (2x − 1) kurang dari 3x.</p>
+  <p>contoh terhitung: pada −(2x − 5) ≤ 7, menyebar tanda minus menghasilkan −2x + 5 ≤ 7 → −2x ≤ 2 → x ≥ −1; jika dikali −1 terlebih dahulu menjadi 2x − 5 ≥ −7 → 2x ≥ −2 → x ≥ −1 (identik); latihan: selesaikan −(x − 4) lebih dari 2 dengan dua cara tulisan (buka dulu; atau alih seluruh ke kiri) dan buktikan solusinya sama; −2(x + 3) ≤ 5 − x; 4 − (2x − 1) kurang dari 3x.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kurung isi linear; pembalikan tanda tetap hanya untuk pengalihan negatif.</p>
@@ -434,7 +434,7 @@
   <p>prosedur: tentukan penyebut-penyebut → pilih persekutuan POSITIF → kalikan dua sisi → buka sebaran → langkah baku → tulis rentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pada 4x + 3 dengan x = 2, nilainya 4·2 + 3 = 11; latihan: selesaikan x/3 + x/4 kurang dari 2; (2x − 1)/5 ≥ x; 2 − x/2 lebih dari (x + 1)/3 — tandai pengali positif tiap butir.</p>
+  <p>contoh terhitung: pada (x − 2)/3 + x/6 ≥ 1, kalikan kedua sisi dengan KPK penyebut +6 menjadi 2(x − 2) + x ≥ 6 → 3x − 4 ≥ 6 → x ≥ 10/3; latihan: selesaikan x/3 + x/4 kurang dari 2; (2x − 1)/5 ≥ x; 2 − x/2 lebih dari (x + 1)/3 — tandai pengali positif tiap butir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut bilangan ≠ 0; penyebut bervariabel → Bab 8.</p>
@@ -464,13 +464,13 @@
   <p>prosedur: identifikasi semua penyebut → persekutuan positif → kalikan dua sisi → sebarkan → gabungkan → percabangan saat bagi koefisien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x − 3 lebih dari 2 setara dengan x lebih dari 5; nilai uji x = 6 memberi 3 lebih dari 2 (benar); latihan: selesaikan x/2 − x/3 + 1/6 ≤ 1; 1/2 x + 2/3 lebih dari 5/6 x − 1; (x + 1)/2 − (x − 1)/3 ≥ 0.</p>
+  <p>contoh terhitung: pada (2x + 1)/4 − (x − 1)/2 kurang dari 1, kalikan dengan +4 menghasilkan (2x + 1) − 2(x − 1) kurang dari 4 → 3 kurang dari 4 (selalu benar, solusi ℝ); latihan: selesaikan x/2 − x/3 + 1/6 ≤ 1; 1/2 x + 2/3 lebih dari 5/6 x − 1; (x + 1)/2 − (x − 1)/3 ≥ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh penyebut bilangan; pecahan variabel → Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pendalaman Bab 3B. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.5.</p>
+  <p>pendalaman Bab 3B. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.</p>
 
   </details>
 
@@ -494,7 +494,7 @@
   <p>prosedur: jalankan langkah baku → baca bentuk akhir → bila variabel hilang → pakai senarai pembacaan → tulis "semua nilai" / "tanpa penyelesaian" / rentang biasa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 4 pada 3x = 12 memberi 12 (benar), sedangkan x = 3 memberi 9 (salah); latihan: tentukan status: 0 ≥ 0; 0 kurang dari −1; 0 ≤ 5; lalu selesaikan dan klasifikasikan: 3x + 2 lebih dari 3x + 7; 2(x − 1) ≤ 2x − 2; 4x − 4 ≥ 4x − 4.</p>
+  <p>contoh terhitung: pada 2(x + 3) kurang dari 2x + 1, penyederhanaan menghasilkan 6 kurang dari 1 (pernyataan salah), sehingga himpunan penyelesaiannya hampa (∅); latihan: tentukan status: 0 ≥ 0; 0 kurang dari −1; 0 ≤ 5; lalu selesaikan dan klasifikasikan: 3x + 2 lebih dari 3x + 7; 2(x − 1) ≤ 2x − 2; 4x − 4 ≥ 4x − 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesimpulan hanya setelah bentuk rapi; jangan menyimpulkan dari bentuk awal yang belum dibuka.</p>
@@ -524,13 +524,13 @@
   <p>prosedur per butir: petakan rintangan → jalankan urutan baku → baca status → tulis → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 2 pada x² = 9 memberi 4 (salah); penyelesaian yang benar x = 3 atau x = −3; latihan: lima butir: −(3x − 2)/2 ≥ 4; 2(x − 1)/3 − x/2 kurang dari 1; −(2 − 5x) kurang dari 3x − 8; (4x + 6)/3 ≤ (2x − 1)/2; 5x − 2 ≥ 5x + 3 (statusnya apa).</p>
+  <p>contoh terhitung: pada −(x + 4)/2 + 1 ≤ (x − 2)/3, kalikan +6 menjadi −3(x + 4) + 6 ≤ 2(x − 2) → −3x − 6 ≤ 2x − 4 → −5x ≤ 2 → x ≥ −2/5; latihan: lima butir: −(3x − 2)/2 ≥ 4; 2(x − 1)/3 − x/2 kurang dari 1; −(2 − 5x) kurang dari 3x − 8; (4x + 6)/3 ≤ (2x − 1)/2; 5x − 2 ≥ 5x + 3 (statusnya apa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh penyebut bilangan; hasil tetap rentang real; kasus hampa/all ditulis lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup linear; Bab 4 memakainya pada situasi rentang. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.5.)</p>
+  <p>menutup linear; Bab 4 memakainya pada situasi rentang. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.5.</p>
 
   </details>
 
@@ -561,7 +561,7 @@
   <p>prosedur: tandai frasa kunci → pasangkan tanda → tetapkan variabel beserta artinya → tulis pertidaksamaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: tulis sebagai pertidaksamaan (x = bilangan yang dimaksud): "paling sedikit 12"; "tidak lebih dari 8"; "lebih dari 20 tetapi kurang dari 35"; "hasil bagi tidak kurang dari 3".</p>
+  <p>contoh terhitung: ungkapan "biaya tidak kurang dari 50" diterjemahkan menjadi b ≥ 50, sedangkan "muatan maksimal 12" menjadi m ≤ 12; latihan: tulis sebagai pertidaksamaan (x = bilangan yang dimaksud): "paling sedikit 12"; "tidak lebih dari 8"; "lebih dari 20 tetapi kurang dari 35"; "hasil bagi tidak kurang dari 3".</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanpa tanda "sama dengan" implisit dari konteks; frasa pembanding dua variabel tidak diangkat.</p>
@@ -591,7 +591,7 @@
   <p>prosedur 5 langkah: namakan → tulis pertidaksamaan → selesaikan → uji titik dalam rentang → jawab kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: "hasil perkalian bilangan dengan 3 lebih kecil dari 20" → selesaikan dan tulis kalimat akhir; "sebuah bilangan ditambah 5 tidak kurang dari 12" → rentang + kalimat.</p>
+  <p>contoh terhitung: kalimat "dua kali suatu bilangan dikurangi 3 hasilnya kurang dari 9" ditulis 2x − 3 kurang dari 9 → 2x kurang dari 12 → x kurang dari 6; latihan: "hasil perkalian bilangan dengan 3 lebih kecil dari 20" → selesaikan dan tulis kalimat akhir; "sebuah bilangan ditambah 5 tidak kurang dari 12" → rentang + kalimat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>satu syarat; dua syarat → subbab berikutnya.</p>
@@ -621,13 +621,13 @@
   <p>prosedur: pisahkan menjadi dua pertidaksamaan → selesaikan masing-masing → gabungkan (ambil bagian yang memenuhi dua-duanya) → tulis rantai → uji titik tengah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: tulis dan selesaikan: "lebih dari 5 dan tidak lebih dari 12"; "paling sedikit 3 dan kurang dari 10"; "antara −4 dan 2, termasuk batasnya" — tulis tiga wujud solusi akhir.</p>
+  <p>contoh terhitung: syarat "suhu lebih dari 18 dan paling tinggi 25" dirangkai sebagai pertidaksamaan rantai 18 kurang dari T ≤ 25 dengan interval (18, 25]; latihan: tulis dan selesaikan: "lebih dari 5 dan tidak lebih dari 12"; "paling sedikit 3 dan kurang dari 10"; "antara −4 dan 2, termasuk batasnya" — tulis tiga wujud solusi akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>dua batas variabel yang sama; dua variabel berbeda tidak diangkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>prakonsep sistem Bab 13. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.1.</p>
+  <p>prakonsep sistem Bab 13. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.</p>
 
   </details>
 
@@ -651,13 +651,13 @@
   <p>prosedur: selesaikan rentang → daftar syarat konteks → irisan → tulis (rentang real / daftar bulat / himpunan kosong) → jawab kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>“paling sedikit 3 dan paling banyak 10” dengan konteks jumlah barang → {3, 4, …, 10}; rentang aljabar −2 kurang dari x kurang dari 5 dengan konteks bilangan bulat → {−1, 0, 1, 2, 3, 4}; bilangan bulat positif yang tidak lebih dari 4,5 → {1, 2, 3, 4}.</p>
+  <p>contoh terhitung: pertidaksamaan −1 kurang dari n ≤ 3,5 untuk n bilangan bulat positif hanya menyisakan {1, 2, 3} karena 0 bukan positif dan 3,5 bukan bulat; latihan: "paling sedikit 3 dan paling banyak 10" untuk jumlah barang → {3, 4, …, 10}; rentang aljabar −2 kurang dari x kurang dari 5 dengan konteks bilangan bulat → {−1, 0, 1, 2, 3, 4}; bilangan bulat positif tidak lebih dari 4,5 → {1, 2, 3, 4}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>konteks dibaca dari kalimat soal, bukan aturan umum baku; penulisan daftar hanya bila konteks diskrit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 4B–C; menyejajarkan dengan pemeriksaan konteks Buku 03 Bab 4D. (Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.)</p>
+  <p>memakai Bab 4B–C; menyejajarkan dengan pemeriksaan konteks Buku 03 Bab 4D. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.</p>
 
   </details>
 
@@ -681,7 +681,7 @@
   <p>prosedur: baca sampai paham → namakan → tulis (pisahkan dua syarat bila ada) → selesaikan → saring konteks → jawab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: tiga soal campuran: (1) bilangan yang dikalikan 4 lalu dikurangi 2 hasilnya paling sedikit 10 → tulis rentang + contoh tiga nilai jawaban; (2) "lebih dari 15 tetapi kurang dari 25" untuk bilangan bulat → daftar; (3) "hasil bagi bilangan dengan 4 tidak lebih dari 3" + bilangan positif → rentang akhir.</p>
+  <p>contoh terhitung: jika 3x + 5 ≤ 26 dengan x menyatakan jumlah kotak (bilangan bulat nonnegatif), maka 3x ≤ 21 → x ≤ 7, sehingga nilai yang sah adalah {0, 1, 2, 3, 4, 5, 6, 7}; latihan: tiga soal campuran: (1) bilangan yang dikalikan 4 lalu dikurangi 2 hasilnya paling sedikit 10 → tulis rentang + contoh tiga nilai jawaban; (2) "lebih dari 15 tetapi kurang dari 25" untuk bilangan bulat → daftar; (3) "hasil bagi bilangan dengan 4 tidak lebih dari 3" + bilangan positif → rentang akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh soal dapat diterjemahkan ke pertidaksamaan linear; situasi kuadrat → dirujuk setelah bab kuadrat (Bab 5–6).</p>
@@ -718,7 +718,7 @@
   <p>prosedur alasan: faktorkan → titik nol tiap faktor = titik potong garis → pilih satu titik uji tiap potong → tanda di antara potongan konstan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: sebutkan titik potong dari (x − 1)(x + 4): mengapa tanda hasil kali di rentang −4 kurang dari x kurang dari 1 tidak berubah sepanjang rentang itu; tentukan titik uji yang layak untuk rentang x lebih dari 5.</p>
+  <p>contoh terhitung: hasil kali (x − 2)(x + 1) hanya dapat berganti tanda di akar x = 2 dan x = −1; pada seluruh selang (−1, 2) uji x = 0 memberi (−2)(1) = −2 (negatif); latihan: sebutkan titik potong dari (x − 1)(x + 4): mengapa tanda hasil kali di rentang −4 kurang dari x kurang dari 1 tidak berubah sepanjang rentang itu; tentukan titik uji yang layak untuk rentang x lebih dari 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>berlaku untuk bentuk yang sudah terfaktor (atau mudah difaktorkan); bentuk tak terfaktor → Bab 7 dan faktorisasi Buku 03.</p>
@@ -748,7 +748,7 @@
   <p>prosedur: pindahkan semua ke kiri → pastikan kanan 0 → faktorkan → tulis akar berurut di garis → lanjut ke uji titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x tidak lebih dari 8 setara dengan x tidak lebih dari 4; nilai uji x = 4 memberi 8 (ikut, karena tidak lebih dari); latihan: siapkan ke bentuk siap senarai: x² kurang dari 5x; (x − 2)(x + 3) ≥ 4; −x² + 4x ≥ 0 (buka tanda dulu); 2x² + 3 ≤ 7x. Tingkat lanjut: (x − 4)(x + 1) ≤ 6; x(x + 3) lebih dari 10; 3x² + 1 kurang dari 2x² − 5x. Bentuk selisih terhadap nol dahulu, lalu pilih teknik Bab 5–6.</p>
+  <p>contoh terhitung: mengubah x² ≤ 3x + 10 menjadi bentuk kanonik x² − 3x − 10 ≤ 0 memberi faktor (x − 5)(x + 2) ≤ 0 dengan akar batas x = −2 dan x = 5; latihan: siapkan ke bentuk siap senarai: x² kurang dari 5x; (x − 2)(x + 3) ≥ 4; −x² + 4x ≥ 0 (buka tanda dulu); 2x² + 3 ≤ 7x. Tingkat lanjut: (x − 4)(x + 1) ≤ 6; x(x + 3) lebih dari 10; 3x² + 1 kurang dari 2x² − 5x. Bentuk selisih terhadap nol dahulu, lalu pilih teknik Bab 5–6.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bentuk kanonik adalah prasyarat; faktorisasi gagal → Buku 03 Bab 7–8 menyediakan akarnya.</p>
@@ -778,13 +778,13 @@
   <p>prosedur: tentukan rentang dari titik akar → pilih titik uji → substitusikan ke faktor → tanda hasil kali = perkalian tanda faktor → catat senarai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: buat senarai tanda per selang untuk x² − 5x + 6 lebih dari 0 (akar 2 dan 3; uji 0, 2,5, 4); dan untuk (x + 1)(2x − 4) ≤ 0 — tulis tanda tiap rentang.</p>
+  <p>contoh terhitung: untuk (x − 1)(x − 4) ≤ 0, akar batas 1 dan 4 membagi garis bilangan menjadi tiga selang; uji x = 0 (+), x = 2 (−), x = 5 (+), sehingga solusi adalah [1, 4]; latihan: buat senarai tanda per selang untuk x² − 5x + 6 lebih dari 0 (akar 2 dan 3; uji 0, 2,5, 4); dan untuk (x + 1)(2x − 4) ≤ 0 — tulis tanda tiap rentang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>titik uji harus benar-benar berada di rentangnya; akar tepat ditulis sebagai batas (statusnya subbab berikutnya).</p>
 
   <h4>Keterkaitan</h4>
-  <p>kelanjutan langsung Bab 5A–B. (Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.)</p>
+  <p>kelanjutan langsung Bab 5A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -808,7 +808,7 @@
   <p>prosedur: baca tanda yang ditanya → pilih rentang ber-tanda itu → tentukan status titik akar (Bab 5E) → tulis solusi lengkap → uji titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: −x lebih dari 3 setara dengan x lebih kecil dari −3 (tanda berbalik saat dikali −1); latihan: dari senarai (x − 1)(x − 4): tulis solusi untuk lebih dari 0, kurang dari 0, ≥0, dan ≤0 — empat pertanyaan berbeda pada senarai yang sama.</p>
+  <p>contoh terhitung: dari senarai tanda (x − 2)(x + 3) yang bernilai (+) di luar dan (−) di dalam, pertidaksamaan kurang dari 0 memilih (−3, 2) sedangkan ≥ 0 memilih (−∞, −3] ∪ [2, ∞); latihan: dari senarai (x − 1)(x − 4): tulis solusi untuk lebih dari 0, kurang dari 0, ≥0, dan ≤0 — empat pertanyaan berbeda pada senarai yang sama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penulisan dua rentang terpisah menunggu logika "dan/atau" (Bab 14) untuk istilah resminya — di sini cukup ditulis dua rentang.</p>
@@ -838,7 +838,7 @@
   <p>prosedur: periksa D → D lebih dari 0 → senarai biasa; D = 0 → baca faktor berpangkat genap; D kurang dari 0 → lanjut ke Bab 6D → tulis solusi sesuai status.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x − 3 lebih dari 2 setara dengan x lebih dari 5; nilai uji x = 6 memberi 3 lebih dari 2 (benar); latihan: tentukan solusi: (x − 3)² ≥ 0; (x − 3)² lebih dari 0; (x − 3)² kurang dari 0 (tiga pertanyaan pada faktor sama); x² − 6x + 9 ≤ 0.</p>
+  <p>contoh terhitung: pada (x − 4)² lebih dari 0, titik sentuh x = 4 membuat ruas kiri bernilai 0 sehingga ditolak oleh tanda ketat, memberi solusi ℝ \ {4}; latihan: tentukan solusi: (x − 3)² ≥ 0; (x − 3)² lebih dari 0; (x − 3)² kurang dari 0 (tiga pertanyaan pada faktor sama); x² − 6x + 9 ≤ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat genap pada faktor = tanda tidak berganti; pangkat ganjil (x − p)³ = 0 → tetap berganti (dirujuk Bab 7).</p>
@@ -868,7 +868,7 @@
   <p>prosedur per butir: susun → faktor → senarai → baca → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x tidak lebih dari 8 setara dengan x tidak lebih dari 4; nilai uji x = 4 memberi 8 (ikut, karena tidak lebih dari); latihan: lima butir: x² − 9 kurang dari 0; x² − 4x + 4 lebih dari 0; −x² + x ≥ 0 (positifkan dulu); x² kurang dari 4x − 5 (pindahkan semua ke kiri, baru periksa D); x² + 1 lebih dari 0 (baca tanpa terburu-buru menyimpulkan hampa).</p>
+  <p>contoh terhitung: membawa x² + 3x kurang dari 10 ke ruas kiri menjadi x² + 3x − 10 kurang dari 0 → (x + 5)(x − 2) kurang dari 0, memberi solusi (−5, 2); latihan: lima butir: x² − 9 kurang dari 0; x² − 4x + 4 lebih dari 0; −x² + x ≥ 0 (positifkan dulu); x² kurang dari 4x − 5 (pindahkan semua ke kiri, baru periksa D); x² + 1 lebih dari 0 (baca tanpa terburu-buru menyimpulkan hampa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk terfaktor rapi di bilangan; bentuk gagal faktor → tandai untuk Bab 7.</p>
@@ -905,7 +905,7 @@
   <p>hitung koefisien x² pada selisih → periksa apakah nol → klasifikasikan linear, konstan, atau kuadrat → gunakan teknik yang sesuai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 2x + 1 memberi f(3) = 2·3 + 1 = 7 dan f(0) = 1; latihan: bandingkan 3x² + 1 kurang dari 2x² − 5x (tetap kuadrat); x² + 2x ≤ x² + 6 (linear, x ≤ 3); x² + 1 lebih dari x² + 1 (∅), sedangkan versi ≥ berlaku pada ℝ.</p>
+  <p>contoh terhitung: membandingkan x² + 3x ≥ 2x + 6 dilakukan lewat selisih x² + x − 6 ≥ 0 → (x + 3)(x − 2) ≥ 0, bersolusi (−∞, −3] ∪ [2, ∞); latihan: bandingkan 3x² + 1 kurang dari 2x² − 5x (tetap kuadrat); x² + 2x ≤ x² + 6 (linear, x ≤ 3); x² + 1 lebih dari x² + 1 (∅), sedangkan versi ≥ berlaku pada ℝ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak mengulang alasan kanan wajib nol Bab 5B; fokus perubahan derajat dan identitas saat dua bentuk dibandingkan.</p>
@@ -935,13 +935,13 @@
   <p>rumus: bila a kurang dari 0 → −(ax² + bx + c ⋛ 0) → (−a)x² + (−b)x + (−c) ⋚ 0 dengan tanda terbalik; prosedur: pindahkan → positifkan (balik tanda) → faktor → senarai → baca.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: selesaikan −x² + 4x − 3 ≥ 0 dengan dua jalan: positifkan dulu, dan baca senarai tanpa mempositifkan — cocokkan hasilnya; −2x² kurang dari 4x.</p>
+  <p>contoh terhitung: untuk −x² + 5x − 4 ≥ 0, kalikan kedua sisi dengan −1 dan balik tanda menjadi x² − 5x + 4 ≤ 0 → (x − 1)(x − 4) ≤ 0, sehingga solusinya [1, 4]; latihan: selesaikan −x² + 4x − 3 ≥ 0 dengan dua jalan: positifkan dulu, dan baca senarai tanpa mempositifkan — cocokkan hasilnya; −2x² kurang dari 4x.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pengalian −1 selalu membalik tanda; jangan lupa di satu sisi saja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>aplikasi paling nyata aturan Bab 1E. (Sumber: OpenStax, College Algebra 2e (2021), §5.3.)</p>
+  <p>aplikasi paling nyata aturan Bab 1E. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -965,13 +965,13 @@
   <p>rujuk sifat kuadrat Bab 5E → identifikasi tanda a → baca tanda hasil → periksa p dan satu titik lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>−4(x − 1)² ≥ 0 memberi {1}; −(x + 2)²/3 kurang dari 0 memberi ℝ \ {−2}; (3x + 6)²/4 ≤ 0 memberi {−2}.</p>
+  <p>contoh terhitung: pada −2(x − 3)² ≥ 0, bagi −2 dan balik tanda menjadi (x − 3)² ≤ 0 sehingga hanya x = 3 yang memenuhi ({3}); latihan: selesaikan −4(x − 1)² ≥ 0 (memberi {1}); −(x + 2)²/3 kurang dari 0 (memberi ℝ \ {−2}); (3x + 6)²/4 ≤ 0 (memberi {−2}).</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut konstanta positif, bukan variabel; empat kesimpulan untuk a lebih dari 0 cukup dirujuk ke Bab 5E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>melanjutkan Bab 5E dengan pengali negatif dan koefisien pecahan. Sumber: OpenStax, Elementary Algebra 2e (2020), §10.5.</p>
+  <p>melanjutkan Bab 5E dengan pengali negatif dan koefisien pecahan. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
 
   </details>
 
@@ -995,7 +995,7 @@
   <p>prosedur: hitung D → bila kurang dari 0 → tentukan tanda a → cocokkan dengan pertanyaan → tulis "semua nilai" atau "tanpa penyelesaian"; periksa dengan satu titik substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 5x + 6 = 0 berpenyelesaian x = 2 atau x = 3, sebab (x − 2)(x − 3) = 0; latihan: tentukan solusi: x² − 2x + 5 lebih dari 0; x² − 2x + 5 ≤ 0; −x² + 4x − 10 ≥ 0 — satu kasus berbeda kesimpulan; lalu hitung D untuk memastikan.</p>
+  <p>contoh terhitung: untuk x² − 2x + 5 lebih dari 0, diskriminan D = (−2)² − 4(1)(5) = −16 kurang dari 0 dan koefisien x² positif, sehingga nilainya selalu positif untuk seluruh ℝ; latihan: tentukan solusi: x² − 2x + 5 lebih dari 0; x² − 2x + 5 ≤ 0; −x² + 4x − 10 ≥ 0 — satu kasus berbeda kesimpulan; lalu hitung D untuk memastikan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>D kurang dari 0 → tanpa akar real (pagar buku); kesimpulan dibaca dari tanda a dan pertanyaan, bukan dari ketiadaan akar.</p>
@@ -1028,7 +1028,7 @@
   <p>prosedur per butir: kanonik → D → cabang teknik → baca → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: (1) x² + 9 kurang dari 6x — D = 0 (Bab 5E); (2) −2x² + 8x ≤ 6 — dua akar (Bab 6B); (3) −(x − 3)²/2 ≥ 0 — D = 0 (Bab 6C); (4) (x + 2)(x − 5) ≥ 7 — kanan belum nol (Bab 5B); (5) 4x² + 1 lebih dari 0 — D kurang dari 0 (Bab 6D); (6) x² − 4x + 8 kurang dari 0 — D kurang dari 0 (Bab 6D). Tulis himpunan solusi dan pemeriksaan, bukan uraian ulang peta.</p>
+  <p>contoh terhitung: pada −x² + 4x − 7 ≥ 0, kalikan −1 menjadi x² − 4x + 7 ≤ 0 yang memiliki D = 16 − 28 = −12 kurang dari 0 (selalu positif), sehingga solusi himpunan kosong (∅); latihan: enam butir: (1) x² + 9 kurang dari 6x — D = 0 (Bab 5E); (2) −2x² + 8x ≤ 6 — dua akar (Bab 6B); (3) −(x − 3)²/2 ≥ 0 — D = 0 (Bab 6C); (4) (x + 2)(x − 5) ≥ 7 — kanan belum nol (Bab 5B); (5) 4x² + 1 lebih dari 0 — D kurang dari 0 (Bab 6D); (6) x² − 4x + 8 kurang dari 0 — D kurang dari 0 (Bab 6D). Tulis himpunan solusi dan pemeriksaan, bukan uraian ulang peta.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk nyata real; akar bulat tidak diwajibkan — bila D lebih dari 0 tidak terfaktor, tulis akar dengan rumus Buku 03 bila perlu.</p>
@@ -1056,7 +1056,7 @@
   <p>Pembaca memindahkan prinsip titik batas ke pertidaksamaan derajat berapa pun.</p>
 
   <h4>Poin bahasan</h4>
-  <p>titik nol tiap faktor = titik potong (generalisasi Bab 5A); makin banyak akar → makin banyak rentang (maksimal n rentang untuk derajat n berakar penuh); di antara potongan tanda tidak berubah; akar tak nyata tidak memotong (hanya kompleks → di luar cakupan); antara dua akar berurutan selalu ada titik uji.</p>
+  <p>titik nol tiap faktor = titik potong (generalisasi Bab 5A); makin banyak akar → makin banyak rentang (maksimal n + 1 rentang untuk derajat n berakar nyata berbeda semua); di antara potongan tanda tidak berubah; akar tak nyata tidak memotong (hanya kompleks → di luar cakupan); antara dua akar berurutan selalu ada titik uji.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>analisis interval — membaca tanda pada tiap interval hasil pemotongan akar-akar.</p>
@@ -1065,13 +1065,13 @@
   <p>rumus: P(x) ⋛ 0 → titik potong = akar real P → uji satu titik tiap interval → kumpulkan interval sesuai tanda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: sebutkan titik potong dan jumlah interval dari (x − 1)(x + 2)(x − 5); dari (x − 1)(x² + 4): mengapa hanya satu titik potong.</p>
+  <p>contoh terhitung: polinomial (x + 3)(x − 1)(x − 4) memiliki 3 akar nyata berbeda (−3, 1, 4) yang membagi garis bilangan menjadi 4 selang terpisah; latihan: sebutkan titik potong dan jumlah interval dari (x − 1)(x + 2)(x − 5); dari (x − 1)(x² + 4): mengapa hanya satu titik potong.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya akar real; akar kompleks tidak menjadi batas interval.</p>
 
   <h4>Keterkaitan</h4>
-  <p>generalisasi langsung Bab 5A; akar kompleks = pagar buku (tanpa penyelesaian real). (Sumber: OpenStax, College Algebra 2e (2021), §5.3.)</p>
+  <p>generalisasi langsung Bab 5A; akar kompleks = pagar buku (tanpa penyelesaian real). Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -1095,7 +1095,7 @@
   <p>prosedur: kanonik → faktorkan lengkap → tulis akar + pangkat → siapkan senarai rentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: siapkan: x⁴ − 5x² + 4 kurang dari 0 (faktorkan sebagai bentuk kuadratik); x³ − 4x² + 4x ≤ 0 (keluarkan x dulu); (x + 1)²(x − 3) lebih dari 0 tanpa menyusun ulang (sudah kanonik).</p>
+  <p>contoh terhitung: menyelesaikan x³ − 4x ≥ 0 dimulai dengan memfaktorkan x(x − 2)(x + 2) ≥ 0, menghasilkan akar batas −2, 0, dan 2 serta solusi [−2, 0] ∪ [2, ∞); latihan: siapkan: x⁴ − 5x² + 4 kurang dari 0 (faktorkan sebagai bentuk kuadratik); x³ − 4x² + 4x ≤ 0 (keluarkan x dulu); (x + 1)²(x − 3) lebih dari 0 tanpa menyusun ulang (sudah kanonik).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk yang dapat difaktorkan real; sisanya → subbab E.</p>
@@ -1125,7 +1125,7 @@
   <p>prosedur: daftar akar urut → sisipkan pemisah → pilih titik uji → hitung tanda tiap faktor → perkalian tanda → catat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² memenuhi f(−3) = 9 = f(3), jadi f genap terhadap sumbu tegak; latihan: isi senarai untuk (x − 1)(x − 2)(x − 4) lebih dari 0 (tiga akar, empat interval); dan untuk x²(x − 3)(x + 1) ≤ 0 (perhatikan x² berpangkat genap).</p>
+  <p>contoh terhitung: pada (x + 2)(x − 1)(x − 3) kurang dari 0, tabel tanda pada empat selang memberi (−) di (−∞, −2), (+) di (−2, 1), (−) di (1, 3), dan (+) di (3, ∞), sehingga solusinya (−∞, −2) ∪ (1, 3); latihan: isi senarai untuk (x − 1)(x − 2)(x − 4) lebih dari 0 (tiga akar, empat interval); dan untuk x²(x − 3)(x + 1) ≤ 0 (perhatikan x² berpangkat genap).</p>
 
   <h4>Batas Cakupan</h4>
   <p>akar wajib ditulis berurutan; titik uji wajib benar-benar di intervalnya.</p>
@@ -1155,7 +1155,7 @@
   <p>aturan: (x − p)^genap → tanda tidak berubah; (x − p)^ganjil → tanda berubah; prosedur: catat pangkat tiap akar → tandai baris senarai (ubah/tetap) → lanjutkan uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perhatikan (x − 2)³(x + 1)² ≥ 0: prediksi dulu perilaku tanda di x = 2 dan x = −1, lalu buktikan dengan senarai; bandingkan dengan (x − 2)²(x + 1) ≥ 0.</p>
+  <p>contoh terhitung: pada (x − 1)²(x + 2) lebih dari 0, faktor berpangkat genap (x − 1)² selalu nonnegatif dan nol di x = 1 sehingga tanda tidak berganti di sekitar 1, memberi solusi (−2, 1) ∪ (1, ∞); latihan: perhatikan (x − 2)³(x + 1)² ≥ 0: prediksi dulu perilaku tanda di x = 2 dan x = −1, lalu buktikan dengan senarai; bandingkan dengan (x − 2)²(x + 1) ≥ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat bulat ≥ 1; pecahan pangkat tidak dijangkau.</p>
@@ -1185,7 +1185,7 @@
   <p>prosedur: kanonik → tentukan jumlah akar nyata (pagar buku / informasi soal) → tulis r urut → senarai dengan r sebagai pemisah → baca solusi dalam notasi r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: −x lebih dari 3 setara dengan x lebih kecil dari −3 (tanda berbalik saat dikali −1); latihan: x³ − 2x − 5 lebih dari 0 diberi keterangan memiliki tepat satu akar nyata r₁ → tulis solusi dengan r₁; (x² + 1)(x − 4) kurang dari 0 — mana akar yang dipakai sebagai pemisah.</p>
+  <p>contoh terhitung: pada (x² + 5)(x − 2) ≤ 0, faktor x² + 5 selalu positif (tidak menyumbang akar nyata), sehingga tanda hanya ditentukan oleh x − 2 ≤ 0 yakni x ≤ 2; latihan: x³ − 2x − 5 lebih dari 0 diberi keterangan memiliki tepat satu akar nyata r₁ → tulis solusi dengan r₁; (x² + 1)(x − 4) kurang dari 0 — mana akar yang dipakai sebagai pemisah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>nilai numerik akar tidak dipaksa; hanya akar real yang masuk senarai.</p>
@@ -1215,13 +1215,13 @@
   <p>prosedur per butir: kanonik → faktor → daftar pangkat → senarai → baca → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: lima butir: x³ − x² − 6x kurang dari 0 (faktorkan x dulu); x⁴ ≥ 16 (susun ulang dan faktorkan bentuk beda kuadrat dua kali); (x − 1)²(x + 3)(x − 4) ≤ 0; (x + 2)³ lebih dari 0; 2x³ lebih dari 8x² (bagi 2 dulu, jangan asal buang).</p>
+  <p>contoh terhitung: pada (x − 3)²(x + 1) ≤ 0, titik x = 3 ikut memenuhi karena membuat ruas kiri nol, sedangkan seluruh selang (−∞, −1] bertanda negatif atau nol, sehingga solusinya (−∞, −1] ∪ {3}; latihan: lima butir: x³ − x² − 6x kurang dari 0 (faktorkan x dulu); x⁴ ≥ 16 (susun ulang dan faktorkan bentuk beda kuadrat dua kali); (x − 1)²(x + 3)(x − 4) ≤ 0; (x + 2)³ lebih dari 0; 2x³ lebih dari 8x² (bagi 2 dulu, jangan asal buang).</p>
 
   <h4>Batas Cakupan</h4>
   <p>derajat ≤ 4 difaktorkan real; lebih tinggi → notasi simpulan (Bab 7E).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup derajat; Bab 8 menambah rintangan penyebut variabel. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>menutup derajat; Bab 8 menambah rintangan penyebut variabel. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -1252,7 +1252,7 @@
   <p>prosedur: tentukan penyebut → syarat ≠ 0 → tandai nilainya di garis → lanjutkan analisis tanda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: tentukan syarat domain dari 3/(2x − 6) lebih dari 1 dan dari (x + 1)/(x² + 1) ≤ 0 (mengapa yang kedua tidak punya titik terlarang real).</p>
+  <p>contoh terhitung: pertidaksamaan (x + 2)/(x − 3) ≥ 0 memiliki syarat domain wajib x ≠ 3 sebab penyebut nol tidak terdefinisi, sehingga 3 tidak pernah masuk ke dalam himpunan solusi; latihan: tentukan syarat domain dari 3/(2x − 6) lebih dari 1 dan dari (x + 1)/(x² + 1) ≤ 0 (mengapa yang kedua tidak punya titik terlarang real).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya penyebut yang menentukan domain; pembilang bebas bernilai 0 (aturan tanda yang menanganinya).</p>
@@ -1288,7 +1288,7 @@
   <p>bentuk sudah satu pecahan vs nol; bentuk dua pecahan → subbab E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyambungkan Bab 8A dengan mesin Bab 5–7. Sumber: OpenStax, College Algebra 2e (2021), §5.6.</p>
+  <p>menyambungkan Bab 8A dengan mesin Bab 5–7. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -1312,13 +1312,13 @@
   <p>prosedur: akar A = 0 → daftar titik pembilang; akar B = 0 → daftar titik terlarang; gabungkan keduanya terurut → senarai → baca → saring titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buat senarai dan tulis solusi: x(x − 2)/(x + 1) ≥ 0 — tentukan status x = 2, x = 0, dan x = −1 satu per satu.</p>
+  <p>contoh terhitung: pada (x − 4)/(x + 1) ≤ 0, pembuat nol pembilang x = 4 ikut (titik penuh) sementara pembuat nol penyebut x = −1 dilarang (titik bolong), sehingga solusinya (−1, 4]; latihan: buat senarai dan tulis solusi: x(x − 2)/(x + 1) ≥ 0 — tentukan status x = 2, x = 0, dan x = −1 satu per satu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>aturan ini berlaku setelah bentuk satu pecahan vs nol (Bab 8B).</p>
 
   <h4>Keterkaitan</h4>
-  <p>merapikan Bab 8A–B menjadi satu prosedur tulis-solusi. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.6.</p>
+  <p>merapikan Bab 8A–B menjadi satu prosedur tulis-solusi. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -1372,13 +1372,13 @@
   <p>prosedur: gabung ke kiri → satu pecahan vs 0 → kumpulkan semua titik → senarai → baca → saring titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x tidak lebih dari 8 setara dengan x tidak lebih dari 4; nilai uji x = 4 memberi 8 (ikut, karena tidak lebih dari); latihan: selesaikan: 1/(x − 1) lebih dari 2/(x + 3); x/(x + 2) ≤ 1/(x − 2); 2/x ≥ 3/(2x − 6).</p>
+  <p>contoh terhitung: menyelesaikan 2/(x − 1) ≤ 1/(x + 2) dilakukan dengan memindahkan ke kiri dan menyamakan penyebut menjadi (x + 5)/((x − 1)(x + 2)) ≤ 0 dengan domain x ≠ 1, −2, memberi solusi (−∞, −5] ∪ (−2, 1); latihan: selesaikan: 1/(x − 1) lebih dari 2/(x + 3); x/(x + 2) ≤ 1/(x − 2); 2/x ≥ 3/(2x − 6).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya jalur gabung yang diikuti; persamaan pecahan lurus-ke-hasil-kali khusus penyebut konstanta (Bab 3C).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyatukan seluruh Bab 8 pada bentuk baku Bab 8D. (Sumber: OpenStax, College Algebra 2e (2021), §5.6.)</p>
+  <p>menyatukan seluruh Bab 8 pada bentuk baku Bab 8D. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -1402,13 +1402,13 @@
   <p>prosedur per butir: tulis domain → samakan bentuk → aturan tanda → senarai → saring → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: enam butir: (x − 5)/(x + 2) ≤ 0; 3/(x − 1) ≥ 2; (x + 1)/(2x) kurang dari 0; x/(x − 3) lebih dari x; 1/(x − 1) lebih dari 1/(x + 2); 2 + 5/(x − 2) ≤ 0 — tiap butir diakhiri pemeriksaan domain.</p>
+  <p>contoh terhitung: pada (x² − 4)/(x − 1) ≥ 0 (domain x ≠ 1), pemfaktoran memberi (x − 2)(x + 2)/(x − 1) ≥ 0, dengan uji tanda menghasilkan [−2, 1) ∪ [2, ∞); latihan: enam butir: (x − 5)/(x + 2) ≤ 0; 3/(x − 1) ≥ 2; (x + 1)/(2x) kurang dari 0; x/(x − 3) lebih dari x; 1/(x − 1) lebih dari 1/(x + 2); 2 + 5/(x − 2) ≤ 0 — tiap butir diakhiri pemeriksaan domain.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk nyata real; titik terlarang tidak pernah ditulis dalam solusi akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup seluruh bagian akar–interval; Bab 9 membuka nilai mutlak. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.6.</p>
+  <p>menutup seluruh bagian akar–interval; Bab 9 membuka nilai mutlak. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -1469,7 +1469,7 @@
   <p>rumus: |x| kurang dari a ⇔ −a kurang dari x kurang dari a; |x| lebih dari a ⇔ x kurang dari −a atau x lebih dari a; versi tanda ≤/≥ mengikuti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: tulis tanpa mutlak: |x| kurang dari 6; |x| ≤ 6; |x| lebih dari 6; |x| ≥ 6 — empat rumus, empat wujud; tandai mana yang berupa satu rentang.</p>
+  <p>contoh terhitung: bentuk |x| kurang dari 5 terjepit menjadi −5 kurang dari x kurang dari 5, sedangkan |x| ≥ 5 terpecah menjadi dua ekor x ≤ −5 atau x ≥ 5; latihan: tulis tanpa mutlak: |x| kurang dari 6; |x| ≤ 6; |x| lebih dari 6; |x| ≥ 6 — empat rumus, empat wujud; tandai mana yang berupa satu rentang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>a harus positif (kasus a ≤ 0 → subbab E); tanpa mutlak = tanpa kejutan.</p>
@@ -1535,7 +1535,7 @@
   <p>a lebih dari 0 tetap syarat; isi linear → Bab 10B; penggabungan dua rentang → logika "dan/atau" Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pasangan Bab 9C; prakonsep "atau" pertidaksamaan. (Sumber: OpenStax, College Algebra 2e (2021), §2.7.)</p>
+  <p>pasangan Bab 9C; prakonsep "atau" pertidaksamaan. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
 
   </details>
 
@@ -1559,7 +1559,7 @@
   <p>prosedur: bandingkan kanan dengan 0 → kanan kurang dari 0: gunakan sifat |isi| ≥ 0 → baca apakah ≥ 0 selalu kalah/menang → tulis "semua" / "hampa"; kanan = 0: kembalikan ke |isi| = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |−2,5| = 2,5 dan |0| = 0; latihan: tentukan status: |x| = −2; |x| kurang dari −0,1; |x| lebih dari −8; |x| ≤ 0 — empat keputusan berbeda; periksa ulang dengan substitusi x tunggal pada yang "semua nilai".</p>
+  <p>contoh terhitung: pertidaksamaan |x − 3| kurang dari −2 langsung hampa (∅) karena nilai mutlak tidak pernah negatif, sedangkan |x − 3| ≥ −2 dipenuhi oleh seluruh ℝ; latihan: tentukan status: |x| = −2; |x| kurang dari −0,1; |x| lebih dari −8; |x| ≤ 0 — empat keputusan berbeda; periksa ulang dengan substitusi x tunggal pada yang "semua nilai".</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya sisi kanan konstanta; sisi kanan mengandung variabel → Bab 11.</p>
@@ -1592,7 +1592,7 @@
   <p>rumus: |x − c| kurang dari a ⇔ c − a kurang dari x kurang dari c + a; |x − c| lebih dari a ⇔ x kurang dari c − a atau x lebih dari c + a (a lebih dari 0); prosedur: kenali c dan a → pilih bentuk → tulis → uji pusat dan titik luar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: dari f(x) = x², fungsi g(x) = (x − 1)² + 2 berpuncak di (1, 2): geser 1 ke kanan dan 2 ke atas; latihan: selesaikan: |x − 4| kurang dari 2 (lukis titik 4 dan batasnya); |x + 3| ≤ 5 (bentuk x − (−3): siapa pusatnya); |x − 1| lebih dari 3.</p>
+  <p>contoh terhitung: |x − 4| ≤ 3 bermakna jarak x dari pusat 4 paling banyak 3 satuan, sehingga batasnya 4 − 3 = 1 hingga 4 + 3 = 7 atau [1, 7]; latihan: selesaikan: |x − 4| kurang dari 2 (lukis titik 4 dan batasnya); |x + 3| ≤ 5 (bentuk x − (−3): siapa pusatnya); |x − 1| lebih dari 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>isi linear polos (koefisien x = 1); koefisien ≠ 1 → Bab 10B.</p>
@@ -1622,7 +1622,7 @@
   <p>prosedur per butir: baca kanan → kenali pusat → pilih rumus induk → selesaikan → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: enam butir: |x| ≥ 2; |x − 5| ≤ 1; |x + 2| lebih dari 4; |x| kurang dari −1; |x − 3| ≥ 0 (kanan nol: baca maknanya); |x − 0,5| kurang dari 0,1 (pusat pecahan, rentang kecil).</p>
+  <p>contoh terhitung: pada |x + 2| lebih dari 5 (pusat −2, jari-jari 5), dua ekor solusinya adalah x kurang dari −7 atau x lebih dari 3; latihan: enam butir: |x| ≥ 2; |x − 5| ≤ 1; |x + 2| lebih dari 4; |x| kurang dari −1; |x − 3| ≥ 0 (kanan nol: baca maknanya); |x − 0,5| kurang dari 0,1 (pusat pecahan, rentang kecil).</p>
 
   <h4>Batas Cakupan</h4>
   <p>bentuk linier polos di dalam mutlak; bentuk berkoefisien → Bab 10.</p>
@@ -1659,7 +1659,7 @@
   <p>rumus: kuadratkan dua sisi → (isi kiri)² ≥ (isi kanan)² → bentuk biasa → selesaikan; prosedur: kenali dua pusat → kuadratkan (atau baca jarak langsung) → linear → uji titik tengah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |−6| = 6, sebab jarak −6 dari 0 adalah 6 satuan; latihan: selesaikan: |x − 1| kurang dari |x − 5| (kubalah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| lebih dari |x|. untuk |x − 1| ≥ |x + 3|, titik tengah −1 termasuk dan hasil x ≤ −1; bandingkan versi kurang dari dengan hasil x lebih dari −1.</p>
+  <p>contoh terhitung: |x − 2| kurang dari |x − 6| menyatakan x lebih dekat ke 2 daripada ke 6; titik tengah keduanya adalah (2 + 6)/2 = 4, sehingga solusinya x kurang dari 4; latihan: selesaikan: |x − 1| kurang dari |x − 5| (kubalah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| lebih dari |x|. untuk |x − 1| ≥ |x + 3|, titik tengah −1 termasuk dan hasil x ≤ −1; bandingkan versi kurang dari dengan hasil x lebih dari −1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kedua sisi bentuk mutlak polos; bila salah satu sisi konstanta → pakai rumus induk Bab 9 saja. Konsep jarak |a − b| sudah dibangun di Buku 01 Bab 10E; di sini hanya penerapannya untuk membandingkan jarak dalam pertidaksamaan dua nilai mutlak.</p>
@@ -1689,7 +1689,7 @@
   <p>rumus: |ax + b| kurang dari c ⇔ −c kurang dari ax + b kurang dari c (a ≠ 0, c lebih dari 0) → selesaikan rantai; versi lebih dari → dua cabang; alternatif: definisi (Bab 10C).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: selesaikan: |2x − 6| kurang dari 4 (dua jalan: rantai, atau pecah definisi — cocokkan); |3x + 9| ≥ 6; |−x + 1| kurang dari 2 (perhatikan koefisien −1).</p>
+  <p>contoh terhitung: pada |3x − 6| ≤ 9, rentang terjepitnya adalah −9 ≤ 3x − 6 ≤ 9 → −3 ≤ 3x ≤ 15 → −1 ≤ x ≤ 5; latihan: selesaikan: |2x − 6| kurang dari 4 (dua jalan: rantai, atau pecah definisi — cocokkan); |3x + 9| ≥ 6; |−x + 1| kurang dari 2 (perhatikan koefisien −1).</p>
 
   <h4>Batas Cakupan</h4>
   <p>c lebih dari 0; c ≤ 0 → kembali ke Bab 9E; a ≠ 0.</p>
@@ -1719,13 +1719,13 @@
   <p>prosedur: cari titik nol isi → kasus 1 (isi ≥ 0): |u| → u → selesaikan → irisan syarat; kasus 2 (isi kurang dari 0): |u| → −u → selesaikan → irisan; gabung dua irisan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |3 − 8| = |−5| = 5, yaitu jarak 3 dan 8; latihan: selesaikan dengan dua kasus: |2x − 1| lebih dari 5 (bandingkan hasilnya dengan jalur rumus); |1 − 3x| ≤ 4; kasus dengan hasil kasus bertentangan syaratnya → hampir hampa.</p>
+  <p>contoh terhitung: memecah definisi |2x − 4| lebih dari 6 memberi dua kasus: untuk x ≥ 2 didapat 2x − 4 lebih dari 6 (x lebih dari 5), untuk x kurang dari 2 didapat −2x + 4 lebih dari 6 (x kurang dari −1); latihan: selesaikan dengan dua kasus: |2x − 1| lebih dari 5 (bandingkan hasilnya dengan jalur rumus); |1 − 3x| ≤ 4; kasus dengan hasil kasus bertentangan syaratnya → hampir hampa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>titik nol isi harus benar; irisan per kasus wajib — tanpa irisan hasil bisa melebar keluar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>definisi Bab 9A dipakai penuh; teknik irisan menyiapkan logika "dan" Bab 13. (Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.)</p>
+  <p>definisi Bab 9A dipakai penuh; teknik irisan menyiapkan logika "dan" Bab 13. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.</p>
 
   </details>
 
@@ -1749,7 +1749,7 @@
   <p>prosedur: anggap isi bertumpuk sebagai satu variabel → buka luar dengan rumus induk → dapat dua sub-soal mutlak → buka lagi → saring → gabung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |−2,5| = 2,5 dan |0| = 0; latihan: selesaikan: ||x| − 4| kurang dari 1 (buka luar, lalu dua ekor di dalam); ||x| − 3| ≥ 2; | |x − 1| − 2 | ≤ 0.</p>
+  <p>contoh terhitung: pada ||x| − 3| ≤ 1, lapis luar memberi 2 ≤ |x| ≤ 4, sehingga lapis dalam menghasilkan dua segmen [−4, −2] ∪ [2, 4]; latihan: selesaikan: ||x| − 4| kurang dari 1 (buka luar, lalu dua ekor di dalam); ||x| − 3| ≥ 2; | |x − 1| − 2 | ≤ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>maksimal dua lapis di cakupan ini; lapisan lebih banyak → struktur berulang yang sama.</p>
@@ -1779,7 +1779,7 @@
   <p>prosedur per butir: identifikasi bentuk → pilih metode → kerjakan → saring → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |−6| = 6, sebab jarak −6 dari 0 adalah 6 satuan; latihan: lima butir: |x − 2| kurang dari |x + 4|; |4x + 8| lebih dari 12; |2 − x| ≤ |3x + 1|; ||x + 1| − 3| kurang dari 2; |x − 6| kurang dari −2 (putuskan dulu).</p>
+  <p>contoh terhitung: pada |2x + 1| ≥ |x − 2|, kedua ruas nonnegatif sehingga pengkuadratan aman memberi (2x + 1)² ≥ (x − 2)² → 3x² + 8x − 3 ≥ 0 → (3x − 1)(x + 3) ≥ 0, bersolusi (−∞, −3] ∪ [1/3, ∞); latihan: lima butir: |x − 2| kurang dari |x + 4|; |4x + 8| lebih dari 12; |2 − x| ≤ |3x + 1|; ||x + 1| − 3| kurang dari 2; |x − 6| kurang dari −2 (putuskan dulu).</p>
 
   <h4>Batas Cakupan</h4>
   <p>dua mutlak berhadapan pada latihan ini hanya bentuk polos; cakupan resmi paling banyak dua kemunculan nilai mutlak, termasuk dua yang berhadapan, dijumlahkan, atau bertumpuk. Tiga atau lebih di luar latihan wajib dan peta metode Bab 18A; perluasan mandiri cukup disebut memakai segmentasi serupa, tanpa contoh atau pembahasan wajib.</p>
@@ -1816,7 +1816,7 @@
   <p>prosedur: tentukan titik nol isi → dua kasus → selesaikan linear tiap kasus → iriskan → gabungkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: selesaikan: |3x − 6| lebih dari x − 1; |x + 2| ≤ 2x + 8; |2 − x| kurang dari 3x (cek domain tiap kasus).</p>
+  <p>contoh terhitung: pada |x − 1| kurang dari 2x − 4, untuk x ≥ 1 diperoleh x − 1 kurang dari 2x − 4 (x lebih dari 3), sedangkan untuk x kurang dari 1 diperoleh −x + 1 kurang dari 2x − 4 (x lebih dari 5/3, kontradiksi dengan x kurang dari 1), sehingga solusi akhir x lebih dari 3; latihan: selesaikan: |3x − 6| lebih dari x − 1; |x + 2| ≤ 2x + 8; |2 − x| kurang dari 3x (cek domain tiap kasus).</p>
 
   <h4>Batas Cakupan</h4>
   <p>g(x) bentuk linear; bila g(x) selalu positif di domain kasus, boleh dipakai rumus induk dengan syarat diperiksa.</p>
@@ -1846,13 +1846,13 @@
   <p>prosedur: tulis titik belah urut → buat segmen → bongkar mutlak tiap segmen (pakai tanda pasti) → selesaikan → irisan segmen → gabung hasil lolos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan: |x − 1| + |x − 4| kurang dari 5 (titik belah 1 dan 4: tiga segmen); |x + 2| + |x − 3| ≥ 7; perhatikan: |x − 1| + |x − 4| kurang dari 1 (mengapa hampa bila dibaca dari geometri). Bandingkan |x − 1| + |x − 4| = 3, yang bersolusi seluruh [1, 4]; untuk versi kurang dari 5 hasilnya (0, 5), sedangkan versi kurang dari 1 tidak memiliki solusi.</p>
+  <p>contoh terhitung: pada |x − 1| + |x − 4| = 3, jarak total ke 1 dan 4 tepat 3 di seluruh [1, 4]; untuk versi kurang dari 5 hasilnya (0, 5), sedangkan versi kurang dari 1 tidak memiliki solusi (∅); latihan: selesaikan: |x − 1| + |x − 4| kurang dari 5 (titik belah 1 dan 4: tiga segmen); |x + 2| + |x − 3| ≥ 7; perhatikan: |x − 1| + |x − 4| kurang dari 1 (mengapa hampa bila dibaca dari geometri).</p>
 
   <h4>Batas Cakupan</h4>
   <p>subbab ini membahas tepat dua nilai mutlak yang dijumlahkan; cakupan resmi paling banyak dua kemunculan nilai mutlak, termasuk dua yang berhadapan, dijumlahkan, atau bertumpuk. Tiga atau lebih di luar latihan wajib dan peta metode Bab 18A; perluasan mandiri cukup disebut memakai segmentasi serupa, tanpa contoh atau pembahasan wajib.</p>
 
   <h4>Keterkaitan</h4>
-  <p>konsep jarak Bab 10A dipakai dua kali sekaligus. (Sumber: OpenStax, College Algebra 2e (2021), §2.7.)</p>
+  <p>konsep jarak Bab 10A dipakai dua kali sekaligus. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
 
   </details>
 
@@ -1906,7 +1906,7 @@
   <p>prosedur pemeriksaan: 5 langkah (kanan, wujud, irisan, larang, uji) dijalankan pada setiap jawaban mutlak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |3 − 8| = |−5| = 5, yaitu jarak 3 dan 8; latihan: empat butir pengecoh: |x − 2| ≥ −3 (langsung tulis solusi dan alasan); |x − 4|/|x − 1| kurang dari 1 (perhatikan titik larang pada penyebutnya); perbaiki jawaban yang ditulis "−5 kurang dari x kurang dari 5" untuk |x| lebih dari 5; temukan kesalahan pada solusi |2x + 6| ≤ 4 yang ditulis x ≤ −1 tanpa batas kiri.</p>
+  <p>contoh terhitung: pertidaksamaan |2x − 1| ≥ −5 langsung bersolusi seluruh ℝ karena ruas kiri selalu ≥ 0 sehingga otomatis ≥ −5 tanpa perlu memecah kasus; latihan: empat butir pengecoh: |x − 2| ≥ −3 (langsung tulis solusi dan alasan); |x − 4|/|x − 1| kurang dari 1 (perhatikan titik larang pada penyebutnya); perbaiki jawaban yang ditulis "−5 kurang dari x kurang dari 5" untuk |x| lebih dari 5; temukan kesalahan pada solusi |2x + 6| ≤ 4 yang ditulis x ≤ −1 tanpa batas kiri.</p>
 
   <h4>Batas Cakupan</h4>
   <p>butir sengaja mengandung satu kesalahan nyata yang wajib ditemukan; jawaban akhir tetap harus lolos daftar periksa.</p>
@@ -1936,7 +1936,7 @@
   <p>prosedur: baca bentuk → metode → selesaikan → periksa (kanan, wujud, irisan, larang, uji) → jawab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: lima butir: |2x − 10| + 4 ≥ 1; |x − 3| + |x + 1| kurang dari 6; ukuran 24 V toleransi 0,6 V → rentang penerimaan; ||x| − 5| ≤ 2; |x + 7| kurang dari −4 (putuskan tanpa memaksa).</p>
+  <p>contoh terhitung: ukuran tegangan 12 V dengan toleransi ±0,5 V ditulis |V − 12| ≤ 0,5 yang menghasilkan rentang penerimaan 11,5 ≤ V ≤ 12,5 V; latihan: lima butir: |2x − 10| + 4 ≥ 1; |x − 3| + |x + 1| kurang dari 6; ukuran 24 V toleransi 0,6 V → rentang penerimaan; ||x| − 5| ≤ 2; |x + 7| kurang dari −4 (putuskan tanpa memaksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk nyata real; penyelesaian analitik tanpa alat hitung.</p>
@@ -1973,13 +1973,13 @@
   <p>rumus: a kurang dari b ⇔ aⁿ kurang dari bⁿ (n ganjil); kebalikannya juga: turunkan pangkat kedua sisi (pangkat ganjil) → solusi identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x³ memenuhi f(−2) = −8 = −f(2), jadi f ganjil terhadap titik asal; latihan: selesaikan: (x − 2)³ kurang dari 8; (2x + 1)³ ≥ 125; bandingkan (−5)³ dengan (−4)³ tanpa menghitung penuh; tulis kembali −27 lebih dari −64 sebagai perbandingan pangkat kubik.</p>
+  <p>contoh terhitung: pada (x + 1)³ ≤ 27, pangkat ganjil menjaga arah urutan secara langsung sehingga x + 1 ≤ 3 atau x ≤ 2; latihan: selesaikan: (x − 2)³ kurang dari 8; (2x + 1)³ ≥ 125; bandingkan (−5)³ dengan (−4)³ tanpa menghitung penuh; tulis kembali −27 lebih dari −64 sebagai perbandingan pangkat kubik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat bulat ganjil; pecahan pangkat → subbab E; pangkat genap → subbab B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyegarkan sifat pangkat Buku 02 pada konteks perbandingan. (Sumber: OpenStax, College Algebra 2e (2021), §5.2.)</p>
+  <p>menyegarkan sifat pangkat Buku 02 pada konteks perbandingan. Sumber: OpenStax, College Algebra 2e (2021), §5.2.</p>
 
   </details>
 
@@ -2003,7 +2003,7 @@
   <p>rumus: u² ⋛ v² ⇔ |u| ⋛ |v| → lanjut Bab 9; prosedur: kenali pangkat genap → konversi ke mutlak → buka rumus induk → selesaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² + x memenuhi f(−1) = 0 sedangkan f(1) = 2, jadi f bukan genap dan bukan ganjil; latihan: selesaikan: (2x − 1)² kurang dari 25 (konversi dulu, baru buka); (x + 4)² ≥ 16; tunjukkan dengan angka bahwa menurunkan kuadrat tanpa mutlak menyesatkan pada x = −10.</p>
+  <p>contoh terhitung: pada (x − 3)² lebih dari 16, penarikan akar wajib memakai nilai mutlak |x − 3| lebih dari 4, memberi dua ekor x kurang dari −1 atau x lebih dari 7; latihan: selesaikan: (2x − 1)² kurang dari 25 (konversi dulu, baru buka); (x + 4)² ≥ 16; tunjukkan dengan angka bahwa menurunkan kuadrat tanpa mutlak menyesatkan pada x = −10.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat genap bulat; v ≥ 0 dijamin kuadrat (bila kanan kuadrat lain); bentuk ax² + bx + c ⋛ 0 → Bab 5–6.</p>
@@ -2033,7 +2033,7 @@
   <p>prosedur: tulis syarat non-negatif → pastikan terpenuhi pada domain → kuadratkan (tanda tetap) → selesaikan hasilnya → iriskan dengan syarat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x − 1)² = 9 berpenyelesaian x = 4 atau x = −2; latihan: selesaikan dengan kuadrat ber-syarat: √(2x + 3) kurang dari x (siapkan syarat dulu); √(x − 1) ≥ 2; √(3x − 5) lebih dari √(x + 1) (kedua sisi sudah ≥ 0 — syarat apa lagi yang perlu).</p>
+  <p>contoh terhitung: pada √(x + 2) kurang dari 3, syarat domain x + 2 ≥ 0 (x ≥ −2) dan kuadrat x + 2 kurang dari 9 (x kurang dari 7) diiriskan menjadi [−2, 7); latihan: selesaikan dengan kuadrat ber-syarat: √(2x + 3) kurang dari x (siapkan syarat dulu); √(x − 1) ≥ 2; √(3x − 5) lebih dari √(x + 1) (kedua sisi sudah ≥ 0 — syarat apa lagi yang perlu).</p>
 
   <h4>Batas Cakupan</h4>
   <p>kuadrat hanya setelah syarat non-negatif terpasang; tanpa syarat = langkah tidak setara.</p>
@@ -2063,7 +2063,7 @@
   <p>n ganjil: √[n]{u} ⋛ v ⇔ u ⋛ v^n untuk u, v real. n genap: jika u ≥ 0 dan v ≥ 0, √[n]{u} ⋛ v ⇔ u ⋛ v^n; jika v kurang dari 0 gunakan keputusan tanda pada Poin bahasan. Bila v bergantung x, pisahkan daerah v ≥ 0 dan v kurang dari 0 lalu gabungkan hasil sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: selesaikan √(5x − 4) ≤ 3 dengan syarat 5x − 4 ≥ 0 dan 5x − 4 ≤ 9, sehingga 4/5 ≤ x ≤ 13/5; √[3]{x + 1} lebih dari 2 menjadi x lebih dari 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} kurang dari −2 menjadi x kurang dari −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x lebih dari −1 (x ≥ 0) dengan √x kurang dari −1 (∅).</p>
+  <p>contoh terhitung: pada √(5x − 4) ≤ 3, syarat radikan 5x − 4 ≥ 0 (x ≥ 4/5) diiriskan dengan hasil kuadrat 5x − 4 ≤ 9 (x ≤ 13/5) menghasilkan [4/5, 13/5]; latihan: selesaikan √(5x − 4) ≤ 3 dengan syarat 5x − 4 ≥ 0 dan 5x − 4 ≤ 9, sehingga 4/5 ≤ x ≤ 13/5; √[3]{x + 1} lebih dari 2 menjadi x lebih dari 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} kurang dari −2 menjadi x kurang dari −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x lebih dari −1 (x ≥ 0) dengan √x kurang dari −1 (∅).</p>
 
   <h4>Batas Cakupan</h4>
   <p>latihan berindeks 2 dan 3; setiap radikal genap membawa syarat domain sendiri. Tidak menambah nilai mutlak tanpa dasar; (√u)² = u untuk u ≥ 0, sedangkan √(u²) = |u|.</p>
@@ -2093,7 +2093,7 @@
   <p>prosedur: tulis domain → identifikasi sifat q (dan p) → pilih: terjaga langsung / lewat mutlak / lewat kuadrat ber-syarat → selesaikan → irisan domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² memenuhi f(−3) = 9 = f(3), jadi f genap terhadap sumbu tegak; latihan: selesaikan: x^(2/3) kurang dari 4; x^(3/2) lebih dari 0 (sebutkan domain yang terlibat); (2x − 6)^(1/3) ≥ 0 (pangkat ganjil: urutan terjaga).</p>
+  <p>contoh terhitung: pada x^(2/3) ≤ 9, karena pembilang pangkat genap dan penyebut ganjil, |x|^(1/3) ≤ 3 atau |x| ≤ 27, memberi solusi [−27, 27]; latihan: selesaikan: x^(2/3) kurang dari 4; x^(3/2) lebih dari 0 (sebutkan domain yang terlibat); (2x − 6)^(1/3) ≥ 0 (pangkat ganjil: urutan terjaga).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat pecahan eksponen tetap; eksponen variabel (2ˣ) → di luar cakupan, dirujuk ke prasyarat kalkulus.</p>
@@ -2123,13 +2123,13 @@
   <p>prosedur per butir: identifikasi eksponen/akar → pasang syarat → pilih jalur → selesaikan → iriskan → uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: enam butir: (x + 1)⁵ ≥ 32; (3x − 2)² kurang dari 16; √(4x + 5) lebih dari 1; √(x + 2) ≤ √(8 − x); x^(4/5) ≤ 16; 1/√(x − 2) lebih dari 0 (syarat apa yang menentukan).</p>
+  <p>contoh terhitung: pada √(2x − 1) ≥ √(x + 3), syarat radikan x ≥ 1/2 dan x ≥ −3 digabung dengan kuadrat 2x − 1 ≥ x + 3 (x ≥ 4) menghasilkan irisan akhir x ≥ 4; latihan: enam butir: (x + 1)⁵ ≥ 32; (3x − 2)² kurang dari 16; √(4x + 5) lebih dari 1; √(x + 2) ≤ √(8 − x); x^(4/5) ≤ 16; 1/√(x − 2) lebih dari 0 (syarat apa yang menentukan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>eksponen variabel tidak dijangkau (prasyarat kalkulus); seluruh hasil real.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup pangkat-akar; Bab 13 mulai memasangkan dua pertidaksamaan. (Sumber: OpenStax, Prealgebra 2e (2020), §5.7.)</p>
+  <p>menutup pangkat-akar; Bab 13 mulai memasangkan dua pertidaksamaan. Sumber: OpenStax, Prealgebra 2e (2020), §5.7.</p>
 
   </details>
 
@@ -2160,13 +2160,13 @@
   <p>rumus: S = S₁ ∩ S₂ (baca: irisan); prosedur gambar: tulis tiap solusi di garis sendiri → tumpuk → centang yang ada di dua-duanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3 dan y = 2, sebab 3 + 2 = 5 dan 3 − 2 = 1; latihan: gambarkan irisan: {x | x lebih dari 1 dan x lebih dari 4}; {x | x kurang dari 6 dan x lebih dari 2}; {x | x ≥ 0 dan x ≤ −3} (apa hasilnya bila tidak ada yang selaras).</p>
+  <p>contoh terhitung: irisan dua syarat x lebih dari 2 dan x ≤ 7 mengharuskan kedua kondisi berlaku serentak, sehingga rentang irisannya adalah (2, 7]; latihan: gambarkan irisan: {x | x lebih dari 1 dan x lebih dari 4}; {x | x kurang dari 6 dan x lebih dari 2}; {x | x ≥ 0 dan x ≤ −3} (apa hasilnya bila tidak ada yang selaras).</p>
 
   <h4>Batas Cakupan</h4>
   <p>dua syarat lebih dulu (tiga+ → pola sama); nama resmi "dan" → Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>irisan mutlak Bab 10C–11 sudah berperilaku sama; bab ini memberi namanya. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>irisan mutlak Bab 10C–11 sudah berperilaku sama; bab ini memberi namanya. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2190,13 +2190,13 @@
   <p>prosedur: (1) selesaikan tiap baris sistem → S₁, S₂; (2) tulis S₁ ∩ S₂ dari batas-batasnya; (3) uji satu titik dalam irisan dan satu di luar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: selesaikan sistem: { 2x − 1 lebih dari 5; x + 3 ≤ 10 }; { x/2 kurang dari 3; 3x − 4 ≥ −1 } — tulis rentang tiap anggota sebelum mengiris.</p>
+  <p>contoh terhitung: menyelesaikan sistem {2x − 1 ≥ 3; 5 − x lebih dari 1} menghasilkan x ≥ 2 dan x kurang dari 4, yang irisannya adalah [2, 4); latihan: selesaikan sistem: { 2x − 1 lebih dari 5; x + 3 ≤ 10 }; { x/2 kurang dari 3; 3x − 4 ≥ −1 } — tulis rentang tiap anggota sebelum mengiris.</p>
 
   <h4>Batas Cakupan</h4>
   <p>irisan dilakukan setelah tiap anggota berbentuk rentang; sistem lebih dari 2 anggota dikerjakan bergiliran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>seluruh mesin Bab 2–12 dipakai per baris. Sumber: OpenStax, Intermediate Algebra 2e (2020), §4.7.</p>
+  <p>seluruh mesin Bab 2–12 dipakai per baris. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2220,7 +2220,7 @@
   <p>prosedur: selesaikan tiap anggota dengan metodenya → tulis hasil → iriskan (bila ada dua ekor, iris per ekor) → gabungkan ekor yang lolos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5 dan y = 2; latihan: selesaikan: { |x − 1| kurang dari 4; 2x + 1 ≥ 7 }; { |x| lebih dari 2; x − 4 kurang dari 3 } (dua ekor menyaring linear); { |x + 3| ≤ 1; x lebih dari 10 }.</p>
+  <p>contoh terhitung: sistem {|x − 2| ≤ 3; x + 1 lebih dari 2} memberi −1 ≤ x ≤ 5 dan x lebih dari 1, sehingga irisannya (1, 5]; latihan: selesaikan: { |x − 1| kurang dari 4; 2x + 1 ≥ 7 }; { |x| lebih dari 2; x − 4 kurang dari 3 } (dua ekor menyaring linear); { |x + 3| ≤ 1; x lebih dari 10 }.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tiap anggota tetap bentuk yang sudah dikuasai; mutlak berjumlah lebih dari 2 → Bab 10D–E.</p>
@@ -2250,13 +2250,13 @@
   <p>prosedur: iris dua pertama → tulis hasilnya → iris hasil itu dengan ketiga → uji titik akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem 2x + y = 8 dan x − y = 1 berpenyelesaian x = 3 dan y = 2; latihan: selesaikan: { x lebih dari 1; x kurang dari 6; 2x ≤ 9 }; { |x| kurang dari 5; x lebih dari −1; x − 2 ≥ 0 }; { x ≥ 4; x ≤ 4; x ≠ 4 } (baca pelan-pelan).</p>
+  <p>contoh terhitung: tiga syarat {x ≥ 0; 2x ≤ 10; x ≠ 3} menghasilkan [0, 5] tanpa angka 3, yakni [0, 3) ∪ (3, 5]; latihan: selesaikan: { x lebih dari 1; x kurang dari 6; 2x ≤ 9 }; { |x| kurang dari 5; x lebih dari −1; x − 2 ≥ 0 }; { x ≥ 4; x ≤ 4; x ≠ 4 } (baca pelan-pelan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua anggota satu variabel; anggota pecahan diperlakukan dengan domainnya masing-masing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pendalaman Bab 13B. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>pendalaman Bab 13B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2280,13 +2280,13 @@
   <p>prosedur: selesaikan tiap anggota → bandingkan batasnya pada garis bertumpuk → bila tidak ada wilayah bersama → ∅; wajib tetap menulis langkah sebelumnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3 dan y = 2, sebab 3 + 2 = 5 dan 3 − 2 = 1; latihan: tentukan status: { x ≥ 7; x ≤ 2 }; { |x − 4| kurang dari 1; x lebih dari 10 }; { x lebih dari 0; −x lebih dari 5 } — buktikan hampa lewat garis bertumpuk; bandingkan dengan { x ≥ 2; x ≤ 7 } yang justru penuh.</p>
+  <p>contoh terhitung: sistem {x − 4 ≥ 2; 2x + 1 kurang dari 5} menuntut x ≥ 6 sekaligus x kurang dari 2; karena tidak ada bilangan yang memenuhi keduanya, solusinya hampa (∅); latihan: tentukan status: { x ≥ 7; x ≤ 2 }; { |x − 4| kurang dari 1; x lebih dari 10 }; { x lebih dari 0; −x lebih dari 5 } — buktikan hampa lewat garis bertumpuk; bandingkan dengan { x ≥ 2; x ≤ 7 } yang justru penuh.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hampa hanya disimpulkan setelah tiap anggota terpecahkan; "kosong" bukan karena lupa mengerjakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>meneruskan kasus hampa Bab 5E/6D ke konteks dua syarat. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §4.7.)</p>
+  <p>meneruskan kasus hampa Bab 5E/6D ke konteks dua syarat. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2310,7 +2310,7 @@
   <p>prosedur per sistem: baris 1 → baris 2 → (baris 3) → irisan → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: lima sistem: { 3x − 2 ≤ 7; x + 4 lebih dari 1 }; { |x| ≥ 1; |x| kurang dari 4 } (iriskan dua ekornya dengan rentang dalam); { (x − 1)/2 lebih dari 0; x kurang dari 5 }; { x − 3 ≥ 0; x + 1 ≤ 0 } (putuskan dulu); { |2x − 2| ≤ 6; x lebih dari −x + 4 }.</p>
+  <p>contoh terhitung: sistem {x² − 9 ≤ 0; x lebih dari 1} memotong selang kuadrat [−3, 3] dengan syarat linear x lebih dari 1 menjadi (1, 3]; latihan: lima sistem: { 3x − 2 ≤ 7; x + 4 lebih dari 1 }; { |x| ≥ 1; |x| kurang dari 4 } (iriskan dua ekornya dengan rentang dalam); { (x − 1)/2 lebih dari 0; x kurang dari 5 }; { x − 3 ≥ 0; x + 1 ≤ 0 } (putuskan dulu); { |2x − 2| ≤ 6; x lebih dari −x + 4 }.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh anggota bentuk dikuasai Bab 2–12; gabungan "atau" antar baris → Bab 14 (sistem = "dan").</p>
@@ -2347,7 +2347,7 @@
   <p>rumus: A ∩ B; sifat: A ∩ B ⊆ A dan A ∩ B ⊆ B; prosedur: baca soal → kenali penghubung → pilih irisan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5 dan y = 2; latihan: tulis irisannya: {x | x kurang dari 3} dan {x | x lebih dari −1}; {x | x ≥ 5} dan {x | x ≤ 5} (hasil apa yang wajar); cek apakah 6 memenuhi sistem pertama di atas.</p>
+  <p>contoh terhitung: penghubung "dan" pada {x ≥ −2 dan x kurang dari 4} bermakna irisan (−2 ≤ x kurang dari 4), ditulis sebagai [−2, 4); latihan: tulis irisannya: {x | x kurang dari 3} dan {x | x lebih dari −1}; {x | x ≥ 5} dan {x | x ≤ 5} (hasil apa yang wajar); cek apakah 6 memenuhi sistem pertama di atas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>"dan" logis (keduanya wajib); "dan" sehari-hari yang berarti urutan tidak diangkat.</p>
@@ -2377,13 +2377,13 @@
   <p>rumus: A ∪ B; sifat: A ⊆ A ∪ B dan B ⊆ A ∪ B; prosedur: baca penghubung → gabungkan → rapikan (sambung bila bersebelihan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: tulis gabungannya: {x | x kurang dari −2} atau {x | x lebih dari 2}; {x | x ≤ 1} atau {x | x ≥ 0} (apa hasil gabungan bila saling menutup); tulis sebagai satu rentang bila bisa.</p>
+  <p>contoh terhitung: penghubung "atau" pada {x ≤ −3 atau x ≥ 1} bermakna gabungan dua ekor terpisah (−∞, −3] ∪ [1, ∞); latihan: tulis gabungannya: {x | x kurang dari −2} atau {x | x lebih dari 2}; {x | x ≤ 1} atau {x | x ≥ 0} (apa hasil gabungan bila saling menutup); tulis sebagai satu rentang bila bisa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>"atau" inklusif (boleh dua-duanya juga); "atau" eksklusif (tepat satu) tidak dibedakan dalam penulisan umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>melengkapi Bab 9D, Bab 11B, dan penulisan dua ekor mana pun. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>melengkapi Bab 9D, Bab 11B, dan penulisan dua ekor mana pun. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2407,13 +2407,13 @@
   <p>prosedur: tandai frasa penghubung → tulis ∩ atau ∪ → selesaikan tiap anggota → satukan sesuai penghubung → uji titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: −4 + 9 = 5, sebab dari −4 bergerak 9 langkah ke kanan melewati 0; latihan: tentukan penghubung: "x lebih dari 3 dan kurang dari 9"; "bilangan bulat kurang dari 2 atau lebih dari 5"; "semua x yang memenuhi ketiga syarat berikut"; tulis masing-masing dalam notasi ∩/∪.</p>
+  <p>contoh terhitung: kalimat "nilai lebih dari 60 dan tidak lebih dari 85" memakai penghubung irisan (60, 85], sedangkan "kurang dari 50 atau lebih dari 90" memakai gabungan (−∞, 50) ∪ (90, ∞); latihan: tentukan penghubung: "x lebih dari 3 dan kurang dari 9"; "bilangan bulat kurang dari 2 atau lebih dari 5"; "semua x yang memenuhi ketiga syarat berikut"; tulis masing-masing dalam notasi ∩/∪.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penghubung di antara pertidaksamaan satu variabel saja; penalaran silogisme formal di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 14A–B pada bahasa nyata. Sumber: OpenStax, Contemporary Mathematics (2023), §1.4.</p>
+  <p>memakai Bab 14A–B pada bahasa nyata. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2437,13 +2437,13 @@
   <p>prosedur pemeriksaan: (1) kata penghubung di soal; (2) wujud jawaban (satu rantai / dua segmen); (3) cocokkan keduanya; (4) uji satu titik dari tiap segmen jawaban.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 5 pada x + 4 = 9 memberi 5 + 4 = 9 (benar), sedangkan x = 4 memberi 8 (salah); latihan: perbaiki kesalahan: solusi "x lebih dari 4" ditulis untuk soal "x lebih dari 4 atau x kurang dari 0"; jawaban ditulis "−3 kurang dari x kurang dari 3" untuk soal |x| lebih dari 3; temukan penyambungan keliru pada "x ≤ −1 dan x ≥ 2".</p>
+  <p>contoh terhitung: menulis gabungan x kurang dari −2 atau x lebih dari 3 sebagai rantai "−2 lebih dari x lebih dari 3" keliru karena tidak ada x yang sekaligus kurang dari −2 dan lebih dari 3; latihan: perbaiki kesalahan: solusi "x lebih dari 4" ditulis untuk soal "x lebih dari 4 atau x kurang dari 0"; jawaban ditulis "−3 kurang dari x kurang dari 3" untuk soal |x| lebih dari 3; temukan penyambungan keliru pada "x ≤ −1 dan x ≥ 2".</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesalahan ditemukan dari struktur jawaban, bukan dari ulang perhitungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>mempertajam Bab 9D, Bab 11B, dan Bab 13E. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.)</p>
+  <p>mempertajam Bab 9D, Bab 11B, dan Bab 13E. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menyambung dua segmen hasil "atau" menjadi satu rantai (atau mengiris hasil "dan" menjadi dua segmen) — penghubung soal yang terlewat membuat wujud penyelesaian jatuh salah pilih meski perhitungannya sendiri tepat.</p>
@@ -2470,13 +2470,13 @@
   <p>prosedur: baca → petakan penghubung → kerjakan → satukan → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: "x ≥ 2 dan x kurang dari 7" → tulis rentangnya; "x ≤ −3 atau x ≥ −3" (apa hasilnya, buktikan); |x − 1| lebih dari 4 atau x kurang dari 0 (gabungkan hasilnya); " −2 kurang dari x kurang dari 2 dan x ≠ 0" (iris dengan titik larang); tentukan penghubung tanpa menyelesaikan dulu, lalu selesaikan: "semua x yang memenuhi salah satu: |x| kurang dari 1 atau x = 4".</p>
+  <p>contoh terhitung: gabungan {x ≤ 2 atau x ≥ 1} menutup seluruh garis bilangan sehingga hasilnya ℝ; latihan: lima butir: "x ≥ 2 dan x kurang dari 7" → tulis rentangnya; "x ≤ −3 atau x ≥ −3" (apa hasilnya, buktikan); |x − 1| lebih dari 4 atau x kurang dari 0 (gabungkan hasilnya); "−2 kurang dari x kurang dari 2 dan x ≠ 0" (iris dengan titik larang); tentukan penghubung tanpa menyelesaikan dulu, lalu selesaikan: "semua x yang memenuhi salah satu: |x| kurang dari 1 atau x = 4".</p>
 
   <h4>Batas Cakupan</h4>
   <p>penghubung di antara pertidaksamaan satu variabel; sistem campuran dua variabel → Buku 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup logika; Bab 15 menyusun dua pertidaksamaan dari situasi. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>menutup logika; Bab 15 menyusun dua pertidaksamaan dari situasi. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2507,13 +2507,13 @@
   <p>prosedur: baca → pecah jadi 2 baris → namakan variabel bersama → selesaikan per baris → iriskan → jawab kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem 2x + y = 8 dan x − y = 1 berpenyelesaian x = 3 dan y = 2; latihan: terjemahkan lalu selesaikan: "sebuah bilangan lebih dari 10 dan bila dikalikan 3 hasilnya tidak lebih dari 45"; "sebuah bilangan kurang dari 20 dan bila ditambah 7 hasilnya paling sedikit 15" — dua baris sistem, satu irisan.</p>
+  <p>contoh terhitung: syarat "bilangan bulat positif kurang dari 10 dan kelipatan 3" disusun menjadi {0 kurang dari x kurang dari 10; x kelipatan 3}, menghasilkan {3, 6, 9}; latihan: terjemahkan lalu selesaikan: "sebuah bilangan lebih dari 10 dan bila dikalikan 3 hasilnya tidak lebih dari 45"; "sebuah bilangan kurang dari 20 dan bila ditambah 7 hasilnya paling sedikit 15" — dua baris sistem, satu irisan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kedua syarat pada variabel yang sama; dua variabel berbeda → Buku 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyatukan Bab 4 (penerjemahan) dengan Bab 13 (irisan). Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>menyatukan Bab 4 (penerjemahan) dengan Bab 13 (irisan). Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.</p>
 
   </details>
 
@@ -2537,13 +2537,13 @@
   <p>prosedur: baca → pecah jadi 2 alternatif → selesaikan masing-masing → gabungkan → rapikan → jawab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3 dan y = 2, sebab 3 + 2 = 5 dan 3 − 2 = 1; latihan: terjemahkan lalu selesaikan: "tarif khusus berlaku bila jumlah belanja kurang dari 20 ribu atau lebih dari 50 ribu" → tulis dua alternatifnya lalu satukan; kasus dua alternatif yang gabungannya menutup seluruh garis.</p>
+  <p>contoh terhitung: aturan "diskon berlaku bila belanja kurang dari 100 ribu atau minimal 500 ribu" dimodelkan dengan b kurang dari 100 atau b ≥ 500 (dalam ribuan, b ≥ 0); latihan: terjemahkan lalu selesaikan: "tarif khusus berlaku bila jumlah belanja kurang dari 20 ribu atau lebih dari 50 ribu" → tulis dua alternatifnya lalu satukan; kasus dua alternatif yang gabungannya menutup seluruh garis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penghubung pasti "atau"; penghubung samar → Bab 14C menentukan dulu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>penerapan langsung Bab 14B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §4.7.</p>
+  <p>penerapan langsung Bab 14B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2567,13 +2567,13 @@
   <p>prosedur: terjemahkan toleransi → selesaikan mutlak → daftar syarat konteks → iriskan → tulis sesuai wujud → jawab kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: selesaikan: bobot kemasan 500 g ± 2 g lalu hanya kemasan bilangan gram bulat yang boleh dikirim → daftar penerimaan; jarak suku cadang tidak lebih dari 3 km dari titik A lalu stok hanya tersedia untuk jarak kelipatan 0,5 km → daftar; kasus hasil irisan hampa.</p>
+  <p>contoh terhitung: panjang kabel 20 m ± 0,5 m dengan syarat panjang harus kelipatan 0,5 m memberi rentang aljabar [19,5; 20,5] dan himpunan diskret {19,5; 20,0; 20,5}; latihan: selesaikan: bobot kemasan 500 g ± 2 g lalu hanya kemasan bilangan gram bulat yang boleh dikirim → daftar penerimaan; jarak suku cadang tidak lebih dari 3 km dari titik A lalu stok hanya tersedia untuk jarak kelipatan 0,5 km → daftar; kasus hasil irisan hampa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>konteks dibaca dari soal; daftar hanya bila diskrit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menumpuk Bab 9–11 di atas Bab 4D. (Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.)</p>
+  <p>menumpuk Bab 9–11 di atas Bab 4D. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.6.</p>
 
   </details>
 
@@ -2597,13 +2597,13 @@
   <p>prosedur: tentukan jenis hasil (rentang/ganda/penuh/kosong/diskrit) → pilih wujudnya → tulis → translasi cepat ke wujud lain untuk pemeriksaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5 dan y = 2; latihan: tulis ulang dalam dua wujud lain: −3 kurang dari x ≤ 9; {−2, 0, 2, 4}; "semua bilangan real"; tentukan wujud yang tepat untuk irisan (2, 5) ∪ (5, 8): apakah boleh disambung jadi (2, 8).</p>
+  <p>contoh terhitung: hasil (1, 4) ∪ (4, 7) memiliki satu titik bolong di 4, sehingga tidak boleh dipadatkan menjadi (1, 7) dan wajib ditulis sebagai gabungan dua interval atau {x | 1 kurang dari x kurang dari 7, x ≠ 4}; latihan: tulis ulang dalam dua wujud lain: −3 kurang dari x ≤ 9; {−2, 0, 2, 4}; "semua bilangan real"; tentukan wujud yang tepat untuk irisan (2, 5) ∪ (5, 8): apakah boleh disambung jadi (2, 8).</p>
 
   <h4>Batas Cakupan</h4>
   <p>penulisan ilmiah memakai notasi standar; pembaca umum boleh memakai bahasa sehari-hari asal setara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyempurnakan seluruh penulisan solusi Bab 1–14. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>menyempurnakan seluruh penulisan solusi Bab 1–14. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2627,13 +2627,13 @@
   <p>prosedur: lima lapis dijalankan berurutan; setiap lapis diperiksa sebelum lapis berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem 2x + y = 8 dan x − y = 1 berpenyelesaian x = 3 dan y = 2; latihan: empat soal: (1) "bilangan bulat yang lebih dari 2 dan kurang dari 9" → daftar; (2) "nilai yang tidak lebih dari 60 atau tidak kurang dari 40" → rapikan gabungannya; (3) "jarak dari 100 tidak lebih dari 5 lalu hasilnya harus bulat" → daftar; (4) "bilangan positif lebih besar dari 8 dan kurang dari 3" (putuskan tanpa memaksa).</p>
+  <p>contoh terhitung: syarat "usia paling sedikit 17 tahun dan belum mencapai 25 tahun" dengan konteks tahun bulat ditulis 17 ≤ u kurang dari 25 → {17, 18, 19, 20, 21, 22, 23, 24}; latihan: empat soal: (1) "bilangan bulat yang lebih dari 2 dan kurang dari 9" → daftar; (2) "nilai yang tidak lebih dari 60 atau tidak kurang dari 40" → rapikan gabungannya; (3) "jarak dari 100 tidak lebih dari 5 lalu hasilnya harus bulat" → daftar; (4) "bilangan positif lebih besar dari 8 dan kurang dari 3" (putuskan tanpa memaksa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh soal satu variabel; situasi multi-variabel → cabang terapan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup bagian konstruksi; Bab 16 merapikan cara menulis rentang hasil. Sumber: OpenStax, Intermediate Algebra 2e (2020), §4.7.</p>
+  <p>menutup bagian konstruksi; Bab 16 merapikan cara menulis rentang hasil. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
 
   </details>
 
@@ -2664,7 +2664,7 @@
   <p>prosedur: tulis satu wujud paling alami → translasi ke tiga lainnya → cocokkan satu sama lain sebagai pemeriksaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: tulis dalam tiga wujud lain: [−1, 4); {x | x lebih dari 0}; dan lukis garis untuk 3 ≤ x kurang dari 7; tentukan rantai yang cocok dengan (−∞, 2] ∪ (4, ∞).</p>
+  <p>contoh terhitung: himpunan solusi x ≥ −4 dan x kurang dari 2 dapat disajikan sebagai −4 ≤ x kurang dari 2, {x | −4 ≤ x kurang dari 2}, interval [−4, 2), atau ruas garis tertutup di −4 hingga bolong di 2; latihan: tulis dalam tiga wujud lain: [−1, 4); {x | x lebih dari 0}; dan lukis garis untuk 3 ≤ x kurang dari 7; tentukan rantai yang cocok dengan (−∞, 2] ∪ (4, ∞).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya rentang satu variabel; himpunan tak terhingga tetap memakai notasi rentang/himpunan, bukan daftar.</p>
@@ -2694,13 +2694,13 @@
   <p>prosedur: tulis rentang penuh → tentukan titik larang → tulis ulang dengan pengecualian eksplisit → uji titik larang dan titik di sekitarnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: tulis solusi (−∞, 3) ∪ (3, ∞) dalam rantai + himpunan; ubah {x | x kurang dari 5, x ≠ 1} ke interval bersisipan; dari solusi 2 kurang dari x kurang dari 8 dengan syarat x ≠ 5, tulis dua segmennya.</p>
+  <p>contoh terhitung: semua bilangan real antara 1 dan 6 kecuali 3 ditulis sebagai (1, 3) ∪ (3, 6) atau {x | 1 kurang dari x kurang dari 6, x ≠ 3}; latihan: tulis solusi (−∞, 3) ∪ (3, ∞) dalam rantai + himpunan; ubah {x | x kurang dari 5, x ≠ 1} ke interval bersisipan; dari solusi 2 kurang dari x kurang dari 8 dengan syarat x ≠ 5, tulis dua segmennya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pengecualian hanya titik nyata; pengecualian seluruh rentang → hampa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai syarat domain Bab 8A dan status titik Bab 5E. (Sumber: OpenStax, College Algebra 2e (2021), §2.7.)</p>
+  <p>memakai syarat domain Bab 8A dan status titik Bab 5E. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
 
   </details>
 
@@ -2724,7 +2724,7 @@
   <p>prosedur: tulis semua rentang terurut → periksa tumpang/bersentuh → sambung yang boleh → ulangi sampai tidak ada lagi → tulis akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: padatkan: (1, 4) ∪ (3, 8); [0, 2] ∪ [2, 5]; (−∞, −1) ∪ (−1, 0) ∪ (0, ∞); [1, 3) ∪ (4, 6] (yang ini mengapa tidak disambung).</p>
+  <p>contoh terhitung: gabungan dua interval yang tumpang tindih [1, 5) ∪ [3, 8] dipadatkan menjadi satu interval tunggal [1, 8]; latihan: padatkan: (1, 4) ∪ (3, 8); [0, 2] ∪ [2, 5]; (−∞, −1) ∪ (−1, 0) ∪ (0, ∞); [1, 3) ∪ (4, 6] (yang ini mengapa tidak disambung).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemadatan hanya untuk gabungan; irisan justru menyempit (Bab 13A) — jangan tertukar.</p>
@@ -2754,7 +2754,7 @@
   <p>prosedur: identifikasi titik pemecah → tulis dua segmen → tentukan status tiap ujung → uji satu titik per segmen → (opsional) gabungkan kembali untuk memeriksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: pecahkan: (0, 10) dengan titik dikecualikan 4 → dua wujud; [−6, 6] menjadi kasus x kurang dari 0 dan x ≥ 0; tulis ulang solusi Bab 9E (semua nilai) sebagai gabungan dua rentang yang menyentuh — apa yang terjadi pada titik pertemuannya.</p>
+  <p>contoh terhitung: memecah rentang [−4, 5] di titik 0 untuk analisis nilai mutlak |x| menghasilkan dua segmen saling sambung [−4, 0) dan [0, 5]; latihan: pecahkan: (0, 10) dengan titik dikecualikan 4 → dua wujud; [−6, 6] menjadi kasus x kurang dari 0 dan x ≥ 0; tulis ulang solusi Bab 9E (semua nilai) sebagai gabungan dua rentang yang menyentuh — apa yang terjadi pada titik pertemuannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemecahan tidak mengubah isi, hanya wujud; titik yang dibuang harus tetap dibuang.</p>
@@ -2784,7 +2784,7 @@
   <p>prosedur per butir: kerjakan isinya → periksa lima kriteria → tulis wujud final → translasi silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 8/(x + 1) tidak terdefinisi pada x = −1, dan f(1) = 4; latihan: empat butir: padatkan (2, 5) ∪ [4, 9) ∪ {12}; tulis (−3, 3) dengan titik 0 dikecualikan dalam tiga wujud; dari deskripsi "x bilangan real antara −5 dan 5, kecuali 1, memenuhi x lebih dari −4" → tulis empat wujud; periksa dan perbaiki tulisan jawaban "−2 kurang dari x kurang dari 6 atau 4 kurang dari x kurang dari 10" (apakah sudah rapi).</p>
+  <p>contoh terhitung: gabungan (−∞, 2] ∪ (1, 4) ∪ {7} disederhanakan menjadi (−∞, 4) ∪ {7} karena (1, 4) menyambung dan melampaui batas 2; latihan: empat butir: padatkan (2, 5) ∪ [4, 9) ∪ {12}; tulis (−3, 3) dengan titik 0 dikecualikan dalam tiga wujud; dari deskripsi "x bilangan real antara −5 dan 5, kecuali 1, memenuhi x lebih dari −4" → tulis empat wujud; periksa dan perbaiki tulisan jawaban "−2 kurang dari x kurang dari 6 atau 4 kurang dari x kurang dari 10" (apakah sudah rapi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh rentang satu variabel; isi diperoleh dari penyelesaian Bab 1–15.</p>
@@ -2804,7 +2804,7 @@
   <details>
   <summary><h3>A. Tanda yang tergeser di jalan</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kesalahan pergeseran tanda saat memindahkan suku antarsisi. Pembaca menunjuk baris pertama yang menyalahi aturan penjumlahan-pengurangan atau tanda koefisien, memperbaikinya, lalu memverifikasi dengan titik uji.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2821,13 +2821,13 @@
   <p>tulis operasi pada kedua ruas → pindahkan dengan menambah lawan → bila membagi negatif, balik tanda → cek satu titik di luar dan di dalam solusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>temukan dan perbaiki: 7 − 2x kurang dari 3 ditulis 7 − 2x kurang dari 3 → 2x kurang dari 3 − 7 (perhatikan langkah dua); 5 lebih dari 4 − x → x lebih dari 4 − 5? (perbaiki dua-duanya); selesaikan dengan benar: 10 − 4x ≥ 2 + x.</p>
+  <p>contoh terhitung: pada pengerjaan 8 − 3x ≤ 2 yang ditulis keliru menjadi 3x ≤ 2 − 8, kesalahan terjadi di baris pertama karena tanda negatif milik −3x dihilangkan saat 8 dipindah; perbaikan: −3x ≤ −6 → x ≥ 2; latihan: temukan dan perbaiki: 7 − 2x kurang dari 3 ditulis 7 − 2x kurang dari 3 → 2x kurang dari 3 − 7 (perhatikan langkah dua); 5 lebih dari 4 − x → x lebih dari 4 − 5? (perbaiki dua-duanya); selesaikan dengan benar: 10 − 4x ≥ 2 + x.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya linear satu variabel; aturan pembalikan untuk kuadrat dan pecahan dibahas Bab 5–8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menajamkan Bab 2A dan Bab 17 seluruhnya. (Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.)</p>
+  <p>menajamkan Bab 2A dan Bab 17 seluruhnya. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.</p>
 
   <h4>Kesalahan umum</h4>
   <p>memindahkan satu suku sambil hanya mengubah tandanya sendiri — tanda yang diubah haruslah seluruh ruas, bukan satu suku yang berpindah.</p>
@@ -2837,7 +2837,7 @@
   <details>
   <summary><h3>B. Tanda pada pembagian dan pengalian</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kesalahan pembalikan arah tanda ketika mengalikan atau membagi dengan bilangan negatif serta pengkuadratan tanpa syarat. Pembaca menemukan langkah yang gagal menjaga ekuivalensi dan menguji hasilnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2854,7 +2854,7 @@
   <p>tentukan apakah operasi menyentuh kedua ruas → jika pengali atau pembagi negatif, balik tanda → jika hanya membuka kurung, tanda tiap suku berubah tanpa membalik pertidaksamaan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3 adalah anggota {1, 3, 5} sebab 3 tercantum; {1, 3} dan {3, 5} beririsan {3}; latihan: putuskan dulu apakah langkah membalik tanda, baru selesaikan: −5x ≥ 10; 3 − x kurang dari 3 + x; −(2x − 1) lebih dari 7 (sebar tanda dulu atau alih seluruh ruas — mana yang lebih aman).</p>
+  <p>contoh terhitung: pada pengerjaan −2x ≥ 10 yang keliru ditulis x ≥ −5, kesalahan terjadi karena lupa membalik arah tanda saat membagi dengan −2; hasil sahnya adalah x ≤ −5; latihan: putuskan dulu apakah langkah membalik tanda, baru selesaikan: −5x ≥ 10; 3 − x kurang dari 3 + x; −(2x − 1) lebih dari 7 (sebar tanda dulu atau alih seluruh ruas — mana yang lebih aman).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya operasi linear; pembalikkan tanda pada penyebut variabel dilarang dan dibahas Bab 8.</p>
@@ -2867,7 +2867,7 @@
   <details>
   <summary><h3>C. Titik batas dan status ketat</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kekeliruan status titik batas ketat versus tidak ketat serta titik terlarang penyebut nol. Pembaca memisahkan batas yang ikut, batas yang berlubang, dan titik yang wajib dikeluarkan dari domain.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2884,7 +2884,7 @@
   <p>cari titik nol pembilang dan penyebut → tandai penyebut sebagai bolong → pakai ≤ atau ≥ untuk mengisi titik → uji satu nilai per interval → tulis irisan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>periksa jawaban x ≥ 4 untuk x − 1 lebih dari 3: titik 4 tidak ikut, hasil benar x lebih dari 4. Audit jawaban x ≤ 2 untuk (x − 2)/(x + 5) ≤ 0: x = −5 harus dibuang karena penyebut nol, dan seluruh x kurang dari −5 tidak termasuk karena pecahan positif (uji x = −6 memberi 8 lebih dari 0). Jawaban benar −5 kurang dari x ≤ 2; x = 2 tetap ikut karena pembilang nol dan penyebut 7. Audit |x + 1| ≥ 0 yang ditulis x ≠ −1: jawaban benar seluruh ℝ.</p>
+  <p>contoh terhitung: pada x − 1 lebih dari 3, jawaban x ≥ 4 keliru menyertakan titik batas 4 (seharusnya x lebih dari 4); pada (x − 2)/(x + 5) ≤ 0, jawaban x ≤ 2 keliru memasukkan x = −5 dan selang (−∞, −5) (hasil sahnya −5 kurang dari x ≤ 2); latihan: audit jawaban |x + 1| ≥ 0 yang ditulis x ≠ −1 (hasil benar: seluruh ℝ) dan temukan batas yang tertukar pada (x + 3)/(x − 1) ≥ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya status titik pada tiga contoh; kaidah senarai tanda lengkap tetap di Bab 5 dan 8.</p>
@@ -2900,7 +2900,7 @@
   <details>
   <summary><h3>D. Wujud jawaban yang tertukar</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kesalahan penulisan wujud jawaban akhir dan tertukarnya penghubung irisan ("dan") dengan gabungan ("atau"). Pembaca membenahi notasi interval maupun himpunan agar sesuai arah tanda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2917,7 +2917,7 @@
   <p>baca kata hubung “dan” atau “atau” → gambar irisan atau gabungan → cek konteks diskret → tulis ulang dengan notasi himpunan atau interval yang sesuai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3 dan y = 2, sebab 3 + 2 = 5 dan 3 − 2 = 1; latihan: perbaiki hanya wujudnya: jawaban "−5 kurang dari x kurang dari 5" untuk |x| lebih dari 5; jawaban "x kurang dari 2 atau x kurang dari 9" untuk sistem {x kurang dari 2; x kurang dari 9}; jawaban "0 ≤ x ≤ 10 kecuali 5" yang ditulis "0 ≤ x ≤ 10".</p>
+  <p>contoh terhitung: jawaban "−5 kurang dari x kurang dari 5" untuk |x| lebih dari 5 keliru mengganti gabungan dua ekor menjadi rantai terjepit; bentuk sahnya adalah x kurang dari −5 atau x lebih dari 5; latihan: perbaiki hanya wujudnya: jawaban "−5 kurang dari x kurang dari 5" untuk |x| lebih dari 5; jawaban "x kurang dari 2 atau x kurang dari 9" untuk sistem {x kurang dari 2; x kurang dari 9}; jawaban "0 ≤ x ≤ 10 kecuali 5" yang ditulis "0 ≤ x ≤ 10".</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya konversi wujud jawaban; penurunan solusi tetap mengikuti Bab 9–16.</p>
@@ -2930,7 +2930,7 @@
   <details>
   <summary><h3>E. Konteks yang terlewat di garis akhir</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Diagnosis kelalaian menyaring solusi aljabar terhadap syarat konteks bilangan bulat, nonnegatif, atau batas fisik soal. Pembaca memangkas nilai yang tidak masuk akal secara nyata tanpa mengubah hitungan aljabarnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2947,7 +2947,7 @@
   <p>selesaikan aljabar → baca satuan dan jenis besaran → buang nilai negatif atau pecahan yang mustahil → bulatkan ke arah yang diizinkan → tulis jawaban sesuai konteks.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |−2,5| = 2,5 dan |0| = 0; latihan: perbaiki jawaban akhir: "x ≥ 2,5" untuk soal "minimal 3 butir barang bulat"; "−10 ≤ x ≤ 10" untuk soal jarak yang otomatis ≥ 0 (cek saringannya); situasi dengan jawaban aljabar melimpah tetapi konteks menyisakan dua nilai saja → tulis daftarnya.</p>
+  <p>contoh terhitung: pada soal jumlah peserta bulat minimal 2,4 orang, jawaban mentah n ≥ 2,4 wajib disaring menurut konteks bilangan bulat menjadi n ≥ 3 (atau {3, 4, 5, …}); latihan: perbaiki jawaban akhir: "x ≥ 2,5" untuk soal "minimal 3 butir barang bulat"; "−10 ≤ x ≤ 10" untuk soal jarak yang otomatis ≥ 0 (cek saringannya); situasi dengan jawaban aljabar melimpah tetapi konteks menyisakan dua nilai saja → tulis daftarnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya penyaringan konteks; model pertidaksamaan dari cerita tetap di Bab 4 dan 15.</p>
@@ -2960,7 +2960,7 @@
   <details>
   <summary><h3>F. Latihan pengecoh rangkap</h3></summary>
 
-  <p><strong>Catatan:</strong> Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.</p>
+  <p><strong>Catatan:</strong> Latihan diagnosis terpadu lintas Bab 17A–17E menggunakan pengerjaan yang sengaja diselipkan satu atau dua cacat berantai. Pembaca menandai langkah cacat pertama, memperbaikinya hingga tuntas, dan memverifikasi nilai ujung.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2977,13 +2977,13 @@
   <p>bandingkan soal dan jawaban → uji satu nilai → temukan cacat pertama → perbaiki baris itu → verifikasi seluruh himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 6/(x − 2) tidak terdefinisi pada x = 2, dan f(4) = 3; latihan: enam butir: (1) soal −3x + 1 lebih dari 10 dengan jawaban x lebih dari −3; (2) soal |x| kurang dari 4 dengan jawaban −4 ≤ x ≤ 4; (3) soal {x lebih dari 1; x kurang dari 5} dengan jawaban "x kurang dari 1 atau x lebih dari 5"; (4) soal (x − 1)/3 lebih dari 2 dengan jawaban x − 1 lebih dari 2 (apa langkah yang hilang); (5) jawaban "2 ≤ x ≤ 6" untuk situasi "bilangan bulat yang dipilih dari rentang 2 sampai 6, kecuali 4" — apa yang terlewat; (6) jawaban "x lebih dari 0" untuk |x| lebih dari 0.</p>
+  <p>contoh terhitung: pada soal (x − 2)/(x + 1) ≤ 0, kesalahan ganda berupa mengalikan (x + 1) tanpa syarat tanda dan mengikutkan x = −1 menghasilkan x ≤ 2 yang keliru; perbaikan via senarai tanda memberi (−1, 2]; latihan: enam butir: (1) soal −3x + 1 lebih dari 10 dengan jawaban x lebih dari −3; (2) soal |x| kurang dari 4 dengan jawaban −4 ≤ x ≤ 4; (3) soal {x lebih dari 1; x kurang dari 5} dengan jawaban "x kurang dari 1 atau x lebih dari 5"; (4) soal (x − 1)/3 lebih dari 2 dengan jawaban x − 1 lebih dari 2 (apa langkah yang hilang); (5) jawaban "2 ≤ x ≤ 6" untuk situasi "bilangan bulat yang dipilih dari rentang 2 sampai 6, kecuali 4" — apa yang terlewat; (6) jawaban "x lebih dari 0" untuk |x| lebih dari 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya enam butir audit; pembahasan konsep dikembalikan ke subbab A–E dan Bab 2, 9, 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menguji Bab 17A–E sekaligus. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.)</p>
+  <p>menguji Bab 17A–E sekaligus. Sumber: OpenStax, Intermediate Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -3014,7 +3014,7 @@
   <p>prosedur: identifikasi fitur (pangkat, penyebut, mutlak, jumlah syarat) → cocokkan ke peta → jalankan tekniknya → tutup dengan daftar periksa Bab 19.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5 dan y = 2; latihan: tentukan teknik (belum menyelesaikan): 2x − 5 lebih dari 3x; x² − 4x + 4 ≤ 0; (x − 1)/(x + 2) kurang dari 0; |2x − 6| ≥ 4; (x − 1)³(x + 4) lebih dari 0; sistem dua linear; bentuk campuran |x − 1| kurang dari 3 dan x lebih dari 0.</p>
+  <p>contoh terhitung: melihat bentuk (x − 2)/(x + 3) ≤ 0 langsung mengarahkan ke jalur domain (x ≠ −3) + senarai tanda, bukan mengali silang (x + 3); latihan: tentukan teknik (belum menyelesaikan): 2x − 5 lebih dari 3x; x² − 4x + 4 ≤ 0; (x − 1)/(x + 2) kurang dari 0; |2x − 6| ≥ 4; (x − 1)³(x + 4) lebih dari 0; sistem dua linear; bentuk campuran |x − 1| kurang dari 3 dan x lebih dari 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta hanya untuk bentuk yang diajarkan di sini; di luar peta → subbab B. Metode mutlak dalam peta ini mencakup paling banyak dua kemunculan, sesuai Bab 10E dan Bab 11B; tiga atau lebih tidak menjadi latihan wajib.</p>
@@ -3044,13 +3044,13 @@
   <p>baca variabel dan domain → tentukan jenis keluaran → uji satu kandidat → nyatakan jika soal memerlukan perangkat di luar buku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>bandingkan x lebih dari 2 dengan x + y lebih dari 2: x = 3 cukup menentukan kasus pertama, sedangkan kasus kedua masih memerlukan y. Untuk 2 ≤ x ≤ 6 dan x bulat kecuali 4, tulis {2, 3, 5, 6}.</p>
+  <p>contoh terhitung: membandingkan x lebih dari 2 dengan 2 ≤ x ≤ 6 (x bulat kecuali 4): yang pertama adalah interval kontinu (2, ∞), sedangkan yang kedua tersaring konteks menjadi himpunan diskret {2, 3, 5, 6}; latihan: cocokkan jenis jawaban (interval kontinu, gabungan ekor, diskret, atau hampa) untuk empat soal: |x| kurang dari −1; (x − 1)² ≤ 0; x² − 4 ≥ 0; jumlah tiket bulat 1 ≤ t ≤ 4,5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pertidaksamaan multivariabel dan optimasi tidak diselesaikan di sini; optimasi dirujuk ke Matematika Terapan; peta rumpun: Buku 01 Bab 19E. Nilai mutlak mengikuti batas Bab 10E dan Bab 11B: paling banyak dua kemunculan dalam latihan wajib; tiga atau lebih hanya arah perluasan, bukan materi yang diuji.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai interval, sistem, dan pembatas konteks pada bab sebelumnya. Sumber: OpenStax, College Algebra 2e (2021), §5.6.</p>
+  <p>memakai interval, sistem, dan pembatas konteks pada bab sebelumnya. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
 
   </details>
 
@@ -3074,13 +3074,13 @@
   <p>prosedur: kenali bentuk yang memiliki lebih dari satu jalur → pilih jalur utama (peta subbab) → kerjakan → verifikasi singkat dengan jalur cadangan bila waktu memungkinkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: tentukan jalur utama lalu kerjakan: |3x − 9| kurang dari 6 (dua jalur: mana?); |x − 1| ≥ |x + 3| (jarak atau kuadrat?); (2x − 4)² ≤ 16 (konversi mutlak dulu?); bandingkan hasil dua jalur pada satu butir.</p>
+  <p>contoh terhitung: menyelesaikan |x − 2| ≥ |x + 4| lebih cepat dan aman melalui tafsir jarak (titik tengah −1, lebih dekat ke −4 berarti x ≤ −1) ketimbang memecah empat kasus mutlak; latihan: tentukan jalur utama lalu kerjakan: |3x − 9| kurang dari 6 (dua jalur: mana?); |x − 1| ≥ |x + 3| (jarak atau kuadrat?); (2x − 4)² ≤ 16 (konversi mutlak dulu?); bandingkan hasil dua jalur pada satu butir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kedua jalur yang sah selalu menghasilkan hasil sama — bila beda, ada kesalahan di salah satunya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 10A–C dan Bab 12A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.6.</p>
+  <p>memakai Bab 10A–C dan Bab 12A–B. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
 
   </details>
 
@@ -3104,7 +3104,7 @@
   <p>prosedur: identifikasi pembungkus terluar → pilih aturannya (rumus induk / syarat akar / konversi pangkat) → selesaikan satu lapis → ulangi pada sisa bentuk → kumpulkan seluruh syarat → iriskan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem 2x + y = 8 dan x − y = 1 berpenyelesaian x = 3 dan y = 2; latihan: bongkar berurutan: |x² − 4| kurang dari 5 (lapis luar mutlak → sistem dua batas pada kuadrat); |(2x)/(x − 3)| kurang dari 1 (lapis pecahan di dalam mutlak — tahap pertama memakai aturan mana); √(x − 1) + 3 ≥ 5 (akar terluar dulu baru simpulkan).</p>
+  <p>contoh terhitung: membongkar |x² − 5| ≤ 4 dimulai dari lapis luar mutlak (−4 ≤ x² − 5 ≤ 4 → 1 ≤ x² ≤ 9), baru diiris dengan lapis kuadrat menghasilkan [−3, −1] ∪ [1, 3]; latihan: bongkar berurutan: |x² − 4| kurang dari 5 (lapis luar mutlak → sistem dua batas pada kuadrat); |(2x)/(x − 3)| kurang dari 1 (lapis pecahan di dalam mutlak — tahap pertama memakai aturan mana); √(x − 1) + 3 ≥ 5 (akar terluar dulu baru simpulkan).</p>
 
   <h4>Batas Cakupan</h4>
   <p>susunan maksimal dua–tiga lapis pada latihan; urutan luar-dalam dipertahankan meski bisa dipersingkat.</p>
@@ -3134,13 +3134,13 @@
   <p>prosedur per butir: (1) sebut teknik; (2) sebut syarat; (3) kerjakan; (4) tutup dengan daftar periksa Bab 19B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 4 pada 3x = 12 memberi 12 (benar), sedangkan x = 3 memberi 9 (salah); latihan: enam butir: (x² − 9)/(x + 1) ≥ 0; ||x| − 2| kurang dari 1; √(x + 5) ≤ x − 1; { |x − 1| lebih dari 2; x kurang dari 2x + 5 }; (2x + 6)³ lebih dari 0; 1/(x − 2) + 1/(x + 2) ≤ 1.</p>
+  <p>contoh terhitung: untuk √(x + 2) ≤ x, identifikasi cepat memisahkan syarat radikan x ≥ −2 dan syarat ruas kanan x ≥ 0 sebelum mengkuadratkan menjadi x² − x − 2 ≥ 0, menghasilkan x ≥ 2; latihan: enam butir: (x² − 9)/(x + 1) ≥ 0; ||x| − 2| kurang dari 1; √(x + 5) ≤ x − 1; { |x − 1| lebih dari 2; x kurang dari 2x + 5 }; (2x + 6)³ lebih dari 0; 1/(x − 2) + 1/(x + 2) ≤ 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh butir ada di dalam peta; bila menemukan butir yang tidak ada di peta → periksa ulang pembacaan bentuknya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 18; Bab 19 menyediakan daftar periksa penutup. (Sumber: OpenStax, College Algebra 2e (2021), §5.6.)</p>
+  <p>menutup Bab 18; Bab 19 menyediakan daftar periksa penutup. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
 
   </details>
 
@@ -3171,7 +3171,7 @@
   <p>prosedur: kenali bentuk → ambil kartunya → jalankan poin demi poin → tulis jawaban hanya setelah seluruh poin terpenuhi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3 dan y = 2, sebab 3 + 2 = 5 dan 3 − 2 = 1; latihan: pilih kartu yang tepat lalu jalankan pada: 3x − 7 ≤ 5; x² lebih dari 4x; 1 − 2/x ≥ 0; |5 − x| kurang dari 2; sistem dua baris — tulis hasil centang tiap poinnya.</p>
+  <p>contoh terhitung: menerapkan kartu periksa pecahan pada (x − 3)/(x + 1) ≥ 0 memastikan tiga poin lulus: kanonik ruas kanan 0, penyebut x ≠ −1 tidak ikut, dan titik uji x = 0 memberi hasil negatif sehingga di luar solusi (−∞, −1) ∪ [3, ∞); latihan: pilih kartu yang tepat lalu jalankan pada: 3x − 7 ≤ 5; x² lebih dari 4x; 1 − 2/x ≥ 0; |5 − x| kurang dari 2; sistem dua baris — tulis hasil centang tiap poinnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>daftar tidak menggantikan pengerjaan; ia memeriksa hasil kerja.</p>
@@ -3201,7 +3201,7 @@
   <p>prosedur: baca 8 langkah → centang satu per satu → bila ada yang gagal, kembali ke bab penyebabnya (peta Bab 19A).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 2 pada x² = 9 memberi 4 (salah); penyelesaian yang benar x = 3 atau x = −3; latihan: jalankan 8 langkah pada satu soal campuran: |x − 2| ≤ 4 dengan tambahan syarat x ≠ 0 → tulis hasil centang lalu jawaban final; identifikasi langkah mana yang paling sering terlewat pada pekerjaan sebelumnya.</p>
+  <p>contoh terhitung: menjalankan 8 langkah periksa universal pada |2x − 4| ≤ 6 dengan syarat x ≠ 0 memberi rentang dasar [−1, 5] lalu memotong titik terlarang 0 menjadi [−1, 0) ∪ (0, 5]; latihan: jalankan 8 langkah pada satu soal campuran: |x − 2| ≤ 4 dengan tambahan syarat x ≠ 0 → tulis hasil centang lalu jawaban final; identifikasi langkah mana yang paling sering terlewat pada pekerjaan sebelumnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>8 langkah berlaku untuk seluruh buku; urutannya tetap.</p>
@@ -3231,7 +3231,7 @@
   <p>prosedur: ikuti tujuh fase alur; tiap fase ditutup pemeriksaan singkat sebelum fase berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: frasa "tiga ditambah bilangan n" ditulis 3 + n; pada n = 4 nilainya 7; latihan: kerjakan penuh: "sebuah bilangan bulat lebih dari 10 dan tidak lebih dari 25, lalu dikurangi 5 hasilnya tetap positif" → selesaikan + tulis empat wujud + kalimat akhir; ulangi mandiri untuk soal: |2x − 6| ≤ 8 dengan konteks bilangan bulat positif.</p>
+  <p>contoh terhitung: menerjemahkan "selisih bilangan bulat positif dengan 4 tidak lebih dari 2" menjadi |x − 4| ≤ 2 dengan x ∈ ℤ⁺, memberi solusi aljabar [2, 6] dan daftar akhir {2, 3, 4, 5, 6}; latihan: kerjakan penuh: "sebuah bilangan bulat lebih dari 10 dan tidak lebih dari 25, lalu dikurangi 5 hasilnya tetap positif" → selesaikan + tulis empat wujud + kalimat akhir; ulangi mandiri untuk soal: |2x − 6| ≤ 8 dengan konteks bilangan bulat positif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>soal dipilih dari bentuk yang telah diajarkan; penulisan empat wujud wajib pada contoh penutup.</p>
@@ -3261,13 +3261,13 @@
   <p>prosedur: tentukan titik sekarang (mana yang sudah dikuasai) → pilih langkah berikutnya dari peta → bila kena batas → rujuk sesuai daftar Bab 18B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 2x − 4 memotong sumbu-x pada x = 2 dan sumbu-y pada y = −4; latihan: tentukan rujukan: butir eksponen 2ˣ lebih dari 50 (ke mana?); butir "maksimumkan luas dengan keliling tetap" (ke mana?); butir faktorisasi polinomial derajat 4 (bisa di sini? bila perlu kembali ke mana?); peran grafik fungsi dalam memeriksa solusi mutlak.</p>
+  <p>contoh terhitung: pertidaksamaan linear, kuadrat, pecahan, dan mutlak satu variabel diselesaikan tuntas di Buku 04, sedangkan sistem dua variabel (seperti 2x + y ≤ 6) dan fungsi eksponen (2ˣ lebih dari 8) dirujuk ke buku lanjutan; latihan: tentukan rujukan: butir eksponen 2ˣ lebih dari 50 (ke mana?); butir "maksimumkan luas dengan keliling tetap" (ke mana?); butir faktorisasi polinomial derajat 4 (bisa di sini? bila perlu kembali ke mana?); peran grafik fungsi dalam memeriksa solusi mutlak.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta mengikuti batas yang sudah ditetapkan (Bab 18B); tidak ada rujukan baru di luar daftar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum seluruh "→ buku lain" dalam satu tempat. (Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.)</p>
+  <p>merangkum seluruh "→ buku lain" dalam satu tempat. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.7.</p>
 
   </details>
 
@@ -3291,7 +3291,7 @@
   <p>prosedur penutup: telusuri lima bab blok → identifikasi blok paling lemah → kembali ke kartu periksa blok itu (Bab 19A) → ulangi latihan campuran Bab 17F.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(x − 3) terdefinisi mulai x = 3, dan f(7) = 2; latihan: tiga butir campuran: (1) (x − 1)/(x + 2) ≥ 0, domain x ≠ −2 dan hasil (−∞, −2) ∪ [1, ∞); (2) ||x| − 2| ≤ 1, hasil [−3, −1] ∪ [1, 3]; (3) sistem {x lebih dari −2; 2x + 1 ≤ 7; x ≠ 1}, hasil (−2, 1) ∪ (1, 3]. Untuk tiap butir tulis bentuk terhadap nol atau ekuivalennya, domain/titik terlarang, irisan atau gabungan interval, lalu verifikasi titik batas dengan daftar periksa Bab 19A.</p>
+  <p>contoh terhitung: pada sistem {x² − 4 ≤ 0; (x − 1)/(x + 1) ≥ 0}, kartu kuadrat memberi [−2, 2], kartu pecahan memberi (−∞, −1) ∪ [1, ∞) dengan x ≠ −1, sehingga irisan akhirnya adalah [−2, −1) ∪ [1, 2]; latihan: tiga butir campuran: (1) (x − 1)/(x + 2) ≥ 0, domain x ≠ −2 dan hasil (−∞, −2) ∪ [1, ∞); (2) ||x| − 2| ≤ 1, hasil [−3, −1] ∪ [1, 3]; (3) sistem {x lebih dari −2; 2x + 1 ≤ 7; x ≠ 1}, hasil (−2, 1) ∪ (1, 3]. Untuk tiap butir tulis bentuk terhadap nol atau ekuivalennya, domain/titik terlarang, irisan atau gabungan interval, lalu verifikasi titik batas dengan daftar periksa Bab 19A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>rangkuman mengikuti urutan bab yang ada; tidak ada materi baru di bagian penutup.</p>
