@@ -57,7 +57,7 @@
   <p>rumus baca: aⁿ = a · a · … · a (n faktor), n bilangan bulat positif pada tahap ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: sebutkan basis dan eksponen pada 7³, (−4)⁵, dan x⁶; baca 3⁴ dalam kalimat lalu tulis sebagai perkalian berulang.</p>
+  <p>contoh terhitung: pada 7³, basis 7 dan eksponen 3, dibaca "tujuh pangkat tiga" = 343; pada (−4)⁵ basis −4 dan eksponen 5, hasilnya −1.024 sebab eksponen ganjil mempertahankan tanda; latihan: sebutkan basis dan eksponen pada 9⁴, (−6)³, dan x⁷; baca 3⁴ dalam kalimat lalu tulis sebagai perkalian berulang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>n dibatasi bilangan bulat positif lebih dulu; n = 0 dan n negatif diatur khusus pada bab terpisah.</p>
@@ -93,7 +93,7 @@
   <p>klaim "tidak dapat ditulis sebagai satu pangkat" hanya berlaku untuk faktor yang langsung tertulis tanpa pengelompokan ulang; bentuk hasil pengelompokan (misalnya 6·6) tetap sah sebagai pangkat karena faktornya 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai istilah Bab 1B. Sumber: OpenStax, Prealgebra 2e (2020), §1.4.</p>
+  <p>memakai istilah Bab 1B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
 
   </details>
 
@@ -117,7 +117,7 @@
   <p>prosedur: buka jadi perkalian → kalikan dua-dua dari kiri atau kelompokkan → catat hasil → cocokkan dengan perkiraan kasar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: hitung 2⁵, 3⁴, dan (−2)⁴ dengan membuka perkaliannya, lalu bandingkan 2⁵ dan 5².</p>
+  <p>contoh terhitung: (−3)³ = (−3)(−3)(−3) = −27 dan (−3)² = (−3)(−3) = 9 — membuka perkalian memperlihatkan mengapa eksponen ganjil memberi tanda negatif; latihan: hitung 2⁵, 3⁴, dan (−4)² dengan membuka perkaliannya, lalu bandingkan 2⁵ dan 5².</p>
 
   <h4>Batas Cakupan</h4>
   <p>operasi pangkat hanya perkalian berulang; pertidaksamaan besaran pangkat hanya dibahas sebagai penimbangan kasar.</p>
@@ -180,13 +180,13 @@
   <p>rumus bantu: (a/b)ⁿ = aⁿ/bⁿ (berasal dari membuka dan menyusun perkalian) untuk b ≠ 0; prosedur: buka → hitung dua sisi → sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: hitung (2/3)³ dan (−1/2)⁴, lalu sederhanakan hasilnya.</p>
+  <p>contoh terhitung: (2/3)³ = 8/27 sebab tiap faktor 2/3 dikalikan tiga kali; (−1/2)⁴ = 1/16 sebab eksponen genap menghapus tanda; latihan: hitung (3/4)² dan (−2/5)³, lalu sederhanakan hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut tidak boleh nol; aturan aⁿ/bⁿ di sini diuji lewat contoh, pembuktian umumnya mengikuti Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>melanjutkan definisi Bab 1A tanpa peraturan baru. Sumber: OpenStax, Prealgebra 2e (2020), §1.4.</p>
+  <p>melanjutkan definisi Bab 1A tanpa peraturan baru. Sumber: OpenStax, Prealgebra 2e (2020), §10.2.</p>
 
   </details>
 
@@ -210,7 +210,7 @@
   <p>prosedur latihan: baca permintaan → tentukan arah tulisan → kerjakan → cek tanda dan besaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: tujuh butir campuran: tulis 5 · 5 · 5 sebagai pangkat, hitung (−3)³, hitung −3³, tulis (1/2)² sebagai perkalian, bandingkan 3² dan 2³, sebutkan syarat agar (−4)ⁿ positif, dan perbaiki pernyataan "−2⁴ sama dengan (−2)⁴".</p>
+  <p>contoh terhitung: 5·5·5 = 5³ = 125; (−3)³ = −27 dan −3³ = −27, sedangkan (−3)⁴ = 81 dan −3⁴ = −81 — empat tulisan dengan dua pasang makna berbeda; latihan: tujuh butir campuran: tulis 6·6·6 sebagai pangkat, hitung (−2)⁵, hitung −2⁵, tulis (1/3)² sebagai perkalian, bandingkan 2⁴ dan 4², sebutkan syarat agar (−5)ⁿ positif, dan perbaiki pernyataan "−2⁴ sama dengan (−2)⁴".</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh eksponen masih bulat positif; aturan nilai nol dan n negatif menyusul di dua bab berikutnya.</p>
@@ -247,7 +247,7 @@
   <p>rumus: a¹ = a untuk semua bilangan a; prosedur bila melihat eksponen 1: tulis bilangan dasarnya apa adanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: nyatakan nilai 9¹, (−11)¹, dan (5/8)¹; tulis ulang x¹ dalam bentuk tanpa eksponen.</p>
+  <p>contoh terhitung: 9¹ = 9, (−11)¹ = −11, dan (5/8)¹ = 5/8 — eksponen 1 tidak mengubah basis; x¹ = x ditulis tanpa eksponen; latihan: nyatakan nilai 12¹, (−1/4)¹, dan (0,7)¹; tulis ulang a¹b¹ dalam bentuk tanpa eksponen.</p>
 
   <h4>Batas Cakupan</h4>
   <p>berlaku untuk semua bilangan real; tidak ada syarat tambahan.</p>
@@ -277,7 +277,7 @@
   <p>rumus: a⁰ = 1, a ≠ 0; prosedur: lihat eksponen nol → hasilnya 1 (setelah memastikan basis tidak nol).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: tentukan nilai 8⁰, (−6)⁰, dan (2/7)⁰; mengapa 0⁴⁰ tidak sama dengan 1 tetapi 0⁰ tidak didefinisikan.</p>
+  <p>contoh terhitung: 8⁰ = 1 dan (−6)⁰ = 1 sebab pangkat nol berarti faktor yang tersisa setelah 8⁵ ÷ 8⁵, yaitu 1; 0⁴ = 0 (bukan 1) sebab basisnya 0; latihan: tentukan nilai 21⁰, (−3/7)⁰, dan (4x)⁰; jelaskan mengapa 0⁵ tidak sama dengan 1 tetapi 0⁰ tidak didefinisikan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>definisi hanya untuk basis tak nol; situasi 0⁰ dibiarkan tanpa nilai, bukan diberi nilai paksa.</p>
@@ -310,7 +310,7 @@
   <p>rumus pola: aᵏ: a = aᵏ⁻¹; prosedur: mulai dari pangkat tertinggi → bagi bertahap → amati hasil akhirnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: susun deret 5⁴ sampai 5⁰ dengan membagi tiap langkah, lalu lanjutkan deret itu dua langkah lagi (mengintip Bab 3).</p>
+  <p>contoh terhitung: deret 5⁴ = 625, 5³ = 125, 5² = 25, 5¹ = 5, 5⁰ = 1 — tiap langkah dibagi 5; lanjutannya 5⁻¹ = 1/5 (mengintip Bab 3); latihan: susun deret 3⁴ sampai 3⁰ dengan membagi tiap langkah, lalu lanjutkan dua langkah lagi ke eksponen negatif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagian dengan basis hanya sah bila basis ≠ 0.</p>
@@ -340,7 +340,7 @@
   <p>rumus: E⁰ = 1 untuk sembarang ekspresi E dengan E ≠ 0; prosedur: tentukan basis utuh → periksa syarat → nilai 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: hitung (−1)⁰, (4/9)⁰, dan (5x)⁰; tulis syarat agar (x² − 4)⁰ bernilai 1.</p>
+  <p>contoh terhitung: (−1)⁰ = 1 dan (4/9)⁰ = 1; (5x)⁰ = 1 hanya untuk x ≠ 0; (x² − 4)⁰ = 1 hanya bila x ≠ 2 dan x ≠ −2; latihan: hitung (−7)⁰, (2/5)⁰, dan (3a)⁰ dengan syaratnya; tulis syarat agar (x + 3)⁰ bernilai 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>syarat dinyatakan, bukan diselesaikan menjadi pertidaksamaan (arah ke Buku 04).</p>
@@ -370,7 +370,7 @@
   <p>prosedur: tandai eksponen 1 dan 0 → ganti nilainya → lanjutkan operasi sisa sesuai urutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: hitung 7¹ · 7⁰, (−3)⁰ + 4¹, dan 10⁰ · (−5)¹.</p>
+  <p>contoh terhitung: 7¹ · 7⁰ = 7 · 1 = 7; (−3)⁰ + 4¹ = 1 + 4 = 5; 10⁰ · (−5)¹ = 1 · (−5) = −5; latihan: hitung 8¹ · 8⁰, (−2)⁰ · 5, dan 3⁰ + 3¹ + 3², tanpa menghitung penuh bila aturannya cukup.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua langkah setelah konvensi mengikuti urutan operasi biasa; pangkat negatif belum dipakai.</p>
@@ -407,7 +407,7 @@
   <p>rumus: a⁻ⁿ = 1/aⁿ; prosedur: baca eksponen negatif → tulis kebalikan dengan eksponen positif → hitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: tulis 5⁻² sebagai pecahan lalu hitung nilainya; tulis 2⁻¹ dan 4⁻¹ sebagai pecahan paling sederhana.</p>
+  <p>contoh terhitung: 5⁻² = 1/5² = 1/25; 2⁻¹ = 1/2 dan 4⁻¹ = 1/4; latihan: tulis 10⁻² dan 10⁻³ sebagai pecahan lalu hitung nilainya; nyatakan 7⁻¹ sebagai pecahan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>definisi hanya untuk basis tak nol; pecahan hasilnya tetap rasional.</p>
@@ -437,7 +437,7 @@
   <p>prosedur: susun deret dari pangkat positif → turunkan langkah demi langkah → catat hasil tiap langkah sebagai pecahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: susun deret 3³ sampai 3⁻² lengkap dengan nilainya, lalu tulis 1/2⁵ sebagai pangkat negatif.</p>
+  <p>contoh terhitung: deret 3³ = 27, 3² = 9, 3¹ = 3, 3⁰ = 1, 3⁻¹ = 1/3, 3⁻² = 1/9 — pembagian 3 terus berlanjut melewati eksponen nol; 1/2⁵ ditulis 2⁻⁵; latihan: susun deret 2³ sampai 2⁻² lengkap dengan nilainya, lalu tulis 1/5³ sebagai pangkat negatif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>langkah pembagian tetap mensyaratkan basis ≠ 0.</p>
@@ -467,7 +467,7 @@
   <p>rumus: 1/aⁿ = a⁻ⁿ dan a⁻ⁿ = 1/aⁿ; prosedur: kenali posisi faktor → pindahkan dengan mengubah tanda eksponen → sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: tulis 1/2⁴ sebagai pangkat negatif, tulis 9⁻² sebagai pecahan, lalu tulis 5/(3²) dalam bentuk eksponen tunggal di pembilang.</p>
+  <p>contoh terhitung: 1/2⁴ = 2⁻⁴; 9⁻² = 1/81; 5/(3²) = 5·3⁻² dengan eksponen negatif pada basis 3; latihan: tulis 1/4³ sebagai pangkat negatif, tulis 7⁻² sebagai pecahan, lalu tulis 2/(5³) dalam bentuk eksponen negatif pada basis 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>konversi hanya pada faktor perkalian tunggal; ekspresi penjumlahan di dalam eksponen tidak dikenal.</p>
@@ -497,7 +497,7 @@
   <p>rumus: (a/b)⁻ⁿ = (b/a)ⁿ; prosedur: kerjakan tanda pangkat bilangan → tulis kebalikan → hitung dengan eksponen positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: hitung (−2)⁻³, −2⁻³, dan (3/4)⁻², masing-masing dengan penulisan langkah yang membedakan posisi tanda.</p>
+  <p>contoh terhitung: (−2)⁻² = 1/(−2)² = 1/4 sedangkan −2⁻² = −(1/2²) = −1/4 — nilai berbeda sebab posisi tanda; (3/4)⁻² = (4/3)² = 16/9; latihan: hitung (−3)⁻², −3⁻², dan (2/5)⁻², masing-masing dengan langkah yang membedakan posisi tanda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanpa operasi penjumlahan; hasil akhir boleh dibiarkan sebagai pecahan berpangkat positif.</p>
@@ -527,7 +527,7 @@
   <p>prosedur: tulis ekspresi → tentukan basis → tetapkan syarat basis ≠ 0 → baru kerjakan bila syarat terpenuhi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: tentukan syarat agar (2x)⁻³ terdefinisi, dan sebutkan nilai x yang membuat (x + 1)⁻² bermasalah.</p>
+  <p>contoh terhitung: (2x)⁻³ = 1/(2x)³ terdefinisi hanya untuk x ≠ 0; (x + 1)⁻² bermasalah pada x = −1 sebab penyebutnya menjadi 0⁻²; 0⁻⁵ = 1/0⁵ tidak terdefinisi; latihan: tentukan syarat agar (5y)⁻² terdefinisi, dan sebutkan nilai x yang membuat (x − 4)⁻³ bermasalah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>syarat dinyatakan dalam bahasa; penyelesaian ketidakterdefinisian menuju pertidaksamaan domain → Buku 06.</p>
@@ -557,7 +557,7 @@
   <p>prosedur: tandai setiap eksponen → terapkan konvensi masing-masing → periksa syarat → hitung → cek tanda dan besaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: hitung 2³ · 2⁰ · 2⁻², (−3)⁰ · (−3)⁻², dan tulis ulang 5⁰/5² sebagai satu pangkat negatif (penunjuk arah ke aturan pembagian Bab 5).</p>
+  <p>contoh terhitung: 2³ · 2⁰ · 2⁻² = 2³⁺⁰⁻² = 2¹ = 2; (−3)⁰ · (−3)⁻² = 1 · 1/9 = 1/9; 5⁰/5² = 1/5² = 5⁻² (penunjuk arah ke aturan pembagian Bab 5); latihan: hitung 4² · 4⁻¹ · 4⁰, 7⁻³ · 7³, dan tulis ulang 6⁰/6⁴ sebagai satu pangkat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>butir terakhir hanya ditulis sebagai bentuk, aturan operasinya dibuka pada Bab 4–7.</p>
@@ -594,7 +594,7 @@
   <p>rumus: aᵐ · aⁿ = aᵐ⁺ⁿ; prosedur bukti: buka → gabung faktor → hitung jumlahnya → tulis ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: turunkan aturan untuk 2² · 2³ dengan membuka, lalu gunakan untuk menghitung 5⁴ · 5².</p>
+  <p>contoh terhitung: 2² · 2³ = (2·2)(2·2·2) = 2⁵ = 32 — dua kelompok faktor digabung menjadi lima; aturannya 2² · 2³ = 2²⁺³ = 2⁵; latihan: turunkan aturan untuk 3² · 3⁴ dengan membuka, lalu gunakan untuk menghitung 5⁴ · 5².</p>
 
   <h4>Batas Cakupan</h4>
   <p>basis kedua pangkat sama; aturan beda basis tidak menghasilkan bentuk tunggal.</p>
@@ -624,7 +624,7 @@
   <p>rumus: aᵐ · aⁿ · aᵖ = aᵐ⁺ⁿ⁺ᵖ; prosedur: pastikan basis identik → jumlahkan seluruh eksponen → satu pangkat akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: hitung 3⁵ · 3², 7 · 7⁴ · 7⁻², dan x³ · x (tanpa tanda kurung pada basis variabel).</p>
+  <p>contoh terhitung: 3⁵ · 3² = 3⁷ = 2.187; 7 · 7⁴ · 7⁻² = 7¹⁺⁴⁻² = 7³ = 343; x³ · x = x⁴ untuk setiap x; latihan: hitung 2⁶ · 2³, 5² · 5 · 5⁻¹, dan y⁴ · y².</p>
 
   <h4>Batas Cakupan</h4>
   <p>penulisan tanpa kurung pada basis negatif mengikuti konvensi: −2³ tetap −(2³) selama tanda di luar.</p>
@@ -654,7 +654,7 @@
   <p>prosedur: periksa basis → beda basis → hitung tiap pangkat terpisah → kalikan hasil akhirnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung 2³ · 3² sebagaimana adanya, lalu nilai klaim "4² · 2³ = 8⁵" dengan membuka kedua sisi.</p>
+  <p>contoh terhitung: 2³ · 3² = 8 · 9 = 72 — basis 2 dan 3 tidak dapat disatukan menjadi satu pangkat; klaim "4² · 2³ = 8⁵" salah: benarnya 4² · 2³ = 2⁴ · 2³ = 2⁷ = 128 setelah basis diseragamkan; latihan: hitung 3² · 2⁴, lalu nilai klaim "2⁴ · 4² = 8³" dengan menyamakan basis lebih dulu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pengecualian muncul bila basis bisa disamakan lebih dulu (misalnya 2³ · 4² = 2³ · (2²)²) — kasus ini baru bisa dikerjakan setelah aturan pangkat pangkat di Bab 6.</p>
@@ -714,7 +714,7 @@
   <p>prosedur: tulis tanda tiap faktor → putuskan tanda hasil → jumlahkan eksponen basis sama → tulis pangkat akhir bertanda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: hitung (−2)³ · (−2)² dan (−5)⁴ · (−5)⁻², lengkap dengan penentuan tanda di awal.</p>
+  <p>contoh terhitung: (−2)³ · (−2)² = (−2)⁵ = −32; (−5)⁴ · (−5)⁻² = (−5)² = 25; latihan: hitung (−3)² · (−3)³ dan (−4)⁻¹ · (−4)³, lengkap dengan penentuan tanda di awal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanda negatif hanya pada bilangan dasar; tanda hasil mengikuti aturan ganjil-genap, bukan jumlah eksponen.</p>
@@ -744,7 +744,7 @@
   <p>prosedur perbaikan: tulis klaim → buka dua sisi → bandingkan angka → tulis bentuk benar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki tiga klaim: 4² · 4³ = 4⁶ benar atau salah?, 2⁴ · 2² = 2⁸, dan 5² · 5³ = 5² + 5³ — dengan alasan pembukaan.</p>
+  <p>contoh terhitung: klaim "4² · 4³ = 4⁶" salah — benarnya 4⁵ = 1.024; "2⁴ · 2² = 2⁸" salah — benarnya 2⁶ = 64; "5² · 5³ = 5² + 5³" salah — eksponen yang dijumlahkan, bukan hasil pangkatnya: 5⁵ = 3.125; latihan: nilai tiga klaim: 9³ · 9² = 9⁶, 3⁵ · 3 = 3⁵, dan 6² · 6² = 6²² — perbaiki yang salah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesalahan dinilai dari bentuk hasil; perhitungan nilai tetap dilakukan bila diminta.</p>
@@ -781,7 +781,7 @@
   <p>rumus: aᵐ: aⁿ = aᵐ⁻ⁿ, a ≠ 0; prosedur bukti: buka dua sisi → batalkan faktor sama → hitung sisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: kerjakan 7⁵: 7² dengan pembatalan faktor, lalu gunakan aturannya untuk menghitung langsung.</p>
+  <p>contoh terhitung: 7⁵ ÷ 7² = 7⁵⁻² = 7³ = 343; membuka pembatalan: 7·7·7·7·7 ÷ (7·7) menyisakan tiga faktor; latihan: kerjakan 3⁶ : 3⁴ dengan pembatalan faktor, lalu gunakan aturannya untuk menghitung langsung.</p>
 
   <h4>Batas Cakupan</h4>
   <p>basis sama dan tidak nol; pembagian beda basis mengikuti pagar seperti Bab 4C.</p>
@@ -811,7 +811,7 @@
   <p>rumus: aᵐ: aⁿ = aᵐ⁻ⁿ untuk semua bulat m, n (a ≠ 0); prosedur: hitung selisih → bila negatif → tulis kebalikan dengan eksponen positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: hitung 5³: 5⁷, 10⁴: 10⁴, dan 3⁻²: 3⁻⁵, masing-masing dalam bentuk eksponen positif akhir.</p>
+  <p>contoh terhitung: 5³ ÷ 5⁷ = 5³⁻⁷ = 5⁻⁴ = 1/625; 10⁴ ÷ 10⁴ = 10⁰ = 1; 3⁻² ÷ 3⁻⁵ = 3⁻²⁺⁵ = 3³ = 27; latihan: hitung 2⁵ : 2⁸, 6⁴ : 6⁴, dan 7⁻¹ : 7⁻³, masing-masing dalam bentuk eksponen positif akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut (pangkat pembagi) tidak boleh nol; seluruh bentuk akhir disusun eksponen positif bila diminta.</p>
@@ -841,7 +841,7 @@
   <p>rumus: aᵐ: aⁿ: aᵖ = aᵐ⁻ⁿ⁻ᵖ; prosedur: tandai pembilang +1 dan penyebut −1 pada tiap eksponen → jumlahkan dengan tandanya → tulis hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: hitung 10⁶: 10²: 10⁴, dan 4⁻³: 4⁻⁵.</p>
+  <p>contoh terhitung: 10⁶ ÷ 10² ÷ 10⁴ = 10⁶⁻²⁻⁴ = 10⁰ = 1; 4⁻³ ÷ 4⁻⁵ = 4⁻³⁺⁵ = 4² = 16; latihan: hitung 2⁹ : 2⁴ : 2², dan 5⁻⁴ : 5⁻⁶.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh faktor basis identik; hasil boleh dibiarkan berpangkat negatif bila tidak diminta bentuk lain.</p>
@@ -871,7 +871,7 @@
   <p>prosedur: periksa basis → beda → hitung dua sisi → tulis hasil bagi atau pecahan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung 12³: 4³ dengan menghitung dua pangkatnya terpisah pada tahap ini, lalu nilai klaim 6⁵: 3² = 2³ dengan membuka kedua sisi.</p>
+  <p>contoh terhitung: 12³ ÷ 4³ = 1.728 ÷ 64 = 27 dengan menghitung dua pangkatnya terpisah — aturan pengurangan eksponen tidak berlaku sebab basisnya berbeda; klaim "6⁵ ÷ 3² = 2³" salah: 7.776 ÷ 9 = 864, bukan 8; latihan: hitung 10³ ÷ 5³ dengan dua pangkat terpisah, lalu nilai klaim "2⁵ : 4² = 2" dengan membuka.</p>
 
   <h4>Batas Cakupan</h4>
   <p>teknik penyamaan basis (bila sah) baru dikerjakan setelah aturan (a/b)ⁿ pada Bab 7.</p>
@@ -901,7 +901,7 @@
   <p>prosedur perbaikan: tulis klaim → buka pembilang/penyebut → batalkan faktor → simpulkan bentuk benar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai tiga klaim: 2⁶: 2³ = 2², 5⁴: 5² = 5², dan 8³: 8⁵ = 8⁻² — tentukan mana yang benar dengan membuka pangkatnya, lalu perbaiki yang salah beserta alasannya.</p>
+  <p>contoh terhitung: "2⁶ : 2³ = 2²" salah — benarnya 2³ = 8; "5⁴ : 5² = 5²" benar (25); "8³ : 8⁵ = 8⁻²" benar (1/64); latihan: nilai tiga klaim: 3⁷ : 3⁴ = 3³, 7⁵ : 7⁵ = 7, dan 4² : 4³ = 4 — tentukan mana yang benar, lalu perbaiki yang salah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>perbaikan berbasis bentuk; nilai angka dihitung bila diminta.</p>
@@ -938,7 +938,7 @@
   <p>rumus: (aᵐ)ⁿ = aᵐⁿ; prosedur bukti: buka dua lapis → hitung total faktor → tulis ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: turunkan aturan untuk (2²)³ dengan pembukaan, lalu hitung (5³)².</p>
+  <p>contoh terhitung: (2²)³ = 2²·2²·2² = 2⁶ = 64 — dua lapis dibuka menjadi enam faktor; aturannya (2²)³ = 2²ˣ³ = 2⁶; latihan: turunkan aturan untuk (3²)² dengan pembukaan, lalu hitung (4²)³.</p>
 
   <h4>Batas Cakupan</h4>
   <p>aturan berlaku untuk eksponen bulat sembarang termasuk negatif (bukti lanjutannya mengikuti pada subbab kasus tanda).</p>
@@ -968,7 +968,7 @@
   <p>rumus: (aᵐ)ⁿ = aᵐⁿ semua bulat m, n (a ≠ 0 saat hasil pembagian tersirat); prosedur: kalikan dua eksponen → sederhanakan tanda → bila negatif → tulis kebalikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: hitung (3⁴)⁰, (2⁻³)², dan (5²)⁻¹ dalam bentuk pecahan sederhana.</p>
+  <p>contoh terhitung: (3⁴)⁰ = 1 (pangkat nol); (2⁻³)² = 2⁻⁶ = 1/64; (5²)⁻¹ = 5⁻² = 1/25; latihan: hitung (7³)⁰, (3⁻²)³, dan (2⁴)⁻² dalam bentuk pecahan sederhana.</p>
 
   <h4>Batas Cakupan</h4>
   <p>syarat basis tidak nol berlaku bila eksponen luar negatif atau nol menyentuh pembagian.</p>
@@ -998,7 +998,7 @@
   <p>prosedur: tentukan tanda isi (ganjil/genap) → kalikan eksponen dalam-luar → gabungkan tanda hasil di akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: hitung ((−2)³)², (−2³)², dan −((−2)²)³ — bandingkan ketiganya.</p>
+  <p>contoh terhitung: ((−2)³)² = (−2)⁶ = 64; (−2³)² = (−8)² = 64; −((−2)²)³ = −(4³) = −64 — tanda di luar kurung mengubah hasil akhir; latihan: hitung ((−3)²)³, (−3²)², dan −((−3)³)² — bandingkan ketiganya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>setiap kasus dibaca dari penulisan aslinya tanpa menyamakan bentuk yang berbeda.</p>
@@ -1028,7 +1028,7 @@
   <p>prosedur: kenali struktur (kurung atau bersanding) → pilih aturan Bab 4 atau Bab 6 → kerjakan → buka kembali bila perlu memastikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: hitung (3²)³ dan 3² · 3³, lalu jelaskan di titik mana pembukaan keduanya berbeda.</p>
+  <p>contoh terhitung: (3²)³ = 3⁶ = 729 (alih eksponen) sedangkan 3² · 3³ = 3⁵ = 243 (tambah eksponen); pembukaan (3²)³ memberi enam faktor 3, sedangkan 3²·3³ memberi lima; latihan: hitung (2³)² dan 2³ · 2⁴, lalu jelaskan di titik mana pembukaan keduanya berbeda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>keputusan berdasarkan struktur tulisan, bukan kebiasaan membaca cepat.</p>
@@ -1058,7 +1058,7 @@
   <p>prosedur: (1) selesaikan pangkat berlapis → (2) kumpulkan perkalian basis sama → (3) kerjakan pembagian basis sama → (4) rapikan tanda dan eksponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: kerjakan 2⁴ · 2⁻² · 2³: 2⁵ dan (3² · 3⁻¹)³, lengkap dengan satu langkah per baris.</p>
+  <p>contoh terhitung: 2⁴ · 2⁻² · 2³ ÷ 2⁵ = 2⁴⁻²⁺³⁻⁵ = 2⁰ = 1; (3² · 3⁻¹)³ = (3¹)³ = 3³ = 27; latihan: kerjakan 5³ · 5⁻¹ : 5² dan (2³ · 2²)⁻², lengkap dengan satu langkah per baris.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh faktor satu basis pada tiap langkah; campuran beda basis baru bisa setelah Bab 7.</p>
@@ -1095,7 +1095,7 @@
   <p>rumus: (ab)ⁿ = aⁿbⁿ; prosedur bukti: buka dua faktor → susun ulang → tulis dua pangkat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis (ab)³ dengan membuka dua faktornya tiga kali, lalu hitung (2 · 5)⁴ = 2⁴ · 5⁴.</p>
+  <p>contoh terhitung: (2 · 5)⁴ = 2⁴ · 5⁴ = 16 · 625 = 10.000; membuka (ab)³ = (ab)(ab)(ab) = a³b³ dengan tiga a dan tiga b; latihan: hitung (3 · 4)² dua jalan, lalu sederhanakan (7 · 2)³ menjadi 7³ · 2³.</p>
 
   <h4>Batas Cakupan</h4>
   <p>syarat berlaku pada pembagian di dalam faktor: penyebut tidak nol; penjumlahan di dalam kurung TIDAK masuk aturan ini (lihat Bab 7F).</p>
@@ -1125,7 +1125,7 @@
   <p>rumus: (a/b)ⁿ = aⁿ/bⁿ; prosedur: pangkati dua sisi terpisah → sederhanakan → bila eksponen negatif, balik dulu bentuknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 8^(1/3) = 2, sebab 2³ = 8; latihan: hitung (2/3)³ dengan dua jalan (buka langsung; pangkati pembilang dan penyebut terpisah), lalu tulis ulang 6²/3² sebagai satu pangkat pecahan.</p>
+  <p>contoh terhitung: (2/3)³ = 2³/3³ = 8/27, sama dengan membuka (2/3)(2/3)(2/3); 6²/3² = (6/3)² = 2² = 4; latihan: hitung (3/5)² dengan dua jalan, lalu tulis ulang 8²/2² sebagai satu pangkat pecahan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyebut tidak nol; penyederhanaan memakai aturan pecahan biasa.</p>
@@ -1155,7 +1155,7 @@
   <p>rumus: (−ab)ⁿ = (−1)ⁿ · aⁿ · bⁿ; prosedur: pisahkan −1 sebagai faktor → sebar → tentukan tanda akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: hitung (−2 · 3)⁴, (−2 · 3)³, dan (2 × 10⁻²)⁻¹ dalam bentuk eksponen positif.</p>
+  <p>contoh terhitung: (−2 · 3)⁴ = (−6)⁴ = 1.296 = (−2)⁴ · 3⁴; (−2 · 3)³ = (−6)³ = −216; (2 × 10⁻²)⁻¹ = 2⁻¹ × 10² = 50; latihan: hitung (−3 · 2)², (−1 · 5)³, dan (3 × 10⁻¹)⁻¹ dalam bentuk eksponen positif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh faktor dikalikan; tidak ada penjumlahan di dalam kurung pada subbab ini.</p>
@@ -1185,7 +1185,7 @@
   <p>rumus: aⁿ · bⁿ = (ab)ⁿ dan aⁿ/bⁿ = (a/b)ⁿ; prosedur: pastikan seluruh eksponen sama → satukan basis dalam kurung → hitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 27^(1/3) = 3, sebab 3³ = 27; latihan: satukan 2³ · 5³ menjadi satu pangkat lalu hitung nilainya, dan tulis 3⁴/7⁴ sebagai satu pangkat pecahan.</p>
+  <p>contoh terhitung: 2³ · 5³ = (2·5)³ = 10³ = 1.000; 3⁴/7⁴ = (3/7)⁴; latihan: satukan 4³ · 25³ menjadi satu pangkat lalu hitung nilainya, dan tulis 5²/9² sebagai satu pangkat pecahan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>eksponen wajib sama di semua faktor; selisih eksponen mengembalikan ke aturan Bab 4.</p>
@@ -1215,7 +1215,7 @@
   <p>prosedur: (1) sebar eksponen ke semua faktor termasuk tanda → (2) hitung tiap pangkat → (3) sederhanakan pecahan hasil → (4) tentukan tanda akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: kerjakan (−3/4)³ dan (−2x)² dengan langkah bertahap, lalu (10⁻¹)².</p>
+  <p>contoh terhitung: (−3/4)³ = −27/64 (pangkat ganjil mempertahankan tanda); (−2x)² = 4x² untuk setiap x; (10⁻¹)² = 10⁻² = 1/100; latihan: kerjakan (−2/5)³, (−3y)², dan (10⁻²)³ dengan langkah bertahap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>x tetap sebagai simbol (hasil dibiarkan bervariabel); penjumlahan di dalam kurung tetap keluar cakupan aturan sebar.</p>
@@ -1245,7 +1245,7 @@
   <p>prosedur penolakan: substitusikan a = 1, b = 1 → (1+1)² = 4 sedangkan 1² + 1² = 2 → klaim gugur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: uji (2 + 3)² terhadap 2² + 3², lalu uji (1 + 2)³ terhadap 1³ + 2³; catat selisihnya.</p>
+  <p>contoh terhitung: (2 + 3)² = 25 sedangkan 2² + 3² = 13 — pangkat tidak sebar ke penjumlahan; (1 + 2)³ = 27 sedangkan 1³ + 2³ = 9, selisihnya 18; latihan: uji (4 + 1)² terhadap 4² + 1², lalu uji (2 + 2)³ terhadap 2³ + 2³ dan catat selisihnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penghitungan (a + b)ⁿ lengkap menjadi milik identitas khas (Bab 17–18) dan pembangkit binomial di luar cakupan seri ini.</p>
@@ -1285,7 +1285,7 @@
   <p>prosedur penimbang: periksa basis terhadap 1 → lihat arah eksponen → periksa tanda → perkirakan hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: perkirakan tanpa menghitung penuh mana yang lebih besar: 0,5¹⁰ atau 0,5³; 2¹⁰ atau 3⁵; (−3)⁴ atau (−3)⁵.</p>
+  <p>contoh terhitung: 0,5¹⁰ = 1/1.024 ≈ 0,00098 makin kecil saat eksponen tumbuh (0 < a < 1); 2¹⁰ = 1.024 makin besar (a > 1); (−3)⁴ = 81 positif sedangkan (−3)⁵ = −243 negatif; latihan: perkirakan tanpa menghitung penuh mana yang lebih besar: 0,2⁵ atau 0,2²; 3⁸ atau 2⁸; (−2)⁶ atau (−2)⁷.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penimbangan bersifat kualitatif; perbandingan ketat dilakukan pada subbab berikutnya.</p>
@@ -1315,7 +1315,7 @@
   <p>prosedur: pilih sasaran penyamaan (basis atau eksponen) → ubah dengan aturan Bab 4–7 → bandingkan → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: bandingkan 4⁶ dengan 8⁴ (setelah diseragamkan), dan bandingkan 2⁸ dengan 4⁵.</p>
+  <p>contoh terhitung: 4⁶ = (2²)⁶ = 2¹² dan 8⁴ = (2³)⁴ = 2¹² — setara; 2⁸ = 256 dan 4⁵ = 2¹⁰ = 1.024, jadi 2⁸ < 4⁵; latihan: bandingkan 2⁹ dengan 8³ setelah diseragamkan, dan bandingkan 3⁵ dengan 9³.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyamaan hanya memakai aturan pangkat yang sudah dibuktikan; bilangan acuan boleh dipakai bila penyamaan tidak praktis.</p>
@@ -1345,7 +1345,7 @@
   <p>prosedur: dekatkan tiap faktor ke bilangan bulat mudah → hitung bentuk sederhana → catat sebagai perkiraan berpagar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: perkirakan besaran 9⁴ dan 1,1¹⁰, lalu putuskan mana yang lebih besar di antara 9⁴ dan 1,1²⁰ berdasarkan estimasi tiap sisi.</p>
+  <p>contoh terhitung: 9⁴ = (9²)² = 81² = 6.561; 1,1¹⁰ ≈ 2,59 (tiap perkalian 1,1 menaikkan ±10%); 1,1²⁰ = (1,1¹⁰)² ≈ 6,73; latihan: perkirakan besaran 8⁴ dan 1,2⁵, lalu putuskan mana yang lebih besar di antara 5⁶ dan 2¹³ berdasarkan estimasi tiap sisi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>estimasi untuk penimbangan, bukan pengganti nilai tepat; nilai tepat baru dihitung bila diminta.</p>
@@ -1375,7 +1375,7 @@
   <p>prosedur: kelompokkan basis → tentukan arah berdasarkan posisi terhadap 1 → tambahkan penimbang tanda bila basis negatif → susun rantai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: |−6| = 6, sebab jarak −6 dari 0 adalah 6 satuan; latihan: susun urutan 0,7², 0,7⁵, 0,7⁰, dan bandingkan (−0,5)³ dengan (−0,5)⁴ dari sisi besaran mutlak dan tandanya.</p>
+  <p>contoh terhitung: 0,7² = 0,49 dan 0,7⁵ = 0,16807 — makin besar eksponen makin kecil hasilnya untuk 0 ≤ a ≤ 1; (−0,5)³ = −0,125 sedangkan (−0,5)⁴ = 0,0625 — mutlaknya mengecil, tandanya berubah; latihan: susun urutan 0,9³, 0,9⁶, 0,9⁰, dan bandingkan (−0,2)³ dengan (−0,2)⁵ dari sisi besaran mutlak dan tandanya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>urutan berbasis sama atau yang bisa diseragamkan; analisis sifat naik-turun formal menjadi materi fungsi di Buku 06.</p>
@@ -1405,7 +1405,7 @@
   <p>prosedur: periksa tanda → periksa besaran kasar → bila lolos dua pemeriksaan → hasil layak diterima → bila gagal → hitung ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai kemungkinan hasil: (−2)⁵ = −32; 1,1²⁰ = 7,4…; 3⁴ = 81; 0,5¹⁰ = 1024 — tandai yang tidak masuk akal dan perbaiki dengan perkiraan yang tepat.</p>
+  <p>contoh terhitung: yang masuk akal: (−2)⁵ = −32 ✓ dan 3⁴ = 81 ✓; yang tidak masuk akal: "1,1²⁰ = 7,4" (perkiraan tepat ±6,73) dan "0,5¹⁰ = 1.024" (yang benar 2¹⁰ = 1.024, sedangkan 0,5¹⁰ = 1/1.024 ≈ 0,00098); latihan: nilai empat kemungkinan hasil: 10³ = 1.000; 0,1⁴ = 0,0001; 2⁵ = 24; (−4)³ = −12 — tandai yang tidak masuk akal dan perbaiki.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penilaian kemungkinan bukan pembuktian kebenaran angka tepat.</p>
@@ -1442,7 +1442,7 @@
   <p>rumus: (a × 10ᵐ)(b × 10ⁿ) = (a·b) × 10ᵐ⁺ⁿ; prosedur: kalikan bagian pendek → jumlahkan eksponen → normalisasi bila perlu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3 × 10³ = 3.000 dan 4 × 10⁻² = 0,04; latihan: hitung (2 × 10³)(3 × 10⁴), lalu (6 × 10²)(5 × 10³) sampai bentuk normalisasi akhir.</p>
+  <p>contoh terhitung: (2 × 10³)(3 × 10⁴) = 6 × 10³⁺⁴ = 6 × 10⁷; (7 × 10²)(4 × 10⁵) = 28 × 10⁷ = 2,8 × 10⁸ setelah normalisasi; latihan: hitung (3 × 10⁴)(2 × 10²) dan (5 × 10³)(6 × 10⁴) sampai bentuk normalisasi akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh angka pada rentang normal notasi ilmiah; pembulatan digit tidak dilakukan di sini.</p>
@@ -1472,7 +1472,7 @@
   <p>rumus: (a × 10ᵐ)/(b × 10ⁿ) = (a/b) × 10ᵐ⁻ⁿ; prosedur: bagi bagian pendek → kurangkan eksponen → normalisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 5 × 10⁴ = 50.000 dan 7 × 10⁻¹ = 0,7; latihan: hitung (6 × 10⁵)/(3 × 10²), dan (4 × 10³)/(8 × 10⁴) sampai bentuk normal.</p>
+  <p>contoh terhitung: (8 × 10⁶)/(2 × 10²) = 4 × 10⁶⁻² = 4 × 10⁴; (9 × 10³)/(3 × 10⁵) = 3 × 10⁻² = 0,03; latihan: hitung (6 × 10⁵)/(3 × 10²) dan (4 × 10³)/(8 × 10⁴) sampai bentuk normal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembagi tidak nol; hasil akhir selalu ditulis dalam notasi ilmiah normal.</p>
@@ -1502,7 +1502,7 @@
   <p>rumus: (a × 10ᵐ)ⁿ = aⁿ × 10ᵐⁿ; prosedur: sebar → hitung dua pangkat → normalisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2,5 × 10² = 250 dan 6 × 10⁻³ = 0,006; latihan: hitung (2 × 10³)⁴ dan (5 × 10⁻²)² dalam bentuk normal.</p>
+  <p>contoh terhitung: (2 × 10³)⁴ = 2⁴ × 10¹² = 16 × 10¹² = 1,6 × 10¹³; (5 × 10⁻²)² = 25 × 10⁻⁴ = 2,5 × 10⁻³; latihan: hitung (3 × 10²)³ dan (2 × 10⁻¹)⁴ dalam bentuk normal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pangkat bulat saja; pangkat pecahan baru dibahas setelah akar diperkenalkan nanti.</p>
@@ -1532,7 +1532,7 @@
   <p>prosedur: (1) kerjakan pangkat berlapis → (2) kalikan/bagi bagian pendek → (3) jumlah/kurang eksponen 10 → (4) normalisasi akhir → (5) cek besaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3 × 10³ = 3.000 dan 4 × 10⁻² = 0,04; latihan: kerjakan (2 × 10³)(4 × 10²): (8 × 10⁴) dengan catatan langkah dua bagian.</p>
+  <p>contoh terhitung: (2 × 10³)(4 × 10²) ÷ (8 × 10⁴): bagian kali → 8 × 10⁵; bagian bagi → 8 × 10⁵ ÷ 8 × 10⁴ = 1 × 10¹ = 10 — tiap bagian satu langkah tercatat; latihan: kerjakan (6 × 10⁴)(5 × 10⁻²) : (3 × 10³) dengan catatan langkah dua bagian.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk masuk akal dikerjakan dalam notasi ilmiah; hasil akhir wajib normal.</p>
@@ -1562,7 +1562,7 @@
   <p>identifikasi operasi → gunakan aturan Bab 9A–9C → normalkan → periksa perkiraan besar hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung (2 × 10³)(3 × 10⁴) = 6 × 10⁷ dan (8 × 10⁵)/(2 × 10²) = 4 × 10³; jelaskan mengapa 10^x = 200 bukan operasi dua bilangan yang sama jenisnya.</p>
+  <p>contoh terhitung: (5 × 10²)(2 × 10) = 10³ adalah operasi dua bilangan; 10ˣ = 1.000 diselesaikan dengan mencari eksponen x = 3, bukan operasi dua bilangan sejenis; latihan: kelompokkan (7 × 10⁴)/(7 × 10²), (10³)², dan 10ˣ = 1.000.000 — mana operasi bilangan dan mana persoalan eksponen variabel.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak mengajarkan fungsi eksponen atau logaritma; peta rumpun dirujuk ke Buku 01 Bab 19E.</p>
@@ -1599,7 +1599,7 @@
   <p>prosedur: kenali radikan → tanyakan bilangan bulat nonnegatif apa yang jika dikuadratkan menghasilkannya → bila tidak ada, tandai untuk bab lanjut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: tulis pertanyaan akar untuk 49, 64, dan 0,01; sebutkan bilangan apa yang berkuadratkan 121.</p>
+  <p>contoh terhitung: √25 = 5 sebab 5² = 25 dan akar utama tidak bernilai negatif; persoalan "x² = 25" berbeda — penyelesaiannya x = 5 atau x = −5, dan itu nanti di Buku 03; √49 = 7, √64 = 8, √0,01 = 0,1; latihan: tulis pertanyaan akar untuk 36, 81, dan 0,25; hitung √121 dan √0,64.</p>
 
   <h4>Batas Cakupan</h4>
   <p>radikan pada tahap ini bilangan nonnegatif; akar dari bilangan negatif tidak didefinisikan di sini.</p>
@@ -1629,7 +1629,7 @@
   <p>pola: k² = Σ bilangan ganjil pertama k (sebagai alat bantu mengingat, bukan rumus wajib); prosedur: cari dua kuadrat sempurna yang mengapit → tentukan apakah radikan persis salah satunya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 5x + 6 = 0 berpenyelesaian x = 2 atau x = 3, sebab (x − 2)(x − 3) = 0; latihan: hitung √144, √225, tentukan apakah 50 kuadrat sempurna, dan lanjutkan deret kuadrat: 12², 13², 14².</p>
+  <p>contoh terhitung: 12² = 144, 13² = 169, 14² = 196 — daftar kuadrat sempurna; √144 = 12 dan √225 = 15; 50 bukan kuadrat sempurna sebab 7² = 49 dan 8² = 64 menjepitnya; latihan: hitung √169, √400, tentukan apakah 80 kuadrat sempurna, lalu lanjutkan deret kuadrat: 15², 16², 17².</p>
 
   <h4>Batas Cakupan</h4>
   <p>akar bulat hanya untuk kuadrat sempurna; radikan lain ditangani pada Bab 10C.</p>
@@ -1659,7 +1659,7 @@
   <p>prosedur: cari k² terbesar yang masih ≤ radikan dan (k+1)² yang sudah lebih dari radikan → tulis apitan k kurang dari √n kurang dari k+1 → simpulkan bilangan bulat pengapitnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x − 1)² = 9 berpenyelesaian x = 4 atau x = −2; latihan: tentukan bilangan bulat pengapit √50 dan √80, lalu perkirakan nilai √70 lebih dekat ke 8 atau ke 9.</p>
+  <p>contoh terhitung: √50 diapit 7 < √50 < 8 sebab 7² = 49 dan 8² = 64, nilai √50 ≈ 7,07; √80 diapit 8 < √80 < 9; latihan: tentukan bilangan bulat pengapit √90 dan √130, lalu perkirakan nilai √70 lebih dekat ke 8 atau ke 9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>apitan cukup untuk keperluan menimbang; pendekatan desimal ketat tidak diminta kecuali dengan alat hitung yang diizinkan soal.</p>
@@ -1689,7 +1689,7 @@
   <p>rumus: √(a²) = |a|; prosedur: kuadratkan-ubah → tentukan tanda a → keluarkan nilai mutlak → simpulkan per kasus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: hitung √(5²), √((−5)²), dan √((−0,4)²); tulis hasil √((3 − 7)²) tanpa salah tanda.</p>
+  <p>contoh terhitung: √(5²) = 5; √((−5)²) = √25 = 5, bukan −5 — inilah gunanya √(a²) = |a|; √((3 − 7)²) = √((−4)²) = 4; latihan: hitung √((−9)²), √((−0,4)²), dan √((7 − 10)²) tanpa salah tanda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>sifat berlaku untuk seluruh bilangan real; membuka lebih jauh bentuk √(…)² mengikuti aturan tanda Bab 14.</p>
@@ -1722,7 +1722,7 @@
   <p>rumus: (√a)² = a, a ≥ 0; √(a²) = |a|; prosedur: tentukan urutan operasinya (akar dulu atau kuadrat dulu) → pilih sifat yang sesuai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 5x + 6 = 0 berpenyelesaian x = 2 atau x = 3, sebab (x − 2)(x − 3) = 0; latihan: hitung (√7)², √(7²), dan tentukan nilai x yang membuat √x terdefinisi.</p>
+  <p>contoh terhitung: (√7)² = 7 sebab √7 sudah nonnegatif; √(7²) = 7 = |7|; √x terdefinisi hanya untuk x ≥ 0 — √9 = 3 tetapi √(−9) tidak terdefinisi di bilangan real; latihan: hitung (√11)², √(11²), dan tentukan nilai x yang membuat √(x − 2) terdefinisi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bila radikan negatif → tidak terdefinisi dalam bilangan real; penyelesaian ke bidang lain dirujuk ke Buku 05 Bab 14–17 (bilangan kompleks).</p>
@@ -1752,7 +1752,7 @@
   <p>prosedur: periksa tanda radikan → nonnegatif → lanjutkan; negatif → hentikan dan catat sebagai di luar cakupan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: √(−16) = −4; √(−16) = 4; −√16 = −4 — mana yang sah dan mengapa.</p>
+  <p>contoh terhitung: "√(−16) = −4" salah dan "√(−16) = 4" juga salah — akar kuadrat dari bilangan negatif tidak terdefinisi di bilangan real; "−√16 = −4" benar sebab √16 = 4 lalu diberi tanda minus; latihan: nilai tiga pernyataan: √(−25) = −5; −√25 = −5; √25 = ±5 — mana yang sah dan mengapa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh buku ini bekerja di dalam bilangan real; materi bilangan kompleks dirujuk ke Buku 05 Bab 14–17.</p>
@@ -1785,7 +1785,7 @@
   <p>prosedur: kenali jenis butir → jalankan aturan masing-masing → cek balik dengan kuadrat → catat status.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x − 1)² = 9 berpenyelesaian x = 4 atau x = −2; latihan: delapan butir: √81; √100; pengapit √45; √((−9)²); (√11)²; status √(−25); sebutkan syarat √(2x); nilai √0,36.</p>
+  <p>contoh terhitung: √81 = 9; √100 = 10; 6 < √45 < 7; √((−9)²) = 9; (√11)² = 11; √(−25) tidak terdefinisi real; √(2x) mensyaratkan x ≥ 0; √0,36 = 0,6; latihan: ulangi pola yang sama untuk √64, √121, pengapit √60, √((−8)²), (√5)², status √(−49), syarat √(3x), dan √0,81.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh butir dalam bilangan real; hasil negatif dari akar hanya muncul lewat tanda di luar, bukan dari √ negatif.</p>
@@ -1822,7 +1822,7 @@
   <p>rumus: √(ab) = √a · √b, a ≥ 0, b ≥ 0; prosedur: pastikan radikan tak negatif → pecah atau satukan sesuai kebutuhan → sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 9 = (x − 3)(x + 3), terbukti dengan membuka: x² + 3x − 3x − 9 = x² − 9; latihan: kerjakan √(4 · 9), √(100 · 4), dan tulis √48 sebagai perkalian dua akar (penunjuk ke pemfaktoran Bab 12).</p>
+  <p>contoh terhitung: √(4 · 9) = √4 · √9 = 2 · 3 = 6; √(100 · 4) = 10 · 2 = 20; √48 = √(16 · 3) = 4√3 (penunjuk ke pemfaktoran Bab 12); latihan: kerjakan √(25 · 16) dan √(9 · 49), lalu tulis √75 sebagai perkalian dua akar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>syarat nonnegatif wajib diperiksa; radikan negatif mengikuti pagar Bab 10F.</p>
@@ -1852,7 +1852,7 @@
   <p>rumus: √(a/b) = √a/√b, a ≥ 0, b lebih dari 0; prosedur: pastikan syarat → pecah atau satukan → sederhanakan pecahan hasilnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: kerjakan √(36/49), tulis √(7/8) sebagai satu pecahan berakar, dan hitung √(0,04).</p>
+  <p>contoh terhitung: √(36/49) = √36/√49 = 6/7; √(7/8) = √7/√8 = √7/(2√2); √0,04 = √(4/100) = 0,2; latihan: kerjakan √(25/64), tulis √(5/9) sebagai satu pecahan berakar, dan hitung √0,09.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk real nonnegatif; pecahan di bawah akar tidak memiliki penyebut variabel negatif pada konteks soal.</p>
@@ -1882,7 +1882,7 @@
   <p>rumus: √a · √b = √(ab); √a / √b = √(a/b); prosedur: pastikan syarat → satukan isinya → cari faktor kuadrat di dalam (Bab 12).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √36 = 6 sebab 6² = 36, dan √50 = √(25·2) = 5√2; latihan: satukan √3 · √12, dan √10 / √2, lalu tentukan apakah hasilnya bilangan bulat.</p>
+  <p>contoh terhitung: √3 · √12 = √36 = 6 (bilangan bulat); √10/√2 = √5 ≈ 2,236 (bukan bulat); √8 · √2 = √16 = 4; latihan: satukan √5 · √20 dan √54/√6, lalu tentukan apakah hasilnya bilangan bulat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya akar kuadrat yang disatukan; akar berindeks lain tidak ada di buku ini.</p>
@@ -1912,7 +1912,7 @@
   <p>prosedur: baca rumus beserta syaratnya → cek radikan → baru terapkan; bila gagal → cari jalan lain (faktorkan dulu, Bab 12).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: nilai apakah sifat boleh dipakai pada √(−2 · −8); kerjakan dengan memfaktorkan lebih dulu menjadi √16, lalu bandingkan dengan memecah langsung.</p>
+  <p>contoh terhitung: √((−2) · (−8)) = √16 = 4 — sifat √(ab) = √a·√b tidak boleh dipakai langsung sebab kedua faktor negatif; faktorkan lebih dulu menjadi √16 baru diakarkan; √(−2)·√(−8) sendiri tidak terdefinisi real; latihan: nilai apakah sifat boleh dipakai pada √(−3 · (−12)); kerjakan dengan memfaktorkan lebih dulu, lalu bandingkan dengan memecah langsung.</p>
 
   <h4>Batas Cakupan</h4>
   <p>bila setelah faktorisasi pun masih negatif → pagar Bab 10F berlaku.</p>
@@ -1942,7 +1942,7 @@
   <p>prosedur: uji dengan angka (a = 9, b = 16) → bandingkan → bila perlu hasil akar penjumlahan → kerjakan isinya dulu → akar di langkah akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √81 = 9 sebab 9² = 81, dan √12 = √(4·3) = 2√3; latihan: uji √(25 + 144) terhadap √25 + √144 dengan menghitung dua sisi, lalu hitung √(36 + 64) dengan cara yang benar (hitung isinya lebih dulu).</p>
+  <p>contoh terhitung: √(25 + 144) = √169 = 13, sedangkan √25 + √144 = 5 + 12 = 17 — akar tidak sebar ke penjumlahan; √(36 + 64) = √100 = 10 dihitung dari isinya lebih dulu; latihan: uji √(9 + 16) terhadap √9 + √16 dengan menghitung dua sisi, lalu hitung √(49 + 25) dengan cara yang benar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penjumlahan di bawah akar tetap boleh dikerjakan isinya bila hasilnya nonnegatif; yang dilarang hanya memecahnya.</p>
@@ -1982,7 +1982,7 @@
   <p>prosedur: faktorkan radikan → kelompokkan faktor kuadrat → pecah memakai √(ab) → keluarkan akar tiap kuadrat → tulis hasil gabungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2x² − 8 = 2(x − 2)(x + 2), terbukti dengan membuka 2(x² − 4); latihan: pecah 50 dan 72 menjadi perkalian yang memuat kuadrat sempurna, lalu keluarkan akarnya.</p>
+  <p>contoh terhitung: radikan 48 dipecah menjadi 16 · 3 (16 kuadrat sempurna terbesarnya); radikan 75 = 25 · 3; memfaktorkan radikan = mencari kuadrat tersembunyi sebelum akarnya dikeluarkan; latihan: pecah 28 dan 108 menjadi perkalian yang memuat kuadrat sempurna terbesar, lalu keluarkan akarnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua bilangan nonnegatif; faktorisasi sampai faktor prima cukup untuk menemukan pasangan kuadrat.</p>
@@ -2048,7 +2048,7 @@
   <p>radikan bilangan bulat positif; radikan pecahan ditangani Bab 12D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai seluruh teknik Bab 12A–B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>memakai seluruh teknik Bab 12A–B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.2.</p>
 
   </details>
 
@@ -2132,7 +2132,7 @@
   <p>prosedur perbaikan: faktorkan ulang radikan → tentukan faktor kuadrat sebenarnya → keluarkan akarnya → cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki klaim: √(4x) = 4√x; √75 = 5√3; √(25 · 6) = 5√6 — tentukan mana yang benar dan membetulkan yang salah.</p>
+  <p>contoh terhitung: klaim "√(4x) = 4√x" salah — benarnya √(4x) = 2√x sebab 4 = 2²; "√75 = 5√3" benar; "√(25 · 6) = 5√6" benar; latihan: periksa klaim "√(9y) = 9√y" dan "√(49 · 3) = 7√3", lalu perbaiki yang salah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesalahan dinilai dari ketepatan langkah; hasil akhir wajib memenuhi kriteria Bab 12E.</p>
@@ -2169,7 +2169,7 @@
   <p>prosedur: sederhanakan semua bentuk lebih dulu → cocokkan radikan dan pangkatnya → kelompokkan yang identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: kelompokkan pasangan sejenis dari: √2 dan 5√2; √8 dan 2√2 (setelah disederhanakan); 3√5 dan 4√7.</p>
+  <p>contoh terhitung: 3√2 dan 7√2 sejenis (radikan 2, indeks sama) — yang dijumlahkan koefisiennya; √8 = 2√2 sejenis dengan √2 setelah disederhanakan; 3√5 dan 4√7 tidak sejenis; latihan: kelompokkan pasangan sejenis dari 6√3 dan √3; √18 dan 2√2; 5√11 dan 2√3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyamaan bentuk memakai Bab 12 lebih dulu; pangkat akar seluruh buku ini kuadrat.</p>
@@ -2199,13 +2199,13 @@
   <p>rumus: a√n ± b√n = (a ± b)√n; prosedur: pastikan sejenis → oper koefisien → tulis ulang dengan radikan sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √36 = 6 sebab 6² = 36, dan √50 = √(25·2) = 5√2; latihan: hitung 3√2 + 7√2, 9√5 − 4√5, dan 6√3 − 6√3.</p>
+  <p>contoh terhitung: 3√2 + 7√2 = 10√2; 9√5 − 4√5 = 5√5; 6√3 − 6√3 = 0; latihan: hitung 8√7 + 2√7, 10√6 − 3√6, dan 4√11 − 4√11.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk sejenis; bentuk beda radikan masuk subbab berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai sifat distributif buku sebelumnya pada konteks akar. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>memakai sifat distributif buku sebelumnya pada konteks akar. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.4.</p>
 
   </details>
 
@@ -2229,7 +2229,7 @@
   <p>prosedur: (1) sederhanakan tiap bentuk memakai Bab 12 → (2) cocokkan radikan → (3) bila sama → jumlahkan koefisien; bila beda → tulis apa adanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √81 = 9 sebab 9² = 81, dan √12 = √(4·3) = 2√3; latihan: hitung √8 + √2, √50 − √18, dan 2√12 + 3√27.</p>
+  <p>contoh terhitung: √8 + √2 = 2√2 + √2 = 3√2; √50 − √18 = 5√2 − 3√2 = 2√2; 2√12 + 3√27 = 4√3 + 9√3 = 13√3; latihan: hitung √27 + √3, √32 − 2√2, dan 5√20 + √45.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hasil akhir wajib disederhanakan mengikuti kriteria Bab 12E.</p>
@@ -2259,7 +2259,7 @@
   <p>prosedur: uji kesamaan setelah penyederhanaan → tidak sejenis → tulis ulang rapi → jangan gabungkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: tentukan hasil: √2 + √3 (tidak sejenis — biarkan), √7 + 2√11 (beda radikan), dan nilai klaim √9 + √16 = √25 (bandingkan sisi kirinya).</p>
+  <p>contoh terhitung: √2 + √3 tidak dapat digabung — dibiarkan (≈ 3,146); √7 + 2√11 juga tetap; klaim "√9 + √16 = √25" salah: 3 + 4 = 7 ≠ 5; latihan: tentukan hasil √5 + 3√7, 2√6 + 2√10, dan nilai klaim "√4 + √9 = √13".</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyederhanaan lanjutan yang memungkinkan tetap dicoba lebih dulu (Bab 13C) sebelum menyimpulkan tidak sejenis.</p>
@@ -2289,7 +2289,7 @@
   <p>prosedur tiga tahap: sederhanakan → uji → jumlahkan → nilai hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √36 = 6 sebab 6² = 36, dan √50 = √(25·2) = 5√2; latihan: hitung √50 + 2√18 − √32 (seluruhnya ternyata sejenis setelah disederhanakan), lalu √12 + √27 + √45, dan tentukan mana dari √15 + √24 dan √6 yang menyusun bentuk paling ringkas.</p>
+  <p>contoh terhitung: √50 + 2√18 − √32 = 5√2 + 6√2 − 4√2 = 7√2 (seluruhnya sejenis setelah disederhanakan); √12 + √27 + √45 = 2√3 + 3√3 + 3√5 = 5√3 + 3√5; latihan: hitung √75 + √27 − √48, lalu bandingkan √8 + √32 dengan √50 dalam bentuk paling ringkas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>operasi dibatasi penjumlahan dan pengurangan; perkalian dua bentuk akar dirujuk setelah pangkat pecahan dibahas bila diperlukan.</p>
@@ -2326,7 +2326,7 @@
   <p>rumus: a/√b = (a√b)/(√b·√b) = (a√b)/b; prosedur: kenali penyebut → kalikan dua sisi dengan √b → sederhanakan penyebut hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √81 = 9 sebab 9² = 81, dan √12 = √(4·3) = 2√3; latihan: susun ulang 5/√3 ke bentuk tanpa akar di penyebut, lalu 7/√7 (perhatikan hasilnya).</p>
+  <p>contoh terhitung: 5/√3 = 5√3/3 setelah dikalikan √3/√3; 7/√7 = √7 sebab 7 = (√7)²; akar di penyebut disusun ulang supaya bentuknya baku; latihan: susun ulang 3/√5 dan 8/√2 ke bentuk tanpa akar di penyebut, lalu sederhanakan keduanya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>b lebih dari 0; penyusunan hanya mengubah bentuk, bukan nilai.</p>
@@ -2356,13 +2356,13 @@
   <p>prosedur: periksa bentuk → tentukan tujuan langkah berikutnya → pilih arah → kerjakan → sederhanakan hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: kerjakan 12/√6 (susun ulang), dan √24/√3 (mekatkan dulu lalu sederhanakan), bandingkan bentuk akhir keduanya.</p>
+  <p>contoh terhitung: 12/√6 = 12√6/6 = 2√6; √24/√3 = √8 = 2√2 (mekatkan dulu); keduanya berakhir tanpa akar di penyebut; latihan: kerjakan 10/√2 dan √45/√5, bandingkan bentuk akhir keduanya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh radikan nonnegatif dan penyebut tidak nol; tanpa penjumlahan di dalam akar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 11C dan Bab 14A. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.2.</p>
+  <p>menggabungkan Bab 11C dan Bab 14A. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.5.</p>
 
   </details>
 
@@ -2386,13 +2386,13 @@
   <p>rumus: (a + b)/c = a/c + b/c; prosedur: kerjakan dua bentuk dengan angka → bila beda → pemecahan tidak sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: (4 + √9)/3 = 4/3 + √9/3; dan 5/(1 + √4) = 5/1 + 5/√4.</p>
+  <p>contoh terhitung: (4 + √9)/3 = (4 + 3)/3 = 7/3 = 4/3 + 1 — memang boleh dipecah sebab penyebutnya tunggal; tetapi 5/(1 + √4) = 5/3 ≠ 5/1 + 5/√4 = 7,5 — pembagian oleh jumlah penyebut tidak boleh dipecah; latihan: nilai benar/salah "(6 + √16)/2 = 3 + 2" dan "9/(2 + √25) = 9/2 + 9/5".</p>
 
   <h4>Batas Cakupan</h4>
   <p>pengetesan satu kasus menunjukkan kegagalan; kebenaran umum hanya untuk bentuk yang rumusnya berlaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai identitas pecahan buku sebelumnya. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>memakai identitas pecahan buku sebelumnya. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.5.</p>
 
   </details>
 
@@ -2416,7 +2416,7 @@
   <p>prosedur perbaikan: uji dengan angka → temukan bentuk yang nilainya berubah → kerjakan ulang dengan aturan Bab 14A–C → cek lagi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>uji tiga klaim: 5/(√2 + 1) = 5/√2 + 5/1 (uji dengan angka); 6/(2√3) boleh disederhanakan menjadi 3/√3 lalu disusun ulang; √(3 + 4) = √3 + 2 (hitung kiri dan kanan).</p>
+  <p>contoh terhitung: "5/(√2 + 1) = 5/√2 + 5/1" salah — kiri ≈ 2,07, kanan ≈ 8,54; "6/(2√3) = 3/√3 lalu disusun ulang menjadi √3" benar; "√(3 + 4) = √3 + 2" salah — √7 ≈ 2,646 ≠ 3,732; latihan: uji klaim "8/(√3 + 1) = 8/√3 + 8", dan hitung 15/(3√5) sampai bentuk paling sederhana.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh klaim diuji dengan substitusi sebelum diterima; klaim benar pun wajib diperiksa.</p>
@@ -2446,7 +2446,7 @@
   <p>prosedur per butir: kenali bentuk → jalankan tahapan yang relevan → sederhanakan → cek balik/nilai tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √36 = 6 sebab 6² = 36, dan √50 = √(25·2) = 5√2; latihan: empat butir berantai: sederhanakan √98; hitung √50 − 2√2 (sejenis setelah disederhanakan); susun ulang 4/√5 ke bentuk tanpa akar di penyebut; dan nilai akhir dari (3√2 + √8)/2.</p>
+  <p>contoh terhitung: √98 = 7√2; √50 − 2√2 = 3√2; 4/√5 = 4√5/5; (3√2 + √8)/2 = (3√2 + 2√2)/2 = 5√2/2; latihan: empat butir berantai: sederhanakan √48; hitung √27 + √12; susun ulang 6/√3; dan nilai akhir (5√3 − √27)/2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk real; tanpa operasi perkalian dua bentuk akar yang menghasilkan radikan campuran — itu baru setelah pangkat pecahan.</p>
@@ -2483,7 +2483,7 @@
   <p>rumus: a^(1/n) = √[n]{a}; prosedur: tulis pecahan eksponen → ambil penyebutnya sebagai indeks akar → periksa radikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 16^(1/2) = 4, sebab 4² = 16 dan akar utama nonnegatif; latihan: tulis 8^(1/2), 8^(1/3), dan 16^(1/4) dalam bentuk akar, lalu hitung nilainya.</p>
+  <p>contoh terhitung: 8^(1/2) = √8 = 2√2; 8^(1/3) = ∛8 = 2; 16^(1/4) = ∜16 = 2 sebab 2⁴ = 16; untuk indeks genap, a^(1/n) mensyaratkan a ≥ 0 agar hasilnya real; latihan: tulis 27^(1/3), 25^(1/2), dan 32^(1/5) dalam bentuk akar, lalu hitung nilainya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>a ≥ 0 pada seluruh subbab; indeks akar bulat ≥ 2.</p>
@@ -2513,13 +2513,13 @@
   <p>a^(m/n) = (√[n]{a})^m = √[n]{a^m} untuk n bulat ≥ 2, m bulat, a lebih dari 0; juga berlaku untuk a = 0 jika m lebih dari 0. Periksa syarat dahulu, lalu pilih urutan yang ringkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 8^(1/3) = 2, sebab 2³ = 8; latihan: tulis 27^(2/3) dengan dua jalan berbeda, pastikan hasilnya sama, lalu kerjakan 4^(3/2).</p>
+  <p>contoh terhitung: 27^(2/3) = (27^(1/3))² = 3² = 9; juga = (27²)^(1/3) = 729^(1/3) = 9 — dua bacaan, hasil sama; 4^(3/2) = (4^(1/2))³ = 2³ = 8; latihan: kerjakan 8^(4/3) dengan dua jalan berbeda, lalu hitung 9^(3/2).</p>
 
   <h4>Batas Cakupan</h4>
   <p>basis nonnegatif; a lebih dari 0 bila m ≤ 0 agar 0^0 dan pembagian dengan nol tidak muncul. Basis negatif dengan pangkat rasional memerlukan pecahan paling sederhana berpenyebut ganjil untuk nilai real dan berada di luar cakupan subbab; tidak semua basis negatif memerlukan bilangan kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai sifat dari Bab 6 dan Bab 15A. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.7.</p>
+  <p>memakai sifat dari Bab 6 dan Bab 15A. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
 
   </details>
 
@@ -2543,7 +2543,7 @@
   <p>rumus: √[n]{a^m} = a^(m/n) dan a^(m/n) = (√[n]{a})^m; prosedur: cocokkan posisi m dan n → tulis ulang → periksa dengan kuadrat/akar balik bila ragu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 27^(1/3) = 3, sebab 3³ = 27; latihan: ubah ∛64 menjadi eksponen pecahan, ubah 9^(1/2) dan 9^(3/2) ke bentuk akar, lalu sederhanakan keduanya.</p>
+  <p>contoh terhitung: ∛64 = 64^(1/3) = 4; 9^(1/2) = √9 = 3; 9^(3/2) = (√9)³ = 27; alih bentuk eksponen ↔ akar bekerja dua arah; latihan: ubah ∛125 menjadi eksponen pecahan, ubah 16^(3/4) dan 81^(1/2) ke bentuk akar, lalu sederhanakan keduanya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh nilai real nonnegatif; bentuk akar bulat biasa tetap boleh dibiarkan begitu saja.</p>
@@ -2573,7 +2573,7 @@
   <p>rumus: a^(m/n)·a^(p/q) = a^(m/n + p/q); (a^(m/n))^k = a^(mk/n); prosedur: pastikan basis sama → oper eksponen sebagai pecahan → sederhanakan hasil eksponennya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 16^(1/2) = 4, sebab 4² = 16 dan akar utama nonnegatif; latihan: hitung 4^(1/2) · 4^(1/4), sederhanakan (9^(1/3))³, dan kerjakan 8^(2/3) ÷ 8^(1/3).</p>
+  <p>contoh terhitung: 4^(1/2) · 4^(1/4) = 4^(3/4) = (∜4)³ = 2^(3/2) ≈ 2,83; (9^(1/3))³ = 9¹ = 9; 8^(2/3) ÷ 8^(1/3) = 8^(1/3) = 2; latihan: hitung 25^(1/2) · 25^(1/2), sederhanakan (8^(1/3))⁴, dan kerjakan 27^(2/3) ÷ 27^(1/3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>aturan pecahan dasar berlaku saat menjumlah eksponen; basis sama adalah syarat mutlak.</p>
@@ -2603,13 +2603,13 @@
   <p>prosedur perbaikan: ubah klaim ke bentuk akar → kerjakan benar → tunjukkan selisih → perbaiki penulisannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: 8^(2/3) = 2; 8^(2/3) = 16/3; 9^(-1/2) = −3; lalu kerjakan 27^(2/3) dengan benar sebagai pembanding.</p>
+  <p>contoh terhitung: "8^(2/3) = 2" salah — benarnya (8^(1/3))² = 4; "8^(2/3) = 16/3" salah — eksponen pecahan bukan perkalian biasa; "9^(−1/2) = −3" salah — benarnya 1/√9 = 1/3; pembanding 27^(2/3) = 9; latihan: nilai benar/salah "16^(1/2) = ±4", "25^(3/2) = 15", dan "4^(−3/2) = 1/8" — perbaiki yang salah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kebenaran dinilai dari nilai nyata, bukan kesesuaian tampilan; pemeriksaan wajib dikerjakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pasangan kesalahan Bab 6D dan Bab 2E pada konteks baru. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.7.</p>
+  <p>pasangan kesalahan Bab 6D dan Bab 2E pada konteks baru. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.8.</p>
 
   <h4>Kesalahan umum</h4>
   <p>membaca penyebut eksponen sebagai pembagi hasil — memecah notasi yang justru baru dipasang.</p>
@@ -2636,7 +2636,7 @@
   <p>prosedur: tulis eksponen pecahan → pilih jalan (akar dulu/pangkat dulu) → jalankan sifat bila ada operasi → sederhanakan → cek balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 8^(1/3) = 2, sebab 2³ = 8; latihan: enam butir: ubah √100 ke eksponen; ubah 16^(3/4) ke bentuk akar; hitung 81^(3/2) − 16^(3/4); sederhanakan 4^(1/4) · 4^(3/4); ekspresikan ∛9 sebagai 9^(1/3) lalu evaluasi perkiraannya; nilai 64^(1/6).</p>
+  <p>contoh terhitung: √100 = 100^(1/2) = 10; 16^(3/4) = (∜16)³ = 2³ = 8; 81^(3/2) − 16^(3/4) = 729 − 8 = 721; latihan: enam butir: ubah ∛27 ke eksponen; ubah 25^(3/2) ke bentuk akar; hitung 27^(4/3) + 8^(2/3); sederhanakan 9^(1/2) · 9^(1/2); ekspresikan ∛5 sebagai 5^(1/3) lalu perkirakan nilainya; nilai 64^(1/3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bilangan nonnegatif; hasil akhir nonnegatif kecuali tanda di luar eksponen.</p>
@@ -2673,7 +2673,7 @@
   <p>rumus: k² kurang dari n kurang dari (k+1)² → k kurang dari √n kurang dari k+1; prosedur: temukan k → bandingkan jarak n ke k² dan (k+1)² → simpulkan perkiraan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 5x + 6 = 0 berpenyelesaian x = 2 atau x = 3, sebab (x − 2)(x − 3) = 0; latihan: estimasi √60 dan √85, sebutkan lebih dekat ke bilangan bulat yang mana, lalu perkirakan apakah √70 lebih dari 8.</p>
+  <p>contoh terhitung: √60 diapit 7 < √60 < 8 sebab 7² = 49 dan 8² = 64 — 60 lebih dekat ke 64 sehingga √60 ≈ 7,7; √85 diapit 9 < √85 < 10, lebih dekat ke 9 (≈ 9,2); latihan: estimasi √38 dan √150, sebutkan lebih dekat ke bilangan bulat yang mana, lalu perkirakan apakah √95 lebih dari 9,7.</p>
 
   <h4>Batas Cakupan</h4>
   <p>estimasi tidak menggantikan nilai pasti bila soal memintanya; kehalusan sampai setengah unit cukup untuk penimbangan.</p>
@@ -2703,7 +2703,7 @@
   <p>rumus: a ≥ 0, b ≥ 0: a lebih dari b ⇔ a² lebih dari b²; prosedur: pastikan dua sisi nonnegatif → kuadratkan → bandingkan hasil sederhana → tulis kesimpulan dengan tanda asal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (x − 1)² = 9 berpenyelesaian x = 4 atau x = −2; latihan: bandingkan √50 dengan 7, √3 dengan 1,8, dan √(3² + 4²) dengan 5.</p>
+  <p>contoh terhitung: √50 dibandingkan 7: kuadratkan dua sisi — 50 > 49 = 7², jadi √50 > 7; √3 dibandingkan 1,8: 1,8² = 3,24 > 3, jadi √3 < 1,8; √(3² + 4²) = √25 = 5; latihan: bandingkan √60 dengan 7,7, √2 dengan 1,41, dan √(5² + 12²) dengan 13.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanpa pengkuadratan bila ada kemungkinan sisi negatif (balikan ke nilai mutlak Bab 10D); kuadrat dua sisi negatif akan membalik tanda.</p>
@@ -2733,7 +2733,7 @@
   <p>prosedur jalan 1: sederhanakan → samakan radikan → bandingkan koefisien; prosedur jalan 2: kuadratkan dua bentuk → bandingkan bilangan bulat → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √81 = 9 sebab 9² = 81, dan √12 = √(4·3) = 2√3; latihan: bandingkan 3√2 dengan 5, 2√7 dengan 3√3, dan putuskan mana yang lebih besar antara √50 dengan 7√2 setelah menyederhanakan bentuknya.</p>
+  <p>contoh terhitung: 3√2 dibandingkan 5: (3√2)² = 18 < 25 = 5², jadi 3√2 < 5; 2√7 dibandingkan 3√3: 28 > 27, jadi 2√7 > 3√3; √50 = 5√2 < 7√2; latihan: bandingkan 4√3 dengan 7, 2√6 dengan 5, dan putuskan mana yang lebih besar antara √98 dengan 9√2 setelah menyederhanakan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>koefisien positif; bila tanda bisa negatif → kembali ke nilai mutlak sebelum membandingkan.</p>
@@ -2763,7 +2763,7 @@
   <p>rumus: jika a₁ kurang dari x kurang dari b₁ dan a₂ kurang dari x₂ kurang dari b₂ → a₁ + a₂ kurang dari hasil kurang dari b₁ + b₂; prosedur: apit tiap suku → jumlahkan ujung sejajar → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √49 = 7 sebab 7² = 49, dan √18 = √(9·2) = 3√2; latihan: tentukan apitan hasil √50 + √20, dan perkirakan apakah √10 + √15 lebih besar dari 7 (dengan mengecek batasnya).</p>
+  <p>contoh terhitung: √50 + √20 = 5√2 + 2√5 ≈ 11,54 — diapit 11 < hasil < 13 sebab 5√2 < 8 dan 2√5 < 5; √10 + √15 ≈ 7,03 lebih besar dari 7; latihan: tentukan apitan hasil √40 + √60, dan perkirakan apakah √20 + √30 lebih besar dari 9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemagaran menghasilkan batas, bukan nilai persis; bila perkiraan mendekati ambang → gunakan teknik perbandingan subbab sebelumnya.</p>
@@ -2793,7 +2793,7 @@
   <p>prosedur: kenali bentuk soal → pilih teknik → kerjakan dengan alasan → cek kasar → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √36 = 6 sebab 6² = 36, dan √50 = √(25·2) = 5√2; latihan: enam butir: √80? 9 (bandingkan); 4√3? 2√13; apit √130; √45 + √5? 11 (pakai pemagaran); manakah 10^(1/2) dan 100^(1/4) yang lebih besar; apakah −√2 kurang dari −1,4 (ingat tanda di luar).</p>
+  <p>contoh terhitung: √80 ≈ 8,9 < 9 sebab 80 < 81; 4√3 = √48 < 2√13 = √52 (48 < 52); √130 diapit 11 < √130 < 12 (≈ 11,4); latihan: enam butir: √90 vs 9,5; 3√5 vs 7; apit √170; √27 + √48 vs 10; manakah 8^(1/2) dan 64^(1/3) yang lebih besar; apakah −√3 kurang dari −1,7.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh penimbangan dalam bilangan real; bila teknik memerlukan syarat yang tidak terpenuhi, tuliskan sebagai tidak dapat diputuskan dengan cara itu.</p>
@@ -2830,7 +2830,7 @@
   <p>rumus: (a + b)² = a² + 2ab + b²; prosedur: kalikan dua faktor satu per satu → kumpulkan suku sejenis → cocokkan dengan rumus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: buka (x + 3)² dan (2x + 5)², lalu cocokkan hasilnya dengan rumus langsung.</p>
+  <p>contoh terhitung: (2 + 3)² = 5² = 25 = 2² + 2·2·3 + 3² = 4 + 12 + 9; bukti segi empat: persegi sisi (a + b) dibagi menjadi a², b², dan dua persegi panjang ab; latihan: buka (x + 3)² dan (2x + 5)², lalu cocokkan hasilnya dengan rumus langsung.</p>
 
   <h4>Batas Cakupan</h4>
   <p>berlaku untuk semua bilangan dan bentuk aljabar; bukan hanya bilangan konkret.</p>
@@ -2860,13 +2860,13 @@
   <p>rumus: (a − b)² = a² − 2ab + b²; prosedur: kerjakan sebagai (a + (−b))² → kenali a, −b → jalankan rumus jumlah → rapikan tanda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (2x + 3) + (x − 5) = 3x − 2, dan 2x³ + x berderajat 3; latihan: buka (x − 4)² dan (3y − 2)², lalu tunjukkan suku manakah yang bernilai negatif dan mengapa.</p>
+  <p>contoh terhitung: (x − 4)² = x² − 2·x·4 + 16 = x² − 8x + 16 — suku tengah negatif sebab hasil kali 2·x·(−4); (3y − 2)² = 9y² − 12y + 4; latihan: buka (x − 7)² dan (5t − 3)², lalu tunjukkan suku manakah yang bernilai negatif dan mengapa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>b pada penulisan (a − b)² boleh bilangan apa pun; yang pasti tanda di antara suku sudah terpasang di rumus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>turunan langsung dari rumus Bab 17A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
+  <p>turunan langsung dari rumus Bab 17A. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.4.</p>
 
   </details>
 
@@ -2890,7 +2890,7 @@
   <p>rumus: a² + b² = (a+b)² − 2ab; (a−b)² = (a+b)² − 4ab; prosedur: kenali data yang diketahui → pilih rumus penghubung → substitusi → hitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jika x + y = 10 dan xy = 21, hitung x² + y²; jika (x + y)² = 49 dan (x − y)² = 9, hitung 4xy.</p>
+  <p>contoh terhitung: jika x + y = 10 dan xy = 21, maka x² + y² = (x + y)² − 2xy = 100 − 42 = 58; jika (x + y)² = 49 dan (x − y)² = 9, maka 4xy = (x + y)² − (x − y)² = 40; latihan: hitung x² + y² bila x + y = 8 dan xy = 12, lalu hitung 4xy bila (x + y)² = 36 dan (x − y)² = 16.</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh rumus ekuivalensi aljabar, berlaku untuk semua nilai; soal bilangan bulat tidak diwajibkan ada solusi nyata.</p>
@@ -2920,7 +2920,7 @@
   <p>rumus: (100 ± d)² = 10000 ± 200d + d²; prosedur: pilih basis → tulis selisih → jalankan identitas → jumlahkan bagian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² = 25 berpenyelesaian x = 5 atau x = −5, sebab kedua nilai itu dikuadratkan menjadi 25; latihan: hitung 102², 99², dan 1004² dengan menulis ulang, lalu cocokkan satu di antaranya dengan kalikan biasa.</p>
+  <p>contoh terhitung: 102² = (100 + 2)² = 10.000 + 400 + 4 = 10.404; 99² = (100 − 1)² = 10.000 − 200 + 1 = 9.801; 1004² = (1000 + 4)² = 1.000.000 + 8.000 + 16 = 1.008.016; latihan: hitung 103² dan 97² dengan menulis ulang, lalu cocokkan salah satunya dengan kalikan biasa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>teknik berguna pada bilangan dekat pangkat sepuluh/seratus; pada sembarang bilangan tetap memakai perkalian biasa.</p>
@@ -2950,7 +2950,7 @@
   <p>rumus: a² + 2ab + b² = (a + b)² dan a² − 2ab + b² = (a − b)²; prosedur: periksa ujung → hitung 2√a²√b² → cocokkan suku tengah → tulis sebagai (a ± b)².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (4x² + x) − (x² − 3) = 3x² + x + 3; latihan: satukan x² + 6x + 9, 4y² − 12y + 9, dan 9m² + 30m + 25 menjadi kuadrat binomial; lalu nilai √(x² + 2xy + y²) untuk x, y ≥ 0.</p>
+  <p>contoh terhitung: x² + 6x + 9 = (x + 3)² sebab 9 = 3² dan 6x = 2·x·3; 4y² − 12y + 9 = (2y − 3)²; 9m² + 30m + 25 = (3m + 5)²; latihan: satukan 16p² + 24p + 9 dan 49q² − 42q + 9 menjadi kuadrat binomial, lalu nilai √(x² + 2xy + y²) untuk x, y ≥ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya tiga suku yang pola lengkapnya terpenuhi; tiga suku tanpa pola tetap dibiarkan.</p>
@@ -2980,7 +2980,7 @@
   <p>prosedur perbaikan: buka dua faktor → bandingkan dengan klaim → temukan suku yang hilang/salah → tulis dengan rumus benar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: (5 + 3)² = 5² + 3²; (x − 7)² = x² − 49; (2 + y)² = 4 + 2y + y² — kerjakan masing-masing dengan angka atau membuka-balik.</p>
+  <p>contoh terhitung: "(5 + 3)² = 5² + 3²" salah — 64 ≠ 34, benarnya 5² + 2·5·3 + 3² = 64; "(x − 7)² = x² − 49" salah — suku tengah −14x hilang; "(2 + y)² = 4 + 2y + y²" salah — benarnya 4 + 4y + y²; latihan: nilai benar/salah "(a + 1)² = a² + 1", "(3 − b)² = 9 − 6b + b²", dan "(2x + 1)² = 4x² + 2x + 1".</p>
 
   <h4>Batas Cakupan</h4>
   <p>klaim diuji dengan substitusi maupun perkalian; dua metode sepakat = kesimpulan kuat.</p>
@@ -3020,7 +3020,7 @@
   <p>rumus: (a + b)³ = a³ + 3a²b + 3ab² + b³; prosedur: kuadratkan dulu → kalikan hasilnya dengan (a+b) → kumpulkan suku → cocokkan rumus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buka (x + 2)³, lalu uji rumus pada a = 1, b = 1 dengan menghitung 2³ langsung.</p>
+  <p>contoh terhitung: (x + 2)³ = x³ + 3x²·2 + 3x·2² + 2³ = x³ + 6x² + 12x + 8; uji rumus pada a = 1, b = 1: (1 + 1)³ = 8 = 1 + 3 + 3 + 1 ✓; latihan: buka (y + 1)³ dan (x + 3)³, lalu uji keduanya untuk y = 0 dan x = 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>berlaku untuk semua nilai; koefisien dari pengalian pasti, bukan tebakan.</p>
@@ -3050,13 +3050,13 @@
   <p>rumus: (a − b)³ = a³ − 3a²b + 3ab² − b³; prosedur: kerjakan sebagai (a + (−b))³ → substitusi → rapikan tanda per suku → cocokkan pola.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x(x + 4) = x² + 4x, dan (x + 2)² = x² + 4x + 4; latihan: buka (y − 3)³ dan (2x − 1)³, lalu sebutkan suku manakah yang bernilai negatif.</p>
+  <p>contoh terhitung: (y − 3)³ = y³ − 9y² + 27y − 27 — tanda berselang: +, −, +, −; (2x − 1)³ = 8x³ − 12x² + 6x − 1; latihan: buka (t − 2)³ dan (3z − 1)³, lalu sebutkan suku manakah yang bernilai negatif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pola tanda hanya berlaku pada urutan rumus ini; pada perpangkatan eksponen biasa (Bab 3–4) tidak ada pola berselang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>paralel Bab 17B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.4.</p>
+  <p>paralel Bab 17B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.3.</p>
 
   </details>
 
@@ -3080,13 +3080,13 @@
   <p>rumus: a³ − b³ = (a − b)(a² + ab + b²); prosedur: kenali pola beda kubik → tentukan a dan b → susun dua faktor → verifikasi kalikan balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: (−2)³ = −8 sedangkan (−2)² = 4; latihan: pecah 8x³ − 27 menjadi dua faktor; kalikan balik satu hasil pemecahan untuk memastikan; hitung 10³ − 9³ lewat pemecahan.</p>
+  <p>contoh terhitung: 8x³ − 27 = (2x − 3)(4x² + 6x + 9), dikalikan balik: 8x³ + 12x² + 18x − 12x² − 18x − 27 = 8x³ − 27 ✓; 10³ − 9³ = 271 = (10 − 9)(100 + 90 + 81) ✓; latihan: pecah 27y³ − 8 menjadi dua faktor, kalikan balik untuk memastikan, lalu hitung 15³ − 13³ lewat pemecahan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pola berlaku pada bentuk beda dua kubik murni; suku tengah selalu positif pada rumus ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>disusun dari sifat pembagian pangkat Bab 5 dan identitas Bab 17. Sumber: OpenStax, Prealgebra 2e (2020), §10.6.</p>
+  <p>disusun dari sifat pembagian pangkat Bab 5 dan identitas Bab 17. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
 
   </details>
 
@@ -3110,7 +3110,7 @@
   <p>rumus: a³ + b³ = (a + b)(a² − ab + b²); prosedur: kenali pola jumlah kubik → tentukan a dan b → susun faktor → verifikasi kalikan balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2³ = 2·2·2 = 8 dan 5⁰ = 1; latihan: pecah 27y³ + 64 menjadi dua faktor; kalikan balik untuk memastikan; bandingkan pola tanda hasilnya dengan Bab 18C.</p>
+  <p>contoh terhitung: 27y³ + 64 = (3y + 4)(9y² − 12y + 16), dikalikan balik: 27y³ − 36y² + 48y + 36y² − 48y + 64 = 27y³ + 64 ✓; pola tanda faktor kedua +, −, + (berkebalikan dengan Bab 18C yang +, +, +); latihan: pecah 8t³ + 125 menjadi dua faktor, kalikan balik, lalu bandingkan pola tandanya dengan 8t³ − 125.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya jumlah dua kubik murni; bentuk campuran lain → pemfaktoran Bab 19.</p>
@@ -3140,7 +3140,7 @@
   <p>prosedur: tulis ulang bilangan/faktor → cocokkan dengan pola rumus → jalankan identitas → sederhanakan hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3² = 9, 3³ = 27, dan 2⁻¹ = 1/2; latihan: hitung 101³ dengan menulis ulang sebagai (100 + 1)³; periksa apakah pembilang (x³ + 8) cocok dengan pola jumlah kubik lalu sederhanakan pecahannya bila polanya terpenuhi; dan hitung 8³ − 6³ lewat rumus.</p>
+  <p>contoh terhitung: 101³ = (100 + 1)³ = 1.000.000 + 30.000 + 300 + 1 = 1.030.301; 8³ − 6³ = 296 = (8 − 6)(64 + 48 + 36) = 2 · 148 ✓; x³ + 8 = (x + 2)(x² − 2x + 4) cocok dengan pola jumlah kubik; latihan: hitung 99³ sebagai (100 − 1)³, periksa pola y³ − 1, dan hitung 11³ − 8³ lewat rumus.</p>
 
   <h4>Batas Cakupan</h4>
   <p>penyederhanaan berlaku bila pola kubik benar terpenuhi; pembagian di dalam soal diasumsikan tidak nol.</p>
@@ -3170,13 +3170,13 @@
   <p>prosedur: uji klaim dengan angka → bila gagal → buka/perluas dengan rumus → bandingkan suku yang hilang → tulis koreksinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: 2³ + 3³ = 5³; x³ − y³ = (x − y)³; ∛(1 + 7) = 1 + 2 — kerjakan masing-masing dan tulis jawaban benarnya.</p>
+  <p>contoh terhitung: "2³ + 3³ = 5³" salah — 8 + 27 = 35 ≠ 125; "x³ − y³ = (x − y)³" salah — benarnya x³ − y³ = (x − y)(x² + xy + y²); "∛(1 + 7) = 1 + 2" salah — ∛8 = 2 ≠ 3; latihan: nilai dan kerjakan "3³ + 4³ = 7³", "a³ + b³ = (a + b)³", dan "∛(27 + 1)".</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan angka menggugurkan klaim; klaim generik perlu pembuktian, bukan satu contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>pagar paralel Bab 7F dan Bab 17F. Sumber: OpenStax, Prealgebra 2e (2020), §10.6.</p>
+  <p>pagar paralel Bab 7F dan Bab 17F. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>memangkatkan tiap suku di dalam kurung ke pangkat tiga — akar dan pangkat tidak pernah sebar ke penjumlahan.</p>
@@ -3216,7 +3216,7 @@
   <p>hanya beda dua kuadrat murni; tanda pada kedua suku wajib berlawanan. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>kebalikan dari identitas Bab 17A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.</p>
+  <p>kebalikan dari identitas Bab 17A–B. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
 
   </details>
 
@@ -3240,13 +3240,13 @@
   <p>prosedur: keluarkan faktor kuadrat bila ada → tulis tiap suku sebagai (…)² → jalankan rumus selisih kuadrat → periksa kalikan-balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: pecah 4x² − 49, 16a⁴ − 81, dan 3x² − 12 (faktor bersama dulu, baru pola tersisa).</p>
+  <p>contoh terhitung: 4x² − 49 = (2x)² − 7² = (2x − 7)(2x + 7); 16a⁴ − 81 = (4a²)² − 9² = (4a² − 9)(4a² + 9) — kuadrat tersembunyi pada tiap suku; 3x² − 12 = 3(x − 2)(x + 2); latihan: pecah 25p² − 36, 81m⁴ − 16, dan 2y² − 50 (faktor bersama dulu, baru pola tersisa).</p>
 
   <h4>Batas Cakupan</h4>
   <p>pola harus benar-benar beda dua kuadrat setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai teknik Bab 19A dan penyusunan Bab 18. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.1.</p>
+  <p>memakai teknik Bab 19A dan penyusunan Bab 18. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
 
   </details>
 
@@ -3270,7 +3270,7 @@
   <p>prosedur: (1) faktor bersama → (2) periksa pola sisa (selisih kuadrat / kuadrat sempurna / kubik) → (3) pecah bila cocok → (4) verifikasi kalikan balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 3x − 4, nilai P(4) = 16 − 12 − 4 = 0, jadi (x − 4) faktor dari P; latihan: pecah 2x³ − 50x dan 3a³ − 12a² + 12a (faktor bersama tiga suku), lalu lihat apakah sisa masih dapat dipecah.</p>
+  <p>contoh terhitung: 2x³ − 50x = 2x(x² − 25) = 2x(x − 5)(x + 5) — faktor bersama 2x dulu, baru selisih kuadrat; 3a³ − 12a² + 12a = 3a(a² − 4a + 4) = 3a(a − 2)²; latihan: pecah 5m³ − 45m dan 4p³ − 16p² + 16p, lalu lihat apakah sisa masih dapat dipecah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
@@ -3300,13 +3300,13 @@
   <p>prosedur per pecahan: faktorkan dua sisi → batalkan faktor persis yang sama → tulis hasil; prosedur uji habis: tulis bentuk → faktorkan → evaluasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² + 5x + 6 = (x + 2)(x + 3), terbukti dengan membuka: x² + 3x + 2x + 6; latihan: sederhanakan (x² − 16)/(x² + 8x + 16), dan hitung 75² − 74² dengan rumus selisih kuadrat lalu cocokkan dengan hasil kalikan biasa.</p>
+  <p>contoh terhitung: (x² − 16)/(x² + 8x + 16) = (x − 4)(x + 4)/((x + 4)²) = (x − 4)/(x + 4) untuk x ≠ −4; 75² − 74² = (75 − 74)(75 + 74) = 149, cocok dengan 5.625 − 5.476 = 149 ✓; latihan: sederhanakan (y² − 9)/(y² − 6y + 9) dengan syaratnya, dan hitung 51² − 49² dengan rumus selisih kuadrat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembatalan hanya pada faktor perkalian; penyebut tidak nol. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>teknik pecahan dari Bab 14 dan identitas Bab 17. (Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.)</p>
+  <p>teknik pecahan dari Bab 14 dan identitas Bab 17. (Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.)</p>
 
   </details>
 
@@ -3330,13 +3330,13 @@
   <p>prosedur: (1) faktor bersama → (2) hitung suku → (3) cocokkan tanda dan pangkat ke peta pola → (4) pecah → (5) verifikasi; bila tidak cocok → nyatakan tak terpecah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x² − 25 = (x - 5)·(x + 5); latihan: tentukan pemfaktoran terbaik untuk: 2x + 6 (faktor bersama saja); x² + 10x + 25; x³ − 27; x² + 4 (tidak mempunyai faktor linear real karena x² + 4 lebih dari 0 untuk setiap x real).</p>
+  <p>contoh terhitung: 2x + 6 = 2(x + 3) hanya faktor bersama; x² + 10x + 25 = (x + 5)² kuadrat sempurna; x³ − 27 = (x − 3)(x² + 3x + 9) selisih kubik; x² + 4 tidak dapat dipecah atas bilangan real; latihan: tentukan pemfaktoran terbaik untuk 8m + 12, 9p² − 24p + 16, t³ + 64, dan q² + 9.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta hanya mencakup pola dalam buku ini; pemfaktoran polinomial tingkat tinggi menjadi milik Buku 05. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup trilogi identitas Bab 17–19. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.1.</p>
+  <p>menutup trilogi identitas Bab 17–19. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.</p>
 
   </details>
 
@@ -3360,7 +3360,7 @@
   <p>prosedur: faktorkan → kalikan balik → bandingkan dengan bentuk asli → bila beda → telusuri langkah yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: x² − 9 = (x − 3)²; (x² − 9)/(x − 3) = x − 3; 2x + 4 = 2(x + 2) — kerjakan dan perbaiki yang salah.</p>
+  <p>contoh terhitung: "x² − 9 = (x − 3)²" salah — benarnya (x − 3)(x + 3); "(x² − 9)/(x − 3) = x − 3" salah — penyederhanaan yang benar x + 3 dengan syarat x ≠ 3; "2x + 4 = 2(x + 2)" benar; latihan: kerjakan dan perbaiki "x² − 25 = (x − 5)²", "y² + 10y + 25 = (y + 5)²", dan "4p − 8 = 4(p − 3)".</p>
 
   <h4>Batas Cakupan</h4>
   <p>verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.</p>
@@ -3400,7 +3400,7 @@
   <p>salin baris awal → lingkari tanda tiap suku → kerjakan operasi dalam kurung → terapkan pangkat sebelum lawan → cek dengan substitusi x = 1 atau nilai bilangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 5 pada x + 4 = 9 memberi 5 + 4 = 9 (benar), sedangkan x = 4 memberi 8 (salah); latihan: telusuri tanda pada: (3 − 8)²; −2³ vs (−2)³; 5 − (3 − x); dan −(−4)² + 3 · (−4).</p>
+  <p>contoh terhitung: (3 − 8)² = (−5)² = 25 (kurung dulu, baru kuadrat); −2² = −4 sedangkan (−2)² = 4; 5 − (3 − x) = 2 + x; −(−4)² + 3·(−4) = −16 − 12 = −28; latihan: telusuri tanda pada (1 − 6)², −5³ vs (−5)³, 7 − (2 − y), dan −(−3)² + 2·(−3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya diagnosis tanda pada empat contoh; sifat distributif dan aturan pangkat lengkap tetap di Bab 3, 10, 17, dan 18; nilai mutlak dibahas Bab 10D, bukan di sini.</p>
@@ -3430,13 +3430,13 @@
   <p>uji klaim dengan angka kecil → hitung ruas kiri dan kanan terpisah → bila berbeda, tulis contoh penyangkal → nyatakan aturan yang benar untuk (ab)ⁿ dan aᵐ⁺ⁿ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: (2 + 3)² = 2² + 3²; √(9 + 16) = √9 + √16; (2 · 3)⁴ = 2⁴ · 3⁴ — hitung tiap butir.</p>
+  <p>contoh terhitung: "(2 + 3)² = 2² + 3²" salah — 25 ≠ 13; "√(9 + 16) = √9 + √16" salah — 5 ≠ 7; "(2 · 3)⁴ = 2⁴ · 3⁴" benar (1.296 = 1.296); latihan: hitung tiap butir "(1 + 4)² = 1² + 4²", "√(16 + 9) = √16 + √9", dan "(3 · 2)³ = 3³ · 2³".</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk yang seluruh komponennya berada di bawah satu operasi perkalian atau pembagian yang boleh diuraikan; penjumlahan di dalam akar atau pangkat tidak boleh dipecah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>sintesis Bab 7F, 11E, 17F, 18F. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.7.</p>
+  <p>sintesis Bab 7F, 11E, 17F, 18F. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.2.</p>
 
   </details>
 
@@ -3460,7 +3460,7 @@
   <p>tentukan indeks → cek radikand → faktorkan dengan pangkat kelipatan indeks → keluarkan satu wakil tiap kelompok → sisakan faktor di dalam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah: √((−6)²) = −6; √(4 · 5) = 2 · 5; 16^(1/4) = 4 — tulis jawaban benar untuk tiap butir dan sebutkan butir mana yang melanggar syarat.</p>
+  <p>contoh terhitung: "√((−6)²) = −6" salah — benarnya √36 = 6 (akar utama); "√(4 · 5) = 2 · 5" salah — benarnya 2√5; "16^(1/4) = 4" salah — benarnya 2 sebab 2⁴ = 16; latihan: tulis jawaban benar untuk √((−9)²), √(9 · 7), 81^(1/4), dan 27^(1/3).</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya akar kuadrat dan pangkat pecahan 1/4 pada contoh; akar pangkat tinggi dan rasionalisasi dibahas Bab 11–15.</p>
@@ -3490,7 +3490,7 @@
   <p>cari faktor persekutuan → faktorkan pembilang dan penyebut → batalkan hanya faktor yang sama → cek domain awal → verifikasi dengan satu nilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah empat klaim: 10/(2 + 3) = 10/2 + 10/3; √8 + √2 = √10; (x² − 4)/(x − 2) = x² − 4; dan 5/(√4) = 5/2 — kerjakan tiap butir dengan aturannya masing-masing.</p>
+  <p>contoh terhitung: "10/(2 + 3) = 10/2 + 10/3" salah — 2 ≠ 8,33; "√8 + √2 = √10" salah — 3√2 ≈ 4,24 ≠ 3,16; "(x² − 4)/(x − 2) = x² − 4" salah — benarnya x + 2 untuk x ≠ 2; "5/√4 = 5/2" benar; latihan: kerjakan "12/(3 + 1) = 12/3 + 12/1", "√18 + √8 = √26", dan "(y² − 25)/(y + 5) = y² − 25".</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya penyederhanaan bentuk, bukan penyelesaian persamaan; domain dan larangan penyebut nol mengikuti Bab 16.</p>
@@ -3520,7 +3520,7 @@
   <p>pilih metode silang → hitung ulang dari hasil → bandingkan dengan data awal → bila selisih, telusuri baris pertama yang berbeda → tulis vonis lolos atau gagal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>periksa tiga hasil: √72 = 6√2 (kuadrat balik); (x + 4)² = x² + 16 (substitusi x = 1); 8^(2/3) = 4 (dua jalan: akar dulu vs pangkat dulu) — tentukan mana yang lolos dan mana yang tertangkap.</p>
+  <p>contoh terhitung: √72 = 6√2 lolos uji kuadrat balik (6√2)² = 72 ✓; "(x + 4)² = x² + 16" tertangkap substitusi x = 1: 25 ≠ 17; 8^(2/3) = 4 lolos dua jalan: (∛8)² = 4 dan ∛(8²) = 4; latihan: periksa √48 = 4√3, (a − 3)² = a² − 9, dan 27^(2/3) = 9 — tentukan mana yang lolos dan mana yang tertangkap.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan tidak menggantikan penurunan rumus; hanya tiga contoh di atas yang diaudit, sementara bank soal lain memakai prosedur yang sama.</p>
@@ -3557,7 +3557,7 @@
   <p>prosedur: baca tiap butir → coba satu soal per butir → tandai lulus/ulang → arahkan ulang ke bab sumbernya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 4x + 3x − 2x = 5x, sebab koefisiennya 4 + 3 − 2 = 5; latihan: uji diri tiga butir campuran mewakili tiga bagian: hitung 2⁻³ · 4^(1/2); sederhanakan √75 + 2√3; pecah 4x² − 25 setelah faktor bersama.</p>
+  <p>contoh terhitung: tiga butir mewakili tiga bagian buku: 2⁻³ · 4^(1/2) = (1/8)·2 = 1/4 (pangkat); √75 + 2√3 = 5√3 + 2√3 = 7√3 (akar); 4x² − 25 = (2x − 5)(2x + 5) (faktor); latihan: uji diri: hitung 3⁻² · 9^(1/2), sederhanakan √48 − √27, dan pecah 9y² − 16.</p>
 
   <h4>Batas Cakupan</h4>
   <p>peta hanya mencakup isi buku ini; kemampuan di luar daftar bukan kegagalan tetapi urutan berikutnya. Peta lengkap rumpun hanya pada Buku 01 Bab 19E; di sini cukup keputusan berbasis soal tentang capaian buku ini dan satu tujuan lanjutan yang langsung relevan, bukan pemetaan ulang seluruh buku.</p>
@@ -3587,7 +3587,7 @@
   <p>baca tujuan soal → tentukan bentuk sasaran → ubah dengan aturan yang sah → periksa syarat dan nilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: √81 = 9 sebab 9² = 81, dan √12 = √(4·3) = 2√3; latihan: tulis 27^(2/3) sebagai 9; √72 sebagai 6√2; x² − 9 sebagai (x − 3)(x + 3); sebutkan syarat saat memakai bentuk faktor dalam penyebut.</p>
+  <p>contoh terhitung: 27^(2/3) = 9 ditulis sebagai 9; √72 = 6√2; x² − 9 = (x − 3)(x + 3); penyebut memakai bentuk faktor untuk membatalkan faktor bersama dengan syarat penyebut tidak nol; latihan: tulis 125^(2/3) sebagai bilangan bulat, √50 sebagai 5√2, y² − 16 sebagai (y − 4)(y + 4), lalu sebutkan syarat saat memakai bentuk faktor dalam penyebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak menyelesaikan teori polinomial umum atau memetakan ulang buku lain; peta lengkap: Buku 01 Bab 19E.</p>
@@ -3617,7 +3617,7 @@
   <p>catat domain → sederhanakan simbolik → bila klaim salah berikan satu penyangkal → simpulkan dengan syarat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>uji √(x²) = x pada x = −3; tulis bentuk benar |x|; bandingkan √8 + √2 dan 3√2; tentukan kapan x^0 = 1 dapat digunakan.</p>
+  <p>contoh terhitung: √(x²) = x diuji pada x = −3: √9 = 3 ≠ −3 — bentuk benarnya |x|; √8 + √2 = 3√2 (lolos setara); x⁰ = 1 hanya dapat dipakai untuk x ≠ 0; latihan: uji √(y²) = y pada y = −5, bandingkan √18 + √8 dengan 5√2, dan tentukan kapan (a − 7)⁰ = 1 dapat dipakai.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tidak membangun teori fungsi atau kalkulus; hanya validasi ekspresi buku ini.</p>
@@ -3647,7 +3647,7 @@
   <p>prosedur: baca butir → periksa hasil kerja sendiri → jawab ya/tidak → bila ada tidak → buka bab rujukan → ulangi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: memeriksa x = 4 pada 3x = 12 memberi 12 (benar), sedangkan x = 3 memberi 9 (salah); latihan: praktikkan daftar pada satu soal campuran: kerjakan 3(x − 2)² − 12 sampai bentuk paling ringkas, lalu jalankan seluruh tujuh butir periksa pada hasilnya.</p>
+  <p>contoh terhitung: 3(x − 2)² − 12 = 3x² − 12x (cek identitas ✓); substitusi x = 0: 0 = 0 ✓; x = 3: 3·1 − 12 = −9 dan 27 − 36 = −9 ✓; seluruh tujuh butir periksa dilalui; latihan: praktikkan daftar pada (2x + 1)² − (2x − 1)² sampai bentuk paling ringkas, lalu jalankan seluruh periksa pada hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>daftar mencakup kebiasaan buku ini; kebiasaan pemeriksaan tingkat lanjut menyusul pada buku berikutnya.</p>
@@ -3677,7 +3677,7 @@
   <p>prosedur refleksi: tulis situasi ke simbol → kerjakan dengan aturan → periksa dengan metode balik → bandingkan jawaban dengan situasi awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 7y − 2y + y = 6y, sebab koefisiennya 7 − 2 + 1 = 6; latihan: rangkap penutup: luas persegi sisi (x + 5) dikurangi persegi sisi (x + 2) — tulis simbol, sederhanakan dengan identitas, lalu nilai untuk x = 3 dengan dua cara berbeda.</p>
+  <p>contoh terhitung: luas persegi sisi (x + 5) dikurangi persegi sisi (x + 2): (x + 5)² − (x + 2)² = 6x + 21 (juga = (3)(2x + 7) lewat selisih kuadrat); untuk x = 3 dengan dua cara: 64 − 25 = 39 dan 6·3 + 21 = 39; latihan: tulis simbol untuk luas persegi sisi (y + 4) dikurangi persegi sisi (y + 1), sederhanakan dengan identitas, lalu nilai untuk y = 2 dengan dua cara.</p>
 
   <h4>Batas Cakupan</h4>
   <p>refleksi tidak menggantikan latihan; kelanjutan belajar tetap lewat buku berikutnya.</p>
