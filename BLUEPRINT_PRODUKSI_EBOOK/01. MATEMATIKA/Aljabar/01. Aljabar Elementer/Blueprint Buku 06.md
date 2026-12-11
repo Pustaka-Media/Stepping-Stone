@@ -87,7 +87,7 @@
   <p>rumus: f(c): ganti seluruh x dengan c → sederhanakan; prosedur: substitusi berkurung → hitung berurutan → simpulkan bilangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = 2x + 1 memberi f(3) = 2·3 + 1 = 7 dan f(0) = 1; latihan: hitung: f(x) = 3x² − 2x dengan f(1), f(−1), f(a); dari f(x) = (x + 4)/(x − 2): tentukan f(0) dan nilai terlarang mana yang ditolak; bila f(x) = c selalu bernilai 7, tulis f(2026).</p>
+  <p>contoh terhitung: f(x) = 4x − 3 memberi f(2) = 4·2 − 3 = 5 dan f(0) = −3; latihan: hitung: f(x) = 3x² − 2x dengan f(1), f(−1), f(a); dari f(x) = (x + 4)/(x − 2): tentukan f(0) dan nilai terlarang mana yang ditolak; bila f(x) = c selalu bernilai 7, tulis f(2026).</p>
 
   <h4>Batas Cakupan</h4>
   <p>c harus berada di domain; bila tidak, hasil tidak didefinisikan.</p>
@@ -147,7 +147,7 @@
   <p>rumus: f = g ⇔ D_f = D_g dan f(x) = g(x) ∀x ∈ D; prosedur: cocokkan domain dulu → cocokkan aturan (kembangkan/ uji titik) → simpulkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x + 2 (domain ℝ) dan g(x) = (x² − 4)/(x − 2) (domain ℝ \ {2}) tidak sama sebagai fungsi karena g(2) tak terdefinisi sedangkan f(2) = 4; latihan: putuskan apakah f(x) = |x| dan g(x) = √(x²) sama pada seluruh ℝ, serta buktikan f(x) = (x + 1)² dan g(x) = x² + 2x + 1 sama pada seluruh ℝ.</p>
+  <p>contoh terhitung: f(x) = x + 6 (domain ℝ) dan g(x) = (x² − 36)/(x − 6) (domain ℝ \ {6}) tidak sama sebagai fungsi karena g(6) tak terdefinisi sedangkan f(6) = 12; latihan: putuskan apakah f(x) = |x| dan g(x) = √(x²) sama pada seluruh ℝ, serta buktikan f(x) = (x + 1)² dan g(x) = x² + 2x + 1 sama pada seluruh ℝ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>kesetaraan tanpa domain dinyatakan lengkap hanya bila keduanya default real.</p>
@@ -554,7 +554,7 @@
   <p>seluruh perangkat Bab 3; kriteria selesai: gambar terverifikasi 2 titik / bacaan lengkap empat komponen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: kenali arah soal → jalankan rencana → verifikasi.</p>
+  <p>prosedur: tentukan arah (aturan→grafik atau grafik→aturan) → plot atau baca titik potong dan uji garis tegak → tentukan domain-rentang dengan batas terbuka/tertutup → verifikasi dua titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: parabola f(x) = −x² + 4 memotong sumbu-y di (0, 4) dan memotong sumbu-x di (−2, 0) serta (2, 0); latihan: (1) lengkapi sketsa f(x) = −x² + 4; (2) gambar f(x) = x pada −1 ≤ x kurang dari 2; (3) sebutkan dua alasan grafik lingkaran bukan fungsi; (4) baca f(0), akar f(x) = 3, domain, dan rentang dari grafik; (5) tafsirkan titik (−1, 4) pada grafik g; (6) gambar fungsi pada D = {−1, 0, 1} dengan pasangan {(−1, 2), (0, 2), (1, 5)} (rentang {2, 5}).</p>
@@ -1357,7 +1357,7 @@
   <p>seluruh langkah di atas di atas real; syarat tanda selalu diperiksa sebelum memisahkan akar hasil kali.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 7A; menutup lubang pada Bab 4D (bentuk akar kuadrat). Sumber: OpenStax, Elementary Algebra 2e (2020), §9.6.</p>
+  <p>memakai Bab 7A; menutup lubang pada Bab 4D (bentuk akar kuadrat). Sumber: OpenStax, Elementary Algebra 2e (2020), §9.1.</p>
 
   </details>
 
@@ -1387,7 +1387,7 @@
   <p>hanya akar kuadrat; penggambaran memakai titik dan sifat (tanpa analisis kurva lanjut).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menghubungkan B05 (akar polinomial) dengan grafik; invers parsial → Bab 13. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>menghubungkan B05 (akar polinomial) dengan grafik; invers parsial → Bab 13. Sumber: OpenStax, College Algebra 2e (2021), §5.7.</p>
 
   </details>
 
@@ -1441,13 +1441,13 @@
   <p>prosedur: syarat → ujung → titik → simpulkan → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = √(−x + 9) berdomain x ≤ 9 dengan titik ujung (9, 0), dan f(5) = 2; latihan: enam butir: (1) D dan R f(x) = √(x); (2) D dan titik ujung f(x) = √(−x + 9); (3) sederhanakan √((2x − 6)²) untuk seluruh real (hasil dalam |…|); (4) gambar f(x) = √x − 2 pada x ≥ 0 (titik ujung dan potong-y-nya); (5) f(x) = √(x² − 4): domainnya dua rentang — tulis (kait akar polinomial Buku 05); (6) dengan masukan umum x ≥ 0: g(x) = √x ≥ 0 dan h(x) = −√x ≤ 0, jadi nilai bersama hanya mungkin 0 dan tercapai hanya pada x = 0; rentang keduanya beririsan tepat {0}.</p>
+  <p>contoh terhitung: f(x) = √(−x + 9) berdomain x ≤ 9 dengan titik ujung (9, 0), dan f(5) = 2; latihan: enam butir: (1) D dan R f(x) = √(x); (2) D dan titik ujung f(x) = √(−x + 9); (3) sederhanakan √((2x − 6)²) untuk seluruh real (hasil dalam |…|); (4) gambar f(x) = √x − 2 pada x ≥ 0 (titik ujung dan potong-y-nya); (5) f(x) = √(x² − 4): domainnya dua rentang — tulis (kait akar polinomial Buku 05); (6) tentukan nilai x dan irisan rentang tempat g(x) = √x dan h(x) = −√x berpotongan pada x ≥ 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>real; √ = akar kuadrat utama; tanpa turunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup keluarga akar; Bab 9 memeriksa simetri f(−x). (Sumber: OpenStax, Elementary Algebra 2e (2020), §9.6.)</p>
+  <p>menutup keluarga akar; Bab 9 memeriksa simetri f(−x). (Sumber: OpenStax, Elementary Algebra 2e (2020), §9.1.)</p>
 
   </details>
 
@@ -2648,7 +2648,7 @@
   <p>jika H(x) disederhanakan menjadi R(x), nyatakan H(x)=R(x) hanya untuk x∈D_H; prosedur: D_H → sederhanakan → tulis R dengan D_H → uji titik terlarang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: operasi 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) berdomain ℝ \ {−1, 0}; substitusi x = 0 pada bentuk asal 1/x tetap tak terdefinisi sehingga x = 0 tetap wajib dikeluarkan dari domain hasil; latihan: sederhanakan (x² − 1)/(x − 1) lengkap dengan domainnya, dan jelaskan mengapa bentuk ringkas x + 1 tidak otomatis berlaku di x = 1.</p>
+  <p>contoh terhitung: operasi 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) berdomain ℝ \ {−1, 0}; substitusi x = 0 pada bentuk asal 1/x tetap tak terdefinisi sehingga x = 0 tetap wajib dikeluarkan dari domain hasil; latihan: sederhanakan (x² − 49)/(x − 7) lengkap dengan domainnya, dan jelaskan mengapa bentuk ringkas x + 7 tidak otomatis berlaku di x = 7.</p>
 
   <h4>Batas Cakupan</h4>
   <p>semua operasi dilakukan pada domain tempat ekspresi asal terdefinisi.</p>
@@ -2684,7 +2684,7 @@
   <p>seluruh fungsi real; domain alami dipakai kecuali dinyatakan berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup operasi fungsi; Bab 16 membandingkan dua fungsi pada masukan yang sama. Sumber: OpenStax, Intermediate Algebra 2e (2020), §10.1.</p>
+  <p>menutup operasi fungsi; Bab 16 membandingkan dua fungsi pada masukan yang sama. Sumber: OpenStax, College Algebra 2e (2021), §3.4.</p>
 
   </details>
 
@@ -2781,7 +2781,7 @@
   <p>gambar dibaca dengan skala yang dinyatakan; koordinat eksak diperoleh dari aturan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>melanjutkan titik potong sumbu Bab 3D menjadi perpotongan dua grafik. Sumber: OpenStax, College Algebra 2e (2021), §2.2.</p>
+  <p>melanjutkan titik potong sumbu Bab 3D menjadi perpotongan dua grafik. Sumber: OpenStax, College Algebra 2e (2021), §2.1.</p>
 
   </details>
 
@@ -2805,7 +2805,7 @@
   <p>selesaikan f−g=0 pada D_f∩D_g → hitung akar berbeda yang lolos → jumlah titik potong sama dengan jumlah masukan sah tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: parabola y = x² dan garis y = 4 berpotongan di dua titik (±2, 4), sedangkan y = x² + 1 dan y = 0 memiliki nol titik potong karena x² + 1 ≥ 1 untuk semua x ∈ ℝ; latihan: bandingkan dengan titik potong y = (x² − 1)/(x − 1) dan y = x + 1 pada domain bentuk pertama, serta jelaskan peran akar ganda pada y = (x − 1)² dan y = 0.</p>
+  <p>contoh terhitung: parabola y = x² dan garis y = 4 berpotongan di dua titik (±2, 4), sedangkan y = x² + 1 dan y = 0 memiliki nol titik potong karena x² + 1 ≥ 1 untuk semua x ∈ ℝ; latihan: bandingkan dengan titik potong y = (x² − 64)/(x − 8) dan y = x + 8 pada domain bentuk pertama, serta jelaskan peran akar ganda pada y = (x − 1)² dan y = 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>diskriminan hanya digunakan ketika selisihnya benar-benar kuadrat; grafik tidak dipakai untuk menyimpulkan nilai eksak.</p>
@@ -2908,7 +2908,7 @@
   <p>tidak menyusun ulang senarai tanda dari faktor; aturan paritas pangkat: Buku 04 Bab 7D. Data tanda tidak menentukan lokasi ekstrem atau satu grafik unik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai pembacaan grafik Bab 3; konstruksi tanda utama berada pada Buku 04 Bab 7C–7D. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
+  <p>memakai pembacaan grafik Bab 3; konstruksi tanda utama berada pada Buku 04 Bab 7C–7D. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -2962,7 +2962,7 @@
   <p>f(x) lebih dari g(x) ⇔ h(x)=f(x)−g(x) lebih dari 0 pada D_f∩D_g; prosedur: domain bersama → h → batas → senarai tanda per selang → interval solusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: pertidaksamaan x² ≤ 2x diubah menjadi x² − 2x = x(x − 2) ≤ 0, lalu uji titik pada tiga selang memberi penyelesaian [0, 2]; latihan: selesaikan x² − 1 lebih dari x − 1 serta √(x + 2) ≥ x − 1 (dengan syarat domain dan tanda), lalu baca selang grafik f lebih dari g bila keduanya berpotongan di x = 0 dan x = 2.</p>
+  <p>contoh terhitung: pertidaksamaan x² − 3 ≤ 2x diubah menjadi x² − 2x − 3 = (x − 3)(x + 1) ≤ 0, lalu uji titik pada tiga selang memberi penyelesaian [−1, 3]; latihan: selesaikan x² − 1 lebih dari x − 1 serta √(x + 2) ≥ x − 1 (dengan syarat domain dan tanda), lalu baca selang grafik f lebih dari g bila keduanya berpotongan di x = 0 dan x = 2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pertidaksamaan berlaku pada domain bersama saja; sketsa tanpa skala tidak menentukan batas eksak.</p>
@@ -2998,7 +2998,7 @@
   <p>data tanda atau grafik disediakan; konstruksi dari faktor merupakan materi Buku 04, tidak diulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup penggunaan tanda; Bab 18 memakai akar polinomial untuk menyusun sketsa grafik. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.8.</p>
+  <p>menutup penggunaan tanda; Bab 18 memakai akar polinomial untuk menyusun sketsa grafik. Sumber: OpenStax, College Algebra 2e (2021), §5.3.</p>
 
   </details>
 
@@ -3376,7 +3376,7 @@
   <p>domain → titik batas dan nol → arah/transformasi → nilai pendukung → sketsa → audit terhadap aturan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sketsa y = (x − 2)² − 3 membaca puncak (2, −3), potong-y (0, 1), dan potong-x (2 ± √3, 0) dengan ujung kedua sisi naik ke +∞; latihan: sketsa y = −(x + 1)³(x − 2)² beserta perilaku akarnya dan y = √((x − 1)/(x + 2)) pada dua komponen domainnya, lalu bedakan kesimpulan pasti vs tak pasti.</p>
+  <p>contoh terhitung: sketsa y = (x − 2)² − 3 membaca puncak (2, −3), potong-y (0, 1), dan potong-x (2 ± √3, 0) dengan ujung kedua sisi naik ke +∞; latihan: sketsa y = (x + 2)³(x − 1)² beserta perilaku akarnya dan y = √((x − 1)/(x + 2)) pada dua komponen domainnya, lalu bedakan kesimpulan pasti vs tak pasti.</p>
 
   <h4>Batas Cakupan</h4>
   <p>tanpa limit, turunan, atau analisis fungsi kompleks; skala gambar dinyatakan.</p>
