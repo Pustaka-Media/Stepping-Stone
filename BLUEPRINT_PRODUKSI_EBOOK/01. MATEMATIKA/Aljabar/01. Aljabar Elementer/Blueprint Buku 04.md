@@ -1782,7 +1782,7 @@
   <p>contoh terhitung: pada |2x + 1| ≥ |x − 2|, kedua ruas nonnegatif sehingga pengkuadratan aman memberi (2x + 1)² ≥ (x − 2)² → 3x² + 8x − 3 ≥ 0 → (3x − 1)(x + 3) ≥ 0, bersolusi (−∞, −3] ∪ [1/3, ∞); latihan: lima butir: |x − 2| kurang dari |x + 4|; |4x + 8| lebih dari 12; |2 − x| ≤ |3x + 1|; ||x + 1| − 3| kurang dari 2; |x − 6| kurang dari −2 (putuskan dulu).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>dua mutlak berhadapan pada latihan ini hanya bentuk polos; cakupan resmi paling banyak dua kemunculan nilai mutlak, termasuk dua yang berhadapan, dijumlahkan, atau bertumpuk. Tiga atau lebih di luar latihan wajib dan peta metode Bab 18A; perluasan mandiri cukup disebut memakai segmentasi serupa, tanpa contoh atau pembahasan wajib.</p>
+  <p>dua mutlak berhadapan pada latihan ini hanya bentuk polos; batas maksimal dua kemunculan nilai mutlak mengikuti ketentuan Bab 11B dan peta metode Bab 18A.</p>
 
   <h4>Keterkaitan</h4>
   <p>menutup mutlak murni; Bab 11 merangkainya dengan linear. Sumber: OpenStax, College Algebra 2e (2021), §2.7.</p>
@@ -2151,7 +2151,7 @@
   <p>Pembaca menjelaskan sistem pertidaksamaan sebagai irisan dan membayangkan penyaringannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>sistem = kumpulan syarat yang SEMUANYa wajib terpenuhi; irisan dua rentang = bagian yang sama; irisan selalu ≤ lebih luas dari tiap anggota (menyempit, tidak melebar); melukis dua garis bertumpuk → centang yang selaras; notasi {x |... dan...}; tiga wujud irisan: rentang biasa, titik tunggal, himpunan kosong.</p>
+  <p>sistem = kumpulan syarat yang SEMUANYA wajib terpenuhi; irisan dua rentang = bagian yang sama; irisan selalu merupakan himpunan bagian (⊆) dari tiap anggota (menyempit, tidak melebar); melukis dua garis bertumpuk → centang yang selaras; notasi {x |... dan...}; tiga wujud irisan: rentang biasa, titik tunggal, himpunan kosong.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>irisan — bagian yang dimiliki bersama; sistem pertidaksamaan — dua atau lebih syarat serentak.</p>
@@ -2374,7 +2374,7 @@
   <p>disjungsi — penghubung "atau"; gabungan setara; sifat melebar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>rumus: A ∪ B; sifat: A ⊆ A ∪ B dan B ⊆ A ∪ B; prosedur: baca penghubung → gabungkan → rapikan (sambung bila bersebelihan).</p>
+  <p>rumus: A ∪ B; sifat: A ⊆ A ∪ B dan B ⊆ A ∪ B; prosedur: baca penghubung → gabungkan → rapikan (sambung bila bersebelahan).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: penghubung "atau" pada {x ≤ −3 atau x ≥ 1} bermakna gabungan dua ekor terpisah (−∞, −3] ∪ [1, ∞); latihan: tulis gabungannya: {x | x kurang dari −2} atau {x | x lebih dari 2}; {x | x ≤ 1} atau {x | x ≥ 0} (apa hasil gabungan bila saling menutup); tulis sebagai satu rentang bila bisa.</p>
@@ -2655,7 +2655,7 @@
   <p>Pembaca mentranslasikan satu penyelesaian ke seluruh empat wujud secara konsisten.</p>
 
   <h4>Poin bahasan</h4>
-  <p>rantai: −2 kurang dari x ≤ 5; interval: (−2, 5]; himpunan: {x | −2 kurang dari x ≤ 5}; garis: bulat/bolong + arah; korespondensi tanda ↔ kurung (≤ → [], kurang dari → (, ujung terbuka); translasi dua arah termasuk dari interval ke rantai; memakai translasi sebagai pemeriksaan silang; mengapa titik ∞ tidak pernah pakai kurung.</p>
+  <p>rantai: −2 kurang dari x ≤ 5; interval: (−2, 5]; himpunan: {x | −2 kurang dari x ≤ 5}; garis: bulat/bolong + arah; korespondensi tanda ↔ kurung (≤ → [], kurang dari → (, ujung terbuka); translasi dua arah termasuk dari interval ke rantai; memakai translasi sebagai pemeriksaan silang; mengapa ∞ dan −∞ selalu memakai kurung biasa (bukan kurung siku), karena bukan bilangan real yang dapat dicapai.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>notasi interval — (a, b], [a, b), dst.; translasi empat wujud.</p>
@@ -2857,7 +2857,7 @@
   <p>contoh terhitung: pada pengerjaan −2x ≥ 10 yang keliru ditulis x ≥ −5, kesalahan terjadi karena lupa membalik arah tanda saat membagi dengan −2; hasil sahnya adalah x ≤ −5; latihan: putuskan dulu apakah langkah membalik tanda, baru selesaikan: −5x ≥ 10; 3 − x kurang dari 3 + x; −(2x − 1) lebih dari 7 (sebar tanda dulu atau alih seluruh ruas — mana yang lebih aman).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya operasi linear; pembalikkan tanda pada penyebut variabel dilarang dan dibahas Bab 8.</p>
+  <p>hanya operasi linear; pembalikan tanda pada penyebut variabel dilarang dan dibahas Bab 8.</p>
 
   <h4>Keterkaitan</h4>
   <p>rangkuman aturan Bab 1E, 3, dan 12B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §2.6.</p>
