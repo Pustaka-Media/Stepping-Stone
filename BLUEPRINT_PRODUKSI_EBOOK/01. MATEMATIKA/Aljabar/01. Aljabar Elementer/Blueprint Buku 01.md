@@ -180,7 +180,7 @@
   <p>istilah buku dan rumpun — satuan seri dengan cakupan sendiri; seluruh istilah teknis memakai ejaan baku seri (misalnya bilangan rasional, bukan campuran sinonim).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur memilih buku: baca judul → cocokkan dengan jenis persoalan → baca label Batas &amp; asumsi pada brief terkait.</p>
+  <p>prosedur memilih buku: baca judul → cocokkan dengan jenis persoalan → baca label Batas Cakupan pada brief terkait.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: Persoalan menyederhanakan 3(x + 2) → 3x + 6 ditangani di Buku 01 (manipulasi ekspresi), menyelesaikan 3x + 2 = 11 (x = 3) masuk Buku 03, menentukan akar polinomial masuk Buku 05, dan menggambar grafik y = x² − 1 masuk Buku 06. Latihan: Tentukan buku tujuan untuk: (a) menghitung |−7|, (b) menyederhanakan 2⁵ · 2³, dan (c) menyelesaikan 4k − 1 > 7.</p>
@@ -497,7 +497,7 @@
   <p>Pembaca menghitung gabungan dan irisan dua himpunan bilangan serta menuliskannya dengan notasi yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>∪ sebagai penggabungan seluruh anggota; ∪ sebagai penyatuan semua anggota; irisan hanya mengambil anggota yang dimiliki bersama; sifat hasil tetap himpunan, anggota tidak ditulis ganda.</p>
+  <p>∪ (gabungan) sebagai penyatuan seluruh anggota; ∩ (irisan) hanya mengambil anggota yang dimiliki bersama; sifat hasil tetap himpunan, anggota tidak ditulis ganda.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>A ∪ B — gabungan; A ∩ B — irisan; dibaca "gabungan A dan B", "irisan A dan B".</p>
@@ -627,7 +627,7 @@
   <p>makna a kurang dari b sebagai "a di kiri b pada garis bilangan"; ≤ dan ≥ termasuk kemungkinan sama dengan; ≠ sebagai pelengkap urutan; membalik tanda hanya pada langkah tertentu — bukan saat membaca pernyataan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p> kurang dari lebih kecil, lebih dari lebih besar, ≤ lebih kecil atau sama dengan, ≥ lebih besar atau sama dengan.</p>
+  <p> &lt; lebih kecil dari, &gt; lebih besar dari, ≤ lebih kecil atau sama dengan, ≥ lebih besar atau sama dengan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur bandingkan: tarik kedua bilangan (atau ubah ke bentuk yang mudah dibandingkan) → lihat siapa yang lebih kiri → tulis tanda yang sesuai.</p>
@@ -856,7 +856,7 @@
   <p>rumus: a + 0 = a; a · 1 = a; a + (−a) = 0; aturan tambahan: pembagian dengan 0 tidak terdefinisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 12 + 0 = 12 dan 5·1·(−3) = −3 memperlihatkan 0 dan 1 tidak mengubah hasil operasi; −(−7) = 7 sebab −7 + 7 = 0, jadi −7 adalah lawan dari 7; latihan: sederhanakan 9 + 0, 4·1·(−6), dan −(−11), lalu tentukan bilangan yang tidak punya lawan kali.</p>
+  <p>contoh terhitung: 12 + 0 = 12 dan 5·1·(−3) = 5·(−3) = −15 memperlihatkan 0 dan 1 tidak mengubah hasil operasi; −(−7) = 7 sebab −7 + 7 = 0, jadi −7 adalah lawan dari 7; latihan: sederhanakan 9 + 0, 4·1·(−6), dan −(−11), lalu tentukan bilangan yang tidak punya lawan kali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya penjumlahan dan perkalian real yang dibahas; struktur grup penuh menjadi milik buku teori grup.</p>
@@ -1052,7 +1052,7 @@
   <p>prosedur: tulis ulang pengurangan → kerjakan dari kiri satu langkah demi satu langkah → catat hasil tiap langkah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: −2·(3 − 5) + 4 = −2·(−2) + 4 = 4 + 4 = 8, dengan kurung dikerjakan sebelum perkalian; −3 + 8 − 5 + 2 = 2 dikerjakan berurutan dari kiri; latihan: hitung 6 − 10 + 4 − (−2) dan −4·(−3) + 5·(−2), lengkap dengan catatan langkah.</p>
+  <p>contoh terhitung: −3 + 8 − 5 + 2 = 5 − 5 + 2 = 2 dan 7 − (−4) − 9 = 7 + 4 − 9 = 2 dikerjakan berurutan dari kiri setelah mengganti pengurangan negatif; latihan: hitung 6 − 10 + 4 − (−2) dan −5 + 12 − (−3) − 8, lengkap dengan catatan langkah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>ekspresi hanya memuat penjumlahan dan pengurangan; perkalian masuk ketika distributif dibahas ulang di Bab 14.</p>
@@ -3037,7 +3037,7 @@
   <p>prosedur: pastikan bentuk ilmiah → banding n → bila sama, banding a → bila perlu, konversi ke bentuk standar untuk memastikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2,5 × 10² = 250 dan 6 × 10⁻³ = 0,006; latihan: bandingkan 3,2 × 10⁵ dengan 7,1 × 10⁴; bandingkan 4,8 × 10⁻³ dengan 2,5 × 10⁻⁴.</p>
+  <p>contoh terhitung: Bandingkan 2,5 × 10² dan 6 × 10⁻³: karena eksponen 2 > −3 pada faktor depan positif ternormalisasi, maka 2,5 × 10² > 6 × 10⁻³ (sesuai bentuk standarnya 250 > 0,006); untuk eksponen sama, 4,2 × 10⁵ > 3,9 × 10⁵ karena 4,2 > 3,9; latihan: bandingkan 3,2 × 10⁵ dengan 7,1 × 10⁴, lalu bandingkan 4,8 × 10⁻³ dengan 2,5 × 10⁻⁴.</p>
 
   <h4>Batas Cakupan</h4>
   <p>pembanding hanya pada besaran dengan faktor a bertanda sama; kasus campuran tanda mengikuti aturan urutan biasa.</p>
@@ -3097,7 +3097,7 @@
   <p>normalkan → bandingkan eksponen → bila sama bandingkan koefisien → periksa bentuk desimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 2,1×10⁻⁴ = 0,00021 dan 9,3×10⁻⁵ = 0,000093, sehingga 9,3×10⁻⁵ < 2,1×10⁻⁴ walau eksponennya tidak dapat langsung dibandingkan; menuju bentuk desimal membuat urutannya terlihat; latihan: urutkan 4,5×10⁻⁴, 0,00052, dan 3,9×10⁻³ dari yang terkecil; tulis semuanya sebagai desimal untuk verifikasi.</p>
+  <p>contoh terhitung: Bandingkan 2,1 × 10⁻⁴ dengan bentuk desimal 0,000093: ubah 0,000093 menjadi 9,3 × 10⁻⁵ (atau setarakan ke desimal 0,00021 dan 0,000093), sehingga terlihat 0,000093 < 2,1 × 10⁻⁴ sejalan dengan eksponen −5 < −4; latihan: urutkan 4,5×10⁻⁴, 0,00052, dan 3,9×10⁻³ dari yang terkecil; tulis semuanya sebagai desimal untuk verifikasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>hanya bilangan positif dan representasi; operasi pangkat terpusat pada Buku 02.</p>
@@ -3402,7 +3402,7 @@
   <p>Pembaca memilih istilah baku untuk pasangan sinonim yang beredar dan menjaga pemakaiannya konsisten dalam tulisannya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>pilihan konsisten: pecahan aljabar (bukan berganti-ganti pecahan aljabar), nilai mutlak (bukan berganti absolut), kebalikan bilangan untuk 1/a dan invers fungsi untuk f⁻¹; istilah kuadrat sempurna dan selisih kuadrat dibedakan sesuai objek.</p>
+  <p>pilihan konsisten: pecahan aljabar (bukan berganti-ganti fraksi aljabar), nilai mutlak (bukan berganti absolut), kebalikan bilangan untuk 1/a dan invers fungsi untuk f⁻¹; istilah kuadrat sempurna dan selisih kuadrat dibedakan sesuai objek.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>istilah tetap: bilangan asli, bilangan cacah, bilangan bulat, bilangan rasional, bilangan irasional, variabel, koefisien, konstanta, suku sejenis, nilai mutlak, pecahan aljabar, kuadrat sempurna, selisih kuadrat, kebalikan bilangan, invers fungsi.</p>
@@ -3435,7 +3435,7 @@
   <p>Buku 02 pangkat, akar, identitas khas; Buku 03 persamaan linear-kuadrat-pangkat-n; Buku 04 pertidaksamaan; Buku 05 polinomial sebagai objek; Buku 06 fungsi aljabar; geometri sekolah → cabang Geometri; trigonometri → cabang Trigonometri.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>rumpun — kelompok buku dengan wilayah materi saling bersambung; batas antar buku dibaca dari label Batas &amp; asumsi brief terkait.</p>
+  <p>rumpun — kelompok buku dengan wilayah materi saling bersambung; batas antar buku dibaca dari label Batas Cakupan brief terkait.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur memilih buku: kenali jenis persoalan → cocokkan peta → konfirmasi dengan judul bab target.</p>
@@ -3501,7 +3501,7 @@
   <p>prosedur situasi: petakan ketentuan → tulis ekspresi → sederhanakan → substitusi &amp; evaluasi → cek estimasi → catat rujukan bila ada bagian di luar cakupan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: untuk P(x) = x² − 5x + 6, nilai P(2) = 4 − 10 + 6 = 0, jadi (x − 2) faktor dari P; latihan: satu situasi kas (penerimaan, pengeluaran, dan sisa dengan ketentuan majemuk): tulis ekspresi sisa uang, sederhanakan, evaluasi untuk dua saldo awal berbeda (satu positif, satu negatif), lalu daftarkan bagian yang butuh Buku 03 bila diminta menemukan saldo yang membuat sisa nol.</p>
+  <p>contoh terhitung: untuk Dari situasi kas 2(s − 15) + (s + 40), penyederhanaan memberi 3s + 10; evaluasi untuk s = 20 menghasilkan 70 (masuk akal terhadap estimasi 3·20 + 10 = 70), dan untuk s = −10 menghasilkan −20; bagian mencari nilai s agar 3s + 10 = 0 diserahkan ke Buku 03. Latihan: Untuk ekspresi saldo 4(k − 5) − (k − 12), sederhanakan, evaluasi untuk k = 8 dan k = −2, periksa dengan estimasi, lalu tandai bagian mana yang butuh Buku 03 bila sisa diminta nol.</p>
 
   <h4>Batas Cakupan</h4>
   <p>situasi diselesaikan sampai batas yang bisa ditulis dan dievaluasi; penemuan nilai khusus dirujuk ke persamaan Buku 03.</p>
