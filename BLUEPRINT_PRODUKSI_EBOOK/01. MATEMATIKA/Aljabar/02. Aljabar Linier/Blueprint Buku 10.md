@@ -373,7 +373,7 @@
   <p>Tulis setiap bilangan dalam bentuk a+bi, lalu kelompokkan suku real dan imajiner. Samakan komponen sejenis, selesaikan sistem real, dan periksa hasilnya pada persamaan awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: tentukan x,y∈ℝ jika (2x−y)+i(x+3y)=7+11i. Langkah 1: samakan bagian real sehingga 2x−y=7. Langkah 2: samakan bagian imajiner sehingga x+3y=11; dari dua persamaan diperoleh x=4 dan y=1. Hasil akhir: (x,y)=(4,1). Verifikasi: 8−1=7 dan 4+3=11. Latihan: tentukan u,v∈ℝ jika (u+2v)+i(3u−v)=1+7i.</p>
+  <p>Contoh terhitung: tentukan x,y∈ℝ jika (2x−y)+i(2x+3y)=7+11i. Langkah 1: samakan bagian real sehingga 2x−y=7. Langkah 2: samakan bagian imajiner sehingga 2x+3y=11; dari dua persamaan diperoleh x=4 dan y=1. Hasil akhir: (x,y)=(4,1). Verifikasi: 8−1=7 dan 8+3=11. Latihan: tentukan u,v∈ℝ jika (u+2v)+i(3u−v)=1+7i.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Variabel yang dicari diasumsikan real; persamaan kompleks diubah menjadi sistem, bukan diselesaikan dengan membandingkan modulus saja.</p>
@@ -1936,7 +1936,7 @@
   <p>Tentukan domain terbuka yang sedang dibahas, lalu periksa keberadaan turunan pada setiap titiknya. Jangan menyimpulkan holomorfisitas lingkungan hanya dari limit di satu titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: ambil f(z)=|z|²=zz̄ dan uji di a=0. Langkah 1: untuk h≠0, kuosien [f(h)−f(0)]/h=|h|²/h=h̄. Langkah 2: ketika h→0, h̄→0. Hasil akhir: f′(0)=0, tetapi f tidak holomorf pada lingkungan 0. Verifikasi: di a≠0, kuosiennya ā+h̄, sehingga limit bergantung pada a dan tidak sama untuk semua arah. Latihan: tentukan titik tempat f terdiferensial.</p>
+  <p>Contoh terhitung: ambil f(z)=|z|²=zz̄ dan uji di a=0. Langkah 1: untuk h≠0, kuosien [f(h)−f(0)]/h=|h|²/h=h̄. Langkah 2: ketika h→0, h̄→0. Hasil akhir: f′(0)=0, tetapi f tidak holomorf pada lingkungan 0. Verifikasi: di a≠0, kuosiennya ā+a(h̄/h)+h̄, sehingga suku a(h̄/h) membuat limit bergantung pada arah h dan tidak ada untuk a≠0. Latihan: tentukan titik tempat f terdiferensial.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh ini membedakan sifat satu titik dari sifat pada domain; kesetaraan holomorfisitas dan analitisitas dibahas pada bab deret.</p>
@@ -3035,7 +3035,7 @@
   <p>Pastikan f holomorf di sekitar kurva kecuali singularitas terisolasi di dalamnya. Daftar residu interior, jumlahkan, lalu kalikan hasilnya dengan 2πi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: hitung ∮|z|=1 dz/[z(z−2)] dengan orientasi positif. Langkah 1: singularitas z=0 berada di dalam lingkaran, sedangkan z=2 berada di luar. Langkah 2: Res(f,0)=lim z→0 z/[z(z−2)]=−1/2. Hasil akhir: integral=2πi(−1/2)=−πi. Verifikasi: pada lingkaran, 1/[z(z−2)]=−Σₙ₌₀∞zⁿ/2ⁿ⁺¹; hanya suku z⁻¹ berintegral tak nol. Latihan: hitung ∮|z|=1 dz/[z(z−3)].</p>
+  <p>Contoh terhitung: hitung ∮|z|=1 dz/[z(z−2)] dengan orientasi positif. Langkah 1: singularitas z=0 berada di dalam lingkaran, sedangkan z=2 berada di luar. Langkah 2: Res(f,0)=lim z→0 z/[z(z−2)]=−1/2. Hasil akhir: integral=2πi(−1/2)=−πi. Verifikasi: pada lingkaran, 1/[z(z−2)]=−Σₙ₌₀∞zⁿ⁻¹/2ⁿ⁺¹; hanya suku z⁻¹ berintegral tak nol. Latihan: hitung ∮|z|=1 dz/[z(z−3)].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teorema digunakan untuk kurva tertutup sederhana berorientasi positif yang tidak memuat singularitas pada lintasannya.</p>
@@ -3416,7 +3416,7 @@
   <p>Tentukan domain cabang terlebih dahulu, lalu hitung modulus dan Arg setiap input. Evaluasi kedua ruas secara terpisah dan bandingkan hasilnya tanpa memakai titik pada cut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: ambil z=e^(3πi/4), yang berada dalam domain utama. Langkah 1: z²=e^(3πi/2)=−i, sehingga Arg(z²)=−π/2. Langkah 2: √(z²)=e^(−πi/4), sedangkan z=e^(3πi/4). Hasil akhir: √(z²)=−z≠z. Verifikasi: Log(z²)=−πi/2, tetapi 2Log z=3πi/2. Latihan: uji √(w²)=w untuk w=e^(πi/3).</p>
+  <p>Contoh terhitung: audit klaim √(z²)=z pada cabang utama dengan mengambil z=e^(−3πi/4). Langkah 1: kuadratkan sehingga z²=e^(−3πi/2)=i, yang memiliki argumen utama π/2. Langkah 2: akar utama memberi √(z²)=e^(πi/4)=−e^(−3πi/4)=−z. Hasil akhir: √(z²)=−z≠z, membuktikan klaim salah. Verifikasi: −3π/4 berada dalam (−π,π], tetapi 2(−3π/4)=−3π/2 keluar dari selang utama. Latihan: audit Log(e^z)=z untuk z=1+2πi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya cabang utama pada bidang bercabang yang dinyatakan; nilai pada cut dan kelanjutan cabang tidak dibahas.</p>
