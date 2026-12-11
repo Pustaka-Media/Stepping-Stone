@@ -1,0 +1,58 @@
+name: Auditor AI (Gemini 4 Hydrogen)
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "BLUEPRINT_PRODUKSI_EBOOK/**/*.md"
+  workflow_dispatch:
+    inputs:
+      file_path:
+        description: "Jalur berkas Blueprint target (opsional)"
+        required: false
+        type: string
+      pr_number:
+        description: "Nomor PR tujuan komentar audit (opsional)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  audit-gemini-4-hydrogen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Siapkan Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Jalankan Auditor AI (Gemini 4 Hydrogen)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          INPUT_FILE_PATH: ${{ github.event.inputs.file_path }}
+          INPUT_PR_NUMBER: ${{ github.event.inputs.pr_number }}
+          GEMINI_API_KEY_01: ${{ secrets.GEMINI_API_KEY_01 }}
+          GEMINI_API_KEY_02: ${{ secrets.GEMINI_API_KEY_02 }}
+          GEMINI_API_KEY_03: ${{ secrets.GEMINI_API_KEY_03 }}
+          GEMINI_API_KEY_04: ${{ secrets.GEMINI_API_KEY_04 }}
+          GEMINI_API_KEY_05: ${{ secrets.GEMINI_API_KEY_05 }}
+          GEMINI_API_KEY_06: ${{ secrets.GEMINI_API_KEY_06 }}
+          GEMINI_API_KEY_07: ${{ secrets.GEMINI_API_KEY_07 }}
+          GEMINI_API_KEY_08: ${{ secrets.GEMINI_API_KEY_08 }}
+          GEMINI_API_KEY_09: ${{ secrets.GEMINI_API_KEY_09 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+          GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 }}
+          GEMINI_API_KEY_12: ${{ secrets.GEMINI_API_KEY_12 }}
+          GEMINI_API_KEY_13: ${{ secrets.GEMINI_API_KEY_13 }}
+          GEMINI_API_KEY_14: ${{ secrets.GEMINI_API_KEY_14 }}
+          GEMINI_API_KEY_15: ${{ secrets.GEMINI_API_KEY_15 }}
+        run: python3 .github/workflows/auditor_ai.py
