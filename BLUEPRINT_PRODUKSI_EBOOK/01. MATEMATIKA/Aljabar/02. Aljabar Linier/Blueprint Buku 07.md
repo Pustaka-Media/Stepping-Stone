@@ -33,7 +33,7 @@
 <p>Pembahasan menggunakan skalar real dan menguji linearitas hanya terhadap variabel yang disebutkan. Koefisien berparameter tetap diperbolehkan; analisis kasus berdasarkan nilai parameter tidak dibahas.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pembedaan variabel dan parameter mendasari pembacaan koefisien pada subbab B serta sistem berparameter pada Bab 12. Bentuk persamaan ini menyiapkan penyusunan sistem pada Bab 4. Sumber: Gilbert Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1.</p>
+<p>Pembedaan variabel dan parameter mendasari pembacaan koefisien pada subbab B serta sistem berparameter pada Bab 12. Bentuk persamaan ini menyiapkan penyusunan sistem pada Bab 4. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1.</p>
 
 </details>
 
@@ -63,7 +63,7 @@
 <p>Pengurutan hanya menetapkan posisi koefisien, bukan menukar identitas variabel. Subbab ini membahas representasi, bukan operasi baris atau penyelesaian sistem. Setiap baris harus memiliki jumlah entri yang sama.</p>
 
 <h4>Keterkaitan</h4>
-<p>Urutan ini menjadi acuan kolom matriks diperbesar pada Bab 4, komponen jawaban pada Bab 6D, dan masukan eliminasi pada Bab 5. Sumber: Gilbert Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1.</p>
+<p>Urutan ini menjadi acuan kolom matriks diperbesar pada Bab 4, komponen jawaban pada Bab 6D, dan masukan eliminasi pada Bab 5. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1.</p>
 
 </details>
 
@@ -93,7 +93,7 @@
 <p>Subbab ini menguji kandidat yang diberikan, bukan mencari seluruh himpunan solusi. Satu kandidat sah tidak membuktikan keunikan; kandidat yang gagal tidak membuktikan sistem tidak memiliki solusi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Substitusi dapat memeriksa hasil eliminasi pada Bab 5 dan mengaudit jawaban pada Bab 18F. Tafsir solusi sebagai vektor menyiapkan bentuk matriks sistem pada Bab 4. Sumber: Gilbert Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1.</p>
+<p>Substitusi dapat memeriksa hasil eliminasi pada Bab 5 dan mengaudit jawaban pada Bab 18F. Tafsir solusi sebagai vektor menyiapkan bentuk matriks sistem pada Bab 4. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1.</p>
 
 </details>
 
@@ -123,7 +123,7 @@
 <p>Subbab ini memakai saksi dan kontradiksi sebagai kriteria dasar, bukan prosedur umum untuk setiap sistem. Tidak adanya kontradiksi yang langsung terlihat bukan bukti konsistensi. Banyaknya solusi dibedakan dari keberadaan solusi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Kontradiksi menjadi baris kontradiksi pada Bab 4E dan kriteria rank pada Bab 10B. Eliminasi pada Bab 5 menyediakan prosedur untuk mencari kontradiksi atau menentukan keberadaan solusi. Sumber: Gilbert Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.2.</p>
+<p>Kontradiksi menjadi baris kontradiksi pada Bab 4E dan kriteria rank pada Bab 10B. Eliminasi pada Bab 5 menyediakan prosedur untuk mencari kontradiksi atau menentukan keberadaan solusi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2.</p>
 
 </details>
 
@@ -153,7 +153,7 @@
 <p>Ukuran m × n tidak cukup untuk menentukan rank, konsistensi, atau banyaknya solusi. Penentuan kendala bebas secara sistematis memerlukan eliminasi atau konsep rank. Contoh menunjukkan bahwa jumlah persamaan yang sama tidak menjamin perilaku solusi yang sama.</p>
 
 <h4>Keterkaitan</h4>
-<p>Redundansi mendapat tafsir geometris pada Bab 2D dan ukuran aljabar melalui rank pada Bab 10A. Hubungan variabel, kendala independen, dan solusi dikembangkan melalui eliminasi pada Bab 5. Sumber: Gilbert Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.2.</p>
+<p>Redundansi mendapat tafsir geometris pada Bab 2D dan ukuran aljabar melalui rank pada Bab 10A. Hubungan variabel, kendala independen, dan solusi dikembangkan melalui eliminasi pada Bab 5. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2.</p>
 
 </details>
 
@@ -189,7 +189,7 @@
 <p>Koordinat eksak ditentukan dengan aljabar, bukan dari gambar. Fokusnya dua garis yang berpotongan di satu titik; garis sejajar dan berhimpit dibahas pada subbab berikutnya.</p>
 
 <h4>Keterkaitan</h4>
-<p>Kasus ini merupakan solusi tunggal dalam klasifikasi rank dan konsistensi (Bab 10C). Eliminasi menjadi dasar operasi baris (Bab 3), sedangkan keterkaitan solusi dengan kombinasi kolom dibahas pada Bab 11. Sumber: Strang §2.1–§2.2; Lay §1.1–§1.2.</p>
+<p>Kasus ini merupakan solusi tunggal dalam klasifikasi rank dan konsistensi (Bab 10C). Eliminasi menjadi dasar operasi baris (Bab 3), sedangkan keterkaitan solusi dengan kombinasi kolom dibahas pada Bab 11. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 
 </details>
 
@@ -219,7 +219,7 @@
 <p>Jangan membagi dengan koefisien yang nol; garis vertikal tetap tercakup. Klasifikasi ini berdasarkan persamaan, bukan pengukuran kemiringan pada gambar.</p>
 
 <h4>Keterkaitan</h4>
-<p>Hasil 0=0 dan 0=d, d ≠ 0, memperkenalkan konsistensi sistem (Bab 10C) dan tafsir baris inkonsisten dalam bentuk eselon (Bab 4E). Operasi yang menghasilkan bentuk tersebut dipelajari pada Bab 3. Sumber: Strang §2.1–§2.2; Lay §1.1–§1.2.</p>
+<p>Hasil 0=0 dan 0=d, d ≠ 0, memperkenalkan konsistensi sistem (Bab 10C) dan tafsir baris inkonsisten dalam bentuk eselon (Bab 4E). Operasi yang menghasilkan bentuk tersebut dipelajari pada Bab 3. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 
 </details>
 
@@ -249,7 +249,7 @@
 <p>Fokusnya dua bidang independen yang beririsan pada garis. Teori normal dan hasil kali silang, serta kasus bidang berhimpit atau sejajar berbeda, tidak dibahas.</p>
 
 <h4>Keterkaitan</h4>
-<p>Parameter pada garis menunjukkan variabel bebas dalam sistem dengan tak hingga banyak solusi (Bab 10C). Eliminasi untuk memperoleh bentuk parametrik memakai operasi baris (Bab 3); hubungan solusi dengan kolom dibahas pada Bab 11. Sumber: Strang §2.1–§2.2; Lay §1.1–§1.2.</p>
+<p>Parameter pada garis menunjukkan variabel bebas dalam sistem dengan tak hingga banyak solusi (Bab 10C). Eliminasi untuk memperoleh bentuk parametrik memakai operasi baris (Bab 3); hubungan solusi dengan kolom dibahas pada Bab 11. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 
 </details>
 
@@ -279,7 +279,7 @@
 <p>Redundansi tidak berarti sistem kosong atau semua persamaan identik. Fokusnya persamaan ketiga yang mengikuti dua kendala; kasus irisan berupa satu titik atau himpunan kosong tidak dibahas.</p>
 
 <h4>Keterkaitan</h4>
-<p>Kendala turunan menjelaskan mengapa jumlah persamaan tidak selalu sama dengan jumlah kendala independen. Eliminasi untuk mendeteksi ketergantungan dibahas pada Bab 3, konsistensi dan rank pada Bab 10C, serta kombinasi kolom pada Bab 11. Sumber: Strang §2.1–§2.2; Lay §1.1–§1.2.</p>
+<p>Kendala turunan menjelaskan mengapa jumlah persamaan tidak selalu sama dengan jumlah kendala independen. Eliminasi untuk mendeteksi ketergantungan dibahas pada Bab 3, konsistensi dan rank pada Bab 10C, serta kombinasi kolom pada Bab 11. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 
 </details>
 
@@ -309,7 +309,7 @@
 <p>Tidak setiap persamaan linear menyatakan garis atau bidang. Pembahasan ini terbatas pada koefisien variabel yang semuanya nol dan dampaknya terhadap solusi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Kasus 0=0 dan 0=c, c ≠ 0, memberi tafsir geometris baris nol: yang pertama tidak menambah kendala, sedangkan yang kedua menunjukkan ketidakkonsistenan. Bentuk eselon dan baris inkonsisten dibahas pada Bab 4E; konsistensi sistem dibahas pada Bab 10C. Sumber: Strang §2.1–§2.2; Lay §1.1–§1.2.</p>
+<p>Kasus 0=0 dan 0=c, c ≠ 0, memberi tafsir geometris baris nol: yang pertama tidak menambah kendala, sedangkan yang kedua menunjukkan ketidakkonsistenan. Bentuk eselon dan baris inkonsisten dibahas pada Bab 4E; konsistensi sistem dibahas pada Bab 10C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 
 </details>
 
@@ -337,7 +337,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pertukaran baris hanya mengubah urutan persamaan. Pertukaran kolom dapat mengubah koefisien variabel berlabel tetap. Strategi pemilihan pivot dibahas kemudian.</p>
 <h4>Keterkaitan</h4>
-<p>Pertukaran baris berguna saat calon pivot bernilai nol. Kesamaan himpunan solusi menjadi dasar eliminasi. Sumber: Strang §2.2–§2.3; Lay §1.1–§1.2.</p>
+<p>Pertukaran baris berguna saat calon pivot bernilai nol. Kesamaan himpunan solusi menjadi dasar eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -358,7 +358,7 @@
 <h4>Batas Cakupan</h4>
 <p>Skalar boleh positif, negatif, bulat, atau pecahan, tetapi harus tak nol. Skalakan seluruh baris, bukan satu koefisien saja.</p>
 <h4>Keterkaitan</h4>
-<p>Larangan membagi dengan nol penting saat parameter menentukan sahnya langkah eliminasi. Sumber: Strang §2.2–§2.3; Lay §1.1–§1.2.</p>
+<p>Larangan membagi dengan nol penting saat parameter menentukan sahnya langkah eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -379,7 +379,7 @@
 <h4>Batas Cakupan</h4>
 <p>Untuk i ≠ j, operasi selalu reversibel. Jika i = j, hasilnya (1 + c)Rᵢ dan tidak reversibel saat c = −1. Penskalaan baris berbeda dan mensyaratkan c ≠ 0.</p>
 <h4>Keterkaitan</h4>
-<p>Pemilihan kelipatan baris untuk meniadakan entri menjadi langkah sistematis eliminasi. Sumber: Strang §2.2–§2.3; Lay §1.1–§1.2.</p>
+<p>Pemilihan kelipatan baris untuk meniadakan entri menjadi langkah sistematis eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -400,7 +400,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokusnya membaca persamaan dari matriks diperluas, bukan merepresentasikan operasi dengan matriks elementer. Garis pemisah [A | b] tidak membatasi operasi baris.</p>
 <h4>Keterkaitan</h4>
-<p>Memperbarui ruas kanan dengan benar penting dalam setiap jejak eliminasi. Sumber: Strang §2.2–§2.3; Lay §1.1–§1.2.</p>
+<p>Memperbarui ruas kanan dengan benar penting dalam setiap jejak eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -421,7 +421,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bukti berlaku untuk operasi reversibel. Memeriksa beberapa tupel tidak menggantikan argumen yang berlaku bagi setiap solusi.</p>
 <h4>Keterkaitan</h4>
-<p>Kesetaraan sistem menjamin eliminasi mempertahankan semua solusi. Sumber: Strang §2.2–§2.3; Lay §1.1–§1.2.</p>
+<p>Kesetaraan sistem menjamin eliminasi mempertahankan semua solusi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -442,7 +442,7 @@
 <h4>Batas Cakupan</h4>
 <p>Metode utama memakai operasi baris elementer. Subbab ini membedakan makna pertukaran kolom tanpa mengembangkan teori transformasi kolom.</p>
 <h4>Keterkaitan</h4>
-<p>Makna kolom mengikuti urutan variabel yang ditetapkan. Sumber: Strang §2.2–§2.3; Lay §1.1–§1.2.</p>
+<p>Makna kolom mengikuti urutan variabel yang ditetapkan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 </details>
 <details>
@@ -467,7 +467,7 @@
 <h4>Batas Cakupan</h4>
 <p>Matriks menyimpan koefisien dan konstanta. Bagian ini membahas pembentukan dan ukuran; operasi baris serta himpunan solusi dibahas kemudian.</p>
 <h4>Keterkaitan</h4>
-<p>Ukuran A menunjukkan Ax menerima vektor di ℝⁿ dan menghasilkan vektor di ℝᵐ, landasan transformasi linear (Bab 11A). Ax=b menjadi landasan operasi baris (Bab 5). Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §1.1, §2.1; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Ukuran A menunjukkan Ax menerima vektor di ℝⁿ dan menghasilkan vektor di ℝᵐ, landasan transformasi linear (Bab 11A). Ax=b menjadi landasan operasi baris (Bab 5). Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §1.1, §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -487,7 +487,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemimpin di kolom konstanta bukan variabel baru; baris itu membuat sistem tidak konsisten. Banyaknya solusi dan kriteria konsistensi dibahas bersama rank dan ruang solusi.</p>
 <h4>Keterkaitan</h4>
-<p>Pemindaian seluruh baris mendukung pembacaan hasil eliminasi. Pivot pada kolom konstanta menjelaskan kemungkinan rank matriks diperbesar melebihi rank matriks koefisien (Bab 10B). Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Pemindaian seluruh baris mendukung pembacaan hasil eliminasi. Pivot pada kolom konstanta menjelaskan kemungkinan rank matriks diperbesar melebihi rank matriks koefisien (Bab 10B). Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -507,7 +507,7 @@
 <h4>Batas Cakupan</h4>
 <p>REF tidak mewajibkan pivot 1 ataupun nol di atas pivot. Eliminasi maju dapat berhenti pada REF; eliminasi balik dapat menghasilkan RREF.</p>
 <h4>Keterkaitan</h4>
-<p>REF lazim dihasilkan eliminasi Gauss (Bab 5) dan dapat dilanjutkan dengan eliminasi balik (Bab 6A); RREF memudahkan pembacaan solusi. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>REF lazim dihasilkan eliminasi Gauss (Bab 5) dan dapat dilanjutkan dengan eliminasi balik (Bab 6A); RREF memudahkan pembacaan solusi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -527,7 +527,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kolom nol pertama tidak berarti sistem tanpa solusi; konsistensi ditentukan dengan memeriksa baris berkoefisien nol dan konstanta tak nol.</p>
 <h4>Keterkaitan</h4>
-<p>Kolom variabel tanpa pivot menjadi variabel bebas dalam parameterisasi solusi jika sistem konsisten (Bab 7A). Melewati kolom untuk mencari pivot berikutnya merupakan bagian eliminasi Gauss (Bab 5). Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2, §1.5.</p>
+<p>Kolom variabel tanpa pivot menjadi variabel bebas dalam parameterisasi solusi jika sistem konsisten (Bab 7A). Melewati kolom untuk mencari pivot berikutnya merupakan bagian eliminasi Gauss (Bab 5). Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 <details>
@@ -547,7 +547,7 @@
 <h4>Batas Cakupan</h4>
 <p>Baris kontradiksi membuat seluruh sistem tidak mempunyai solusi, meskipun baris lain menyisakan variabel bebas. Dimensi ruang solusi dan parameterisasi lengkap dibahas tersendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Periksa kontradiksi sebelum menghitung parameter (Bab 10D) dan saat mengaudit konsistensi (Bab 18C). Kriterianya berkaitan dengan perbandingan rank A dan [A | b] (Bab 10B). Sumber: Strang, edisi ke-5 (2016), §2.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2, §1.5.</p>
+<p>Periksa kontradiksi sebelum menghitung parameter (Bab 10D) dan saat mengaudit konsistensi (Bab 18C). Kriterianya berkaitan dengan perbandingan rank A dan [A | b] (Bab 10B). Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 </details>
@@ -564,7 +564,7 @@
 <h4>Poin bahasan</h4>
 <p>Calon pivot berada pada perpotongan baris dan kolom aktif. Jika nol, periksa baris di bawahnya pada kolom yang sama. Jika semua nol, lanjutkan ke kolom koefisien berikutnya. Pertukaran baris mempertahankan solusi; pertukaran kolom mengubah urutan variabel. Pertahankan pecahan eksak.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada matriks augmented [A | b], pivot ialah p = aᵢⱼ ≠ 0. Rᵢ ↔ Rₖ menyatakan pertukaran baris i dan k. Kolom konstanta bukan kolom pivot variabel.</p>
+<p>Pada matriks diperbesar [A | b], pivot ialah p = aᵢⱼ ≠ 0. Rᵢ ↔ Rₖ menyatakan pertukaran baris i dan k. Kolom konstanta bukan kolom pivot variabel.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa aᵢⱼ. Jika tak nol, tetapkan p = aᵢⱼ. Jika nol, cari k &gt; i dengan aₖⱼ ≠ 0 dan lakukan Rᵢ ↔ Rₖ. Jika tidak ada, jangan membagi dengan nol; lanjutkan ke kolom koefisien berikutnya. Catat pertukaran; jangan menukar kolom.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -572,7 +572,7 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas pivot dalam eliminasi eksak; pivot parsial untuk mengurangi galat pembulatan dibahas pada bab numerik. Kolom tanpa entri tak nol pada baris tersedia dilewati.</p>
 <h4>Keterkaitan</h4>
-<p>Pertukaran baris ialah operasi elementer (Bab 3A). Sistem berparameter yang memerlukan pertukaran dibahas pada Bab 12E. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2; Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2.</p>
+<p>Pertukaran baris ialah operasi elementer (Bab 3A). Sistem berparameter yang memerlukan pertukaran dibahas pada Bab 12E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2.</p>
 </details>
 
 <details>
@@ -592,7 +592,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hitungan memakai aritmetika eksak; pembulatan dan analisis galat tidak dibahas. Operasi diterapkan pada seluruh baris, bukan hanya kolom pivot.</p>
 <h4>Keterkaitan</h4>
-<p>Operasi baris elementer dapat dibalik (Bab 3C); eliminasi berulang pada blok tersisa dibahas pada Bab 5C. Sumber: Strang, edisi ke-5 (2016), §2.2; Lay, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Operasi baris elementer dapat dibalik (Bab 3C); eliminasi berulang pada blok tersisa dibahas pada Bab 5C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -612,7 +612,7 @@
 <h4>Batas Cakupan</h4>
 <p>Eliminasi tidak selalu menghasilkan pivot pada setiap variabel. Dapat muncul baris nol, variabel bebas, atau baris yang menunjukkan ketidakkonsistenan; penentuan seluruh himpunan solusi dibahas pada topik konsistensi dan ruang solusi.</p>
 <h4>Keterkaitan</h4>
-<p>Proses ini menerapkan bentuk eselon pada Bab 4C dan menyiapkan substitusi balik pada Bab 5D. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Proses ini menerapkan bentuk eselon pada Bab 4C dan menyiapkan substitusi balik pada Bab 5D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -632,7 +632,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus pembagian langsung berlaku untuk pivot tak nol. Jika ada variabel bebas, nyatakan variabel pivot sebagai fungsi parameter; jangan menetapkan nilai variabel bebas tanpa syarat tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Substitusi balik mengikuti eliminasi maju pada Bab 5C. Periksa kandidat pada sistem asal seperti dibahas pada Bab 5E. Sumber: Strang, edisi ke-5 (2016), §2.2; Lay, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Substitusi balik mengikuti eliminasi maju pada Bab 5C. Periksa kandidat pada sistem asal seperti dibahas pada Bab 5E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -652,7 +652,7 @@
 <h4>Batas Cakupan</h4>
 <p>Residu nol membuktikan kandidat memenuhi sistem, bukan bahwa solusi tunggal atau seluruh solusi ditemukan. Kelengkapan ditentukan dari hasil eliminasi, variabel pivot, dan variabel bebas.</p>
 <h4>Keterkaitan</h4>
-<p>Uji substitusi menerapkan pemeriksaan tupel solusi pada Bab 1C dan digunakan kembali pada Bab 19A. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.2; Lay, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Uji substitusi menerapkan pemeriksaan tupel solusi pada Bab 1C dan digunakan kembali pada Bab 19A. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -664,15 +664,15 @@
 <h4>Poin bahasan</h4>
 <p>Pilihan pivot dan pertukaran baris dapat mengubah koefisien antara serta pecahan. Operasi baris elementer mempertahankan solusi. REF tidak harus tunggal, sedangkan RREF suatu matriks tunggal. Bandingkan jejak dan hasil akhir; pengaruh pivot terhadap galat pembulatan ialah persoalan numerik.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dua matriks augmented ekuivalen baris jika salah satunya diperoleh dari yang lain melalui operasi baris elementer; keduanya memiliki himpunan solusi sama. REF dapat berbeda menurut urutan operasi, sedangkan RREF suatu matriks bersifat tunggal.</p>
+<p>Dua matriks diperbesar ekuivalen baris jika salah satunya diperoleh dari yang lain melalui operasi baris elementer; keduanya memiliki himpunan solusi sama. REF dapat berbeda menurut urutan operasi, sedangkan RREF suatu matriks bersifat tunggal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Mulai dari matriks augmented sama. Pilih dua urutan eliminasi yang sah, misalnya dengan pertukaran baris. Catat operasi dan pastikan pivot tak nol. Lanjutkan hingga sistem dapat diselesaikan, lalu bandingkan himpunan solusi. Jika bentuk antara berbeda, gunakan ekuivalensi baris dan substitusi balik untuk memeriksa hasil.</p>
+<p>Mulai dari matriks diperbesar sama. Pilih dua urutan eliminasi yang sah, misalnya dengan pertukaran baris. Catat operasi dan pastikan pivot tak nol. Lanjutkan hingga sistem dapat diselesaikan, lalu bandingkan himpunan solusi. Jika bentuk antara berbeda, gunakan ekuivalensi baris dan substitusi balik untuk memeriksa hasil.</p>
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh terhitung:</strong> Bandingkan eliminasi untuk 3x + y = 7 dan x + 2y = 4. Dengan baris pertama sebagai pivot, [[3, 1 | 7], [1, 2 | 4]] menjadi [[3, 1 | 7], [0, 5/3 | 5/3]] melalui R₂ ← R₂ − (1/3)R₁. Maka y = 1 dan x = 2. Dengan baris kedua sebagai pivot, tukar baris menjadi [[1, 2 | 4], [3, 1 | 7]], lalu R₂ ← R₂ − 3R₁ menghasilkan [[1, 2 | 4], [0, −5 | −5]]. Maka y = 1 dan x = 2. Jawaban akhir kedua jalur: (x, y) = (2, 1). Pemeriksaan: 3(2) + 1 = 7 dan 2 + 2(1) = 4.<br><strong>Latihan:</strong> Untuk 2p + q = 8 dan p − 3q = −7, selesaikan dengan dua pilihan baris pivot pertama yang berbeda. Catat matriks antara dan bandingkan solusi akhir.</p>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan memakai aljabar eksak. Faktorisasi LU serta pengaruh pemilihan pivot terhadap stabilitas, pembulatan, dan galat komputasi tidak dibahas terperinci.</p>
 <h4>Keterkaitan</h4>
-<p>Perbedaan REF dikontraskan dengan keunikan RREF pada Bab 6E. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Perbedaan REF dikontraskan dengan keunikan RREF pada Bab 6E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 </details>
 <details>
@@ -697,7 +697,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pivot satu tidak diwajibkan dalam REF, tetapi setiap pivot RREF harus satu. Normalisasi saja belum menghasilkan RREF: entri lain pada kolom pivot perlu dihilangkan dan urutan baris tetap diperiksa.</p>
 <h4>Keterkaitan</h4>
-<p>Operasi skala baris menyiapkan pivot untuk eliminasi ke atas pada Bab 6B. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay, edisi ke-5 (2016), §1.1–§1.3.</p>
+<p>Operasi skala baris menyiapkan pivot untuk eliminasi ke atas pada Bab 6B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.3.</p>
 </details>
 
 <details>
@@ -717,7 +717,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kolom tanpa pivot tidak harus nol. Kolom variabel tanpa pivot dapat menunjukkan variabel bebas, jadi RREF tidak selalu memberi nilai tunggal untuk setiap variabel.</p>
 <h4>Keterkaitan</h4>
-<p>Kolom pivot yang bersih memudahkan pembacaan variabel pivot; variabel bebas dibahas pada Bab 7A. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay, edisi ke-5 (2016), §1.1–§1.3 dan §1.5.</p>
+<p>Kolom pivot yang bersih memudahkan pembacaan variabel pivot; variabel bebas dibahas pada Bab 7A. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.3, §1.5.</p>
 </details>
 
 <details>
@@ -737,7 +737,7 @@
 <h4>Batas Cakupan</h4>
 <p>Audit RREF tidak menentukan konsistensi atau banyaknya solusi. Jangan menyimpulkan RREF hanya dari pivot satu atau tampilan matriks yang menyerupai diagonal.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan lengkap diperlukan sebelum membaca variabel pada Bab 6D. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay, edisi ke-5 (2016), §1.1–§1.3.</p>
+<p>Pemeriksaan lengkap diperlukan sebelum membaca variabel pada Bab 6D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.3.</p>
 </details>
 
 <details>
@@ -757,7 +757,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menandai variabel bebas belum sama dengan menuliskan seluruh solusi parametrik. Parameterisasi lengkap dibahas pada Bab 7; pemeriksaan kontradiksi membedakan sistem konsisten dan tidak konsisten.</p>
 <h4>Keterkaitan</h4>
-<p>Relasi dalam RREF menjadi dasar parameterisasi variabel bebas pada Bab 7B. Sumber: Strang §3.2–§3.3; Lay §1.2, §1.5.</p>
+<p>Relasi dalam RREF menjadi dasar parameterisasi variabel bebas pada Bab 7B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 <details>
@@ -777,7 +777,7 @@
 <h4>Batas Cakupan</h4>
 <p>Keunikan RREF berlaku bagi matriks yang ekuivalen baris, bukan semata-mata karena dua sistem memiliki solusi sama. Operasi reversibel mempertahankan ruang baris dan himpunan solusi, bahkan jika himpunan solusi kosong. Keunikan RREF tidak menjamin konsistensi atau solusi tunggal.</p>
 <h4>Keterkaitan</h4>
-<p>Ekuivalensi baris dibahas pada Bab 3E; banyaknya solusi ditentukan secara terpisah. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay, edisi ke-5 (2016), §1.1–§1.6.</p>
+<p>Ekuivalensi baris dibahas pada Bab 3E; banyaknya solusi ditentukan secara terpisah. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.6.</p>
 </details>
 
 </details>
@@ -803,7 +803,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kolom tanpa pivot tidak menjamin konsistensi. Jika sistem tak konsisten, tidak ada solusi untuk diparameterkan.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai eliminasi dan pivot serta menyiapkan nullitas. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.2–§2.3; Lay, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Memakai eliminasi dan pivot serta menyiapkan nullitas. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -824,7 +824,7 @@
 <h4>Batas Cakupan</h4>
 <p>Memilih t = 0 hanya memberi satu solusi. Domain parameter mengikuti domain variabel dan pembatasan soal.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan klasifikasi Subbab A dan menyiapkan bentuk vektor pada Subbab D. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Menggunakan klasifikasi Subbab A dan menyiapkan bentuk vektor pada Subbab D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -840,12 +840,12 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Reduksi dan periksa konsistensi, jadikan variabel bebas parameter, cari variabel pivot, lalu tulis tupel lengkap dan verifikasi. Jangan menambahkan syarat seperti s = t.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Untuk x + 2y − z = 4, hanya x pivot. Tetapkan y = s dan z = t. Maka x = 4 − 2s + t, sehingga (x, y, z) = (4 − 2s + t, s, t), s, t ∈ ℝ. Substitusi memberi (4 − 2s + t) + 2s − t = 4. Solusi (3, 0, 1) termasuk keluarga, tetapi hilang jika disyaratkan s = t.</p>
+<p>Contoh terhitung: Untuk x + 2y − z = 4, hanya x pivot. Tetapkan y = s dan z = t. Maka x = 4 − 2s + t, sehingga (x, y, z) = (4 − 2s + t, s, t), s, t ∈ ℝ. Substitusi memberi (4 − 2s + t) + 2s − t = 4. Solusi (5, 0, 1) termasuk keluarga, tetapi hilang jika disyaratkan s = t.</p>
 <p>Latihan: Parameterkan 2a − b + 3c = 7 dengan dua parameter independen. Tuliskan (a, b, c) dan satu solusi yang terlewat jika parameter disamakan.</p>
 <h4>Batas Cakupan</h4>
 <p>Jumlah parameter ditentukan jumlah variabel bebas, bukan jumlah persamaan. Jangan menghubungkan parameter tanpa kendala sistem.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas klasifikasi Subbab A dan menyiapkan bentuk vektor parametrik. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Memperluas klasifikasi Subbab A dan menyiapkan bentuk vektor parametrik. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -866,7 +866,7 @@
 <h4>Batas Cakupan</h4>
 <p>Vektor arah bukan solusi sistem nonhomogen: harus memenuhi Av = 0. Vektor pangkal harus memenuhi Axₚ = b.</p>
 <h4>Keterkaitan</h4>
-<p>Terhubung dengan sistem homogen dan solusi sebagai translasi ruang null. Sumber: Strang, edisi ke-5 (2016), §2.3–§2.4; Lay, edisi ke-5 (2016), §1.5–§1.6.</p>
+<p>Terhubung dengan sistem homogen dan solusi sebagai translasi ruang null. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.4; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5–§1.6.</p>
 </details>
 
 <details>
@@ -887,7 +887,7 @@
 <h4>Batas Cakupan</h4>
 <p>Substitusi langsung hanya membuktikan setiap hasil parameterisasi adalah solusi. Kelengkapan perlu argumen untuk solusi sembarang.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar deskripsi S = xₚ + N(A) dan melengkapi parameterisasi Subbab B–D. Sumber: Strang, edisi ke-5 (2016), §2.3–§2.4; Lay, edisi ke-5 (2016), §1.3, §1.5.</p>
+<p>Menjadi dasar deskripsi S = xₚ + N(A) dan melengkapi parameterisasi Subbab B–D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.4; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.3, §1.5.</p>
 </details>
 
 <details>
@@ -908,7 +908,7 @@
 <h4>Batas Cakupan</h4>
 <p>Transformasi t = u² dengan u ∈ ℝ hanya menghasilkan t ≥ 0, bukan seluruh ℝ. Kesamaan pada sebagian parameter tidak membuktikan kesamaan himpunan.</p>
 <h4>Keterkaitan</h4>
-<p>Terhubung dengan keluarga solusi dan perubahan parameter. Sumber: Strang, edisi ke-5 (2016), §2.3–§2.4; Lay, edisi ke-5 (2016), §1.5–§1.6.</p>
+<p>Terhubung dengan keluarga solusi dan perubahan parameter. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.4; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5–§1.6.</p>
 </details>
 </details>
 <details>
@@ -934,7 +934,7 @@
 <h4>Batas Cakupan</h4>
 <p>Argumen ini menjamin keberadaan solusi trivial, bukan keunikan atau keberadaan solusi nontrivial. Jika A ∈ ℝᵐˣⁿ, vektor masukan nol berada di ℝⁿ dan ruas kanan nol berada di ℝᵐ; ukurannya berbeda jika m ≠ n.</p>
 <h4>Keterkaitan</h4>
-<p>Solusi trivial menjadi dasar pembahasan solusi nontrivial dan variabel bebas pada Bab 8B. Eliminasi untuk menguji keunikan dibahas dalam materi sistem persamaan linear. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Solusi trivial menjadi dasar pembahasan solusi nontrivial dan variabel bebas pada Bab 8B. Eliminasi untuk menguji keunikan dibahas dalam materi sistem persamaan linear. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -955,7 +955,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kriteria r &lt; n berlaku untuk Ax = 0 dengan n variabel. Jangan menyimpulkan keberadaan solusi nontrivial hanya dengan membandingkan banyak persamaan dan variabel tanpa menghitung rank. Pembahasan ini menggunakan matriks real.</p>
 <h4>Keterkaitan</h4>
-<p>Setiap variabel bebas menghasilkan satu arah solusi khusus, yang dibangun pada Bab 8C. Hubungan pivot, kolom bebas, dan konsistensi terkait dengan eliminasi sistem linear. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.4; Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.4.</p>
+<p>Setiap variabel bebas menghasilkan satu arah solusi khusus, yang dibangun pada Bab 8C. Hubungan pivot, kolom bebas, dan konsistensi terkait dengan eliminasi sistem linear. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.4; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.4.</p>
 </details>
 
 <details>
@@ -976,7 +976,7 @@
 <h4>Batas Cakupan</h4>
 <p>Vektor khusus harus dihitung dari semua persamaan pivot; koordinat pivot tidak dapat ditetapkan sembarang tanpa memeriksa hubungannya dengan parameter. Prosedur ini membangun vektor pembangkit ruang solusi; independensinya dibuktikan pada Bab 8E.</p>
 <h4>Keterkaitan</h4>
-<p>Representasi sebagai kombinasi linear menjadi dasar pembahasan kombinasi solusi pada Bab 8D dan independensi pada Bab 8E. Sumber: Strang §3.2; Lay §1.5.</p>
+<p>Representasi sebagai kombinasi linear menjadi dasar pembahasan kombinasi solusi pada Bab 8D dan independensi pada Bab 8E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5.</p>
 </details>
 
 <details>
@@ -997,7 +997,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembuktian menggunakan linearitas perkalian matriks dan berlaku bagi kombinasi linear berhingga. Sifat tertutup dibuktikan langsung untuk himpunan solusi Ax = 0; pembahasan abstrak aksioma ruang vektor berada di luar cakupan ini.</p>
 <h4>Keterkaitan</h4>
-<p>Sifat tertutup menjelaskan mengapa setiap pilihan parameter pada Bab 8C menghasilkan solusi yang sah. Untuk sistem nonhomogen, perbedaan antara solusi tertentu dan solusi ruang nol dibahas pada Bab 9C. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1–§3.2; Lay, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Sifat tertutup menjelaskan mengapa setiap pilihan parameter pada Bab 8C menghasilkan solusi yang sah. Untuk sistem nonhomogen, perbedaan antara solusi tertentu dan solusi ruang nol dibahas pada Bab 9C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1–§3.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1018,7 +1018,7 @@
 <h4>Batas Cakupan</h4>
 <p>Argumen koordinat bebas berlaku langsung bagi vektor khusus yang dibangun dengan satu parameter aktif pada satu waktu. Pembahasan ini membuktikan independensi vektor konkret hasil eliminasi; teori umum basis dan dimensi dibahas dalam materi ruang vektor.</p>
 <h4>Keterkaitan</h4>
-<p>Jumlah variabel bebas menentukan banyaknya vektor khusus independen yang dibangun pada Bab 8C. Hubungan rank dan dimensi ruang nol dikembangkan lebih lanjut pada Bab 9F. Sumber: Strang §3.2, §3.4; Lay §1.7, §2.8–§2.9.</p>
+<p>Jumlah variabel bebas menentukan banyaknya vektor khusus independen yang dibangun pada Bab 8C. Hubungan rank dan dimensi ruang nol dikembangkan lebih lanjut pada Bab 9F. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2, §3.4; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.7, §2.8–§2.9.</p>
 </details>
 
 </details>
@@ -1044,7 +1044,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hasilnya satu solusi, bukan seluruh keluarga. Sistem tidak konsisten tidak memiliki solusi partikular.</p>
 <h4>Keterkaitan</h4>
-<p>Pemilihan variabel bebas bertumpu pada eliminasi baris dan menjadi dasar rumus seluruh solusi di 9C. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3, §3.2; Lay, edisi ke-5 (2016), §1.2, §1.5.</p>
+<p>Pemilihan variabel bebas bertumpu pada eliminasi baris dan menjadi dasar rumus seluruh solusi di 9C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3, §3.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 <details>
@@ -1064,7 +1064,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kedua vektor harus solusi sistem yang sama, dengan A dan b sama. Selisih solusi dengan ruas kanan berbeda belum tentu berada di N(A).</p>
 <h4>Keterkaitan</h4>
-<p>Sifat ini menjadi dasar rumus seluruh solusi di 9C. Sumber: Strang, edisi ke-5 (2016), §3.2; Lay, edisi ke-5 (2016), §1.5.</p>
+<p>Sifat ini menjadi dasar rumus seluruh solusi di 9C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5.</p>
 </details>
 
 <details>
@@ -1084,7 +1084,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus mensyaratkan sistem konsisten dan xₚ solusinya. Jika tidak konsisten, himpunan solusi kosong.</p>
 <h4>Keterkaitan</h4>
-<p>Rumus menggabungkan solusi partikular, sifat selisih solusi, dan parameterisasi ruang nol. Sumber: Strang, edisi ke-5 (2016), §3.2, §3.5; Lay, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Rumus menggabungkan solusi partikular, sifat selisih solusi, dan parameterisasi ruang nol. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2, §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1104,7 +1104,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak semua himpunan afin bukan subruang: translasi berpangkal nol adalah subruang. Jika b = 0, himpunan solusi Ax = 0 ialah N(A), sebuah subruang.</p>
 <h4>Keterkaitan</h4>
-<p>Perbandingan ini memakai sifat ruang nol dan representasi solusi di 9C. Sumber: Strang, edisi ke-5 (2016), §3.1–§3.2; Lay, edisi ke-5 (2016), §1.3, §1.5.</p>
+<p>Perbandingan ini memakai sifat ruang nol dan representasi solusi di 9C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1–§3.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.3, §1.5.</p>
 </details>
 
 <details>
@@ -1124,7 +1124,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pangkal pengganti harus solusi sistem yang sama. Jika bukan, selisihnya belum tentu di N(A) dan representasinya dapat berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil ini mengikuti sifat selisih solusi di 9B dan menegaskan representasi 9C tidak bergantung pada pangkal. Sumber: Strang, edisi ke-5 (2016), §3.2, §3.5; Lay, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Hasil ini mengikuti sifat selisih solusi di 9B dan menegaskan representasi 9C tidak bergantung pada pangkal. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2, §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1140,11 +1140,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Reduksi A dan hitung pivot r; untuk n kolom, variabel bebas berjumlah n − r. Periksa konsistensi [A | b] secara terpisah. Hanya jika konsisten, dimensi keluarga solusi n − r.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Untuk x + y + z + w = 3 dan x − y + z − w = 1, reduksi matriks augmented dengan R₂ ← R₂ − R₁, lalu R₂ ← −½R₂ dan R₁ ← R₁ − R₂. RREF-nya [[1, 0, 1, 0 | 2], [0, 1, 0, 1 | 1]]. Ada dua pivot dari empat kolom, jadi rank(A) = 2 dan terdapat dua variabel bebas. Dengan z = s dan w = t, diperoleh x = 2 − s dan y = 1 − t. Verifikasi: (2 − s) + (1 − t) + s + t = 3 dan (2 − s) − (1 − t) + s − t = 1. Jadi dimensi keluarga solusi 4 − 2 = 2.<br />Latihan: Tentukan rank matriks koefisien, jumlah parameter bebas, dan dimensi solusi untuk a + b + c = 2 dan 2a + 2b + 2c = 4.</p>
+<p>Contoh terhitung: Untuk x + y + z + w = 3 dan x − y + z − w = 1, reduksi matriks diperbesar dengan R₂ ← R₂ − R₁, lalu R₂ ← −½R₂ dan R₁ ← R₁ − R₂. RREF-nya [[1, 0, 1, 0 | 2], [0, 1, 0, 1 | 1]]. Ada dua pivot dari empat kolom, jadi rank(A) = 2 dan terdapat dua variabel bebas. Dengan z = s dan w = t, diperoleh x = 2 − s dan y = 1 − t. Verifikasi: (2 − s) + (1 − t) + s + t = 3 dan (2 − s) − (1 − t) + s − t = 1. Jadi dimensi keluarga solusi 4 − 2 = 2.<br />Latihan: Tentukan rank matriks koefisien, jumlah parameter bebas, dan dimensi solusi untuk a + b + c = 2 dan 2a + 2b + 2c = 4.</p>
 <h4>Batas Cakupan</h4>
 <p>n − r adalah dimensi himpunan solusi nonhomogen hanya jika sistem konsisten. Jika terjadi ketidakkonsistenan, himpunan solusi kosong, walaupun nullity(A) tetap n − r.</p>
 <h4>Keterkaitan</h4>
-<p>Penghitungan memakai pivot dan variabel bebas dari eliminasi Gauss serta menghubungkan nullitas dengan arah keluarga solusi. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3, §3.3, §3.5; Lay, edisi ke-5 (2016), §1.5, §2.9.</p>
+<p>Penghitungan memakai pivot dan variabel bebas dari eliminasi Gauss serta menghubungkan nullitas dengan arah keluarga solusi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3, §3.3, §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.9.</p>
 </details>
 
 </details>
@@ -1169,7 +1169,7 @@
 <h4>Batas Cakupan</h4>
 <p>Baris tak nol pada matriks asal tidak langsung menentukan rank. Di sini rank dihitung dengan eliminasi, bukan determinan atau dekomposisi.</p>
 <h4>Keterkaitan</h4>
-<p>Eliminasi Gauss menghasilkan pivot yang mengukur kendala independen dan mengungkap redundansi baris. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Eliminasi Gauss menghasilkan pivot yang mengukur kendala independen dan mengungkap redundansi baris. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1189,7 +1189,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kolom b tidak menambah variabel. Subbab ini menguji konsistensi, belum jumlah solusi sistem konsisten.</p>
 <h4>Keterkaitan</h4>
-<p>Baris kontradiksi berarti b tidak berada dalam ruang kolom A. Kriteria rank ini mendahului penentuan solusi unik atau tak hingga. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Baris kontradiksi berarti b tidak berada dalam ruang kolom A. Kriteria rank ini mendahului penentuan solusi unik atau tak hingga. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -1209,7 +1209,7 @@
 <h4>Batas Cakupan</h4>
 <p>Matriks koefisien tidak harus persegi. Solusi unik memerlukan sedikitnya n persamaan dan pivot di setiap kolom variabel.</p>
 <h4>Keterkaitan</h4>
-<p>Kriteria ini menggabungkan uji konsistensi dan pivot. Persamaan tambahan tetap harus konsisten dengan persamaan lainnya. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.4.</p>
+<p>Kriteria ini menggabungkan uji konsistensi dan pivot. Persamaan tambahan tetap harus konsisten dengan persamaan lainnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.4.</p>
 </details>
 
 <details>
@@ -1229,7 +1229,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rank(A)&lt;n tidak menjamin solusi jika rank([A | b])&gt;rank(A). Keluarga solusi di sini diperoleh melalui eliminasi.</p>
 <h4>Keterkaitan</h4>
-<p>Banyak parameter adalah nullitas A, n−rank(A); arah bebasnya merupakan solusi sistem homogen. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Banyak parameter adalah nullitas A, n−rank(A); arah bebasnya merupakan solusi sistem homogen. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1249,7 +1249,7 @@
 <h4>Batas Cakupan</h4>
 <p>Klasifikasi berlaku atas ℝ dan bertumpu pada rank. Banyak persamaan tidak menjamin konsistensi; periksa batas ukuran sebelum menafsirkan data.</p>
 <h4>Keterkaitan</h4>
-<p>Hasil ini merangkum rank, konsistensi, dan banyak variabel bebas. Kriteria utamanya menghubungkan ruang kolom, solusi, dan nullitas. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5, §2.8.</p>
+<p>Hasil ini merangkum rank, konsistensi, dan banyak variabel bebas. Kriteria utamanya menghubungkan ruang kolom, solusi, dan nullitas. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5, §2.8.</p>
 </details>
 </details>
 <details>
@@ -1274,7 +1274,7 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membahas perkalian matriks dengan satu vektor dan sistem yang bersesuaian, bukan perkalian matriks umum atau komposisi pemetaan.</p>
 <h4>Keterkaitan</h4>
-<p>Susunan koefisien mengikuti sistem persamaan linear di Bab 1B. Pembacaan Ax sebagai sistem menjadi dasar pembacaan kolom pada Subbab B. Sumber: Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1; Lay, Lay, dan McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Susunan koefisien mengikuti sistem persamaan linear di Bab 1B. Pembacaan Ax sebagai sistem menjadi dasar pembacaan kolom pada Subbab B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -1294,7 +1294,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kolom A berada di ℝᵐ, sedangkan vektor bobot berada di ℝⁿ; keduanya tidak sama. Pembahasan dibatasi pada sejumlah kolom berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Kombinasi kolom menjadi dasar ruang kolom dan uji konsistensi pada Subbab C. Sumber: Strang, edisi ke-5 (2016), §3.1; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.5.</p>
+<p>Kombinasi kolom menjadi dasar ruang kolom dan uji konsistensi pada Subbab C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5.</p>
 </details>
 
 <details>
@@ -1304,17 +1304,17 @@
 <h4>Tujuan</h4>
 <p>Menghubungkan konsistensi Ax=b dengan b∈Col(A), membedakan ruang kolom dari himpunan solusi, dan menafsirkan syarat pada b.</p>
 <h4>Poin bahasan</h4>
-<p>Col(A) memuat semua keluaran Ax dan merupakan subruang ℝᵐ. Ax=b konsisten tepat ketika b∈Col(A). Baris [0 … 0|c], c≠0, pada matriks augmented tereduksi menandakan ketidakkonsistenan. Col(A) berisi vektor b, bukan vektor solusi x.</p>
+<p>Col(A) memuat semua keluaran Ax dan merupakan subruang ℝᵐ. Ax=b konsisten tepat ketika b∈Col(A). Baris [0 … 0|c], c≠0, pada matriks diperbesar tereduksi menandakan ketidakkonsistenan. Col(A) berisi vektor b, bukan vektor solusi x.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Col(A)={Ax:x∈ℝⁿ}={x₁a₁+…+xₙaₙ:xⱼ∈ℝ}⊆ℝᵐ. Sistem Ax=b konsisten jika dan hanya jika terdapat x∈ℝⁿ dengan Ax=b, atau setara dengan b∈Col(A).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Reduksi [A|b] dengan operasi baris. Baris [0 … 0|c], c≠0, berarti sistem tidak konsisten; jika tidak ada, sistem konsisten. Untuk b simbolis, eliminasi memberi syarat pada komponennya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A=[[1,1],[2,−1],[3,0]] dan b=(p,q,r)ᵀ. Matriks augmentednya [[1,1|p],[2,−1|q],[3,0|r]]. Lakukan R₂←R₂−2R₁ dan R₃←R₃−3R₁, lalu R₃←R₃−R₂. Hasilnya [[1,1|p],[0,−3|q−2p],[0,0|r−p−q]]. Jadi sistem konsisten tepat ketika r=p+q, sehingga Col(A)={(p,q,r)ᵀ:r=p+q}. Jika syarat berlaku, x=(p+q)/3 dan y=(2p−q)/3 memenuhi sistem. Latihan: Untuk C=[[1,0],[0,1],[1,1]], tentukan syarat pada (u,v,w)ᵀ agar Cx=(u,v,w)ᵀ konsisten.</p>
+<p>Contoh terhitung: A=[[1,1],[2,−1],[3,0]] dan b=(p,q,r)ᵀ. Matriks diperbesarnya [[1,1|p],[2,−1|q],[3,0|r]]. Lakukan R₂←R₂−2R₁ dan R₃←R₃−3R₁, lalu R₃←R₃−R₂. Hasilnya [[1,1|p],[0,−3|q−2p],[0,0|r−p−q]]. Jadi sistem konsisten tepat ketika r=p+q, sehingga Col(A)={(p,q,r)ᵀ:r=p+q}. Jika syarat berlaku, x=(p+q)/3 dan y=(2p−q)/3 memenuhi sistem. Latihan: Untuk C=[[1,0],[0,1],[1,1]], tentukan syarat pada (u,v,w)ᵀ agar Cx=(u,v,w)ᵀ konsisten.</p>
 <h4>Batas Cakupan</h4>
 <p>Col(A)⊆ℝᵐ tidak sama dengan himpunan solusi {x∈ℝⁿ:Ax=b}; keduanya bahkan dapat berada di ruang berdimensi berbeda. Subbab ini tidak mengembangkan teori semua subruang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai pembacaan kolom B dan membedakan Col(A) dari N(A), yang dibahas pada Bab 8D. Sumber: Strang, edisi ke-5 (2016), §3.1; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.5.</p>
+<p>Subbab ini memakai pembacaan kolom B dan membedakan Col(A) dari N(A), yang dibahas pada Bab 8D. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5.</p>
 </details>
 
 <details>
@@ -1334,7 +1334,7 @@
 <h4>Batas Cakupan</h4>
 <p>Basis digunakan secara operasional sebagai kumpulan vektor bebas linear yang membangkitkan ruang kolom. Teori umum basis dan dimensi dibahas di Buku 09.</p>
 <h4>Keterkaitan</h4>
-<p>Prosedur ini melengkapi Subbab C dan menjelaskan dampak operasi baris pada Subbab F. Sumber: Strang, edisi ke-5 (2016), §3.5; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.6.</p>
+<p>Prosedur ini melengkapi Subbab C dan menjelaskan dampak operasi baris pada Subbab F. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 
 <details>
@@ -1352,17 +1352,17 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: a₁=(1,1,0)ᵀ, a₂=(0,1,1)ᵀ, dan a₃=(1,2,1)ᵀ=a₁+a₂. Maka c=(−1,−1,1)ᵀ≠0 memenuhi Ac=0. Untuk b=(2,3,1)ᵀ, x₀=(2,1,0)ᵀ memberi Ax₀=2a₁+a₂=b. Jadi x(t)=x₀+tc=(2−t,1−t,t)ᵀ menghasilkan b untuk setiap t∈ℝ karena −a₁−a₂+a₃=0. Latihan: Untuk a₁=(1,0)ᵀ, a₂=(1,1)ᵀ, a₃=(2,1)ᵀ, cari relasi ketergantungan tak trivial dan satu keluarga bobot yang menghasilkan b=(3,2)ᵀ.</p>
 <h4>Batas Cakupan</h4>
-<p>Ketidakunikan dibahas hanya untuk b∈Col(A). Klasifikasi umum solusi dan dimensi nullspace dibahas di bab terkait.</p>
+<p>Ketidakunikan dibahas hanya untuk b∈Col(A). Klasifikasi umum solusi dan dimensi ruang nol dibahas di bab terkait.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menafsirkan bobot kombinasi kolom Ax=b dan menggunakan nullspace, bukan sekadar mengulang selisih solusi A(u−v)=0 dari Bab 9B. Sumber: Strang, edisi ke-5 (2016), §3.1, §3.5; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Subbab ini menafsirkan bobot kombinasi kolom Ax=b dan menggunakan ruang nol, bukan sekadar mengulang selisih solusi A(u−v)=0 dari Bab 9B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1, §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 
 <details>
 <summary><h3>F. Baris tereduksi tidak menjaga ruang kolom sebagai himpunan</h3></summary>
-<p><strong>Catatan:</strong> Operasi baris mempertahankan rank dan nullspace, tetapi umumnya mengubah Col(A). Rank yang sama tidak berarti ruang kolom sama.</p>
+<p><strong>Catatan:</strong> Operasi baris mempertahankan rank dan ruang nol, tetapi umumnya mengubah Col(A). Rank yang sama tidak berarti ruang kolom sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan invariansi rank dan nullspace dari perubahan ruang kolom serta menjelaskan hubungan Col(R)=E Col(A).</p>
+<p>Membedakan invariansi rank dan ruang nol dari perubahan ruang kolom serta menjelaskan hubungan Col(R)=E Col(A).</p>
 <h4>Poin bahasan</h4>
 <p>Jika R diperoleh melalui operasi baris, R=EA untuk E invertibel. Maka Col(R)=E Col(A), yang umumnya berbeda dari Col(A). Karena E invertibel, Rx=0 setara dengan Ax=0, sehingga N(R)=N(A) dan rank tetap.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1374,7 +1374,7 @@
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menjelaskan dampak operasi baris; sifat matriks elementer secara formal dibahas di Buku 08. Untuk basis Col(A), gunakan prosedur kolom pivot asli pada Subbab D.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menjelaskan mengapa kolom pivot harus diambil dari A semula. Sumber: Strang, edisi ke-5 (2016), §3.1, §3.5; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.5, §2.8.</p>
+<p>Subbab ini menjelaskan mengapa kolom pivot harus diambil dari A semula. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1, §3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §2.8.</p>
 </details>
 </details>
 <details>
@@ -1399,7 +1399,7 @@
 <h4>Batas Cakupan</h4>
 <p>Parameter adalah data tetap saat sistem untuk nilai tertentu dianalisis. Pembahasan ini tidak menjadikannya variabel solusi atau membahas optimasi terhadapnya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini membedakan koefisien dan variabel, lalu menjadi dasar percabangan pivot. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §1.1, §2.1; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Subbab ini membedakan koefisien dan variabel, lalu menjadi dasar percabangan pivot. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §1.1, §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -1419,7 +1419,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menandai penyebut nol setelah memperoleh rumus tidak cukup; kasus itu harus dianalisis tersendiri dari baris hasil eliminasi atau sistem asal.</p>
 <h4>Keterkaitan</h4>
-<p>Prosedur ini memakai operasi baris elementer yang sah dan melengkapi pemeriksaan kasus. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Prosedur ini memakai operasi baris elementer yang sah dan melengkapi pemeriksaan kasus. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -1439,7 +1439,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tak hingga banyak solusi memerlukan konsistensi dan rank(A) lebih kecil daripada jumlah variabel. Jangan mencoret faktor yang bernilai nol; substitusikan nilai parameternya terlebih dahulu.</p>
 <h4>Keterkaitan</h4>
-<p>Kasus ini melengkapi kontradiksi pada Bab 12B dan memakai konsep rank, variabel pivot, serta variabel bebas. Sumber: Strang, edisi ke-5 (2016), §2.2, §3.2–§3.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2, §1.5, §2.8.</p>
+<p>Kasus ini melengkapi kontradiksi pada Bab 12B dan memakai konsep rank, variabel pivot, serta variabel bebas. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2, §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1459,7 +1459,7 @@
 <h4>Batas Cakupan</h4>
 <p>Klasifikasi mencakup semua pasangan parameter yang diizinkan. Terapkan pula batasan domain tambahan, jika ada, seperti a&gt;0.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memperluas percabangan satu parameter dengan syarat kompatibilitas ruas kanan. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3, §3.2–§3.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2, §1.5, §2.8.</p>
+<p>Subbab ini memperluas percabangan satu parameter dengan syarat kompatibilitas ruas kanan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3, §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5, §2.8.</p>
 </details>
 
 <details>
@@ -1479,7 +1479,7 @@
 <h4>Batas Cakupan</h4>
 <p>Di sini pertukaran baris mengatasi pivot nol secara aljabar. Pemilihan pivot untuk kestabilan numerik dan galat pembulatan merupakan persoalan berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>Pertukaran baris adalah operasi baris elementer; pivot nol berbeda dari pivot kecil yang dapat menimbulkan galat pembulatan. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Pertukaran baris adalah operasi baris elementer; pivot nol berbeda dari pivot kecil yang dapat menimbulkan galat pembulatan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -1499,7 +1499,7 @@
 <h4>Batas Cakupan</h4>
 <p>Uji numerik tidak membuktikan hasil untuk semua parameter. Pembuktian umum memerlukan eliminasi simbolik, pemeriksaan seluruh cabang, dan substitusi rumus solusi ke sistem asal.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyatukan percabangan parameter dan pemeriksaan substitusi. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3, §3.2–§3.3; Lay, Lay, dan McDonald, edisi ke-5 (2016), §1.3, §1.5, §2.8.</p>
+<p>Subbab ini menyatukan percabangan parameter dan pemeriksaan substitusi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3, §3.2–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.3, §1.5, §2.8.</p>
 </details>
 </details>
 <details>
@@ -1524,7 +1524,7 @@
 <h4>Batas Cakupan</h4>
 <p>Beberapa bⱼ bukan persamaan bagi satu x. Konsistensi dan ketunggalan solusi tidak diasumsikan; periksa tiap ruas kanan.</p>
 <h4>Keterkaitan</h4>
-<p>Pemisahan A dan b menyiapkan pencatatan beberapa ruas kanan pada Bab 13B serta membedakan sifat A dari pasangan A,b. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1; Lay dkk., Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Pemisahan A dan b menyiapkan pencatatan beberapa ruas kanan pada Bab 13B serta membedakan sifat A dari pasangan A,b. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -1532,7 +1532,7 @@
 <p><strong>Catatan:</strong> Satu jejak operasi baris dapat digunakan bersama, tetapi tiap kolom ruas kanan tetap tugas tersendiri.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyusun sistem berkoefisien sama dalam satu matriks augmented, menerapkan operasi pada semua kolom ruas kanan, lalu membaca tiap sistem terpisah.</p>
+<p>Menyusun sistem berkoefisien sama dalam satu matriks diperbesar, menerapkan operasi pada semua kolom ruas kanan, lalu membaca tiap sistem terpisah.</p>
 <h4>Poin bahasan</h4>
 <p>Untuk k ruas kanan, susun [A|b₁ … bₖ]. Tiap operasi baris berlaku pada seluruh entri baris, termasuk semua kolom kanan. Pivot digunakan bersama, tetapi konsistensi dan solusi diperiksa per kolom. Hasil eliminasi bukan otomatis invers A.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1540,11 +1540,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Susun B dari kolom bⱼ. 2. Bentuk [A|B]. 3. Pilih pivot di bagian A. 4. Terapkan operasi pada seluruh matriks. 5. Periksa kendala tiap kolom dan baca solusi terkait. 6. Verifikasi Axⱼ=bⱼ.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Selesaikan x+2y=5, 3x+y=7 serta x+2y=0, 3x+y=5. Matriks gabungan [[1, 2 | 5, 0], [3, 1 | 7, 5]]. Operasi R₂←R₂−3R₁ memberi [[1, 2 | 5, 0], [0, −5 | −8, 5]]. Kolom pertama: y=8/5, x=5−16/5=9/5. Kolom kedua: y=−1, x=2. Jadi x₁=(9/5,8/5) dan x₂=(2,−1); substitusi menghasilkan ruas kanan masing-masing (5,7) dan (0,5).<br />Latihan: Bentuk matriks augmented gabungan dan selesaikan 2x+y=7, x−y=2 serta 2x+y=1, x−y=−2. Tampilkan operasi pada semua kolom dan verifikasi solusi.</p>
+<p>Contoh terhitung: Selesaikan x+2y=5, 3x+y=7 serta x+2y=0, 3x+y=5. Matriks gabungan [[1, 2 | 5, 0], [3, 1 | 7, 5]]. Operasi R₂←R₂−3R₁ memberi [[1, 2 | 5, 0], [0, −5 | −8, 5]]. Kolom pertama: y=8/5, x=5−16/5=9/5. Kolom kedua: y=−1, x=2. Jadi x₁=(9/5,8/5) dan x₂=(2,−1); substitusi menghasilkan ruas kanan masing-masing (5,7) dan (0,5).<br />Latihan: Bentuk matriks diperbesar gabungan dan selesaikan 2x+y=7, x−y=2 serta 2x+y=1, x−y=−2. Tampilkan operasi pada semua kolom dan verifikasi solusi.</p>
 <h4>Batas Cakupan</h4>
 <p>Operasi pada [A|B] mempertahankan kesetaraan sistem hanya jika diterapkan ke seluruh baris. Bagian kanan hasil reduksi bukan otomatis A⁻¹; invers memerlukan konstruksi dan syarat khusus.</p>
 <h4>Keterkaitan</h4>
-<p>Prosedur ini menerapkan operasi baris pada matriks augmented dan mengembangkan pemisahan sistem pada Bab 13A. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay dkk., edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Prosedur ini menerapkan operasi baris pada matriks diperbesar dan mengembangkan pemisahan sistem pada Bab 13A. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -1564,7 +1564,7 @@
 <h4>Batas Cakupan</h4>
 <p>A singular tidak membuat semua ruas kanan tidak konsisten: sebagian berada di Col(A). Konsistensi juga tidak menjamin solusi tunggal; jumlah solusi bergantung pada peubah bebas.</p>
 <h4>Keterkaitan</h4>
-<p>Uji ini menghubungkan keanggotaan Col(A) dengan baris kontradiksi hasil eliminasi. Sumber: Strang, edisi ke-5 (2016), §2.3–§2.4 dan §3.1; Lay dkk., edisi ke-5 (2016), §1.2–§1.4.</p>
+<p>Uji ini menghubungkan keanggotaan Col(A) dengan baris kontradiksi hasil eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.4, §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.4.</p>
 </details>
 
 <details>
@@ -1578,33 +1578,33 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk A∈ℝᵐˣⁿ, Au=b₁, Av=b₂, dan s,t∈ℝ, A(su+tv)=sAu+tAv=sb₁+tb₂. Jadi su+tv solusi bagi ruas kanan sb₁+tb₂.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1. Pastikan Au=b₁ dan Av=b₂. 2. Tentukan s,t. 3. Hitung x=su+tv dan b=sb₁+tb₂. 4. Verifikasi Ax=b. 5. Jika diminta semua solusi, tambahkan nullspace; solusi yang dibangun belum tentu tunggal.</p>
+<p>1. Pastikan Au=b₁ dan Av=b₂. 2. Tentukan s,t. 3. Hitung x=su+tv dan b=sb₁+tb₂. 4. Verifikasi Ax=b. 5. Jika diminta semua solusi, tambahkan ruang nol; solusi yang dibangun belum tentu tunggal.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Ambil A=[[1,2],[2,1]], u=(1,2), dan v=(2,−1). Au=(5,4), sedangkan Av=(0,3). Maka w=2u−v=(0,5) dan ruas kanan gabungannya 2(5,4)−(0,3)=(10,5). Pemeriksaan: Aw=(10,5), jadi w solusi bagi ruas kanan tersebut.<br />Latihan: Untuk A=[[2,1],[1,3]], ambil u=(1,0) dan v=(0,2). Hitung b₁=Au dan b₂=Av, lalu tentukan solusi bagi 3b₁−2b₂ dengan kombinasi sama pada u dan v. Verifikasi.</p>
 <h4>Batas Cakupan</h4>
 <p>Superposisi mengombinasikan solusi dan ruas kanannya. Untuk b tetap tak nol, himpunan solusi Ax=b umumnya bukan ruang vektor dan tidak otomatis tertutup terhadap penjumlahan atau perkalian skalar.</p>
 <h4>Keterkaitan</h4>
-<p>Linearitas memperluas sifat sistem homogen dan menjelaskan perlunya mengombinasikan ruas kanan bersama solusi. Sumber: Strang, edisi ke-5 (2016), §3.1; Lay dkk., edisi ke-5 (2016), §1.5–§1.6.</p>
+<p>Linearitas memperluas sifat sistem homogen dan menjelaskan perlunya mengombinasikan ruas kanan bersama solusi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5–§1.6.</p>
 </details>
 
 <details>
 <summary><h3>E. Informasi rank yang dapat dipakai ulang</h3></summary>
-<p><strong>Catatan:</strong> Rank dan nullspace ditentukan oleh A; konsistensi dan solusi khusus bergantung pada ruas kanan.</p>
+<p><strong>Catatan:</strong> Rank dan ruang nol ditentukan oleh A; konsistensi dan solusi khusus bergantung pada ruas kanan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan informasi yang bergantung hanya pada A dari yang bergantung pada A,b, serta memakai rank dan nullitas untuk menentukan jumlah parameter solusi.</p>
 <h4>Poin bahasan</h4>
-<p>Untuk A tetap, rank r, nullspace N(A), dan nullitas n−r tetap. Ax=b konsisten tepat ketika rank(A)=rank([A|b]). Jika konsisten, semua solusi berbentuk xₚ+N(A), dengan xₚ satu solusi khusus. Ada n−r parameter bebas; xₚ dapat berbeda untuk tiap ruas kanan.</p>
+<p>Untuk A tetap, rank r, ruang nol N(A), dan nullitas n−r tetap. Ax=b konsisten tepat ketika rank(A)=rank([A|b]). Jika konsisten, semua solusi berbentuk xₚ+N(A), dengan xₚ satu solusi khusus. Ada n−r parameter bebas; xₚ dapat berbeda untuk tiap ruas kanan.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk A∈ℝᵐˣⁿ dengan rank r, dim N(A)=n−r. Jika Ax=b konsisten dan Axₚ=b, seluruh solusi ialah xₚ+N(A)={xₚ+z:z∈N(A)}. Uji rank dilakukan untuk tiap [A|bⱼ].</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Reduksi A untuk memperoleh rank dan peubah bebas. 2. Selesaikan Ax=0 untuk N(A), yang berlaku bagi semua ruas kanan. 3. Uji konsistensi tiap bⱼ melalui baris akhir atau rank. 4. Untuk bⱼ konsisten, cari xₚ,ⱼ. 5. Tulis xₚ,ⱼ+N(A), dengan n−r parameter bebas. 6. Jangan gunakan solusi khusus lama untuk ruas kanan baru tanpa verifikasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Ambil A=[[1,1,0],[0,1,1],[1,2,1]]. Baris ketiga jumlah dua baris pertama, sehingga rank(A)=2 dan nullitas=3−2=1. Persamaan memberi x+y=b₁, y+z=b₂, dengan syarat b₃=b₁+b₂. Untuk b=(2,3,5), syarat terpenuhi. Tetapkan y=t; maka x=2−t dan z=3−t. Seluruh solusi ialah (2−t,t,3−t), t∈ℝ. Untuk b′=(1,4,6), syarat gagal karena 6≠1+4; sistem tidak konsisten. Rank dan nullspace A tetap sama.<br />Latihan: Untuk A=[[1,0,1],[0,1,1],[1,1,2]], tentukan rank dan nullitas. Uji b=(3,2,5) dan b=(3,2,6); tulis seluruh solusi yang ada sebagai xₚ+N(A).</p>
+<p>Contoh terhitung: Ambil A=[[1,1,0],[0,1,1],[1,2,1]]. Baris ketiga jumlah dua baris pertama, sehingga rank(A)=2 dan nullitas=3−2=1. Persamaan memberi x+y=b₁, y+z=b₂, dengan syarat b₃=b₁+b₂. Untuk b=(2,3,5), syarat terpenuhi. Tetapkan y=t; maka x=2−t dan z=3−t. Seluruh solusi ialah (2−t,t,3−t), t∈ℝ. Untuk b′=(1,4,6), syarat gagal karena 6≠1+4; sistem tidak konsisten. Rank dan ruang nol A tetap sama.<br />Latihan: Untuk A=[[1,0,1],[0,1,1],[1,1,2]], tentukan rank dan nullitas. Uji b=(3,2,5) dan b=(3,2,6); tulis seluruh solusi yang ada sebagai xₚ+N(A).</p>
 <h4>Batas Cakupan</h4>
-<p>Rank dan nullspace tidak menentukan konsistensi ruas kanan baru atau solusi khususnya. Uji setiap b; solusi khusus lama tidak dapat disalin tanpa pemeriksaan.</p>
+<p>Rank dan ruang nol tidak menentukan konsistensi ruas kanan baru atau solusi khususnya. Uji setiap b; solusi khusus lama tidak dapat disalin tanpa pemeriksaan.</p>
 <h4>Keterkaitan</h4>
-<p>Bagian ini menggabungkan bentuk seluruh solusi x=xₚ+N(A), uji kompatibilitas, dan hubungan rank-nullitas. Sumber: Strang, edisi ke-5 (2016), §3.2–§3.5; Lay dkk., edisi ke-5 (2016), §2.8–§2.9.</p>
+<p>Bagian ini menggabungkan bentuk seluruh solusi x=xₚ+N(A), uji kompatibilitas, dan hubungan rank-nullitas. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2–§3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.8–§2.9.</p>
 </details>
 
 </details>
@@ -1629,7 +1629,7 @@
 <h4>Batas Cakupan</h4>
 <p>Model mengandaikan kadar tetap serta tidak ada reaksi, penguapan, penyusutan, atau kehilangan. Jika asumsi ini tidak berlaku, perluas neraca.</p>
 <h4>Keterkaitan</h4>
-<p>Penetapan variabel menjadi dasar neraca pada Bab 14B; penyelesaian mengikuti sistem linear. Sumber: Strang §2.1–§2.3; Lay §1.1–§1.2, §1.6.</p>
+<p>Penetapan variabel menjadi dasar neraca pada Bab 14B; penyelesaian mengikuti sistem linear. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 
 <details>
@@ -1649,7 +1649,7 @@
 <h4>Batas Cakupan</h4>
 <p>Neraca mengandaikan tidak ada bahan atau komponen yang hilang maupun terbentuk. Ubah persen menjadi fraksi sebelum menghitung; kehilangan atau perubahan kadar memerlukan model tambahan.</p>
 <h4>Keterkaitan</h4>
-<p>Eliminasi Gauss menyelesaikan kedua neraca; Bab 14C membahas kelayakan fisik. Sumber: Strang §2.1–§2.3; Lay §1.1–§1.2, §1.6.</p>
+<p>Eliminasi Gauss menyelesaikan kedua neraca; Bab 14C membahas kelayakan fisik. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 
 <details>
@@ -1669,7 +1669,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan mencakup kendala yang dinyatakan, bukan optimasi biaya atau pencarian solusi terbaik di antara banyak solusi layak.</p>
 <h4>Keterkaitan</h4>
-<p>Pembedaan ini digunakan pada model aliran Bab 15B. Sumber: Strang §2.1–§2.3; Lay §1.1–§1.2, §1.6.</p>
+<p>Pembedaan ini digunakan pada model aliran Bab 15B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 
 <details>
@@ -1683,13 +1683,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jika produk i menggunakan aⱼᵢ unit sumber daya j per unit, dan sumber daya j tepat terpakai sebanyak bⱼ, neracanya aⱼ₁x₁+aⱼ₂x₂+aⱼ₃x₃=bⱼ. Tiga sumber daya memberi tiga persamaan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Bentuk A x=b dengan x=(x₁,x₂,x₃)ᵀ. Reduksi matriks augmented [A | b] memakai operasi baris elementer, lakukan substitusi balik, lalu periksa semua persamaan. Uji syarat bilangan bulat secara terpisah.</p>
+<p>Bentuk A x=b dengan x=(x₁,x₂,x₃)ᵀ. Reduksi matriks diperbesar [A | b] memakai operasi baris elementer, lakukan substitusi balik, lalu periksa semua persamaan. Uji syarat bilangan bulat secara terpisah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Neraca 2x+y+z=8, x+3y+2z=11, 3x+2y+z=11. Matriks awal [[2,1,1 | 8],[1,3,2 | 11],[3,2,1 | 11]]. Tukar R₁↔R₂, lalu R₂←R₂−2R₁ dan R₃←R₃−3R₁: [[1,3,2 | 11],[0,−5,−3 | −14],[0,−7,−5 | −22]]. Lakukan R₃←5R₃−7R₂: baris ketiga [0,0,−4 | −12]. Maka z=3; −5y−9=−14 memberi y=1; x+3+6=11 memberi x=2. Pemeriksaan: 4+1+3=8; 2+3+6=11; 6+2+3=11. Jawaban: (x,y,z)=(2,1,3). Latihan: Selesaikan x+2y+z=9, 2x+y+3z=13, 3x+y+2z=13; periksa ketiga neraca.</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh mengandaikan sumber daya tepat habis. Kapasitas maksimum umumnya dinyatakan sebagai pertidaksamaan; biaya dan optimasi tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Model ini memperluas neraca dua variabel dan memakai eliminasi sistem tiga variabel. Sumber: Strang §2.1–§2.3; Lay §1.1–§1.2, §1.6.</p>
+<p>Model ini memperluas neraca dua variabel dan memakai eliminasi sistem tiga variabel. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 
 <details>
@@ -1709,7 +1709,7 @@
 <h4>Batas Cakupan</h4>
 <p>Uji ini menentukan konsistensi persamaan tepat, bukan pengukuran mana yang benar. Data bergalat memerlukan metode yang memodelkan galat.</p>
 <h4>Keterkaitan</h4>
-<p>Redundansi dan konsistensi berkaitan dengan eliminasi Gauss serta rank. Sumber: Strang §2.1–§2.3; Lay §1.1–§1.2, §1.6.</p>
+<p>Redundansi dan konsistensi berkaitan dengan eliminasi Gauss serta rank. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 
 <details>
@@ -1729,7 +1729,7 @@
 <h4>Batas Cakupan</h4>
 <p>Interpretasi hanya mendukung kesimpulan yang tercakup oleh variabel, data, dan asumsi. Biaya, mutu lain, ketidakpastian, dan perubahan bahan tidak otomatis tercakup.</p>
 <h4>Keterkaitan</h4>
-<p>Pelaporan menggabungkan verifikasi solusi dan pemeriksaan kelayakan. Sumber: Strang §2.1–§2.3; Lay §1.1–§1.2, §1.6.</p>
+<p>Pelaporan menggabungkan verifikasi solusi dan pemeriksaan kelayakan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.6.</p>
 </details>
 </details>
 <details>
@@ -1750,11 +1750,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: gambar simpul dan orientasi sisi. Langkah 2: tetapkan variabel dan satuan. Langkah 3: catat sisi masuk, sisi keluar, dan bᵥ. Langkah 4: tulis Σᵢ masuk v fᵢ − Σᵢ keluar v fᵢ + bᵥ = 0. Langkah 5: susun Af = −b. Jika aliran wajib searah orientasi, periksa fᵢ≥0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Suplai luar 12 dan aliran masuk 4 satuan diimbangi aliran keluar x dan y. Neraca: 12+4=x+y, sehingga x+y=16. Matriks augmented [[1,1] | 16] memberi x=16−y. Verifikasi: aliran masuk dan keluar sama-sama 16. Jika keduanya nonnegatif, 0≤y≤16. Latihan: Suplai luar 9 dan aliran masuk 3 satuan diimbangi aliran keluar p dan q. Tuliskan neraca dan semua solusi dengan satu parameter.</p>
+<p>Contoh terhitung: Suplai luar 12 dan aliran masuk 4 satuan diimbangi aliran keluar x dan y. Neraca: 12+4=x+y, sehingga x+y=16. Matriks diperbesar [[1,1] | 16] memberi x=16−y. Verifikasi: aliran masuk dan keluar sama-sama 16. Jika keduanya nonnegatif, 0≤y≤16. Latihan: Suplai luar 9 dan aliran masuk 3 satuan diimbangi aliran keluar p dan q. Tuliskan neraca dan semua solusi dengan satu parameter.</p>
 <h4>Batas Cakupan</h4>
 <p>Model menganggap keadaan tunak dan tidak mencakup perubahan simpanan, kehilangan, atau reaksi. Jika aliran hanya boleh searah orientasi, periksa fᵢ≥0 secara terpisah.</p>
 <h4>Keterkaitan</h4>
-<p>Neraca menerapkan konservasi dan menyediakan persamaan simpul untuk model jaringan. Matriksnya menghubungkan aliran dengan sistem linear dan eliminasi. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1 dan §10.1; Lay dkk., Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.2.</p>
+<p>Neraca menerapkan konservasi dan menyediakan persamaan simpul untuk model jaringan. Matriksnya menghubungkan aliran dengan sistem linear dan eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2.</p>
 </details>
 
 <details>
@@ -1768,13 +1768,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk aliran x dan y dengan total suplai S, neracanya x+y=S. Dengan x=t, semua solusi ialah (x,y)=(t,S−t). Jika S≥0 dan keduanya nonnegatif, 0≤t≤S.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: tulis x+y=S. Langkah 2: bentuk matriks augmented [[1,1] | S]. Langkah 3: tetapkan x=t dan peroleh y=S−t. Langkah 4: untuk S≥0, terapkan 0≤t≤S. Langkah 5: jumlahkan kembali aliran sebagai pemeriksaan.</p>
+<p>Langkah 1: tulis x+y=S. Langkah 2: bentuk matriks diperbesar [[1,1] | S]. Langkah 3: tetapkan x=t dan peroleh y=S−t. Langkah 4: untuk S≥0, terapkan 0≤t≤S. Langkah 5: jumlahkan kembali aliran sebagai pemeriksaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Suplai 18 satuan memberi x+y=18 dan matriks augmented [[1,1] | 18]. Tetapkan x=t; maka (x,y)=(t,18−t). Syarat x,y≥0 memberi 0≤t≤18. Untuk t=5 diperoleh (5,13); untuk t=11 diperoleh (11,7). Verifikasi: kedua pasangan berjumlah 18 dan komponennya nonnegatif. Latihan: Suplai 23 satuan dibagi ke aliran u dan v. Nyatakan solusi dengan satu parameter dan tentukan interval agar keduanya nonnegatif.</p>
+<p>Contoh terhitung: Suplai 18 satuan memberi x+y=18 dan matriks diperbesar [[1,1] | 18]. Tetapkan x=t; maka (x,y)=(t,18−t). Syarat x,y≥0 memberi 0≤t≤18. Untuk t=5 diperoleh (5,13); untuk t=11 diperoleh (11,7). Verifikasi: kedua pasangan berjumlah 18 dan komponennya nonnegatif. Latihan: Suplai 23 satuan dibagi ke aliran u dan v. Nyatakan solusi dengan satu parameter dan tentukan interval agar keduanya nonnegatif.</p>
 <h4>Batas Cakupan</h4>
 <p>Konservasi saja tidak menentukan pembagian yang terjadi atau terbaik. Kapasitas, hubungan tekanan-aliran, atau fungsi tujuan dapat memberi informasi tambahan; optimasi tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Parameterisasi menerapkan variabel bebas dan solusi umum. Himpunan solusi persamaan dapat lebih besar daripada himpunan aliran yang layak secara fisik. Sumber: Strang, edisi ke-5 (2016), §2.2–§2.3; Lay dkk., edisi ke-5 (2016), §1.2 dan §1.5.</p>
+<p>Parameterisasi menerapkan variabel bebas dan solusi umum. Himpunan solusi persamaan dapat lebih besar daripada himpunan aliran yang layak secara fisik. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 <details>
@@ -1788,13 +1788,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk matriks insidensi A, setiap sisi internal menghubungkan dua simpul dengan tanda berlawanan. Maka jumlah baris A adalah vektor nol. Dalam Af=b, syarat perlu konsistensi ialah jumlah komponen b sama dengan nol. Persamaan redundan merupakan kombinasi linear persamaan lain.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: tulis satu neraca per simpul dengan konvensi sama. Langkah 2: jumlahkan neraca agar aliran internal terhapus. Langkah 3: periksa jumlah suplai bersih. Langkah 4: eliminasi matriks augmented; [0 … 0 | 0] menyatakan redundansi. Langkah 5: [0 … 0 | c], c≠0, menyatakan konflik.</p>
+<p>Langkah 1: tulis satu neraca per simpul dengan konvensi sama. Langkah 2: jumlahkan neraca agar aliran internal terhapus. Langkah 3: periksa jumlah suplai bersih. Langkah 4: eliminasi matriks diperbesar; [0 … 0 | 0] menyatakan redundansi. Langkah 5: [0 … 0 | c], c≠0, menyatakan konflik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tiga simpul berantai memiliki suplai 8 pada simpul pertama dan permintaan 8 pada simpul ketiga. Untuk aliran x,y, neracanya x=8, y−x=0, −y=−8. Matriks augmented [[1,0;−1,1;0,−1] | [8,0,−8]]. Lakukan R₂←R₂+R₁, lalu R₃←R₃+R₂: [[1,0;0,1;0,0] | [8,8,0]]. Jadi x=y=8 dan baris ketiga redundan. Verifikasi: y−x=0 dan −y=−8. Latihan: Rantai tiga simpul memiliki suplai 15 di simpul pertama dan permintaan 15 di simpul ketiga. Tuliskan tiga neraca untuk aliran a,b dan gunakan eliminasi untuk mengidentifikasi persamaan redundan.</p>
+<p>Contoh terhitung: Tiga simpul berantai memiliki suplai 8 pada simpul pertama dan permintaan 8 pada simpul ketiga. Untuk aliran x,y, neracanya x=8, y−x=0, −y=−8. Matriks diperbesar [[1,0;−1,1;0,−1] | [8,0,−8]]. Lakukan R₂←R₂+R₁, lalu R₃←R₃+R₂: [[1,0;0,1;0,0] | [8,8,0]]. Jadi x=y=8 dan baris ketiga redundan. Verifikasi: y−x=0 dan −y=−8. Latihan: Rantai tiga simpul memiliki suplai 15 di simpul pertama dan permintaan 15 di simpul ketiga. Tuliskan tiga neraca untuk aliran a,b dan gunakan eliminasi untuk mengidentifikasi persamaan redundan.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembatalan berlaku bagi sisi internal yang tercatat pada kedua ujung dengan tanda berlawanan. Jumlah persamaan redundan bergantung pada struktur jaringan dan susunan model.</p>
 <h4>Keterkaitan</h4>
-<p>Analisis ini menghubungkan kombinasi linear baris, rank, dan redundansi serta membantu memilih neraca independen. Sumber: Strang, edisi ke-5 (2016), §2.3–§2.5 dan §10.1; Lay dkk., edisi ke-5 (2016), §1.3 dan §1.5.</p>
+<p>Analisis ini menghubungkan kombinasi linear baris, rank, dan redundansi serta membantu memilih neraca independen. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.5, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.3, §1.5.</p>
 </details>
 
 <details>
@@ -1810,11 +1810,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah 1: beri tanda konsisten pada suplai dan permintaan. Langkah 2: susun Af=b. Langkah 3: jumlahkan neraca. Langkah 4: jika Σᵥbᵥ≠0, model tidak memiliki solusi. Langkah 5: eliminasi dapat menampilkan kontradiksi sebagai 0=c, c≠0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Sumber memasok 11 dan tujuan meminta 13 satuan; x mengalir dari sumber ke tujuan. Neracanya x=11 dan −x=−13, dengan matriks augmented [[1;−1] | [11,−13]]. Operasi R₂←R₂+R₁ memberi [[1;0] | [11,−2]], yakni 0=−2. Jadi sistem tidak konsisten. Pemeriksaan global memberi 11−13=−2≠0. Latihan: Model tunak tanpa penyimpanan memiliki suplai 17 dan permintaan 20. Jelaskan konflik dengan menjumlahkan neraca dan nyatakan bentuk baris kontradiksi setelah eliminasi.</p>
+<p>Contoh terhitung: Sumber memasok 11 dan tujuan meminta 13 satuan; x mengalir dari sumber ke tujuan. Neracanya x=11 dan −x=−13, dengan matriks diperbesar [[1;−1] | [11,−13]]. Operasi R₂←R₂+R₁ memberi [[1;0] | [11,−2]], yakni 0=−2. Jadi sistem tidak konsisten. Pemeriksaan global memberi 11−13=−2≠0. Latihan: Model tunak tanpa penyimpanan memiliki suplai 17 dan permintaan 20. Jelaskan konflik dengan menjumlahkan neraca dan nyatakan bentuk baris kontradiksi setelah eliminasi.</p>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan berlaku hanya jika semua suplai, permintaan, kehilangan, dan pertukaran dengan lingkungan telah dimasukkan. Perubahan simpanan harus tercantum dalam neraca; ketidakseimbangan dapat menandakan model tidak lengkap.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan ini menggunakan kombinasi persamaan dan baris eselon sebagai sertifikat konflik. Sumber: Strang, edisi ke-5 (2016), §2.3–§2.4 dan §10.1; Lay dkk., edisi ke-5 (2016), §1.2 dan §1.5.</p>
+<p>Pemeriksaan ini menggunakan kombinasi persamaan dan baris eselon sebagai sertifikat konflik. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3–§2.4, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 <details>
@@ -1822,19 +1822,19 @@
 <p><strong>Catatan:</strong> Menambahkan aliran yang sama pada setiap sisi siklus searah mempertahankan neraca simpul. Kebebasan ini merupakan solusi homogen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghubungkan sirkulasi dengan solusi homogen, menyatakan solusi umum sebagai solusi particular ditambah solusi homogen, dan mengenali batas fisik parameter.</p>
+<p>Menghubungkan sirkulasi dengan solusi homogen, menyatakan solusi umum sebagai solusi partikular ditambah solusi homogen, dan mengenali batas fisik parameter.</p>
 <h4>Poin bahasan</h4>
-<p>Tambahan aliran sama pada siklus searah menyeimbangkan aliran masuk dan keluar di tiap simpul. Vektor tambahan berada di ruang nol matriks insidensi. Jika f₀ solusi particular, semua solusi berbentuk f=f₀+z dengan Az=0. Siklus independen dapat memberi beberapa parameter; nonnegativitas dapat membatasinya.</p>
+<p>Tambahan aliran sama pada siklus searah menyeimbangkan aliran masuk dan keluar di tiap simpul. Vektor tambahan berada di ruang nol matriks insidensi. Jika f₀ solusi partikular, semua solusi berbentuk f=f₀+z dengan Az=0. Siklus independen dapat memberi beberapa parameter; nonnegativitas dapat membatasinya.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk Af=b, solusi homogen z memenuhi Az=0. Pada siklus berarah, z bernilai sama pada sisi siklus dan nol pada sisi lain. Jika Af₀=b, maka f₀+z juga solusi. z menyatakan perubahan aliran yang tidak mengubah neraca simpul.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: tetapkan orientasi dan matriks A. Langkah 2: selesaikan Az=0. Langkah 3: eliminasi dan parameterkan solusi homogen. Langkah 4: tulis f=f₀+z jika solusi particular ada. Langkah 5: verifikasi Az=0 dan, bila perlu, periksa f≥0.</p>
+<p>Langkah 1: tetapkan orientasi dan matriks A. Langkah 2: selesaikan Az=0. Langkah 3: eliminasi dan parameterkan solusi homogen. Langkah 4: tulis f=f₀+z jika solusi partikular ada. Langkah 5: verifikasi Az=0 dan, bila perlu, periksa f≥0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tiga sisi membentuk siklus berarah, dengan aliran x₁,x₂,x₃ berurutan. Neracanya x₁−x₃=0, −x₁+x₂=0, −x₂+x₃=0. Matriks augmented [[1,0,−1;−1,1,0;0,−1,1] | [0,0,0]]. Lakukan R₂←R₂+R₁ dan R₃←R₃+R₂: [[1,0,−1;0,1,−1;0,0,0] | [0,0,0]]. Maka x₁=x₂=x₃=t. Verifikasi: di setiap simpul, aliran masuk sama dengan aliran keluar; untuk nonnegativitas, t≥0. Latihan: Empat sisi searah membentuk siklus tanpa suplai luar. Tuliskan sistem homogen dan nyatakan keluarga solusi dengan satu parameter.</p>
+<p>Contoh terhitung: Tiga sisi membentuk siklus berarah, dengan aliran x₁,x₂,x₃ berurutan. Neracanya x₁−x₃=0, −x₁+x₂=0, −x₂+x₃=0. Matriks diperbesar [[1,0,−1;−1,1,0;0,−1,1] | [0,0,0]]. Lakukan R₂←R₂+R₁ dan R₃←R₃+R₂: [[1,0,−1;0,1,−1;0,0,0] | [0,0,0]]. Maka x₁=x₂=x₃=t. Verifikasi: di setiap simpul, aliran masuk sama dengan aliran keluar; untuk nonnegativitas, t≥0. Latihan: Empat sisi searah membentuk siklus tanpa suplai luar. Tuliskan sistem homogen dan nyatakan keluarga solusi dengan satu parameter.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berfokus pada siklus kecil dan ruang nol; kapasitas, dinamika, optimasi, dan teori graf lengkap tidak dibahas. Banyak parameter pada jaringan umum ditentukan oleh hubungan linear, bukan sekadar jumlah sisi.</p>
 <h4>Keterkaitan</h4>
-<p>Sirkulasi merupakan arah homogen; seluruh solusi diperoleh dengan menambahkan elemen ruang nol pada solusi particular. Sumber: Strang §3.2, §10.1; Lay §1.5, §1.6.</p>
+<p>Sirkulasi merupakan arah homogen; seluruh solusi diperoleh dengan menambahkan elemen ruang nol pada solusi partikular. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.2, §10.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5, §1.6.</p>
 </details>
 </details>
 <details>
@@ -1858,7 +1858,7 @@
 <h4>Batas Cakupan</h4>
 <p>Input t bukan variabel solusi. “Derajat paling tinggi dua” mengizinkan c=0, sehingga polinomial dapat berderajat satu atau nol.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan sistem linear pada koefisien dan menyiapkan eliminasi serta analisis konsistensi. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1–§2.3; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.6.</p>
+<p>Menerapkan sistem linear pada koefisien dan menyiapkan eliminasi serta analisis konsistensi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.6.</p>
 </details>
 
 <details>
@@ -1878,7 +1878,7 @@
 <h4>Batas Cakupan</h4>
 <p>Gunakan eliminasi dan substitusi, bukan rumus determinan Vandermonde. Keberadaan dan keunikan ditentukan oleh sistem.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan eliminasi koefisien dan menyiapkan analisis variabel bebas serta data tambahan. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1–§2.3; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.6.</p>
+<p>Menerapkan eliminasi koefisien dan menyiapkan analisis variabel bebas serta data tambahan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.6.</p>
 </details>
 
 <details>
@@ -1898,7 +1898,7 @@
 <h4>Batas Cakupan</h4>
 <p>Data berulang bukan input independen; fokusnya kompatibilitas keluaran pada input yang sama.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan redundansi dan konsistensi dengan baris identitas serta kontradiksi dalam eliminasi. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1–§2.3; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.2 dan §1.5.</p>
+<p>Menghubungkan redundansi dan konsistensi dengan baris identitas serta kontradiksi dalam eliminasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.6.</p>
 </details>
 
 <details>
@@ -1918,7 +1918,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jangan menyatakan solusi tunggal jika masih ada parameter bebas. Cakupan terbatas pada parameterisasi sistem interpolasi kuadrat.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan variabel bebas dengan seluruh solusi dan menyiapkan pengujian data tambahan. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1–§2.3 dan §3.1–§3.5; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.5.</p>
+<p>Menghubungkan variabel bebas dengan seluruh solusi dan menyiapkan pengujian data tambahan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.6.</p>
 </details>
 
 <details>
@@ -1938,7 +1938,7 @@
 <h4>Batas Cakupan</h4>
 <p>Model tidak dinaikkan derajatnya atau diganti dengan regresi. Perubahan model adalah masalah baru yang harus dinyatakan eksplisit.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan sistem koefisien dan memperluas pemeriksaan konsistensi ke data yang tidak dipakai membentuk kandidat. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1–§2.3; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.1–§1.6.</p>
+<p>Menggunakan sistem koefisien dan memperluas pemeriksaan konsistensi ke data yang tidak dipakai membentuk kandidat. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.6.</p>
 </details>
 </details>
 <details>
@@ -1971,7 +1971,7 @@
 <p>Subbab ini membahas aritmetika eksak dan perbedaan nilai eksak dengan hampiran, bukan semua bentuk galat pembulatan dalam komputasi. Desimal berhingga tidak otomatis merupakan hampiran; maknanya bergantung pada data dan konteks.</p>
 
 <h4>Keterkaitan</h4>
-<p>Operasi baris dan pemeriksaan solusi menjadi dasar untuk menafsirkan residu pada Subbab B. Sumber: Strang, Introduction to Linear Algebra, edisi ke-5 (2016), §2.1–§2.3; Lay, Lay, dan McDonald, Linear Algebra and Its Applications, edisi ke-5 (2016), §1.2 dan §1.5.</p>
+<p>Operasi baris dan pemeriksaan solusi menjadi dasar untuk menafsirkan residu pada Subbab B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5.</p>
 </details>
 
 <details>
@@ -1999,7 +1999,7 @@
 <p>Subbab ini membedakan residu dan galat secara konseptual, bukan mengembangkan analisis bilangan kondisi yang menghubungkan keduanya. Residu kecil harus ditafsirkan menurut skala persamaan dan konteks pengukuran.</p>
 
 <h4>Keterkaitan</h4>
-<p>Perhitungan Ax−b berkaitan dengan perkalian matriks-vektor dan pemeriksaan kandidat solusi; pembahasan ini menjadi dasar untuk membedakan solusi eksak dari pendekatan pada Subbab E. Sumber: Strang §4.3, §11.1–§11.2; Lay §6.5.</p>
+<p>Perhitungan Ax−b berkaitan dengan perkalian matriks-vektor dan pemeriksaan kandidat solusi; pembahasan ini menjadi dasar untuk membedakan solusi eksak dari pendekatan pada Subbab E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.3, §11.1–§11.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.5.</p>
 </details>
 
 <details>
@@ -2027,7 +2027,7 @@
 <p>Subbab ini memberi alasan dasar untuk pertukaran baris, bukan analisis kestabilan menyeluruh atau algoritme pivot perangkat lunak. Penilaian pivot kecil bergantung pada skala dan ketelitian data.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pertukaran baris adalah operasi baris elementer yang mempertahankan solusi. Pertimbangan numerik dalam memilih pivot berbeda dari struktur pivot pada eliminasi eksak. Sumber: Strang §4.3, §11.1–§11.2; Lay §6.5.</p>
+<p>Pertukaran baris adalah operasi baris elementer yang mempertahankan solusi. Pertimbangan numerik dalam memilih pivot berbeda dari struktur pivot pada eliminasi eksak. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.2, §11.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §2.3.</p>
 </details>
 
 <details>
@@ -2055,7 +2055,7 @@
 <p>Subbab ini membedakan kesamaan eksak dari kedekatan numerik, tetapi tidak menetapkan toleransi untuk data pengukuran. Ketidakpastian perlu disertakan sebelum persamaan digabungkan atau selisih dianggap dapat diabaikan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pengujian hubungan tepat di antara baris berkaitan dengan operasi baris, pivot, dan rank. Sumber: Strang §4.3, §11.1–§11.2; Lay §6.5.</p>
+<p>Pengujian hubungan tepat di antara baris berkaitan dengan operasi baris, pivot, dan rank. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.3, §11.1–§11.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §2.3.</p>
 </details>
 
 <details>
@@ -2083,7 +2083,7 @@
 <p>Subbab ini membahas konsistensi dan perbedaan solusi eksak dengan pendekatan. Penurunan metode kuadrat terkecil, proyeksi, dan pemilihan fungsi tujuan untuk data bising memerlukan pembahasan tersendiri.</p>
 
 <h4>Keterkaitan</h4>
-<p>Baris kontradiksi dalam matriks augmentasi berkaitan dengan eliminasi dan ruang kolom; pembedaan solusi eksak dengan pendekatan melanjutkan pembahasan residu pada Subbab B. Sumber: Strang §4.3, §11.1–§11.2; Lay §6.5.</p>
+<p>Baris kontradiksi dalam matriks augmentasi berkaitan dengan eliminasi dan ruang kolom; pembedaan solusi eksak dengan pendekatan melanjutkan pembahasan residu pada Subbab B. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §4.3, §11.1–§11.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §6.5.</p>
 </details>
 
 </details>
@@ -2117,7 +2117,7 @@
 <p>Fokusnya diagnosis ketika operasi baris tidak diterapkan pada konstanta. Tiga jenis operasi baris elementer tidak dibuktikan ulang.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan operasi baris dan verifikasi terhadap sistem awal. Diagnosis membedakan transformasi yang mempertahankan himpunan solusi dari transformasi yang mengubahnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, dan Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
+<p>Subbab ini memakai aturan operasi baris dan verifikasi terhadap sistem awal. Diagnosis membedakan transformasi yang mempertahankan himpunan solusi dari transformasi yang mengubahnya. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.3.</p>
 </details>
 
 <details>
@@ -2133,10 +2133,10 @@
 <p>Solusi partikular xₚ hanyalah satu anggota himpunan solusi. Peubah tanpa pivot merupakan peubah bebas; menetapkannya nol hanya memilih satu anggota keluarga. Satu solusi tandingan membantah klaim keunikan, sedangkan parameterisasi lengkap harus mencakup setiap solusi.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk sistem konsisten Ax = b, himpunan solusinya S = {x : Ax = b}. Solusi partikular ialah xₚ ∈ S. Keluarga solusi dapat ditulis x = xₚ + v, dengan v ∈ Nul(A), dan parameter v mencakup semua nilai yang diizinkan.</p>
+<p>Untuk sistem konsisten Ax = b, himpunan solusinya S = {x : Ax = b}. Solusi partikular ialah xₚ ∈ S. Keluarga solusi dapat ditulis x = xₚ + v, dengan v ∈ N(A), dan parameter v mencakup semua nilai yang diizinkan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Uji jawaban tunggal dengan substitusi; lakukan eliminasi untuk menemukan kolom pivot dan peubah bebas; beri parameter pada peubah bebas, lalu nyatakan peubah pivot dengannya. Uji nilai parameter berbeda dan tuliskan keluarga lengkap. Untuk sistem homogen, x = Σtⱼvⱼ dengan vⱼ basis Nul(A); untuk sistem tak homogen konsisten, x = xₚ + Σtⱼvⱼ.</p>
+<p>Uji jawaban tunggal dengan substitusi; lakukan eliminasi untuk menemukan kolom pivot dan peubah bebas; beri parameter pada peubah bebas, lalu nyatakan peubah pivot dengannya. Uji nilai parameter berbeda dan tuliskan keluarga lengkap. Untuk sistem homogen, x = Σtⱼvⱼ dengan vⱼ basis N(A); untuk sistem tak homogen konsisten, x = xₚ + Σtⱼvⱼ.</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh terhitung:</strong> Sistem 2x + y = 5 dipenuhi oleh (2, 1), tetapi pasangan itu bukan satu-satunya solusi. Tetapkan y = t ∈ ℝ; maka x = (5 − t)/2. Seluruh solusi ialah (x, y) = ((5 − t)/2, t), t ∈ ℝ. Untuk t = 3 diperoleh (1, 3), solusi berbeda. Secara umum, 2((5 − t)/2) + t = 5. Jawaban akhir: keluarga tersebut mencakup semua t ∈ ℝ.<br><strong>Latihan:</strong> Tentukan seluruh solusi 3u − v = 8 dengan parameter. Jelaskan mengapa (3, 1) bukan satu-satunya solusi.</p>
@@ -2145,7 +2145,7 @@
 <p>Fokusnya jawaban tidak lengkap dan parameterisasi. Prosedur eliminasi terperinci serta teori basis ruang nol dibahas di bagian lain.</p>
 
 <h4>Keterkaitan</h4>
-<p>Keluarga solusi menghubungkan bentuk eselon, ruang nol, dan solusi partikular. Sumber: Strang, edisi ke-5 (2016), §3.1–§3.3; Lay dkk., edisi ke-5 (2016), §1.5–§1.6 dan §2.8.</p>
+<p>Keluarga solusi menghubungkan bentuk eselon, ruang nol, dan solusi partikular. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1–§3.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.5–§1.6, §2.8.</p>
 </details>
 
 <details>
@@ -2173,7 +2173,7 @@
 <p>Subbab ini membedakan baris [0, 0 | 1] dari [0, 0 | 0] dan menjelaskan dampaknya pada konsistensi, bukan mengulang klasifikasi semua sistem konsisten.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan kontradiksi mendahului penghitungan peubah bebas dan parameter. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay dkk., edisi ke-5 (2016), §1.2–§1.5.</p>
+<p>Pemeriksaan kontradiksi mendahului penghitungan peubah bebas dan parameter. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.5.</p>
 </details>
 
 <details>
@@ -2201,7 +2201,7 @@
 <p>Setiap nilai parameter dalam domain soal harus tercakup. Nilai di luar domain yang ditentukan tidak perlu dianalisis.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pembagian kasus memakai kriteria konsistensi dan mencegah hilangnya cabang singular. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3; Lay dkk., edisi ke-5 (2016), §1.2–§1.5.</p>
+<p>Pembagian kasus memakai kriteria konsistensi dan mencegah hilangnya cabang singular. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.5.</p>
 </details>
 
 <details>
@@ -2223,13 +2223,13 @@
 <p>Reduksi A, catat indeks kolom pivot, lalu ambil kolom dengan indeks tersebut dari A asal. Nyatakan Col(A) = span{Aⱼ₁, …, Aⱼᵣ}. Untuk menguji vektor v, selesaikan Az = v dan periksa konsistensinya.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh terhitung:</strong> Ambil A = [[1, 2, 3], [2, 4, 6], [1, 3, 4]]. Operasi R₂ ← R₂ − 2R₁ dan R₃ ← R₃ − R₁ memberi [[1, 2, 3], [0, 0, 0], [0, 1, 1]]. Tukar baris kedua dan ketiga, lalu R₁ ← R₁ − 2R₂; bentuk eselon tereduksi ialah [[1, 0, 1], [0, 1, 1], [0, 0, 0]]. Pivot berada pada kolom 1 dan 2, sehingga rank(A) = 2. <strong>Jejak salah:</strong> mengambil kolom RREF e₁ = (1, 0, 0) dan e₂ = (0, 1, 0) sebagai basis Col(A). <strong>Audit:</strong> kandidat e₁ bahkan bukan anggota Col(A). Jika α(1, 2, 1) + β(2, 4, 3) = e₁, koordinat pertama dan ketiga memberi α + 2β = 1 dan α + 3β = 0, sehingga β = −1 dan α = 3; tetapi koordinat kedua menjadi 2α + 4β = 2, bukan 0. Jadi e₁ ∉ Col(A), dan pasangan e₁, e₂ tidak dapat menjadi basis Col(A). Ambil kolom asal pada indeks pivot: (1, 2, 1) dan (2, 4, 3). Keduanya bebas linear karena persamaan α(1, 2, 1) + β(2, 4, 3) = 0 memaksa α = β = 0. Jawaban akhir: basis Col(A) = {(1, 2, 1), (2, 4, 3)}.<br><strong>Latihan:</strong> Untuk C = [[1, 0, 2], [2, 1, 5], [0, 1, 1]], reduksi C, tentukan indeks pivot, rank, dan basis Col(C) dari kolom asli. Jelaskan mengapa kolom RREF tidak otomatis menjadi basis Col(C).</p>
+<p><strong>Contoh terhitung:</strong> Ambil A = [[1, 2, 3], [2, 4, 6], [1, 3, 4]]. Operasi R₂ ← R₂ − 2R₁ dan R₃ ← R₃ − R₁ memberi [[1, 2, 3], [0, 0, 0], [0, 1, 1]]. Tukar baris kedua dan ketiga, lalu R₁ ← R₁ − 2R₂; bentuk eselon tereduksi ialah [[1, 0, 1], [0, 1, 1], [0, 0, 0]]. Pivot berada pada kolom 1 dan 2, sehingga rank(A) = 2. <strong>Jejak salah:</strong> mengambil kolom RREF e₁ = (1, 0, 0) dan e₂ = (0, 1, 0) sebagai basis Col(A). <strong>Audit:</strong> kandidat e₁ bahkan bukan anggota Col(A). Jika α(1, 2, 1) + β(2, 4, 3) = e₁, koordinat pertama dan ketiga memberi α + 2β = 1 dan α + 3β = 0, sehingga β = −1 dan α = 3; tetapi koordinat kedua menjadi 2α + 4β = 2, bukan 0. Jadi e₁ ∉ Col(A), dan pasangan e₁, e₂ tidak dapat menjadi basis Col(A). Ambil kolom asal pada indeks pivot: (1, 2, 1) dan (2, 4, 3). Keduanya bebas linear karena persamaan α(1, 2, 1) + β(2, 4, 3) = 0 memaksa α = β = 0. Jawaban akhir: basis Col(A) = {(1, 2, 1), (2, 4, 3)}.<br><strong>Latihan: Diberikan C = [[1, 2, 0], [3, 6, 1], [−1, −2, 2]] dengan RREF R = [[1, 2, 0], [0, 0, 1], [0, 0, 0]]. Tunjukkan dengan pemeriksaan sistem Cx = r₁ bahwa kolom pertama R, yaitu e₁ = (1, 0, 0)ᵀ, bukan anggota Col(C), lalu tentukan basis Col(C) yang benar dari kolom asli C (kolom 1 dan 3).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Fokusnya pembangkit ruang kolom, indeks pivot, dan uji keanggotaan; teori umum basis abstrak tidak diulang.</p>
 
 <h4>Keterkaitan</h4>
-<p>Subbab ini menghubungkan rank, kolom pivot, dan empat subruang; ruang kolom asal dapat berbeda dari ruang kolom hasil reduksi. Sumber: Strang, edisi ke-5 (2016), §3.1–§3.5; Lay dkk., edisi ke-5 (2016), §2.8–§2.9.</p>
+<p>Subbab ini menghubungkan rank, kolom pivot, dan empat subruang; ruang kolom asal dapat berbeda dari ruang kolom hasil reduksi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §3.1–§3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.8–§2.9.</p>
 </details>
 
 <details>
@@ -2245,7 +2245,7 @@
 <p>Substitusi menguji keanggotaan; satu kandidat benar tidak membuktikan kelengkapan. Untuk sistem konsisten dengan n peubah dan rank r, banyaknya peubah bebas n − r. Kelengkapan ditunjukkan dengan mencakup setiap solusi. Nilai parameter yang dikecualikan saat pembagian harus diperiksa tersendiri.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Solusi partikular ialah satu vektor yang memenuhi Ax = b; jawaban lengkap mendeskripsikan S = {x : Ax = b}. Jika sistem konsisten dan rank(A) = r, teorema rank–nullity memberi dim Nul(A) = n − r. Nilai ini menghitung peubah bebas, bukan jumlah solusi sebagai bilangan hingga.</p>
+<p>Solusi partikular ialah satu vektor yang memenuhi Ax = b; jawaban lengkap mendeskripsikan S = {x : Ax = b}. Jika sistem konsisten dan rank(A) = r, teorema rank–nullity memberi dim N(A) = n − r. Nilai ini menghitung peubah bebas, bukan jumlah solusi sebagai bilangan hingga.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa konsistensi dan baris kontradiksi; substitusikan kandidat ke sistem awal; hitung r dan bandingkan jumlah peubah bebas dengan n − r; uji keluarga untuk semua nilai parameternya; tunjukkan bahwa setiap solusi dapat ditulis dalam parameterisasi itu. Untuk sistem berparameter, verifikasi setiap cabang secara terpisah. Audit anggota bertanya “apakah memenuhi?”, sedangkan audit kelengkapan bertanya “apakah semua solusi tercakup?”.</p>
@@ -2257,7 +2257,7 @@
 <p>Audit ini memeriksa kebenaran, kelengkapan, dan cakupan kasus pada sistem linear; bukan pengganti pembahasan metode penyelesaian.</p>
 
 <h4>Keterkaitan</h4>
-<p>Audit anggota memakai substitusi; keluarga solusi menghubungkan ruang nol dan peubah bebas; audit cabang menerapkan pembagian kasus. Sumber: Strang, edisi ke-5 (2016), §2.1–§2.3 dan §3.1–§3.5; Lay dkk., edisi ke-5 (2016), §1.1–§1.6 dan §2.8–§2.9.</p>
+<p>Audit anggota memakai substitusi; keluarga solusi menghubungkan ruang nol dan peubah bebas; audit cabang menerapkan pembagian kasus. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3, §3.1–§3.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.6, §2.8–§2.9.</p>
 </details>
 
 </details>
@@ -2274,7 +2274,7 @@
 <h4>Poin bahasan</h4>
 <p>Tulis Ax=b dan bedakan m dari rank(A). Rank(A)=n menjamin paling banyak satu solusi; jika konsisten, solusinya unik. Baris kontradiksi berarti tidak ada solusi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Rank(A) adalah jumlah pivot. Jika rank(A)=n, kolom A bebas linear dan ker(A)={0}. Matriks [A | b] tidak konsisten jika memuat [0 ⋯ 0 | c], c≠0.</p>
+<p>Rank(A) adalah jumlah pivot. Jika rank(A)=n, kolom A bebas linear dan N(A)={0}. Matriks [A | b] tidak konsisten jika memuat [0 ⋯ 0 | c], c≠0.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bentuk [A | b], eliminasi, lalu periksa kontradiksi. Jika konsisten, cari solusi dan uji pada semua persamaan asal. Pivot di setiap kolom variabel membuktikan keunikan.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2283,7 +2283,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jangan simpulkan konflik hanya dari m&gt;n; gunakan eliminasi atau uji langsung. Metode kuadrat terkecil untuk data tak konsisten tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan sistem tinggi, persamaan ekstra, dan verifikasi. Sumber: Strang (2016), §2.1–§2.3; Lay (2016), §1.2–§1.4.</p>
+<p>Menghubungkan sistem tinggi, persamaan ekstra, dan verifikasi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.4.</p>
 </details>
 
 <details>
@@ -2293,9 +2293,9 @@
 <h4>Tujuan</h4>
 <p>Menyajikan solusi lengkap sistem dengan variabel lebih banyak daripada persamaan, memakai parameter bebas secara eksplisit.</p>
 <h4>Poin bahasan</h4>
-<p>Bedakan variabel pivot dan bebas; jumlah variabel bebas n−rank(A). Tulis solusi sebagai solusi khusus ditambah kombinasi arah di ker(A), lalu verifikasi arah tersebut.</p>
+<p>Bedakan variabel pivot dan bebas; jumlah variabel bebas n−rank(A). Tulis solusi sebagai solusi khusus ditambah kombinasi arah di N(A), lalu verifikasi arah tersebut.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk Ax=b konsisten dengan rank(A)=r, dimensi ker(A) adalah n−r. Jika ada dua parameter s,t∈ℝ, x=x₀+s v₁+t v₂, dengan Ax₀=b dan Av₁=Av₂=0.</p>
+<p>Untuk Ax=b konsisten dengan rank(A)=r, dimensi N(A) adalah n−r. Jika ada dua parameter s,t∈ℝ, x=x₀+s v₁+t v₂, dengan Ax₀=b dan Av₁=Av₂=0.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Eliminasi [A | b], tetapkan variabel bebas s,t∈ℝ, lalu selesaikan variabel pivot. Verifikasi persamaan dan tunjukkan tiap pilihan s,t menentukan satu solusi.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2304,7 +2304,7 @@
 <h4>Batas Cakupan</h4>
 <p>Nyatakan parameter real dan independen. Beberapa solusi contoh bukan seluruh keluarga; kendala tambahan hanya berlaku jika dinyatakan.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan parametrisasinya dengan rank, nullitas, dan basis ruang null. Sumber: Strang (2016), §2.1–§2.3, §3.1–§3.2; Lay (2016), §1.2, §1.5, §2.8–§2.9.</p>
+<p>Mengaitkan parametrisasinya dengan rank, nullitas, dan basis ruang null. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3, §3.1–§3.2; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2, §1.5, §2.8–§2.9.</p>
 </details>
 
 <details>
@@ -2325,7 +2325,7 @@
 <h4>Batas Cakupan</h4>
 <p>Gunakan syarat hasil eliminasi, bukan hanya contoh; klasifikasi harus mencakup seluruh ℝ².</p>
 <h4>Keterkaitan</h4>
-<p>Klasifikasi mengikuti perubahan rank dan konsistensi saat koefisien pivot berubah. Sumber: Strang (2016), §2.1–§2.3; Lay (2016), §1.2–§1.4.</p>
+<p>Klasifikasi mengikuti perubahan rank dan konsistensi saat koefisien pivot berubah. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.4.</p>
 </details>
 
 <details>
@@ -2346,7 +2346,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tanpa fungsi objektif, tidak ada satu nilai t terbaik. Nonnegativitas adalah syarat model, bukan sifat otomatis solusi aljabar.</p>
 <h4>Keterkaitan</h4>
-<p>Memisahkan penyelesaian persamaan dari kendala pertidaksamaan. Sumber: Strang (2016), §2.1–§2.3; Lay (2016), §1.1–§1.2, §1.5.</p>
+<p>Memisahkan penyelesaian persamaan dari kendala pertidaksamaan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.2, §1.5.</p>
 </details>
 
 <details>
@@ -2367,7 +2367,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jangan ubah batas derajat atau rata-ratakan data pada soal eksak. Ketidakcocokan tidak menentukan model alternatif atau galat pengukuran.</p>
 <h4>Keterkaitan</h4>
-<p>Koefisien polinom menjadi variabel sistem linear; data tambahan menguji konsistensi. Sumber: Strang (2016), §2.1–§2.3; Lay (2016), §1.1–§1.3.</p>
+<p>Koefisien polinom menjadi variabel sistem linear; data tambahan menguji konsistensi. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.1–§1.3.</p>
 </details>
 
 <details>
@@ -2388,6 +2388,6 @@
 <h4>Batas Cakupan</h4>
 <p>Sertifikat membuktikan sistem kosong, bukan bahwa semua persamaan independen. Ketergantungan baris saja bukan ketidakkonsistenan; ruas kanan juga harus bertentangan.</p>
 <h4>Keterkaitan</h4>
-<p>Baris kontradiksi memberi bukti langsung bahwa solusi mustahil. Sumber: Strang (2016), §2.1–§2.3; Lay (2016), §1.2–§1.4.</p>
+<p>Baris kontradiksi memberi bukti langsung bahwa solusi mustahil. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.1–§2.3; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §1.2–§1.4.</p>
 </details>
 </details>
