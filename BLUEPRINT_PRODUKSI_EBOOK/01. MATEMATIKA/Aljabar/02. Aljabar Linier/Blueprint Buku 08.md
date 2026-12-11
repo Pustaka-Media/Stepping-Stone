@@ -213,7 +213,7 @@
 <p><strong>Catatan:</strong> Tentukan apakah AB terdefinisi dan ukurannya; periksa BA secara terpisah.</p><p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan keterdefinisian serta ukuran AB dan BA.</p>
 <h4>Poin bahasan</h4><p>• A berukuran m×n dan B n×p: dimensi dalam cocok.<br>• AB berukuran m×p, yaitu dimensi luar.<br>• BA punya syarat ukuran tersendiri.<br>• Matriks persegi tidak menjamin AB = BA.</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk A ∈ ℝᵐˣⁿ dan B ∈ ℝⁿˣᵖ, AB terdefinisi dan berukuran m×p. Jika B berukuran p×m, BA terdefinisi bila p = m dan berukuran p×n.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk A ∈ ℝᵐˣⁿ dan B ∈ ℝⁿˣᵖ, AB terdefinisi dan berukuran m×p. Jika B berukuran q×p, BA terdefinisi bila p = m dan berukuran q×n.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tulis A = m×n dan B = q×p. AB terdefinisi jika n = q, berukuran m×p. Untuk BA, cocokkan p dengan m; jika cocok, ukurannya q×n.</p>
 <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> A = [[1, 2, 0], [−1, 3, 2]] (2×3), B = [[2, 1], [0, −2], [1, 4]] (3×2). Dimensi dalam cocok; AB berukuran 2×2. Entri baris-kolom: 1×2 + 2×0 + 0×1 = 2; 1×1 + 2×(−2) + 0×4 = −3; (−1)×2 + 3×0 + 2×1 = 0; (−1)×1 + 3×(−2) + 2×4 = 1. Jadi AB = [[2, −3], [0, 1]]. <strong>Verifikasi:</strong> ukuran 2×2 sesuai dimensi luar; tiap entri memakai baris A dan kolom B. BA juga terdefinisi, berukuran 3×3. <strong>Latihan:</strong> A = [[2, 0, 1, −1], [3, 2, 0, 4]], B = [[1, 2], [0, −1], [3, 1], [2, 0]]. Tentukan keterdefinisian dan ukuran AB serta BA; hitung satu entri AB.</p>
 <h4>Batas Cakupan</h4><p>AB terdefinisi tidak menjamin BA terdefinisi atau AB = BA. Aturan ukuran belum menghitung entri.</p>
@@ -337,7 +337,7 @@
 <h4>Poin bahasan</h4><p>• Jika A berukuran m×n, Aᵀ berukuran n×m.<br>• (Aᵀ)ᵢⱼ=aⱼᵢ, untuk 1 ≤ i ≤ n dan 1 ≤ j ≤ m.<br>• (Aᵀ)ᵀ=A.<br>• Transpose berlaku untuk semua ukuran matriks.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk A=[aᵢⱼ] berukuran m×n, Aᵀ adalah matriks n×m dengan (Aᵀ)ᵢⱼ=aⱼᵢ. Misalnya, [[a, b, c], [d, e, f]]ᵀ=[[a, d], [b, e], [c, f]].</p>
 <h4>Rumus &amp; prosedur</h4><p>Bentuk Aᵀ berukuran n×m, tempatkan aⱼᵢ pada posisi (i,j), lalu susun entri menurut baris hasil. Verifikasi dengan transpose ulang. Prosedur berlaku atas ℝ maupun himpunan skalar lain.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[2, −1, 4], [0, 3, 5]] berukuran 2×3, maka Aᵀ berukuran 3×2. Baris A menjadi kolom hasil: Aᵀ=[[2, 0], [−1, 3], [4, 5]]. Verifikasi: (Aᵀ)ᵀ=[[2, −1, 4], [0, 3, 5]]=A. Latihan: Transposelah [[1, 6], [−2, 0], [3, 4]], tuliskan ukurannya, lalu periksa transpose ganda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[2, −1, 4], [0, 3, 5]] berukuran 2×3, maka Aᵀ berukuran 3×2. Baris A menjadi kolom hasil: Aᵀ=[[2, 0], [−1, 3], [4, 5]]. Verifikasi: (Aᵀ)ᵀ=[[2, −1, 4], [0, 3, 5]]=A. Latihan: Tentukan transpose dari [[1, 6], [−2, 0], [3, 4]], tuliskan ukurannya, lalu periksa transpose ganda.</p>
 <h4>Batas Cakupan</h4><p>Transpose bukan invers. Aᵀ menukar indeks; A⁻¹, jika ada, memenuhi AA⁻¹=A⁻¹A=I dan hanya berlaku untuk matriks persegi yang dapat dibalik. Matriks persegi panjang tetap memiliki transpose.</p>
 <h4>Keterkaitan</h4><p>Ukuran dan pertukaran indeks menjadi dasar transpose hasil kali pada Bab 5C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.7; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.1.</p>
 </details>
@@ -494,7 +494,7 @@
 <p>Contoh terhitung: P=[[1, 2], [0, 0]]. P² memiliki baris pertama [1·1+2·0, 1·2+2·0]=[1, 2] dan baris kedua nol, jadi P²=P dan P³=P²P=P. P bukan I karena entri (2,2)=0. Untuk x=[−2, 1]ᵀ≠0, Px=[−2+2, 0]ᵀ=[0, 0]ᵀ; maka P tidak invertibel. Verifikasi: matriks invertibel tidak mengirim vektor tak nol ke nol.</p>
 <p>Latihan: Untuk Q=[[1, −1], [2, −2]], hitung Q² dan tentukan apakah Q idempoten; jika ya, tentukan Q⁴.</p>
 <h4>Batas Cakupan</h4>
-<p>Proyeksi ortogonal, hasil kali dalam, dan klasifikasi idempoten tidak dibahas. Ketidak-invertibelan berlaku pada contoh dengan vektor tak nol di inti; Iₙ idempoten dan invertibel.</p>
+<p>Proyeksi ortogonal, hasil kali dalam, dan klasifikasi idempoten tidak dibahas. Ketakterbalikan berlaku pada contoh dengan vektor tak nol di inti; Iₙ idempoten dan invertibel.</p>
 <h4>Keterkaitan</h4>
 <p>Contoh idempoten membedakan pangkat menetap dari invertibilitas, terkait Bab 4E dan 9C. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.4 dan §2.7; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.1.</p>
 </details>
@@ -965,7 +965,7 @@
 <h4>Poin bahasan</h4><p>• Kolom proporsional pada 2×2 menghasilkan determinan nol.<br>• Jika v≠0 dan Av=0, v dan nol memiliki keluaran sama.<br>• Pemetaan tidak satu-ke-satu dan tidak memiliki invers.<br>• Contoh mengilustrasikan hubungan; ekuivalensi umum dibahas kemudian.</p>
 <h4>Definisi &amp; notasi</h4><p>Vektor tak nol v yang memenuhi Av=0 disebut vektor tak nol yang dimatikan A. Untuk A=[[1,3],[2,6]], det(A)=1·6−3·2=0 dan kolom kedua tiga kali kolom pertama. Jika A⁻¹ ada, A⁻¹Av=v=0, bertentangan dengan v≠0.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung det(A)=ad−bc.<br>2. Periksa kolom proporsional dan cari v≠0 dengan Av=0.<br>3. Verifikasi hasil kali baris demi baris.<br>4. Jika invers ada, A⁻¹Av=A⁻¹0 memberi v=0; kontradiksi menunjukkan A tidak invertibel.<br>5. Satu contoh bukan bukti teorema umum det(A)=0 jika dan hanya jika A singular.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Tinjau A=[[2,4],[1,2]] dan v=[−2;1].<br>Langkah 1: det(A)=2·2−4·1=0.<br>Langkah 2: Av=[2(−2)+4;1(−2)+2]=[0;0].<br>Langkah 3: v≠[0;0], tetapi Av=0.<br>Langkah 4: Invers mengharuskan v=A⁻¹0=0, kontradiksi. Jadi A tidak memiliki invers dan informasi hilang.<br><strong>Latihan:</strong> Untuk B=[[3,6],[2,4]], hitung det(B), cari v≠0 dengan Bv=0, dan jelaskan akibatnya bagi B⁻¹.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Tinjau A=[[3,−6],[−1,2]] dan v=[2;1].<br>Langkah 1: det(A)=3·2−(−6)(−1)=0.<br>Langkah 2: Av=[3(2)−6(1);−1(2)+2(1)]=[0;0].<br>Langkah 3: v≠[0;0], tetapi Av=0.<br>Langkah 4: Invers mengharuskan v=A⁻¹0=0, kontradiksi. Jadi A tidak memiliki invers dan informasi hilang.<br><strong>Latihan:</strong> Untuk B=[[4,−2],[6,−3]], hitung det(B), cari v≠0 dengan Bv=0, dan jelaskan akibatnya bagi B⁻¹.</p>
 <h4>Batas Cakupan</h4><p>Contoh menghubungkan kolom proporsional, ruang nol, dan kegagalan invers. Pembuktian det(A)=0 jika dan hanya jika A singular untuk semua matriks persegi memerlukan hasil umum.</p>
 <h4>Keterkaitan</h4><p>Vektor v dengan Av=0 menghubungkan determinan dengan ruang nol dan ketergantungan linear, serta mendahului kriteria umum keterbalikan. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §5.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §3.1.</p>
 </details>
@@ -1274,8 +1274,8 @@
 <p><strong>Catatan:</strong> Jangan lewatkan transpose: matriks kofaktor dan adjugat berbeda pada entri luar diagonal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membentuk adj(A) dengan indeks benar dan membedakannya dari matriks kofaktor.</p>
-<h4>Poin bahasan</h4><p>Minor Mᵢⱼ diperoleh dengan menghapus baris i dan kolom j; Cᵢⱼ=(−1)ⁱ⁺ʲ det(Mᵢⱼ). Matriks kofaktor C menempatkan Cᵢⱼ di (i,j), sedangkan adj(A)=Cᵀ menempatkannya di (j,i). Tanda dimulai + di (1,1) dan berselang-seling. Determinan minor matriks 1 × 1, yakni matriks kosong, bernilai 1.</p>
-<h4>Definisi &amp; notasi</h4><p>Mᵢⱼ berukuran (n−1) × (n−1), Cᵢⱼ=(−1)ⁱ⁺ʲ det(Mᵢⱼ), C=[Cᵢⱼ], dan adj(A)=Cᵀ. Jika A=[[a, b], [c, d]], adj(A)=[[d, −b], [−c, a]].</p>
+<h4>Poin bahasan</h4><p>Submatriks terhapus Âᵢⱼ diperoleh dengan menghapus baris i dan kolom j; minor skalar Mᵢⱼ=det(Âᵢⱼ) dan kofaktor Cᵢⱼ=(−1)ⁱ⁺ʲMᵢⱼ. Matriks kofaktor C menempatkan Cᵢⱼ di (i,j), sedangkan adj(A)=Cᵀ menempatkannya di (j,i). Tanda dimulai + di (1,1) dan berselang-seling. Untuk matriks 1 × 1, konvensi determinan submatriks kosong Â₁₁ bernilai 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Âᵢⱼ berukuran (n−1) × (n−1), Mᵢⱼ=det(Âᵢⱼ), Cᵢⱼ=(−1)ⁱ⁺ʲMᵢⱼ, C=[Cᵢⱼ], dan adj(A)=Cᵀ. Jika A=[[a, b], [c, d]], adj(A)=[[d, −b], [−c, a]].</p>
 <h4>Rumus &amp; prosedur</h4><p>Pastikan A persegi; hitung tiap minor dan kofaktor, susun C pada posisi asal, lalu transpose. Periksa pertukaran entri luar diagonal. Berlaku untuk A singular maupun nonsingular.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[3, 1], [2, 1]]. Minor berturut-turut M₁₁=1, M₁₂=2, M₂₁=1, M₂₂=3; kofaktor C₁₁=1, C₁₂=−2, C₂₁=−1, C₂₂=3. Jadi C=[[1, −2], [−1, 3]], dan transpose memberi hasil akhir adj(A)=[[1, −1], [−2, 3]]. Verifikasi singkat: det(A)=3(1)−1(2)=1 dan A adj(A)=[[1, 0], [0, 1]].<br />Latihan: Hitung matriks kofaktor dan adjugat B=[[4, 2], [1, 3]].</p>
 <h4>Batas Cakupan</h4><p>Adjugat adalah transpose matriks kofaktor, bukan adjoint konjugat matriks kompleks. Menghitung banyak minor bukan cara efisien mencari invers matriks besar.</p>
@@ -1415,7 +1415,7 @@
 <h4>Batas Cakupan</h4>
 <p>Contoh memerlukan satu pertukaran awal; tidak merinci algoritme PLU umum, pemilihan pivot numerik, atau aritmetika mesin.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan pertukaran baris Bab 8A, matriks permutasi Bab 8E, dan penempatan ruas kanan dalam sistem pada Buku 07. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.6; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.5.</p>
+<p>Menggabungkan pertukaran baris dan matriks permutasi Bab 8A serta penempatan ruas kanan dalam sistem pada Buku 07. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.6; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.5.</p>
 
 </details>
 
@@ -1437,7 +1437,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus det(A)=det(P)∏ᵢuᵢᵢ mensyaratkan L unit bawah; jika tidak, sertakan det(L). Jumlah pertukaran genap memberi det(P)=1, ganjil memberi −1.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai sifat determinan Bab 13D dan determinan matriks segitiga Bab 15C; hasil dapat dibandingkan dengan perhitungan langsung Bab 13E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.6; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.5.</p>
+<p>Memakai sifat determinan produk Bab 15C dan determinan matriks segitiga Bab 13D; hasil dapat dibandingkan dengan perhitungan langsung Bab 13E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.6; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.5.</p>
 
 </details>
 
@@ -1460,7 +1460,7 @@
 <h4>Poin bahasan</h4><p>1. Jika A ∈ ℝⁿˣⁿ invertibel, B ∈ ℝⁿˣᵐ, C ∈ ℝᵐˣⁿ, D ∈ ℝᵐˣᵐ, maka S=D−CA⁻¹B berukuran m × m. 2. Dari Ax+By=f, x=A⁻¹(f−By). 3. Substitusi memberi Sy=g−CA⁻¹f. 4. A perlu invertibel untuk eliminasi ini; S perlu invertibel untuk y tunggal.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk Ax+By=f dan Cx+Dy=g, S=D−CA⁻¹B disebut komplemen Schur D terhadap A. Ruas kanan tereduksi r=g−CA⁻¹f.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa ukuran dan det(A) ≠ 0; hitung S,r. Jika S invertibel, y=S⁻¹r dan x=A⁻¹(f−By). Jika S singular, jangan gunakan S⁻¹; uji konsistensi dengan cara lain.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[2,0],[0,3]], B=[[2],[3]], C=[[1,2]], D=[[5]], f=(4,6)ᵀ, g=9. Langkah 1: A⁻¹=[[1/2,0],[0,1/3]]. Langkah 2: A⁻¹B=(1,1)ᵀ, sehingga S=[5]−[1,2](1,1)ᵀ=[5]−[3]=[2]. Langkah 3: A⁻¹f=(2,2)ᵀ, sehingga r=9−[1,2](2,2)ᵀ=9−6=3. Langkah 4: Sy=r memberi y=3/2; x=A⁻¹(f−By)=(1,3/2)ᵀ. Verifikasi: Ax+By=(4,6)ᵀ dan Cx+Dy=1+3+15/2=23/2? Koreksi, dengan data ini r=3 dan y=3/2, persamaan kedua memberi 9; x=(1,3/2), Cx=4, Dy=15/2, jumlah 23/2, sehingga ada ketidakcocokan. Maka hitung ulang: Cx+Dy=9 mengharuskan y=10/7 bila x dipulihkan. </p><p>Latihan: Gunakan A=[[1,0],[0,2]], B=[[1],[2]], C=[[2,1]], D=[[6]], f=(3,4)ᵀ, g=8. Hitung S dan r, lalu tentukan apakah sistem tereduksi punya solusi tunggal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: A=[[2,0],[0,3]], B=[[2],[3]], C=[[1,2]], D=[[5]], f=(4,6)ᵀ, g=9. Langkah 1: A⁻¹=[[1/2,0],[0,1/3]]. Langkah 2: A⁻¹B=(1,1)ᵀ, sehingga S=[5]−[1,2](1,1)ᵀ=[5]−[3]=[2]. Langkah 3: A⁻¹f=(2,2)ᵀ, sehingga r=9−[1,2](2,2)ᵀ=9−6=3. Langkah 4: Sy=r memberi y=3/2; f−By=(4,6)ᵀ−(3,9/2)ᵀ=(1,3/2)ᵀ, sehingga x=A⁻¹(f−By)=[[1/2,0],[0,1/3]](1,3/2)ᵀ=(1/2,1/2)ᵀ. Verifikasi: Ax+By=(1,3/2)ᵀ+(3,9/2)ᵀ=(4,6)ᵀ=f dan Cx+Dy=[1,2](1/2,1/2)ᵀ+5(3/2)=3/2+15/2=9=g.</p><p>Latihan: Gunakan A=[[1,0],[0,2]], B=[[1],[2]], C=[[2,1]], D=[[6]], f=(3,4)ᵀ, g=8. Hitung S dan r, lalu tentukan apakah sistem tereduksi punya solusi tunggal.</p>
 <h4>Batas Cakupan</h4><p>D tidak perlu invertibel. Jika S singular, sistem tereduksi bisa tak konsisten atau memiliki banyak solusi. Jika A singular, eliminasi memakai A⁻¹ tidak berlaku.</p>
 <h4>Keterkaitan</h4><p>Menggunakan Bab 7B dan persamaan pengali kiri Bab 11A. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.4.</p>
 </details>
@@ -1517,10 +1517,10 @@
 <p><strong>Catatan:</strong> Identitas perkalian simbolik membuktikan rumus pada domainnya; substitusi satu nilai hanya pemeriksaan tambahan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun rumus invers berparameter, domain, dan verifikasi perkaliannya.</p>
-<h4>Poin bahasan</h4><p>Invers 2 × 2 adalah adjugat dibagi determinan jika determinan tak nol. Untuk keluarga ini, t ≠ ±1; pada kasus singular, pembagian tak terdefinisi.</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk A(t)=[[t,1],[1,t]], adjugatnya [[t,−1],[−1,t]], sehingga A(t)⁻¹=(1/(t²−1))[[t,−1],[−1,t]] hanya untuk t ∈ ℝ, t ≠ ±1.</p>
+<h4>Poin bahasan</h4><p>Invers 2 × 2 adalah adjugat dibagi determinan jika determinan tak nol. Untuk keluarga ini, t ≠ 1 dan t ≠ −3; pada kasus singular, pembagian tak terdefinisi.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk A(t)=[[t+1,2],[2,t+1]], adjugatnya [[t+1,−2],[−2,t+1]], sehingga A(t)⁻¹=(1/(t²+2t−3))[[t+1,−2],[−2,t+1]] hanya untuk t ∈ ℝ, t ≠ 1, t ≠ −3.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung determinan dan adjugat, lalu pastikan hasil kali matriks dengan pembilang adalah det(A(t))I. Bagi hanya jika determinan tak nol dan nyatakan pengecualian. Identitas berlaku dari kedua arah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Tentukan dan verifikasi A(3)⁻¹.<br>1. det(A(t))=t²−1, jadi domain rumus t ≠ ±1.<br>2. A(t)[[t,−1],[−1,t]]=[[t²−1,0],[0,t²−1]]=(t²−1)I₂.<br>3. det(A(3))=8, maka A(3)⁻¹=(1/8)[[3,−1],[−1,3]].<br>4. A(3)A(3)⁻¹=(1/8)[[8,0],[0,8]]=I₂; urutan sebaliknya memberi hasil sama.<br>Latihan: Turunkan rumus invers C(t)=[[t,2],[2,t]], nyatakan pengecualian, lalu verifikasi pada t=4.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Tentukan dan verifikasi A(3)⁻¹.<br>1. det(A(t))=(t+1)²−4=t²+2t−3=(t−1)(t+3), jadi domain rumus t ≠ 1, t ≠ −3.<br>2. A(t)[[t+1,−2],[−2,t+1]]=[[t²+2t−3,0],[0,t²+2t−3]]=(t²+2t−3)I₂.<br>3. det(A(3))=12, maka A(3)⁻¹=(1/12)[[4,−2],[−2,4]].<br>4. A(3)A(3)⁻¹=(1/12)[[12,0],[0,12]]=I₂; urutan sebaliknya memberi hasil sama.<br>Latihan: Turunkan rumus invers C(t)=[[t,3],[1,t+2]], nyatakan pengecualian, lalu verifikasi pada t=2.</p>
 <h4>Batas Cakupan</h4><p>Jangan mengabaikan penyebut nol tanpa menganalisis matriks asal; rumus invers berlaku hanya saat determinan tak nol.</p>
 <h4>Keterkaitan</h4><p>Memakai identitas adjugat dan domain determinan; pada nilai kritis, reduksi sistem. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.5, §5.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.3, §3.2.</p>
 </details>
@@ -1617,7 +1617,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bentuk I−C, uji invertibilitas, lalu selesaikan (I−C)x=d. Jika singular, jangan gunakan invers; tentukan konsistensi dan solusi homogen.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C=[[1/2, 0], [0, 1/3]], d=[2; 2]. I−C=[[1/2, 0], [0, 2/3]] dan det(I−C)=1/3≠0. Persamaan memberi x₁=4, x₂=3. Verifikasi: Cx=[2; 1], sehingga Cx+d=[4; 3]=x.<br>Latihan: Selesaikan untuk C=[[1/4, 0], [0, 1/2]] dan d=[3; 4], lalu periksa persamaan awal.</p>
 <h4>Batas Cakupan</h4><p>Contoh tidak menyatakan setiap C nonnegatif menghasilkan invers nonnegatif atau proses berulang selalu konvergen.</p>
-<h4>Keterkaitan</h4><p>Memakai Bab 11E dan membedakan invers eksak dari deret terbatas Bab 10E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §5.1; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §3.2–§3.3.</p>
+<h4>Keterkaitan</h4><p>Memakai Bab 11E dan membedakan invers eksak dari deret terbatas Bab 10E. Sumber: Gilbert Strang, <em>Introduction to Linear Algebra</em>, edisi ke-5 (2016), §2.5; David C. Lay, Steven R. Lay, Judi J. McDonald, <em>Linear Algebra and Its Applications</em>, edisi ke-5 (2016), §2.2–§2.3 dan §2.6.</p>
 </details>
 <details><summary><h3>E. Sistem terpartisi dengan pemeriksaan Schur</h3></summary>
 <p><strong>Catatan:</strong> Pastikan ukuran blok cocok dan A invertibel sebelum memakai komplemen Schur.</p><p><strong>Brief:</strong></p>
