@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Polinomial sebagai objek: istilah dan kategori</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menatap polinomial bukan sebagai bahan persamaan (urusan Buku 03) melainkan sebagai objek berdiri sendiri: satu ekspresi dengan pangkat bilangan bulat tidak negatif, aturan penulisan baku, dan seluruh istilah — suku, koefisien, derajat — yang akan dipakai di setiap bab sesudahnya; karena itu definisi dan pembacaan bentuk dipasang dulu, sebelum operasi apa pun diijinkan.</p>
+<p><strong>Catatan:</strong> Bab ini menatap polinomial bukan sebagai bahan persamaan (urusan Buku 03) melainkan sebagai objek berdiri sendiri: satu ekspresi dengan pangkat bilangan bulat tidak negatif, aturan penulisan baku, dan seluruh istilah — suku, koefisien, derajat — yang akan dipakai di setiap bab sesudahnya; karena itu definisi dan pembacaan bentuk dipasang dulu, sebelum operasi apa pun diizinkan.</p>
 
   <details>
   <summary><h3>A. Definisi dan syarat pangkat</h3></summary>
@@ -458,7 +458,7 @@
   <p>Pembaca memakai sifat komutatif, asosiatif, dan identitas untuk memeriksa hasil operasi tambah-kurang.</p>
 
   <h4>Poin bahasan</h4>
-  <p>komutatif: P + Q = Q + P (hasil sama); asosiatif: pengelompokan bebas; identitas: P + 0 = P; kebalikan: P + (−P) = 0 → dasar pengurangan; konsekuensi: urutan mengerjakan rangkaian tidak mengubah hasil — bila beda, ada kesalahan langkah; memakai sifat sebagai skors cepat saat hasil dua jalur beda.</p>
+  <p>komutatif: P + Q = Q + P (hasil sama); asosiatif: pengelompokan bebas; identitas: P + 0 = P; kebalikan: P + (−P) = 0 → dasar pengurangan; konsekuensi: urutan mengerjakan rangkaian tidak mengubah hasil — bila beda, ada kesalahan langkah; memakai sifat sebagai pemeriksaan cepat saat hasil dua jalur beda.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>identitas penjumlahan polinomial (nol polinomial); polinomial kebalikan.</p>
@@ -687,7 +687,7 @@
   <p>contoh terhitung: pada (2x − 1)³ = (2x)³ − 3(2x)²(1) + 3(2x)(1)² − 1³ = 8x³ − 12x² + 6x − 1 berderajat 3; latihan: enam butir: (x² − 1)(x² + 1); (3x + 2)(2x − 5); −(x − 1)(x + 1)x; (x − 2)³; (x² + 2x)(x − 1) + x³; tentukan s agar (x + s)(2x − 3) hasilnya berkoefisien x sebesar 1 (cocokkan koefisien).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>derajat ≤ 4 pada latihan; pembagian → Bab 5. Penyajian algoritme berupa langkah bernomor dan persamaan berurutan, bukan susunan kolom. Jika tata letak bersusun dibutuhkan, gunakan gambar dengan teks alternatif yang menjelaskan operasi dan hasilnya.</p>
+  <p>derajat ≤ 4 pada latihan; pembagian → Bab 5. tata cara penulisan langkah perkalian mengikuti ketentuan Bab 4B.</p>
 
   <h4>Keterkaitan</h4>
   <p>menutup operasi; mempersiapkan pembagian (operasi balikan perkalian) di Bab 5. Sumber: OpenStax, Intermediate Algebra 2e (2020), §5.3.</p>
@@ -808,7 +808,7 @@
   <p>penulisan hasil pembagian; pemeriksaan balik (verifikasi balikan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>prosedur: baca Q dan R → hitung D·Q + R → cocokkan dengan P → cocokkan deg dan pimpinan sebagai skors cepat.</p>
+  <p>prosedur: baca Q dan R → hitung D·Q + R → cocokkan dengan P → cocokkan deg dan pimpinan sebagai pemeriksaan cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>contoh terhitung: jika pembagi D = x − 3, hasil bagi Q = 2x + 1, dan sisa R = 5, rekonstruksi D·Q + R = (x − 3)(2x + 1) + 5 = 2x² − 5x + 2; latihan: dari hasil (x² + 3x + 2) ÷ (x + 1): tulis Q dan R, lalu periksa balik; dari hasil sintetis 4, 9, 23 dengan sisa 45 untuk pembagian oleh (x − 2): rekonstruksi P(x) lengkap lewat D·Q + R dan sebut derajat serta pimpinannya.</p>
@@ -1119,7 +1119,7 @@
   <p>Pembaca berpindah bebas antara daftar akar dan bentuk hasil kali faktor linear.</p>
 
   <h4>Poin bahasan</h4>
-  <p>c akar ⇔ (x − c) faktor (teorema faktor Bab 6C); dari akar a, b, c → P = k(x − a)(x − b)(x − c) dengan k parameter pimpinan; dari bentuk terfaktor → akar dibaca langsung termasuk akar berulang; kapan k ≠ 1 (infiniti polinomial dengan akar sama); membaca akar dari faktor berpangkat: (x − 3)² memberi akar 3 dengan multiplisitas 2 (Bab 7C); pemeriksaan: derajat hasil kali = jumlah pangkat = derajat.</p>
+  <p>c akar ⇔ (x − c) faktor (teorema faktor Bab 6C); dari akar a, b, c → P = k(x − a)(x − b)(x − c) dengan k parameter pimpinan; dari bentuk terfaktor → akar dibaca langsung termasuk akar berulang; kapan k ≠ 1 (tak hingga banyak polinomial dengan akar sama); membaca akar dari faktor berpangkat: (x − 3)² memberi akar 3 dengan multiplisitas 2 (Bab 7C); pemeriksaan: derajat hasil kali = jumlah pangkat = derajat.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>parameter pimpinan k; translasi akar ⇔ faktor.</p>
@@ -1134,7 +1134,7 @@
   <p>daftar akar lengkap (real dulu); daftar parsial → faktor parsial Bab 6D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 6C–E. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
+  <p>memakai Bab 6C–E. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
 
   </details>
 
@@ -1541,10 +1541,10 @@
   <p>contoh terhitung: bentuk 16x² − 9 = (4x)² − 3² difaktorkan sebagai beda kuadrat (4x − 3)(4x + 3), sedangkan x² + 8x + 16 = (x + 4)²; latihan: faktorkan: 9x² − 25; x⁴ − 16x² (tarik x² dulu, baru beda kuadrat); x² − 6x + 9; 4x² + 12x + 9; tunjukkan x² + 9 tidak terfaktor nyata dengan memeriksa D.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>hanya pola dua langkah; bentuk empat suku → Bab 10A. Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.</p>
+  <p>hanya pola dua langkah; bentuk empat suku → Bab 10A. pemisahan cakupan dengan Buku 02 dan Buku 03 mengikuti ketentuan Bab 9C, kini khusus untuk pola selisih kuadrat dan kuadrat sempurna.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menyempurnakan tinjau Buku 02–03. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.</p>
+  <p>menyempurnakan tinjau Buku 02–03. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
 
   </details>
 
@@ -1598,7 +1598,7 @@
   <p>prosedur per butir: jalur baku → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: bentuk 49 − x² = (7 − x)(7 + x) = −(x − 7)(x + 7), terbukti bila dikalikan kembali menjadi 49 − x²; latihan: enam butir: x² + 9x + 20; 12x³ − 18x²; −2x² + 8; x⁴ − 10x² + 25 (bentuk apa — kelipatan pola); 6x³ + 9x² − 6x.</p>
+  <p>contoh terhitung: bentuk 49 − x² = (7 − x)(7 + x) = −(x − 7)(x + 7), terbukti bila dikalikan kembali menjadi 49 − x²; latihan: enam butir: x² + 9x + 20; 12x³ − 18x²; −2x² + 8; x⁴ − 10x² + 25 (bentuk apa — kelipatan pola); 6x³ + 9x² − 6x; x² + 2x + 5 (uji apakah terfaktor di ℝ).</p>
 
   <h4>Batas Cakupan</h4>
   <p>seluruh bentuk satu variabel nyata; pola khas berderajat tinggi → Bab 10.</p>
@@ -1731,7 +1731,7 @@
   <p>faktor sisa boleh dibiarkan non-linear bila D kurang dari 0; faktor sisa kuadrat dengan D ≥ 0 → faktorkan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>generalisasi Bab 10C. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.</p>
+  <p>generalisasi Bab 10C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
 
   </details>
 
@@ -1761,7 +1761,7 @@
   <p>bentuk Ax^{2m} + Bx^m + C untuk m bulat positif; m dapat genap atau ganjil, misalnya m = 2 atau 3. Ini faktorisasi identitas, bukan penyelesaian y yang bebas dari batas rentang saat dikembalikan menjadi x.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai pola Bab 9C pada bentuk berpangkat. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
+  <p>memakai pola Bab 9C pada bentuk berpangkat. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.4.</p>
 
   </details>
 
@@ -1992,7 +1992,7 @@
   <details>
   <summary><h3>B. Teorema akar rasional</h3></summary>
 
-  <p><strong>Catatan:</strong> Teorema dinyatakan lengkap: akar rasional p/q (terpotong) harus berpembilang faktor konstanta dan berpenyebut faktor pimpinan — dan kata "harus" itulah seluruh gunanya: gagal di daftar ini berarti bukan rasional, sehingga daftar kandidat boleh dideklarasikan lengkap.</p>
+  <p><strong>Catatan:</strong> Teorema dinyatakan lengkap: akar rasional p/q (pecahan paling sederhana) harus berpembilang faktor konstanta dan berpenyebut faktor pimpinan — dan kata "harus" itulah seluruh gunanya: gagal di daftar ini berarti bukan rasional, sehingga daftar kandidat boleh dideklarasikan lengkap.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2000,7 +2000,7 @@
   <p>Pembaca menyatakan teorema akar rasional dan menyusun daftar kandidat lengkap dari koefisien.</p>
 
   <h4>Poin bahasan</h4>
-  <p>pernyataan: bila p/q (terpotong) akar dari polinomial berkoefisien bulat, maka p | konstanta dan q | pimpinan; daftar kandidat = ± semua p/q dari pasangan pembagi; prasyarat saling terpotong (agar tak ada kandidat ganda); pernyataan sebagian: kandidat TERLEWAT tidak ada — tetapi kandidat yang ada belum tentu akar (tetap diuji); bentuk dengan pimpinan 1 → q = 1 → kandidat hanya pembilang faktor konstanta.</p>
+  <p>pernyataan: bila p/q (pecahan paling sederhana) akar dari polinomial berkoefisien bulat, maka p | konstanta dan q | pimpinan; daftar kandidat = ± semua p/q dari pasangan pembagi; prasyarat relatif prima (FPB = 1) (agar tak ada kandidat ganda); pernyataan sebagian: kandidat TERLEWAT tidak ada — tetapi kandidat yang ada belum tentu akar (tetap diuji); bentuk dengan pimpinan 1 → q = 1 → kandidat hanya pembilang faktor konstanta.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>teorema akar rasional; himpunan kandidat; p/q terpotong.</p>
@@ -2754,7 +2754,7 @@
   <p>Pembaca menurunkan bentuk hasil-kali-penuh dan membaca kembali data P dari bentuk itu.</p>
 
   <h4>Poin bahasan</h4>
-  <p>penurunan berputar: akar → bagi → sisanya juga berakar → sampai konstanta; bentuk akhir: P(x) = a(x − r₁)(x − r₂)…(x − rₙ), n = derajat, a = koefisien pimpinan; membaca ulang: Σ akar = −koefisien xⁿ⁻¹/a (Vieta Bab 7 kini untuk SEMUA polinomial); pengulangan diijinkan: r boleh sama (faktor berpangkat); pemeriksaan: n faktor linear × derajat n, konstanta a·(−r₁)… cocok.</p>
+  <p>penurunan berputar: akar → bagi → sisanya juga berakar → sampai konstanta; bentuk akhir: P(x) = a(x − r₁)(x − r₂)…(x − rₙ), n = derajat, a = koefisien pimpinan; membaca ulang: Σ akar = −koefisien xⁿ⁻¹/a (Vieta Bab 7 kini untuk SEMUA polinomial); pengulangan diizinkan: r boleh sama (faktor berpangkat); pemeriksaan: n faktor linear × derajat n, konstanta a·(−r₁)… cocok.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>bentuk kanonik kompleks; akar berpengulangan.</p>
@@ -2914,7 +2914,7 @@
   <p>Pembaca menyatakan teorema pasangan konjugat beserta syarat sahnya dan menemukan pasangan akar.</p>
 
   <h4>Poin bahasan</h4>
-  <p>pernyataan: P berkoefisien real, z akar ⇒ z̄ akar (pangkat sama); SYARAT: koefisien real — bila ada satu koefisien pun yang kompleks, teorema tidak otomatis (kontracontoh singkat: P = x − (1 + i) punya akar 1 + i tanpa konjugatnya); alasan teorema: untuk koefisien real, P(z̄) = overline{P(z)}, sehingga P(z) = 0 mengakibatkan P(z̄) = 0; jumlah akar yang real dari Vieta hanya pemeriksaan konsistensi, bukan bukti pasangan konjugat; jumlah akar genap untuk non-real; contoh cepat: akar 2 + 3i pada kubik real → langsung ada 2 − 3i.</p>
+  <p>pernyataan: P berkoefisien real, z akar ⇒ z̄ akar (pangkat sama); SYARAT: koefisien real — bila ada satu koefisien pun yang kompleks, teorema tidak otomatis (kontracontoh singkat: P = x − (1 + i) punya akar 1 + i tanpa konjugatnya); alasan teorema: untuk koefisien real, P(z̄) = P(z)‾, sehingga P(z) = 0 mengakibatkan P(z̄) = 0; jumlah akar yang real dari Vieta hanya pemeriksaan konsistensi, bukan bukti pasangan konjugat; jumlah akar genap untuk non-real; contoh cepat: akar 2 + 3i pada kubik real → langsung ada 2 − 3i.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>teorema pasangan konjugat; pasangan akar non-real.</p>
