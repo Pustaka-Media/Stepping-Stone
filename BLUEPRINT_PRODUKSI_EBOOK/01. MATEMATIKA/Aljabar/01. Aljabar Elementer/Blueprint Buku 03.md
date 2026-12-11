@@ -27,8 +27,7 @@
   <p>prosedur membaca: sebutkan sisi kiri → sisi kanan → tanda → sebutkan apa yang dicari; latihan: tulis ulang "bilangan ditambah 4 sama dengan 9" sebagai notasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis persamaan untuk: "tiga kali bilangan hasilnya 12"; sebutkan sisi kiri dan kanan dari 5x − 2 = 13; bedakan ungkapan 3x + 1 dari persamaan 3x + 1 = 10.</p>
-
+  <p>contoh terhitung: dari kalimat "tiga kali bilangan hasilnya 12" ditulis 3x = 12; pada 5x − 2 = 13, sisi kirinya 5x − 2 dan sisi kanannya 13; 3x + 1 = 10 adalah persamaan, sedangkan 3x + 1 hanya ungkapan — tidak ada tanda sama dengan dan tidak ada yang ditanyakan; latihan: tulis "bilangan ditambah 4 sama dengan 9" sebagai notasi; sebutkan sisi kiri dan kanan 7y − 5 = 9; bedakan ungkapan 4x − 3 dari persamaan 4x − 3 = 21.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh buku bekerja dengan persamaan satu variabel kecuali bagian sistem; persamaan dalam dua variabel baru berarti ketika dijelaskan sebagai sistem (Bab 10).</p>
 
@@ -57,8 +56,7 @@
   <p>prosedur: substitusikan tiga bilangan berbeda → bila selalu benar → identitas kandidat (perlu alasan umum); bila ada yang benar dan ada yang salah → kondisional; bila tidak ada yang benar → lanjutkan penyelidikan apakah habis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>uji 2(x + 1) = 2x + 2 dan 2(x + 1) = 2x + 3 pada tiga nilai berbeda; tentukan status: x − x = 1.</p>
-
+  <p>contoh terhitung: uji 2(x + 1) = 2x + 2 pada x = 0, 1, −3 memberi 2 = 2, 4 = 4, −4 = −4 — selalu benar, jadi identitas; uji 2(x + 1) = 2x + 3 pada x = 0 memberi 2 = 3 — salah, jadi kondisional; x − x = 1 menyusut ke 0 = 1 — kontradiksi, tidak berpenyelesaian; latihan: uji 3(x − 1) = 3x − 3 dan 5x + 1 = 5x pada tiga nilai, lalu tentukan status masing-masing.</p>
   <h4>Batas Cakupan</h4>
   <p>pengujian tiga nilai menunjukkan kecenderungan; penegasan identitas tetap memerlukan manipulasi aljabar, bukan sekadar uji.</p>
 
@@ -87,8 +85,7 @@
   <p>prosedur uji akar: substitusikan ke sisi kiri → hitung → substitusikan ke sisi kanan → bandingkan → benar sama = akar; beda = bukan akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>periksa apakah 3 dan 4 akar dari 2x − 6 = 0; periksa apakah 0 akar dari 5x + 2 = 0; tulis himpunan penyelesaian x + 7 = 7.</p>
-
+  <p>contoh terhitung: pada 2x − 6 = 0, substitusi x = 3 memberi 0 = 0 ✓ jadi akar; substitusi x = 4 memberi 2 ≠ 0 ✗ bukan akar; 5x + 2 = 0 dengan x = 0 memberi 2 ≠ 0 — 0 bukan akarnya (akarnya −2/5); himpunan penyelesaian x + 7 = 7 adalah {0}; latihan: periksa apakah 2 akar dari 3x − 6 = 0; apakah −1 akar dari 2x + 2 = 0; tulis himpunan penyelesaian x − 5 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>buku ini mencari akar bilangan real; akar di luar real mengikuti pagar Buku 02 dan dirujuk ke Buku 05 Bab 14–17.</p>
 
@@ -117,8 +114,7 @@
   <p>rumus: bila L = R → L ± c = R ± c dan L · c = R · c (c ≠ 0), L / c = R / c (c ≠ 0); prosedur: pilih operasi yang memisahkan variabel → jalankan di dua sisi → ulangi sampai bentuk akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 3x − 5 = 16 dengan tiga langkah ekuivalen dan catat operasinya; periksa akhir dengan substitusi.</p>
-
+  <p>contoh terhitung: 3x − 5 = 16 → tambah 5 pada dua sisi → 3x = 21 → bagi 3 pada dua sisi → x = 7 (cek: 3·7 − 5 = 16 ✓); tiap langkah memakai operasi yang sama di kedua sisi sehingga persamaan tetap ekuivalen; latihan: selesaikan 4x + 3 = 19 dengan langkah ekuivalen bertahap, catat tiap operasinya, dan periksa hasil akhirnya.</p>
   <h4>Batas Cakupan</h4>
   <p>syarat pembagi tidak nol bersifat mutlak; operasi berbahaya masuk subbab berikutnya.</p>
 
@@ -147,8 +143,7 @@
   <p>prosedur: jalankan langkah yang diperlukan → tandai sebagai non-ekuivalen → uji SEMUA kandidat akar ke persamaan awal → buang yang gugur; contoh logika: −2 ≠ 2 padahal (−2)² = 2². Sebelum pembagian oleh ekspresi variabel, pisahkan kasus ekspresi = 0 dan ≠ 0; substitusi kandidat saja tidak dapat memulihkan akar yang sudah hilang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>dari x(x − 3) = x, bandingkan akar {0, 4} dengan akar {4} setelah membagi dua sisi dengan x menjadi x − 3 = 1; jelaskan hilangnya x = 0; beri contoh langkah kuadrat yang menambah kandidat palsu.</p>
-
+  <p>contoh terhitung: dari x(x − 3) = x, membagi dua sisi dengan x menghasilkan x − 3 = 1 berakar {4} dan MENGHILANGKAN x = 0; solusi aslinya {0, 4} (cek x = 0: 0 = 0 ✓; cek x = 4: 4·1 = 4 ✓); memperluas −2 = 2 menjadi 4 = 4 dengan mengkuadratkan menciptakan kebenaran palsu; pembagian dengan variabel mematikan akar, pengkuadratan menambah kandidat palsu; latihan: dari x(2x − 1) = x tentukan akar tanpa membagi variabel, lalu bandingkan dengan langkah yang membagi x.</p>
   <h4>Batas Cakupan</h4>
   <p>operasi non-ekuivalen tetap boleh dipakai selama pemeriksaan dijalankan; tanpa pemeriksaan, hasilnya belum sah.</p>
 
@@ -180,8 +175,7 @@
   <p>prosedur: selesaikan sampai daftar kandidat → substitusi tiap kandidat → bandingkan dua sisi → susun himpunan penyelesaian dari yang lolos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>untuk 4(x − 1) = 2x + 2 ditemukan x = 3 — periksa dengan substitusi dan tulis himpunan akhir; uji satu kandidat yang ternyata gugur dari 2x + 1 = 2x + 5.</p>
-
+  <p>contoh terhitung: untuk 4(x − 1) = 2x + 2 kandidat x = 3: kiri 4(2) = 8, kanan 2·3 + 2 = 8 ✓ lolos → himpunan {3}; 2x + 1 = 2x + 5 menyusut ke 1 = 5 — tidak ada kandidat yang bisa lolos → ∅; latihan: periksa akar x = 5 dari 3x − 4 = 11, dan putuskan nasib seluruh kandidat dari x + 2 = x + 9.</p>
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan menilai kandidat terhadap persamaan awal; bila persamaan awalnya salah terjemahkan dari soal, pemeriksaan tidak menangkapnya — itu urutan Bab 4.</p>
 
@@ -217,8 +211,7 @@
   <p>rumus: ax + b = 0, a ≠ 0; prosedur susun-kanonik: pindahkan semua suku ke satu sisi → gabungkan suku sejenis → tulis dengan urutan pangkat menurun → pastikan tanda benar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan mana yang linear: 5x + 2 = 0; 5x² + 2 = 0; x/3 = 4 (susun dulu); 7 − 2x = 1 → susun ke 2x − 6 = 0 (x = 3). Periksa bentuk kanonik dengan substitusi akar ke persamaan asal.</p>
-
+  <p>contoh terhitung: linear: 5x + 2 = 0 (derajat 1) dan 7 − 2x = 1 → 2x − 6 = 0 dengan akar x = 3 (cek: 7 − 6 = 1 ✓); bukan linear: 5x² + 2 = 0 (derajat 2); x/3 = 4 linear setelah dikalikan 3 → x = 12; latihan: tentukan mana yang linear: 6x − 9 = 0; x³ = 8; (x + 2)/5 = 1 — susun yang linear ke bentuk kanonik.</p>
   <h4>Batas Cakupan</h4>
   <p>a ≠ 0 adalah syarat agar bentuk ini benar-benar linear tunggal; kasus a = 0 ditangani Bab 2E.</p>
 
@@ -247,8 +240,7 @@
   <p>prosedur: ax + b = 0 → ax = −b → x = −b/a (a ≠ 0); pada bentuk umum mana pun: susun kanonik dulu, baru jalankan tiga langkah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 5x + 8 = 3x + 20 dan 10 − 4x = 26 dengan catatan langkah, lalu periksa tiap akhir.</p>
-
+  <p>contoh terhitung: 5x + 8 = 3x + 20 → 2x = 12 → x = 6 (cek: 38 = 38 ✓); 10 − 4x = 26 → −4x = 16 → x = −4 (cek: 10 + 16 = 26 ✓); keduanya lewat tiga langkah: kumpulkan suku sejenis, pindahkan, bagi koefisien; latihan: selesaikan 9x − 4 = 5x + 12 dan 7 + 3x = −8 dengan catatan langkah dan pemeriksaan.</p>
   <h4>Batas Cakupan</h4>
   <p>pembagian dijaga oleh syarat a ≠ 0; hasil akhir boleh pecahan — tidak ada kewajiban bulat.</p>
 
@@ -277,8 +269,7 @@
   <p>prosedur: pindahkan semua suku bervariabel ke satu sisi → kumpulkan → pindahkan konstanta → bagi koefisien → periksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 7x + 3 = 4x + 18 dan 5 − 2x = 3x + 15; kerjakan ulang satu soal dengan arah geser berlawanan dan buktikan akar sama.</p>
-
+  <p>contoh terhitung: 7x + 3 = 4x + 18 → 3x = 15 → x = 5 (cek: 38 = 38 ✓); 5 − 2x = 3x + 15 → −5x = 10 → x = −2 (cek: 9 = 9 ✓); menggeser ke arah berlawanan memberi akar yang sama; latihan: selesaikan 8x − 1 = 3x + 19 dan 4 − 6x = 3x − 14, kerjakan satu butir dengan arah geser terbalik.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh suku bentuk pangkat 1; bila ada suku kuadrat → bukan linear (Bab 5).</p>
 
@@ -307,8 +298,7 @@
   <p>rumus: a(b + c) = ab + ac; −(b − c) = −b + c; prosedur: sebarkan tanda → buka kurung bertingkat → gabungkan suku sejenis → jalankan langkah baku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 3(x − 4) = 2x + 1; 5 − 2(x + 3) = 3x − 9; 2(3x − 1) − 4 = 4(x + 2) dengan pemeriksaan akhir.</p>
-
+  <p>contoh terhitung: 3(x − 4) = 2x + 1 → 3x − 12 = 2x + 1 → x = 13 (cek: 27 = 27 ✓); 5 − 2(x + 3) = x − 4 → −2x − 1 = x − 4 → x = 1 (cek: −3 = −3 ✓); 2(3x − 1) − 4 = 4(x + 2) → 6x − 6 = 4x + 8 → x = 7 (cek: 36 = 36 ✓); latihan: selesaikan 4(2x − 3) = 6x + 5 dan 9 − (x + 4) = 2(x − 1).</p>
   <h4>Batas Cakupan</h4>
   <p>tempat utama aturan distributif untuk persamaan linear dengan satu lapis kurung; latihan tiga lapis dan tanda ganda berada pada Bab 3A.</p>
 
@@ -337,8 +327,7 @@
   <p>prosedur: jalankan langkah baku → amati koefisien variabel → a ≠ 0 → satu akar; a = 0 dan konstanta = 0 → identitas; a = 0 dan konstanta ≠ 0 → habis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 2(x + 3) = 2x + 6 (amati hasil langkahnya), 4x + 1 = 4x + 1, dan 4x + 1 = 4x + 9; tulis status ketiganya.</p>
-
+  <p>contoh terhitung: 2(x + 3) = 2x + 6 menyusut ke 6 = 6 — identitas, penyelesaiannya semua bilangan real; 4x + 1 = 4x + 1 juga identitas; 4x + 1 = 4x + 9 menyusut ke 1 = 9 — kontradiksi, ∅; penentunya: koefisien variabel setelah rapikan nol atau tidak, lalu konstantanya; latihan: tentukan status 3x + 5 = 3x + 5; 2x − 7 = 2x; 6(x − 1) = 6x − 6.</p>
   <h4>Batas Cakupan</h4>
   <p>ketiga kasus hanya bermakna setelah bentuk disusun rapi; jangan menyimpulkan dari bentuk awal yang belum dibuka.</p>
 
@@ -367,8 +356,7 @@
   <p>prosedur: kenali rintangan → jalankan langkah baku sesuai urutan → periksa substitusi → tulis himpunan penyelesaian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 3(x + 2) − 5 = 2(x − 1) + 9 dan 5x − 7 = 2x + 8; tulis persamaan untuk "tiga kali suatu bilangan ditambah 6 sama dengan lima kali bilangan itu dikurangi 2".</p>
-
+  <p>contoh terhitung: 3(x + 2) − 5 = 2(x − 1) + 9 → 3x + 1 = 2x + 7 → x = 6 (cek: 19 = 19 ✓); 5x − 7 = 2x + 8 → x = 5 (cek: 18 = 18 ✓); model "tiga kali bilangan ditambah 6 sama dengan lima kali bilangan dikurangi 2" → 3x + 6 = 5x − 2 → x = 4 (cek: 18 = 18 ✓); latihan: selesaikan 4(x − 2) + 3 = 3x + 1 dan tulis model untuk "dua kali bilangan dikurangi 9 sama dengan bilangan itu".</p>
   <h4>Batas Cakupan</h4>
   <p>koefisien dan konstanta bulat; solusi boleh nonbulat. Latihan pecahan konstanta ada pada Bab 3B; kurung tiga lapis pada Bab 3A.</p>
 
@@ -404,8 +392,7 @@
   <p>rujuk distributif Bab 2D; tandai lapisan → buka satu lapis → audit tanda → ulangi → gabungkan → selesaikan dan substitusi balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 2{3 − [x − (2x − 1)]} = 10; tandai tiap perubahan tanda, dapatkan x = 3, lalu substitusikan ke bentuk asal.</p>
-
+  <p>contoh terhitung: 2{3 − [x − (2x − 1)]} = 10: kurung terdalam x − 2x + 1 = −x + 1; kurung siku 3 − (−x + 1) = x + 2; terluar 2(x + 2) = 10 → x = 3 (cek: 2{3 − [3 − 5]} = 2·5 = 10 ✓); latihan: selesaikan 3{2 − [4 − (x − 1)]} = 6 dan 2[(x + 5) − 3(x − 1)] = 0, catat tiap perubahan tanda.</p>
   <h4>Batas Cakupan</h4>
   <p>isi linear; tidak mengulang penurunan rumus distributif Bab 2D.</p>
 
@@ -434,8 +421,7 @@
   <p>prosedur: tulis penyebut-penyebut → tentukan persekutuan → kalikan dua sisi dengannya → sebarkan → susun kanonik → langkah baku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x/3 + x/4 = 7; (2x − 1)/5 = (x + 3)/2; 2x/3 − 1 = x/6 + 4. Latihan lanjutan dari Bab 2: 2x/3 + 1 = 9 dan x/2 − 1/4 = 5/4; kalikan seluruh sisi dengan KPK penyebut.</p>
-
+  <p>contoh terhitung: x/3 + x/4 = 7 → kalikan 12: 4x + 3x = 84 → x = 12 (cek: 4 + 3 = 7 ✓); (2x − 1)/5 = (x + 3)/2 → kalikan 10: 4x − 2 = 5x + 15 → x = −17 (cek: −7 = −7 ✓); 2x/3 − 1 = x/6 + 4 → kalikan 6: 4x − 6 = x + 24 → x = 10 (cek: 17/3 = 17/3 ✓); latihan: selesaikan 2x/3 + 1 = 9 dan x/2 − 1/4 = 5/4 dengan mengalikan KPK penyebut.</p>
   <h4>Batas Cakupan</h4>
   <p>penyebut bilangan bulat tidak nol; penyebut bervariabel → Bab 13.</p>
 
@@ -464,8 +450,7 @@
   <p>prosedur cara 1: kalikan dua sisi dengan penyebut → buka pembilang → langkah baku; prosedur cara 2: samakan penyebut → samakan pembilang → langkah baku → periksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan (3x − 4)/2 = 5 dengan dua cara berbeda; (x + 7)/3 = (2x − 1)/6.</p>
-
+  <p>contoh terhitung: (3x − 4)/2 = 5 cara 1: kalikan 2 → 3x − 4 = 10 → x = 14/3; cara 2: tulis 5 = 10/2 lalu samakan pembilangnya → 3x − 4 = 10 — hasil sama (cek: (14 − 4)/2 = 5 ✓); (x + 1)/4 = (x − 2)/2 → kalikan 4: x + 1 = 2(x − 2) → x = 5 (cek: 6/4 = 3/2 ✓); latihan: kerjakan (2x + 1)/3 = 5 dengan dua cara, lalu selesaikan (x − 3)/2 = (2x + 1)/3.</p>
   <h4>Batas Cakupan</h4>
   <p>c ≠ 0 seluruh langkah; penyebut variabel → rujuk Bab 13.</p>
 
@@ -494,8 +479,7 @@
   <p>prosedur per butir: identifikasi rintangan (kurung? pecahan? dua sisi?) → jalankan urutan baku → periksa substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 2(x + 3)/3 − x = (x − 1)/2 + 1 dan 3[2x − (x + 4)] = 5x − 7 dengan catatan langkah rapi.</p>
-
+  <p>contoh terhitung: 2(x + 3)/3 − x = (x − 1)/2 + 1 → kalikan 6: 4(x + 3) − 6x = 3(x − 1) + 6 → −2x + 12 = 3x + 3 → x = 9/5 (cek: kiri = kanan = 7/5 ✓); 3[2x − (x + 4)] = 5x − 7 → 3(x − 4) = 5x − 7 → x = −5/2 (cek: kiri = kanan = −39/2 ✓); latihan: selesaikan 2[3x − (4 − x)] = 4(x + 2); x/4 + (x − 2)/6 = 1; (5x + 1)/3 − 2 = (x − 3)/2; 3(2x − 5)/5 = 6 − x.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh penyebut bilangan; bentuk lebih liar dari itu masuk Bab 5–6 (bukan linear murni).</p>
 
@@ -524,8 +508,7 @@
   <p>prosedur: buka dan sederhanakan ke bentuk A·x + B = C·x + D → bila A = C dan B = D → identitas; A = C dan B ≠ D → habis; A ≠ C → satu akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan status dan himpunan penyelesaian: (4x − 6)/2 = 2x − 3 → identitas, semua bilangan real; (4x − 6)/2 = 2x + 1 → kontradiksi, ∅; (4x − 6)/2 = x + 2 → kondisional dengan satu solusi, {5}.</p>
-
+  <p>contoh terhitung: (4x − 6)/2 = 2x − 3 → 2x − 3 = 2x − 3 → identitas, semua bilangan real; (4x − 6)/2 = 2x + 1 → −3 = 1 → kontradiksi, ∅; (4x − 6)/2 = x + 2 → x = 5 (cek: 7 = 7 ✓) → {5}; kuncinya bandingkan koefisien dan konstanta setelah dibuka; latihan: putuskan nasib tiap baris: (x − 4)/2 = x/2 − 2; (x − 4)/2 = x/2 + 1; (x − 4)/2 = (x + 2)/2.</p>
   <h4>Batas Cakupan</h4>
   <p>kesimpulan status hanya setelah bentuk rapi; jangan menyimpulkan dari pecahan yang belum dibuka.</p>
 
@@ -554,8 +537,7 @@
   <p>prosedur: baca → petakan rintangan → kerjakan dengan urutan baku → periksa → tulis himpunan penyelesaian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan lima butir campuran: 5 − 3(x − 2) = 2x − (x + 1); 2[3x − (4 − x)] = 4(x + 2); x/4 + (x − 2)/6 = 1; (5x + 1)/3 − 2 = (x − 3)/2; 3(2x − 5)/5 = 6 − x.</p>
-
+  <p>contoh terhitung: 5 − 3(x − 2) = 2x − (x + 1) → 11 − 3x = x − 1 → x = 3 (cek: 2 = 2 ✓); latihan: lima butir baru: 5 − 2(x − 3) = 3(x + 1); (3x + 2)/4 − (x − 1)/3 = 1; 2{x − [3 − 2(x − 1)]} = 4(x + 1); (x + 2)/2 + (x − 1)/3 = 5; x − (x − 4)/3 = 2x.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh butir linear kondisional kecuali yang memang berakhir identitas/habis; hasil nonbulat sah.</p>
 
@@ -591,8 +573,7 @@
   <p>prosedur: tetapkan variabel → tandai frasa kunci → tulis sesuai urutan baca → pasang tanda sama dengan bila ada pernyataan keadaan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x + 4 = 9 berpenyelesaian x = 5, sebab 5 + 4 = 9; latihan: tulis sebagai simbol: "selisih bilangan dengan 4", "tiga kali bilangan ditambah seperdua bilangan", "hasil bagi bilangan dengan 6 sama dengan 2" → lengkapi menjadi persamaan.</p>
-
+  <p>contoh terhitung: "selisih bilangan dengan 4 sama dengan 9" → x − 4 = 9 → x = 13 (cek: 13 − 4 = 9 ✓); "hasil kali 3 dengan bilangan sama dengan 21" → 3x = 21 → x = 7 (cek: 21 ✓); variabel ditetapkan lebih dulu sehingga kalimat terbaca sebagai persamaan; latihan: tulis sebagai persamaan lalu selesaikan: "jumlah bilangan dengan 4 sama dengan 9"; "dua kali bilangan dikurangi 5 sama dengan 11"; "hasil bagi bilangan dengan 6 sama dengan 2".</p>
   <h4>Batas Cakupan</h4>
   <p>hanya kalimat tanpa tanda kurang dari lebih dari; frasa "lebih besar dari" → Buku 04.</p>
 
@@ -621,8 +602,7 @@
   <p>prosedur 5 langkah: namakan → tulis persamaan → selesaikan → periksa → jawab dengan kalimat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3x = 12 berpenyelesaian x = 4, sebab 3·4 = 12; latihan: "jumlah tiga kali suatu bilangan dan 7 sama dengan 22" → selesaikan dan tulis jawaban kalimat; "sebuah bilangan dikalikan 5 lalu dikurangi 8 hasilnya −3".</p>
-
+  <p>contoh terhitung: "tiga kali suatu bilangan dan 7 sama dengan 22" → 3x + 7 = 22 → x = 5 (cek: 15 + 7 = 22 ✓), jawabannya "bilangan itu 5"; lima langkah: namakan variabel, tulis persamaan, selesaikan, periksa, jawab dengan kalimat; latihan: "sebuah bilangan dikalikan 5 lalu dikurangi 8 hasilnya −3" → tulis, selesaikan, dan jawab dengan kalimat; "jumlah tiga kali bilangan dan 7 sama dengan 22".</p>
   <h4>Batas Cakupan</h4>
   <p>persamaan tunggal satu variabel; soal yang membutuhkan dua persamaan → Bab 10 (sistem).</p>
 
@@ -651,8 +631,7 @@
   <p>prosedur: baca situasi → tetapkan variabel bersatuan → tulis hubungan (rumus keliling/harga sebagai pengikat) → selesaikan → uji kewajaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x − 6 = 2 berpenyelesaian x = 8, sebab 8 − 6 = 2; latihan: keliling persegi panjang 44 cm dengan panjang 5 cm lebih dari lebarnya → cari kedua sisi; 3 kg apel dan 2 kg jeruk berbayar 55.000 dengan apel 5.000 lebih mahal per kg dari jeruk → cari harga jeruk (model satu persamaan dengan pembebanan satuan).</p>
-
+  <p>contoh terhitung: keliling persegi panjang 44 cm dengan panjang 5 cm lebih dari lebar: l = w + 5 dan 2(l + w) = 44 → w = 8,5 cm dan l = 13,5 cm (cek: 2(22) = 44 ✓); 3 kg apel dan 2 kg jeruk 55.000 dengan apel 5.000 lebih mahal per kg: 3(j + 5.000) + 2j = 55.000 → j = 8.000 (cek: 39.000 + 16.000 = 55.000 ✓); latihan: persegi panjang keliling 60 m dengan panjang tiga kali lebar; 2 kg buah dan 3 kg sayur 46.000 dengan buah 4.000 lebih murah per kg — cari harga sayur.</p>
   <h4>Batas Cakupan</h4>
   <p>pemodelan tetap satu persamaan; situasi dengan dua harga berbeda yang butuh dua persamaan → Bab 10–11.</p>
 
@@ -681,8 +660,7 @@
   <p>prosedur: selesaikan → substitusi (aljabar lulus) → bandingkan dengan syarat konteks → bila gugur → telusuri terjemahan → perbaiki persamaan → ulangi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x + 4 = 9 berpenyelesaian x = 5, sebab 5 + 4 = 9; latihan: "umur kakak 4 tahun lebih dari adik, jumlah umur 18" → selesaikan; buat varian soal yang justru menghasilkan umur negatif dan temukan kesalahan terjemahnya; putuskan hasil mana yang tetap sah meski tidak bulat.</p>
-
+  <p>contoh terhitung: "umur kakak 4 tahun lebih dari adik, jumlah umur 18" → a = d + 4 dan a + d = 18 → d = 7, a = 11 (cek: 18 ✓) — keduanya positif, lolos konteks; bila ditulis x + (x − 4) = 18, hasil x = 11 justru menandakan variabelnya tertukar; hasil negatif seperti −2 tahun = tanda terjemahan keliru, bukan matematikanya; hasil pecahan boleh sah bila konteksnya membolehkan; latihan: "selisih dua bilangan 6 dan jumlahnya 20" → tulis dan selesaikan; buat varian yang menghasilkan bilangan negatif lalu temukan kesalahan terjemahnya; putuskan soal mana yang boleh berjawab tidak bulat.</p>
   <h4>Batas Cakupan</h4>
   <p>aturan konteks dibaca dari kalimat soal sendiri; tidak ada aturan umum baku untuk semua soal.</p>
 
@@ -711,8 +689,7 @@
   <p>prosedur: baca sampai paham → namakan → tulis persamaan → selesaikan (Bab 2–3) → periksa dua lapis → jawab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: 3x = 12 berpenyelesaian x = 4, sebab 3·4 = 12; latihan: tiga soal campuran: (1) bilangan dikalikan 6 hasilnya 12 kurang dari bilangan itu; (2) persegi panjang keliling 60 m, panjang tiga kali lebar → cari lebar; (3) beli 3 pulpen dan 2 buku berbayar 25.000 dengan pulpen 2.000 lebih mahal harganya dari buku → cari harga pulpen (model satu persamaan lewat pembebanan) — lengkapi dengan jawaban kalimat tiap butir.</p>
-
+  <p>contoh terhitung: "sebuah bilangan dikalikan 6 hasilnya 12 kurang dari bilangan itu" → 6x = x − 12 → x = −12/5 (cek: −14,4 = −14,4 ✓); latihan: tiga soal campuran: (1) "selisih empat kali bilangan dengan bilangan itu sendiri sama dengan 18"; (2) persegi panjang keliling 60 m dengan panjang tiga kali lebar → cari lebarnya; (3) 3 pulpen dan 2 buku berbayar 25.000 dengan pulpen 2.000 lebih mahal dari buku → cari harga buku.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh soal dapat dimodelkan satu persamaan; soal yang butuh dua persamaan disimpan untuk bagian sistem.</p>
 
@@ -748,8 +725,7 @@
   <p>rumus: ax² + bx + c = 0, a ≠ 0; prosedur susun: pindahkan semua ke satu sisi → buka → gabungkan → urutkan → pastikan a ≠ 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan mana yang kuadrat: x² − 5x = 0; 2x² + 3 = 7x (susun dulu); x³ − x = 0 (apa pangkat tertingginya?); 5x − 10 = 0 (apa bentuknya?).</p>
-
+  <p>contoh terhitung: kuadrat: x² − 5x = 0 (derajat 2) dan 2x² + 3 = 7x → 2x² − 7x + 3 = 0 (a = 2 ≠ 0); bukan kuadrat: x³ − x = 0 (derajat 3) dan 5x − 10 = 0 (linear); syarat kunci bentuk kanonik: a ≠ 0; latihan: tentukan mana yang kuadrat dan susun kanoniknya: 3x = x² − 4; (x + 1)² = 5; 4x² = 4x² − 1.</p>
   <h4>Batas Cakupan</h4>
   <p>pangkat tertinggi tepat 2; persamaan berpecahan atau berakar yang menghasilkan bentuk kuadrat baru dinilai pada bentuk akhirnya (Bab 13–14).</p>
 
@@ -778,8 +754,7 @@
   <p>rumus: x² = k, k lebih dari 0 → x = ±√k; k = 0 → x = 0; k kurang dari 0 → tidak ada akar real; prosedur: tulis bentuk x² = k → tentukan tanda k → jalankan kasusnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x² = 25, 4x² = 0, x² + 9 = 0; tulis himpunan penyelesaian masing-masing dengan notasi { }.</p>
-
+  <p>contoh terhitung: x² = 25 → x = ±5 (cek: 25 = 25 ✓) → {−5, 5}; 4x² = 0 → x = 0 → {0}; x² + 9 = 0 → x² = −9 → tidak ada akar real → ∅; latihan: selesaikan x² = 49; 9x² = 0; x² + 1 = 0 — tulis himpunan penyelesaiannya.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; k kurang dari 0 tidak dijawab dengan bilangan baru di buku ini.</p>
 
@@ -808,8 +783,7 @@
   <p>prosedur: pindahkan → buka (memakai identitas pangkat 2) → gabungkan → urutkan → verifikasi tidak ada pembagian dengan variabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>susun ke kanonik: (x + 3)² = 2x + 5; x(x − 4) = 12; 3x − x² + 6 = 0; (2x − 1)(x + 4) = 3x.</p>
-
+  <p>contoh terhitung: (x + 3)² = 2x + 5 → x² + 6x + 9 = 2x + 5 → x² + 4x + 4 = 0; x(x − 4) = 12 → x² − 4x − 12 = 0; 3x − x² + 6 = 0 → x² − 3x − 6 = 0; (2x − 1)(x + 4) = 3x → 2x² + 7x − 4 = 3x → 2x² + 4x − 4 = 0; semuanya tanpa membagi variabel; latihan: susun ke kanonik: (x − 2)² = 3x + 1; x(x + 5) = 2x; 4x − (x + 1)² = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hasil akhir wajib berbentuk ax² + bx + c = 0 dengan a ≠ 0; bila ternyata a terhapus → persamaan menyusut jadi linear (selesaikan sebagai linear).</p>
 
@@ -838,8 +812,7 @@
   <p>prosedur: baca konstanta → daftar pembaginya (positif dan negatif) → substitusi cepat → yang benar = akar → temukan akar kedua bila kuadrat penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>cari akar tiap persamaan dengan menebak lalu menguji kandidatnya: x² − 7x + 12 = 0; x² − 9 = 0; x² − 5x = 0; periksa daftar kandidat negatif pada x² + 3x + 2 = 0.</p>
-
+  <p>contoh terhitung: x² − 7x + 12 = 0 — kandidat pembagi 12: x = 3 memberi 9 − 21 + 12 = 0 ✓ dan x = 4 memberi 0 ✓ → {3, 4}; x² − 9 = 0 — kandidat ±3 ✓ → {−3, 3}; x² − 5x = 0 — kandidat 0 ✓ dan 5 ✓ → {0, 5}; x² + 3x + 2 = 0 — kandidat negatif −1 ✓ dan −2 ✓ → {−1, −2}; latihan: cari akar dengan menebak lalu menguji: x² − 6x + 8 = 0; x² + 2x − 8 = 0; x² − 4 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>tebak-uji berguna saat akar sederhana; akar yang tidak bulat menunggu teknik Bab 7–8.</p>
 
@@ -868,8 +841,7 @@
   <p>prosedur: susun kanonik → bila hanya x² dan konstanta → tulis x² = −konstanta → bila kanan negatif → tidak ada akar real → tulis himpunan kosong.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan status: x² + 16 = 0; 2x² + 18 = 0; x² − 8 = 0 (bandingkan); tulis penyelesaiannya.</p>
-
+  <p>contoh terhitung: x² + 16 = 0 → x² = −16 → ∅ di bilangan real; 2x² + 18 = 0 → x² = −9 → ∅; x² − 8 = 0 → x = ±2√2 — ada akar meski tak bulat; pagar bilangan kompleks (misal x = ±4i untuk x² + 16 = 0) disimpan untuk buku lanjutan; latihan: tentukan status x² + 25 = 0; 3x² + 12 = 0; x² − 12 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>cakupan real; kompleks = Buku 05 Bab 14–17.</p>
 
@@ -898,8 +870,7 @@
   <p>prosedur per butir: susun kanonik → tebak kandidat → substitusi → susun himpunan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: (x − 6)(x − 2) = 0 terbuka dulu lalu selesaikan; x² − 4x = 0; x² = 49; x² − 10x + 25 = 0 (akar kembar — tebak); x² + 36 = 0 (statusnya apa).</p>
-
+  <p>contoh terhitung: (x − 6)(x − 2) = 0 → buka x² − 8x + 12 = 0 → {2, 6} (cek: 0 ✓); x² − 4x = 0 → x(x − 4) = 0 → {0, 4}; x² = 49 → {−7, 7}; x² − 10x + 25 = 0 → (x − 5)² = 0 → {5} akar kembar; x² + 36 = 0 → ∅; latihan: selesaikan dan tulis himpunannya: (x − 1)(x + 8) = 0; x² + 5x = 0; 4x² = 100; x² + 8x + 16 = 0; x² + 100 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh jawaban real; tanpa rumus lengkap dulu — itu urusan Bab 7–8.</p>
 
@@ -935,8 +906,7 @@
   <p>rumus: A · B = 0 ⇔ (A = 0 atau B = 0); prosedur: pastikan salah satu faktor = 0 → tulis dua persamaan terpisah → selesaikan masing-masing → gabungkan hasilnya dalam satu himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan (x − 5)(x + 3) = 0; (2x + 1)(x − 7) = 0; (x − 1)(x + 4)(x − 2) = 0 — tulis semua akarnya.</p>
-
+  <p>contoh terhitung: (x − 5)(x + 3) = 0 → x = 5 atau x = −3 (cek: 0 = 0 ✓ untuk keduanya); (2x + 1)(x − 7) = 0 → x = −1/2 atau x = 7; (x − 1)(x + 4)(x − 2) = 0 → {−4, 1, 2}; prinsip hasil kali nol: produk dua faktor nol bila salah satunya nol; latihan: selesaikan (x − 9)(x + 6) = 0; (3x − 2)(x + 5) = 0; x(x + 11)(2x − 3) = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya berlaku pada bentuk perkalian = 0; bentuk lain wajib disusun dulu (Bab 6C–E).</p>
 
@@ -965,8 +935,7 @@
   <p>rumus: bx² + cx = x(bx + c); prosedur: keluarkan faktor bersama → pasang prinsip hasil kali nol → selesaikan tiap faktor → gabungkan akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 3x² − 9x = 0; x² + 6x = 0; 2x − x² = 0 (urutkan dulu); jelaskan apa yang hilang bila 3x² − 9x = 0 dibagi x sejak awal.</p>
-
+  <p>contoh terhitung: 3x² − 9x = 0 → 3x(x − 3) = 0 → {0, 3}; membagi dua sisi dengan x sejak awal hanya memberi x = 3 — x = 0 HILANG padahal cek x = 0: 0 = 0 seharusnya lolos; x² + 6x = 0 → x(x + 6) = 0 → {0, −6}; 2x − x² = 0 → x(2 − x) = 0 → {0, 2}; latihan: selesaikan 5x² + 15x = 0; x² − 7x = 0; jelaskan akar mana yang hilang bila 5x² + 15x = 0 dibagi 5x.</p>
   <h4>Batas Cakupan</h4>
   <p>bentuk tanpa konstanta atau yang bisa dikeluarkan faktornya; bentuk lengkap → subbab berikutnya.</p>
 
@@ -998,13 +967,12 @@
   <p>rumus: x² − k = (x − √k)(x + √k), k ≥ 0; prosedur: kenali bentuk → faktorkan → prinsip hasil kali nol → dua akar → tulis himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x² − 25 = 0; 4x² − 49 = 0 (faktor dulu bentuk kuadratnya); x² − 8 = 0 (akar tak bulat — biarkan dalam bentuk akar).</p>
-
+  <p>contoh terhitung: x² − 25 = 0 → (x − 5)(x + 5) = 0 → {−5, 5}; 4x² − 49 = 0 → (2x − 7)(2x + 7) = 0 → {−7/2, 7/2}; x² − 8 = 0 → (x − 2√2)(x + 2√2) = 0 → {−2√2, 2√2} — akar tak bulat dibiarkan dalam bentuk akar; latihan: x² − 36 = 0; 9x² − 1 = 0; x² − 18 = 0 — bedakan akar bulat dan tak bulat.</p>
   <h4>Batas Cakupan</h4>
   <p>k ≥ 0 untuk akar real; bentuk dengan suku tengah → subbab berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai selisih kuadrat Buku 02 Bab 19A. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.5.</p>
+  <p>memakai selisih kuadrat Buku 02 Bab 19A. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.4.</p>
 
   </details>
 
@@ -1028,8 +996,7 @@
   <p>rumus: x² + bx + c = (x + p)(x + q) dengan p + q = b, pq = c; prosedur: baca b dan c → cari pasangan hasil kali c → cocokkan jumlahnya → tulis dua faktor → prinsip hasil kali nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>faktorkan dan selesaikan: x² + 7x + 12 = 0; x² − x − 6 = 0; x² − 10x + 25 = 0; x² + 4x − 12 = 0.</p>
-
+  <p>contoh terhitung: x² + 7x + 12 = 0 → (x + 3)(x + 4) = 0 → {−3, −4}; x² − x − 6 = 0 → (x − 3)(x + 2) = 0 → {3, −2}; x² − 10x + 25 = 0 → (x − 5)² = 0 → {5}; x² + 4x − 12 = 0 → (x + 6)(x − 2) = 0 → {−6, 2}; pola: cari pasangan yang berjumlah b dan berkalikan c; latihan: faktorkan dan selesaikan: x² + 9x + 20 = 0; x² − 3x − 10 = 0; x² − 12x + 36 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk monik dengan akar faktor bilangan; bentuk tak terfaktor dengan bilangan → Bab 7–8. Tanpa katalog pasangan faktor atau penurunan ulang metode polinomial umum Buku 05 Bab 9; berikan pengingat minimum agar buku tetap dapat diikuti sebelum Buku 05.</p>
 
@@ -1058,8 +1025,7 @@
   <p>rumus: ax² + bx + c = (px + q)(rx + s) dengan pr = a, qs = c, ps + qr = b; prosedur: cocokkan pr dengan a → cocokkan qs dengan c → periksa jumlah silang → bila cocok → prinsip hasil kali nol → verifikasi buka-balik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>faktorkan dan selesaikan: 2x² + 5x + 2 = 0; 3x² − 12 = 0 (faktor bersama dulu); 2x² − 7x + 3 = 0; periksa balik satu hasil faktorisasi.</p>
-
+  <p>contoh terhitung: untuk a ≠ 1 pasangkan koefisiennya: 2x² + 5x + 2 = 0 → (2x + 1)(x + 2) = 0 → {−1/2, −2}; 3x² − 12 = 0 → 3(x − 2)(x + 2) = 0 → {−2, 2} (faktor bersama dulu); 2x² − 7x + 3 = 0 → (2x − 1)(x − 3) = 0 → {1/2, 3}; periksa balik: (2x − 1)(x − 3) = 2x² − 7x + 3 ✓; latihan: faktorkan dan selesaikan: 3x² + 10x + 3 = 0; 5x² − 5 = 0; 2x² − 11x + 12 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>a ≠ 0; bila tidak menemukan pasangan dalam bilangan → bentuk ini memerlukan Bab 7–8. Tanpa katalog pasangan faktor atau penurunan ulang metode polinomial umum Buku 05 Bab 9; berikan pengingat minimum agar buku tetap dapat diikuti sebelum Buku 05.</p>
 
@@ -1088,8 +1054,7 @@
   <p>prosedur: petakan bentuk → faktor sesuai pola → prinsip hasil kali nol → uji semua kandidat → tulis himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: x(2x − 9) = 0; 5x² = 5x; 4x² − 9 = 0; x² + 11x + 30 = 0; 6x² + x − 2 = 0; x² + 2x + 5 = 0 (uji kandidat → kenapa gagal → catat untuk bab berikutnya).</p>
-
+  <p>contoh terhitung: x(2x − 9) = 0 → {0, 9/2}; 5x² = 5x → 5x(x − 1) = 0 → {0, 1}; 4x² − 9 = 0 → {−3/2, 3/2}; x² + 11x + 30 = 0 → {−5, −6}; 6x² + x − 2 = 0 → (3x + 2)(2x − 1) = 0 → {−2/3, 1/2}; x² + 2x + 5 = 0 → D = 4 − 20 < 0 — jalur faktor buntu, catat untuk bab berikutnya; latihan: ulangi pola pada x(3x − 7) = 0; 2x² = 8x; x² − 2x − 24 = 0; 3x² − 5x − 2 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>faktorisasi hanya menghasilkan akar bilangan bila faktornya rapi; kegagalan faktor bukan kegagalan persamaan.</p>
 
@@ -1125,8 +1090,7 @@
   <p>rumus: x² + bx + (b/2)² = (x + b/2)²; prosedur: identifikasi b → hitung (b/2)² → tulis di kedua sisi → pindahkan konstanta → bentuk (x + p)² = k.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lengkapi persegi: x² + 6x = 7; x² − 10x +? = 12 (tentukan? di dua sisi); x² + 7x = 3.</p>
-
+  <p>contoh terhitung: x² + 6x = 7 → tambah 9 pada dua sisi → x² + 6x + 9 = 16 → (x + 3)² = 16; x² − 10x + ? = 12 → angka penggenapnya 25 → (x − 5)² = 37; x² + 7x = 3 → tambah 49/4 → (x + 7/2)² = 61/4; kuncinya (b/2)² ditambahkan pada DUA sisi; latihan: lengkapi persegi x² + 8x = 5 dan x² − 2x = 10 sampai bentuk persegi.</p>
   <h4>Batas Cakupan</h4>
   <p>koefisien x² = 1 dulu; a ≠ 1 ditangani Bab 8 via rumus.</p>
 
@@ -1158,8 +1122,7 @@
   <p>rumus: (x + p)² = k → x + p = ±√k (k ≥ 0) → x = −p ± √k; prosedur: bentuk terkuadratkan → akar kuadrat dua sisi → pecah ± → selesaikan → periksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan (x − 4)² = 49; (x + 5)² = 18; (2x − 3)² = 12 (akar kuadrat dua sisi lalu linear); (x + 1)² = −16 (statusnya apa).</p>
-
+  <p>contoh terhitung: (x − 4)² = 49 → x − 4 = ±7 → x = 11 atau x = −3 (cek: 49 ✓); (x + 5)² = 18 → x = −5 ± 3√2; (2x − 3)² = 12 → 2x − 3 = ±2√3 → x = (3 ± 2√3)/2; (x + 1)² = −16 → tidak ada akar real; latihan: (x − 2)² = 25; (x + 4)² = 20; (5x + 2)² = 49.</p>
   <h4>Batas Cakupan</h4>
   <p>k negatif → tanpa akar real (pagar Bab 5E); akar kuadrat dari bilangan bukan kuadrat tetap dalam bentuk akar.</p>
 
@@ -1188,8 +1151,7 @@
   <p>prosedur 4 langkah di atas, ditutup penyelesaian memakai Bab 7B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>ubah ke bentuk persegi lalu selesaikan: x² + 8x − 5 = 0; x² − 4x + 9 = 0 (amati kanannya); x² + 3x = 10.</p>
-
+  <p>contoh terhitung: x² + 8x − 5 = 0 → (x + 4)² = 21 → x = −4 ± √21; x² − 4x + 9 = 0 → (x − 2)² = −5 → tidak ada akar real (ruas kanan negatif!); x² + 3x = 10 → (x + 3/2)² = 49/4 → x = 2 atau x = −5 (cek: 10 = 10 ✓); latihan: ubah dan selesaikan: x² + 10x + 7 = 0; x² − 6x = 3; x² − 5x + 8 = 0 (amati ruas kanannya).</p>
   <h4>Batas Cakupan</h4>
   <p>a = 1; a ≠ 1 → bagi dua sisi dengan a dulu atau langsung ke rumus Bab 8.</p>
 
@@ -1218,8 +1180,7 @@
   <p>prosedur ringkas: (1) bagi a → (2) lengkapi persegi → (3) akar kuadrat → (4) pecah ± → hasil = rumus kuadrat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jalankan langkah (1)–(2) pada ax² + bx + c = 0 sampai bentuk (x + b/2a)² = (b² − 4ac)/4a²; periksa langkah dengan a = 1, b = 6, c = 5 memakai angka.</p>
-
+  <p>contoh terhitung: untuk a = 1, b = 6, c = 5: x² + 6x + 5 = 0 → (x + 3)² = 4 → x = −3 ± 2 → {−5, −1} (cek: 0 = 0 ✓); empat langkah umum — bagi a, lengkapi persegi, akar kuadrat, pecah ± — menghasilkan x = (−b ± √(b² − 4ac))/(2a); angka tadi lewat rumus: (−6 ± √16)/2 = (−6 ± 4)/2 ✓ cocok; latihan: jalankan dua langkah pertama pada 2x² + 8x + 3 = 0 sampai bentuk (x + p)² = k.</p>
   <h4>Batas Cakupan</h4>
   <p>pembuktian berhenti di bentuk kuadratkan sebelum akar diambil; kelengkapan hasil ditampilkan Bab 8B.</p>
 
@@ -1248,8 +1209,7 @@
   <p>prosedur: susun → lengkapi (tambah (b/2)² dua sisi) → persegi-kan → selesaikan bentuk (x+p)²=k → periksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: selesaikan x² − 6x + 1 = 0; x² + x − 4 = 0; bentuk saja 2x² + 12x + 7 = 0 (dibagi 2 dulu) sampai bentuk (x + p)² = k; selesaikan x² + 10x + 25 = 0 (kanan nol); x² + 2x + 8 = 0 (amati kanan).</p>
-
+  <p>contoh terhitung: x² − 6x + 1 = 0 → (x − 3)² = 8 → x = 3 ± 2√2; x² + x − 4 = 0 → (x + 1/2)² = 17/4 → x = (−1 ± √17)/2; 2x² + 12x + 7 = 0 → bagi 2 → (x + 3)² = 11/2; x² + 10x + 25 = 0 → (x + 5)² = 0 → {−5}; x² + 2x + 8 = 0 → (x + 1)² = −7 → ∅; latihan: x² + 8x − 3 = 0; x² − 5x + 2 = 0; 3x² − 6x + 1 = 0 — biarkan akar tak bulat apa adanya.</p>
   <h4>Batas Cakupan</h4>
   <p>semua bentuk nyata real; status ketiga butir terakhir dibaca dari tanda kanan, bukan dari tebakan.</p>
 
@@ -1285,8 +1245,7 @@
   <p>rumus: x = (−b ± √(b² − 4ac)) / (2a); prosedur: kanonik → tandai koefisien → substitusi → hitung di bawah akar → pecah ± → sederhanakan → periksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dengan rumus: x² + 5x + 3 = 0; x² − 6x + 4 = 0; 2x² − 8x + 5 = 0 — tulis koefisien sebelum substitusi.</p>
-
+  <p>contoh terhitung: x² + 5x + 3 = 0: a = 1, b = 5, c = 3 → D = 25 − 12 = 13 → x = (−5 ± √13)/2; x² − 6x + 4 = 0: D = 20 → x = 3 ± √5; 2x² − 8x + 5 = 0: D = 24 → x = (4 ± √6)/2; tulis koefisien dulu sebelum substitusi; latihan: selesaikan dengan rumus: x² + 2x − 7 = 0; 3x² − 6x − 2 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>a ≠ 0 mutlak; a = 0 bukan persamaan kuadrat.</p>
 
@@ -1315,8 +1274,7 @@
   <p>prosedur bukti: bagi a → lengkapi → susun persegi → akar kuadrat → pecah ± → susun ulang = rumus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jalankan bukti untuk ax² + 4x + 1 = 0 sampai bentuk kanan sebelum akar; bandingkan hasil substitusi rumus pada x² − 6x + 9 = 0 dengan cara faktorisasi (harus sama).</p>
-
+  <p>contoh terhitung: ax² + 4x + 1 = 0 → bagi a → x² + (4/a)x + 1/a = 0 → lengkapi persegi → (x + 2/a)² = (4 − a)/a² — ruas kanan sebelum akar inilah sumber rumus kuadrat; pada x² − 6x + 9 = 0: rumus memberi D = 0 → x = 3, sedangkan faktorisasi (x − 3)² = 0 memberi x = 3 — cocok ✓; latihan: ulangi turunan untuk ax² + 2x + 5 = 0 hingga bentuk sebelum akar, lalu cocokkan dengan rumus kuadrat pada a = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>bukti memakai real dan a ≠ 0; langkah akar kuadrat bergantung kanan ≥ 0 — status itu yang mengantar subbab berikutnya.</p>
 
@@ -1345,8 +1303,7 @@
   <p>rumus: D = b² − 4ac; prosedur: tulis kanonik → tandai a, b, c → hitung D → cocokkan dengan tiga kasus → simpulkan (selesaikan hanya bila diminta).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung D dan tentukan wajah akar: x² − 4x + 4 = 0; 2x² + 3x + 5 = 0; x² − 5 = 0; 3x² − 7x + 1 = 0.</p>
-
+  <p>contoh terhitung: x² − 4x + 4 = 0 → D = 16 − 16 = 0 → satu akar kembar; 2x² + 3x + 5 = 0 → D = 9 − 40 = −31 → nol akar real; x² − 5 = 0 → D = 20 > 0 → dua akar tak bulat (±√5); 3x² − 7x + 1 = 0 → D = 37 > 0 → dua akar berbeda; latihan: hitung D dan tentukan wajah akar: x² − 10x + 25 = 0; x² + x + 1 = 0; 2x² − 4x − 1 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>klasifikasi dalam bilangan real; D kurang dari 0 → tanpa akar real (Buku 05 Bab 14–17 untuk lanjutannya).</p>
 
@@ -1375,8 +1332,7 @@
   <p>prosedur: tulis D dalam koefisien → samakan dengan tanda yang diminta → putuskan; untuk syarat: hitung D berpikat p → atur tandanya sesuai permintaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan wajah akar: 3x² − 6x + 3 = 0; cari syarat m agar x² − 4x + m = 0 punya akar kembar; jika x² + px + 9 = 0 terfaktor di bilangan, tentukan syarat yang harus dipenuhi p menurut D ≥ 0.</p>
-
+  <p>contoh terhitung: 3x² − 6x + 3 = 0 → D = 36 − 36 = 0 → akar kembar x = 1 tanpa menyelesaikan penuh; x² − 4x + m = 0 berakar kembar bila D = 16 − 4m = 0 → m = 4; x² + px + 9 = 0 terfaktor di bilangan bulat perlu D = p² − 36 kuadrat sempurna: p = ±6 memberi (x ± 3)² dan p = ±10 memberi D = 64 → (x ± 1)(x ± 9); latihan: tentukan m agar 2x² − 8x + m = 0 kembar; dan k agar x² + kx + 4 = 0 terfaktor bulat.</p>
   <h4>Batas Cakupan</h4>
   <p>parameter sebagai bilangan yang dicari syaratnya, bukan penyelesaian persamaan berparameter penuh.</p>
 
@@ -1405,8 +1361,7 @@
   <p>rumus sama; prosedur: kanonik → substitusi → hitung D dulu (pengaman) → akar → pecah ± → sederhanakan pecahan → periksa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dengan rumus: 2x² + 6x − 3 = 0; 3x² − 5x + 1 = 0; −x² + 4x − 5 = 0 (status akarnya) — tulis hasil sesederhana mungkin tanpa membulatkan.</p>
-
+  <p>contoh terhitung: 2x² + 6x − 3 = 0: D = 36 + 24 = 60 → x = (−6 ± 2√15)/4 = (−3 ± √15)/2; 3x² − 5x + 1 = 0: D = 13 → x = (5 ± √13)/6; −x² + 4x − 5 = 0 → kalikan −1: x² − 4x + 5 = 0 → D = −4 < 0 → tidak ada akar real; hasil disederhanakan tanpa membulatkan; latihan: selesaikan 2x² − 2x − 5 = 0 dan −3x² + 6x + 2 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hasil boleh dalam bentuk pecahan dan akar; pembulatan desimal hanya bila soal meminta.</p>
 
@@ -1435,8 +1390,7 @@
   <p>prosedur keputusan: kanonik → hitung D (sekali) → coba faktor singkat bila angka bersahabat → bila macet → rumus → verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>kerjakan x² − 7x + 10 = 0 dengan DUA cara dan cocokkan hasilnya; tentukan metode terbaik (tanpa mengerjakan penuh): 7x² − 3x + 1 = 0; 4x² − 12x + 9 = 0.</p>
-
+  <p>contoh terhitung: x² − 7x + 10 = 0 faktor: (x − 2)(x − 5) = 0 → {2, 5}; rumus: D = 9 → x = (7 ± 3)/2 → {2, 5} — cocok ✓; 7x² − 3x + 1 = 0 → D = 9 − 28 < 0 → rumus langsung (faktor sulit, nol akar real); 4x² − 12x + 9 = 0 → D = 0 → (2x − 3)² = 0 — faktor singkat lebih cepat; latihan: pilih metode terbaik tanpa mengerjakan penuh: 5x² + 11x − 12 = 0; 2x² − 2x − 3 = 0; 9x² − 6x + 1 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>pilihan hanya soal kecepatan; kebenaran tetap dari pemeriksaan akhir.</p>
 
@@ -1465,8 +1419,7 @@
   <p>prosedur koreksi: tulis rumus utuh → tandai bagian → cocokkan hitungan → perbaiki baris yang meleset → verifikasi akar dengan substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>nilai benar/salah tiap langkah: dari x² − 6x + 5 = 0 ditulis seseorang x = 6 ± √(36 − 20)/2 — temukan kekeliruan strukturnya dan kerjakan ulang dengan benar; periksa juga perhitungan x = (4 ± √16)/4 yang ditulis seseorang menjadi x = 4 ± 1 (hanya suku akarnya yang dibagi).</p>
-
+  <p>contoh terhitung: dari x² − 6x + 5 = 0, tulisan "x = 6 ± √(36 − 20)/2" salah struktur — pembilang harus utuh: x = (6 ± √(36 − 20))/2 = (6 ± 4)/2 → {1, 5} (cek: 0 = 0 ✓); pada 2x² − 4x = 0, tulisan "x = 4 ± 1" membagi hanya √16 dengan 4 — benarnya x = (4 ± 4)/4 → {0, 2}; latihan: nilai rangkaian langkah untuk 3x² − 5x − 2 = 0: "D = 25 − 24 = 1", "x = (5 ± 1)/6", "akar 1 dan 2/3" — mana yang keliru dan mengapa.</p>
   <h4>Batas Cakupan</h4>
   <p>kesalahan dibaca dari struktur rumus; pemeriksaan substitusi tetap penutup wajib.</p>
 
@@ -1483,7 +1436,7 @@
 <details>
 <summary><h2>Bab 9: Jumlah dan hasil kali akar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini memperlihatkan bahwa koefisien dan akar saling membawa kabar: dari −b/a dan c/a, jumlah serta hasil kali akar langsung terbaca tanpa menyelesaikan — dan sebaliknya, dari dua akar yang diberikan, persamaan kuadratnya dapat disusun ulang. Hubungan dua arah ini (sering disebut rumus Viete) mempercepat banyak perhitungan sekaligus menjadi alat pemeriksaan yang mandiri terhadap hasil faktorisasi maupun rumus.</p>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan bahwa koefisien dan akar saling membawa kabar: dari −b/a dan c/a, jumlah serta hasil kali akar langsung terbaca tanpa menyelesaikan — dan sebaliknya, dari dua akar yang diberikan, persamaan kuadratnya dapat disusun ulang. Hubungan dua arah ini (sering disebut rumus Vieta) mempercepat banyak perhitungan sekaligus menjadi alat pemeriksaan yang mandiri terhadap hasil faktorisasi maupun rumus.</p>
 
   <details>
   <summary><h3>A. Mengamati dari bentuk faktor</h3></summary>
@@ -1505,43 +1458,41 @@
   <p>rumus (monik): p + q = −b, pq = c; prosedur: buka bentuk faktor → cocokkan koefisien → baca jumlah dan hasil kali → verifikasi dengan akar konkret.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>buka (x − 3)(x + 5) lalu sebutkan jumlah dan hasil kali akarnya; bandingkan dengan −b dan c dari x² + 2x − 15 = 0; hitung p + q dan pq untuk x² + 2x + 1 = 0 dari bentuk persegi.</p>
-
+  <p>contoh terhitung: buka (x − 3)(x + 5) = x² + 2x − 15 — akar 3 dan −5 berjumlah −2 = −b dan berkalikan −15 = c pada x² + 2x − 15 = 0 ✓; (x − 1)² = x² − 2x + 1 — akar kembar 1, 1: jumlah 2 = −b, hasil kali 1 = c; latihan: buka (x − 4)(x + 7) lalu baca jumlah dan hasil kali akarnya, cocokkan dengan koefisien x² + 3x − 28 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>berlaku untuk persamaan yang sudah kanonik; bentuk lain diseragamkan lebih dulu (Bab 9E).</p>
 
   <h4>Keterkaitan</h4>
-  <p>membuka balik pemfaktoran Bab 6D, kini dibaca sebagai hubungan umum. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
+  <p>membuka balik pemfaktoran Bab 6D, kini dibaca sebagai hubungan umum. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Rumus Viete untuk bentuk kanonik</h3></summary>
+  <summary><h3>B. Rumus Vieta untuk bentuk kanonik</h3></summary>
 
   <p><strong>Catatan:</strong> Pengamatan itu dinaikkan ke bentuk umum: pada ax² + bx + c = 0 dengan a ≠ 0, jumlah akar = −b/a dan hasil kali = c/a — pembagian dengan a muncul bukan sebagai tambahan hafalan melainkan sebagai konsekuensi koefisien di depan x², dan di situlah letak kesalahan paling umum kelak.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca memakai rumus Viete pada bentuk kanonik mana pun dan menjelaskan peran pembagian dengan a.</p>
+  <p>Pembaca memakai rumus Vieta pada bentuk kanonik mana pun dan menjelaskan peran pembagian dengan a.</p>
 
   <h4>Poin bahasan</h4>
   <p>jumlah akar = −b/a; hasil kali akar = c/a; mengapa a ikut membagi (koefisien x² tidak satu); tanda jumlah selalu kebalikan b; memakai rumus sebagai pemeriksa hasil hitung (rumus vs faktorisasi vs substitusi); akar kembar: jumlah dan hasil kali tetap berlaku.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>rumus Viete — hubungan baku jumlah dan hasil kali akar dengan koefisien; berlaku pada seluruh akar (nyata maupun yang tercatat dari rumus).</p>
+  <p>rumus Vieta — hubungan baku jumlah dan hasil kali akar dengan koefisien; berlaku pada seluruh akar (nyata maupun yang tercatat dari rumus).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>rumus: untuk ax² + bx + c = 0 → Σ = −b/a, Π = c/a; prosedur: susun kanonik → tulis a, b, c → substitusi → sederhanakan pecahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tanpa menyelesaikan, hitung jumlah dan hasil kali akar: 2x² − 6x + 4 = 0; 3x² + x − 7 = 0; x² − 5 = 0; cocokkan satu hasil dengan penyelesaian penuh memakai rumus kuadrat.</p>
-
+  <p>contoh terhitung: 2x² − 6x + 4 = 0: Σ = −(−6)/2 = 3, Π = 4/2 = 2; 3x² + x − 7 = 0: Σ = −1/3, Π = −7/3; x² − 5 = 0: Σ = 0, Π = −5 (akar ±√5: jumlah 0 ✓, hasil kali −5 ✓); rumus diturunkan dengan membuka (x − x₁)(x − x₂) lalu mencocokkan koefisien; latihan: hitung Σ dan Π tanpa menyelesaikan: x² − 8x + 3 = 0; 2x² + 5x − 1 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>persamaan kuadrat penuh (a ≠ 0); untuk pangkat lebih tinggi rumus ini tidak berlaku — itu Buku 05.</p>
 
   <h4>Keterkaitan</h4>
-  <p>generalisasi Bab 9A. Sumber: OpenStax, Elementary Algebra 2e (2020), §10.3.</p>
+  <p>generalisasi Bab 9A; rumus Vieta diturunkan di subbab ini dengan membuka (x − x₁)(x − x₂) lalu mencocokkan koefisien, dan rumus kuadrat dipakai sebagai pemeriksa. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.3.</p>
 
   </details>
 
@@ -1565,20 +1516,19 @@
   <p>rumus: t² − (Σ)t + (Π) = 0; prosedur: hitung jumlah → hitung hasil kali → susun pola → buka/rapikan → periksa dengan substitusi akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: akar 2 dan 3 berjumlah 5 dan berkal 6, sesuai x² − 5x + 6 = (x − 2)(x − 3); latihan: susun persamaan kuadrat berakar 4 dan −7; akar 3/2 dan −1; akar kembar 5 dan 5; periksa bahwa tiap akar memenuhi persamaan yang kau susun.</p>
-
+  <p>contoh terhitung: akar 2 dan 3: Σ = 5, Π = 6 → x² − 5x + 6 = 0 = (x − 2)(x − 3) ✓ (cek substitusi: 0 = 0 untuk keduanya); rumus penyusun: t² − (Σ)t + Π = 0; latihan: susun persamaan berakar 4 dan −7; akar 3/2 dan −1; akar kembar 5 dan 5 — periksa tiap akar memenuhi persamaan yang kau susun.</p>
   <h4>Batas Cakupan</h4>
   <p>persamaan disusun berbentuk kuadrat (bisa juga dikalikan konstanta apa pun — akar tetap sama).</p>
 
   <h4>Keterkaitan</h4>
-  <p>kebalikan langsung Bab 9B. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.3.</p>
+  <p>kebalikan langsung Bab 9B. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.3.</p>
 
   </details>
 
   <details>
   <summary><h3>D. Soal jumlah dan hasil kali: mencari koefisien</h3></summary>
 
-  <p><strong>Catatan:</strong> Tipe soal klasik dipasang: akar tidak diminta, melainkan koefisien atau persamaannya — "jumlah akar 10, hasil kali 21" lalu cari persamaan, atau "a diketahui" — seluruhnya dikerjakan lewat Viete tanpa perlu tahu akarnya, persis keunggulan yang membuat rumus ini layak dihafal.</p>
+  <p><strong>Catatan:</strong> Tipe soal klasik dipasang: akar tidak diminta, melainkan koefisien atau persamaannya — "jumlah akar 10, hasil kali 21" lalu cari persamaan, atau "a diketahui" — seluruhnya dikerjakan lewat Vieta tanpa perlu tahu akarnya, persis keunggulan yang membuat rumus ini layak dihafal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1589,61 +1539,59 @@
   <p>pola umum: Σ dan Π diberikan → −b/a dan c/a → tentukan a (biasanya dipilih 1) → b dan c; mencari persamaan dari Σ dan Π; mencari nilai koefisien tunggal saat satu syarat diberikan; mengecek konsistensi (dari Σ dan Π harus bisa disusun); tidak perlu menyelesaikan akarnya.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>soal Viete — tipe soal yang memberi Σ/Π; tidak ada istilah baru selain bagian rumus.</p>
+  <p>soal Vieta — tipe soal yang memberi Σ/Π; tidak ada istilah baru selain bagian rumus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur: tulis −b/a = Σ dan c/a = Π → pilih a → hitung b dan c → susun persamaan → verifikasi cepat dengan D (harus ≥ 0 bila akar diminta nyata).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jumlah akar 12 dan hasil kali 36 → susun persamaan; jumlah akar −4 dan hasil kali 1/2 → pilih a = 2 agar bersih; jika x² + kx + 9 = 0 punya jumlah akar −6, tentukan k dan akarnya (sekalian).</p>
-
+  <p>contoh terhitung: Σ = 12, Π = 36 → x² − 12x + 36 = 0 → (x − 6)² = 0, akar 6 dan 6; Σ = −4, Π = 1/2 → pilih a = 2: 2x² + 8x + 1 = 0 (cek D = 64 − 8 > 0, akar nyata ✓); x² + kx + 9 = 0 dengan Σ = −6 → −k = −6 → k = 6 → x² + 6x + 9 = 0 → akar −3 dan −3; latihan: susun persamaan dengan Σ = −10, Π = 21; cari k bila x² + kx + 4 = 0 berjumlah akar −4, lalu temukan akarnya.</p>
   <h4>Batas Cakupan</h4>
   <p>akar nyata diasumsikan bila soal menanyakannya; bila D kurang dari 0 → rumus tetap memberi bilangan tetapi status akar mengikuti Bab 8C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 9B–C. (Sumber: OpenStax, College Algebra 2e (2021), §2.5.)</p>
+  <p>memakai Bab 9B–C. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.3.)</p>
 
   </details>
 
   <details>
   <summary><h3>E. Skala koefisien dan bentuk tidak kanonik</h3></summary>
 
-  <p><strong>Catatan:</strong> Subbab menutup dua celah praktis: persamaan yang belum kanonik harus diseragamkan lebih dulu sebelum Viete dibaca, dan persamaan boleh dikalikan konstanta tanpa mengubah akar — sifat yang membuat banyak bentuk setara bisa dibaca seragam sekaligus menjelaskan mengapa persamaan 2x² − 6x + 4 = 0 berbagi akar dengan x² − 3x + 2 = 0.</p>
+  <p><strong>Catatan:</strong> Subbab menutup dua celah praktis: persamaan yang belum kanonik harus diseragamkan lebih dulu sebelum Vieta dibaca, dan persamaan boleh dikalikan konstanta tanpa mengubah akar — sifat yang membuat banyak bentuk setara bisa dibaca seragam sekaligus menjelaskan mengapa persamaan 2x² − 6x + 4 = 0 berbagi akar dengan x² − 3x + 2 = 0.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca memakai Viete pada bentuk belum kanonik dan menjelaskan invarians akar terhadap pengalian konstanta.</p>
+  <p>Pembaca memakai Vieta pada bentuk belum kanonik dan menjelaskan invarians akar terhadap pengalian konstanta.</p>
 
   <h4>Poin bahasan</h4>
   <p>pindahkan semua suku sebelum membaca a, b, c; mengalih bentuk ≠ mengubah akar; mengalikan seluruh persamaan dengan konstanta non-nol: akar tidak berubah → koefisien berubah tetapi −b/a dan c/a tetap; mengecek dua bentuk setara memberi Σ dan Π sama; kapan seragamkan dulu wajib (bentuk tidak tertata).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>kanonik sama dengan bentuk yang siap dibaca Viete; pengalian skala — kalikan seluruh persamaan dengan bilangan ≠ 0.</p>
+  <p>kanonik sama dengan bentuk yang siap dibaca Vieta; pengalian skala — kalikan seluruh persamaan dengan bilangan ≠ 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>prosedur: susun kanonik → baca a, b, c → hitung −b/a dan c/a → (bila perlu) cocokkan dengan bentuk lain yang setara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>hitung Σ dan Π: 4x² − 4x = −1 (susun dulu); −x² + 5x − 6 = 0; bandingkan dengan persamaan x² − 5x + 6 = 0 (akarnya sama? buktikan lewat pengalian skala).</p>
-
+  <p>contoh terhitung: 4x² − 4x = −1 → 4x² − 4x + 1 = 0 → Σ = 4/4 = 1, Π = 1/4 (akar kembar 1/2: jumlah 1 ✓, hasil kali 1/4 ✓); −x² + 5x − 6 = 0 dikalikan −1 → x² − 5x + 6 = 0 → Σ = 5, Π = 6 — identik dengan x² − 5x + 6 = 0 sebab pengalian skala tidak mengubah akar; latihan: hitung Σ dan Π: 2x² = 3x − 1 (susun dulu); −2x² + 8x − 5 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>pengalian hanya dengan bilangan ≠ 0; bentuk dengan pecahan koefisien boleh langsung dibaca tanpa diseragamkan asal konsisten.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 9; pemeriksaan Viete kembali muncul sebagai jaring pengaman Bab 18. Sumber: OpenStax, Elementary Algebra 2e (2020), §10.3.</p>
+  <p>menutup Bab 9; pemeriksaan Vieta kembali muncul sebagai jaring pengaman Bab 18. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Kesalahan khas rumus Viete</h3></summary>
+  <summary><h3>F. Kesalahan khas rumus Vieta</h3></summary>
 
   <p><strong>Catatan:</strong> Bab ditutup dengan tiga kesalahan baku: tanda jumlah yang tertukar (b terbaca positif), lupa membagi dengan a, dan hasil kali yang dipakai tanpa pembagian — semuanya lahir dari membaca rumus sebagai "kumpulan simbol" alih-alih sebagai rasio koefisien; pencegahnya satu: tulis ulang rumus dalam bentuk pecahan sebelum substitusi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mengenali tiga kesalahan khas Viete dan mencegahnya dengan menulis rumus dalam bentuk rasio.</p>
+  <p>Pembaca mengenali tiga kesalahan khas Vieta dan mencegahnya dengan menulis rumus dalam bentuk rasio.</p>
 
   <h4>Poin bahasan</h4>
   <p>Σ ≠ b (harus −b/a); lupa /a pada bentuk non-monik; Π ≠ c (harus c/a); memakai Σ/Π tanpa menyusun kanonik; pemeriksaan: pilih soal yang akarnya mudah dihitung ulang.</p>
@@ -1655,8 +1603,7 @@
   <p>prosedur anti-salah: tulis −b/a → substitusi → sederhanakan; tulis c/a → substitusi → sederhanakan; bandingkan dengan hasil faktorisasi bila memungkinkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>temukan kesalahan: pada 2x² − 6x + 4 = 0 ditulis jumlah akar = 6 dan hasil kali = 4; perbaiki; hitung benar untuk 3x² + 6x − 9 = 0.</p>
-
+  <p>contoh terhitung: pada 2x² − 6x + 4 = 0, tulisan "jumlah akar 6 dan hasil kali 4" salah — benarnya Σ = 3 dan Π = 2 (faktorisasi (2x − 2)(x − 2) memberi akar 1 dan 2 → 1 + 2 = 3 ✓, 1·2 = 2 ✓); 3x² + 6x − 9 = 0: Σ = −6/3 = −2, Π = −9/3 = −3 (akar −3 dan 1 ✓); latihan: temukan kesalahan "Σ = −5, Π = 6" untuk x² − 5x + 6 = 0, lalu hitung benar Σ dan Π untuk 4x² + 4x − 3 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>kesalahan dibaca dari rasio, bukan dari tebakan hasil; pemeriksaan dengan akar nyata menjadi penutup.</p>
 
@@ -1695,13 +1642,12 @@
   <p>prosedur uji pasangan: ambil (a, b) → substitusi x = a, y = b di persamaan pertama → cek → lanjutkan ke persamaan berikutnya → lolos SEMUA = solusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>apakah (2, 3) solusi dari x + y = 5 dan x − y = 1? apakah (1, 4) solusi dari y = 2x + 2 dan x + y = 7? tulis satu pasangan lain yang memenuhi x + y = 5 saja, lalu bandingkan dengan yang memenuhi keduanya.</p>
-
+  <p>contoh terhitung: (2, 3) pada x + y = 5: 2 + 3 = 5 ✓; pada x − y = 1: 2 − 3 = −1 ≠ 1 ✗ — memenuhi satu baris saja bukan solusi sistem; (1, 4) pada y = 2x + 2: 4 = 4 ✓; pada x + y = 7: 5 ≠ 7 ✗; pasangan yang memenuhi keduanya untuk x + y = 5 dan x − y = 1: (3, 2) (cek: 5 ✓, 1 ✓); latihan: uji (4, 1) pada x + y = 5 dan x − y = 3; tulis satu pasangan yang hanya memenuhi persamaan kedua.</p>
   <h4>Batas Cakupan</h4>
   <p>sistem dua persamaan dua variabel di sini; sistem linear banyak variabel → Buku 07 (Bab 19).</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai konsep akar Bab 1C pada objek pasangan. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.2.</p>
+  <p>memakai konsep akar Bab 1C pada objek pasangan. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.1.</p>
 
   </details>
 
@@ -1725,8 +1671,7 @@
   <p>prosedur: pilih persamaan termudah → pisahkan satu variabel → periksa langkah → siapkan untuk disubstitusikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>dari 2x + y = 7 tulis y = …; dari x − 3y = 10 tulis x = …; dari y = 4x − 2 (sudah siap — apa langkahnya?); bandingkan mana dari x + 3y = 9 dan 4x − y = 2 yang lebih murah dibuka.</p>
-
+  <p>contoh terhitung: dari 2x + y = 7 → y = 7 − 2x; dari x − 3y = 10 → x = 10 + 3y; y = 4x − 2 sudah eksplisit — langkahnya langsung substitusi; di antara x + 3y = 9 dan 4x − y = 2, yang lebih murah dipisahkan: 4x − y = 2 (koefisien y = −1) → y = 4x − 2; latihan: dari 5x + 2y = 11 dan 3x − y = 4, pisahkan satu variabel — tentukan dulu jalur yang termurah.</p>
   <h4>Batas Cakupan</h4>
   <p>persamaan sistem bisa berbentuk apa pun; yang dipilih adalah yang paling murah.</p>
 
@@ -1755,13 +1700,12 @@
   <p>prosedur 4 langkah: (1) ekspresikan satu variabel → (2) substitusi ke persamaan lain → (3) selesaikan satu variabel → (4) kembali ke ekspresi untuk variabel kedua → (5) uji pasangan ke sistem awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan sistem { y = 2x − 1, 3x + y = 14 }; { y = x + 4, 2x + y = 10 }; catat langkah (4) dan (5) secara eksplisit pada tiap jawaban.</p>
-
+  <p>contoh terhitung: { y = 2x − 1, 3x + y = 14 }: substitusi → 5x − 1 = 14 → x = 3, y = 5 (cek: 9 + 5 = 14 ✓) → {(3, 5)}; { y = x + 4, 2x + y = 10 }: 3x + 4 = 10 → x = 2, y = 6 (cek: 4 + 6 = 10 ✓); langkah kembali ke ekspresi dan uji ke sistem tidak boleh dilewati; latihan: selesaikan { y = 3x − 2, x + y = 10 } dan { x = 2y + 1, x − y = 4 }.</p>
   <h4>Batas Cakupan</h4>
   <p>persamaan hasil substitusi bisa apa pun — yang bisa ditangani seluruh Bab 1–8; sistem non-linear lanjutan → Bab 11–12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggabungkan Bab 10A–B dengan seluruh mesin persamaan satu variabel. (Sumber: OpenStax, Elementary Algebra 2e (2020), §5.1.)</p>
+  <p>menggabungkan Bab 10A–B dengan seluruh mesin persamaan satu variabel. (Sumber: OpenStax, Elementary Algebra 2e (2020), §5.2.)</p>
 
   </details>
 
@@ -1785,8 +1729,7 @@
   <p>prosedur: baca sistem → pilih jalur tercepat (langsung substitusi bila eksplisit) → atau tulis ulang dulu → lanjutkan Bab 10C.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan { y = 2x − 5, 3x + y = 16 } tanpa langkah ekspresi tambahan; tulis ulang { x + 2y = 8, y = x − 1 } ke bentuk dua-duanya kanonik lalu tentukan mana yang lebih murah disubstitusikan.</p>
-
+  <p>contoh terhitung: bentuk eksplisit memangkas langkah — { y = 2x − 5, x + y = 7 } langsung disubstitusikan: x + 2x − 5 = 7 → x = 4, y = 3 (cek: 7 ✓); { x + 2y = 10, y = x − 1 }: bentuk kedua sudah eksplisit → substitusi langsung lebih murah daripada memaksa keduanya kanonik → x = 4, y = 3 (cek: 10 ✓); latihan: selesaikan { y = 5x, 2x + y = 14 } dan tulis ulang { x + y = 9, x = 3y + 1 } ke bentuk paling murah untuk disubstitusikan.</p>
   <h4>Batas Cakupan</h4>
   <p>penulisan ulang harus ekuivalen; jangan menukar posisi variabel dalam pasangan (x, y) tanpa alasannya.</p>
 
@@ -1815,8 +1758,7 @@
   <p>prosedur: selesaikan sampai kandidat → hitung variabel kedua → uji semua kandidat ke SEMUA baris → tulis himpunan pasangan yang lolos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>periksa klaim: (3, 1) disebut solusi dari x + y = 4 dan x − y = 2 — uji ke dua baris; selesaikan { y = x + 2, x + y = 8 } sampai pasangan lengkap dan uji; temukan kesalahan pada penyelesaian yang berhenti di x = 6 tanpa y.</p>
-
+  <p>contoh terhitung: klaim "(3, 1) solusi dari x + y = 4 dan x − y = 2": 3 + 1 = 4 ✓, 3 − 1 = 2 ✓ — klaim benar; { y = x + 2, x + y = 8 }: x = 3, y = 5 → {(3, 5)} (cek: 5 = 5 ✓, 8 ✓); penyelesaian yang berhenti di "x = 6" tanpa y belum selesai — variabel kedua dan uji pasangan ke SEMUA baris wajib; latihan: uji (2, 5) pada x + y = 7 dan y = 3x − 1; selesaikan { y = 2x − 3, x + y = 9 } sampai pasangan lengkap.</p>
   <h4>Batas Cakupan</h4>
   <p>semua kandidat wajib diuji; kasus kandidat gugur semua diperiksa ulang ke bentuk sistem (bukan asumsi salah hitung saja).</p>
 
@@ -1855,13 +1797,12 @@
   <p>prosedur prediksi: identifikasi bentuk → rencanakan substitusi dari linear → ingat: wajah akar hasilnya menentukan jumlah pasangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan termasuk linear–kuadrat atau bukan: { y = x², x + y = 6 }; { y = 2x + 1, y = x − 4 } (dua-duanya linear?); { y = x² − 1, 3x − y = 7 }; prediksi jumlah solusi bila D hasil substitusi nanti positif.</p>
-
+  <p>contoh terhitung: { y = x², x + y = 6 } linear–kuadrat; { y = 2x + 1, y = x − 4 } dua-duanya linear; { y = x² − 1, 3x − y = 7 } linear–kuadrat; hasil substitusi berupa kuadrat: D > 0 → dua pasangan, D = 0 → satu, D < 0 → tidak ada; prediksi dibuat sebelum menghitung; latihan: klasifikasikan { y = x² + 2x, y = 3x + 1 } dan { y = 5x, x − y = 0 }.</p>
   <h4>Batas Cakupan</h4>
   <p>prediksi baru benar setelah substansinya dijalankan; tanpa substitusi belum boleh memastikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai klasifikasi bentuk Bab 5A dan logika D Bab 8C. Sumber: OpenStax, College Algebra 2e (2021), §11.5.</p>
+  <p>memakai klasifikasi bentuk Bab 5A dan logika D Bab 8C. Sumber: OpenStax, College Algebra 2e (2021), §7.3.</p>
 
   </details>
 
@@ -1885,8 +1826,7 @@
   <p>prosedur: (1) ekspresikan dari linear → (2) ganti ke kuadrat → (3) buka dan gabungkan → (4) susun kanonik → (5) siapkan teknik Bab 6–8.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>dari { y = 2x + 3, y = x² − 4 } susun persamaan kuadrat hasil substitusi (jangan diselesaikan dulu); dari { x = y − 1, x² + y = 9 } ekspresikan dari linear dan bentuk kanonik.</p>
-
+  <p>contoh terhitung: dari { y = 2x + 3, y = x² − 4 }: 2x + 3 = x² − 4 → x² − 2x − 7 = 0 (bentuk kanonik hasil substitusi — belum diselesaikan); dari { x = y − 1, x² + y = 9 }: (y − 1)² + y = 9 → y² − y − 8 = 0; langkahnya: ekspresikan dari linear, ganti ke kuadrat, buka, gabungkan; latihan: susun persamaan kuadrat hasil substitusi untuk { y = x − 2, y = x² + 1 } dan { x = 2y, x² − y = 5 }.</p>
   <h4>Batas Cakupan</h4>
   <p>persamaan linear harus benar-benar bentuk pangkat 1; persamaan kanonik hasil substitusi divalidasi membuka-balik.</p>
 
@@ -1915,8 +1855,7 @@
   <p>prosedur 5 langkah: substitusi → selesaikan x → kembali ke ekspresi → susun pasangan → uji ke sistem awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan penuh: { y = x + 1, x² + y = 7 }; { y = x + 4, x² − y = 2 }; { x = y + 2, x² + y² = 10 } — tulis pasangan lengkap tiap jawaban.</p>
-
+  <p>contoh terhitung: { y = x + 1, x² + y = 7 }: x² + x − 6 = 0 → x = 2 atau x = −3 → {(2, 3), (−3, −2)} (cek: 7 = 7 ✓ untuk keduanya); { y = x + 4, x² − y = 2 }: x² − x − 6 = 0 → x = 3 atau −2 → {(3, 7), (−2, 2)} (cek: 2 = 2 ✓); { x = y + 2, x² + y² = 10 }: 2y² + 4y − 6 = 0 → y = 1 atau −3 → {(3, 1), (−1, −3)} (cek: 10 ✓); latihan: { y = x − 3, x² + y = 1 }; { y = 2x + 1, x² − y = 4 } — uji tiap pasangan yang kau temukan.</p>
   <h4>Batas Cakupan</h4>
   <p>semua langkah dalam bilangan real; akar tak bulat tetap dihitung apa adanya.</p>
 
@@ -1945,13 +1884,12 @@
   <p>prosedur: selesaikan kuadrat hasil substitusi → baca D → jalankan kasusnya → tulis kesimpulan sistem (pasangan tunggal / himpunan kosong).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan: { y = 2x + 5, y = x² } (D-nya berapa sebelum y dihitung?); { y = x + 1, x² + y = 0 }; periksa D dan tulis status: { y = 3x − 2, y = x² + 5 }.</p>
-
+  <p>contoh terhitung: { y = 2x + 5, y = x² }: x² − 2x − 5 = 0 → D = 24 > 0 → dua pasangan: (1 ± √6, 7 ± 2√6) (cek y = x² ✓); { y = x + 1, x² + y = 0 }: x² + x + 1 = 0 → D = −3 < 0 → ∅; { y = 3x − 2, y = x² + 5 }: x² − 3x + 7 = 0 → D = −19 < 0 → ∅; latihan: hitung D hasil substitusi lalu putuskan status { y = x − 1, y = x² − 3 } dan { y = 2x − 1, y = x² }.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; kasus tanpa solusi bukan alasan mengulang teknik dengan cara lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>klasifikasi D Bab 8C–D pada konteks sistem. Sumber: OpenStax, College Algebra 2e (2021), §11.5.</p>
+  <p>klasifikasi D Bab 8C–D pada konteks sistem. Sumber: OpenStax, College Algebra 2e (2021), §7.3.</p>
 
   </details>
 
@@ -1975,8 +1913,7 @@
   <p>prosedur per butir: identifikasi → jalankan alur 5 langkah → uji → tulis himpunan pasangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>empat butir: { y = x + 1, x² + y² = 25 }; { 2x − y = 4, y = x² − 4x }; { y = −x, x² − y = 6 }; { y = 4 − x, y = x² − 6x + 9 } — catat status tiap sistem (dua / satu / nol pasangan).</p>
-
+  <p>contoh terhitung: { y = x + 1, x² + y² = 25 }: substitusi → x² + (x + 1)² = 25 → x² + x − 12 = 0 → x = 3 atau −4 → {(3, 4), (−4, −3)} (cek: 25 = 25 ✓); latihan: tiga butir: { 2x − y = 4, y = x² − 4x }; { y = −x, x² − y = 6 }; { y = 4 − x, y = x² − 6x + 9 } — catat status tiap sistem (dua, satu, atau nol pasangan).</p>
   <h4>Batas Cakupan</h4>
   <p>semua bentuk nyata real; kasus khusus lain (bentuk rasio) → Bab 12.</p>
 
@@ -1990,7 +1927,7 @@
 <details>
 <summary><h2>Bab 12: Sistem bentuk simetris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menangani sistem yang kelihatan rumit tetapi menyimpan pintu rahasia: ketika persamaan hanya memuat jumlah (x + y) dan hasil kali (xy) — atau bentuk simetris lain — maka x dan y tidak perlu ditemukan satu per satu melainkan bisa diperlakukan sebagai dua akar dari satu persamaan kuadrat. Inversi rumus Viete inilah yang mengubah dua langkah cari-variabel menjadi satu langkah cari-akar.</p>
+<p><strong>Catatan:</strong> Bab ini menangani sistem yang kelihatan rumit tetapi menyimpan pintu rahasia: ketika persamaan hanya memuat jumlah (x + y) dan hasil kali (xy) — atau bentuk simetris lain — maka x dan y tidak perlu ditemukan satu per satu melainkan bisa diperlakukan sebagai dua akar dari satu persamaan kuadrat. Inversi rumus Vieta inilah yang mengubah dua langkah cari-variabel menjadi satu langkah cari-akar.</p>
 
   <details>
   <summary><h3>A. Dari jumlah dan hasil kali ke persamaan akar</h3></summary>
@@ -2000,25 +1937,24 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca menyelesaikan sistem jumlah–hasil-kali dengan menyusun persamaan akar dari rumus Viete terbalik.</p>
+  <p>Pembaca menyelesaikan sistem jumlah–hasil-kali dengan menyusun persamaan akar dari rumus Vieta terbalik.</p>
 
   <h4>Poin bahasan</h4>
   <p>mengapa x dan y bisa diperlakukan sebagai dua akar; menyusun t² − st + p = 0; menyelesaikan kuadrat itu; memasangkan hasilnya: dua akar a dan b memberi pasangan (a, b) dan (b, a); mengecek kembali ke jumlah dan hasil kali asli; kapan pasangan tertukar keduanya sah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>sistem simetris — persamaan yang tertukar variabelnya memberi bentuk sama; pola t² − st + p = 0 — pola Viete terbalik.</p>
+  <p>sistem simetris — persamaan yang tertukar variabelnya memberi bentuk sama; pola t² − st + p = 0 — pola Vieta terbalik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>rumus: x + y = s dan xy = p → t² − st + p = 0; prosedur: baca s dan p → susun pola → selesaikan kuadrat → susun pasangan → uji ke sistem.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan { x + y = 7, xy = 12 }; { x + y = 5, xy = −6 }; { x + y = 0, xy = −9 } — tulis SEMUA pasangan.</p>
-
+  <p>contoh terhitung: { x + y = 7, xy = 12 }: t² − 7t + 12 = 0 → t = 3, 4 → {(3, 4), (4, 3)} (cek: 7 ✓, 12 ✓); { x + y = 5, xy = −6 }: t² − 5t − 6 = 0 → t = 6, −1 → {(6, −1), (−1, 6)}; { x + y = 0, xy = −9 }: t² − 9 = 0 → t = ±3 → {(3, −3), (−3, 3)}; latihan: selesaikan { x + y = 9, xy = 20 } dan { x + y = 2, xy = −15 }.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk jumlah dan hasil kali murni; bentuk lain disusun ulang lebih dulu (Bab 12B).</p>
 
   <h4>Keterkaitan</h4>
-  <p>pembalikan langsung rumus Viete Bab 9C. (Sumber: OpenStax, College Algebra 2e (2021), §11.5.)</p>
+  <p>pembalikan langsung rumus Vieta Bab 9C. (Sumber: OpenStax, College Algebra 2e (2021), §7.3.)</p>
 
   </details>
 
@@ -2042,8 +1978,7 @@
   <p>rumus: x² + y² = (x+y)² − 2xy; prosedur: cocokkan bentuk dengan identitas → keluarkan (x+y) dan xy → hitung nilainya → lanjutkan sesuai yang ditanya (bentuk turunan selesai di sini; pasangan dibutuhkan → Bab 12A).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jika x + y = 6 dan xy = 4, hitung x² + y² = 28 dan x² + xy + y² = 32. Ubah x² − 3xy + y² = 16 menjadi (x + y)² − 5xy = 16 dan tunjukkan data tadi memenuhinya. Selesaikan sistem x + y = 6, xy = 4: pasangan (3 + √5, 3 − √5) dan kebalikannya; verifikasi persamaan tambahan bernilai 16.</p>
-
+  <p>contoh terhitung: jika x + y = 6 dan xy = 4: x² + y² = 36 − 8 = 28; x² + xy + y² = 28 + 4 = 32; x² − 3xy + y² = 28 − 12 = 16 = (x + y)² − 5xy ✓; sistem x + y = 6, xy = 4 memberi pasangan (3 + √5, 3 − √5) dan kebalikannya (cek: jumlah 6 ✓, hasil kali 9 − 5 = 4 ✓); latihan: bila x + y = 8 dan xy = 7, hitung x² + y² dan x² − xy + y²; tentukan x² + y² untuk x + y = 5, xy = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk yang benar-benar bisa diekspresikan dari (x + y) dan xy; bentuk asimetris → teknik substitusi biasa (Bab 10–11).</p>
 
@@ -2072,8 +2007,7 @@
   <p>prosedur: dari rasio → ekspresikan satu variabel → substitusi ke sisa persamaan → selesaikan satu variabel → susun pasangan → uji (termasuk syarat y ≠ 0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan { x/y = 2, x − y = 3 }; { x/y = −1/3, x + y = 8 }; { x = 3y, x² + y² = 40 }.</p>
-
+  <p>contoh terhitung: { x/y = 2, x − y = 3 }: x = 2y → y = 3, x = 6 (cek: 2 ✓, 3 ✓) → {(6, 3)}; { x/y = −1/3, x + y = 8 }: x = −y/3 → y = 12, x = −4 (cek: −1/3 ✓, 8 ✓); { x = 3y, x² + y² = 40 }: 10y² = 40 → y = ±2 → {(6, 2), (−6, −2)} (cek: 40 ✓); syarat y ≠ 0 wajib ditulis pada bentuk rasio; latihan: selesaikan { x/y = 3, x − y = 8 } dan { x = −2y, x² + y² = 20 }.</p>
   <h4>Batas Cakupan</h4>
   <p>penyebut rasio tidak boleh nol — kandidat yang melanggar ditolak; bentuk rasio penuh (dua-duanya pecahan) masuk Bab 13.</p>
 
@@ -2102,13 +2036,12 @@
   <p>prosedur: uji simetri tiap persamaan → bila simetris → hitung dua akar → susun DUA urutan pasangan → uji; bila tidak simetris → susun sesuai perhitungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan simetri atau tidak: { x + y = 5, xy = 6 } vs { x − y = 5, y − x = 1 }; untuk sistem simetris pertama tulis seluruh pasangan beserta urutannya.</p>
-
+  <p>contoh terhitung: { x + y = 5, xy = 6 } simetris — menukar x dan y tidak mengubah persamaan → {(2, 3), (3, 2)}; { x − y = 5, y − x = 1 } tidak simetris dan bahkan bertentangan (jumlah kedua baris: 0 = 6) → ∅; pada sistem simetris, akar r ≠ s selalu menghasilkan DUA urutan pasangan; latihan: tentukan simetri { x + y = 10, xy = 16 } dan { x = y + 1, xy = 6 }, lalu tulis seluruh pasangannya.</p>
   <h4>Batas Cakupan</h4>
   <p>simetri diperiksa pada persamaan, bukan ditebak dari tampilan; pasangan tetap wajib lulus uji Bab 10A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>melengkapi Bab 12A sebagai aturan penulisan jawaban. Sumber: OpenStax, College Algebra 2e (2021), §11.5.</p>
+  <p>melengkapi Bab 12A sebagai aturan penulisan jawaban. Sumber: OpenStax, College Algebra 2e (2021), §7.3.</p>
 
   </details>
 
@@ -2132,8 +2065,7 @@
   <p>prosedur: baca sistem → identifikasi keluarga → pilih Bab 12A/B/C → selesaikan → uji → tulis himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>empat butir: { x + y = 10, xy = 21 }; { x² + y² = 25, xy = 12 }; { x/y = 1/2, x + y = 9 }; { x + y = 4, xy = 8 } — catat status tiap sistem.</p>
-
+  <p>contoh terhitung: { x + y = 10, xy = 21 }: t² − 10t + 21 = 0 → t = 3, 7 → {(3, 7), (7, 3)} (cek: 10 ✓, 21 ✓); latihan: tiga sistem simetris: { x² + y² = 25, xy = 12 }; { x/y = 1/2, x + y = 9 }; { x + y = 4, xy = 8 } — nyatakan status serta seluruh urutan pasangannya.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; kasus D kurang dari 0 menutup sistem tanpa pasangan real.</p>
 
@@ -2169,8 +2101,7 @@
   <p>prosedur: identifikasi penyebut → tulis syarat ≠ 0 untuk masing-masing → lanjutkan ke teknik penyelesaian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis syarat: 5/(x − 3) + 2 = 7; (x + 1)/(2x) − 3 = 1; tentukan mana yang persamaan pecahan: x/4 = 3 vs 4/x = 3.</p>
-
+  <p>contoh terhitung: 5/(x − 3) + 2 = 7 — persamaan pecahan dengan syarat x ≠ 3; (x + 1)/(2x) − 3 = 1 — syarat x ≠ 0; x/4 = 3 BUKAN persamaan pecahan (penyebutnya bilangan → x = 12); 4/x = 3 persamaan pecahan (syarat x ≠ 0 → x = 4/3); latihan: tulis syarat untuk 7/(2x + 1) = 3 dan (x − 5)/(x + 2) = 1; tentukan mana yang persamaan pecahan: x/5 = 2 vs 5/x = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>penyebut nol membuat bentuknya sendiri tidak terdefinisi — bukan sekadar melanggar aturan tambahan.</p>
 
@@ -2199,8 +2130,7 @@
   <p>prosedur: tulis ulang bentuk → tentukan pengali (penyebutnya / persekutuannya) → kalikan dua sisi → buka dan susun kanonik → selesaikan sebagai linear/kuadrat → lanjutkan ke pemeriksaan syarat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan 3/(x − 2) = 7; 2/x + 1 = 5; x/(x + 1) = 2/3 — tulis tiap langkah pengalian dua sisi.</p>
-
+  <p>contoh terhitung: 3/(x − 2) = 7 → kalikan (x − 2): 3 = 7(x − 2) → x = 17/7 (cek: 3/(3/7) = 7 ✓); 2/x + 1 = 5 → kalikan x: 2 + x = 5x → x = 1/2 (cek: 4 + 1 = 5 ✓); x/(x + 1) = 2/3 → kalikan 3(x + 1): 3x = 2x + 2 → x = 2 (cek: 2/3 ✓); syarat penyebut dicatat pada tiap pengalian; latihan: selesaikan 5/(x + 1) = 2 dan 4/x − 1 = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>pengalian dengan ekspresi variabel hanya sah setelah syarat ≠ 0 terpasang; tanpa itu, langkahnya berbahaya (Bab 1E).</p>
 
@@ -2229,13 +2159,12 @@
   <p>prosedur: selesaikan persamaan turunan → daftar kandidat → cek tiap kandidat ke syarat penyebut → buang yang melanggar → uji sisa ke persamaan awal → tulis himpunan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dan saring: 4/(x − 1) = x − 1; x/(x − 3) = 3/(x − 3); (x − 4)/(x + 2) = 2/(x + 2) — catat kandidat mana yang gugur dan mengapa.</p>
-
+  <p>contoh terhitung: saringan kandidat dimulai — 4/(x − 1) = x − 1 → 4 = (x − 1)² → x = 3 atau x = −1 (cek: 2 = 2 ✓ dan −2 = −2 ✓) — keduanya lolos; x/(x − 3) = 3/(x − 3) → x = 3, tetapi x = 3 membuat penyebut nol → GUGUR → ∅; (x − 4)/(x + 2) = 2/(x + 2) → x − 4 = 2 → x = 6 (cek: 2/8 = 2/8 ✓); latihan: selesaikan dan saring: 9/(x − 2) = x − 2; x/(x − 5) = 5/(x − 5); (x + 1)/(x − 3) = 4/(x − 3).</p>
   <h4>Batas Cakupan</h4>
   <p>syarat dipertimbangkan SEBELUM menulis jawaban akhir; gugur semua = himpunan kosong yang sah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>konsekuensi langsung operasi Bab 1E pada konteks pecahan. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.5.</p>
+  <p>konsekuensi langsung operasi Bab 1E pada konteks pecahan. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menyelesaikan persamaan pecahan sampai kuadrat lalu menuliskan semua akar hasil hitungan sebagai penyelesaian tanpa mengembalikan tiap kandidat ke syarat penyebutnya.</p>
@@ -2262,8 +2191,7 @@
   <p>prosedur: jalankan pengalian → amati hasil (0 = 0 / kontradiksi / kuadrat biasa) → klasifikasikan → pasang syarat penyebut pada kesimpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan status: 1/(x − 2) + 1 = 1/(x − 2); 2/(x + 1) = 2/(x + 1) + 1; lalu selesaikan yang termasuk biasa: 1/(x + 1) = 1/3.</p>
-
+  <p>contoh terhitung: 1/(x − 2) + 1 = 1/(x − 2) → kurangi 1/(x − 2) pada dua sisi: 1 = 0 — kontradiksi → ∅ (syarat x ≠ 2 tetap dicatat); 2/(x + 1) = 2/(x + 1) + 1 → 0 = 1 → ∅; 1/(x + 1) = 1/3 → 3 = x + 1 → x = 2 (cek: 1/3 ✓) — persamaan biasa; latihan: tentukan status 5/(x − 4) = 5/(x − 4) − 2; 1/(2x) + 1/(2x) = 1/x; 3/(x + 2) = 1/2.</p>
   <h4>Batas Cakupan</h4>
   <p>klasifikasi dari persamaan turunan setelah pengalian; kesimpulan identitas wajib menyertakan pengecualian syarat.</p>
 
@@ -2292,8 +2220,7 @@
   <p>prosedur: identifikasi penyebut + syarat → persekutuan → kalikan dua sisi → selesaikan → saring → uji → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan: x/2 + 3/(x + 1) = 5; 1/(x − 1) + 1/(x + 1) = 4/(x² − 1) (perhatikan kaitan penyebutnya); (x + 3)/2 − 1 = 2/(x − 2).</p>
-
+  <p>contoh terhitung: campuran pecahan: 1/(x − 1) + 1/(x + 1) = 4/(x² − 1): syarat x ≠ ±1; kalikan (x² − 1): (x + 1) + (x − 1) = 4 → x = 2 (cek: 1 + 1/3 = 4/3 ✓); x/2 − 3/(x + 1) = 0 → x² + x − 6 = 0 → x = 2 atau x = −3 (cek: keduanya 0 ✓); (x + 3)/2 − 1 = 2/(x − 2) → x² − x − 6 = 0 → x = 3 atau x = −2 (cek: 2 = 2 ✓; −1/2 = −1/2 ✓); latihan: selesaikan x/3 + 5/(x + 2) = 1 dan 3/(x + 2) = 1 − 2x/(x + 2).</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh penyebut linear dalam variabel; persamaan pangkat lebih tinggi hasil pengalian → selesaikan memakai Bab 6–8.</p>
 
@@ -2322,13 +2249,12 @@
   <p>prosedur per butir: tulis syarat dulu → kerjakan → saring → uji → tulis kesimpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: 5/(x + 2) = 1; 1/(x − 4) = 1/(x + 4); 2/(x − 1) = (x + 1)/(x − 1); x/3 − 2/x = 0; (x + 2)/(x − 3) = (x + 2)/(x + 5) — catat status tiap butir.</p>
-
+  <p>contoh terhitung: rangkaian bercampur: 5/(x + 2) = 1 → x = 3 (cek: 1 = 1 ✓); 1/(x − 4) = 1/(x + 4) → x + 4 = x − 4 → 4 = −4 → ∅; 2/(x − 1) = (x + 1)/(x − 1) → 2 = x + 1 → x = 1 — GUGUR sebab penyebut nol → ∅; x/3 − 2/x = 0 → x² = 6 → x = ±√6 (cek: keduanya 0 ✓); (x + 2)/(x − 3) = (x + 2)/(x + 5) → 8(x + 2) = 0 → x = −2 (cek: 0 = 0 ✓); latihan: 7/(x − 1) = 1; 2/(x + 3) = 2/(x − 3); (x − 5)/(x + 1) = 3/(x + 1) — tetapkan status tiap akar.</p>
   <h4>Batas Cakupan</h4>
   <p>hasil akhir selalu disaring terhadap syarat; penyelesaian kuadrat hasil pengalian mengikuti Bab 6–8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 13; Bab 14 naik ke tingkat akar. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.5.</p>
+  <p>menutup Bab 13; Bab 14 naik ke tingkat akar. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.6.</p>
 
   </details>
 
@@ -2359,8 +2285,7 @@
   <p>prosedur: baca bentuk → tulis syarat radikan dan ruas kanan → pastikan akar sudah terisolasi (bila belum → langkah susun dulu) → lanjutkan ke pengkuadratan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tulis syarat: √(2x − 4) = x − 3; √(x + 5) = 1 − x; tentukan nilai mana yang langsung melanggar syarat ruas kanan: √(x² + 1) = −2.</p>
-
+  <p>contoh terhitung: √(2x − 4) = x − 3 — syarat radikan 2x − 4 ≥ 0 (x ≥ 2) dan ruas kanan x − 3 ≥ 0 (x ≥ 3) → gabungan x ≥ 3; √(x + 5) = 1 − x — syarat x ≥ −5 dan x ≤ 1; √(x² + 1) = −2 langsung gugur sebab ruas kanan negatif sementara akar utama selalu ≥ 0; latihan: tulis syarat √(3x + 6) = x + 2 dan √(x − 1) = 4 − x, lalu tentukan nilai yang langsung melanggar.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; seluruh teknik bab ini disusun khusus untuk akar kuadrat karena sifat tanda (±) yang khas — bentuk akar berindeks lain tidak diangkat di buku ini.</p>
 
@@ -2389,8 +2314,7 @@
   <p>rumus: bila kedua ruas ≥ 0 dan L = R → L² = R²; prosedur: isolasi akar → kuadratkan dua sisi → buka (identitas) → susun kanonik → selesaikan sebagai kuadrat → kumpulkan kandidat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan √(x + 7) = x − 5; √(3x + 1) = 5; 2 + √(x − 1) = x (isolasi dulu baru kuadratkan).</p>
-
+  <p>contoh terhitung: √(3x + 1) = 5 → kuadratkan: 3x + 1 = 25 → x = 8 (cek: √25 = 5 ✓); √(x + 7) = x − 5 → x + 7 = x² − 10x + 25 → x² − 11x + 18 = 0 → x = 9 atau x = 2; uji: x = 9 ✓ (4 = 4), x = 2 ✗ (3 ≠ −3) → {9}; √(x − 1) = x − 3 → x² − 7x + 10 = 0 → x = 5 (✓ 2 = 2), x = 2 (✗ 1 ≠ −1) → {5}; mengkuadratkan perlu syarat dua ruas ≥ 0; latihan: selesaikan √(2x + 5) = 3 dan √(x + 3) = x − 3.</p>
   <h4>Batas Cakupan</h4>
   <p>kuadratkan hanya setelah akar terisolasi di satu sisi; sebelum itu, urutkan dulu.</p>
 
@@ -2419,13 +2343,12 @@
   <p>prosedur: daftar kandidat → cek syarat ruas kanan/radikan → substitusi ke persamaan awal → himpunan akhir dari yang lolos keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dan buang kandidat palsu: √(x − 2) = x − 4; √(2x + 3) = x − 3; jelaskan dengan angka mengapa x = 5 dari √(x − 1) = 3 − x tidak sah (uji ke persamaan awal).</p>
-
+  <p>contoh terhitung: √(x − 2) = x − 4 → x² − 9x + 18 = 0 → kandidat x = 3 (gugur: 1 ≠ −1) dan x = 6 (lolos: 2 = 2) → {6}; √(3x + 13) = x + 3 → x² + 3x − 4 = 0 → kandidat x = 1 (lolos: 4 = 4) dan x = −4 (gugur: 1 ≠ −1) → {1}; x = 5 dari √(x − 1) = 3 − x tidak sah sebab √4 = 2 sedangkan 3 − 5 = −2; kandidat palsu lahir dari pengkuadratan; latihan: selesaikan dan buang kandidat palsu: √(x + 10) = x − 2; √(2x + 3) = x + 3.</p>
   <h4>Batas Cakupan</h4>
   <p>pemeriksaan terhadap bentuk awal — bukan persamaan turunan; tanpa uji, kesimpulan belum sah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>konsekuensi langsung Bab 1E; paralel saringan pecahan Bab 13C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>konsekuensi langsung Bab 1E; paralel saringan pecahan Bab 13C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>menganggap hasil persamaan setelah pengkuadratan sebagai penyelesaian final — padahal pengkuadratan melahirkan kandidat yang belum tentu pernah memenuhi persamaan awal.</p>
@@ -2452,8 +2375,7 @@
   <p>prosedur: isolasi lapis luar → kuadratkan → sederhanakan → bila masih berakar → isolasi lagi → kuadratkan → selesaikan → saring seluruh kandidat ke persamaan AWAL.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan √(x + 6) − √(x + 2) = 2 (pindahkan satu akar dulu); √(10 − x) = 1 + √(x − 2) — catat putaran pengkuadratan dan saringan tiap butir.</p>
-
+  <p>contoh terhitung: √(x + 6) − √(x + 2) = 2: pindahkan satu akar lalu kuadratkan dua kali → akhirnya √(x + 2) = 0 → x = −2 (cek: 2 − 0 = 2 ✓); √(2x + 9) − √x = 3: isolasi lapis luar → kuadrat → x = 6√x → x = 0 atau x = 36 (cek: 3 = 3 ✓ dan 9 − 6 = 3 ✓); tiap putaran pengkuadratan melahirkan kandidat yang wajib disaring ke persamaan awal; latihan: selesaikan √(x + 5) + √x = 5 dan √(2x + 16) − √(2x) = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>dua tingkat cukup untuk cakupan buku; lebih dari itu → keluar cakupan.</p>
 
@@ -2482,8 +2404,7 @@
   <p>prosedur: cek syarat lebih dulu → bila mustahil → himpunan kosong → bila mungkin → jalankan teknik → saring → hasil kosong bila semua gugur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan status tanpa melangkah jauh: √(x² + 1) = −3; √(x − 5) = 2 − x (syarat mana yang gugur lebih dulu?); lalu selesaikan penuh: √(3 − x) = x − 5 (kandidat habis semua — buktikan).</p>
-
+  <p>contoh terhitung: √(x² + 1) = −3 — ruas kanan negatif, langsung ∅ tanpa hitung; √(x − 5) = 2 − x — syarat x ≥ 5 membuat ruas kanan ≤ −3 < 0 → ∅; √(3 − x) = x − 5 — syarat x ≤ 3 dan x ≥ 5 mustahil bersama; bila tetap dijalankan: x² − 9x + 22 = 0 → D = −7, kandidat habis semua; latihan: tentukan status √(x² + 4) = −1; √(x − 2) = 1 − x; √(4 − x) = x − 6.</p>
   <h4>Batas Cakupan</h4>
   <p>kesimpulan kosong dari alasan sah; tanpa syarat yang diperiksa, "tidak ada solusi" belum boleh dinyatakan.</p>
 
@@ -2512,13 +2433,12 @@
   <p>prosedur per butir: tulis syarat → isolasi → kuadratkan (per tingkat) → selesaikan → saring dua lapis → himpunan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: √(4 − x) = x; √(x + 9) − x = 1; x − √(2x + 3) = 3; 1 + √(x) = √(2x + 1); √(x + 3) = √(x) + 1 — catat kandidat gugur tiap butir.</p>
-
+  <p>contoh terhitung: √(4 − x) = x: syarat 0 ≤ x ≤ 4; kuadrat → x² + x − 4 = 0 → kandidat (−1 ± √17)/2; hanya (−1 + √17)/2 ≈ 1,56 yang lolos syarat dan uji (cek: √(4 − 1,56) ≈ 1,56 ✓) → {(−1 + √17)/2}; latihan: empat butir: √(x + 9) − x = 1; x − √(2x + 3) = 3; 1 + √x = √(2x + 1); √(x + 3) = √x + 1 — catat kandidat gugur tiap butir.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; seluruh bentuk kuadrat-akar (tanpa eksponen variabel di dalam akar — itu bukan persamaan pangkat-n dan dirujuk ke prasyarat kalkulus).</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 14; Bab 15 membuka persamaan pangkat-n. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>menutup Bab 14; Bab 15 membuka persamaan pangkat-n. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.6.</p>
 
   </details>
 
@@ -2549,13 +2469,12 @@
   <p>prosedur: pindahkan semua ke satu sisi → buka → gabungkan → urutkan → baca derajatnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>tentukan derajat: 2x⁴ − x + 7 = 0; (x − 1)(x² + 4) = 0 setelah dibuka; x⁵ − x⁵ + 3x² = 1 (perhatikan pangkat tertinggi yang bertahan); susun ke kanonik: x²(x − 3) = 8.</p>
-
+  <p>contoh terhitung: 2x⁴ − x + 7 = 0 berderajat 4; (x − 1)(x² + 4) = 0 setelah dibuka menjadi x³ − x² + 4x − 4 = 0 berderajat 3; x⁵ − x⁵ + 3x² = 1 menyusut ke 3x² − 1 = 0 — derajat 2 (pangkat tertinggi yang bertahan); x²(x − 3) = 8 → x³ − 3x² − 8 = 0 berderajat 3; latihan: tentukan derajat: x⁴ + x = x⁴ − 5; (2x + 1)(x³ − x) = 0; x(x − 1)(x + 2) = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; jumlah akar nyata bisa kurang dari derajat (konsekuensi Bab 5B yang lama berlaku).</p>
 
   <h4>Keterkaitan</h4>
-  <p>generalisasi bentuk Bab 5A. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>generalisasi bentuk Bab 5A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -2579,13 +2498,12 @@
   <p>rumus: A₁·A₂·…·A_k = 0 ⇔ setidaknya satu Aᵢ = 0; prosedur: pastikan seluruh sisi kanan nol → identifikasi faktor → pecah tiap faktor = 0 → selesaikan linear → gabungkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan (2x − 1)(x + 4)(x − 5) = 0; x²(x − 3)² = 0; (x − 1)³(x + 2) = 0 — tulis semua akar termasuk yang berganda.</p>
-
+  <p>contoh terhitung: untuk banyak faktor, kaidah hasil kali nol tetap berlaku: (2x − 1)(x + 4)(x − 5) = 0 → himpunan {1/2, −4, 5}; x²(x − 3)² = 0 → akar {0, 3} masing-masing berganda dua; (x − 1)³(x + 2) = 0 → {1, −2} dengan 1 berganda tiga; prinsip hasil kali nol berlaku untuk berapa pun banyak faktor; latihan: (x + 3)(2x − 7)(x − 8) = 0; x³(x + 5)² = 0; (x − 2)⁴(x + 1) = 0 — tulis akar beserta kelipatannya.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya untuk bentuk yang SUDAH berupa perkalian = 0; bentuk tersusun → faktorkan lebih dulu (Bab 17).</p>
 
   <h4>Keterkaitan</h4>
-  <p>perluasan langsung Bab 6A. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.7.</p>
+  <p>perluasan langsung Bab 6A. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -2609,13 +2527,12 @@
   <p>prosedur: tulis kanonik → pilih kandidat (pembagian suku terakhir) → substitusi → bila nol → akar → pecah faktor (x − r) → sisa berderajat turun → ulangi atau pakai kuadrat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>cari akar bulat lalu turunkan derajat: x³ − 6x² + 11x − 6 = 0 (kandidat 1 dulu, lanjutkan sampai habis); x³ + 2x² − 5x − 6 = 0 (kandidat negatif juga layak dicoba).</p>
-
+  <p>contoh terhitung: x³ − 6x² + 11x − 6 = 0: kandidat x = 1 memberi 0 ✓ → faktorkan (x − 1)(x − 2)(x − 3) = 0 → {1, 2, 3} (cek tiap akar nol ✓); x³ + 2x² − 5x − 6 = 0: kandidat x = −1 memberi 0 ✓ → (x + 1)(x + 3)(x − 2) = 0 → {−1, −3, 2}; mencari satu akar bulat menurunkan derajat; latihan: satu akar bulat membuka jalan: x³ − 7x − 6 = 0; x³ − 4x² + x + 6 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>kandidat tidak selalu ketemu → jangan menyimpulkan tanpa akar; rumus uji akar lengkap dan teorema terkait menjadi milik Buku 05.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 15B untuk pecah sisa; kelanjutan sistematis → Buku 05. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.)</p>
+  <p>memakai Bab 15B untuk pecah sisa; kelanjutan sistematis → Buku 05. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.)</p>
 
   </details>
 
@@ -2639,13 +2556,12 @@
   <p>rumus: n ganjil → x = √[n]{k} tunggal; n genap → x = ±√[n]{k} bila k ≥ 0; prosedur: isolasi bentuk (…)ⁿ = k → tentukan ganjil/genap → jalankan aturan → bila ada faktor dalam (ax + m) → selesaikan linear sisanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x³ = 27; x³ = −8; x⁴ = 81; 2x⁶ = 16 (isolasi dulu); (x − 1)⁵ = 32.</p>
-
+  <p>contoh terhitung: x³ = 27 → x = ∛27 = 3 (n ganjil, satu akar); x³ = −8 → x = −2; x⁴ = 81 → x = ±∜81 = ±3 (n genap, dua akar); 2x⁶ = 16 → x⁶ = 8 → x² = 2 → x = ±√2 (cek: (±√2)⁶ = 8 ✓); (x − 1)⁵ = 32 → x − 1 = 2 → x = 3; latihan: selesaikan x³ = 125; x⁵ = −32; 3x⁴ = 48; (x + 2)³ = −64.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya pangkat bulat n ≥ 3; bentuk dengan variabel di pangkat (misalnya 2ˣ = 8) BUKAN persamaan ini — di luar cakupan (prasyarat fungsi → kalkulus, Bab 19).</p>
 
   <h4>Keterkaitan</h4>
-  <p>penebalan aturan xⁿ = k dari Bab 5B. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>penebalan aturan xⁿ = k dari Bab 5B. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.7.</p>
 
   </details>
 
@@ -2669,13 +2585,12 @@
   <p>prosedur: pastikan salah satu sisi nol → baca akar tiap faktor linear → pecah faktor non-linear (D) → gabungkan akar real → cocokkan dengan derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>baca akar: (3x + 6)(2x − 5)² = 0; (x² + 1)(x − 4)(x + 9) = 0 (aman apa adanya — faktor kuadratnya perlu diperiksa); (2x − 1)(4x² + 4x + 1) = 0 (perhatikan bentuk terakhir).</p>
-
+  <p>contoh terhitung: (3x + 6)(2x − 5)² = 0 → x = −2 dan x = 5/2 (berganda) → {−2, 5/2}; (x² + 1)(x − 4)(x + 9) = 0 → x² + 1 = 0 tanpa akar real → {−9, 4}; (2x − 1)(4x² + 4x + 1) = 0 → 4x² + 4x + 1 = (2x + 1)² → {1/2, −1/2}; latihan: baca akar: (x − 7)(3x + 1)² = 0; (x² + 4)(x + 5) = 0; (5x − 10)(x² − 2) = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>akar real hanya dari faktor yang menghasilkannya; jumlah akar nyata boleh kurang dari derajat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 15B dan diskriminan Bab 8C. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.7.</p>
+  <p>memakai Bab 15B dan diskriminan Bab 8C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -2699,13 +2614,12 @@
   <p>prosedur: kenali bentuk → pilih pintu → selesaikan → periksa tiap akar → tulis himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir: x⁴ − 16 = 0 (faktor bentuk mana?); (x + 2)²(x − 7) = 0; x³ − 9x = 0; x⁴ − 5x² + 4 = 0 (tunda ke Bab 16 bila belum); x³ = −27; 2x⁴ − 18 = 0.</p>
-
+  <p>contoh terhitung: x⁵ − x³ = 0 → x³(x − 1)(x + 1) = 0 → {−1, 0, 1}; (x + 2)²(x − 7) = 0 → {−2, 7}; x³ − 9x = 0 → x(x − 3)(x + 3) = 0 → {−3, 0, 3}; x⁴ − 5x² + 4 = 0 → (x² − 1)(x² − 4) = 0 → {−2, −1, 1, 2}; x³ = −27 → {−3}; 2x⁴ − 18 = 0 → x⁴ = 9 → x = ±√3; latihan: tiga butir pilihanmu: x⁶ = 64; (2x − 3)³ = 0; x⁵ = 4x³.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh butir bisa dikerjakan tanpa teknik Bab 16; yang gagal ditandai untuk bab berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 15; Bab 16 menangani bentuk yang tampak mustahil itu. Sumber: OpenStax, Intermediate Algebra 2e (2020), §8.1.</p>
+  <p>menutup Bab 15; Bab 16 menangani bentuk yang tampak mustahil itu. Sumber: OpenStax, College Algebra 2e (2021), §2.6.</p>
 
   </details>
 
@@ -2736,8 +2650,7 @@
   <p>prosedur: (1) susun bentuk bi-kuadrat kanonik → (2) u = x² → (3) selesaikan kuadrat atas u → (4) saring u kurang dari 0 → (5) x = ±√u untuk tiap u lolos.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x⁴ − 5x² + 4 = 0; x⁴ − 13x² + 36 = 0; 2x⁴ − 32 = 0 (isolasi bentuk dulu) — tulis semua akar.</p>
-
+  <p>contoh terhitung: x⁴ − 5x² + 4 = 0: u = x² → u² − 5u + 4 = 0 → u = 1 atau u = 4 (keduanya ≥ 0 ✓) → x = ±1, ±2 (cek: 0 = 0 ✓); x⁴ − 13x² + 36 = 0: u = 4, 9 → x = ±2, ±3; 2x⁴ − 32 = 0: x⁴ = 16 → u = 4 → x = ±2; latihan: selesaikan x⁴ − 7x² + 12 = 0; x⁴ − 2x² = 0; 3x⁴ − 27 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya pangkat genap (x⁵ bukan bi-kuadrat); u negatif ditolak (Bab 16B).</p>
 
@@ -2766,8 +2679,7 @@
   <p>prosedur: selesaikan kuadrat atas u → daftar kandidat → coret u kurang dari 0 (catat alasannya: melanggar u = x²) → buka u ≥ 0 ke x = ±√u → uji akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>pada x⁴ − 5x² − 6 = 0 substitusi memberi kandidat u = 6 dan u = −1 — tentukan mana yang sah dan berapa akar x real yang dihasilkan; lalu kerjakan penuh x⁴ − 10x² + 9 = 0 dengan catatan penyaringan tiap kandidat u.</p>
-
+  <p>contoh terhitung: x⁴ − 5x² − 6 = 0 → u = x²: u² − 5u − 6 = 0 → u = 6 atau u = −1; u = −1 DITOLAK sebab u = x² ≥ 0; u = 6 → x = ±√6 (cek: 36 − 30 − 6 = 0 ✓); x⁴ − 10x² + 9 = 0 → u = 1, 9 → x = ±1, ±3 (empat akar, semua lolos); latihan: x⁴ − 2x² − 8 = 0; x⁴ − 17x² + 16 = 0 — catat alasan setiap kandidat u yang dibuang.</p>
   <h4>Batas Cakupan</h4>
   <p>definisi substitusi yang melanggar tidak pernah menghasilkan akar nyata; jangan "memaksa" akar dari u negatif.</p>
 
@@ -2799,13 +2711,12 @@
   <p>prosedur: kenali f(x) yang berulang → u = f(x) → kuadrat atas u → uji u → pecah f(x) = u_i → selesaikan tiap persamaan → gabungkan → uji akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dengan u = x + 1: (x + 1)² − 4(x + 1) + 3 = 0; dengan u = 2x − 3: (2x − 3)² = 9(2x − 3); dengan u = x² − x: u² − 2u = 0 — selesaikan sampai akar x.</p>
-
+  <p>contoh terhitung: (x + 1)² − 4(x + 1) + 3 = 0: u = x + 1 → u² − 4u + 3 = 0 → u = 1, 3 → x = 0 atau x = 2 (cek: 0 = 0 ✓); (2x − 3)² = 9(2x − 3): u = 2x − 3 → u(u − 9) = 0 → u = 0 atau 9 → x = 3/2 atau x = 6 (cek: 0 = 0 ✓, 81 = 81 ✓); (x² − x)² − 2(x² − x) = 0: u = 0, 2 → x = 0, 1 atau x = 2, −1 → {−1, 0, 1, 2}; latihan: selesaikan (x − 2)² − 5(x − 2) + 6 = 0 dan (x² + 1)² − 5(x² + 1) + 4 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk yang benar-benar terbentuk dari satu f(x) berulang; seluruh kembali-ke-x wajib diuji.</p>
 
   <h4>Keterkaitan</h4>
-  <p>generalisasi Bab 16A dengan Bab 10C pada tahap pembukaan. Sumber: OpenStax, Elementary Algebra 2e (2020), §10.1.</p>
+  <p>generalisasi Bab 16A dengan Bab 10C pada tahap pembukaan. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.4.</p>
 
   </details>
 
@@ -2829,13 +2740,12 @@
   <p>rumus: (f(x))² = k → f(x) = ±√k (k ≥ 0); prosedur: kenali bentuk → akar kuadrat dua sisi → pecah dua persamaan → selesaikan → gabungkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan (x² − 5)² = 16; (2x + 1)² = 18; (x² − 3x)² = 0 (perhatikan keduanya nol); susun dulu lalu buka: x⁴ − 10x² + 25 = 0 sebagai bentuk persegi penuh.</p>
-
+  <p>contoh terhitung: (x² − 5)² = 16 → x² − 5 = ±4 → x² = 9 atau x² = 1 → x = ±3, ±1 (cek: 16 = 16 ✓); (2x + 1)² = 18 → 2x + 1 = ±3√2 → x = (−1 ± 3√2)/2; (x² − 3x)² = 0 → x² − 3x = 0 → x = 0, 3; x⁴ − 10x² + 25 = 0 → (x² − 5)² = 0 → x = ±√5; latihan: (x² − 2)² = 9; (2x + 5)² = 27; (x² − 4)² = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>k ≥ 0 untuk lanjut; hasil turunannya bisa berderajat 4 penuh → lanjutkan ke teknik lain bila perlu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menghubungkan Bab 7B dan Bab 16A. Sumber: OpenStax, College Algebra 2e (2021), §2.6.</p>
+  <p>menghubungkan Bab 7B dan Bab 16A. Sumber: OpenStax, Elementary Algebra 2e (2020), §10.1.</p>
 
   </details>
 
@@ -2859,8 +2769,7 @@
   <p>prosedur: kanonik → pindai struktur → cocokkan ke peta (bi-kuadrat / bentuk berulang / pangkat kuadrat / faktor / uji kandidat) → jalankan teknik → uji semua akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>susun dulu, baru tentukan tekniknya (tanpa menyelesaikan penuh): x⁴ − 8x² = 0; (x² + 2x)² − 9 = 0; 3x⁴ = 48; x³ − 2x² − x + 2 = 0 (pindai bentuk — mungkin faktor per kelompok?); lalu selesaikan penuh satu butir pilihanmu.</p>
-
+  <p>contoh terhitung: x⁴ − 8x² = 0 — struktur terbaik: faktor x² lebih dulu → x²(x² − 8) = 0 → {0, ±2√2}; (x² + 2x)² − 9 = 0 — bentuk (…)² = 9 → x² + 2x = 3 → {1, −3}; x² + 2x = −3 → D < 0; 3x⁴ = 48 → x⁴ = 16 → ±2; x³ − 2x² − x + 2 = 0 — faktor per kelompok → (x − 1)(x + 1)(x − 2) = 0 → {−1, 1, 2}; teknik dipilih SETELAH kanonik tersusun; latihan: susun lalu pilih teknik (tanpa penuh): x⁴ = 13x² − 36; (x² − x)² = 4; 2x⁴ + 7x² = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>tanpa langkah nol, teknik yang dipilih rawan salah sasaran; pola tanpa jalan → tandai ke Bab 17 atau Buku 05.</p>
 
@@ -2889,13 +2798,12 @@
   <p>prosedur per butir: susun → peta teknik → kerjakan → saring → uji → himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: x⁴ − 9x² + 20 = 0; (x² − x)² − 2(x² − x) = 0; (x² + 3x)² − 2(x² + 3x) − 8 = 0 (u = x² + 3x, R_u = [−9/4, ∞); u = 4 atau −2, keduanya tercapai; akar x = 1, −4, −1, −2); x⁴ − 7x² + 1 = 0 (akar tidak bulat — tulis apa adanya); (1 − x²)² = 16 (perhatikan urutan pembukaannya).</p>
-
+  <p>contoh terhitung: (x² + 3x)² − 2(x² + 3x) − 8 = 0: u = x² + 3x → u² − 2u − 8 = 0 → u = 4 atau u = −2 (keduanya tercapai sebab jangkauan x² + 3x = [−9/4, ∞)) → x² + 3x = 4 → x = 1, −4; x² + 3x = −2 → x = −1, −2 → {−4, −2, −1, 1} (cek tiap akar: 0 = 0 ✓); latihan: empat butir: x⁴ − 9x² + 20 = 0; (x² − x)² − 2(x² − x) = 0; x⁴ − 7x² + 1 = 0 (akar tak bulat — tulis apa adanya); (1 − x²)² = 16.</p>
   <h4>Batas Cakupan</h4>
   <p>real saja; seluruh akar wajib lolos uji ke persamaan awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menutup Bab 16; Bab 17 memakai identitas buku sebelumnya sebagai pintu faktorisasi. Sumber: OpenStax, Elementary Algebra 2e (2020), §10.1.</p>
+  <p>menutup Bab 16; Bab 17 memakai identitas buku sebelumnya sebagai pintu faktorisasi. Sumber: OpenStax, College Algebra 2e (2021), §2.6.</p>
 
   </details>
 
@@ -2926,13 +2834,12 @@
   <p>rumus: a² − b², a³ − b³ (Buku 02 Bab 19 dan 18); prosedur: kenali bentuk → pilih identitas → bongkar → prinsip hasil kali nol → cek faktor sisa → himpunan akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x² − 49 = 0; x³ − 27 = 0; x⁴ − 16 = 0 (buka berlapis); x⁶ − 64 = 0 — catat akar real tiap faktor sisa.</p>
-
+  <p>contoh terhitung: x² − 49 = 0 → (x − 7)(x + 7) = 0 → {−7, 7}; x³ − 27 = 0 → (x − 3)(x² + 3x + 9) = 0 → {3} (faktor kedua ber-D = −27); x⁴ − 16 = 0 → (x − 2)(x + 2)(x² + 4) = 0 → {−2, 2}; x⁶ − 64 = 0 → (x³ − 8)(x³ + 8) = 0 → x = 2 atau x = −2 (faktor kuadrat sisanya ber-D negatif); latihan: selesaikan x² − 81 = 0; x³ + 1 = 0; x⁴ − 625 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>identitas hanya untuk bentuk beda pangkat yang cocok; bentuk campuran → subbab lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai identitas Buku 02 Bab 18C dan 19A. (Sumber: OpenStax, College Algebra 2e (2021), §5.5.)</p>
+  <p>memakai identitas Buku 02 Bab 18C dan 19A. (Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.)</p>
 
   </details>
 
@@ -2956,13 +2863,12 @@
   <p>prosedur: keluarkan x^k terbesar → periksa pola faktor sisa (selisih kuadrat / monik / non-monik / tak terfaktor) → lanjutkan sesuai pola → himpunan akar lengkap termasuk akar nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x⁴ − 5x³ + 6x² = 0; x³ − 4x = 0; 2x⁵ − 8x³ = 0; x⁵ + x⁴ = 0.</p>
-
+  <p>contoh terhitung: x⁴ − 5x³ + 6x² = 0 → x²(x − 2)(x − 3) = 0 → {0, 2, 3}; x³ − 4x = 0 → x(x − 2)(x + 2) = 0 → {−2, 0, 2}; 2x⁵ − 8x³ = 0 → 2x³(x − 2)(x + 2) = 0 → {−2, 0, 2}; x⁵ + x⁴ = 0 → x⁴(x + 1) = 0 → {−1, 0}; akar nol sering hilang bila faktor x dibuang — keluarkan, jangan bagi; latihan: x⁴ − 3x³ = 0; x⁵ − 5x³ + 4x = 0; 3x⁴ + 6x³ = 0 — catat berapa kali akar nol muncul.</p>
   <h4>Batas Cakupan</h4>
   <p>akar nol dari tiap x^k wajib tercatat; faktor sisa dengan D kurang dari 0 ditutup di situ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai pemfaktoran Buku 02 Bab 19C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.3.</p>
+  <p>memakai pemfaktoran Buku 02 Bab 19C. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -2986,13 +2892,12 @@
   <p>prosedur: kelompokkan dua-dua → faktor tiap kelompok → keluarkan faktor bersama akhir → prinsip hasil kali nol → selesaikan tiap faktor → himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x³ + x² − x − 1 = 0; 2x³ − 3x² − 4x + 6 = 0 (perhatikan pengaturan tanda); x³ − 2x² + x − 2 = 0.</p>
-
+  <p>contoh terhitung: x³ + x² − x − 1 = 0 → (x + 1)(x² − 1) = (x + 1)²(x − 1) = 0 → {−1, 1}; 2x³ − 3x² − 4x + 6 = 0 → x²(2x − 3) − 2(2x − 3) = (2x − 3)(x² − 2) = 0 → {3/2, ±√2}; x³ − 2x² + x − 2 = 0 → x²(x − 2) + (x − 2) = (x − 2)(x² + 1) = 0 → {2}; latihan: kelompokkan lalu selesaikan: x³ − 4x² + 2x − 8 = 0; 5x³ + 10x² − x − 2 = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya bentuk yang kelompoknya cocok; tidak selalu berhasil → kombinasikan dengan uji kandidat Bab 15C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>teknik pemfaktoran Buku 02 Bab 19C pada konteks persamaan. Sumber: OpenStax, Elementary Algebra 2e (2020), §6.4.</p>
+  <p>teknik pemfaktoran Buku 02 Bab 19C pada konteks persamaan. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.1.</p>
 
   </details>
 
@@ -3016,13 +2921,12 @@
   <p>prosedur: bongkar sejauj yang bisa → periksa D tiap faktor sisa → daftar akar real → cocokkan dengan derajat → bila ada "kurang" → jelaskan dari faktor ber-D-negatif → tulis kesimpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan dan catat: x³ − 1 = 0; x⁴ + 16 = 0 (tunjukkan x⁴ + 16 ≥ 16 lebih dari 0 untuk semua bilangan real, jadi tanpa akar real — jangan menyimpulkan dari ketiadaan faktor pola); (x − 2)(x² + 9) = 0; tentukan jumlah akar real dari x³ − 3x² + 4x − 12 = 0 setelah faktor per kelompok.</p>
-
+  <p>contoh terhitung: berhenti pada faktor tak terselesaikan: x³ − 1 = 0 → (x − 1)(x² + x + 1) = 0 → {1} (D faktor kedua = −3); x⁴ + 16 = 0 — x⁴ + 16 ≥ 16 > 0 untuk semua real → TANPA akar real (alasannya ketidaknegatifan, bukan "tidak ada pola faktor"); (x − 2)(x² + 9) = 0 → {2}; x³ − 3x² + 4x − 12 = 0 → (x − 3)(x² + 4) = 0 → satu akar real {3}; latihan: selesaikan dan catat jumlah akar real: x³ + 27 = 0; x⁴ + x² = 0; (x + 1)(x² + 5) = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>kesimpulan "tanpa akar real" harus bertumpu pada argumen sah (positivitas, diskriminan, atau tanda), bukan pada kegagalan menemukan faktor pola; jangan menuliskan akar non-real apa pun di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai diskriminan Bab 8C dan pagar Bab 5E. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>memakai diskriminan Bab 8C dan pagar Bab 5E. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -3046,8 +2950,7 @@
   <p>prosedur: pindai → pilih pintu → bongkar → prinsip hasil kali nol → saring D → uji → himpunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>lima butir: 3x³ − 75x = 0; x⁴ − 81 = 0; 2x³ + 5x² − 3x = 0; x³ − 6x² + 12x − 8 = 0 (perhatikan bentuknya); x³ + 8 = 0 (jumlah kubik — faktornya siapa).</p>
-
+  <p>contoh terhitung: 3x³ − 75x = 0 → 3x(x − 5)(x + 5) = 0 → {−5, 0, 5}; x⁴ − 81 = 0 → (x − 3)(x + 3)(x² + 9) = 0 → {−3, 3}; 2x³ + 5x² − 3x = 0 → x(2x − 1)(x + 3) = 0 → {−3, 0, 1/2}; x³ − 6x² + 12x − 8 = 0 → (x − 2)³ = 0 → {2} (kubik sempurna); x³ + 8 = 0 → (x + 2)(x² − 2x + 4) = 0 → {−2}; latihan: lima butir: 6x⁴ + 9x³ = 0; x⁴ − 10x² + 25 = 0; x³ + 3x² − x − 3 = 0; x⁴ = 4x²; (x − 1)(x³ + 8) = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh butir real; rangkaian ini mewakili seluruh teknik bukan rumus — tanpa rumus umum derajat tiga.</p>
 
@@ -3083,13 +2986,12 @@
   <p>pindahkan semua suku ke kiri → faktorkan, jangan membagi dengan variabel → nolkan tiap faktor → gabungkan akar → cek derajat dan substitusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki penyelesaian: x² − 9 = 0 ditulis x = 3; 3x² − 6x = 0 ditulis x = 2 (setelah dibagi x); 2x − x² = 0 ditulis x = 2 saja.</p>
-
+  <p>contoh terhitung: x² − 9 = 0 ditulis "x = 3" — salah, akar hilang; benarnya (x − 3)(x + 3) = 0 → {−3, 3}; 3x² − 6x = 0 dibagi x menjadi x = 2 — x = 0 hilang; benarnya 3x(x − 2) = 0 → {0, 2}; 2x − x² = 0 ditulis x = 2 saja — benarnya x(2 − x) = 0 → {0, 2}; membagi variabel = membuang akar nol; latihan: perbaiki "2x² − 18 = 0 ditulis x = 3" dan "x² = 5x ditulis x = 5".</p>
   <h4>Batas Cakupan</h4>
   <p>hanya persamaan polinomial sampai derajat dua; akar kembar dan diskriminan dibahas Bab 5–9, sedangkan derajat lebih tinggi di Bab 15–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 5B, 6B, 15B, 15D. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.4.</p>
+  <p>merangkum Bab 5B, 6B, 15B, 15D. Sumber: OpenStax, Elementary Algebra 2e (2020), §7.6.</p>
 
   </details>
 
@@ -3113,13 +3015,12 @@
   <p>tulis domain awal → selesaikan secara aljabar → substitusi tiap kandidat ke persamaan asal → coret yang melanggar domain atau tanda → tulis himpunan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki: 5/(x − 2) = 1 ditulis {7} tanpa pemeriksa (apa yang perlu dicek?); √(x + 3) = x − 1 ditulis semua akar hasil kuadrat — jalankan penyaringannya; uji kandidat u negatif pada x⁴ − 5x² − 6 = 0.</p>
-
+  <p>contoh terhitung: 5/(x − 2) = 1 ditulis {7} tanpa pemeriksa — jawaban 7 memang benar (cek: 5/5 = 1 ✓), tetapi tanpa catatan syarat x ≠ 2 dan substitusi, {7} belum terverifikasi; √(x + 5) = x − 1: kuadrat → x = 4 (lolos: 3 = 3 ✓) dan x = −1 (gugur: 2 ≠ −2); x⁴ − 5x² − 6 = 0: kandidat u = −1 gugur sebab u = x² ≥ 0; latihan: perbaiki penyelesaian √(2x + 7) = x + 2 yang menuliskan semua akar kuadrat tanpa saring, dan 3/(x + 1) = 1 yang berhenti di x = 2 tanpa pemeriksa.</p>
   <h4>Batas Cakupan</h4>
   <p>khusus kandidat dari persamaan berpecahan, berakar, dan kuadrat-dalam-u; teorema jumlah akar dibahas Bab 15–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 1E, 13C, 14C, 16B. Sumber: OpenStax, Elementary Algebra 2e (2020), §8.6.</p>
+  <p>merangkum Bab 1E, 13C, 14C, 16B. Sumber: OpenStax, College Algebra 2e (2021), §2.6.</p>
 
   </details>
 
@@ -3143,13 +3044,12 @@
   <p>nolkan ruas kanan → rapikan turun pangkat → cocokkan a, b, c beserta tanda → kembangkan kurung → pakai Vieta hanya setelah bentuk baku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki pembacaan: dari 2x² = 5x + 3 ditulis a = 2, b = 0, c = 5; dari (x + 4)² ditulis x² + 16; dari 3x² − 6x + 4 = 0 ditulis jumlah akar 6.</p>
-
+  <p>contoh terhitung: dari 2x² = 5x + 3 ditulis a = 2, b = 0, c = 5 — salah; benarnya susun 2x² − 5x − 3 = 0 → a = 2, b = −5, c = −3 (cek D = 49 → akar 3 dan −1/2 ✓); (x + 4)² ditulis x² + 16 — benarnya x² + 8x + 16; pada 3x² − 6x + 4 = 0 ditulis "jumlah akar 6" — benarnya Σ = 6/3 = 2; latihan: perbaiki "x² + 3 = 4x ditulis b = 4"; "(2x − 1)² ditulis 4x² − 1"; "jumlah akar 4x² + 4x − 3 = 0 ditulis −4".</p>
   <h4>Batas Cakupan</h4>
   <p>hanya pembacaan koefisien dan kuadrat sempurna; perhitungan diskriminan dan akar dibahas Bab 8–9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 5C, 8A/G, 9F dan pagar Buku 02. Sumber: OpenStax, Elementary Algebra 2e (2020), §9.6.</p>
+  <p>merangkum Bab 5C, 8A/G, 9F dan pagar Buku 02. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
 
   </details>
 
@@ -3173,13 +3073,12 @@
   <p>substitusi atau eliminasi → dapatkan satu variabel → substitusi balik → tulis pasangan → uji ke persamaan pertama dan kedua → tukar urutan bila simetris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>perbaiki: { y = x + 1, x + y = 7 } dengan jawaban "x = 3" (apa yang kurang?); uji pasangan (1, 4) ke sistem { x + y = 5, x − y = 3 }; tulis ulang solusi sistem simetris yang hanya mencantumkan satu urutan pasangan.</p>
-
+  <p>contoh terhitung: { y = x + 1, x + y = 7 } dengan jawaban "x = 3" setengah jadi — benarnya y = 4 dan (3, 4) diuji: 4 = 4 ✓, 7 ✓ → {(3, 4)}; pasangan (1, 4) diuji ke x + y = 5, x − y = 3: baris pertama 5 ✓, baris kedua −3 ≠ 3 ✗ — satu baris lolos bukan solusi; sistem simetris { x + y = 5, xy = 6 } menuntut (2, 3) dan (3, 2) — mencantumkan satu berarti setengah jadi; latihan: lengkapi { y = 2x, x + y = 9 } yang berhenti di x = 3; uji (1, 2) ke { x + y = 3, xy = −10 }.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya sistem dua variabel; sistem linear–kuadrat dan bentuk simetris khusus tetap di Bab 11–12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>merangkum Bab 10–12 dan 16. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.4.</p>
+  <p>merangkum Bab 10–12 dan 16. Sumber: OpenStax, Elementary Algebra 2e (2020), §5.2.</p>
 
   </details>
 
@@ -3203,8 +3102,7 @@
   <p>kumpulkan semua kandidat → cek syarat awal → substitusi ke bentuk asal → buang yang gugur → tulis himpunan solusi dan alasan kelengkapan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jalankan uji akhir lengkap pada dua hasil: penyelesaian sistem { x + y = 6, xy = 8 } (uji tiap pasangan ke dua baris) dan persamaan berakar √(4 − x) = x − 2 (tulis seluruh langkah syarat radikan, ruas kanan, dan substitusi akhir).</p>
-
+  <p>contoh terhitung: sistem { x + y = 6, xy = 8 }: t² − 6t + 8 = 0 → pasangan (2, 4) dan (4, 2) — uji masing-masing ke dua baris: 6 ✓ dan 8 ✓; √(4 − x) = x − 2: syarat x ≤ 4 dan x ≥ 2; kuadrat → x² − 3x = 0 → kandidat {0, 3}; x = 0 gugur (2 ≠ −2), x = 3 lolos (1 = 1) → {3}; pertahanan universal = syarat awal + substitusi ke bentuk asal; latihan: jalankan uji akhir pada { x + y = 10, xy = 21 } dan √(2x + 3) = x.</p>
   <h4>Batas Cakupan</h4>
   <p>hanya dua kasus uji; penyelesaian rinci tetap berada di Bab 10–14.</p>
 
@@ -3240,8 +3138,7 @@
   <p>prosedur evaluasi: baca daftar jenis → coba satu soal per jenis → tandai lulus/ulang → arahkan ke bab sumber yang lemah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: f(x) = x² memenuhi f(−3) = 9 = f(3), jadi f genap terhadap sumbu tegak; latihan: uji diri satu soal per jenis: linear berpecahan; kuadrat dengan parameter ringan; sistem simetris; pangkat-n berfaktor.</p>
-
+  <p>contoh terhitung: satu butir per jenis sebagai uji diri: 2x + 3 = 7 → {2} (linear); x² − 5x + 6 = 0 → {2, 3} (kuadrat); { x + y = 7, xy = 12 } → (3, 4) dan (4, 3) (sistem simetris); x³ = 8 → {2} (pangkat-n) — masing-masing diselesaikan dengan pintu babnya sendiri; latihan: uji diri satu soal per jenis — linear berpecahan; kuadrat dengan parameter ringan; sistem simetris; pangkat-n berfaktor — tandai lulus/ulang per butir.</p>
   <h4>Batas Cakupan</h4>
   <p>daftar hanya mencakup isi buku ini; kegagalan butir = tanda kembali ke bab, bukan tanda buku ini gagal.</p>
 
@@ -3270,13 +3167,12 @@
   <p>selesaikan persamaan → substitusi → jika tanda berubah menjadi ketidaksetaraan, gunakan akar hanya sebagai calon batas, bukan jawaban akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>untuk x² − 5x + 6 = 0 peroleh {2, 3}; uji x = 0 dan x = 5/2 pada x² − 5x + 6 lebih dari 0 untuk menunjukkan akar bukan interval solusi.</p>
-
+  <p>contoh terhitung: x² − 5x + 6 = 0 berpenyelesaian {2, 3} (cek: 0 = 0 ✓); pada pertidaksamaan x² − 5x + 6 > 0, angka 2 dan 3 hanyalah calon batas — uji x = 0 memberi 6 > 0 ✓ sedangkan x = 5/2 memberi −1/4 < 0 ✗, jadi solusinya interval, bukan {2, 3} (diserahkan ke Buku 04); akar = titik, interval = himpunan nilai; latihan: untuk x² − 2x − 8 = 0 temukan akarnya, lalu uji x = −3, 0, 5 pada x² − 2x − 8 > 0.</p>
   <h4>Batas Cakupan</h4>
   <p>penyelesaian pertidaksamaan lengkap dan aljabar nilai mutlak: Buku 04 Bab 9–11; grafik fungsi nilai mutlak: Buku 06 Bab 7D. Peta rumpun: Buku 01 Bab 19E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>memakai Bab 6 dan menyiapkan pertanyaan lanjutan ke Buku 04. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>memakai Bab 6 dan menyiapkan pertanyaan lanjutan ke Buku 04. Sumber: OpenStax, College Algebra 2e (2021), §2.5.</p>
 
   </details>
 
@@ -3300,13 +3196,12 @@
   <p>urai faktor yang diketahui → selesaikan tiap faktor → cek domain → gabungkan akar berbeda → sebutkan faktor yang belum terselesaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan (x − 2)(x² + 1) = 0 pada ℝ, hasil {2}; bandingkan dengan (x − 2)(x² − 3) = 0, hasil {2, −√3, √3}; jelaskan mengapa belum menemukan faktor bukan bukti tidak ada akar.</p>
-
+  <p>contoh terhitung: (x − 2)(x² + 1) = 0 pada bilangan real: x² + 1 = 0 tanpa akar real → {2}; (x − 2)(x² − 3) = 0 → {2, √3, −√3}; yang membedakan adalah D faktor sisa — x² + 9 selalu positif, x² − 3 memberi dua akar; belum menemukan faktor bukan bukti tidak ada akar; latihan: selesaikan (x + 1)(x² + 4) = 0 dan (x + 1)(x² − 4) = 0, catat perbedaan hasilnya.</p>
   <h4>Batas Cakupan</h4>
   <p>tidak mengulang pembagian atau teorema polinomial umum Buku 05; peta rumpun: Buku 01 Bab 19E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggunakan Bab 15–17; struktur polinomial berlanjut ke Buku 05. Sumber: OpenStax, Intermediate Algebra 2e (2020), §9.4.</p>
+  <p>menggunakan Bab 15–17; struktur polinomial berlanjut ke Buku 05. Sumber: OpenStax, Intermediate Algebra 2e (2020), §6.5.</p>
 
   </details>
 
@@ -3330,13 +3225,12 @@
   <p>substitusi pasangan ke persamaan pertama → kedua → terima hanya jika keduanya benar → pastikan cabang substitusi tidak terlewat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>uji (1, 2) dan (2, 1) pada x + y = 3, xy = 2; keduanya sah. Uji (0, 3), yang memenuhi jumlah tetapi gagal hasil kali.</p>
-
+  <p>contoh terhitung: (1, 2) pada x + y = 3, xy = 2: 3 ✓ dan 2 ✓ → sah; (2, 1): 3 ✓ dan 2 ✓ → sah (urutan terbalik tetap sah untuk sistem simetris); (0, 3): jumlah 3 ✓ tetapi hasil kali 0 ≠ 3 ✗ → gagal; terima pasangan hanya bila SEMUA baris lolos; latihan: uji (3, 1) dan (−1, −3) pada x + y = 4, xy = 3; uji (2, 2) pada x + y = 4, xy = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>dua variabel saja; eliminasi matriks dan sistem banyak variabel dirujuk ke Buku 07, bukan dipetakan ulang di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggunakan Bab 10–12 dan pemeriksaan pasangan sebagai bekal Aljabar Linier. (Sumber: OpenStax, Elementary Algebra 2e (2020), §10.3.)</p>
+  <p>menggunakan Bab 10–12 dan pemeriksaan pasangan sebagai bekal Aljabar Linier. (Sumber: OpenStax, College Algebra 2e (2021), §7.3.)</p>
 
   </details>
 
@@ -3360,13 +3254,12 @@
   <p>identifikasi posisi x → untuk polinomial gunakan metode buku ini → untuk eksponen variabel nyatakan batas perangkat yang tersedia.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>selesaikan x³ = 27 menjadi x = 3; identifikasi 3^x = 27 sebagai jenis berbeda yang dapat dicek x = 3, tetapi pemeriksaan satu nilai bukan metode umum atau bukti keunikan.</p>
-
+  <p>contoh terhitung: x³ = 27: x berada di pangkat — milik buku ini → x = 3; 3^x = 27: x berada di eksponen — jenis berbeda (eksponensial, buku lanjutan); substitusi x = 3 memang memenuhi kedua tulisan, tetapi satu pemeriksaan bukan metode umum dan bukan bukti keunikan; ciri cepat: x di pangkat = kerjakan, x di eksponen = berhenti di sini; latihan: kelompokkan x⁴ = 16; 2^x = 16; (x + 1)² = 9; e^x = 5 — mana yang milik buku ini.</p>
   <h4>Batas Cakupan</h4>
   <p>teori eksponen dan logaritma tidak diajarkan; peta lengkap rumpun hanya Buku 01 Bab 19E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>menggunakan Bab 15–17 untuk pangkat tetap dan menandai prasyarat fungsi eksponensial. Sumber: OpenStax, College Algebra 2e (2021), §5.5.</p>
+  <p>menggunakan Bab 15–17 untuk pangkat tetap dan menandai prasyarat fungsi eksponensial. Sumber: OpenStax, College Algebra 2e (2021), §2.6.</p>
 
   </details>
 
@@ -3397,8 +3290,7 @@
   <p>prosedur: kenali jenis soal → jalankan bloknya → perbaiki butir "tidak" → ulangi sampai semua ya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3 dan y = 2, sebab 3 + 2 = 5 dan 3 − 2 = 1; latihan: praktikkan pada tiga soal campuran (satu kuadrat, satu berakar, satu sistem) dan catat butir yang tertinggal.</p>
-
+  <p>contoh terhitung: sistem x + y = 5 dan x − y = 1 berpenyelesaian x = 3, y = 2 (cek: 5 ✓, 1 ✓); daftar periksa per jenis: linear → kanonik & bagi koefisien; kuadrat → pintu faktor/rumus + D; pecahan dan berakar → syarat + saring kandidat; sistem → pasangan lengkap + uji dua baris; latihan: praktikkan pada tiga soal campuran (satu kuadrat, satu berakar, satu sistem) dan catat butir yang tertinggal.</p>
   <h4>Batas Cakupan</h4>
   <p>daftar hanya mencakup kebiasaan buku ini; pengecekan konteks soal (Bab 4D) tetap terpisah.</p>
 
@@ -3427,8 +3319,7 @@
   <p>prosedur: selesai hitung → lapis 1 → lapis 2 → lapis 3 → tulis himpunan final.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>jalankan tiga lapis pada: hasil yang SALAH x = (5 ± √21)/2 untuk 2x² − 5x − 1 = 0: buktikan gugur pada pemeriksaan substitusi, lalu tulis hasil benar x = (5 ± √33)/4; hasil {(2, 4), (4, 2)} untuk sistem x + y = 6 dan xy = 8; hasil x = 4 dari 2/(x − 4) = 1 + 2/(x − 4) — tentukan lapis mana yang menjatuhkan.</p>
-
+  <p>contoh terhitung: hasil SALAH x = (5 ± √21)/2 untuk 2x² − 5x − 1 = 0 gugur di lapis pemeriksaan substitusi; hasil benarnya D = 25 + 8 = 33 → x = (5 ± √33)/4 (cek substitusi: 0 = 0 ✓); {(2, 4), (4, 2)} untuk x + y = 6, xy = 8 lolos dua lapis ✓; x = 4 dari 2/(x − 4) = 1 + 2/(x − 4) jatuh di lapis syarat (penyebut nol); latihan: jalankan tiga lapis pada 3x² + x − 2 = 0 dengan kandidat yang sengaja keliru, dan pada √(x + 7) = x − 5 dengan kandidat x = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>ketiga lapis wajib, tidak boleh ditukar atau dilewati; lapis 1 bukan pengganti lapis 2.</p>
 
@@ -3457,8 +3348,7 @@
   <p>prosedur: baca → kenali jenis → pilih pintu → selesaikan → tiga lapis → tulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>enam butir campuran berantai: (1) 2(x − 3)/5 = x/2 − 1; (2) 3x² − 7x − 6 = 0; (3) { y = x² − 4, y = x + 2 }; (4) 3/(x + 1) = 6/(x² − 1); (5) √(5x + 4) = x − 4; (6) x⁴ − 5x³ + 4x² = 0 — kerjakan semua tanpa melihat label bab.</p>
-
+  <p>contoh terhitung: √(5x + 4) = x − 4: syarat x ≥ 4; kuadrat → x² − 13x + 12 = 0 → kandidat 1 (gugur) dan 12 (lolos: 8 = 8 ✓) → {12}; latihan: enam butir campuran berantai: (1) 2(x − 3)/5 = x/2 − 1; (2) 3x² − 7x − 6 = 0; (3) { y = x² − 4, y = x + 2 }; (4) 3/(x + 1) = 6/(x² − 1); (5) √(5x + 4) = x − 4; (6) x⁴ − 5x³ + 4x² = 0 — kerjakan semua tanpa melihat label bab.</p>
   <h4>Batas Cakupan</h4>
   <p>seluruh butir dalam cakupan bab 1–17; bila ada yang macet → catat bab sumbernya.</p>
 
@@ -3487,13 +3377,12 @@
   <p>prosedur refleksi: tulis satu situasi ke persamaan → selesaikan dengan pintu terpilih → jalankan tiga lapis → bandingkan jawaban dengan situasi awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5 dan y = 2; latihan: rangkap konstruksi: "jumlah dua bilangan 11 dan hasil kalinya 24" → tulis sistem → selesaikan dua cara (Langsung sum–prod; buat persamaan dulu); lalu tulis SENDIRI satu soal yang penyelesaiannya memerlukan dua kandidat dengan satu ditolak konteks.</p>
-
+  <p>contoh terhitung: sistem x + y = 7 dan x − y = 3 berpenyelesaian x = 5, y = 2 (cek: 7 ✓, 3 ✓); arah sebaliknya: "jumlah dua bilangan 11 dan hasil kalinya 24" → x + y = 11, xy = 24 → t² − 11t + 24 = 0 → {(3, 8), (8, 3)} (cek ✓); latihan: tulis SENDIRI satu soal yang penyelesaiannya menghasilkan dua kandidat dengan satu ditolak konteks (misalnya panjang yang menjadi negatif), lalu selesaikan dengan tiga lapis pemeriksaan.</p>
   <h4>Batas Cakupan</h4>
   <p>konstruksi tetap dalam cakupan bentuk buku ini; pertidaksamaan konteks (misal "minimal") → Buku 04.</p>
 
   <h4>Keterkaitan</h4>
-  <p>mempersiapkan Buku 04–05 dengan bekal konstruksi. Sumber: OpenStax, Elementary Algebra 2e (2020), §2.4.</p>
+  <p>mempersiapkan Buku 04–05 dengan bekal konstruksi. Sumber: OpenStax, Elementary Algebra 2e (2020), §3.1.</p>
 
   </details>
 
@@ -3517,8 +3406,7 @@
   <p>prosedur refleksi akhir: baca empat langkah sikap → cocokkan dengan pengalaman mengerjakan ujian mini Bab 20C → tulis daftar pribadi "yang masih sering salah" → tentukan bab rujukan untuk tiap butir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>contoh terhitung: x − 6 = 2 berpenyelesaian x = 8, sebab 8 − 6 = 2; latihan: tulis paragraf 4–5 kalimat: sikap apa yang paling membantu saat mengerjakan (nama tekniknya bukan poin utama — yang ditanya kebiasaannya); tutup dengan satu penyelesaian penuh yang memakai semua empat langkah.</p>
-
+  <p>contoh terhitung: empat langkah sikap diterapkan pada 2x² + 3 = 7x: susun kanonik 2x² − 7x + 3 = 0 → pilih pintu (faktor: (2x − 1)(x − 3)) → periksa akar {1/2, 3} (cek: 0 = 0 ✓) → berhenti setelah himpunan penyelesaian tertulis lengkap; latihan: tulis paragraf 4–5 kalimat tentang kebiasaan yang paling membantu saat mengerjakan, lalu tutup dengan satu penyelesaian penuh yang memakai semua empat langkah.</p>
   <h4>Batas Cakupan</h4>
   <p>penutup tidak menambah materi baru; kelanjutan belajar melalui Buku 04 (pertidaksamaan) dan Buku 05 (polinomial) sesuai peta Bab 19.</p>
 
