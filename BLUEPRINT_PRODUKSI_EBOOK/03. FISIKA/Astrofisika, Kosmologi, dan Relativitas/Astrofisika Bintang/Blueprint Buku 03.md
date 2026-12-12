@@ -182,7 +182,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan laju naik gaya kuat (~konstan per nukleon setelah A ~ 12) vs laju naik tolakan Coulomb (~Z² A⁻¹/³ / A ∝ Z² A⁻⁴/³). 2) Tunjukkan bahwa di atas A ≈ 60, penalti Coulomb mengalahkan tambahan ikatan permukaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada inti ringan ⁴He ke ¹⁶O, efek pengurangan nukleon permukaan menaikkan B/A sebesar +0,90 MeV/nukleon (dari 7,075 ke 7,976 MeV/nukleon). Namun dari ⁴⁰Ca (8,551 MeV/nukleon) ke ⁵⁶Fe (8,790 MeV/nukleon) kenaikannya tinggal +0,239 MeV/nukleon, lalu turun menjadi 8,484 MeV/nukleon pada ¹²⁰Sn akibat tolakan 50 proton! Latihan: Mengapa nukleosintesis pembakaran silikon berhenti memproduksi ⁵⁶Ni (yang meluruh menjadi ⁵⁶Fe) alih-alih ⁶²Ni secara dominan?</p>
+  <p>Contoh: Pada inti ringan ⁴He ke ¹⁶O, efek pengurangan nukleon permukaan menaikkan B/A sebesar +0,90 MeV/nukleon (dari 7,075 ke 7,976 MeV/nukleon). Namun dari ⁴⁰Ca (8,551 MeV/nukleon) ke ⁵⁶Fe (8,790 MeV/nukleon) kenaikannya tinggal +0,239 MeV/nukleon, lalu turun menjadi 8,505 MeV/nukleon pada ¹²⁰Sn akibat tolakan 50 proton! Latihan: Mengapa nukleosintesis pembakaran silikon berhenti memproduksi ⁵⁶Ni (yang meluruh menjadi ⁵⁶Fe) alih-alih ⁶²Ni secara dominan?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: penjelasan kompetisi gaya kuat vs Coulomb secara makroskopis tanpa formalisme potensial Yukawa atau teori medan kuantum (milik Fisika Nuklir).</p>
   <h4>Keterkaitan</h4>
@@ -1166,7 +1166,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis persamaan seimbang: ⁵⁶Fe + γ → 13 ⁴He + 4 n. 2) Hitung Q = B_akhir − B_awal = 13 × B(⁴He) − B(⁵⁶Fe). 3) Evaluasi berapa banyak energi yang tersedot untuk membongkar 1,4 M☉ inti besi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk memecah satu inti ⁵⁶Fe (B = 492,26 MeV) menjadi 13 inti ⁴He (13 × 28,30 = 367,90 MeV) dan 4 neutron bebas (B = 0), nilai Q reaksinya adalah 367,90 − 492,26 = −124,36 MeV! Jika baru 1% dari inti besi 1,4 M☉ mengalami fotodisintegrasi, energi yang tersedot dari inti mencapai ~6 × 10⁴³ J—setara seluruh energi pembakaran silikon! Latihan: Bandingkan energi yang diserap fotodisintegrasi 1 inti ⁵⁶Fe (−124,4 MeV) dengan energi yang dilepaskan saat membentuk 1 inti ⁵⁶Ni dari 2 inti ²⁸Si (+10,92 MeV).</p>
+  <p>Contoh: Untuk memecah satu inti ⁵⁶Fe (B = 492,26 MeV) menjadi 13 inti ⁴He (13 × 28,30 = 367,90 MeV) dan 4 neutron bebas (B = 0), nilai Q reaksinya adalah 367,90 − 492,26 = −124,36 MeV! Jika baru 10% dari inti besi 1,4 M☉ mengalami fotodisintegrasi, energi yang tersedot dari inti mencapai ~6 × 10⁴³ J—setara seluruh energi pembakaran silikon! Latihan: Bandingkan energi yang diserap fotodisintegrasi 1 inti ⁵⁶Fe (−124,4 MeV) dengan energi yang dilepaskan saat membentuk 1 inti ⁵⁶Ni dari 2 inti ²⁸Si (+10,92 MeV).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: hanya mengulas neraca energi fotodisintegrasi sebagai bukti berakhirnya fusi eksotermik; dinamika keruntuhan hidrodinamik tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1822,7 +1822,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung ν_CNO pada T₆ = 21,5: τ = 152,28 × 21,5^(-1/3) = 54,8 → ν = 17,6. 2) Hitung laju konsumsi hidrogen untuk L = 25 L☉ (sekitar 25 × 6,0 × 10¹¹ = 1,5 × 10¹³ kg/s). 3) Hitung τ_MS dari 0,15 × 0,70 × 2,0 M☉.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang seperti Sirius A (M = 2,06 M☉, L = 25,4 L☉), energi termal efektif CNO adalah Q_eff = 25,03 MeV (6,01 × 10¹⁴ J/kg H). Untuk menopang L = 25,4 × 3,828×10²⁶ = 9,72 × 10²⁷ W, bintang ini membakar 9,72×10²⁷ / 6,01×10¹⁴ = 1,62 × 10¹³ kg hidrogen setiap detik (~27 kali lebih rakus dari Matahari!). Dengan inti konvektif berisi ~0,22 M☉ hidrogen, umurnya hanya ~1,1 miliar tahun dan inti heliumnya (~0,33 M☉) tidak mengalami kilatan helium! Latihan: Mengapa inti konvektif bintang 2 M☉ menyediakan fraksi massa bahan bakar (~15%) sedikit lebih besar daripada Matahari (~10%)?</p>
+  <p>Contoh: Pada bintang seperti Sirius A (M = 2,06 M☉, L = 25,4 L☉), energi termal efektif CNO adalah Q_eff = 25,03 MeV (5,99 × 10¹⁴ J/kg H). Untuk menopang L = 25,4 × 3,828×10²⁶ = 9,72 × 10²⁷ W, bintang ini membakar 9,72×10²⁷ / 6,01×10¹⁴ = 1,62 × 10¹³ kg hidrogen setiap detik (~27 kali lebih rakus dari Matahari!). Dengan inti konvektif berisi ~0,22 M☉ hidrogen, umurnya hanya ~1,1 miliar tahun dan inti heliumnya (~0,33 M☉) tidak mengalami kilatan helium! Latihan: Mengapa inti konvektif bintang 2 M☉ menyediakan fraksi massa bahan bakar (~15%) sedikit lebih besar daripada Matahari (~10%)?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: memakai nilai parameter Sirius A standar tanpa membahas efek pendamping katai putih Sirius B atau rotasi cepat.</p>
   <h4>Keterkaitan</h4>
