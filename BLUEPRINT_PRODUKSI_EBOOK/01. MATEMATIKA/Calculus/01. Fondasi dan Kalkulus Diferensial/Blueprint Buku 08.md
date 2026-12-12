@@ -151,7 +151,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung galat hampiran, lalu bandingkan dengan tebakan sederhana, kemudian periksa jarak titik hitung ke titik sentuh, misalnya √(1 + x) ≈ 1 + x/2 menjadi buruk ketika x besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hampiran √(9 + 1) ≈ 3 + 1/6 = 3,167 memberi galat 0,005, sedangkan tebakan 3,2 justru lebih jauh; namun hampiran √(9 + 6) ≈ 3 + 1 = 4 memberi galat 0,128 sehingga tebakan sederhana dapat lebih baik. Latihan: bandingkan hampiran √(16 + 4) dengan tebakan 4,2.</p>
+  <p>Contoh: hampiran √(9 + 1) ≈ 3 + 1/6 = 3,1667 memberi galat 0,0044, sedangkan tebakan 3,2 lebih jauh; namun hampiran √(9 + 6) ≈ 3 + 1 = 4 memberi galat 0,127 sehingga tebakan sederhana 3,9 (galat 0,027) jauh lebih baik. Latihan: bandingkan hampiran √(16 + 4) dengan tebakan 4,2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu contoh pembanding; analisis radius pemakaian hampiran secara rinci dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -428,14 +428,14 @@
   <ul>
     <li>Perbedaan batas galat dan galat sebenarnya</li>
     <li>Jaminan yang diberikan batas: galat tidak akan melampaui batas itu</li>
-    <li>Contoh perbandingan batas dan galat sebenarnya pada √(1 + 0,1)</li>
+    <li>Contoh perbandingan batas dan galat sebenarnya pada e^x ≈ 1 + x untuk 0 ≤ x ≤ 0,1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas galat adalah angka yang menjamin galat tidak melampauinya, sedangkan galat sebenarnya adalah selisih yang terjadi pada satu titik. Batas biasanya lebih besar, dan justru karena itu dapat dipakai sebagai jaminan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung batas galat pada selang, lalu hitung galat sebenarnya di beberapa titik, kemudian bandingkan keduanya, misalnya batas 1,25 × 10⁻³ dengan galat sebenarnya 1,19 × 10⁻³.</p>
+  <p>Pertama hitung batas galat pada selang, lalu hitung galat sebenarnya di beberapa titik, kemudian bandingkan keduanya, misalnya pada e^x ≈ 1 + x untuk 0 ≤ x ≤ 0,1 batasnya 5,53 × 10⁻³ dan galat sebenarnya 5,17 × 10⁻³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada hampiran √(1 + x) untuk 0 ≤ x ≤ 0,1 batasnya 1,25 × 10⁻³ dan galat terbesar pada selang itu 1,19 × 10⁻³ di x = 0,1, sehingga batas itu aman. Latihan: bandingkan batas dan galat sebenarnya pada hampiran sin x ≈ x untuk |x| ≤ 0,2.</p>
+  <p>Contoh: pada hampiran e^x ≈ 1 + x untuk 0 ≤ x ≤ 0,1 dengan M = e^{0,1} ≈ 1,1052, batasnya (1,1052/2)(0,1)² ≈ 5,53 × 10⁻³ sedangkan galat sebenarnya di x = 0,1 sebesar 5,17 × 10⁻³, sehingga batas itu aman. Latihan: bandingkan batas dan galat sebenarnya pada hampiran sin x ≈ x untuk |x| ≤ 0,2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut batas terketat; yang dituntut hanya batas yang sah dan cukup kecil untuk keperluan yang dinyatakan.</p>
   <h4>Keterkaitan</h4>
@@ -562,7 +562,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama catat galat pada satu jarak, lalu tentukan orde galatnya, kemudian kalikan dengan pangkat nisbah jarak, misalnya galat 1,19 × 10⁻³ pada x = 0,1 memberi taksiran 2,98 × 10⁻⁴ pada x = 0,05.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: galat hampiran √(1 + x) di x = 0,05 ditaksir 1,19 × 10⁻³ × (0,5)² ≈ 2,98 × 10⁻⁴, sedangkan nilai sebenarnya sekitar 3,09 × 10⁻⁴. Latihan: taksir galat hampiran sin x ≈ x di x = 0,05 dari galat di x = 0,1.</p>
+  <p>Contoh: galat hampiran √(1 + x) di x = 0,05 ditaksir 1,19 × 10⁻³ × (0,5)² ≈ 2,98 × 10⁻⁴, sedangkan nilai sebenarnya sekitar 3,05 × 10⁻⁴. Latihan: taksir galat hampiran sin x ≈ x di x = 0,05 dari galat di x = 0,1.</p>
   <h4>Batas Cakupan</h4>
   <p>Penaksiran ini hanya memberi perkiraan; jaminan tetap memakai batas galat Bab 3, dan keduanya dipakai bersama pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -585,14 +585,14 @@
   <ul>
     <li>Hampiran kuadrat yang meninggalkan galat berorde x³</li>
     <li>Hampiran kubik yang meninggalkan galat berorde x⁴</li>
-    <li>Contoh perbandingan galat ketiga tingkat pada √(1 + x)</li>
+    <li>Contoh perbandingan galat ketiga tingkat pada 1/(1 + x)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Galat orde tinggi adalah galat yang tersisa setelah beberapa suku dipakai. Setiap penambahan satu suku menurunkan orde galat satu tingkat, sehingga galatnya menyusut lebih cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun hampiran dengan tingkat yang diinginkan, lalu tandai suku pertama yang dihilangkan, kemudian tetapkan orde galatnya, misalnya hampiran kuadrat √(1 + x) ≈ 1 + x/2 − x²/8 meninggalkan galat berorde x³.</p>
+  <p>Pertama susun hampiran dengan tingkat yang diinginkan, lalu tandai suku pertama yang dihilangkan, kemudian tetapkan orde galatnya, misalnya hampiran kuadrat 1/(1 + x) ≈ 1 − x + x² meninggalkan galat berorde x³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada x = 0,1 hampiran linear √(1 + x) bergalat sekitar 1,19 × 10⁻³, hampiran kuadrat (1,04875) sekitar 5,9 × 10⁻⁵, dan hampiran kubik (1,0488125) sekitar 3,7 × 10⁻⁶. Latihan: bandingkan ketiga tingkat pada (1 + x)^{1/3} di x = 0,1.</p>
+  <p>Contoh: pada x = 0,1 (acuan 1/1,1 ≈ 0,909091), hampiran linear 0,9 bergalat 9,09 × 10⁻³, kuadrat 0,91 bergalat 9,09 × 10⁻⁴, dan kubik 0,909 bergalat 9,09 × 10⁻⁵. Latihan: bandingkan ketiga tingkat pada (1 + x)^{1/3} di x = 0,1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai tingkat tiga; teorema Taylor beserta bentuk sisa yang umum menjadi milik Buku 32 dan tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
@@ -772,14 +772,14 @@
   <ul>
     <li>Contoh fungsi yang gagal di syarat kekontinuan ujung tetapi tetap mempunyai f′ = 0</li>
     <li>Alasan: teorema hanya memberi syarat cukup, bukan syarat perlu</li>
-    <li>Contoh f(x) = x² pada [−1, 1] dengan f(1) diubah menjadi 0</li>
+    <li>Contoh f(x) = x² pada [−1, 1] dengan f(−1) = f(1) = 0</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Syarat cukup adalah syarat yang menjamin kesimpulan bila dipenuhi, tanpa menjadi satu-satunya jalan. Teorema Rolle bersifat demikian, sehingga kegagalan syaratnya tidak berarti titik dengan f′ = 0 tidak ada.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tunjukkan syarat yang gagal, lalu periksa apakah titik dengan f′ = 0 tetap ada, kemudian simpulkan bahwa teorema tidak dapat dipakai sebagai jaminan, misalnya x² pada [−1, 2] tetap mempunyai titik datar di 0.</p>
+  <p>Pertama tunjukkan syarat yang gagal, lalu periksa apakah titik dengan f′ = 0 tetap ada, kemudian simpulkan bahwa teorema tidak dapat dipakai sebagai jaminan, misalnya f(x) = x² pada [−1, 1] dengan f(−1) = f(1) = 0 gagal di kekontinuan ujung tetapi tetap mempunyai titik datar di x = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x) = x² pada [−1, 2] mempunyai f(−1) ≠ f(2) sehingga Rolle tidak berlaku, tetapi f′(0) = 0 tetap ada. Latihan: periksa fungsi x³ pada [−1, 1] dan jelaskan hasilnya.</p>
+  <p>Contoh: f(x) = x² pada [−1, 1] dengan nilai kedua ujung diubah menjadi f(−1) = f(1) = 0 gagal di syarat kekontinuan ujung, namun tetap mempunyai titik stasioner c = 0 di dalam (−1, 1). Latihan: periksa fungsi x³ pada [−1, 1] dan jelaskan hasilnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pembedaan syarat cukup dan syarat perlu; pembahasan formalnya menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
@@ -1061,9 +1061,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jaminan ketelitian adalah pernyataan bahwa hasil sebuah hampiran menyimpang tidak lebih dari angka tertentu. Ketaksamaan dari teorema nilai rata-rata memberi jaminan semacam itu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun fungsi selisih antara nilai sebenarnya dan hampirannya, lalu batasi turunannya, kemudian kalikan dengan jarak untuk memperoleh jaminan, misalnya |sin x − x| ≤ x²/2 pada selang kecil.</p>
+  <p>Pertama susun fungsi selisih antara nilai sebenarnya dan hampirannya, lalu batasi turunannya, kemudian kalikan dengan jarak untuk memperoleh jaminan, misalnya pada g(x) = sin x − x, |g′(t)| = |cos t − 1| ≤ |t| ≤ |x| memberi batas MVT orde satu |sin x − x| ≤ x².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk |x| ≤ 0,2 diperoleh |sin x − x| ≤ 0,02 sehingga hampiran sin x ≈ x menyimpang paling besar 0,02. Latihan: jamin ketelitian hampiran e^x ≈ 1 + x untuk |x| ≤ 0,1.</p>
+  <p>Contoh: dengan batas MVT orde satu |sin x − x| ≤ x² untuk |x| ≤ 0,2 diperoleh jaminan |sin x − x| ≤ 0,04 (nilai sebenarnya di x = 0,2 sekitar 0,00133). Latihan: jamin ketelitian hampiran e^x ≈ 1 + x untuk |x| ≤ 0,1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai batas orde satu; batas yang lebih tajam untuk hampiran bertingkat memakai Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -1123,14 +1123,14 @@
   <ul>
     <li>Penyusunan fungsi bantu sebagai selisih kedua ruas</li>
     <li>Pemeriksaan nilai fungsi bantu di titik awal selang</li>
-    <li>Contoh pembuktian e^x ≥ 1 + x melalui f(x) = e^x − 1 − x</li>
+    <li>Contoh pembuktian arctan x ≤ x untuk x ≥ 0 melalui f(x) = x − arctan x</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi bantu adalah fungsi yang dibentuk dari selisih kedua ruas ketaksamaan. Bila fungsi bantu bernilai nol di titik awal dan turunannya tidak negatif sesudahnya, ketaksamaannya terbukti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun fungsi bantu sebagai selisih ruas kiri dan ruas kanan, lalu hitung nilainya di titik awal, kemudian periksa tanda turunannya, misalnya e^x − 1 − x bernilai 0 di x = 0 dengan turunan e^x − 1 ≥ 0.</p>
+  <p>Pertama susun fungsi bantu sebagai selisih ruas kiri dan ruas kanan, lalu hitung nilainya di titik awal, kemudian periksa tanda turunannya, misalnya x − arctan x bernilai 0 di x = 0 dengan turunan 1 − 1/(1 + x²) ≥ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x) = e^x − 1 − x bernilai 0 di x = 0 dan naik sesudahnya karena f′(x) = e^x − 1 ≥ 0, sehingga e^x ≥ 1 + x untuk x ≥ 0. Latihan: buktikan ln(1 + x) ≤ x dengan pola yang sama.</p>
+  <p>Contoh: f(x) = x − arctan x bernilai 0 di x = 0 dan naik sesudahnya karena f′(x) = x²/(1 + x²) ≥ 0, sehingga arctan x ≤ x untuk x ≥ 0. Latihan: buktikan x − x³/3 ≤ arctan x untuk x ≥ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketaksamaan yang menuntut lebih dari satu fungsi bantu; pola dasarnya sama dan tidak ditambah di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1321,7 +1321,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membahas syarat itu sebagai keperluan pembagian; pembahasan formal tentang titik singular tidak diulang dari Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 syarat pada teorema nilai rata-rata umum. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.8 syarat pada teorema nilai rata-rata umum. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan syarat g′ tidak nol, sehingga hasil perbandingannya berupa pembagian oleh nol.</p>
 
@@ -1411,7 +1411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemecahan selang; pemakaian teorema pada selang tak terbatas tidak dibahas karena di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menyiapkan Bab 10. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 titik stasioner pada teorema Cauchy. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4.</p>
+  <p>Subbab ini menutup Bab 9 dan menyiapkan Bab 10. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.8 titik stasioner pada teorema Cauchy. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai teorema pada selang yang memuat titik stasioner, sehingga hasilnya bergantung pada pembagian oleh nol.</p>
 
@@ -2474,15 +2474,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ukuran galat yang dipilih menentukan cara menilai keberhasilan hampiran. Untuk besaran yang nilainya besar, galat absolut lebih bermakna; untuk besaran yang nilainya kecil, galat relatif lebih bermakna.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa besarnya nilai yang dihampiri, lalu pilih ukuran galat yang sesuai, kemudian nilai hasilnya, misalnya sin(0,001) dengan galat absolut 10⁻⁹ tetap bergalat relatif 10⁻⁶.</p>
+  <p>Pertama periksa besarnya nilai yang dihampiri, lalu pilih ukuran galat yang sesuai, kemudian nilai hasilnya, misalnya sin(0,001) dengan galat absolut sekitar 1,7 × 10⁻¹⁰ memiliki galat relatif sekitar 1,7 × 10⁻⁷.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hampiran sin x ≈ x di x = 0,001 memberi galat absolut sekitar 1,7 × 10⁻¹⁰, yaitu galat relatif sekitar 1,7 × 10⁻⁷ yang jauh lebih kecil. Latihan: tentukan ukuran galat yang sesuai untuk menghampiri ln(1,0001).</p>
+  <p>Contoh: hampiran sin x ≈ x di x = 0,001 memberi galat absolut sekitar 1,7 × 10⁻¹⁰, yaitu galat relatif sekitar 1,7 × 10⁻⁷ (seribu kali lebih besar daripada galat absolutnya). Latihan: tentukan ukuran galat yang sesuai untuk menghampiri ln(1,0001).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas target akurasi statistika; yang dipakai hanya ukuran galat absolut dan relatif seperti pada Bab 1.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 ukuran galat pada hampiran. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai galat absolut untuk besaran kecil, sehingga hampiran yang sebenarnya sangat teliti dinilai buruk.</p>
+  <p>Memakai galat absolut untuk besaran kecil, sehingga hampiran yang galat relatifnya besar tampak seolah-olah teliti.</p>
 
   </details>
 
@@ -2753,18 +2753,18 @@
   <ul>
     <li>Langkah satu sampai empat: fungsi bantu, titik awal, tanda turunan, kesimpulan</li>
     <li>Pemeriksaan selang keberlakuan sebelum menyimpulkan</li>
-    <li>Contoh alur lengkap untuk e^x ≥ 1 + x</li>
+    <li>Contoh alur lengkap untuk cos x ≥ 1 − x²/2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Alur kerja pembuktian adalah urutan empat langkah yang dijalankan pada soal yang menuntut bukti, bukan taksiran. Urutan itu memastikan kesimpulan selalu disertai selang keberlakuannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun fungsi bantu, lalu periksa nilainya di titik awal, kemudian periksa tanda turunannya, dan tutup dengan kesimpulan berselang, misalnya e^x − 1 − x ≥ 0 untuk semua x.</p>
+  <p>Pertama susun fungsi bantu, lalu periksa nilainya di titik awal, kemudian periksa tanda turunannya, dan tutup dengan kesimpulan berselang, misalnya cos x − 1 + x²/2 ≥ 0 untuk x ≥ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk membuktikan e^x ≥ 1 + x, fungsi bantu e^x − 1 − x bernilai nol di 0, turunannya e^x − 1 berganti tanda di 0, sehingga ketaksamaannya berlaku untuk semua x. Latihan: jalankan alur yang sama untuk ln(1 + x) ≤ x.</p>
+  <p>Contoh: untuk membuktikan cos x ≥ 1 − x²/2 pada x ≥ 0, fungsi bantu g(x) = cos x − 1 + x²/2 memenuhi g(0) = 0 dan g′(x) = x − sin x ≥ 0 pada x ≥ 0, sehingga ketaksamaannya berlaku untuk semua x ≥ 0. Latihan: jalankan alur yang sama untuk sin x ≥ x − x³/6 pada x ≥ 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berbatas pada ketaksamaan satu fungsi bantu; soal yang menuntut lebih dari satu fungsi bantu dikerjakan bertahap dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi contoh baku Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 alur pembuktian ketaksamaan. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2.</p>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi contoh baku Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 alur pembuktian ketaksamaan. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan ketaksamaan tanpa menyebut selangnya, sehingga pernyataannya salah di luar selang itu.</p>
 
@@ -2790,7 +2790,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apa yang diminta soal, lalu pilih sikap kerjanya, kemudian periksa apakah hasilnya sesuai bentuk yang diminta, misalnya soal yang meminta bukti tidak dapat dijawab dengan satu angka hampiran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: soal “taksir √26” dijawab dengan 5,099, soal “jamin ketelitiannya” dijawab dengan batas 0,01, dan soal “buktikan √(1 + x) ≤ 1 + x/2” dijawab dengan fungsi bantu. Latihan: tentukan sikap kerja untuk soal “periksa apakah sin x ≤ x pada [0, 1]”.</p>
+  <p>Contoh: soal “taksir √26” dijawab dengan 5,1, soal “jamin ketelitiannya” dijawab dengan batas galat 0,001, dan soal “buktikan √(1 + x) ≤ 1 + x/2” dijawab dengan fungsi bantu. Latihan: tentukan sikap kerja untuk soal “periksa apakah sin x ≤ x pada [0, 1]”.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang menuntut ketiga sikap sekaligus; soal semacam itu dikerjakan bertahap dan tidak ditambah di sini.</p>
   <h4>Keterkaitan</h4>
