@@ -6,14 +6,14 @@
 <p><strong>Catatan:</strong> Bab ini menetapkan landasan mengapa kinerja algoritma diukur menggunakan model matematis independen-perangkat-keras (mesin RAM) dan pertumbuhan ukuran masukan n, bukan sekadar waktu jam dinding.</p>
 <details>
 <summary><h3>A. Keterbatasan Pengukuran Waktu Eksekusi Nyata dan Kebutuhan Model Matematis</h3></summary>
-<p><strong>Catatan:</strong> Mengulas pengukuran waktu jam dinding (wall-clock time) dengan penghitungan operasi primitif.</p>
+<p><strong>Catatan:</strong> Mengulas pengukuran waktu jam dinding (wall-clock time) dengan penghitungan operasi primitif yang bebas dari pengaruh CPU, kompiler, dan beban sistem.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menjelaskan tiga faktor perangkat keras dan perangkat lunak yang mendistorsi waktu eksekusi nyata serta merumuskan alasan penggunaan fungsi ukuran masukan T(n).</p>
 <h4>Poin bahasan</h4><ul><li>Pengaruh frekuensi prosesor, ukuran cache, dan arsitektur set instruksi terhadap waktu detik.</li><li>Dampak tingkat optimasi kompiler (-O0 vs -O3) dan garbage collector pada bahasa terkelola.</li><li>Konsep invariansi mesin dan skala masukan n sebagai variabel bebas utama.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Waktu jam dinding t(n) ialah durasi fisik (detik atau milidetik) dari mulai hingga selesainya eksekusi program. Fungsi biaya teoretis T(n) ialah jumlah langkah operasi primitif yang dieksekusi untuk masukan berukuran n ∈ ℕ⁺.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi ukuran masukan n (misal panjang larik atau jumlah digit biner). 2. Hitung frekuensi eksekusi setiap baris kode c_i · f_i(n). 3. Jumlahkan total biaya T(n) = ∑ c_i · f_i(n) tanpa bergantung pada konstanta detik perangkat keras.</p>
 <h4>Contoh &amp; latihan</h4><p>Sebuah loop penjumlahan 10⁶ bilangan bulat berjalan dalam 1,2 ms pada prosesor 4 GHz dan 4,8 ms pada prosesor 1 GHz, namun keduanya mengeksekusi tepat 1.000.001 perbandingan dan 1.000.000 penjumlahan. Latihan: Ukur rasio waktu dua program dengan T₁(n) = 500n mikrodetik dan T₂(n) = 2n² mikrodetik pada n = 100 dan n = 1.000, lalu tentukan titik balik perpotongannya.</p>
-<h4>Batas Cakupan</h4><p>membatasi pembahasan pada alasan metodologis pemisahan analisis algoritmik dari tolok ukur perangkat keras; teknik profiling memori dan cache dibahas pada Bab 17.</p>
+<h4>Batas Cakupan</h4><p>Membatasi pembahasan pada alasan metodologis pemisahan analisis algoritmik dari tolok ukur perangkat keras; teknik profiling memori dan cache dibahas pada Bab 17.</p>
 <h4>Keterkaitan</h4><p>Menjadi pijakan awal seluruh buku sebelum memasuki model RAM pada Subbab 1.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022), §2.2; Sedgewick &amp; Wayne, Algorithms, Ed. 4 (2011), §1.4.</p>
 <h4>Kesalahan umum</h4><p>Menyimpulkan algoritma A selalu lebih cepat dari B hanya karena uji coba pada n = 50 memberi waktu milidetik yang lebih kecil.</p>
 </details>
@@ -25,14 +25,14 @@
 <h4>Poin bahasan</h4><ul><li>Asumsi eksekusi sekuensial satu instruksi per satuan waktu tanpa paralelisme.</li><li>Daftar operasi berbiaya satuan: aritmetika dasar (+, -, ×, /), perbandingan, penetapan nilai, dan akses indeks memori.</li><li>Asumsi ukuran kata mesin (word size) w ≥ log₂ n agar indeks memori terbaca dalam 1 langkah.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Model Random Access Machine (RAM) ialah komputer abstrak berprosesor tunggal dengan memori tak terbatas yang diakses secara acak dalam 1 satuan waktu per kata memori.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Pecah algoritma menjadi baris instruksi atomik. 2. Berikan bobot biaya 1 pada operasi aritmetika, logika, percabangan, dan akses larik. 3. Kalikan biaya tiap baris dengan banyaknya eksekusi untuk masukan n guna memperoleh T(n).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada fungsi pencarian nilai maksimum dalam larik A[1..n]: inisialisasi maks = A[1] (2 langkah), loop for i = 2 ke n melakukan n perbandingan indeks, n-1 akses A[i], dan paling banyak n-1 pembaruan maks, memberi T_worst(n) = 3n - 1 langkah. Latihan: Hitung jumlah tepat operasi primitif model RAM untuk menghitung rata-rata aritmetika n bilangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada fungsi pencarian nilai maksimum dalam larik A[1..n]: inisialisasi maks = A[1] dan i = 2 (3 langkah), pengecekan kondisi loop i ≤ n (n langkah), serta pada kasus terburuk isi loop menjalankan perbandingan A[i] &gt; maks (2 langkah), pembaruan maks = A[i] (2 langkah), dan inkremen i++ (1 langkah) masing-masing n - 1 kali, sehingga T_worst(n) = 3 + n + 5(n - 1) = 6n - 2 langkah. Latihan: Hitung jumlah tepat operasi primitif model RAM untuk menghitung rata-rata aritmetika n bilangan.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada model RAM konvensional berutas tunggal; model Word RAM lanjutan untuk operasi bitwise dibahas di Bab 16 dan model I/O eksternal di Bab 17.</p>
 <h4>Keterkaitan</h4><p>Melanjutkan Subbab 1.A dengan menetapkan satuan hitung T(n) yang akan digunakan pada Bab 2 untuk mendefinisikan Big-O. Sumber: Skiena, Algorithm Design Manual Ed. 3 (2020), §2.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022), §2.2.</p>
 <h4>Kesalahan umum</h4><p>Menganggap panggilan fungsi pustaka seperti pengurutan larik atau pemotongan string berukuran n sebagai operasi tunggal berbiaya 1 di model RAM.</p>
 </details>
 <details>
 <summary><h3>C. Ukuran Masukan n dalam Berbagai Domain Masalah</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan cara memilih parameter ukuran masukan n.</p>
+<p><strong>Catatan:</strong> Menjelaskan cara memilih parameter ukuran masukan n yang tepat untuk struktur data larik, matriks, graf, maupun bilangan bulat biner.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menentukan parameter ukuran masukan n (atau pasangan parameter m, n) secara tepat pada algoritma bilangan, larik, matriks, dan string.</p>
 <h4>Poin bahasan</h4><ul><li>Ukuran masukan berupa jumlah elemen n pada larik dan daftar berantai.</li><li>Ukuran masukan dua dimensi n × m pada matriks dan perbandingan dua string.</li><li>Perbedaan krusial antara nilai numerik N dan panjang bit masukannya b = ⌊log₂ N⌋ + 1.</li></ul>
@@ -114,7 +114,7 @@
 </details>
 <details>
 <summary><h3>D. Kesetaraan Satu Arah Knuth dan Makna Notasi Himpunan</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan konvensi standar penulisan f(n) = O(g(n)).</p>
+<p><strong>Catatan:</strong> Menjelaskan konvensi standar penulisan f(n) = O(g(n)) yang sebenarnya bermakna keanggotaan himpunan f(n) ∈ O(g(n)), bukan persamaan simetris.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menghindari kekeliruan aljabar akibat memperlakukan simbol '=' pada Big-O sebagai persamaan simetris biasa.</p>
 <h4>Poin bahasan</h4><ul><li>Makna himpunan: O(g(n)) adalah kelas himpunan fungsi, sehingga f(n) = O(g(n)) berarti f(n) ∈ O(g(n)).</li><li>Makna ekspresi Big-O di sisi kiri maupun di tengah persamaan, seperti 2n² + O(n) = O(n²).</li><li>Konvensi Knuth tentang 'persamaan satu arah' (one-way equality).</li></ul>
@@ -170,7 +170,7 @@
 </details>
 <details>
 <summary><h3>C. Definisi Formal Theta (Θ) sebagai Batas Ketat Asimtotik</h3></summary>
-<p><strong>Catatan:</strong> Memformalkan himpunan Θ(g(n)).</p>
+<p><strong>Catatan:</strong> Memformalkan himpunan Θ(g(n)) yang mengapit laju pertumbuhan f(n) dari bawah dan atas dengan dua konstanta positif c₁ dan c₂.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan f(n) = Θ(g(n)) dengan menemukan tripel konstanta saksi (c₁, c₂, n₀).</p>
 <h4>Poin bahasan</h4><ul><li>Definisi Θ(g(n)) = { f(n) : ∃ c₁, c₂, n₀ &gt; 0 sedemikian sehingga ∀ n ≥ n₀ berlaku 0 ≤ c₁·g(n) ≤ f(n) ≤ c₂·g(n) }.</li><li>Interpretasi geometris: kurva f(n) terjepit di antara dua kelipatan konstan g(n) setelah n₀.</li><li>Keunggulan Θ dibanding O ketika menyebut kompleksitas algoritma yang batas atas dan bawahnya bertemu.</li></ul>
@@ -196,7 +196,7 @@
 </details>
 <details>
 <summary><h3>E. Mengkomunikasikan Batas Ketat vs Batas Atas dalam Praktik Industri</h3></summary>
-<p><strong>Catatan:</strong> Membahas kebiasaan industri perangkat lunak.</p>
+<p><strong>Catatan:</strong> Membahas kebiasaan industri perangkat lunak yang sering memakai simbol Big-O ketika sebenarnya bermaksud menyebut batas ketat Θ.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membedakan penggunaan istilah Big-O dalam percakapan teknis sehari-hari vs ketepatan matematis di dokumen spesifikasi atau riset.</p>
 <h4>Poin bahasan</h4><ul><li>Alasan Merge Sort sering disebut 'O(n log n)' padahal batas ketatnya adalah Θ(n log n).</li><li>Situasi di mana menyatakan O(n²) jauh lebih aman dibanding Θ(n²) (misal saat batas bawah belum terbukti ketat).</li><li>Contoh nyata: perbedaan O(n²) worst-case vs Θ(n²) pada Quick Sort tanpa pengacakan pivot.</li></ul>
@@ -213,7 +213,7 @@
 <p><strong>Catatan:</strong> Bab ini memformalkan notasi asimtotik tidak ketat/dominasi murni little-o dan little-omega beserta penggunaan uji limit dan aturan L'Hôpital untuk membandingkan fungsi.</p>
 <details>
 <summary><h3>A. Definisi Formal Little-o (o) dan Perbedaannya dengan Big-O</h3></summary>
-<p><strong>Catatan:</strong> Membedakan batas atas.</p>
+<p><strong>Catatan:</strong> Membedakan batas atas yang mungkin ketat (O) dengan batas atas yang tidak ketat secara asimtotik (o), di mana kuantor eksistensial c berubah menjadi universal ∀ c.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mendefinisikan o(g(n)) memakai kuantor ∀ c &gt; 0 dan membuktikan bahwa fungsi berderajat lebih rendah berada dalam o(fungsi berderajat lebih tinggi).</p>
 <h4>Poin bahasan</h4><ul><li>Definisi kuantor: o(g(n)) = { f(n) : ∀ c &gt; 0, ∃ n₀ &gt; 0 sedemikian sehingga ∀ n ≥ n₀ berlaku 0 ≤ f(n) &lt; c·g(n) }.</li><li>Bentuk limit ekuivalen (bila limit ada): lim_{n→∞} f(n)/g(n) = 0.</li><li>Kontras antara 2n² = O(n²) (benar) dan 2n² = o(n²) (salah).</li></ul>
@@ -245,7 +245,7 @@
 <h4>Poin bahasan</h4><ul><li>Kriteria limit L = lim_{n→∞} f(n)/g(n): L = 0 ⇒ o(g), 0 &lt; L &lt; ∞ ⇒ Θ(g), L = ∞ ⇒ ω(g).</li><li>Aturan L'Hôpital untuk bentuk tak tentu ∞/∞ dengan menurunkan fungsi kontinu f(x) dan g(x).</li><li>Kasus di mana limit tidak ada akibat faktor periodik (misal sin n), sehingga harus kembali ke definisi kuantor.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Jika f dan g terdeferensialkan untuk x cukup besar dan memberi bentuk tak tentu ∞/∞, maka lim_{x→∞} f(x)/g(x) = lim_{x→∞} f'(x)/g'(x) apabila limit ruas kanan ada atau tak hingga.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Bentuk rasio f(n)/g(n) dan periksa apakah menuju ∞/∞. 2. Ganti variabel diskret n menjadi kontinu x, lalu turunkan pembilang dan penyebut. 3. Ulangi seperlunya hingga tercapai nilai 0, konstanta positif L, atau ∞.</p>
-<h4>Contoh &amp; latihan</h4><p>Bandingkan f(n) = (ln n)³ dan g(n) = √n. Hitung lim_{x→∞} (ln x)³/x^(1/2) (bentuk ∞/∞). Terapkan L'Hôpital tiga kali: turunan ke-1 memberi 3(ln x)² / ((1/2)x^(1/2)) = 6(ln x)²/x^(1/2); turunan ke-2 memberi 24(ln x)/x^(1/2); turunan ke-3 memberi 48/x^(1/2) → 0. Karena limitnya 0, maka (ln n)³ = o(√n). Latihan: Gunakan L'Hôpital untuk membandingkan n^(0,01) dengan (log₂ n)⁵.</p>
+<h4>Contoh &amp; latihan</h4><p>Bandingkan f(n) = (ln n)³ dan g(n) = √n. Hitung lim_{x→∞} (ln x)³/x^(1/2) (bentuk ∞/∞). Terapkan L'Hôpital tiga kali: turunan ke-1 memberi [3(ln x)² · (1/x)] / [(1/2)x^(-1/2)] = 6(ln x)²/x^(1/2); turunan ke-2 memberi 24(ln x)/x^(1/2); turunan ke-3 memberi 48/x^(1/2) → 0. Karena limitnya 0, maka (ln n)³ = o(√n). Latihan: Gunakan L'Hôpital untuk membandingkan n^(0,01) dengan (log₂ n)⁵.</p>
 <h4>Batas Cakupan</h4><p>Uji limit hanya ialah syarat cukup (bukan syarat perlu) untuk O, Ω, Θ karena fungsi berosilasi tidak memiliki limit.</p>
 <h4>Keterkaitan</h4><p>Menyediakan metode hitung praktis bagi perbandingan hierarki pertumbuhan pada Bab 5. Sumber: Skiena, Algorithm Design Manual Ed. 3 (2020), §2.9.2; Sedgewick &amp; Flajolet, Analysis of Algorithms Ed. 2 (2013), Bab 4.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan aturan L'Hôpital tanpa memeriksa apakah rasio f(x)/g(x) benar-benar berbentuk tak tentu ∞/∞ atau 0/0, serta menurunkannya secara keliru pada fungsi faktorial n!.</p>
@@ -295,7 +295,7 @@
 </details>
 <details>
 <summary><h3>B. Hierarki Kelas Pertumbuhan dari O(1) hingga O(n!)</h3></summary>
-<p><strong>Catatan:</strong> Mengurutkan kelas-kelas kompleksitas baku dalam ilmu komputer disertai makna skala komputasi nyata pada nilai n.</p>
+<p><strong>Catatan:</strong> Mengurutkan kelas-kelas kompleksitas baku dalam ilmu komputer disertai makna skala komputasi nyata pada nilai n yang terus membesar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengurutkan daftar fungsi campuran berdasarkan relasi little-o secara tepat dari konstanta hingga super-eksponensial.</p>
 <h4>Poin bahasan</h4><ul><li>Urutan baku: 1 ≺ log log n ≺ log n ≺ (log n)^c ≺ n^ε (0&lt;ε&lt;1) ≺ n ≺ n log n ≺ n² ≺ n³ ≺ 2ⁿ ≺ n! ≺ nⁿ.</li><li>Aturan umum dominasi: polinomial mendominasi polilogaritma, eksponensial mendominasi polinomial.</li><li>Perbandingan waktu nyata pada komputer 10⁹ operasi/detik untuk n = 10, 100, 1.000, dan 10⁶.</li></ul>
@@ -321,7 +321,7 @@
 </details>
 <details>
 <summary><h3>D. Fungsi Sub-logaritmik: log log n, log*(n), dan Invers Ackermann</h3></summary>
-<p><strong>Catatan:</strong> Mengenalkan fungsi pertumbuhan ultra-lambat.</p>
+<p><strong>Catatan:</strong> Mengenalkan fungsi pertumbuhan ultra-lambat yang sering muncul pada algoritma pencarian interpolasi, struktur data van Emde Boas, dan Union-Find.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menghitung nilai log*(n) untuk masukan berskala astronomis dan membedakan pertumbuhannya dari O(1) dan O(log n).</p>
 <h4>Poin bahasan</h4><ul><li>Definisi log*(n) (iterated logarithm): banyaknya penerapan log₂ hingga hasil ≤ 1.</li><li>Pertumbuhan log log n pada pencarian interpolasi terurut seragam dan pohon van Emde Boas.</li><li>Konsep invers Ackermann α(n) yang nilainya ≤ 4 untuk semua n ≤ 2^(65536).</li></ul>
@@ -334,7 +334,7 @@
 </details>
 <details>
 <summary><h3>E. Teknik Penjumlahan Deret dalam Analisis Kompleksitas</h3></summary>
-<p><strong>Catatan:</strong> Menyajikan empat teknik baku (deret aritmetika, geometri, harmonik, dan batas integral) untuk menyederhanakan sigma ∑.</p>
+<p><strong>Catatan:</strong> Menyajikan empat teknik baku (deret aritmetika, geometri, harmonik, dan batas integral) untuk menyederhanakan sigma ∑ yang muncul dari loop dan rekursi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengubah penjumlahan deret aritmetika, geometri, harmonik, dan polinomial pangkat k ke dalam bentuk tertutup Θ yang tepat.</p>
 <h4>Poin bahasan</h4><ul><li>Deret aritmetika ∑_{i=1}^{n} i = n(n+1)/2 = Θ(n²) dan deret pangkat ∑_{i=1}^{n} i^k = Θ(n^(k+1)).</li><li>Deret geometri ∑_{i=0}^{n} r^i: konvergen Θ(1) jika 0 &lt; r &lt; 1, Θ(n) jika r = 1, dan Θ(rⁿ) jika r &gt; 1.</li><li>Deret harmonik H_n = ∑_{i=1}^{n} 1/i = ln n + γ + O(1/n) = Θ(log n) melalui batas integral.</li></ul>
@@ -347,7 +347,7 @@
 </details>
 <details>
 <summary><h3>F. Penjumlahan Deret Bersarang pada Pohon Rekursi dan Pengurutan</h3></summary>
-<p><strong>Catatan:</strong> Melatih teknik menyederhanakan penjumlahan bertingkat ∑∑.</p>
+<p><strong>Catatan:</strong> Melatih teknik menyederhanakan penjumlahan bertingkat ∑∑ yang memadukan suku logaritmik dan geometrik dari analisis pohon serta pengurutan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengevaluasi deret campuran ∑ i·(1/2)^i dan ∑ log₂ i menjadi bentuk tertutup Θ(1) maupun Θ(n log n).</p>
 <h4>Poin bahasan</h4><ul><li>Deret aritmetika-geometri tak hingga ∑_{i=1}^{∞} i·x^i = x/(1-x)² untuk |x| &lt; 1 (bernilai 2 saat x = 1/2).</li><li>Penjumlahan logaritma ∑_{i=1}^{n} log₂ i = log₂(n!) = Θ(n log n).</li><li>Teknik penukaran urutan penjumlahan (Fubini) untuk menyederhanakan sigma ganda.</li></ul>
@@ -416,7 +416,7 @@
 </details>
 <details>
 <summary><h3>E. Analisis Kasus pada Algoritma Output-Sensitive dan Early-Exit</h3></summary>
-<p><strong>Catatan:</strong> Membahas kelas algoritma.</p>
+<p><strong>Catatan:</strong> Membahas kelas algoritma yang kompleksitasnya tidak hanya ditentukan ukuran masukan n, tetapi juga oleh ukuran keluaran k atau kondisi berhenti dini.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu merumuskan kompleksitas output-sensitive dalam dua parameter (n, k) serta menganalisis dampak mekanisme early-exit pada best-case.</p>
 <h4>Poin bahasan</h4><ul><li>Konsep algoritma output-sensitive: contoh Jarvis March O(n·h) vs Graham Scan O(n log n).</li><li>Analisis mekanisme early-exit pada Bubble Sort (bendera swapped) dan pengecekan graf/larik.</li><li>Menentukan batas ketika k bernilai kecil vs ketika k = Θ(n).</li></ul>
@@ -433,7 +433,7 @@
 <p><strong>Catatan:</strong> Bab ini memisahkan dimensi memori dari dimensi waktu dengan membedakan total space dan auxiliary space, menghitung kedalaman tumpukan panggilan rekursi, serta menganalisis tukar-menukar ruang-waktu.</p>
 <details>
 <summary><h3>A. Total Space vs Auxiliary Space dan Definisi Algoritma In-Place</h3></summary>
-<p><strong>Catatan:</strong> Membedakan ruang memori.</p>
+<p><strong>Catatan:</strong> Membedakan ruang memori yang dipakai oleh masukan asli dengan ruang memori tambahan yang dialokasikan selama eksekusi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memisahkan total space dan auxiliary space pada sebuah algoritma serta menentukan apakah algoritma tersebut memenuhi syarat in-place.</p>
 <h4>Poin bahasan</h4><ul><li>Total Space = Ruang Masukan + Auxiliary Space (ruang sementara/tambahan).</li><li>Definisi ketat in-place: auxiliary space O(1), dan definisi longgar O(log n) untuk stack rekursi.</li><li>Contoh nyata: Merge Sort butuh O(n) auxiliary space sedangkan Heapsort hanya O(1).</li></ul>
@@ -446,7 +446,7 @@
 </details>
 <details>
 <summary><h3>B. Menghitung Kompleksitas Ruang Tumpukan Panggilan Rekursif</h3></summary>
-<p><strong>Catatan:</strong> Mengurai cara setiap pemanggilan rekursif.</p>
+<p><strong>Catatan:</strong> Mengurai cara setiap pemanggilan rekursif yang belum selesai menahan satu frame memori di call stack hingga titik balik tercapai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menentukan kompleksitas ruang tumpukan rekursif dari kedalaman maksimum pohon panggilan, bukan dari jumlah total panggilan.</p>
 <h4>Poin bahasan</h4><ul><li>Prinsip kedalaman maksimum: hanya jalur aktif dari akar hingga daun saat ini yang berada di stack.</li><li>Perbandingan: rekursi Fibonacci naif memakan O(φⁿ) waktu tetapi hanya O(n) ruang stack.</li><li>Rekursi biner seimbang (Binary Search / Merge Sort) memakan O(log n) ruang stack.</li></ul>
@@ -515,7 +515,7 @@
 </details>
 <details>
 <summary><h3>B. Loop Bersarang Independen vs Dependen (Pola Segitiga)</h3></summary>
-<p><strong>Catatan:</strong> Membedakan loop bersarang dengan batas konstan/independen dari loop bersarang.</p>
+<p><strong>Catatan:</strong> Membedakan loop bersarang dengan batas konstan/independen dari loop bersarang yang batas dalamnya bergantung pada indeks loop luar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengevaluasi penjumlahan ganda ∑∑ untuk loop bersarang persegi panjang Θ(n·m) maupun segitiga Θ(n²).</p>
 <h4>Poin bahasan</h4><ul><li>Loop bersarang independen: perkalian langsung batas luar dan dalam, Θ(n·m) atau Θ(n²).</li><li>Loop segitiga atas/bawah `for i=1..n: for j=1..i`: total iterasi ∑_{i=1}^{n} i = n(n+1)/2 = Θ(n²).</li><li>Pola tiga tingkat `for i=1..n: for j=1..i: for k=1..j`: total iterasi C(n+2, 3) = Θ(n³).</li></ul>
@@ -528,7 +528,7 @@
 </details>
 <details>
 <summary><h3>C. Loop Bersarang Campuran Linear-Logaritmik dan Deret Geometrik Bersarang</h3></summary>
-<p><strong>Catatan:</strong> Menganalisis pola loop di mana salah satu tingkat bergerak geometris sementara tingkat lainnya bergerak linear,.</p>
+<p><strong>Catatan:</strong> Menganalisis pola loop di mana salah satu tingkat bergerak geometris sementara tingkat lainnya bergerak linear, yang bisa memberi Θ(n log n) maupun Θ(n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membedakan loop bersarang bernilai Θ(n log n) dari loop bersarang bernilai Θ(n) akibat deret geometri terikat.</p>
 <h4>Poin bahasan</h4><ul><li>Kasus Θ(n log n): `for (i = 1; i &lt;= n; i++) for (j = 1; j &lt;= n; j *= 2)` → ∑_{i=1}^{n} (⌊log₂ n⌋ + 1) = Θ(n log n).</li><li>Kasus Θ(n) mengejutkan: `for (i = 1; i &lt;= n; i *= 2) for (j = 1; j &lt;= i; j++)` → 1 + 2 + 4 + ... + n = Θ(n).</li><li>Kasus Θ(n log n) dependen: `for (i = 1; i &lt;= n; i++) for (j = 1; j &lt;= i; j *= 2)` → ∑_{i=1}^{n} ⌊log₂ i⌋ = Θ(n log n).</li></ul>
@@ -541,7 +541,7 @@
 </details>
 <details>
 <summary><h3>D. Loop Harmonik (∑ 1/i) dan Pola Saringan Eratosthenes</h3></summary>
-<p><strong>Catatan:</strong> Menghitung kompleksitas loop bertingkat dengan kenaikan langkah sebesar i (j += i).</p>
+<p><strong>Catatan:</strong> Menghitung kompleksitas loop bertingkat dengan kenaikan langkah sebesar i (j += i) yang memunculkan deret harmonik Θ(n log n) dan Θ(n log log n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menganalisis pola pengulangan `for i=1..n: for j=i..n step i` menjadi Θ(n log n) serta pola saringan bilangan prima.</p>
 <h4>Poin bahasan</h4><ul><li>Loop pembagi/kelipatan `for i=1..n: for j=i; j&lt;=n; j+=i`: jumlah iterasi ∑_{i=1}^{n} ⌊n/i⌋ = n·H_n = Θ(n log n).</li><li>Pembatasan hanya pada bilangan prima p ≤ √n (Sieve of Eratosthenes): ∑_{p≤n} n/p = Θ(n log log n).</li><li>Penerapan praktis pada praproses pembagi (divisor counting) dan saringan prima.</li></ul>
@@ -554,7 +554,7 @@
 </details>
 <details>
 <summary><h3>E. Analisis Percabangan, Pernyataan Break/Continue, dan Multi-Variabel</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan cara mengevaluasi cabang if-else.</p>
+<p><strong>Catatan:</strong> Menjelaskan cara mengevaluasi cabang if-else yang tidak seimbang, loop dengan penghentian dini break, serta fungsi dengan dua masukan bebas n dan m.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menentukan batas ketat percabangan kondisional serta menghindari kesalahan penggabungan variabel n dan m yang berbeda.</p>
 <h4>Poin bahasan</h4><ul><li>Aturan maksimum pada `if (cond) A else B`: worst-case adalah T_cond + max(T_A, T_B).</li><li>Menangani `break` dalam loop bersarang: skenario di mana loop dalam hanya berjalan total O(n) kali (amortisasi sederhana).</li><li>Menjaga variabel independen n dan m: membedakan O(n + m) vs O(n·m) vs O(n log m).</li></ul>
@@ -571,7 +571,7 @@
 <p><strong>Catatan:</strong> Bab ini mengajarkan cara menerjemahkan fungsi rekursif menjadi persamaan rekurensi T(n), menyelesaikannya lewat metode substitusi (induksi), dan mengatasi jebakan penguatan hipotesis.</p>
 <details>
 <summary><h3>A. Menyusun Relasi Rekurensi T(n) dari Kode Rekursif</h3></summary>
-<p><strong>Catatan:</strong> Memetakan biaya kerja lokal non-rekursif f(n), jumlah cabang rekursif a, serta ukuran submasalah baru menjadi persamaan T(n).</p>
+<p><strong>Catatan:</strong> Memetakan biaya kerja lokal non-rekursif f(n), jumlah cabang rekursif a, serta ukuran submasalah baru menjadi persamaan T(n) yang lengkap dengan kasus dasar.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menerjemahkan sembarang fungsi rekursif ke dalam persamaan rekurensi T(n) beserta syarat batas T(1) = Θ(1).</p>
 <h4>Poin bahasan</h4><ul><li>Tiga komponen rekurensi: biaya kerja di tingkat saat ini f(n), jumlah panggilan rekursif a, dan ukuran submasalah.</li><li>Bentuk pembagian T(n) = a·T(n/b) + f(n) vs pengurangan T(n) = a·T(n - c) + f(n).</li><li>Konvensi pengabaian lantai ⌊n/b⌋ dan langit-langit ⌈n/b⌉ dalam analisis asimtotik awal.</li></ul>
@@ -679,7 +679,7 @@
 </details>
 <details>
 <summary><h3>D. Rekurensi dengan Penjumlahan Riwayat Penuh (Full-History Recurrence)</h3></summary>
-<p><strong>Catatan:</strong> Memecahkan rekurensi.</p>
+<p><strong>Catatan:</strong> Memecahkan rekurensi yang bergantung pada seluruh nilai sebelumnya T(0) + T(1) + ... + T(n-1), memakai teknik pengurangan T(n) - T(n-1).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menghilangkan operator sigma ∑ dari persamaan rekurensi riwayat penuh dengan mengurangkan persamaan untuk n dan (n - 1).</p>
 <h4>Poin bahasan</h4><ul><li>Contoh klasik: T(n) = 1 + ∑_{i=0}^{n-1} T(i) (menghasilkan pertumbuhan eksponensial 2ⁿ).</li><li>Contoh kasus rata-rata Quicksort: T(n) = c·n + (2/n) ∑_{k=0}^{n-1} T(k).</li><li>Langkah eliminasi sigma lewat selisih n·T(n) - (n-1)·T(n-1).</li></ul>
@@ -698,7 +698,7 @@
 <h4>Poin bahasan</h4><ul><li>Mengapa pohon rekursi mengasumsikan n = b^k (pangkat eksak b).</li><li>Dampak ⌈n/2⌉ ≤ n/2 + 1 pada rekurensi seperti T(n) = T(⌊n/2⌋) + T(⌈n/2⌉) + n.</li><li>Strategi membuktikan T(n) ≤ c·n log n - d·n agar suku +1 dari ⌈n/2⌉ tertelan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Asumsi kelancaran (smoothness) menyatakan bahwa untuk fungsi f(n) yang tumbuh secara wajar dan monoton, mengabaikan ⌊·⌋ dan ⌈·⌉ pada argumen rekursi tidak mengubah kelas asimtotik Θ hasil akhir.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Cari bentuk tertutup kandidat lewat pohon rekursi atau iterasi dengan asumsi n = b^k. 2. Terapkan metode substitusi (Subbab 9.B–9.C) memakai batas ⌈n/b⌉ &lt; n/b + 1. 3. Jika konstanta sisa +1 muncul, perkuat hipotesis induksi agar bukti tetap sah bagi semua n ∈ ℕ⁺.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada T(n) = T(⌊n/2⌋) + T(⌈n/2⌉) + n, pohon rekursi untuk n = 2^k memberi Θ(n log n). Pada induksi umum, gunakan hipotesis T(k) ≤ c·k log₂ k - d·k. Karena ⌈n/2⌉ ≤ (n+1)/2, substitusinya memberi tambahan ≤ c·log₂ n - d yang dapat diredam dengan memilih d cukup besar relatif atas c dan konstanta dasar. Latihan: Tunjukkan secara numerik bahwa untuk T(n) = 2T(⌊n/2⌋) + n dengan T(1) = 1, nilai T(10) = 34 tetap ≤ 2·10·log₂ 10 ≈ 66,44.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada T(n) = T(⌊n/2⌋) + T(⌈n/2⌉) + n, pohon rekursi untuk n = 2^k memberi Θ(n log n). Pada induksi umum, gunakan hipotesis T(k) ≤ c·k log₂ k - d·k. Karena ⌈n/2⌉ ≤ (n+1)/2, substitusinya memberi tambahan ≤ c·log₂ n - d yang dapat diredam dengan memilih d cukup besar relatif atas c dan konstanta dasar. Latihan: Tunjukkan secara numerik bahwa untuk T(n) = 2T(⌊n/2⌋) + n dengan T(1) = 1, nilai T(2) = 4, T(5) = 13, dan T(10) = 36 tetap ≤ 2·10·log₂ 10 ≈ 66,44.</p>
 <h4>Batas Cakupan</h4><p>Tak membahas bukti lengkap Teorema Akra-Bazzi untuk fungsi tidak mulus.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan menyatukan pohon rekursi (Bab 10) dan substitusi (Bab 9) sebagai persiapan formal menuju Teorema Master pada Bab 11. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022), §4.6; Sedgewick &amp; Flajolet, Analysis of Algorithms Ed. 2 (2013), Bab 2.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan hasil pohon rekursi untuk n = 2^k lalu langsung mengklaim hal yang sama berlaku bagi fungsi berosilasi atau tak monoton tanpa memeriksa kondisi kelancaran.</p>
@@ -722,7 +722,7 @@
 </details>
 <details>
 <summary><h3>B. Kasus 1 Teorema Master: Dominasi Daun (Polinomial Lebih Kecil)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa syarat 'polinomial lebih kecil' f(n) = O(n^(log_b a - ε)).</p>
+<p><strong>Catatan:</strong> Memeriksa syarat 'polinomial lebih kecil' f(n) = O(n^(log_b a - ε)) yang membuat biaya total pohon didominasi oleh tingkat daun Θ(n^(log_b a)).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan berlakunya Kasus 1 dengan menentukan konstanta ε &gt; 0 dan menyimpulkan T(n) = Θ(n^(log_b a)).</p>
 <h4>Poin bahasan</h4><ul><li>Syarat resmi Kasus 1: ∃ konstanta ε &gt; 0 sedemikian sehingga f(n) = O(n^(log_b a - ε)).</li><li>Mengapa selisih faktor polinomial n^ε wajib ada (sekadar f(n) = o(n^(log_b a)) tidak cukup!).</li><li>Kesimpulan langsung: T(n) = Θ(n^(log_b a)).</li></ul>
@@ -735,7 +735,7 @@
 </details>
 <details>
 <summary><h3>C. Kasus 2 Teorema Master (Termasuk Perluasan Faktor Logaritmik CLRS Ed. 4)</h3></summary>
-<p><strong>Catatan:</strong> Membahas Kasus 2 standar f(n) = Θ(n^(log_b a)) serta versi umum di CLRS Edisi ke-4.</p>
+<p><strong>Catatan:</strong> Membahas Kasus 2 standar f(n) = Θ(n^(log_b a)) serta versi umum di CLRS Edisi ke-4 yang menangani faktor pengali log^k n untuk k ≥ 0.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menyelesaikan rekurensi seimbang yang mengandung faktor log^k n dengan menaikkan pangkat logaritma menjadi log^(k+1) n.</p>
 <h4>Poin bahasan</h4><ul><li>Kasus 2 klasik (k = 0): f(n) = Θ(n^(log_b a)) menghasilkan T(n) = Θ(n^(log_b a) · log n).</li><li>Perluasan CLRS Ed. 4: jika f(n) = Θ(n^(log_b a) · log^k n) dengan k ≥ 0, maka T(n) = Θ(n^(log_b a) · log^(k+1) n).</li><li>Penjelasan intuitif: setiap dari log_b n tingkat menyumbang biaya setara Θ(n^(log_b a) · log^k n).</li></ul>
@@ -791,7 +791,7 @@
 </details>
 <details>
 <summary><h3>B. Metode Agregat pada Operasi Stack dengan MULTIPOP(S, k)</h3></summary>
-<p><strong>Catatan:</strong> Menganalisis tumpukan.</p>
+<p><strong>Catatan:</strong> Menganalisis tumpukan yang mendukung PUSH, POP, dan MULTIPOP(S, k) untuk membuktikan biaya total barisan n operasi hanyalah O(n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan bahwa meskipun satu MULTIPOP(S, k) berbiaya O(n), barisan sembarang n operasi PUSH/POP/MULTIPOP hanya berbiaya total O(n) atau O(1) teramortisasi.</p>
 <h4>Poin bahasan</h4><ul><li>Operasi PUSH(S, x) dan POP(S) berbiaya 1; MULTIPOP(S, k) memanggil POP sebanyak min(k, |S|) kali.</li><li>Analisis naif: n operasi × biaya terburuk O(n) = O(n²).</li><li>Analisis agregat: setiap elemen yang masuk lewat PUSH hanya dapat di-POP paling banyak satu kali.</li></ul>
@@ -899,7 +899,7 @@
 </details>
 <details>
 <summary><h3>E. Panduan Memilih Metode Agregat, Akuntansi, atau Potensial</h3></summary>
-<p><strong>Catatan:</strong> Mengulas kelebihan ketiga teknik analisis teramortisasi dan menyajikan pohon keputusan praktis untuk memilih metode.</p>
+<p><strong>Catatan:</strong> Mengulas kelebihan ketiga teknik analisis teramortisasi dan menyajikan pohon keputusan praktis untuk memilih metode yang paling efisien.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memilih metode analisis teramortisasi yang paling ringkas dan aman sesuai karakteristik barisan operasi struktur data.</p>
 <h4>Poin bahasan</h4><ul><li>Metode Agregat: terbaik bila semua operasi sejenis atau ada satu jumlah global yang jelas.</li><li>Metode Akuntansi: terbaik bila kredit melekat alami pada objek/item fisik di struktur data.</li><li>Metode Potensial: terbaik untuk operasi campuran dengan banyak jenis transisi keadaan dan ambang batas.</li></ul>
@@ -985,7 +985,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah kompleksitas algoritma pencarian dan pengurutan klasik, membuktikan batas bawah Ω(n log n) pohon keputusan, serta menganalisis pengurutan non-perbandingan.</p>
 <details>
 <summary><h3>A. Batas Bawah Pohon Keputusan Ω(n log n) untuk Pengurutan Perbandingan</h3></summary>
-<p><strong>Catatan:</strong> Membuktikan batas teoretis mendasar bahwa tidak ada algoritma pengurutan berbasis perbandingan.</p>
+<p><strong>Catatan:</strong> Membuktikan batas teoretis mendasar bahwa tidak ada algoritma pengurutan berbasis perbandingan yang dapat berjalan lebih cepat dari Ω(n log n) di kasus terburuk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menyusun bukti batas bawah pohon keputusan memakai jumlah permutasi n! dan aproksimasi Stirling.</p>
 <h4>Poin bahasan</h4><ul><li>Model pohon keputusan biner: simpul dalam = perbandingan a_i ≤ a_j; daun = salah satu dari n! permutasi.</li><li>Syarat tinggi pohon h agar dapat menampung seluruh daun: 2^h ≥ n!.</li><li>Penurunan h ≥ log₂(n!) = Ω(n log n) menggunakan Bab 5.C.</li></ul>
@@ -1037,7 +1037,7 @@
 </details>
 <details>
 <summary><h3>E. Binary Search Θ(log n) vs Interpolation Search O(log log n)</h3></summary>
-<p><strong>Catatan:</strong> Mengulas pencarian biner.</p>
+<p><strong>Catatan:</strong> Mengulas pencarian biner yang buta atas distribusi nilai dengan pencarian interpolasi yang memanfaatkan proporsi nilai pada data terdistribusi seragam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu membuktikan batas ketat pencarian biner Θ(log n) serta memahami kondisi tercapainya O(log log n) vs kasus terburuk Θ(n) pada Interpolation Search.</p>
 <h4>Poin bahasan</h4><ul><li>Binary Search: T(n) = T(n/2) + Θ(1) ⇒ worst/avg Θ(log n), best Θ(1), ruang iteratif O(1).</li><li>Batas bawah pencarian berbasis perbandingan pada larik terurut adalah Ω(log n).</li><li>Interpolation Search: pada distribusi seragam rata-rata O(log log n), tetapi pada distribusi eksponensial jatuh ke Θ(n).</li></ul>
@@ -1106,7 +1106,7 @@
 </details>
 <details>
 <summary><h3>E. Kompleksitas Ekspresi Reguler (Regex): NFA Linear vs Backtracking Eksponensial</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan fenomena Catastrophic Backtracking (ReDoS).</p>
+<p><strong>Catatan:</strong> Menjelaskan fenomena Catastrophic Backtracking (ReDoS) yang mengubah pencocokan regex dari O(n) pada mesin DFA/NFA menjadi O(2ⁿ) pada mesin backtracking.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengenali pola regex ambigu (seperti `(a+)+b`) yang memicu kompleksitas eksponensial O(2ⁿ) pada mesin regex backtracking (Python/JS/Java) dan cara menghindarinya.</p>
 <h4>Poin bahasan</h4><ul><li>Pendekatan mesin Thompson NFA/DFA: menjamin waktu pencocokan O(n·m) (atau O(n) setelah kompilasi DFA).</li><li>Pendekatan backtracking (PCRE, Python `re`, JS): mencoba setiap kombinasi pemecahan kuantifier bersarang saat gagal.</li><li>Pola berbahaya `(a+)+b` terhadap string `'aaaa...ac'`: ada 2^(n-1) cara memecah n huruf `'a'`, menyebabkan waktu O(2ⁿ).</li></ul>
@@ -1129,7 +1129,7 @@
 <h4>Poin bahasan</h4><ul><li>Contoh klasik: Insertion Sort (2n²) vs Merge Sort (50n log₂ n) — pada n &lt; 160, Insertion Sort menang!</li><li>Konsep algoritma galaktik (galactic algorithms) yang unggul secara asimtotik namun baru menang pada n &gt; 10¹⁰⁰.</li><li>Strategi hibrida di pustaka standar: beralih ke Insertion Sort saat ukuran sub-larik ≤ 16–32.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Titik impas (crossover point) n* ialah ukuran masukan terkecil di mana algoritma dengan kelas pertumbuhan asimtotik lebih rendah secara konsisten mengalahkan algoritma berkonstanta lebih kecil bagi semua n &gt; n*.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Modelkan biaya nyata kedua algoritma beserta konstanta dominannya: T₁(n) = c₁·g₁(n) dan T₂(n) = c₂·g₂(n). 2. Selesaikan persamaan T₁(n) = T₂(n) secara numerik atau aljabar untuk memperoleh n*. 3. Terapkan algoritma berkonstanta kecil untuk n ≤ n* dan algoritma asimtotik unggul untuk n &gt; n*.</p>
-<h4>Contoh &amp; latihan</h4><p>Misalkan Insertion Sort mengeksekusi T₁(n) = 2n² instruksi dan Merge Sort mengeksekusi T₂(n) = 40n log₂ n instruksi. Pada n = 32: T₁(32) = 2.048 sedangkan T₂(32) = 40·32·5 = 6.400 (Insertion Sort 3,1× lebih cepat!). Titik impas terjadi di sekitar n* ≈ 137 (2·137 ≈ 274 dan 40·log₂ 137 ≈ 284). Karena itu Timsort (Python/Java) memakai Insertion Sort untuk sub-blok n ≤ 32. Latihan: Tentukan titik impas n* antara algoritma A dengan T_A(n) = 100n·log₂ n dan algoritma B dengan T_B(n) = 0,5n².</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan Insertion Sort mengeksekusi T₁(n) = 2n² instruksi dan Merge Sort mengeksekusi T₂(n) = 40n log₂ n instruksi. Pada n = 32: T₁(32) = 2.048 sedangkan T₂(32) = 40·32·5 = 6.400 (Insertion Sort 3,1× lebih cepat!). Titik impas terjadi di sekitar n* ≈ 144 (2·144 = 288 dan 40·log₂ 144 ≈ 286,8). Karena itu Timsort (Python/Java) memakai Insertion Sort untuk sub-blok n ≤ 32. Latihan: Tentukan titik impas n* antara algoritma A dengan T_A(n) = 100n·log₂ n dan algoritma B dengan T_B(n) = 0,5n².</p>
 <h4>Batas Cakupan</h4><p>Tak membahas algoritma perkalian matriks Coppersmith-Winograd secara rinci.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan motivasi empiris Bab 1.E dan perbandingan algoritma Bab 15.B ke rekayasa pustaka standar modern. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022), §1.2 &amp; §2.3; Skiena, Algorithm Design Manual Ed. 3 (2020), §2.2.</p>
 <h4>Kesalahan umum</h4><p>Membuang algoritma O(n²) untuk potongan data berukuran n = 10 elemen di dalam loop dalam dan menggantinya dengan struktur data kompleks ber-overhead besar.</p>
@@ -1162,7 +1162,7 @@
 </details>
 <details>
 <summary><h3>D. Dampak Branch Prediction dan Overhead Alokasi Memori Dinamis</h3></summary>
-<p><strong>Catatan:</strong> Menunjukkan bagaimana cabang bersyarat.</p>
+<p><strong>Catatan:</strong> Menunjukkan bagaimana cabang bersyarat yang tak terprediksi dan ribuan panggilan `malloc`/`new` di dalam loop dalam memperlambat program secara drastis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengenali biaya misprediksi cabang (branch misprediction) serta overhead alokasi objek berulang di dalam inner loop.</p>
 <h4>Poin bahasan</h4><ul><li>Pipeline CPU modern (14–20 tahap): salah tebak `if` membuang seluruh instruksi ter-pipeline (~15–20 siklus penalti).</li><li>Fenomena klasik StackOverflow: memproses larik terurut dengan `if (A[i] &gt;= 128)` jauh lebih cepat dari larik acak.</li><li>Overhead alokasi heap (`malloc`/`new`/GC): pre-alokasi kapasitas awal (`reserve`/`ArrayList(n)`) menghilangkan realokasi dan tekanan GC.</li></ul>
@@ -1198,7 +1198,7 @@
 <h4>Poin bahasan</h4><ul><li>Invarian monotonisitas: pointer `left` dan `right` hanya bergerak maju (tidak pernah mundur).</li><li>Setiap elemen maksimal disentuh 2 kali (1× masuk lewat `right`, 1× keluar lewat `left`) ⇒ total ≤ 2n langkah = Θ(n).</li><li>Contoh klasik: panjang sub-larik terpendek berjumlah ≥ S dan substring terpanjang tanpa karakter berulang.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Sliding Window ialah teknik menjaga rentang indeks [left..right] yang memenuhi syarat tertentu dengan menggeser `right` untuk memperluas dan `left` untuk menyusutkan jendela secara monoton.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi batas maksimum pergerakan pointer `right` (maks n kali). 2. Identifikasi batas maksimum pergerakan pointer `left` (maks n kali, tak pernah melewati `right` maupun mundur). 3. Jumlahkan total iterasi loop luar + loop dalam ≤ 2n = Θ(n) meski ada `while` di dalam `for`.</p>
-<h4>Contoh &amp; latihan</h4><p>Mencari panjang minimal sub-larik positif berjumlah ≥ 15 pada [2, 3, 1, 2, 4, 3]: `right` maju dari 0 ke 5 (6 langkah) dan di dalamnya loop `while (sum &gt;= 15)` memajukan `left` secara total hanya dari 0 ke 4 (4 langkah). Total eksekusi `while` di seluruh program hanyalah 4 kali, bukan 6 × 6 = 36 kali, sehingga kompleksitasnya Θ(n) waktu dan Θ(1) ruang. Latihan: Analisis jumlah langkah tepat loop luar + dalam pada masalah 'Container With Most Water' dengan dua pointer dari ujung kiri dan kanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Mencari panjang minimal sub-larik positif berjumlah ≥ 7 pada [2, 3, 1, 2, 4, 3]: `right` maju dari 0 ke 5 (6 langkah) dan di dalamnya loop `while (sum &gt;= 7)` memajukan `left` secara total hanya dari 0 ke 5 (5 langkah, memberi panjang minimal 2 pada [4, 3]). Total eksekusi `while` di seluruh program hanyalah 5 kali, bukan 6 × 6 = 36 kali, sehingga kompleksitasnya Θ(n) waktu dan Θ(1) ruang. Latihan: Analisis jumlah langkah tepat loop luar + dalam pada masalah 'Container With Most Water' dengan dua pointer dari ujung kiri dan kanan.</p>
 <h4>Batas Cakupan</h4><p>Pola ini mensyaratkan sifat monoton (misal bilangan non-negatif untuk jumlah ≥ S); jika ada bilangan negatif, perlu prefix sum + deque/hash.</p>
 <h4>Keterkaitan</h4><p>Menerapkan ide amortisasi (Bab 12) dan penghapusan syarat redundan pada struktur kontrol (Bab 8.E). Sumber: Gayle Laakmann McDowell, Cracking the Coding Interview, Ed. 6 (2015), Bab 6; Halim, Halim, &amp; Effendy, Competitive Programming 4, Book 1 (2020), §2.2.</p>
 <h4>Kesalahan umum</h4><p>Melihat adanya `while` di dalam loop `for` pada Sliding Window lalu langsung melaporkan kompleksitasnya O(n²).</p>
@@ -1218,7 +1218,7 @@
 </details>
 <details>
 <summary><h3>C. Menghindari Jebakan Kompleksitas Tersembunyi pada Fungsi Pustaka Bawaan</h3></summary>
-<p><strong>Catatan:</strong> Mengungkap operasi satu baris di Python, Java, dan C++.</p>
+<p><strong>Catatan:</strong> Mengungkap operasi satu baris di Python, Java, dan C++ yang tampak O(1) tetapi diam-diam berbiaya O(n) atau O(k) saat dipanggil di dalam loop.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengaudit satu baris kode tingkat tinggi untuk mendeteksi operasi tersembunyi seperti array slicing, copy-by-value, dan pengecekan keanggotaan linear.</p>
 <h4>Poin bahasan</h4><ul><li>Pemotongan larik `arr[a:b]` (Python/Go/JS slice): menyalin k = b - a elemen ⇒ O(k), bukan O(1)!</li><li>Operator `x in list` (Python) vs `x in set`: O(n) linear vs O(1) rata-rata.</li><li>Pengiriman vektor/string by-value di C++ (tanpa `&amp;`) ke fungsi rekursif ⇒ menyalin O(n) di tiap panggilan!</li></ul>
@@ -1231,7 +1231,7 @@
 </details>
 <details>
 <summary><h3>D. Analisis Algoritma Multi-Tahap dan Gabungan Parameter (N, K, M, L)</h3></summary>
-<p><strong>Catatan:</strong> Melatih ketelitian menggabungkan kompleksitas algoritma.</p>
+<p><strong>Catatan:</strong> Melatih ketelitian menggabungkan kompleksitas algoritma yang terdiri dari beberapa tahap berurutan dengan banyak parameter masukan berbeda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menyederhanakan ekspresi multi-tahap dengan mempertahankan seluruh variabel bebas yang tidak saling mendominasi secara pasti.</p>
 <h4>Poin bahasan</h4><ul><li>Studi kasus: mengelompokkan N kata sepanjang rata-rata L karakter ke dalam anagram menggunakan pengurutan per kata.</li><li>Tahap 1: mengurutkan tiap kata O(L log L) × N kata = O(N·L log L); tahap 2: memasukkan ke Hash Map O(N·L).</li><li>Jika N buah kata juga diurutkan antar-kata (O(N log N) perbandingan × O(L) panjang kata): total O(N·L·(log L + log N)).</li></ul>
