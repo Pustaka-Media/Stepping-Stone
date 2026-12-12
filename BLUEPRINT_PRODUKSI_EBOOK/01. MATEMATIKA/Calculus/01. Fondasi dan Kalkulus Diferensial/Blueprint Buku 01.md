@@ -54,11 +54,11 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali galat klasifikasi paling sering: menyamakan ℚ dengan ℝ serta mengira desimal tak berhenti selalu irasional.</p>
 <h4>Poin bahasan</h4><p>Diagnosis √2 dan π sebagai titik di luar ℚ; Pembedaan desimal berulang (rasional) vs tak berulang (irasional); Akibat galat pembulatan √2.</p>
-<h4>Definisi &amp; notasi</h4><p>Nilai mutlak |x| adalah jarak x dari nol, bernilai x bila x ≥ 0 dan bernilai −x bila x &lt; 0.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa tanda x sebelum melepas akar: √((−3)²) = √9 = 3 = |−3| dan bukan −3; hanya bila x dipastikan ≥ 0 barulah √(x²) = x.</p>
+<h4>Definisi &amp; notasi</h4><p>Desimal berulang adalah bilangan rasional dengan blok digit berulang tetap (mis. 0,2727... = 0,27̅); desimal tak berulang seperti √2 tidak dapat ditulis p/q.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk mengubah desimal berulang dengan k digit periode ke pecahan p/q, misalkan x = 0,2727..., kalikan 10ᵏx = 27,2727..., lalu kurangkan (10ᵏ − 1)x = 27 sehingga x = 27/99 = 3/11.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Bilangan 0,142857142857... berulang dengan periode 6 sehingga sama dengan 1/7 ∈ ℚ, sedangkan 1,4142135... (√2) tak berulang sehingga bukan ℚ; aproksimasi 1,414 hanya hampiran rasional. Latihan: nyatakan 0,272727... sebagai pecahan p/q untuk membuktikan keanggotaannya di ℚ.</p>
 <h4>Batas Cakupan</h4><p>Penyajian contoh salah, penjelasan sebab galat, lalu perbaikan langkah yang benar; tanpa bukti formal ketidakrasionalan bilangan.</p>
-<h4>Keterkaitan</h4><p>Bab 4 buku ini mengulang syarat tanda saat menyederhanakan radikal dan Bab 18 buku ini menulis ulang |x| sebagai fungsi sepotong, sedangkan sifat |x| pada grafik dibahas di Buku 02 Bab 13. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.1 bilangan real dan garis bilangan; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.1 bilangan real dan himpunan bagiannya.</p>
+<h4>Keterkaitan</h4><p>Bab 4 buku ini membahas penyederhanaan radikal seperti √2 dan Bab 29 mendalami representasi deret tak hingga bagi desimal berulang. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.1 bilangan real dan garis bilangan; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.1 bilangan real dan himpunan bagiannya.</p>
 </details>
 </details>
 <details>
@@ -200,7 +200,7 @@
 <h4>Poin bahasan</h4><p>Aturan √(ab) = √a · √b untuk a, b ≥ 0; Pengeluaran faktor kuadrat sempurna; Penyatuan dua akar menjadi satu; Syarat x ≥ 0 pada √x.</p>
 <h4>Definisi &amp; notasi</h4><p>Faktor kuadrat sempurna adalah bilangan atau ekspresi yang merupakan kuadrat dari bentuk lain, misalnya 4, 9, atau x².</p>
 <h4>Rumus &amp; prosedur</h4><p>Faktorkan isi akar menjadi kuadrat sempurna kali sisanya: √72 = √(36 · 2) = 6√2; untuk peubah, √(x⁴y²) = x²|y| karena x⁴ dan y² selalu nonnegatif.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Sederhanakan √(50x³): tulis √(25x² · 2x) = 5|x|√(2x), dan bila soal menjamin x ≥ 0 hasilnya menjadi 5x√(2x) tanpa tanda nilai mutlak. Latihan: sederhanakan √(72x⁵) dengan menuliskan syarat tanda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sederhanakan √(50x²y³) dengan y ≥ 0: tulis √(25x²y² · 2y) = 5|x|y√(2y) karena x boleh negatif, sedangkan √(50x³) mensyaratkan x ≥ 0 sejak awal sehingga hasilnya langsung 5x√(2x). Latihan: sederhanakan √(72x⁴y³) dengan y ≥ 0.</p>
 <h4>Batas Cakupan</h4><p>Prosedur faktorisasi isi akar disertai contoh dengan peubah, termasuk penulisan hasil memakai nilai mutlak ketika tanda peubah tidak diketahui.</p>
 <h4>Keterkaitan</h4><p>Bab 1 buku ini sudah memperkenalkan galat √(x²) = x dan Bab 23 memakai konjugat akar pada hasil bagi beda hingga, sedangkan bentuk akar dalam geometri ruang muncul di Buku 15 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.2 eksponen dan bentuk akar; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.3 radikal dan eksponen rasional.</p>
 </details>
@@ -245,7 +245,7 @@
 <summary><h3>A. Suku, koefisien, derajat, dan bentuk umum polinomial</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu mengenali struktur polinomial satu peubah, menyebut derajat serta koefisien utamanya, dan membedakan polinomial dari ekspresi rasional.</p>
-<h4>Poin bahasan</h4><p>Bentuk umum P(x) = aₙxⁿ + a₁x + a₀ dengan n bulat tak negatif; Pengertian derajat dan koefisien utama; Suku konstan; Polinomial monik.</p>
+<h4>Poin bahasan</h4><p>Bentuk umum P(x) = aₙxⁿ + ⋯ + a₁x + a₀ dengan n bulat tak negatif; Pengertian derajat dan koefisien utama; Suku konstan; Polinomial monik.</p>
 <h4>Definisi &amp; notasi</h4><p>Polinomial satu peubah adalah jumlah berhingga suku berbentuk aₖxᵏ dengan k bilangan bulat tak negatif.</p>
 <h4>Rumus &amp; prosedur</h4><p>Susun polinomial menurut pangkat menurun, baca derajat dari suku pertama yang koefisiennya tak nol, dan baca konstanta dari suku yang tidak memuat peubah.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada P(x) = 4x⁵ − 2x³ + 7x − 1 derajatnya 5, koefisien utamanya 4, koefisien x² bernilai 0 karena sukunya tidak muncul, dan suku konstannya −1. Latihan: sebutkan derajat, koefisien utama, dan koefisien x² pada 3x⁴ − x² + 5.</p>
@@ -410,7 +410,7 @@
 <h4>Poin bahasan</h4><p>Perbandingan (x² − 1)/(x − 1) dengan x + 1 pada x = 1; Akibat galat pada grafik dan pada evaluasi numerik.</p>
 <h4>Definisi &amp; notasi</h4><p>Dua fungsi disebut sama bila domainnya identik dan nilainya identik pada setiap anggota domain.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan domain ekspresi asal lebih dulu, lakukan pembatalan faktor, lalu tuliskan kembali domain asal pada hasil dan periksa dengan mengevaluasi titik yang dikecualikan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada pecahan (x + 2)/x, pembatalan suku penjumlahan x menjadi 1 + 2 = 3 keliru karena pada x = 2 nilainya (2 + 2)/2 = 2, bukan 3; hanya faktor perkalian seperti 2(x + 2)/(2x) = (x + 2)/x untuk x ≠ 0 yang sah dicoret. Latihan: uji dengan x = 3 mengapa (x² + 4)/x² ≠ 5.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Ekspresi f(x) = (x² − 1)/(x − 1) hanya sama dengan g(x) = x + 1 untuk x ≠ 1 karena f(1) tak terdefinisi (penyebut 0), sedangkan g(1) = 2. Latihan: tuliskan syarat domain untuk penyederhanaan (x² − 25)/(x − 5) = x + 5 dan uji pada x = 5.</p>
 <h4>Batas Cakupan</h4><p>Satu contoh penuh yang memperlihatkan selisih domain, diikuti prosedur pemeriksaan yang dapat diulang pada bentuk rasional lain.</p>
 <h4>Keterkaitan</h4><p>Bab 3 buku ini menetapkan titik yang dikecualikan lewat analisis tanda dan lubang grafik akibat pembatalan dibahas tuntas pada Bab 21 buku ini, sedangkan diskontinuitas terhapuskan diklasifikasikan di Buku 03 Bab 9. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.4 ekspresi rasional; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.6 pecahan aljabar rasional dan domain.</p>
 </details>
@@ -486,7 +486,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan persamaan dengan bentuk standar untuk membaca h, k, dan r; perhatikan tanda karena (x + 3)² berarti h = −3 dan bukan 3.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Lingkaran (x − 2)² + (y + 5)² = 16 berpusat di (2, −5) dengan r = 4, dan titik (2, −1) terletak tepat padanya karena 0² + 4² = 16. Latihan: sebutkan pusat dan jari-jari (x + 1)² + (y − 4)² = 9.</p>
 <h4>Batas Cakupan</h4><p>Pembacaan unsur langsung dari persamaan dan penulisan persamaan dari unsur yang diketahui, disertai tiga contoh yang dikerjakan dua arah.</p>
-<h4>Keterkaitan</h4><p>Bab 8 buku ini menyediakan rumus jarak yang menjadi asal bentuk standar ini, Bab 12 memakainya untuk memisahkan lingkaran menjadi dua cabang fungsi, dan cakram lingkaran sebagai unsur volume benda putar dibahas di Buku 13 Bab 2. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola dalam bentuk standar.</p>
+<h4>Keterkaitan</h4><p>Bab 8 buku ini menyediakan rumus jarak yang menjadi asal bentuk standar ini, Bab 12 memakainya untuk memisahkan lingkaran menjadi dua cabang fungsi, dan cakram lingkaran sebagai unsur volume benda putar dibahas di Buku 13 Bab 2. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.1 persamaan lingkaran dan Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola.</p>
 </details>
 <details>
 <summary><h3>B. Melengkapkan kuadrat untuk mengubah bentuk umum ke standar</h3></summary>
@@ -497,7 +497,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kelompokkan suku x dan y, tambahkan (D/2)² serta (E/2)² pada kedua ruas, tulis sebagai jumlah dua kuadrat, lalu baca pusat dan jari-jari dari nilai ruas kanan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: x² + y² − 6x + 4y − 12 = 0 menjadi (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25 sehingga pusatnya (3, −2) dan jari-jarinya 5. Latihan: ubah x² + y² + 4x − 6y − 3 = 0 menjadi bentuk standar.</p>
 <h4>Batas Cakupan</h4><p>Prosedur lima langkah pada dua contoh, termasuk kasus koefisien x² dan y² bukan satu yang menuntut pembagian seluruh persamaan lebih dulu.</p>
-<h4>Keterkaitan</h4><p>Bab 6 buku ini menyediakan pola kuadrat sempurna yang dipakai di sini, Bab 10 buku ini menyelesaikan bentuk standar kurva kuadrat lain dengan cara yang sama, sedangkan pelengkapan kuadrat pada persamaan bola dipakai di Buku 15 Bab 2. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola dalam bentuk standar.</p>
+<h4>Keterkaitan</h4><p>Bab 6 buku ini menyediakan pola kuadrat sempurna yang dipakai di sini, Bab 10 buku ini menyelesaikan bentuk standar kurva kuadrat lain dengan cara yang sama, sedangkan pelengkapan kuadrat pada persamaan bola dipakai di Buku 15 Bab 2. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.1 persamaan lingkaran dan Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola.</p>
 </details>
 <details>
 <summary><h3>C. Syarat singgung lewat substitusi dan diskriminan nol</h3></summary>
@@ -508,7 +508,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Substitusi garis ke lingkaran, kumpulkan suku menjadi kuadrat dalam x, hitung D sebagai fungsi parameter, lalu selesaikan D = 0 untuk memperoleh nilai parameter itu.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Garis y = x + c menyinggung x² + y² = 8 bila substitusi memberi 2x² + 2cx + c² − 8 = 0 dengan D = 4c² − 8(c² − 8) = 64 − 4c² = 0 sehingga c = ±4. Latihan: tentukan syarat c agar y = x + c menyinggung x² + y² = 16.</p>
 <h4>Batas Cakupan</h4><p>Prosedur penuh pada dua contoh, termasuk penentuan persamaan garis singgung yang kemiringannya sudah diketahui lebih dulu.</p>
-<h4>Keterkaitan</h4><p>Bab 3 buku ini memakai diskriminan untuk membaca banyaknya akar, dan garis singgung kurva umum yang diperoleh lewat turunan dibahas di Buku 04 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola dalam bentuk standar.</p>
+<h4>Keterkaitan</h4><p>Bab 3 buku ini memakai diskriminan untuk membaca banyaknya akar, dan garis singgung kurva umum yang diperoleh lewat turunan dibahas di Buku 04 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.1 persamaan lingkaran dan Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola.</p>
 </details>
 <details>
 <summary><h3>D. Parabola bukaan vertikal dan horizontal</h3></summary>
@@ -519,7 +519,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kenali peubah berpangkat dua, susun menjadi kuadrat sempurna yang sama dengan suku linear, sesuaikan koefisiennya menjadi 4p kali peubah lain, lalu baca nilai p.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Persamaan y = x² − 4x + 3 ditulis ulang menjadi (x − 2)² = y + 1 sehingga puncaknya (2, −1) dan 4p = 1 memberi p = 1/4 dengan fokus di (2, −3/4). Latihan: tentukan puncak dan arah bukaan y = x² − 6x + 5.</p>
 <h4>Batas Cakupan</h4><p>Kedua bentuk dibandingkan lewat contoh, termasuk penentuan fokus dan direktriks tanpa menurunkan definisi tempat kedudukan titik.</p>
-<h4>Keterkaitan</h4><p>Bab 12 buku ini menetapkan bahwa hanya parabola bukaan vertikal yang merupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di Buku 40 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola dalam bentuk standar.</p>
+<h4>Keterkaitan</h4><p>Bab 12 buku ini menetapkan bahwa hanya parabola bukaan vertikal yang merupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di Buku 40 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.1 persamaan lingkaran dan Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola.</p>
 </details>
 <details>
 <summary><h3>E. Kasus batas: keliru membaca koefisien saat melengkapkan kuadrat</h3></summary>
@@ -530,7 +530,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Keluarkan koefisien pengali lebih dulu, lengkapi kuadrat di dalam kurung, kalikan kembali dengan koefisien itu, lalu pindahkan konstanta koreksi ke ruas berlawanan dengan tanda yang benar.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 2x² + 8x + y² − 4y = 4 pengelompokan memberi 2(x + 2)² − 8 + (y − 2)² − 4 = 4 sehingga 2(x + 2)² + (y − 2)² = 16 yang ternyata elips, bukan lingkaran. Latihan: temukan kekeliruan pada x² + y² + 2x = 4 yang ditulis sebagai (x + 1)² + y² = 4.</p>
 <h4>Batas Cakupan</h4><p>Dua contoh salah yang dikoreksi langkah demi langkah, ditutup prosedur periksa tiga langkah yang dapat dipakai pada kurva kuadrat mana pun.</p>
-<h4>Keterkaitan</h4><p>Bab 4 buku ini melatih hukum pangkat yang dipakai pada pengkuadratan, Bab 10 memakai hasil pelengkapan yang sama untuk elips dan hiperbola, pemeriksaan bentuk kurva dari persamaannya dikerjakan di Buku 06 Bab 4, dan klasifikasi kurva kuadrat lewat invarian dirujuk ke berkas Geometri Buku 07. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola dalam bentuk standar.</p>
+<h4>Keterkaitan</h4><p>Bab 4 buku ini melatih hukum pangkat yang dipakai pada pengkuadratan, Bab 10 memakai hasil pelengkapan yang sama untuk elips dan hiperbola, pemeriksaan bentuk kurva dari persamaannya dikerjakan di Buku 06 Bab 4, dan klasifikasi kurva kuadrat lewat invarian dirujuk ke berkas Geometri Buku 07. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9 lingkaran dan §11.1 parabola; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.1 persamaan lingkaran dan Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.3 parabola.</p>
 </details>
 </details>
 <details>
@@ -720,7 +720,7 @@
 <h4>Poin bahasan</h4><p>Definisi (f + g)(x), (f − g)(x), (fg)(x), dan (f/g)(x); Domain sebagai irisan; Syarat tambahan g(x) ≠ 0 pada hasil bagi.</p>
 <h4>Definisi &amp; notasi</h4><p>Operasi aljabar fungsi adalah pembentukan fungsi baru dengan menjumlahkan, mengurangkan, mengalikan, atau membagi nilai kedua fungsi pada masukan yang sama.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung nilai kedua fungsi pada masukan yang sama, lakukan operasi yang diminta, lalu tentukan domain sebagai irisan domain asal dikurangi titik yang membuat penyebut nol.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √x dan g(x) = 1/(x − 2), hasil bagi (f/g)(x) = √x(x − 2) memiliki domain [0, 2) ∪ (2, ∞) karena akar mensyaratkan x ≥ 0 dan domain f mensyaratkan x ≥ 0 dan domain g mensyaratkan x ≠ 2 (meski bentuk akhirnya tidak lagi memuat penyebut x − 2). Latihan: tentukan (f − g)(x) beserta domainnya bila f(x) = √x dan g(x) = x − 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √x dan g(x) = 1/(x − 2), hasil bagi (f/g)(x) = √x(x − 2) memiliki domain [0, 2) ∪ (2, ∞) karena domain f mensyaratkan x ≥ 0 dan domain g mensyaratkan x ≠ 2 (meski bentuk akhirnya tidak lagi memuat penyebut x − 2). Latihan: tentukan (f − g)(x) beserta domainnya bila f(x) = √x dan g(x) = x − 4.</p>
 <h4>Batas Cakupan</h4><p>Keempat operasi dikerjakan pada pasangan fungsi konkret disertai penentuan domain masing-masing dalam notasi interval.</p>
 <h4>Keterkaitan</h4><p>Bab 7 buku ini melatih operasi pecahan yang menjadi dasar hasil bagi fungsi, dan aritmetika fungsi yang sama dipakai saat menurunkan aturan hasil kali di Buku 04 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §2.7 operasi aljabar dan komposisi fungsi; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §3.4 komposisi dan dekomposisi fungsi.</p>
 </details>
@@ -823,7 +823,7 @@
 <h4>Poin bahasan</h4><p>Makna grafik −f(x) dan f(−x); Contoh fungsi yang memenuhi salah satu tetapi tidak keduanya; Akibat galat pada kesimpulan keganjilan.</p>
 <h4>Definisi &amp; notasi</h4><p>Bentuk −f(x) mengubah tanda seluruh nilai fungsi sehingga grafiknya tercermin terhadap sumbu x.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung kedua bentuk secara terpisah untuk satu fungsi, bandingkan hasilnya, lalu simpulkan apakah fungsi itu ganjil, genap, atau keduanya tidak.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² + x diperoleh f(−x) = x² − x dan −f(x) = −x² − x; pada x = 2, f(2) = 6, f(−2) = 2, dan −f(2) = −6 sehingga tidak genap dan tidak ganjil. Latihan: bandingkan f(−x) dan −f(x) untuk f(x) = x² + x.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² + x diperoleh f(−x) = x² − x dan −f(x) = −x² − x; pada x = 2, f(2) = 6, f(−2) = 2, dan −f(2) = −6 sehingga tidak genap dan tidak ganjil. Latihan: bandingkan f(−x) dan −f(x) untuk f(x) = x³ + 2x² pada x = 1.</p>
 <h4>Batas Cakupan</h4><p>Perbandingan dua bentuk pada tiga fungsi konkret disertai kesimpulan grafik masing-masing, ditutup prosedur periksa dua langkah.</p>
 <h4>Keterkaitan</h4><p>Bab 20 buku ini memakai hasil pencerminan untuk memperkirakan bentuk grafik, dan penelusuran efek transformasi secara sistematis dibahas di Buku 02 Bab 13. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §2.6 simetri genap-ganjil dan §5.3 fungsi periodik; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §3.5 simetri fungsi dan §8.1 periodisitas.</p>
 </details>
@@ -1424,7 +1424,7 @@
 <h4>Poin bahasan</h4><p>Sepuluh butir kemampuan yang harus dikuasai tanpa melihat catatan; Cara menguji diri pada tiap butir.</p>
 <h4>Definisi &amp; notasi</h4><p>Daftar periksa adalah senarai kemampuan yang diuji dengan soal kecil, bukan dengan membaca ulang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pertama kerjakan satu soal kecil untuk tiap butir tanpa catatan, lalu tandai butir yang gagal, kemudian ulangi bab yang ditunjuk, misalnya butir domain fungsi menunjuk Bab 11.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: butir menyederhanakan akar diuji dengan √(72x⁵) dan menunjuk Bab 4 bila gagal, sedangkan butir menentukan domain diuji dengan (x + 1)/(x² − 4) dan menunjuk Bab 7. Latihan: uji butir jarak dua titik dan persamaan garis tegak lurus dan periksa hasil 3x + 7 = 1 dengan substitusi balik.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: butir menyederhanakan akar diuji dengan √(72x⁵) dan menunjuk Bab 4 bila gagal, sedangkan butir menentukan domain diuji dengan (x + 1)/(x² − 4) dan menunjuk Bab 7. Latihan: uji butir jarak antara (1, −2) dan (4, 2), persamaan garis melalui (2, 1) yang tegak lurus y = 2x − 3, serta periksa hasil 3x + 7 = 1 dengan substitusi balik.</p>
 <h4>Batas Cakupan</h4><p>Daftar periksa ini hanya menilai kesiapan memakai Buku 01; kemampuan menurunkan dan mengintegralkan dinilai pada Buku 04 dan Buku 09.</p>
 <h4>Keterkaitan</h4><p>Subbab ini menutup Bab 24 dan seluruh Buku 01, lalu menyerahkan pembaca ke Buku 02. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
