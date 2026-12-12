@@ -276,7 +276,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis m − M = −2,5 log₁₀[(10/d)²]. 2) Sederhanakan menjadi m − M = 5 log₁₀(d) − 5 (dengan d dalam parsec). 3) Balikkan rumus untuk mencari d = 10^((m − M + 5)/5) pc.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang Fomalhaut (A3V) memiliki m_V = +1,16 dan jarak paralaks d = 7,70 pc. Modulus jaraknya adalah 5 log₁₀(7,70) − 5 = 5(0,8865) − 5 = −0,57 mag, sehingga M_V = 1,16 − (−0,57) = +1,73 mag. Latihan: Turunkan bentuk modulus jarak jika jarak d dinyatakan di kiloparsec (kpc).</p>
+  <p>Contoh: Bintang Fomalhaut (A3V) memiliki m_V = +1,16 dan jarak paralaks d = 7,70 pc. Modulus jaraknya adalah 5 log₁₀(7,70) − 5 = 5(0,8865) − 5 = −0,57 mag, sehingga M_V = 1,16 − (−0,57) = +1,73 mag. Latihan: Turunkan bentuk modulus jarak jika jarak d dinyatakan dalam kiloparsec (kpc).</p>
   <h4>Batas Cakupan</h4>
   <p>Penurunan terbatas pada ruang tanpa serapan cahaya; ekstingsi ditambahkan pada Subbab 3.C.</p>
   <h4>Keterkaitan</h4>
@@ -443,7 +443,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan T_c dengan mencocokkan kemiringan kontinu di pita B dan V. 2) Bandingkan dengan T_eff yang diperoleh dari fluks bolometrik dan diameter sudut. 3) Catat penyimpangan akibat serapan garis dan batas ionisasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang kelas A0 seperti Vega, adanya lompatan serapan Balmer di 364,6 nm menekan fluks pita U relatif ke pita B, sehingga suhu warna di rentang U−B tampak lebih dingin daripada T_eff (~9.600 K); kemiringan di pita B−V memberi hasil lebih dekat. Latihan: Jelaskan mengapa penentuan suhu dari hanya satu pasang filter rentan menyimpang bila ada pita serapan molekul TiO.</p>
+  <p>Contoh: Pada T = 9.600 K (Vega), rasio Planck B_λ(365 nm)/B_λ(445 nm) = 1,264. Karena lompatan Balmer (364,6 nm) menekan pita U ~40% menjadi 0,758, pencocokan Planck dua warna memberi T_c ≈ 5.600 K (lebih dingin dari T_eff ≈ 9.600 K), sedangkan B−V lebih mendekati T_eff. Latihan: Jelaskan mengapa penentuan suhu dari hanya satu pasang filter rentan menyimpang bila ada pita serapan molekul TiO.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan atmosfer non-kelabu (non-grey atmosphere) secara numerik (milik Buku 13).</p>
   <h4>Keterkaitan</h4>
@@ -633,7 +633,7 @@
   <h4>Poin bahasan</h4>
   <p>Hukum Kirchhoff I–III, gradien suhu menurun ke luar di fotosfer, dan pembentukan garis serapan di λ resonansi atom.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Spektrum serapan terjadi ketika radiasi kontinu dari lapisan fotosfer di lebih panas melewati lapisan atmosfer luar yang lebih dingin, sehingga atom menyerap foton di λ tertentu.</p>
+  <p>Spektrum serapan terjadi ketika radiasi kontinu dari lapisan fotosfer bagian dalam yang lebih panas melewati lapisan atmosfer luar yang lebih dingin, sehingga atom menyerap foton di λ tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Identifikasi sumber kontinu (fotosfer bagian dalam yang rapat dan panas). 2) Identifikasi lapisan penyerap (fotosfer atas lebih dingin). 3) Tentukan panjang gelombang garis serapan dari selisih tingkat energi ΔE = hc/λ.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -697,7 +697,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung k_B T pada suhu bintang target. 2) Bandingkan ΔE unsur A dan unsur B ke k_B T. 3) Unsur dengan ΔE jauh lebih kecil daripada 10,2 eV tetap tereksitasi di bintang dingin (K–M).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Garis D natrium netral (Na I) di 589 nm muncul dari keadaan dasar ke tingkat tereksitasi hanya ΔE = 2,10 eV (atau eksitasi tingkat rendah lain 1–3 eV), sehingga di bintang kelas K (T = 4.000 K, k_B T = 0,345 eV), faktor eksponensialnya jauh lebih besar daripada tingkat n = 2 hidrogen (ΔE = 10,20 eV). Latihan: Hitung rasio faktor eksponensial exp(−2,10 / (k_B T)) ke exp(−10,20 / (k_B T)) pada T = 4.500 K.</p>
+  <p>Contoh: Garis D natrium netral (Na I) di 589 nm muncul dari keadaan dasar ke tingkat tereksitasi hanya ΔE = 2,10 eV (atau eksitasi tingkat rendah lain 1–3 eV), sehingga pada T = 4.000 K (k_B T = 0,345 eV), faktor eksponensial Na I bernilai exp(−2,10/0,345) = 2,27 × 10⁻³, sedangkan H n = 2 hanya exp(−10,20/0,345) = 1,44 × 10⁻¹³ (lebih besar ~1,57 × 10¹⁰ kali!). Latihan: Hitung rasio faktor eksponensial exp(−2,10 / (k_B T)) ke exp(−10,20 / (k_B T)) pada T = 4.500 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: perbandingan orde eksitasi termal; perhitungan fungsi partisi lengkap lintas semua level atom tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -844,7 +844,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Urutkan energi ionisasi: TiO (disosiasi ~5–7 eV), Fe I (7,9 eV), Ca II (11,9 eV), H I (13,6 eV), He I (24,6 eV), He II (54,4 eV). 2) Petakan suhu puncak tiap spesies. 3) Gunakan rasio dua spesies berdekatan (misal He II/He I atau Ca II/H) guna menentukan subkelas secara presisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kalsium netral memiliki χ_I = 6,11 eV dan Ca II memiliki χ_II = 11,87 eV. Di Matahari (5.772 K), sebagian besar kalsium berada pada tahap Ca II sehingga garis K (393,4 nm) dan H (396,8 nm) Ca II menjadi garis terkuat di spektrum optik Matahari, mengalahkan garis Balmer H I. Latihan: Pada bintang bersuhu 35.000 K, mengapa garis He II (λ = 468,6 nm) tampak jelas sementara garis Ca II menghilang?</p>
+  <p>Contoh: Untuk kalsium (χ_I = 6,113 eV; Z_I ≈ 1,32; Z_II ≈ 2,30) pada T = 5.772 K dan n_e = 6,0 × 10¹⁹ m⁻³, persamaan Saha memberi N_II/N_I ≈ 283, sehingga &gt;99,6% berupa Ca II dan garis K (393,4 nm) serta H (396,8 nm) mendominasi spektrum Matahari. Latihan: Pada bintang bersuhu 35.000 K, mengapa garis He II (λ = 468,6 nm) tampak jelas sementara garis Ca II menghilang?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: pemetaan spesies utama klasifikasi MK; analisis kelimpahan unsur (metallicity) rinci dibahas di Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -965,13 +965,13 @@
   <h4>Tujuan</h4>
   <p>Menyebutkan urutan O B A F G K M L T Y dan ciri spektrum utama pembeda kelas L, T, dan Y.</p>
   <h4>Poin bahasan</h4>
-  <p>Kelas L (1.300–2.400 K: TiO menghilang, muncul hidrida logam FeH/CrH dan logam alkali Na I/K I/Cs I), kelas T (500–1.300 K: pita metana CH₄ dan H₂O kuat), kelas Y (&lt;500 K: pita amonia NH₃).</p>
+  <p>Alasan pemilihan huruf L, T, dan Y (1999–2011) agar tidak bentrok dengan kelas lama (C, S, R, N, W), serta urutan suhu O–B–A–F–G–K–M–L–T–Y.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kelas L, T, dan Y adalah ekstensi klasifikasi spektral modern di bawah kelas M untuk mencakup bintang ber-massa sangat rendah di batas fusi hidrogen dan katai coklat.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kenali urutan lengkap modern: O–B–A–F–G–K–M–L–T–Y. 2) Petakan suhu dan ciri inframerah dekat: TiO (M) → FeH/CrH &amp; K I (L) → CH₄ (T) → NH₃ (Y).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang katai merah paling dingin yang masih membakar hidrogen stabil berada di batas M8V–L2V (~2.100–2.400 K). Pada suhu ~1.800 K (L5), oksida titanium mengembun menjadi butiran debu perovskit (CaTiO₃) sehingga pita TiO lenyap dari spektrum dan digantikan garis lebar kalium netral (K I) dan hidrida besi (FeH). Latihan: Molekul apa yang menjadi penciri utama transisi dari kelas L ke kelas T?</p>
+  <p>Contoh: Survei 2MASS/DENIS (akhir 1990-an) menemukan ratusan objek lebih dingin dari M9V (~2.400 K). Kirkpatrick memakai huruf tersisa yang bebas konflik: L (~1.300–2.400 K) dan T (~500–1.300 K), lalu Cushing menambah Y (&lt;500 K) dari data WISE (2011). Latihan: Mengapa huruf R, N, S, dan C tidak dipakai untuk perpanjangan urutan suhu di bawah kelas M?</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya bersifat pengenalan klasifikasi di ujung dingin; evolusi dan fisika interior katai coklat milik buku lanjutan.</p>
   <h4>Keterkaitan</h4>
@@ -1205,7 +1205,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa notasi MK tiap bintang. 2) Hitung M_V dari m_V dan jarak (jika A_V kecil). 3) Verifikasi apakah posisi (M_V, tipe MK) sesuai dengan kategori katai, raksasa, atau superraksasa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sirius A (A1V, m_V = −1,46, d = 2,64 pc) memiliki M_V = −1,46 − (5 log₁₀(2,64) − 5) = +1,43, sesuai untuk deret utama A1V (~25,4 L☉). Sebaliknya, Rigel (B8Ia, m_V = +0,13, d = 264 pc) memiliki M_V = 0,13 − (5 log₁₀(264) − 5) = 0,13 − 7,11 = −6,98 (~−7,0 sebelum koreksi ekstingsi kecil), tepat di wilayah superraksasa terang Ia (~89.500 L☉ bolometrik). Latihan: Bintang Vega (A0V) memiliki m_V = +0,03 dan d = 7,68 pc; hitung M_V Vega dan bandingkan dengan Sirius A.</p>
+  <p>Contoh: Alnitak Aa (O9.7Ib, m_V = +1,77, d = 387 pc, A_V ≈ 0,25) memiliki μ = 5 log₁₀(387) − 5 = 7,94 mag sehingga M_V = 1,77 − 7,94 − 0,25 = −6,42 (konsisten dengan superraksasa Ib). Sementara itu, Spica (B1III-IV, m_V = +0,97, d = 76,6 pc, A_V ≈ 0) memberi M_V = 0,97 − (5 log₁₀(76,6) − 5) = 0,97 − 4,42 = −3,45 (tepat di antara raksasa III dan subraksasa IV). Latihan: Hitung M_V Altair (A7V) jika m_V = +0,76 dan d = 5,13 pc (A_V = 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Memakai parameter komponen primer tunggal sebagai contoh ilustrasi tanpa membahas dinamika orbit sistem gandanya.</p>
   <h4>Keterkaitan</h4>
@@ -1292,7 +1292,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan kelas suhu (misal G5) terlebih dahulu dari Fe I/Hγ dan pita G. 2) Periksa Sr II 407,7 nm dan 421,5 nm (CN + Sr II): lemah pada G5V (M_V ≈ +5,1), sedang–kuat pada G5III (M_V ≈ +0,9), dan sangat kuat pada G5Ib (M_V ≈ −4,5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang G5V memiliki T_eff ≈ 5.660 K, M_V = +5,1, dan R ≈ 0,92 R☉; raksasa G5III bersuhu sedikit lebih dingin (~5.050 K) memiliki M_V ≈ +0,9 (lebih terang ~48 kali di pita V) sehingga jari-jarinya ~√48 × (5.660/5.050)² ≈ 8,7 R☉. Latihan: Mengapa raksasa G5III memiliki T_eff sedikit lebih rendah (~5.000 K) dibanding katai G5V (~5.660 K) pada label subkelas spektrum sama?</p>
+  <p>Contoh: Bintang G5V memiliki T_eff ≈ 5.660 K, M_V = +5,1, dan R ≈ 0,92 R☉; raksasa G5III bersuhu sedikit lebih dingin (~5.050 K) memiliki M_V ≈ +0,9 (lebih terang ~48 kali di pita V) sehingga rasio jari-jarinya (dengan asumsi selisih BC kecil) adalah R_III/R_V ≈ √48 × (5.660/5.050)² ≈ 8,7, atau R_G5III ≈ 8,7 × 0,92 R☉ ≈ 8,0 R☉. Latihan: Mengapa raksasa G5III memiliki T_eff sedikit lebih rendah (~5.000 K) dibanding katai G5V (~5.660 K) pada label subkelas spektrum sama?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: klasifikasi empiris F–G; alasan fisis pergeseran T_eff antara raksasa dan katai dibahas singkat lewat tekanan elektron Saha.</p>
   <h4>Keterkaitan</h4>
@@ -1312,7 +1312,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan aturan praktis ~kelas F–G deret utama: setiap kenaikan Δ(B−V)₀ = +0,10 mag berkorespondensi dengan penurunan T_eff ~350–450 K. 2) Verifikasi dengan rumus Ballesteros (Subbab 5.C).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang F8V memiliki (B−V)₀ = +0,52; G2V memiliki +0,65 (selisih +0,13 mag). Memakai rumus Ballesteros: pada +0,52 diperoleh T_eff = 4.600 × [1/(0,4784+1,7) + 1/(0,4784+0,62)] = 4.600 × (0,4590 + 0,9104) = 6.299 K; pada +0,65 diperoleh 5.778 K (turun 521 K, atau ~401 K per 0,10 mag). Latihan: Gunakan rumus Ballesteros untuk menaksir T_eff bintang F0V dengan (B−V)₀ = +0,30.</p>
+  <p>Contoh: Merujuk hasil Matahari (5.778 K, Subbab 5.C), rumus Ballesteros untuk F8V ((B−V)₀ = +0,52) memberi T_eff = 4.600×[1/2,1784 + 1/1,0984] = 6.299 K; untuk G8V (+0,74) memberi 4.600×[1/2,3808 + 1/1,3008] = 5.468 K. Latihan: Gunakan rumus Ballesteros untuk menaksir T_eff bintang F0V dengan (B−V)₀ = +0,30.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku bagi bintang populasi I ber-metalisitas dekat Matahari; bintang miskin logam (ultraviolet excess) hanya dicatat sebagai batas asumsi.</p>
   <h4>Keterkaitan</h4>
@@ -1522,7 +1522,7 @@
   <h4>Poin bahasan</h4>
   <p>Persamaan log(L/L☉) = 2 log(R/R☉) + 4 log(T_eff/5.772 K), kemiringan −4 pada plot log L vs log T_eff terbalik, dan rentang R di deret utama (~0,1 R☉ hingga ~15 R☉).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Garis jari-jari konstan adalah lokus titik di diagram H-R teoretis yang bernilai R identik; di diagram log(L/L☉) vs log T_eff, ia berupa garis lurus yang naik ke arah kiri atas.</p>
+  <p>Garis jari-jari konstan adalah lokus titik di diagram H-R teoretis dengan nilai jari-jari R yang sama; di diagram log(L/L☉) vs log T_eff, ia berupa garis lurus yang naik ke arah kiri atas.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ambil logaritma hukum Stefan–Boltzmann: log(L/L☉) = 2 log(R/R☉) + 4 log(T_eff / T_eff,☉). 2) Untuk R tetap, setiap kenaikan log T_eff +0,1 menaikkan log(L/L☉) +0,4 (faktor 2,51×). 3) Bandingkan posisi bintang ke garis R = 0,1 R☉, 1 R☉, 10 R☉, 100 R☉.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1780,7 +1780,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ubah θ dari milidetik busur (mas) ke radian: θ_rad = θ(mas) × 4,8481 × 10⁻⁹. 2) Hitung jari-jari R = 0,5 × θ_rad × d(m). 3) Atau gunakan rumus cepat: R/R☉ ≈ 0,1075 × θ(mas) × d(pc) (karena 1 AU = 215,03 R☉ → ½ × 215,03 / 1.000 = 0,1075).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Interferometer CHARA mengukur diameter sudut Betelgeuse θ ≈ 42,4 mas pada jarak perkiraan d = 168 pc. Jari-jarinya adalah R = 0,1075 × 42,4 × 168 = 766 R☉ (hampir 3,6 AU, lebih besar dari orbit Mars!). Untuk Sirius A (θ = 6,04 mas, d = 2,637 pc), R = 0,1075 × 6,04 × 2,637 = 1,712 R☉! Latihan: Jika Aldebaran memiliki θ = 20,6 mas pada jarak d = 20,4 pc, berapakah jari-jarinya di R☉?</p>
+  <p>Contoh: Interferometer CHARA mengukur diameter sudut Betelgeuse θ ≈ 42,4 mas pada jarak perkiraan d = 168 pc. Jari-jarinya adalah R = 0,1075 × 42,4 × 168 = 766 R☉ (hampir 3,6 AU, lebih besar dari orbit Mars!). Untuk Sirius A (θ = 6,04 mas, d = 2,637 pc), R = 0,1075 × 6,04 × 2,637 = 1,712 R☉! Latihan: Jika Aldebaran memiliki θ = 20,6 mas pada jarak d = 20,4 pc, berapakah jari-jarinya dalam satuan R☉?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: geometri konversi diameter sudut ke jari-jari fisik; teknik interferometri optik (basis garis dan visibilitas frinji) milik Buku 09.</p>
   <h4>Keterkaitan</h4>
@@ -1820,7 +1820,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kelompokkan bintang menurut kelas luminositas MK. 2) Bandingkan volume relatifnya sebagai (R₁ / R₂)³. 3) Catat bahwa massa bintang hanya merentang ~0,08–150 M☉ (3 orde besaran), jauh lebih sempit daripada rentang jari-jarinya!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rasio jari-jari antara superraksasa Betelgeuse (~766 R☉) dan katai putih Sirius B (~0,0084 R☉) adalah 766 / 0,0084 ≈ 91.200 kali! Artinya volume Betelgeuse ~(91.200)³ ≈ 7,6 × 10¹⁴ kali lebih besar daripada Sirius B, meski massa Betelgeuse hanya ~15–19 kali massa Sirius B. Latihan: Berapa kali lebih besar volume Matahari (1 R☉) dibanding katai merah Proxima Centauri (0,154 R☉)?</p>
+  <p>Contoh: Rasio jari-jari antara superraksasa Betelgeuse (~766 R☉) dan katai putih Sirius B (~0,0080 R☉) adalah 766 / 0,0080 ≈ 95.750 kali! Artinya volume Betelgeuse ~(95.750)³ ≈ 8,8 × 10¹⁴ kali lebih besar daripada Sirius B, meski massa Betelgeuse hanya ~15–19 kali massa Sirius B. Latihan: Berapa kali lebih besar volume Matahari (1 R☉) dibanding katai merah Proxima Centauri (0,154 R☉)?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: perbandingan skala ukuran bintang non-degenerat dan katai putih; bintang neutron (~10 km) milik rumpun lain.</p>
   <h4>Keterkaitan</h4>
@@ -1828,19 +1828,19 @@
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan Jari-Jari Sirius A, Aldebaran, Rigel, dan Sirius B</h3></summary>
+  <summary><h3>F. Perbandingan Jari-Jari Sirius A, Aldebaran, Rigel, dan Procyon B</h3></summary>
   <p><strong>Catatan:</strong> Melakukan verifikasi silang perhitungan jari-jari pada empat bintang kontras menggunakan rumus Stefan–Boltzmann.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung dan mengurutkan jari-jari keempat bintang nyata tersebut tepat dalam satuan R☉.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan langsung Sirius B (DA2), Sirius A (A1V), Aldebaran (K5III), dan Rigel (B8Ia) melintasi sumbu ukuran diagram H-R.</p>
+  <p>Perbandingan langsung Procyon B (DQZ), Sirius A (A1V), Aldebaran (K5III), dan Rigel (B8Ia) melintasi sumbu ukuran diagram H-R.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji silang empat bintang ini menunjukkan bahwa suhu tinggi tidak otomatis berarti jari-jari besar (Sirius B vs Aldebaran), dan luminositas sangat tinggi bisa dicapai lewat T_eff tinggi atau R raksasa.</p>
+  <p>Uji silang empat bintang ini menunjukkan bahwa bintang panas atau redup berkerapatan ekstrem bisa jauh lebih kecil daripada raksasa dingin (Procyon B vs Aldebaran), dan luminositas sangat tinggi bisa dicapai lewat T_eff tinggi atau R raksasa.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kumpulkan (L/L☉, T_eff) tiap bintang. 2) Terapkan R/R☉ = (5.772 / T_eff)² √(L/L☉). 3) Urutkan dari yang terkecil hingga terbesar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (1) Sirius B: L = 0,0231 L☉, T_eff = 25.200 K → R = (5.772/25.200)² √0,0231 = 0,0080 R☉. (2) Sirius A: L = 25,4 L☉, T_eff = 9.940 K → R = (5.772/9.940)² √25,4 = 1,70 R☉. (3) Aldebaran: L = 325 L☉, T_eff = 3.910 K → R = (5.772/3.910)² √325 = 39,3 R☉. (4) Rigel: L = 89.500 L☉, T_eff = 12.100 K → R = (5.772/12.100)² √89.500 = 68,1 R☉. Latihan: Verifikasi jari-jari Vega (A0V) jika L = 40,1 L☉ dan T_eff = 9.602 K.</p>
+  <p>Contoh: (1) Procyon B: L = 5,5 × 10⁻⁴ L☉, T_eff = 7.740 K → R = (5.772/7.740)² √(5,5 × 10⁻⁴) = 0,0130 R☉. (2) Sirius A: L = 25,4 L☉, T_eff = 9.940 K → R = (5.772/9.940)² √25,4 = 1,70 R☉. (3) Aldebaran: L = 325 L☉, T_eff = 3.910 K → R = (5.772/3.910)² √325 = 39,3 R☉. (4) Rigel: L = 89.500 L☉, T_eff = 12.100 K → R = (5.772/12.100)² √89.500 = 68,1 R☉. Latihan: Verifikasi jari-jari Vega (A0V) jika L = 40,1 L☉ dan T_eff = 9.602 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Memakai parameter rata-rata tanpa memasukkan ketidakpastian rotasi cepat atau peredupan tepi (limb darkening).</p>
   <h4>Keterkaitan</h4>
@@ -1867,7 +1867,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ambil pasangan biner visual/spektroskopis yang komponennya berada di kelas V. 2) Tentukan massa M₁ dan M₂ dari hukum Kepler III (referensi Bab 7 Carroll &amp; Ostlie). 3) Korelasikan M ke tipe spektral dan L.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sistem α Centauri, massa komponen G2V (α Cen A) terukur 1,105 M☉ dan komponen K1V (α Cen B) 0,934 M☉; dalam sistem Sirius, Sirius A (A1V) bermassa 2,06 M☉. Data semacam ini memetakan kenaikan massa secara monoton dari kanan bawah (M) ke kiri atas (O) di deret utama. Latihan: Mengapa hukum massa–luminositas deret utama tidak dapat diterapkan di bintang raksasa merah seperti Aldebaran (K5III)?</p>
+  <p>Contoh: Pada sistem α Centauri, massa komponen G2V (α Cen A) terukur 1,105 M☉ dan komponen K1V (α Cen B) 0,934 M☉; dalam sistem Sirius, Sirius A (A1V) bermassa 2,06 M☉. Data semacam ini memetakan kenaikan massa secara monoton dari kanan bawah (M) ke kiri atas (O) di deret utama. Latihan: Mengapa hukum massa–luminositas deret utama tidak dapat diterapkan pada bintang raksasa merah seperti Aldebaran (K5III)?</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya merujuk hasil kalibrasi massa empiris; penurunan dinamika orbit bintang ganda milik buku mekanika/biner (Buku 01 dan Ryden §13.5).</p>
   <h4>Keterkaitan</h4>
@@ -2070,7 +2070,7 @@
   <h4>Poin bahasan</h4>
   <p>Audit silang 10 bintang: B8Ia, A0V, A1V, F5IV-V, G2V, K1.5III, K5III, M1–2 Ia-ab, M5.5V, DA2 beserta nilai M_V, BC, T_eff, L/L☉, dan R/R☉.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Audit konsistensi parameter adalah pemeriksaan matematis bahwa nilai M_V, BC, L, T_eff, dan R yang dilaporkan pada katalog memenuhi persamaan dasar astrofisika tanpa kontradiksi.</p>
+  <p>Audit konsistensi parameter adalah pemeriksaan matematis bahwa nilai M_V, BC, L, T_eff, dan R yang dilaporkan dalam katalog memenuhi persamaan dasar astrofisika tanpa kontradiksi.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cek M_bol = M_V + BC dan L/L☉ = 10^(0,4(4,74 − M_bol)). 2) Cek L/L☉ = (R/R☉)² (T_eff / 5.772)⁴. 3) Cek kesesuaian urutan B−V terhadap T_eff dari biru ke merah.</p>
   <h4>Contoh &amp; latihan</h4>
