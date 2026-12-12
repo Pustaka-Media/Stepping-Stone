@@ -802,7 +802,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Titik lubang adalah titik yang hilang dari domain setelah penyederhanaan, walaupun batas fungsinya di titik itu berhingga. Turunan bentuk sederhana berlaku di semua titik lain, tetapi tidak di titik lubang itu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama catat titik yang membuat penyebut nol sebelum penyederhanaan, lalu sederhanakan, kemudian periksa turunan di titik itu, misalnya (x² − 1)/(x − 1) mempunyai lubang di x = 1.</p>
+<p>Pertama catat titik yang membuat penyebut nol sebelum penyederhanaan, lalu sederhanakan, kemudian periksa turunan di titik itu, misalnya (x² + x − 6)/(x − 2) mempunyai lubang di x = 2.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: y = (x² + x − 6)/(x − 2) berbentuk garis y = x + 3 dengan lubang di (2; 5), sehingga turunannya 1 di semua x ≠ 2. Latihan: periksa titik lubang pada y = (x² − 4)/(x − 2).</p>
 <h4>Batas Cakupan</h4>
@@ -1259,7 +1259,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tentukan bentuk penyajian kurvanya, lalu pilih notasi yang sesuai, kemudian hitung hasilnya, misalnya x² + y² = 25 memberi dy/dx = −x/y.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk x = t² dan y = t³ diperoleh dy/dx = (3t²)/(2t) = 1,5t, sehingga di t = 2 kemiringannya 3. Latihan: tentukan dy/dx untuk x = t, y = t² + 1.</p>
+<p>Contoh: untuk x = 2 cos t dan y = 2 sin t diperoleh dy/dx = (2 cos t)/(−2 sin t) = −cot t, sehingga di t = π/4 kemiringannya −1. Latihan: tentukan dy/dx untuk x = t, y = t² + 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menyebut notasi dan cara hitungnya; penurunan implisit secara menyeluruh menjadi isi Buku 07 dan kurva berparameter dibahas pada Bab 13.</p>
 <h4>Keterkaitan</h4>
@@ -1328,7 +1328,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa letak peubahnya, lalu bandingkan dengan bentuk baku aturan pangkat dan eksponensial, kemudian tetapkan bahwa fungsi itu memerlukan cara lain, misalnya x^x memuat peubah di kedua tempat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: x^x, x^{2x}, dan (sin x)^x berpangkat peubah (berbeda dari x³ dan 3^x). Untuk y = x^x (x &gt; 0), ln y = x ln x memberi y′ = x^x (ln x + 1); pada x = 2 nilainya y′(2) = 4(ln 2 + 1) ≈ 6,7726. Latihan: tandai mana yang berpangkat peubah antara x^π dan π^x.</p>
+<p>Contoh: x^x, x^{2x}, dan (sin x)^x berpangkat peubah (berbeda dari x³ dan 3^x). Untuk y = x^{2x} (x &gt; 0), ln y = 2x ln x memberi y′ = x^{2x}(2 ln x + 2); pada x = 1 nilainya y′(1) = 1²(2 ln 1 + 2) = 2. Latihan: tandai mana yang berpangkat peubah antara x^π dan π^x.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fungsi yang basisnya negatif; domain dibatasi pada basis positif sebagaimana dibangun pada Buku 01.</p>
 <h4>Keterkaitan</h4>
@@ -3387,9 +3387,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pemilihan jalur adalah keputusan yang dapat dipertanggungjawabkan. Laporan yang baik menyebut jalur yang dipakai beserta alasan singkat mengapa jalur itu lebih murah.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama perkirakan panjang kedua jalur, lalu pilih yang lebih pendek, kemudian tuliskan alasannya dalam satu kalimat, misalnya (x³ − 8)/(x − 2) disederhanakan menjadi x + 1.</p>
+<p>Pertama perkirakan panjang kedua jalur, lalu pilih yang lebih pendek, kemudian tuliskan alasannya dalam satu kalimat, misalnya (x³ − 8)/(x − 2) disederhanakan menjadi x² + 2x + 4 (untuk x ≠ 2).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (x³ − 8)/(x − 2) lebih singkat disederhanakan menjadi x² + 2x + 4 dengan catatan x ≠ 2 (di x = 3, y′(3) = 8), sedangkan ln(x²/√x) disederhanakan menjadi 1,5 ln x. Latihan: pilih jalur untuk y = (x² − 4)/(x − 2) (x ≠ 2).</p>
+<p>Contoh: y = (x³ − 8)/(x − 2) lebih singkat disederhanakan menjadi x² + 2x + 4 dengan catatan x ≠ 2 (di x = 3, y′(3) = 8), sedangkan ln(x²/√x) disederhanakan menjadi 1,5 ln x. Latihan: pilih jalur untuk y = (x³ − 27)/(x − 3) (x ≠ 3).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain secara mendalam; hal itu sudah dibahas pada Bab 16 Subbab E.</p>
 <h4>Keterkaitan</h4>
