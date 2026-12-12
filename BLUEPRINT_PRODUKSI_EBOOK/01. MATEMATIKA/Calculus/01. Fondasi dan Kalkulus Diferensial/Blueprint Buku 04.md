@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 04</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku “Turunan dan Aturan Diferensiasi” menguraikan 20 bab berikut: Bab 1 Definisi Turunan: Kemiringan Garis Singgung dan Laju Sesaat; Bab 2 Menghitung Turunan dari Definisi: Fungsi Pangkat dan Fungsi Akar; Bab 3 Aturan Penjumlahan, Aturan Hasil Kali, dan Aturan Rantai; Bab 4 Persamaan Garis Singgung dan Garis Normal Kurva; Bab 5 Aturan Hasil Bagi dan Turunan Fungsi Rasional; Bab 6 Turunan Fungsi Trigonometri, Eksponensial, dan Logaritma; Bab 7 Turunan Tingkat Tinggi dan Pola Turunan Berulang; Bab 8 Notasi Turunan, Satuan, dan Tafsiran Laju; Bab 9 Diferensiasi Logaritmik untuk Fungsi Berpangkat Peubah; Bab 10 Keterdiferensialan dan Kekontinuan: Turunan Sepihak; Bab 11 Titik Tak Terturunkan: Sudut Tajam dan Garis Singgung Tegak; Bab 12 Turunan Fungsi Sepotong dan Fungsi Nilai Mutlak; Bab 13 Turunan Kurva Parametrik; Bab 14 Laju Berkaitan pada Soal Geometri; Bab 15 Aturan Rantai Berlapis dan Strategi Memilih Aturan; Bab 16 Menyederhanakan Bentuk Sebelum Menurunkan; Bab 17 Pemeriksaan Kewajaran Hasil Turunan; Bab 18 Kesalahan Umum Aturan Diferensiasi dan Cara Menemukannya; Bab 19 Pratinjau Pemakaian Turunan: Optimasi, Kurva, Implisit, dan Hampiran; Bab 20 Studi Kasus Terpadu: Menurunkan Fungsi Majemuk dan Melaporkan Hasilnya. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 01. Fondasi dan Kalkulus Diferensial — Buku 05 Aplikasi Turunan dalam Optimasi, Buku 06 Analisis Kualitatif Fungsi, Buku 07 Diferensiasi Implisit dan Fungsi Invers, Buku 08 Aproksimasi Linear dan Teorema Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu bentuk aljabar, grafik fungsi, limit, dan kekontinuan.</p>
+<p><strong>Batas Cakupan:</strong> Buku “Turunan dan Aturan Diferensiasi” menguraikan 20 bab berikut: Bab 1 Definisi Turunan: Kemiringan Garis Singgung dan Laju Sesaat; Bab 2 Menghitung Turunan dari Definisi: Fungsi Pangkat dan Fungsi Akar; Bab 3 Aturan Penjumlahan, Aturan Hasil Kali, dan Aturan Rantai; Bab 4 Persamaan Garis Singgung dan Garis Normal Kurva; Bab 5 Aturan Hasil Bagi dan Turunan Fungsi Rasional; Bab 6 Turunan Fungsi Trigonometri, Eksponensial, dan Logaritma; Bab 7 Turunan Tingkat Tinggi dan Pola Turunan Berulang; Bab 8 Notasi Turunan, Satuan, dan Tafsiran Laju; Bab 9 Diferensiasi Logaritmik untuk Fungsi Berpangkat Peubah; Bab 10 Keterdiferensialan dan Kekontinuan: Turunan Sepihak; Bab 11 Titik Tak Terturunkan: Sudut Tajam dan Garis Singgung Tegak; Bab 12 Turunan Fungsi Sepotong dan Fungsi Nilai Mutlak; Bab 13 Turunan Kurva Parametrik; Bab 14 Laju Berkaitan pada Soal Geometri; Bab 15 Aturan Rantai Berlapis dan Strategi Memilih Aturan; Bab 16 Menyederhanakan Bentuk Sebelum Menurunkan; Bab 17 Pemeriksaan Kewajaran Hasil Turunan; Bab 18 Kesalahan Umum pada Aturan Diferensiasi; Bab 19 Pratinjau Pemakaian Turunan; Bab 20 Studi Kasus Terpadu: Fungsi Majemuk dan Pelaporan. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 01. Fondasi dan Kalkulus Diferensial — Buku 05 Aplikasi Turunan dalam Optimasi, Buku 06 Analisis Kualitatif Fungsi, Buku 07 Diferensiasi Implisit dan Fungsi Invers, Buku 08 Aproksimasi Linear dan Teorema Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 03 pada rumpun yang sama memuat prasyarat yang dipakai, yaitu bentuk aljabar, grafik fungsi, limit, dan kekontinuan.</p>
 
 <details>
 <summary><h2>Bab 1: Definisi Turunan: Kemiringan Garis Singgung dan Laju Sesaat</h2></summary>
@@ -36,7 +36,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai hasil bagi ini sebagai titik tolak; penyederhanaan bentuk aljabarnya sudah dibahas pada Buku 01 Bab 23 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai bentuk aljabar Buku 01 Bab 7 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 kemiringan garis sekan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 definisi dan tafsiran turunan.</p>
+<p>Subbab ini memakai bentuk aljabar Buku 01 Bab 7 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis sekan, singgung, dan laju; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 definisi turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung selisih nilai fungsi tetapi lupa membaginya dengan h, sehingga hasilnya bukan kemiringan.</p>
 
@@ -67,7 +67,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas definisi epsilon-delta; pengertian limit dipakai sebagaimana dibangun pada Buku 03, dan pembuktian formalnya menjadi bahan Buku 39.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai limit Buku 03 Bab 3 dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 definisi turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 definisi dan tafsiran turunan.</p>
+<p>Subbab ini memakai limit Buku 03 Bab 3 dan menjadi dasar Subbab C sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis sekan, singgung, dan laju; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 definisi turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil limit dengan memasukkan h = 0 terlalu awal, sehingga muncul bentuk 0/0 yang tidak dapat diselesaikan.</p>
 
@@ -98,7 +98,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya membangun turunan untuk fungsi sederhana; aturan umum yang mempercepat pekerjaan dibangun pada Bab 2 dan Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3 turunan sebagai fungsi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis sekan, singgung, dan laju; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 definisi turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan f′(x) sebagai bilangan tunggal, sehingga turunan dianggap sama di semua titik.</p>
 
@@ -129,7 +129,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas percepatan sebagai turunan kedua secara rinci; turunan tingkat tinggi dibahas pada Bab 7.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi bahan Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 dua tafsiran turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 definisi dan tafsiran turunan.</p>
+<p>Subbab ini memakai Subbab C dan menjadi bahan Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis sekan, singgung, dan laju; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 definisi turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut satuan kemiringan sebagai meter, padahal kemiringan tidak bersatuan atau bersatuan perbandingan.</p>
 
@@ -160,7 +160,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menunjukkan keadaan itu; penggolongan tuntas titik tak terturunkan dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 1 dan menjadi pintu masuk Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 titik tempat turunan tidak ada; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 definisi dan tafsiran turunan.</p>
+<p>Subbab ini menutup Bab 1 dan menjadi pintu masuk Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis sekan, singgung, dan laju; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 definisi turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan fungsi tidak kontinu karena turunannya tidak ada, padahal fungsi sudut tajam tetap kontinu.</p>
 
@@ -198,7 +198,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai penguraian binomial secara langsung tanpa menurunkan teorema binomial; teorema itu dibahas pada Buku 01 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai penguraian aljabar Buku 01 Bab 6 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1 turunan fungsi pangkat dari definisi; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan pangkat dan akar.</p>
+<p>Subbab ini memakai penguraian aljabar Buku 01 Bab 6 dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.2 turunan dari definisi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 turunan fungsi pangkat dan akar.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghapus suku-suku yang masih memuat h sebelum membagi dengan h, sehingga hasilnya kehilangan suku yang seharusnya tersisa.</p>
 
@@ -229,7 +229,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas turunan fungsi akar berderajat lain dari definisi; pangkat pecahan ditangani pada Subbab C dengan cara yang lebih umum.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai perkalian sekawan Buku 01 Bab 8 dan menjadi dasar Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3 turunan akar kuadrat dari definisi; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan pangkat dan akar.</p>
+<p>Subbab ini memakai perkalian sekawan Buku 01 Bab 8 dan menjadi dasar Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.2 turunan dari definisi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 turunan fungsi pangkat dan akar.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalikan dengan sekawan pembilang tetapi lupa mengalikan penyebutnya, sehingga nilai hasil baginya berubah.</p>
 
@@ -260,7 +260,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membuktikan aturan pangkat untuk pangkat tak rasional; bukti umumnya memakai logaritma dan dibahas pada Bab 9.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan pangkat Subbab A dan menjadi bahan Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 aturan pangkat untuk pangkat pecahan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan pangkat dan akar.</p>
+<p>Subbab ini memakai aturan pangkat Subbab A dan menjadi bahan Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.2 turunan dari definisi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 turunan fungsi pangkat dan akar.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai aturan pangkat tanpa memeriksa domain, sehingga turunan dihitung di titik yang sebenarnya tidak termasuk domain.</p>
 
@@ -291,7 +291,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penggolongan titik terlarang yang sudah dibahas pada Buku 06; di sini yang dibahas hanya bentuk turunannya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1 turunan 1/x dari definisi; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan pangkat dan akar.</p>
+<p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.2 turunan dari definisi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 turunan fungsi pangkat dan akar.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyatukan penyebut tanpa mengubah pembilangnya, sehingga hasil baginya tidak lagi bernilai sama.</p>
 
@@ -322,7 +322,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada penetapan penyempitan; penggolongan bentuk titik tak terturunkan dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 2 dan menyambung Bab 1 Subbab E dengan Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 domain turunan pangkat pecahan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan pangkat dan akar.</p>
+<p>Subbab ini menutup Bab 2 dan menyambung Bab 1 Subbab E dengan Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.2 turunan dari definisi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3–1.4 turunan fungsi pangkat dan akar.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan fungsi tidak terdefinisi di nol karena turunannya tidak ada, padahal fungsinya tetap terdefinisi di sana.</p>
 
@@ -360,7 +360,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai aturan ini sebagai alat; pembuktiannya melalui hukum limit sudah dibahas pada Buku 03 Bab 11 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan pangkat Bab 2 Subbab A dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1 aturan jumlah dan kelipatan konstan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1, §2.3, &amp; §2.5 aturan dasar diferensiasi.</p>
+<p>Subbab ini memakai aturan pangkat Bab 2 Subbab A dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.2 &amp; §3.4 aturan jumlah, hasil kali, dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan suku tetapan sebagai bilangan yang tetap ada, sehingga hasilnya memuat tetapan yang seharusnya hilang.</p>
 
@@ -391,7 +391,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai aturan hasil kali sebagai aturan yang harus dihafal; pembuktiannya melalui definisi limit tidak dituntut di sini, dan asal-usulnya menjadi bahan Buku 39.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 aturan hasil kali; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1, §2.3, &amp; §2.5 aturan dasar diferensiasi.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.2 &amp; §3.4 aturan jumlah, hasil kali, dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan hasil kali sebagai hasil kali turunan, sehingga dua suku silang hilang seluruhnya.</p>
 
@@ -422,7 +422,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya memberi penjelasan pengingat; pembuktian formal melalui limit tidak dituntut di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi penguat hafalan aturan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.4 penjelasan aturan hasil kali; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1, §2.3, &amp; §2.5 aturan dasar diferensiasi.</p>
+<p>Subbab ini memakai Subbab B dan menjadi penguat hafalan aturan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.2 &amp; §3.4 aturan jumlah, hasil kali, dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghafal aturan tanpa memahami asalnya, sehingga salah satu suku sering tertukar urutannya.</p>
 
@@ -453,7 +453,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menurunkan bukti aturan rantai; bukti itu memerlukan kehati-hatian pada pembagian oleh nol dan menjadi bahan Buku 39, sedangkan di sini aturan dipakai sebagai alat.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1, §2.3, &amp; §2.5 aturan dasar diferensiasi.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.2 &amp; §3.4 aturan jumlah, hasil kali, dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan lapisan luar tanpa mengalikannya dengan turunan lapisan dalam, sehingga hasilnya kehilangan faktor terpenting.</p>
 
@@ -484,7 +484,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada penunjukan titik; penggolongan tuntas titik tak terturunkan dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 3 dan menyiapkan Bab 15. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.4 keterbatasan aturan rantai; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1, §2.3, &amp; §2.5 aturan dasar diferensiasi.</p>
+<p>Subbab ini menutup Bab 3 dan menyiapkan Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.2 &amp; §3.4 aturan jumlah, hasil kali, dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai aturan rantai tanpa memeriksa lapisan luar, sehingga turunan dihitung di titik yang sebenarnya tidak ada.</p>
 
@@ -522,7 +522,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya memakai bentuk persamaan garis lurus yang sudah dibahas pada Buku 01 Bab 19 dan tidak mengulang penurunannya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 persamaan garis singgung; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 garis singgung dan garis normal.</p>
+<p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis singgung dan normal; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 persamaan garis singgung.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai titik singgung yang tidak terletak pada kurva, sehingga garis yang diperoleh bukan garis singgung.</p>
 
@@ -553,7 +553,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas garis normal di titik dengan garis singgung tegak; keadaan itu dibahas pada Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 garis normal; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 garis singgung dan garis normal.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis singgung dan normal; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 persamaan garis singgung.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil kebalikan tanpa mengubah tandanya, sehingga garisnya tidak tegak lurus melainkan hanya berbeda kemiringan.</p>
 
@@ -584,7 +584,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menetapkan titik dengan garis singgung mendatar; penggolongan titik itu sebagai puncak atau lembah menjadi isi Buku 06 Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan pemeriksaan Bab 17. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 garis singgung mendatar; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis singgung dan normal; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 persamaan garis singgung.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan titik dengan f′ = 0 selalu puncak atau lembah, padahal titik itu dapat berupa titik landai.</p>
 
@@ -615,7 +615,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berbatas pada kurva yang dapat diturunkan langsung; kurva implisit ditangani dengan cara serupa dan dibahas pada Buku 07.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan latihan Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 garis singgung dari titik luar; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 garis singgung dan garis normal.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan latihan Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis singgung dan normal; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 persamaan garis singgung.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai titik luar sebagai titik singgung, sehingga garisnya tidak menyinggung kurva di mana pun.</p>
 
@@ -642,11 +642,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa apakah kurva melewati titik itu lebih dari sekali, lalu hitung kemiringan pada setiap lintasan, kemudian tuliskan semua garis singgungnya, misalnya kurva dengan titik potong diri di titik asal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: kurva y = x² − 1 dan y = 1 − x² berpotongan di (1; 0) dengan dua garis singgung berbeda, yakni y = 2x − 2 (gradien 2) dan y = −2x + 2 (gradien −2), sedangkan parabola y = x² hanya mempunyai satu garis singgung y = 2x − 1 di (1; 1). Latihan: jelaskan perbedaan kedua keadaan itu dengan satu contoh masing-masing.</p>
+<p>Contoh: kurva parametrik tunggal x(t) = t² − 1, y(t) = t³ − t memotong dirinya sendiri di titik asal (0; 0) pada t = 1 dan t = −1. Kemiringannya dy/dx = (3t² − 1)/(2t) memberi dua garis singgung berbeda di (0; 0): pada t = 1 gradiennya 1 (y = x) dan pada t = −1 gradiennya −1 (y = −x). Latihan: tentukan kedua garis singgung di (0; 0) untuk kurva x(t) = t² − 4, y(t) = t³ − 4t.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada satu contoh; penggolongan bentuk titik potong diri dibahas pada Buku 07 Bab 6.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 20. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 garis singgung pada titik potong diri; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 garis singgung dan garis normal.</p>
+<p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 &amp; §2.7 garis singgung dan normal; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 persamaan garis singgung.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan kurva bukan fungsi karena satu titik mempunyai dua garis singgung, padahal itu hanya menandakan titik potong diri.</p>
 
@@ -673,18 +673,18 @@
 <ul>
 <li>Bentuk (f/g)′ = (f′ g − f g′)/g²</li>
 <li>Urutan suku yang tidak boleh dibalik karena memengaruhi tanda</li>
-<li>Contoh y = (3x² + 1)/(x − 2) di x = 3 yang memberi −3</li>
+<li>Contoh y = (3x² + 1)/(x − 2) di x = 3 yang memberi −10</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Aturan hasil bagi menyatakan bahwa turunan hasil bagi memuat pembilang f′g − fg′ dan penyebut g². Urutan suku pada pembilang menentukan tanda hasilnya.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tandai pembilang dan penyebut, lalu hitung turunan masing-masing, kemudian susun pembilang barunya, misalnya (3x² + 1)/(x − 2) memberi ((6x)(x − 2) − (3x² + 1)(1))/(x − 2)².</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (3x² + 1)/(x − 2) mempunyai y′(3) = (18 · 1 − 28)/1 = −3. Latihan: turunkan y = (x + 1)/(x − 1) dan hitung nilainya di x = 2.</p>
+<p>Contoh: y = (3x² + 1)/(x − 2) mempunyai y′(3) = (18 · 1 − 28)/1 = −10. Latihan: turunkan y = (x + 1)/(x − 1) dan hitung nilainya di x = 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai aturan hasil bagi sebagai aturan hafalan; pembuktiannya melalui definisi limit tidak dituntut dan menjadi bahan Buku 39.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan hasil kali Bab 3 Subbab B sebagai pembanding dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 aturan hasil bagi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.3 aturan hasil bagi.</p>
+<p>Subbab ini memakai aturan hasil kali Bab 3 Subbab B sebagai pembanding dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 &amp; §3.4 aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 aturan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Membalik urutan suku pembilang, sehingga tanda hasil turunannya selalu berlawanan dengan yang seharusnya.</p>
 
@@ -715,7 +715,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain fungsi; keadaan itu sudah dibahas pada Buku 06 Bab 14 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 turunan fungsi rasional; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.3 aturan hasil bagi.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 &amp; §3.4 aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 aturan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyederhanakan hasil dengan membagi pembilang dan penyebut tanpa memfaktorkan lebih dahulu, sehingga bentuknya tidak lagi setara.</p>
 
@@ -746,7 +746,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas hilangnya titik terlarang setelah penyederhanaan; keadaan itu sudah dibahas pada Buku 06 Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi bahan pemeriksaan Bab 17. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 penyederhanaan sebelum penurunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab B dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 &amp; §3.4 aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 aturan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyederhanakan dengan menghapus faktor sekutu lalu melupakan titik yang hilang dari domain.</p>
 
@@ -773,11 +773,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama turunkan pembilangnya dengan aturan rantai, lalu turunkan penyebutnya, kemudian susun aturan hasil bagi, misalnya √(x² + 1) memberi x/√(x² + 1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = √(x² + 1)/(x + 2) mempunyai pembilang baru x(x + 2)/√(x² + 1) − √(x² + 1). Latihan: turunkan y = (x + 1)/√(x − 1).</p>
+<p>Contoh: y = √(x² + 1)/(x + 2) mempunyai y′ = [x(x + 2)/√(x² + 1) − √(x² + 1)]/(x + 2)²; evaluasi di x = 0 memberi y′(0) = (0 − 1)/4 = −1/4. Latihan: turunkan y = (x + 1)/√(x − 1).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berbatas pada dua lapisan; hasil bagi dengan komposisi tiga lapis dikerjakan dengan pola yang sama pada Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 3 Subbab D dan menjadi bahan Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 hasil bagi dengan komposisi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.3 aturan hasil bagi.</p>
+<p>Subbab ini memakai Bab 3 Subbab D dan menjadi bahan Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 &amp; §3.4 aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 aturan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan pembilang komposisi tanpa aturan rantai, sehingga hasilnya kehilangan faktor turunan bagian dalamnya.</p>
 
@@ -808,7 +808,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pengenalan keadaan itu; penggambarannya dibahas pada Buku 06 Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 5 dan menegaskan bahwa penyederhanaan tidak mengubah domain asal. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 titik lubang pada fungsi rasional; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini menutup Bab 5 dan menegaskan bahwa penyederhanaan tidak mengubah domain asal. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 &amp; §3.4 aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 aturan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan turunan berlaku di titik lubang karena bentuk sederhananya terdefinisi di sana.</p>
 
@@ -846,7 +846,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang limit trigonometri khusus yang sudah dibahas pada Buku 03 Bab 7; di sini hasil itu dipakai sebagai alasan kewajiban radian.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai limit trigonometri Buku 03 Bab 7 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.3 turunan sinus dan cosinus; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.2 &amp; §2.4 turunan fungsi trigonometri dan eksponensial.</p>
+<p>Subbab ini memakai limit trigonometri Buku 03 Bab 7 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1, §3.3, &amp; §3.6 turunan eksponensial, trigonometri, dan logaritma; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.5 &amp; §3.9 turunan trigonometri, eksponensial, dan logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan sin x sebagai cos x pada sudut derajat tanpa faktor π/180, sehingga hasilnya terlalu besar.</p>
 
@@ -877,7 +877,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menurunkan setiap fungsi trigonometri dari definisi; bentuk baku dipakai sebagai hasil akhir dan penurunannya lewat aturan hasil bagi cukup.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan hasil bagi Bab 5 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.5 turunan tangen dan sekan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.2 &amp; §2.4 turunan fungsi trigonometri dan eksponensial.</p>
+<p>Subbab ini memakai aturan hasil bagi Bab 5 dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1, §3.3, &amp; §3.6 turunan eksponensial, trigonometri, dan logaritma; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.5 &amp; §3.9 turunan trigonometri, eksponensial, dan logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan turunan tan x sebagai sec x, sehingga pangkat duanya hilang.</p>
 
@@ -908,7 +908,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas bilangan e sebagai limit; pengertiannya sudah dibahas pada Buku 01 dan hanya dipakai di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1 &amp; §3.4 turunan fungsi eksponensial.</p>
+<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1, §3.3, &amp; §3.6 turunan eksponensial, trigonometri, dan logaritma; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.5 &amp; §3.9 turunan trigonometri, eksponensial, dan logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan a^x sebagai a^x tanpa faktor ln a, sehingga hasilnya hanya benar untuk basis e.</p>
 
@@ -923,7 +923,7 @@
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu menurunkan logaritma natural dan logaritma berbasis lain, lalu menjelaskan peran nilai mutlak pada hasilnya.</p>
+<p>Pembaca mampu menurunkan logaritma natural dan logaritma berbasis lain, pada domain bilangan real positif x &gt; 0.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Hasil (ln x)′ = 1/x untuk x > 0</li>
@@ -939,7 +939,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas logaritma dari bilangan negatif; seluruh pemakaian dibatasi pada domain positif sebagaimana dibangun pada Buku 01.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Bab 9. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.4 turunan logaritma; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.2 &amp; §2.4 turunan fungsi trigonometri dan eksponensial.</p>
+<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1, §3.3, &amp; §3.6 turunan eksponensial, trigonometri, dan logaritma; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.5 &amp; §3.9 turunan trigonometri, eksponensial, dan logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan log_a x sebagai 1/x tanpa pembagi ln a, sehingga hasilnya hanya benar untuk logaritma natural.</p>
 
@@ -970,7 +970,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada penunjukan titik; penggolongan tuntasnya dibahas pada Bab 11 dan Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 6 dan menyiapkan Bab 12. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.6 &amp; §3.9 turunan komposisi dan logaritma.</p>
+<p>Subbab ini menutup Bab 6 dan menyiapkan Bab 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1, §3.3, &amp; §3.6 turunan eksponensial, trigonometri, dan logaritma; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.5 &amp; §3.9 turunan trigonometri, eksponensial, dan logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan |sin x| sebagai cos x di semua titik, padahal di titik nol isinya turunannya tidak ada.</p>
 
@@ -1008,7 +1008,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya sampai orde ketiga secara rinci; turunan orde tinggi untuk keperluan deret dibahas pada Buku 08 dan Buku 32.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1 notasi turunan tingkat tinggi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan turunan tingkat tinggi.</p>
+<p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan tingkat tinggi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan pola turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan turunan kedua sebagai kuadrat turunan pertama, sehingga arti lambangnya berubah.</p>
 
@@ -1039,7 +1039,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas polinomial yang diturunkan sebagian; yang dibahas hanya pola sampai turunannya habis.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai subbab A dan menjadi bahan pola siklus pada subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 turunan berulang polinomial; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan turunan tingkat tinggi.</p>
+<p>Subbab ini memakai subbab A dan menjadi bahan pola siklus pada subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan tingkat tinggi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan pola turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan turunan polinomial tidak pernah nol karena pangkatnya besar, padahal setiap polinomial akhirnya habis.</p>
 
@@ -1070,7 +1070,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pola pada fungsi hasil kali; pola semacam itu memerlukan aturan hasil kali berulang dan tidak dituntut pada tingkat ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai subbab A dan menjadi bahan Bab 17. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.4 pola turunan berulang; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai subbab A dan menjadi bahan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan tingkat tinggi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan pola turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan turunan orde genap sinus selalu sinus, padahal siklusnya empat langkah sehingga orde dua memberi hasil negatif.</p>
 
@@ -1101,7 +1101,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas rumus umum turunan ke-n hasil kali; rumus itu memerlukan penjumlahan bersuku banyak dan tidak termasuk cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan hasil kali Bab 3 dan menjadi bahan subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 aturan hasil kali berulang; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan turunan tingkat tinggi.</p>
+<p>Subbab ini memakai aturan hasil kali Bab 3 dan menjadi bahan subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan tingkat tinggi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan pola turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan hasil kali dua kali dengan aturan hasil kali hanya sekali, sehingga satu suku hilang pada orde kedua.</p>
 
@@ -1132,7 +1132,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada penunjukan keadaan itu; penggolongan tuntas titik tak terturunkan dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 7 dan menyiapkan Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 turunan orde tinggi yang berhenti ada; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan turunan tingkat tinggi.</p>
+<p>Subbab ini menutup Bab 7 dan menyiapkan Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1 turunan tingkat tinggi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.6 turunan kedua dan pola turunan.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai uji turunan kedua di titik yang turunannya tidak ada, sehingga kesimpulannya tidak sah.</p>
 
@@ -1170,7 +1170,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas notasi turunan parsial; notasi itu menjadi bahan Buku 16 dan tidak dipakai di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 notasi turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
+<p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.7 &amp; §3.7 notasi turunan, satuan, dan tafsiran laju; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencampur dua notasi dalam satu persamaan, sehingga peubah penurunnya menjadi tidak jelas.</p>
 
@@ -1201,7 +1201,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas konversi satuan yang rumit; konversi sederhana memakai kaidah Buku 01 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.3 satuan turunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.7 &amp; §3.7 notasi turunan, satuan, dan tafsiran laju; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan satuan turunan sama dengan satuan fungsi, sehingga hasilnya tidak dapat dibaca sebagai laju.</p>
 
@@ -1232,7 +1232,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penafsiran ekonomi yang lebih rumit seperti elastisitas; hal itu sudah dibahas pada Buku 05 Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi bahan Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.1 tafsiran laju pada soal cerita; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
+<p>Subbab ini memakai Subbab B dan menjadi bahan Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.7 &amp; §3.7 notasi turunan, satuan, dan tafsiran laju; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut laju tanpa titiknya, sehingga angkanya tidak dapat dibaca karena laju berubah dari titik ke titik.</p>
 
@@ -1263,7 +1263,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menyebut notasi dan cara hitungnya; penurunan implisit secara menyeluruh menjadi isi Buku 07 dan kurva berparameter dibahas pada Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Bab 13 serta Bab 19. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 notasi turunan implisit dan berparameter; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Bab 13 serta Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.7 &amp; §3.7 notasi turunan, satuan, dan tafsiran laju; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan dy/dx pada kurva berparameter sebagai dy/dt, sehingga hasilnya masih memuat parameter.</p>
 
@@ -1294,7 +1294,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada konversi sederhana; konversi satuan majemuk tidak dibahas karena tidak menambah pemahaman turunan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 8 dan menjadi peringatan agar satuan selalu ditulis. Sumber: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), Bab 1 satuan dan konsistensi perhitungan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
+<p>Subbab ini menutup Bab 8 dan menjadi peringatan agar satuan selalu ditulis. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.7 &amp; §3.7 notasi turunan, satuan, dan tafsiran laju; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5 notasi Leibniz, satuan, dan laju.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan angka turunan tanpa satuannya, sehingga pembaca tidak tahu per satuan apa angka itu berlaku.</p>
 
@@ -1328,11 +1328,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa letak peubahnya, lalu bandingkan dengan bentuk baku aturan pangkat dan eksponensial, kemudian tetapkan bahwa fungsi itu memerlukan cara lain, misalnya x^x memuat peubah di kedua tempat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: x^x, x^{2x}, dan (sin x)^x semuanya berpangkat peubah, sedangkan x³ dan 3^x masing-masing hanya memuat peubah di satu tempat. Latihan: tandai mana yang berpangkat peubah antara x^π dan π^x.</p>
+<p>Contoh: x^x, x^{2x}, dan (sin x)^x berpangkat peubah (berbeda dari x³ dan 3^x). Untuk y = x^x (x &gt; 0), ln y = x ln x memberi y′ = x^x (ln x + 1); pada x = 2 nilainya y′(2) = 4(ln 2 + 1) ≈ 6,7726. Latihan: tandai mana yang berpangkat peubah antara x^π dan π^x.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fungsi yang basisnya negatif; domain dibatasi pada basis positif sebagaimana dibangun pada Buku 01.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan pangkat Bab 2 dan aturan eksponensial Bab 6, lalu menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 fungsi berpangkat peubah; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6 diferensiasi fungsi logaritma.</p>
+<p>Subbab ini memakai aturan pangkat Bab 2 dan aturan eksponensial Bab 6, lalu menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 diferensiasi logaritmik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 diferensiasi logaritmik dan domain.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai aturan pangkat pada x^x sehingga hasilnya x · x^{x−1}, yang mengabaikan peubah pada pangkat.</p>
 
@@ -1363,7 +1363,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai aturan turunan implisit secara ringan; pembahasan tuntasnya menjadi isi Buku 07 dan tidak diulang di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai sifat logaritma Buku 01 Bab 21 dan menjadi pola Subbab C serta D. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 diferensiasi logaritmik; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6 diferensiasi fungsi logaritma.</p>
+<p>Subbab ini memakai sifat logaritma Buku 01 Bab 21 dan menjadi pola Subbab C serta D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 diferensiasi logaritmik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 diferensiasi logaritmik dan domain.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengalikan hasil dengan y setelah menurunkan ln y, sehingga jawabannya masih berbentuk y′/y.</p>
 
@@ -1394,7 +1394,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menyimpulkan cara mana yang selalu lebih baik; pilihan diserahkan pada bentuk fungsinya, dan aturan langsung tetap sah.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan aturan hasil bagi Bab 5. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.4 diferensiasi logaritmik pada hasil kali; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab B dan aturan hasil bagi Bab 5. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 diferensiasi logaritmik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 diferensiasi logaritmik dan domain.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengambil logaritma pada penjumlahan, sehingga bentuknya tidak dapat diuraikan dan caranya menjadi tidak berguna.</p>
 
@@ -1425,7 +1425,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membandingkan panjang pekerjaan secara rinci; kriterianya dinyatakan secara kualitatif.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 pemilihan cara penurunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6 diferensiasi fungsi logaritma.</p>
+<p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 diferensiasi logaritmik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 diferensiasi logaritmik dan domain.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai diferensiasi logaritmik pada fungsi yang tidak berpangkat peubah hanya karena tampak rumit, sehingga pekerjaannya menjadi lebih panjang.</p>
 
@@ -1444,7 +1444,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Contoh y = x^x yang hanya sah untuk x > 0 pada cara logaritma</li>
-<li>Contoh y = (x²)^{x} yang basisnya selalu tak negatif</li>
+<li>Contoh y = (x²)^x yang basisnya positif tegas untuk x ≠ 0</li>
 <li>Penetapan batas domain sebagai bagian hasil</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1452,11 +1452,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa tanda basisnya, lalu tentukan bagian domain yang membuatnya positif, kemudian nyatakan batasnya pada hasil, misalnya x^x hanya diturunkan dengan cara ini untuk x &gt; 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = x^x dengan cara logaritma hanya berlaku untuk x &gt; 0, sedangkan y = (x²)^x dapat diturunkan untuk semua x karena basisnya tak negatif. Latihan: tentukan batas domain untuk menurunkan y = (x + 1)^x.</p>
+<p>Contoh: y = x^x dengan cara logaritma hanya berlaku untuk x &gt; 0, sedangkan y = (x²)^x dapat diturunkan dengan cara logaritma untuk semua x ≠ 0 karena basisnya positif tegas di luar titik nol. Latihan: tentukan batas domain untuk menurunkan y = (x + 1)^x.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perluasan ke bilangan kompleks; seluruh pembahasan dibatasi pada bilangan nyata.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 9 dan menegaskan bahwa hasil turunan selalu disertai batas domainnya. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 domain pada diferensiasi logaritmik; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6 diferensiasi fungsi logaritma.</p>
+<p>Subbab ini menutup Bab 9 dan menegaskan bahwa hasil turunan selalu disertai batas domainnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6 diferensiasi logaritmik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 diferensiasi logaritmik dan domain.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai hasil turunan x^x untuk x negatif, padahal cara penurunannya hanya sah untuk x positif.</p>
 
@@ -1525,7 +1525,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang pengertian limit satu sisi yang sudah dibahas pada Buku 03 Bab 3; di sini limit itu dipakai pada hasil bagi.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi alat utama Bab 11 serta Bab 12. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 turunan sepihak; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
+<p>Subbab ini memakai Subbab A dan menjadi alat utama Bab 11 serta Bab 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 keterdiferensialan dan kekontinuan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung kedua turunan sepihak lalu menyimpulkan terturunkan walaupun nilainya berbeda.</p>
 
@@ -1556,7 +1556,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya membedakan dua jenis itu; penggolongan lengkap beserta contoh tambahan dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi bahan Bab 11. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.4 garis singgung tegak; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab B dan menjadi bahan Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 keterdiferensialan dan kekontinuan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut garis singgung tegak sebagai titik balik tajam, padahal yang pertama limitnya tak hingga.</p>
 
@@ -1587,7 +1587,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang klasifikasi ketakkontinuan yang sudah dibahas pada Buku 03 Bab 9; di sini kekontinuan hanya dipakai sebagai saringan pertama.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan B dan menjadi alat Bab 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 pemeriksaan keterturunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
+<p>Subbab ini memakai Subbab A dan B dan menjadi alat Bab 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 keterdiferensialan dan kekontinuan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
 <h4>Kesalahan umum</h4>
 <p>Melewati pemeriksaan kekontinuan dan langsung menghitung turunan sepihak, sehingga pekerjaannya menjadi dua kali lebih panjang.</p>
 
@@ -1618,7 +1618,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada satu contoh; kajian tuntas sifat turunan yang tidak kontinu menjadi bahan analisis lanjut dan tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 10 dan menjadi peringatan bahwa turunan bukan fungsi yang selalu rapi. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 catatan turunan yang tidak kontinu; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
+<p>Subbab ini menutup Bab 10 dan menjadi peringatan bahwa turunan bukan fungsi yang selalu rapi. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 keterdiferensialan dan kekontinuan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan fungsi tidak terturunkan karena turunannya berosilasi, padahal nilainya di titik itu tetap ada.</p>
 
@@ -1656,7 +1656,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang pemeriksaan berurutan yang sudah dibahas pada Bab 10 Subbab D; di sini yang ditekankan penggolongan jenisnya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 10 Subbab B dan menjadi bahan Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 titik sudut tajam; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 titik sudut tajam dan garis singgung tegak.</p>
+<p>Subbab ini memakai Bab 10 Subbab B dan menjadi bahan Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 sudut tajam dan garis singgung tegak.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut sudut tajam sebagai titik belok, padahal titik belok menuntut turunan yang ada.</p>
 
@@ -1687,7 +1687,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas garis singgung tegak pada kurva implisit; keadaan itu sudah dibahas pada Buku 07 Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sebagai pembanding dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 garis singgung tegak; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab A sebagai pembanding dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 sudut tajam dan garis singgung tegak.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan kurva tidak mempunyai garis singgung karena turunannya tidak ada, padahal garis tegaknya tetap dapat dituliskan.</p>
 
@@ -1714,26 +1714,26 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa limit dua sisi dan nilai fungsinya, lalu tetapkan jenis ketakkontinuannya, kemudian simpulkan ketakterturunan tanpa menghitung hasil bagi, misalnya 1/x tidak terturunkan di 0 karena tidak terdefinisi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: fungsi loncat tidak terturunkan di titik loncatnya, 1/x tidak terturunkan di 0, dan (x² − 1)/(x − 1) tidak terturunkan di x = 1. Latihan: golongkan ketakkontinuan f(x) = 1/x² di x = 0.</p>
+<p>Contoh: fungsi loncat tidak terturunkan di titik loncatnya, 1/x tidak terturunkan di 0, dan (x² − 9)/(x − 3) tidak terturunkan di x = 3. Latihan: golongkan ketakkontinuan f(x) = 1/x² di x = 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang klasifikasi tuntas ketakkontinuan yang sudah dibahas pada Buku 03 Bab 9; di sini klasifikasi itu dipakai sebagai alasan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 10 Subbab A dan Buku 03 Bab 9. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.4 ketakkontinuan dan ketakterturunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 titik sudut tajam dan garis singgung tegak.</p>
+<p>Subbab ini memakai Bab 10 Subbab A dan Buku 03 Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 sudut tajam dan garis singgung tegak.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan fungsi terturunkan di titik yang hanya mempunyai limit sepihak, padahal kekontinuan menuntut kedua sisinya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pemeriksaan berurutan untuk ketakterturunan sebuah fungsi</h3></summary>
+  <summary><h3>D. Peta keputusan menggolongkan jenis titik tak terturunkan</h3></summary>
 
   
-<p><strong>Catatan:</strong> Pembahasan berbatas pada tiga golongan yang dibahas pada bab ini.</p>
+<p><strong>Catatan:</strong> Peta ini menggolongkan bentuk aljabar dan geometri titik tak terturunkan (sudut tajam, taring, garis singgung tegak, dan diskontinu); uji sepihak berurutan dibahas di Bab 10D.</p>
 
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu menjalankan pemeriksaan tiga langkah yang menghasilkan golongan titik tak terturunkan beserta alasannya.</p>
+<p>Pembaca mampu menggolongkan jenis titik tak terturunkan secara langsung dari ciri aljabar rumus dan bentuk geometris grafiknya.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Langkah: kekontinuan, kemiringan sepihak, jenis titik</li>
@@ -1749,7 +1749,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berbatas pada tiga golongan yang dibahas pada bab ini; keadaan turunan yang berosilasi sudah disinggung pada Bab 10 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan menjadi alat Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 penggolongan titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 titik sudut tajam dan garis singgung tegak.</p>
+<p>Subbab ini memakai Subbab A sampai C dan menjadi alat Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 sudut tajam dan garis singgung tegak.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan titik tak terturunkan tanpa golongannya, sehingga pembaca tidak tahu penanganan yang tepat.</p>
 
@@ -1780,7 +1780,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pengaruhnya; penanganan tuntasnya menjadi isi Buku 05 dan Buku 06 dan tidak diulang di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 11 dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §3.1 titik tak terturunkan sebagai calon ekstrem; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 titik sudut tajam dan garis singgung tegak.</p>
+<p>Subbab ini menutup Bab 11 dan menjadi bekal Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 sudut tajam dan garis singgung tegak.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencari titik kritis hanya melalui f′ = 0, sehingga titik tak terturunkan yang menjadi ekstrem sering terlewat.</p>
 
@@ -1818,7 +1818,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fungsi sepotong dengan tak hingga cabang; pola umumnya sama dan tidak ditambah di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 turunan fungsi sepotong; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan fungsi sepotong.</p>
+<p>Subbab ini memakai turunan Bab 2 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 turunan fungsi sepotong dan nilai mutlak; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan di titik sambung.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan cabang di luar selangnya, sehingga hasilnya berlaku di tempat yang salah.</p>
 
@@ -1845,11 +1845,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa kesamaan nilai fungsi, lalu hitung turunan sepihak dari kedua cabang, kemudian bandingkan hasilnya, misalnya x² dan 2x bertemu di x = 1 dengan turunan 2 dari kedua sisi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: f(x) = x² untuk x &lt; 1 dan 2x − 1 untuk x ≥ 1 terturunkan di x = 1 karena kedua turunan sepihaknya 2. Latihan: periksa f(x) = x² untuk x &lt; 2 dan 4x − 3 untuk x ≥ 2.</p>
+<p>Contoh: f(x) = x³ untuk x &lt; 1 dan 3x − 2 untuk x ≥ 1 terturunkan di x = 1 karena f(1) = 1 dan kedua turunan sepihaknya bernilai 3. Latihan: periksa f(x) = x² untuk x &lt; 2 dan 4x − 3 untuk x ≥ 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai turunan sepihak yang sudah dibangun pada Bab 10 Subbab B dan tidak mengulang definisinya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 10 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 turunan di titik sambung; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan fungsi sepotong.</p>
+<p>Subbab ini memakai Bab 10 dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 turunan fungsi sepotong dan nilai mutlak; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan di titik sambung.</p>
 <h4>Kesalahan umum</h4>
 <p>Memeriksa kesamaan nilai fungsi tetapi tidak memeriksa turunan sepihak, sehingga sambungan bersudut dikira halus.</p>
 
@@ -1880,7 +1880,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas nilai mutlak berlapis; keadaan itu dikerjakan dengan pola yang sama dan tidak ditambah di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Bab 18. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.4 turunan nilai mutlak; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 turunan fungsi sepotong dan nilai mutlak; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan di titik sambung.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan |x| sebagai 1 di semua titik, sehingga titik nol yang bermasalah tidak pernah tercatat.</p>
 
@@ -1911,7 +1911,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menyebut sifat itu sebagai contoh; penerapannya pada soal terapan tidak dibahas karena di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan pemeriksaan Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 fungsi tangga; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan fungsi sepotong.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan pemeriksaan Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 turunan fungsi sepotong dan nilai mutlak; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan di titik sambung.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan fungsi tangga terturunkan di titik loncatan karena turunannya nol di antara loncatan.</p>
 
@@ -1938,11 +1938,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa kesamaan nilai fungsi, lalu kesamaan turunan sepihak, kemudian periksa kekontinuan turunannya, misalnya sambungan yang menyamakan kemiringan tetapi tidak menyamakan turunan keduanya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: fungsi bernilai x² untuk x &lt; 1 dan 2x − 1 untuk x ≥ 1 terturunkan di x = 1 dengan f′(1) = 2, tetapi f″ meloncat dari 2 menjadi 0 di sana. Latihan: periksa kekontinuan turunan pada sambungan x³ dan 3x − 2 di x = 1.</p>
+<p>Contoh: fungsi bernilai x² + 1 untuk x &lt; 2 dan 4x − 3 untuk x ≥ 2 terturunkan di x = 2 dengan f′(2) = 4, tetapi f″ meloncat dari 2 menjadi 0 di sana. Latihan: periksa kekontinuan turunan pada sambungan x³ dan 3x − 2 di x = 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pemeriksaan kekontinuan turunan; akibatnya pada kecekungan dibahas pada Buku 06 Bab 4 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 12 dan menegaskan bahwa keterturunan tidak menjamin turunan yang kontinu. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 turunan yang meloncat di titik sambung; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan fungsi sepotong.</p>
+<p>Subbab ini menutup Bab 12 dan menegaskan bahwa keterturunan tidak menjamin turunan yang kontinu. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 turunan fungsi sepotong dan nilai mutlak; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 keterdiferensialan di titik sambung.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai uji turunan kedua di sekitar titik sambung tanpa memeriksa kekontinuan turunannya.</p>
 
@@ -1980,7 +1980,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penghapusan parameter secara umum; penghapusan itu dipakai hanya sebagai pemeriksaan dan tidak dituntut selalu.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1 kurva parametrik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai notasi fungsi Buku 01 Bab 15 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1–10.2 kurva parametrik dan turunannya; Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.1–7.2 kalkulus kurva parametrik.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap tanda parameter sama dengan arah sumbu x, sehingga arah kurvanya tergambar terbalik.</p>
 
@@ -2007,11 +2007,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama hitung dy/dt, lalu hitung dx/dt, kemudian bagikan keduanya, misalnya x = t² dan y = t³ memberi 3t²/(2t) = 1,5t.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x = t² dan y = t³, kemiringan di t = 2 adalah 3, dan di t = 1 adalah 1,5. Latihan: tentukan dy/dx untuk x = t + 1, y = t² pada t = 3.</p>
+<p>Contoh: pada x = cos t dan y = sin t, dy/dx = cos t/(−sin t) = −cot t; di t = π/4 kemiringannya −1, dan di t = π/3 kemiringannya −1/√3 ≈ −0,5774. Latihan: tentukan dy/dx untuk x = t + 1, y = t² pada t = 3.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan menurunkan rumus itu melalui aturan rantai secara singkat; penurunan tuntasnya tidak dituntut di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.2 turunan kurva parametrik; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.2 kalkulus kurva parametrik.</p>
+<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi dasar Subbab C sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1–10.2 kurva parametrik dan turunannya; Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.1–7.2 kalkulus kurva parametrik.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi kedua laju dengan urutan terbalik, sehingga kemiringannya menjadi kebalikannya.</p>
 
@@ -2042,7 +2042,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas garis singgung tegak secara rinci; syaratnya bertukar peran dan dibahas pada Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §9.1 garis singgung kurva parametrik; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.2 kalkulus kurva parametrik.</p>
+<p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1–10.2 kurva parametrik dan turunannya; Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.1–7.2 kalkulus kurva parametrik.</p>
 <h4>Kesalahan umum</h4>
 <p>Menetapkan garis singgung mendatar hanya dari dy/dt tanpa memeriksa dx/dt, sehingga titik dengan kedua laju nol ikut dilaporkan.</p>
 
@@ -2069,11 +2069,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama hitung dy/dx, lalu turunkan hasilnya terhadap t, kemudian bagi dengan dx/dt, misalnya 1,5t menurunkan menjadi 1,5 dan dibagi 2t memberi 3/(4t).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x = t² dan y = t³, turunan keduanya adalah 3/(4t), sehingga di t = 2 nilainya 0,375. Latihan: tentukan d²y/dx² untuk x = t, y = t² di t = 1.</p>
+<p>Contoh: pada x = t² + 1 dan y = t³ − t, dy/dx = (3t² − 1)/(2t) dan d²y/dx² = (3t² + 1)/(4t³); di t = 1 nilainya d²y/dx² = 4/4 = 1. Latihan: tentukan d²y/dx² untuk x = t, y = t² di t = 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada orde dua; turunan orde lebih tinggi jarang dipakai dan memerlukan pola yang sama berulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan Buku 06 Bab 4 sebagai pemakaiannya. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.2 turunan kedua kurva parametrik; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.2 kalkulus kurva parametrik.</p>
+<p>Subbab ini memakai Subbab B dan Buku 06 Bab 4 sebagai pemakaiannya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1–10.2 kurva parametrik dan turunannya; Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.1–7.2 kalkulus kurva parametrik.</p>
 <h4>Kesalahan umum</h4>
 <p>Membagi dy/dx dengan dx/dt tanpa menurunkannya lebih dahulu, sehingga hasilnya bukan turunan kedua.</p>
 
@@ -2100,11 +2100,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama hitung kedua laju, lalu susun akar jumlah kuadratnya, kemudian tuliskan bentuk panjang busurnya, misalnya x = t² dan y = t³ memberi akar dari 4t² + 9t⁴.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk x = t² dan y = t³ pada 0 ≤ t ≤ 1, panjang busurnya dinyatakan oleh bentuk akar 4t² + 9t⁴ yang dihitung dari 0 sampai 1. Latihan: susun bentuk panjang busur x = t, y = t² pada 0 ≤ t ≤ 2.</p>
+<p>Contoh: untuk gerak melingkar x = 3 cos t dan y = 3 sin t, laju sesaat sepanjang lintasan ialah ds/dt = √((−3 sin t)² + (3 cos t)²) = 3 satuan per detik (integral panjang busur dibahas di Buku 09/10). Latihan: hitung laju sesaat ds/dt untuk x = 2t, y = t² pada t = 1,5.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya menyusun bentuknya; penghitungan nilai panjang busur memerlukan integral dan menjadi bahan buku lanjutan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi jembatan ke buku integral. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.2 panjang busur kurva parametrik; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab B dan menjadi jembatan ke buku integral. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1–10.2 kurva parametrik dan turunannya; Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.1–7.2 kalkulus kurva parametrik.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan kedua laju tanpa mengkuadratkannya, sehingga hasilnya bukan panjang lintasan.</p>
 
@@ -2135,7 +2135,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada penetapan garis tegak; penanganan titik dengan kedua laju nol dibahas pada Buku 07 Bab 6 dengan pendekatan yang lebih umum.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 13 dan menyiapkan Bab 14. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.2 garis singgung tegak kurva parametrik; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.2 kalkulus kurva parametrik.</p>
+<p>Subbab ini menutup Bab 13 dan menyiapkan Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §10.1–10.2 kurva parametrik dan turunannya; Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §7.1–7.2 kalkulus kurva parametrik.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut titik dengan kedua laju nol sebagai titik teratur, padahal kemiringannya belum dapat ditetapkan di sana.</p>
 
@@ -2204,7 +2204,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berbatas pada soal yang persamaan pengikatnya sudah jelas dari gambar; soal yang menuntut persamaan tambahan tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 penyusunan model laju berkaitan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9 laju berkaitan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan.</p>
 <h4>Kesalahan umum</h4>
 <p>Memasukkan nilai besaran yang berubah terlalu awal, sehingga persamaannya menjadi tetapan dan tidak dapat diturunkan.</p>
 
@@ -2235,7 +2235,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas soal dengan dua ukuran yang berubah sekaligus tanpa hubungan tambahan; keadaan itu memerlukan persamaan kedua dan tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §3.5 laju berkaitan pada bangun ruang; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan.</p>
+<p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9 laju berkaitan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan rumus isi dengan menganggap jari-jari tetap, sehingga hasilnya nol dan soal tidak terselesaikan.</p>
 
@@ -2266,7 +2266,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pemeriksaan tanda dan besar; pemeriksaan ketelitian angka tidak dituntut karena soal laju berkaitan biasanya memakai angka sederhana.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi kebiasaan pada Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9 pemeriksaan tanda pada laju berkaitan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan.</p>
+<p>Subbab ini memakai Subbab C dan menjadi kebiasaan pada Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9 laju berkaitan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan laju sebagai bilangan positif tanpa arah, sehingga pembaca tidak tahu besaran itu membesar atau mengecil.</p>
 
@@ -2297,7 +2297,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada persamaan jarak dan sudut sederhana; soal yang menuntut geometri rumit tidak termasuk cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 14 dan menyiapkan Bab 15. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan pada jarak dan sudut; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini menutup Bab 14 dan menyiapkan Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9 laju berkaitan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.1 laju berkaitan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan akar tanpa aturan rantai, sehingga penyebut 2D hilang dan hasilnya menjadi dua kali lipat.</p>
 
@@ -2335,7 +2335,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas fungsi dengan struktur yang benar-benar tumpang tindih tanpa bentuk baku; fungsi semacam itu ditulis ulang lebih dahulu.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan dasar Bab 3 dan Bab 5 serta menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 strategi memilih aturan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.6 aturan rantai berlapis.</p>
+<p>Subbab ini memakai aturan dasar Bab 3 dan Bab 5 serta menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai berlapis; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5–2.6 aturan rantai dan fungsi logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap sin(x²) dan sin²x sama, sehingga aturan yang dipakai tertukar dan hasilnya salah.</p>
 
@@ -2366,7 +2366,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berbatas pada tiga lapisan; komposisi lebih dalam dikerjakan dengan pola yang sama dan tidak menambah aturan baru.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.4 aturan rantai berlapis; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai aturan rantai Bab 3 dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai berlapis; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5–2.6 aturan rantai dan fungsi logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghasilkan dua faktor untuk komposisi tiga lapis, sehingga turunan lapisan terdalam hilang.</p>
 
@@ -2393,11 +2393,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama turunkan pembilang dengan aturan rantai, lalu penyebutnya, kemudian susun aturan hasil bagi, misalnya (x² + 1)³ memberi 6x(x² + 1)².</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (x² + 1)³/(x − 1)² memerlukan dua penurunan dengan aturan rantai sebelum aturan hasil bagi disusun. Latihan: turunkan y = √(x)/(x² + 1).</p>
+<p>Contoh: y = (x² + 1)³/(x − 1)² memberi y′ = [6x(x² + 1)²(x − 1)² − 2(x − 1)(x² + 1)³]/(x − 1)⁴; pada x = 2 nilainya y′(2) = (6·2·25·1 − 2·1·125)/1 = 300 − 250 = 50. Latihan: turunkan y = √(x)/(x² + 1).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang bentuk aturan hasil bagi yang sudah dibahas pada Bab 5; di sini yang dilatih urutannya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 5 Subbab D dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 penggabungan aturan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.6 aturan rantai berlapis.</p>
+<p>Subbab ini memakai Bab 5 Subbab D dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai berlapis; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5–2.6 aturan rantai dan fungsi logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyusun aturan hasil bagi lebih dahulu lalu lupa menurunkan bagian dalam, sehingga hasilnya kehilangan faktor.</p>
 
@@ -2428,7 +2428,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; titik yang hilang tetap dicatat seperti pada Bab 5 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 penyederhanaan sebelum penurunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.6 aturan rantai berlapis.</p>
+<p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai berlapis; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5–2.6 aturan rantai dan fungsi logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyederhanakan dengan membagi suku per suku pada penjumlahan di penyebut, padahal cara itu tidak sah.</p>
 
@@ -2459,7 +2459,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pemilihan aturan; diferensiasi logaritmik secara rinci sudah dibahas pada Bab 9.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 15 dan menjadi bahan pemeriksaan Bab 18. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.4 bentuk menyamar fungsi pangkat; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.6 aturan rantai berlapis.</p>
+<p>Subbab ini menutup Bab 15 dan menjadi bahan pemeriksaan Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai berlapis; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5–2.6 aturan rantai dan fungsi logaritma.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai aturan pangkat pada π^x, sehingga hasilnya kehilangan faktor ln π.</p>
 
@@ -2497,7 +2497,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penguraian pangkat tinggi; untuk (x + 1)^20 aturan rantai jelas lebih singkat dan hal itu sudah dibahas pada Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan hasil kali Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 penyederhanaan hasil kali; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1–2.5 penyederhanaan aljabar sebelum menurunkan.</p>
+<p>Subbab ini memakai aturan hasil kali Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.4 penyederhanaan aljabar sebelum diferensiasi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 &amp; §2.3 aturan pangkat, hasil kali, dan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menguraikan pangkat tinggi hanya karena ingin menghindari aturan rantai, sehingga pekerjaannya menjadi jauh lebih panjang.</p>
 
@@ -2528,7 +2528,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penggolongan titik lubang yang sudah dibahas pada Bab 5 Subbab E dan Buku 06 Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai pemfaktoran Buku 01 Bab 6 dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 pemfaktoran sebelum penurunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai pemfaktoran Buku 01 Bab 6 dan menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.4 penyederhanaan aljabar sebelum diferensiasi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 &amp; §2.3 aturan pangkat, hasil kali, dan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Membatalkan faktor sekutu tanpa mencatat titik yang hilang, sehingga turunan dilaporkan berlaku di titik yang tidak termasuk domain.</p>
 
@@ -2559,7 +2559,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas pangkat tak rasional yang memerlukan logaritma; keadaan itu sudah dibahas pada Bab 9 dan Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan pangkat Bab 2 Subbab C dan menjadi bahan Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 penulisan ulang sebagai pangkat; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1–2.5 penyederhanaan aljabar sebelum menurunkan.</p>
+<p>Subbab ini memakai aturan pangkat Bab 2 Subbab C dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.4 penyederhanaan aljabar sebelum diferensiasi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 &amp; §2.3 aturan pangkat, hasil kali, dan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengubah akar menjadi pangkat tetapi lupa mengubah batas domainnya, sehingga hasilnya dipakai di titik yang tidak sah.</p>
 
@@ -2590,7 +2590,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya memberi patokan praktis; tidak ada aturan mutlak karena pilihan bergantung pada bentuk fungsinya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A sampai C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 batas penyederhanaan yang berguna; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1–2.5 penyederhanaan aljabar sebelum menurunkan.</p>
+<p>Subbab ini memakai Subbab A sampai C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.4 penyederhanaan aljabar sebelum diferensiasi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 &amp; §2.3 aturan pangkat, hasil kali, dan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyederhanakan secara berlebihan sampai struktur fungsinya hilang, sehingga aturan yang dipakai tidak lagi sesuai.</p>
 
@@ -2621,7 +2621,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pencatatan domain; penggolongan fungsi yang rumit domainnya sudah dibahas pada Buku 01 dan Buku 06.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi Bab 18. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.4 penyederhanaan yang mengubah domain; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.4 penyederhanaan aljabar sebelum diferensiasi; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.1 &amp; §2.3 aturan pangkat, hasil kali, dan hasil bagi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyederhanakan ln(x²) menjadi 2 ln x tanpa catatan, sehingga hasil turunannya dipakai di luar domain yang sah.</p>
 
@@ -2659,7 +2659,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan ini hanya menangkap kesalahan tanda; kesalahan besar kecilnya nilai tidak tertangkap dan diperiksa pada Subbab B.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai tafsiran laju Bab 8 dan menjadi pemeriksaan pertama pada Subbab B sampai F. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §3.2 pemeriksaan tanda turunan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1–3.4 pemeriksaan tanda dan satuan turunan.</p>
+<p>Subbab ini memakai tafsiran laju Bab 8 dan menjadi pemeriksaan pertama pada Subbab B sampai F. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.7 pemeriksaan tanda dan satuan turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5–1.6 pemeriksaan kewajaran grafik dan satuan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima hasil bertanda negatif untuk fungsi yang jelas naik karena bentuk aljabarnya tampak rapi.</p>
 
@@ -2690,7 +2690,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas taksiran galat hampiran; hal itu dibahas pada Buku 08 Bab 2 dan Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai definisi turunan Bab 1 dan menjadi pemeriksaan kedua pada Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1 pemeriksaan melalui hasil bagi selisih; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1–3.4 pemeriksaan tanda dan satuan turunan.</p>
+<p>Subbab ini memakai definisi turunan Bab 1 dan menjadi pemeriksaan kedua pada Subbab C. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.7 pemeriksaan tanda dan satuan turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5–1.6 pemeriksaan kewajaran grafik dan satuan.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih selang yang terlalu lebar, sehingga selisih hasil bagi besar walaupun turunannya benar.</p>
 
@@ -2721,7 +2721,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pemeriksaan satuan; penafsiran satuan secara lengkap sudah dibahas pada Bab 8 Subbab B dan C.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 8 Subbab B dan menjadi pemeriksaan ketiga pada Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.7 pemeriksaan satuan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1–3.4 pemeriksaan tanda dan satuan turunan.</p>
+<p>Subbab ini memakai Bab 8 Subbab B dan menjadi pemeriksaan ketiga pada Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.7 pemeriksaan tanda dan satuan turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5–1.6 pemeriksaan kewajaran grafik dan satuan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan dua suku yang satuannya berbeda karena keduanya berbentuk angka tanpa satuan tertulis.</p>
 
@@ -2752,7 +2752,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perkiraan bentuk untuk fungsi implisit atau parametrik; keduanya sudah dibahas pada Buku 07 dan Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai aturan pangkat dan hasil kali Bab 2 dan Bab 3 dan menjadi pemeriksaan keempat. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.2 pemeriksaan bentuk turunan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1–3.4 pemeriksaan tanda dan satuan turunan.</p>
+<p>Subbab ini memakai aturan pangkat dan hasil kali Bab 2 dan Bab 3 dan menjadi pemeriksaan keempat. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.7 pemeriksaan tanda dan satuan turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5–1.6 pemeriksaan kewajaran grafik dan satuan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerima turunan polinomial berderajat sama dengan aslinya karena hasilnya tampak masuk akal.</p>
 
@@ -2783,7 +2783,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menganjurkan pemeriksaan silang untuk setiap soal; cara ini dipakai pada soal yang hasilnya diragukan atau dipakai untuk laporan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 15 Subbab C dan Bab 16 Subbab A dan menjadi pemeriksaan terakhir sebelum pelaporan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §3.3 pemeriksaan silang hasil turunan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1–3.4 pemeriksaan tanda dan satuan turunan.</p>
+<p>Subbab ini memakai Bab 15 Subbab C dan Bab 16 Subbab A dan menjadi pemeriksaan terakhir sebelum pelaporan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.7 pemeriksaan tanda dan satuan turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5–1.6 pemeriksaan kewajaran grafik dan satuan.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai dua jalur yang sebenarnya sama, sehingga kesalahan yang sama terulang dan pemeriksaan kehilangan gunanya.</p>
 
@@ -2814,7 +2814,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pemilihan pemeriksaan; penggolongan titik tak terturunkan sudah dibahas pada Bab 10 sampai Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 17 dan menjadi bahan Bab 18 Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.1–3.6 batas pemeriksaan kewajaran; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.1–3.4 pemeriksaan tanda dan satuan turunan.</p>
+<p>Subbab ini menutup Bab 17 dan menjadi bahan Bab 18 Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 &amp; §3.7 pemeriksaan tanda dan satuan turunan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.5–1.6 pemeriksaan kewajaran grafik dan satuan.</p>
 <h4>Kesalahan umum</h4>
 <p>Memaksa pemeriksaan tanda pada fungsi berosilasi, lalu menyimpulkan turunannya salah padahal benar.</p>
 
@@ -2852,7 +2852,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penurunan aturan hasil kali dan hasil bagi; keduanya sudah dibahas pada Bab 3 dan Bab 5.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 3 Subbab B dan Bab 5 Subbab A dan menjadi kesalahan pertama pada galeri ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2 kesalahan lazim aturan hasil kali; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini memakai Bab 3 Subbab B dan Bab 5 Subbab A dan menjadi kesalahan pertama pada galeri ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghafal (uv)′ = u′v′ karena bentuknya tampak sejalan dengan aturan jumlah.</p>
 
@@ -2883,7 +2883,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang aturan rantai berlapis; urutan lapisannya sudah dibahas pada Bab 15 Subbab B.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 15 Subbab A dan menjadi kesalahan kedua pada galeri. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5 kesalahan lazim aturan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini memakai Bab 15 Subbab A dan menjadi kesalahan kedua pada galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan fungsi dalam sebagai satu karena bentuknya hanya satu huruf, misalnya 3x dikira berturunan 1.</p>
 
@@ -2914,7 +2914,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada tiga bentuk itu; bentuk lain yang mirip sudah dibahas pada Bab 15 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 6 Subbab C dan Bab 15 Subbab E dan menjadi kesalahan ketiga pada galeri. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.9 kesalahan lazim fungsi eksponen; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini memakai Bab 6 Subbab C dan Bab 15 Subbab E dan menjadi kesalahan ketiga pada galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai pola yang sama untuk semua bentuk berpangkat tanpa memeriksa letak peubahnya.</p>
 
@@ -2945,7 +2945,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penurunan aturan hasil bagi; bentuknya sudah dibahas pada Bab 5 Subbab A.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 5 dan Bab 6 dan menjadi kesalahan keempat pada galeri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §3.5 kesalahan tanda fungsi trigonometri; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini memakai Bab 5 dan Bab 6 dan menjadi kesalahan keempat pada galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Membuang tanda negatif karena dianggap hanya hiasan, sehingga arah fungsi seluruhnya terbalik.</p>
 
@@ -2976,7 +2976,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penggolongan titik tak terturunkan; hal itu sudah dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 10 sampai Bab 12 dan menjadi kesalahan kelima pada galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 kesalahan pada titik tak terturunkan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini memakai Bab 10 sampai Bab 12 dan menjadi kesalahan kelima pada galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai rumus turunan tanpa memeriksa domainnya, sehingga titik sudut dilaporkan memiliki turunan tertentu.</p>
 
@@ -3007,7 +3007,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; keadaan itu sudah dibahas pada Bab 16 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 16 Subbab D dan menjadi kesalahan keenam pada galeri. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.3 bentuk akhir hasil turunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini memakai Bab 16 Subbab D dan menjadi kesalahan keenam pada galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Memecah pecahan hasil turunan menjadi dua suku yang justru menyulitkan penentuan tanda.</p>
 
@@ -3034,11 +3034,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama pecah fungsi menjadi lapisan, lalu periksa turunan setiap lapisan, kemudian susun kembali, misalnya ln(√(x² + 1)) disederhanakan menjadi ½ ln(x² + 1) lebih dahulu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = ln(√(x² + 1)) sin(2x) lebih mudah diperiksa setelah lapisan logaritmanya disederhanakan. Latihan: tentukan urutan pemeriksaan untuk y = e^{sin(x²)}.</p>
+<p>Contoh: y = ln(√(x² + 1)) sin(2x) = ½ ln(x² + 1) sin(2x) menghasilkan y′ = [x/(x² + 1)] sin(2x) + ln(x² + 1) cos(2x); di x = 0 nilainya 0 dan di x = 1 nilainya ½ sin(2) + ln(2) cos(2) ≈ 0,1661. Latihan: tentukan urutan pemeriksaan untuk y = e^{sin(x²)}.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pilihan pemeriksaan; penyusunan laporan pemeriksaan dibahas pada Bab 20.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 18 dan menjadi bahan Bab 19 dan Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §3.6 kesalahan pada fungsi majemuk; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 kesalahan umum aturan diferensiasi.</p>
+<p>Subbab ini menutup Bab 18 dan menjadi bahan Bab 19 dan Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.2–3.4 kewaspadaan aturan hasil bagi dan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 aturan diferensiasi dan rantai.</p>
 <h4>Kesalahan umum</h4>
 <p>Memeriksa hasil akhir secara menyeluruh tanpa memeriksa lapisan, sehingga kesalahan kecil sulit dilacak.</p>
 
@@ -3076,7 +3076,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pengenalan; penyusunan model, kendala, dan uji ekstrem lengkap dibahas pada Buku 05.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 1 Subbab D dan Bab 4 Subbab C dan membuka jalan ke Buku 05 Bab 1 sampai Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.1 pengantar optimasi; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 &amp; §4.1–4.7 pratinjau pemakaian turunan.</p>
+<p>Subbab ini memakai Bab 1 Subbab D dan Bab 4 Subbab C dan membuka jalan ke Buku 05 Bab 1 sampai Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih titik turunan nol tanpa membandingkan dengan titik ujung, sehingga nilai terbesar di ujung terlewat.</p>
 
@@ -3107,7 +3107,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menggambar kurva secara lengkap; asimtot, daerah terlarang, dan sketsa akhir dibahas pada Buku 06.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 7 Subbab A dan membuka jalan ke Buku 06 Bab 1 sampai Bab 8. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §4.1 pengantar bentuk kurva; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 &amp; §4.1–4.7 pratinjau pemakaian turunan.</p>
+<p>Subbab ini memakai Bab 7 Subbab A dan membuka jalan ke Buku 06 Bab 1 sampai Bab 8. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan kecekungan dari tanda f′ saja, sehingga kurva yang naik diperkirakan selalu cekung ke atas.</p>
 
@@ -3134,11 +3134,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama turunkan kedua ruas terhadap x dengan memperlakukan y sebagai fungsi x, lalu selesaikan untuk y′, kemudian periksa hasilnya pada satu titik, misalnya x² + y² = 25 memberi 2x + 2yy′ = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + y² = 25 diperoleh y′ = −x/y, sehingga di titik (3, 4) kemiringannya −3/4. Latihan: tentukan y′ dari x² + xy = 6.</p>
+<p>Contoh: pada hubungan implisit seperti kurva tertutup x² + y² = r², kemiringan garis singgung lokal di setiap titik tetap terdefinisi lewat aturan rantai tanpa mengisolasi y(x) secara eksplisit (teknik aljabar lengkapnya dibahas di Buku 07). Latihan: jelaskan mengapa persamaan lingkaran tidak dapat ditulis sebagai satu fungsi y = f(x) tunggal.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas turunan implisit orde tinggi maupun titik singular; keduanya dibahas pada Buku 07.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 3 Subbab C dan Bab 13 Subbab B dan membuka jalan ke Buku 07 Bab 1 sampai Bab 7. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6 pengantar penurunan implisit; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 &amp; §4.1–4.7 pratinjau pemakaian turunan.</p>
+<p>Subbab ini memakai Bab 3 Subbab C dan Bab 13 Subbab B dan membuka jalan ke Buku 07 Bab 1 sampai Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan y sebagai konstanta, sehingga persamaan x² + y² = 25 hanya menghasilkan 2x = 0.</p>
 
@@ -3169,7 +3169,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas batas galat, diferensial, dan pembuktian teorema nilai rata-rata; semuanya dibahas pada Buku 08 Bab 1 sampai Bab 10.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 4 Subbab A dan membuka jalan ke Buku 08 Bab 1 sampai Bab 10. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 pengantar hampiran linear; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 &amp; §4.1–4.7 pratinjau pemakaian turunan.</p>
+<p>Subbab ini memakai Bab 4 Subbab A dan membuka jalan ke Buku 08 Bab 1 sampai Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai hampiran di titik yang jauh dari a, sehingga galatnya membesar tanpa disadari.</p>
 
@@ -3196,11 +3196,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tuliskan hubungan antar besaran, lalu turunkan terhadap waktu, kemudian masukkan nilai yang diketahui, misalnya V = (4/3)πr³ memberi dV/dt = 4πr² dr/dt.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: balon dengan dV/dt = 100 cm³/s pada r = 5 cm mengembang dengan dr/dt = 1/π cm/s. Latihan: hitung dr/dt pada r = 10 cm dengan laju yang sama.</p>
+<p>Contoh: pada persegi panjang dengan luas A = p · l yang panjang dan lebarnya berubah terhadap waktu t, aturan hasil kali dan rantai menghubungkan dA/dt = p(dl/dt) + l(dp/dt); pemodelan penuh lintas-domain dilanjutkan di Buku 05. Latihan: tuliskan hubungan laju perubahan keliling K = 2(p + l) terhadap t.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang lima langkah penyusunan model; langkah itu sudah dilatih pada Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 14 Subbab B dan membuka jalan ke Buku 05 Bab 8 dan Buku 06 Bab 16. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9 laju berkaitan pada pemodelan; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 &amp; §4.1–4.7 pratinjau pemakaian turunan.</p>
+<p>Subbab ini memakai Bab 14 Subbab B dan membuka jalan ke Buku 05 Bab 8 dan Buku 06 Bab 16. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan besaran yang berubah terhadap waktu sebagai konstanta, sehingga laju yang dicari menjadi nol.</p>
 
@@ -3231,7 +3231,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya memetakan isi; tidak ada materi baru yang diperkenalkan pada subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 19 dan menjadi jembatan ke studi kasus Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), kata pengantar peta isi kalkulus; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 &amp; §4.1–4.7 pratinjau pemakaian turunan.</p>
+<p>Subbab ini menutup Bab 19 dan menjadi jembatan ke studi kasus Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap buku ini sudah memuat seluruh pemakaian turunan, sehingga pembaca berhenti sebelum aplikasinya dikuasai.</p>
 
@@ -3269,7 +3269,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memperkenalkan aturan baru; seluruh aturan yang dipakai sudah dibahas pada Bab 3, Bab 6, dan Bab 15.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 15 Subbab B dan Bab 16 Subbab C dan menjadi kasus pembuka rangkaian ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 latihan terpadu aturan rantai; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3–3.9 studi kasus terpadu turunan.</p>
+<p>Subbab ini memakai Bab 15 Subbab B dan Bab 16 Subbab C dan menjadi kasus pembuka rangkaian ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan hasil akhir tanpa urutan aturan, sehingga kesalahan pada satu lapisan tidak dapat dilacak.</p>
 
@@ -3300,7 +3300,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas taksiran galat kuantitatif; batas galat dibahas pada Buku 08 Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 17 Subbab A sampai D dan menjadi kasus kedua. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.7 verifikasi hasil turunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3–3.9 studi kasus terpadu turunan.</p>
+<p>Subbab ini memakai Bab 17 Subbab A sampai D dan menjadi kasus kedua. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjalankan pemeriksaan hanya pada satu titik lalu menyimpulkan seluruh fungsi benar, padahal kesalahannya lokal.</p>
 
@@ -3331,7 +3331,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas model ekonomi lanjutan; penerapan pada ekonomi dibahas pada Buku 05 Bab 16.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 8 Subbab C dan menjadi kasus ketiga. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §2.4 contoh penafsiran turunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3–3.9 studi kasus terpadu turunan.</p>
+<p>Subbab ini memakai Bab 8 Subbab C dan menjadi kasus ketiga. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan angka turunan tanpa satuan, sehingga pembaca tidak mengetahui laju terhadap besaran apa.</p>
 
@@ -3362,7 +3362,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penggolongan lengkap titik tak terturunkan; hal itu sudah dibahas pada Bab 10 sampai Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 11 Subbab D dan Bab 12 Subbab C dan menjadi kasus keempat. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.2 laporan turunan fungsi sepotong; Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 aturan dan penerapan turunan.</p>
+<p>Subbab ini memakai Bab 11 Subbab D dan Bab 12 Subbab C dan menjadi kasus keempat. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan satu rumus tunggal untuk fungsi bernilai mutlak tanpa menyebut titik tempat rumus itu gagal.</p>
 
@@ -3389,11 +3389,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama perkirakan panjang kedua jalur, lalu pilih yang lebih pendek, kemudian tuliskan alasannya dalam satu kalimat, misalnya (x² − 1)/(x − 1) disederhanakan menjadi x + 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (x² − 1)/(x − 1) lebih singkat disederhanakan menjadi x + 1 dengan catatan x ≠ 1, sedangkan ln(x²/√x) disederhanakan menjadi 1,5 ln x. Latihan: pilih jalur untuk y = (x³ + x)/x.</p>
+<p>Contoh: y = (x³ − 8)/(x − 2) lebih singkat disederhanakan menjadi x² + 2x + 4 dengan catatan x ≠ 2 (di x = 3, y′(3) = 8), sedangkan ln(x²/√x) disederhanakan menjadi 1,5 ln x. Latihan: pilih jalur untuk y = (x² − 4)/(x − 2) (x ≠ 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain secara mendalam; hal itu sudah dibahas pada Bab 16 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 16 Subbab A sampai D dan menjadi kasus kelima. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.8 keputusan strategi penurunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3–3.9 studi kasus terpadu turunan.</p>
+<p>Subbab ini memakai Bab 16 Subbab A sampai D dan menjadi kasus kelima. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih jalur yang lebih panjang tanpa alasan, lalu kehabisan waktu dan menambah peluang kesalahan.</p>
 
@@ -3424,7 +3424,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menetapkan format baku penulisan; susunan yang dianjurkan bersifat praktis dan dapat disesuaikan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 20 dan menutup Buku 04 secara keseluruhan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 pedoman penulisan jawaban turunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3–3.9 studi kasus terpadu turunan.</p>
+<p>Subbab ini menutup Bab 20 dan menutup Buku 04 secara keseluruhan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyerahkan laporan tanpa memeriksa daftar periksa, sehingga domain dan satuan sering tertinggal.</p>
 
@@ -3455,7 +3455,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memberi ujian akhir; penilaian dilakukan melalui latihan mandiri dan pemeriksaan diri sendiri.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Buku 04 dan menyerahkan pembaca ke Buku 05 sampai Buku 08. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), penutup bab pengantar turunan; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3–3.9 studi kasus terpadu turunan.</p>
+<p>Subbab ini menutup Buku 04 dan menyerahkan pembaca ke Buku 05 sampai Buku 08. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.1–3.6 sintesis aturan diferensiasi; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.3 &amp; §3.6 studi kasus aturan diferensiasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Merasa sudah menguasai seluruh isi karena pernah membacanya, padahal belum pernah menurunkan fungsi majemuk tanpa contoh.</p>
 
