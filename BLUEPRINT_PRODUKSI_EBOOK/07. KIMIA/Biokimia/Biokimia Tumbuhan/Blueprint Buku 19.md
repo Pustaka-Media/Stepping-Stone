@@ -6,6 +6,8 @@
 <li>Buchanan, B. B., Gruissem, W., &amp; Jones, R. L. (Ed.). (2015). <em>Biochemistry &amp; Molecular Biology of Plants</em> (Edisi ke-2). Wiley-Blackwell. ISBN 978-0-470-71421-8.</li>
 <li>Dewick, P. M. (2009). <em>Medicinal Natural Products: A Biosynthetic Approach</em> (Edisi ke-3). Wiley. ISBN 978-0-470-74168-9.</li>
 <li>Taiz, L., Møller, I. M., Murphy, A., &amp; Zeiger, E. (2022/2023). <em>Plant Physiology and Development</em> (Edisi ke-7). Oxford University Press. ISBN 978-0-19-761420-4.</li>
+<li>Evans, W. C. (2009). <em>Trease and Evans' Pharmacognosy</em> (Edisi ke-16). Saunders/Elsevier. ISBN 978-0-7020-2933-2.</li>
+<li>Sarker, S. D., Latif, Z., &amp; Gray, A. I. (Ed.). (2006). <em>Natural Products Isolation</em> (Edisi ke-2). Humana Press. ISBN 978-1-58829-447-1.</li>
 </ul>
 <h2>Daftar Bab Buku 19</h2>
 <details>
@@ -1112,7 +1114,7 @@
 <li>Kondensasikan dua GGPP oleh PSY di plastida membentuk fitoena (C<sub>40</sub>).</li><li>Tambahkan 4 ikatan rangkap terkonjugasi melalui PDS dan ZDS menghasilkan likopena merah.</li><li>Siklisasi ujung menjadi cincin β-ionon (β-karoten) atau belah dengan CCD menjadi apokarotenoid.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Pembentukan 1 mol likopena (C<sub>40</sub>H<sub>56</sub>, MW 536,87 g/mol) dari 8 mol unit C<sub>5</sub> jalur MEP melepaskan total 7 mol PP<sub>i</sub> (6 dari pemanjangan dua GGPP dan 2 dari PSY = 8 mol PP<sub>i</sub>).</p>
+<p><strong>Contoh:</strong> Pembentukan 1 mol likopena (C<sub>40</sub>H<sub>56</sub>, MW 536,87 g/mol) dari 8 mol unit C<sub>5</sub> jalur MEP melepaskan total 8 mol PP<sub>i</sub> (6 dari pemanjangan dua GGPP dan 2 dari PSY = 8 mol PP<sub>i</sub>).</p>
 <p><strong>Latihan:</strong> Jika fitoena (3 ikatan rangkap terkonjugasi) diubah menjadi likopena (11 ikatan rangkap terkonjugasi), berapa pasang atom hidrogen (H<sub>2</sub> ekivalen) yang dilepaskan melalui desaturasi? (jawab: 4 ekivalen H<sub>2</sub> atau 8 atom H)</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas biosintesis karotenoid dan apokarotenoid; peran transfer energi eksiton di antena PSII di Buku 18.</p>
@@ -1641,7 +1643,7 @@
 <li>Epimerisasi (S)-retikulin menjadi (R)-retikulin oleh STORR (+1 NADPH).</li><li>Kopling fenolik C12–C13 oleh salutaridin sintase membentuk kerangka morfinan, lalu reduksi dan penutupan jembatan eter C4–O–C5 membentuk tebain.</li><li>Lakukan 6-O-demetilasi (T6ODM) menjadi neopinon/kodeinon, reduksi menjadi kodein, dan 3-O-demetilasi (CODM) menjadi morfin.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Konversi 10 mmol tebain (311,37 mg/mmol) menjadi 10 mmol morfin (285,34 mg/mmol) mengurangi massa molar sebesar 26,03 g/mol (C<sub>19</sub>H<sub>21</sub>NO<sub>3</sub> → C<sub>17</sub>H<sub>19</sub>NO<sub>3</sub>, kehilangan C<sub>2</sub>H<sub>2</sub> = 26,04 g/mol) dan membutuhkan 2 mol 2-oksoglutarat per mol tebain.</p>
+<p><strong>Contoh:</strong> Konversi 10 mmol tebain (311,37 mg/mmol) menjadi 10 mmol morfin (285,34 mg/mmol) mengurangi massa molar sebesar 26,03 g/mol (C<sub>19</sub>H<sub>21</sub>NO<sub>3</sub> → C<sub>17</sub>H<sub>19</sub>NO<sub>3</sub>, kehilangan C<sub>2</sub>H<sub>2</sub> = 26,04 g/mol) serta membutuhkan 2 mol 2-oksoglutarat (demetilasi oleh T6ODM dan CODM) dan 1 mol NADPH (reduksi kodeinon → kodein oleh kodeinon reduktase, COR) per mol tebain.</p>
 <p><strong>Latihan:</strong> Jika lateks kering *Papaver somniferum* mengandung 1,43% b/b morfin (MW 285,34 g/mol), berapa mmol morfin dalam 50 g lateks kering? (jawab: 2,51 mmol)</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas jalur enzimatis morfinan dalam tumbuhan opium; farmakologi analgesik opioid dan regulasi narkotika medis di Bidang 05.</p>
@@ -1855,8 +1857,8 @@
 <ul>
 <li>Mekanisme kavitasi akustik pada UAE (memecah dinding sel pada suhu rendah 25–40 °C untuk antosianin/senyawa termolabil) versus pemanasan dipol dielektrik pada MAE.</li>
 <li>Risiko degradasi senyawa termolabil (mis. glikosida sianogenik atau antosianin) pada Soxhlet panas berkepanjangan dibanding efisiensi rasio bahan:pelarut.</li>
-<li>Primer: Dewick (2009), Bab 2, §2.1, hlm. 9–12.</li>
-<li>Pelengkap: Taiz dkk. (2022/2023), Bab 24, hlm. 701–704.</li>
+<li>Primer: Sarker, Latif, & Gray (Ed.) (2006), Bab 2 (Initial and Bulk Extraction), hlm. 27–46.</li>
+<li>Pelengkap: Evans (2009), Bagian 4 (Extraction of Plant Material), hlm. 135–140.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Laju produktivitas ekstraksi P<sub>eks</sub> = Massa senyawa terekstraksi / (Massa simplisia × Waktu ekstraksi) dalam mg g<sup>−1</sup> jam<sup>−1</sup>.</p>
@@ -2214,7 +2216,7 @@
 <ul>
 <li>Perlindungan metabolit labil (antosianin, minyak atsiri, kurkumin) dari panas, oksigen, dan cahaya menggunakan bahan penyalut biopolimer (maltodekstrin, gum arab, siklodekstrin).</li>
 <li>Pemisahan senyawa aktif permukaan (tidak terenkapsulasi, mudah teroksidasi) dari senyawa inti dalam matriks mikrokapsul melalui pencucian pelarut selektif.</li>
-<li>Primer: Dewick (2009), Bab 2, §2.1, hlm. 10–12.</li>
+<li>Primer: Evans (2009), Bagian 3 (Deterioration of Stored Drugs & Formulasi Ekstrak), hlm. 115–128.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Bab 17–18, hlm. 423, 457.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -2276,13 +2278,13 @@
 <li>Pelengkap: Taiz dkk. (2022/2023), Bab 24, hlm. 713–716.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Faktor peningkatan elisitasi E<sub>f</sub> = Kandungan<sub>terelisitasi</sub> / Kandungan<sub>kontrol</sub>; optimasi dilakukan pada fase pertumbuhan eksponensial akhir agar tidak mematikan biomassa sel.</p>
+<p>Faktor peningkatan produksi volumetrik E<sub>f,vol</sub> = Produksi_volumetrik<sub>terelisitasi</sub> (mg/L) / Produksi_volumetrik<sub>kontrol</sub> (mg/L), sedangkan faktor peningkatan kadar spesifik E<sub>f,spesifik</sub> = Kadar<sub>terelisitasi</sub> (mg/g DW) / Kadar<sub>kontrol</sub> (mg/g DW); optimasi dilakukan pada fase pertumbuhan eksponensial akhir agar tidak mematikan biomassa sel.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
 <li>Tumbuhkan kultur suspensi sel atau akar berambut hingga fase logaritmik akhir (mis. hari ke-10).</li><li>Tambahkan elisitor MeJA (mis. 100 μM dalam etanol steril) dan inkubasi selama 24–72 jam.</li><li>Panen sel dan ukur biomassa kering (DW) serta kadar metabolit (mg/g DW) untuk menghitung produksi total (mg/L).</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Kultur sel *Taxus* kontrol menghasilkan 4,0 mg/g DW paklitaksel dengan biomassa 12 g DW/L (total 48 mg/L). Setelah elisitasi MeJA 100 μM, biomassa sedikit turun ke 10 g DW/L tetapi kadar melonjak menjadi 24,0 mg/g DW, menghasilkan total 240 mg/L (peningkatan E<sub>f</sub> = 5,0×).</p>
+<p><strong>Contoh:</strong> Kultur sel *Taxus* kontrol menghasilkan 4,0 mg/g DW paklitaksel dengan biomassa 12 g DW/L (total 48 mg/L). Setelah elisitasi MeJA 100 μM, biomassa sedikit turun ke 10 g DW/L tetapi kadar melonjak menjadi 24,0 mg/g DW, menghasilkan total 240 mg/L (peningkatan volumetrik E<sub>f,vol</sub> = 5,0×; spesifik E<sub>f,spesifik</sub> = 6,0×).</p>
 <p><strong>Latihan:</strong> Kultur akar berambut *Atropa belladonna* kontrol menghasilkan 2,5 mg/g DW skopolamin (biomassa 8 g/L). Setelah elisitasi MeJA, kadar naik menjadi 9,0 mg/g DW dengan biomassa 7,5 g/L. Berapa mg/L total skopolamin yang dihasilkan? (jawab: 67,5 mg/L)</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas elisitasi kultur jaringan tumbuhan; proses hilir pemurnian obat klinis di Bidang 05.</p>
@@ -2326,8 +2328,8 @@
 <ul>
 <li>Kerentanan sel tumbuhan berukuran besar (20–100 μm) bervakuola terhadap tegangan geser impeller Rushton, sehingga lebih cocok menggunakan bioreaktor *air-lift* atau gelombang (*wave bioreactor*).</li>
 <li>Penggunaan sistem dua-tahap (tahap 1: media pertumbuhan biomassa cepat; tahap 2: media produksi minim nitrat + elisitor) untuk mengatasi waktu penggandaan sel yang lambat (2–5 hari).</li>
-<li>Primer: Buchanan dkk. (2015), Bab 24, §24.5 &amp; §24.8, hlm. 1266, 1278.</li>
-<li>Pelengkap: Dewick (2009), Bab 2, §2.1, hlm. 8–10.</li>
+<li>Primer: Evans (2009), Bagian 3 (Plant Cell and Tissue Culture & Biological Conversions), hlm. 94–106.</li>
+<li>Pelengkap: Buchanan dkk. (2015), Bab 24, §24.5 &amp; §24.8, hlm. 1266, 1278.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Laju transfer oksigen OTR = k<sub>L</sub>a · (C* − C<sub>L</sub>); produktivitas volumetrik sistem dua-tahap Q<sub>P</sub> = C<sub>produk_akhir</sub> / (t<sub>tumbuh</sub> + t<sub>produksi</sub>).</p>
@@ -2353,8 +2355,8 @@
 <ul>
 <li>Pemilihan senyawa penanda (*marker compound*): penanda aktif (mis. kurkumin pada kunyit, andrografolida pada sambiloto) dan penanda analitis khas spesies melalui profil sidik jari KCKT.</li>
 <li>Pengendalian mutu fisikokimia: susut pengeringan (&lt; 10% mencegah kapang), kadar abu total/tidak larut asam, dan batas cemaran logam berat (Pb, Cd, As, Hg) dengan AAS/ICP-MS.</li>
-<li>Primer: Dewick (2009), Bab 2, §2.1, hlm. 8–12.</li>
-<li>Pelengkap: Heldt & Piechulla (2011), Bab 16, §16.1, hlm. 399–401.</li>
+<li>Primer: Evans (2009), Bagian 3 (Quality Control & Standardization), hlm. 121–132.</li>
+<li>Pelengkap: Sarker, Latif, & Gray (Ed.) (2006), Bab 1 (Natural Product Isolation Overview), hlm. 1–25.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Kadar penanda (%) = (C<sub>HPLC</sub> × V<sub>labu</sub> × FP / m<sub>ekstrak_kering</sub>) × 100%, dengan koreksi kadar air: m<sub>ekstrak_kering</sub> = m<sub>ekstrak_basah</sub> × (1 − % susut pengeringan/100).</p>
