@@ -143,7 +143,7 @@
 <h4>Tujuan</h4>
 <p>Membandingkan distribusi umur kedua tipe gugus dan mengaitkannya dengan keberadaan bintang O/B muda atau Cabang Raksasa Merah penuh.</p>
 <h4>Poin bahasan</h4>
-<p>Umur gugus terbuka di Bima Sakti (sebagian besar 1 Myr–1 Gyr, sedikit yang mencapai 4–8 Gyr seperti M67 dan NGC 6791) vs gugus globular (10–13 Gyr), serta dampaknya pada bintang paling terang di masing-masing gugus.</p>
+<p>Umur gugus terbuka di Bima Sakti (sebagian besar 1 Myr–1 Gyr, sedikit yang mencapai 4–8 Gyr seperti M67 dan NGC 6791) vs gugus globular (10–13 Gyr), serta dampaknya pada bintang paling terang di tiap gugus.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Distribusi umur gugus adalah sebaran frekuensi gugus dari umur t yang mencerminkan kesetimbangan antara laju pembentukan gugus baru dan laju disrupsi dinamis di lingkungan masing-masing.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -295,7 +295,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung kerapatan bintang di pusat dan di cincin kontrol luar: probabilitas keanggotaan spasial P_spat = (n_gugus − n_latar) / n_gugus. 2) Untuk akurasi tinggi, hitung jarak Mahalanobis pada ruang gerak diri dan paralaks Gaia (μ_α*, μ_δ, ϖ) agar hanya bintang dengan probabilitas keanggotaan P_memb &gt; 0,7 yang masuk ke CMD bersih.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Dalam lingkaran berjari-jari 1° mengelilingi Pleiades, terdeteksi ~3.500 bintang di katalog Gaia, sebagian besar adalah bintang piringan berjarak 500–2.000 pc. Namun dalam diagram (μ_α*, μ_δ), sekitar ~1.200 bintang berkumpul ketat di sekitar (μ_α* = +20,0 mas/yr, μ_δ = −45,5 mas/yr) dan paralaks ϖ ≈ 7,34 mas. Setelah membuang sisanya, pita deret utama dan sekuens biner Pleiades langsung terlihat setajam silet! Latihan: Mengapa pembersihan anggota berbasis gerak diri lebih mudah dilakukan di gugus terbuka dekat daripada gugus globular jauh di d &gt; 15 kpc?</p>
+<p>Contoh: Dalam lingkaran berjari-jari 1° mengelilingi Pleiades, terdeteksi ~3.500 bintang di katalog Gaia, sebagian besar adalah bintang piringan berjarak 500–2.000 pc. Namun dalam diagram (μ_α*, μ_δ), sekitar ~1.200 bintang berkumpul ketat di sekitar (μ_α* = +20,0 mas/yr, μ_δ = −45,5 mas/yr) dan paralaks ϖ ≈ 7,34 mas (sehingga d = 1.000 / 7,34 ≈ 136,2 pc; bintang berparalaks ϖ &lt; 5 mas atau d &gt; 200 pc tereliminasi langsung). Setelah membuang sisanya, pita deret utama dan sekuens biner Pleiades langsung terlihat setajam silet! Latihan: Mengapa pembersihan anggota berbasis gerak diri lebih mudah dilakukan di gugus terbuka dekat daripada gugus globular jauh di d &gt; 15 kpc?</p>
 <h4>Batas Cakupan</h4>
 <p>pembersihan CMD gugus dari bintang lapangan; detail teknik astrometri satelit Gaia dibahas lebih lanjut di Bab 17.A.</p>
 <h4>Keterkaitan</h4>
@@ -359,7 +359,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Batas Penipisan Litium (Lithium Depletion Boundary, LDB) adalah batas magnitudo atau luminositas tajam di bagian paling redup gugus muda (katai M/L) yang memisahkan bintang bermassa cukup tinggi yang sudah membakar habis litiumnya (T_c ≥ 2,5 × 10⁶ K) dari bintang lebih ringan yang masih mempertahankan garis Li I λ6708 Å.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Pada gugus berumur ~20–200 Myr, ukur posisi batas litium L_LDB dari spektroskopi bintang-bintang katai merah amat redup. 2) Karena kontraksi pra-MS penuh-konvektif mengikuti skala waktu Kelvin-Helmholtz sangat terprediksi, t_LDB hampir tidak terpengaruh oleh ketidakpastian overshooting maupun rotasi! 3) Gabungkan LDB dengan fitting turnoff atas untuk mengunci umur hingga presisi ~5–10%.</p>
+<p>1) Pada gugus berumur ~20–200 Myr, ukur posisi batas litium L_LDB dari spektroskopi bintang-bintang katai merah amat redup. 2) Karena kontraksi pra-MS penuh-konvektif mengikuti skala waktu Kelvin-Helmholtz yang sangat terprediksi, t_LDB hampir tidak terpengaruh oleh ketidakpastian overshooting maupun rotasi! 3) Gabungkan LDB dengan fitting turnoff atas untuk mengunci umur hingga presisi ~5–10%.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Berdasarkan turnoff bintang B6V saja, estimasi umur Pleiades sempat bervariasi lebar antara 75 Myr (tanpa overshooting) hingga 130 Myr (dengan overshooting). Namun pengamatan garis Li I pada katai merah redup Pleiades menemukan LDB terletak di M_I ≈ +8,8 mag, yang secara independen mengunci umur Pleiades tepat pada ~125 Myr — membuktikan perlunya pencampuran inti pada bintang B! Latihan: Mengapa metode LDB tidak dapat digunakan menentukan umur gugus terbuka tua seperti M67 (4 Gyr) atau gugus globular seperti M13 (11,7 Gyr)?</p>
 <h4>Batas Cakupan</h4>
@@ -463,11 +463,11 @@
 <h4>Poin bahasan</h4>
 <p>Peran opasitas ion H⁻ dan garis serapan logam di fotosfer dingin, cara mengukur [Fe/H] gugus secara fotometrik dari tinggi dan kemiringan RGB (metode ΔV_1,4 atau warna (B−V)_0,g), serta perbedaan tampilan HB pada gugus miskin logam vs kaya logam.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Indeks kemiringan RGB fotometrik (seperti parameter S atau ΔV_1,4, yaitu beda magnitudo antara tingkat HB dan titik RGB pada warna intrinsik (B−V)₀ = +1,4) mengukur empiris kecuraman Cabang Raksasa Merah sangat sensitif ke metalisitas [Fe/H] gugus globular.</p>
+<p>Indeks kemiringan RGB fotometrik (seperti parameter S atau ΔV_1,4, yaitu beda magnitudo antara tingkat HB dan titik RGB pada warna intrinsik (B−V)₀ = +1,4) mengukur secara empiris kecuraman Cabang Raksasa Merah yang sangat sensitif ke metalisitas [Fe/H] gugus globular.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Bandingkan dua gugus berumur sama (~12 Gyr): gugus miskin logam ([Fe/H] = −2,0) memiliki RGB hampir tegak dan berwarna lebih biru, dengan ΔV_1,4 ≈ 3,0 mag. 2) Gugus kaya logam ([Fe/H] = −0,7) memiliki RGB jauh lebih landai dan merah (karena selubung lebih opak pada T_eff rendah), dengan ΔV_1,4 ≈ 1,8 mag. 3) Selain itu, ZAMS gugus miskin logam duduk ~0,5–1,0 mag di bawah ZAMS Matahari (posisi subkatai).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika CMD gugus globular M92 ([Fe/H] = −2,3) ditumpangkan di atas CMD 47 Tucanae ([Fe/H] = −0,7) setelah menyamakan luminositas HB, Cabang Raksasa Merah 47 Tucanae melengkung jauh ke kanan hingga mencapai (B−V)₀ &gt; +1,6 dan tampak lebih redup di pita V di ujungnya akibat molekul TiO, sedangkan RGB M92 menjulang curam dan berhenti di sekitar (B−V)₀ ≈ +1,3! Latihan: Mengapa di gugus globular kaya logam seperti 47 Tucanae, bintang-bintang Cabang Horizontalnya hampir seluruhnya berkumpul di sisi merah (Red HB) di dekat RGB?</p>
+<p>Contoh: Jika CMD gugus globular M92 ([Fe/H] = −2,3) ditumpangkan di atas CMD 47 Tucanae ([Fe/H] = −0,7) setelah menyamakan luminositas HB, Cabang Raksasa Merah 47 Tucanae melengkung jauh ke kanan hingga mencapai (B−V)₀ &gt; +1,6 dan tampak lebih redup di pita V di ujungnya akibat molekul TiO, sedangkan RGB M92 menjulang curam dan berhenti di sekitar (B−V)₀ ≈ +1,3 (selisih warna RGB Δ(B−V)₀ &gt; 0,3 mag pada tingkat luminositas yang sama langsung menandakan selisih [Fe/H] ≈ 1,6 dex)! Latihan: Mengapa di gugus globular kaya logam seperti 47 Tucanae, bintang-bintang Cabang Horizontalnya hampir seluruhnya berkumpul di sisi merah (Red HB) di dekat RGB?</p>
 <h4>Batas Cakupan</h4>
 <p>diagnosa [Fe/H] dari bentuk CMD gugus; teori atmosfer bintang di balik opasitas H⁻ dan TiO di Buku 03.</p>
 <h4>Keterkaitan</h4>
@@ -487,7 +487,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ingat kembali bahwa warna bintang di HB sangat peka ke massa selubung hidrogen tersisa M_env = M_HB − M_core (dengan M_core ≈ 0,48 M☉ konstan). 2) Semakin kecil M_env, semakin biru posisi bintang di HB! 3) Parameter yang memperkecil M_env pada [Fe/H] tetap meliputi: umur lebih tua (M_TO lebih kecil), kehilangan massa RGB lebih besar, atau pengayaan helium awal Y lebih tinggi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Gugus globular M3 dan M13 keduanya memiliki metalisitas hampir identik ([Fe/H] ≈ −1,5). Namun M3 memiliki bintang HB merata dari sisi merah hingga sisi biru (termasuk ratusan bintang RR Lyrae), sedangkan M13 hampir tidak memiliki HB merah dan bintang HB-nya memanjang jauh ke suhu sangat panas di sisi biru! Perbedaan ini menunjukkan bahwa faktor selain [Fe/H] — terutama perbedaan umur ~1 Gyr dan pengayaan helium pada populasi kedua M13 — bekerja sebagai parameter kedua. Latihan: Jika dua gugus globular memiliki [Fe/H] sama tetapi gugus A lebih tua 1,5 Gyr daripada gugus B, gugus manakah yang diharapkan memiliki Cabang Horizontal lebih biru?</p>
+<p>Contoh: Gugus globular M3 dan M13 keduanya memiliki metalisitas hampir identik ([Fe/H] ≈ −1,5). Namun M3 memiliki bintang HB merata dari sisi merah hingga sisi biru (termasuk ratusan bintang RR Lyrae), sedangkan M13 hampir tidak memiliki HB merah dan bintang HB-nya memanjang jauh ke suhu sangat panas di sisi biru! Perbedaan ini menunjukkan bahwa faktor selain [Fe/H] — terutama perbedaan umur ~1 Gyr dan pengayaan helium pada populasi kedua M13 — bekerja sebagai parameter kedua (selisih umur Δt ≈ +1,0 Gyr menurunkan massa selubung pasca-RGB sekitar ΔM_env ≈ 0,03 M☉ sehingga bintang HB bergeser jauh ke suhu lebih panas). Latihan: Jika dua gugus globular memiliki [Fe/H] sama tetapi gugus A lebih tua 1,5 Gyr daripada gugus B, gugus manakah yang diharapkan memiliki Cabang Horizontal lebih biru?</p>
 <h4>Batas Cakupan</h4>
 <p>fenomena parameter kedua pada HB gugus globular; penjelasan detail struktur HB tunggal sudah ada di Buku 04.</p>
 <h4>Keterkaitan</h4>
@@ -507,7 +507,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pisahkan Populasi Pertama (1P, komposisi mirip bintang halo lapangan dengan [Na/Fe] rendah dan [O/Fe] tinggi) dari Populasi Kedua (2P, terpolusi oleh produk siklus CNO dan rantai NeNa–MgAl, sehingga [Na/Fe] tinggi, [O/Fe] rendah, dan ΔY &gt; 0). 2) Ukur fraksi 2P ke total anggota gugus: di gugus globular bermassa besar (&gt; 10⁵ M☉), fraksi 2P umumnya mendominasi sekitar 50–80% populasi!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pengamatan HST ke gugus globular NGC 2808 mengungkapkan tiga jalur deret utama paralel yang jelas terpisah warna, masing-masing berkorespondensi dengan fraksi helium Y ≈ 0,25 (1P), Y ≈ 0,31 (2P menengah), dan Y ≈ 0,38 (2P ekstrem) pada [Fe/H] = −1,14 sama! Populasi kaya helium tersebut menjelaskan sekaligus keberadaan bintang HB biru ekstrem di gugus tersebut. Latihan: Mengapa populasi ganda dengan antikorrelasi Na–O hampir tidak pernah ditemukan di gugus terbuka berumur muda hingga menengah?</p>
+<p>Contoh: Pengamatan HST ke gugus globular NGC 2808 mengungkapkan tiga jalur deret utama paralel yang jelas terpisah warna, tiap berkorespondensi dengan fraksi helium Y ≈ 0,25 (1P), Y ≈ 0,31 (2P menengah), dan Y ≈ 0,38 (2P ekstrem) pada [Fe/H] = −1,14 sama (kenaikan ΔY = +0,13 menaikkan berat molekul rata-rata μ sehingga bintang deret utama bermassa sama tampak ~0,04 mag lebih biru di warna optik–UV)! Populasi kaya helium tersebut menjelaskan sekaligus keberadaan bintang HB biru ekstrem di gugus tersebut. Latihan: Mengapa populasi ganda dengan antikorrelasi Na–O hampir tidak pernah ditemukan di gugus terbuka berumur muda hingga menengah?</p>
 <h4>Batas Cakupan</h4>
 <p>ciri observasional dan implikasi CMD dari Populasi Ganda di gugus globular; model spesifik pencemar (bintang AGB vs bintang masif berotasi cepat) masih menjadi riset aktif.</p>
 <h4>Keterkaitan</h4>
@@ -695,7 +695,7 @@
 <h4>Poin bahasan</h4>
 <p>Terpotongnya PDMF di sisi atas akibat kematian bintang M &gt; M_TO menjadi katai putih, bintang neutron, dan lubang hitam; pelandaian PDMF di sisi bawah di gugus globular tua akibat penguapan dinamis bintang M &lt; 0,4 M☉; dan mengapa gugus terbuka muda (10–150 Myr) paling mendekati IMF sejati.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi Massa Masa Kini (Present-Day Mass Function, PDMF) adalah distribusi massa bintang hidup yang masih teramati di gugus pada umur t tertentu, yang hanya identik dengan IMF pada rentang massa yang belum berevolusi dan belum terlucuti dinamis.</p>
+<p>Fungsi Massa Masa Kini (Present-Day Mass Function, PDMF) adalah distribusi massa bintang hidup yang masih teramati di gugus pada umur t tertentu, yang hanya identik dengan IMF pada rentang massa yang belum berevolusi dan belum terlucuti secara dinamis.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tentukan batas atas PDMF deret utama dari umur gugus: M_max = M_TO(t). 2) Pada gugus muda (t &lt; t_rh), ambil PDMF di rentang 0,1 M☉ &lt; M &lt; M_TO sebagai IMF langsung. 3) Pada gugus tua (t &gt; t_rh), rekonstruksi massa awal bintang mati dari jumlah sisa katai putih dan koreksi pelucutan dinamis di massa rendah.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -763,9 +763,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Massa Jeans (M_J) adalah batas massa minimum di mana gaya gravitasi diri suatu gumpalan gas bersuhu T dan kerapatan ρ melampaui tekanan termal internalnya sehingga gumpalan tersebut runtuh membentuk bintang atau fragmen.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung massa Jeans termal: M_J ≈ (5 k_B T / (G μ m_H))^(3/2) × (3 / (4 π ρ))^(1/2). 2) Pada T = 15 K dan kerapatan partikel n_H2 = 10⁴ cm⁻³ (ρ ≈ 3,3 × 10⁻¹⁷ kg/m³, μ ≈ 2,33), diperoleh M_J ≈ 2 M☉ — jauh lebih kecil daripada massa gumpalan 1.000 M☉ sehingga gumpalan pecah menjadi ratusan protostellar cores!</p>
+<p>1) Hitung massa Jeans termal: M_J ≈ (5 k_B T / (G μ m_H))^(3/2) × (3 / (4 π ρ))^(1/2). 2) Pada T = 10 K, n = 10⁵ cm⁻³ (ρ = n μ m_H ≈ 3,9 × 10⁻¹⁶ kg/m³, μ = 2,33) menghasilkan M_J ≈ 1,7 M☉ — jauh lebih kecil daripada massa gumpalan 1.000 M☉ sehingga gumpalan pecah menjadi ratusan protostellar cores!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Suatu gumpalan molekul padat bermassa M_clump = 2.500 M☉ berkerapatan n_H2 = 3 × 10⁴ cm⁻³ bermassa Jeans lokal hanya ~1,2 M☉. Karena M_clump / M_J ≈ 2.000, gumpalan raksasa tersebut tidak runtuh menjadi satu bintang supermasif, melainkan terfragmentasi secara berjenjang menjadi seribu lebih inti bintang muda yang kelak membentuk satu gugus terbuka! Latihan: Apa yang terjadi pada massa Jeans ketika awan yang sedang runtuh menjadi lebih padat di suhu T hampir konstan (isothermal collapse)?</p>
+<p>Contoh: Suatu gumpalan molekul padat bermassa M_clump = 2.500 M☉ bersuhu T = 10 K dan berkerapatan n = 2 × 10⁵ cm⁻³ (ρ ≈ 7,8 × 10⁻¹⁶ kg/m³, μ = 2,33) bermassa Jeans lokal M_J ≈ 1,2 M☉. Karena M_clump / M_J = 2.500 / 1,2 ≈ 2.080, gumpalan raksasa tersebut tidak runtuh menjadi satu bintang supermasif, melainkan terfragmentasi secara berjenjang menjadi seribu lebih inti bintang muda yang kelak membentuk satu gugus terbuka! Latihan: Apa yang terjadi pada massa Jeans ketika awan yang sedang runtuh menjadi lebih padat di suhu T hampir konstan (isothermal collapse)?</p>
 <h4>Batas Cakupan</h4>
 <p>fragmentasi gumpalan menjadi sistem gugus; mekanisme akresi piringan protoplanet per bintang milik rumpun Eksoplanet/Bintang Muda.</p>
 <h4>Keterkaitan</h4>
@@ -1029,13 +1029,13 @@
 <p><strong>Catatan:</strong> Mengelompokkan gugus bintang dari 'umur dinamis' (t / t_rh), bukan sekadar umur kronologisnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menunjukkan bagaimana rasio umur fisik ke waktu relaksasi (t / t_rh) menentukan apakah gugus masih muda dinamis atau sudah matang mengalami segregasi massa dan penguapan.</p>
+<p>Menunjukkan bagaimana rasio umur fisik ke waktu relaksasi (t / t_rh) menentukan apakah gugus masih muda secara dinamis atau sudah matang mengalami segregasi massa dan penguapan.</p>
 <h4>Poin bahasan</h4>
 <p>Mengapa gugus terbuka berumur 100–500 Myr memiliki t / t_rh ≈ 1–5 (sudah terelaksasi dan mulai menguap!), sedangkan gugus globular berumur 12 Gyr memiliki variasi lebar t / t_rh dari ~0,5 (seperti ω Centauri, belum terelaksasi penuh) hingga &gt; 20 (seperti M15 dan NGC 6397, sudah berulang kali terelaksasi).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Umur dinamis gugus (dynamical age, τ_dyn,cl = t / t_rh) adalah rasio antara umur evolusi bintang gugus ke waktu relaksasi setengah massanya, yang mengukur berapa banyak siklus relaksasi telah dilalui oleh gugus tersebut.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rasio τ_dyn,cl = t_age / t_rh. 2) Jika t_age / t_rh &lt; 0,5: gugus masih muda dinamis (distribusi massa awal masih terpelihara baik). 3) Jika t_age / t_rh ≈ 1–5: segregasi massa sudah berlangsung jelas. 4) Jika t_age / t_rh ≳ 10–15: gugus berpotensi telah melewati keruntuhan inti dan penguapan signifikan!</p>
+<p>1) Hitung rasio τ_dyn,cl = t_age / t_rh. 2) Jika t_age / t_rh &lt; 0,5: gugus masih muda secara dinamis (distribusi massa awal masih terpelihara baik). 3) Jika t_age / t_rh ≈ 1–5: segregasi massa sudah berlangsung jelas. 4) Jika t_age / t_rh ≳ 10–15: gugus berpotensi telah melewati keruntuhan inti dan penguapan signifikan!</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Gugus globular raksasa ω Centauri (M ≈ 4 × 10⁶ M☉, r_h ≈ 7 pc) memiliki t_rh sangat panjang (~12 Gyr) sehingga meski berumur 12 Gyr, umur dinamisnya baru t / t_rh ≈ 1,0! Sebaliknya, gugus globular kecil dan padat NGC 6397 (M ≈ 10⁵ M☉, r_h ≈ 2,3 pc) memiliki t_rh ≈ 0,4 Gyr sehingga pada umur 12,5 Gyr ia telah melewati ~31 kali waktu relaksasi — dan benar saja, NGC 6397 teramati telah runtuh inti! Latihan: Hitung umur dinamis t / t_rh Pleiades jika t_age = 125 Myr dan t_rh = 93 Myr!</p>
 <h4>Batas Cakupan</h4>
@@ -1046,7 +1046,7 @@
 
 <details>
 <summary><h3>E. Waktu Relaksasi Pusat (t_rc) vs Waktu Relaksasi Setengah Massa (t_rh)</h3></summary>
-<p><strong>Catatan:</strong> Menjelaskan mengapa bagian inti gugus globular berevolusi dinamis puluhan kali lebih cepat daripada bagian luarnya.</p>
+<p><strong>Catatan:</strong> Menjelaskan mengapa bagian inti gugus globular berevolusi secara dinamis puluhan kali lebih cepat daripada bagian luarnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan waktu relaksasi pusat t_rc dari t_rh dan menunjukkan mengapa inti gugus dapat runtuh jauh sebelum seluruh gugus terelaksasi.</p>
@@ -1759,7 +1759,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ukur kecepatan radial v_i dari pergeseran Doppler Δλ / λ = v_i / c untuk N ≥ 50 bintang anggota. 2) Hitung dispersi kecepatan intrinsik setelah mengurangkan galat ukur σ_err: σ_1D² = σ_obs² − ⟨σ_err²⟩. 3) Keluarkan bintang biner yang menunjukkan Δv_rad &gt; 3 σ_1D antar-observasi agar σ_1D tidak bias naik!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Survei VLT/MUSE ke inti gugus globular padat berhasil memperoleh lebih dari 10.000 spektrum bintang individu per gugus, memetakan profil dispersi kecepatan σ_1D(R) tepat sampai ke R = 1 detik busur dari pusat tanpa terganggu penumpukan cahaya! Latihan: Mengapa kontaminasi bintang biner spektroskopik pada sampel kecepatan radial kecil (N = 20 bintang) dapat membuat estimasi massa virial gugus terbuka melambung palsu?</p>
+<p>Contoh: Survei VLT/MUSE ke inti gugus globular padat berhasil memperoleh lebih dari 10.000 spektrum bintang individu per gugus, memetakan profil dispersi kecepatan σ_1D(R) tepat sampai ke R = 1 detik busur dari pusat tanpa terganggu penumpukan cahaya; jika dispersi teramati di satu ring adalah σ_obs = 9,85 km/s dengan galat rata-rata σ_err = 1,15 km/s, maka dispersi intrinsik sejatinya adalah σ_1D = √(9,85² − 1,15²) = √(97,02 − 1,32) ≈ 9,78 km/s! Latihan: Mengapa kontaminasi bintang biner spektroskopik pada sampel kecepatan radial kecil (N = 20 bintang) dapat membuat estimasi massa virial gugus terbuka melambung palsu?</p>
 <h4>Batas Cakupan</h4>
 <p>aplikasi spektroskopi multi-objek pada dinamika dan kimia gugus; fisika pembentukan garis spektrum di Buku 02 dan Buku 03.</p>
 <h4>Keterkaitan</h4>
@@ -1893,23 +1893,23 @@
 </details>
 
 <details>
-<summary><h3>E. Gugus Bintang Ekstragalaktik: Gugus Muda Masif dan Jejak Pembentukan Bintang Galaksi Induk</h3></summary>
-<p><strong>Catatan:</strong> Memperluas penerapan konsep gugus bintang ke luar Bima Sakti melalui gugus muda masif (YMC) di Awan Magellan dan galaksi bertabrakan.</p>
+<summary><h3>E. Diagnostik Fotometri Terintegrasi dan Sistem Gugus Ekstragalaktik</h3></summary>
+<p><strong>Catatan:</strong> Memperluas aplikasi gugus bintang ke galaksi jauh ketika bintang anggota tidak lagi dapat dipisahkan satu per satu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan bagaimana gugus muda masif ekstragalaktik menjembatani sifat gugus terbuka muda dan gugus globular purba serta merekam episode ledakan pembentukan bintang galaksi induk.</p>
+<p>Menjelaskan cara membaca umur, metalisitas, dan massa gugus bintang ekstragalaktik dari spektrum serta warna terintegrasinya, serta membandingkan frekuensi spesifik sistem gugus globular antar-tipe galaksi.</p>
 <h4>Poin bahasan</h4>
-<p>Karakteristik Young Massive Clusters (YMC, massa &gt; 10⁴ M☉, umur &lt; 100 Myr) seperti R136 di LMC dan gugus di galaksi Antennae, mengapa kondisi tekanan tinggi di galaksi bertabrakan memicu pembentukan calon gugus globular, serta batas resolusi fotometri ekstragalaktik.</p>
+<p>Evolusi rasio massa–cahaya populasi tunggal Υ_V(t) dari ~10 Myr hingga ~12 Gyr, degenerasi umur–metalisitas pada warna terintegrasi (B−V) atau (V−I), serta frekuensi spesifik gugus globular S_N di galaksi spiral versus elips raksasa (seperti M87).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Gugus muda masif (YMC) adalah gugus bintang terikat bermassa 10⁴–10⁶ M☉ dan berumur &lt; 100 Myr yang rapat (r_h ≈ 1–5 pc), sehingga berperan sebagai analog modern bagi tahap awal gugus globular.</p>
+<p>Frekuensi spesifik gugus globular (S_N = N_GC × 10^(0,4 (M_V + 15))) adalah jumlah gugus globular per satuan luminositas galaksi induk yang dinormalkan ke M_V = −15 mag; rasio massa–cahaya terintegrasi Υ_V = M / L_V mengukur massa gugus per luminositas visual.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Taksir massa total YMC dari luminositas terintegrasi dan rasio massa–cahaya sintetis (M = Υ_V L_V) dari model SSP pada umur t dan metalisitas Z. 2) Hitung σ_1D ≈ √(G M / (5 r_h)) dan t_cross ≈ 0,978 Myr × (r_h / pc) / (σ_1D / km s⁻¹); jika t / t_cross &gt; 5, gugus telah terikat dinamis.</p>
+<p>1) Hitung massa gugus tak teresolusi memakai M = Υ_V(t, [Fe/H]) × L_V dari pustaka model SSP. 2) Untuk galaksi induk bermagnitudo mutlak M_V dan populasi N_GC, hitung S_N = N_GC × 10^(0,4 (M_V + 15)).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Gugus YMC di galaksi Antennae memiliki L_V = 2 × 10⁷ L☉ pada umur t = 10 Myr (Υ_V ≈ 0,04 M☉/L☉) dan r_h = 3,0 pc, menghasilkan massa M ≈ 8 × 10⁵ M☉, σ_1D ≈ 15,1 km/s, dan t_cross ≈ 0,19 Myr. Karena t / t_cross ≈ 52, gugus ini sudah terikat kuat! Latihan: Mengapa Υ_V gugus berumur 10 Myr jauh lebih kecil daripada Υ_V gugus globular berumur 12 Gyr?</p>
+<p>Contoh: Galaksi elips raksasa M87 memiliki M_V ≈ −22,7 mag dan menampung sekitar N_GC ≈ 12.000 gugus globular, menghasilkan S_N = 12.000 × 10^(0,4 × (−7,7)) ≈ 10,0 — jauh melampaui galaksi spiral normal (S_N ≈ 0,5–1)! Latihan: Jika Υ_V gugus berumur 10 Myr bernilai ~0,04 M☉/L☉ sedangkan gugus 12 Gyr bernilai ~2,0 M☉/L☉, berapa rasio L_V keduanya untuk massa gugus sama?</p>
 <h4>Batas Cakupan</h4>
-<p>Membahas sifat fisis dan evolusi gugus bintang ekstragalaktik sebagai laboratorium populasi tunggal; dinamika interaksi galaksi penuh dibahas di Buku 26.</p>
+<p>Diagnostik fotometri terintegrasi dan sistem gugus ekstragalaktik; dinamika dan evolusi penuh galaksi induk dibahas di Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan sintesis gugus Bima Sakti (Subbab 18.A–18.D) ke populasi gugus ekstragalaktik sebelum daftar periksa penutup di Subbab 18.F. Rujukan: Binney &amp; Merrifield (1998) Bab 6 (§6.2) dan Salaris &amp; Cassisi (2005) Bab 9 (§9.1).</p>
+<p>Menghubungkan sintesis gugus Bima Sakti (Subbab 18.A–18.D) ke pengamatan gugus ekstragalaktik sebelum daftar periksa penutup di Subbab 18.F. Rujukan: Binney &amp; Merrifield (1998) Bab 6 (§6.2) dan Salaris &amp; Cassisi (2005) Bab 9 (§9.1).</p>
 </details>
 
 <details>
