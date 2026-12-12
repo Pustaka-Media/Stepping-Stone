@@ -2,4358 +2,652 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> Bentuk dan standar ulir ISO metrik dan Unified; jenis baut, mur, sekrup, dan sekrup penekan; gaya pra-beban dan torsi pengencangan; perilaku sambungan baut geser dan tarik; pelonggaran dan metode penguncian; dasar ulir daya (power screw) meliputi gesekan, torsi, dan efisiensi. TIDAK membahas sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan).</p>
+<p><strong>Batas Cakupan:</strong> Bentuk dan standar ulir ISO metrik serta Unified; jenis baut, mur, sekrup, dan stud; gaya pra-beban, kekakuan sambungan, dan torsi pengencangan; kekuatan lucut ulir; perilaku sambungan baut tarik, geser sentris, geser eksentris, dan momen guling; pengantar ketahanan beban berulang pada baut; mekanisme pelonggaran dan metode penguncian; serta mekanika, efisiensi, penguncian mandiri, kekuatan gigi, dan tekuk ulir daya (power screw). TIDAK membahas sambungan keling, las, dan adhesif struktural (milik Buku 03), dan tidak menurunkan teori fatik umum (milik rumpun Kekuatan Material dan Teori Kegagalan).</p>
 
 <details>
 <summary><h2>Bab 1: Fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menetapkan peran mekanis sambungan dapat-bongkar.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui perbedaan ulir pengikat statik dan ulir pemindah daya gerak; Konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam; Jenis kepala baut, soket kunci dalam, dan profil penggerak torsi; Varian mur standar, mur mahkota, mur flensa, dan ring pelat datar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Perbedaan Ulir Pengikat Statik dan Ulir Pemindah Daya Gerak</h3></summary>
+<p><strong>Catatan:</strong> Membedakan fungsi penjepitan statik dengan transmisi gerak aksial.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan ulir pengikat berbentuk V-60° dari ulir daya persegi maupun trapesium berdasarkan efisiensi, kapasitas geser, dan fungsi mengunci sendiri.</p><h4>Poin bahasan</h4><p>Mekanisme bidang miring heliks pada ulir pengikat dan ulir daya; Sudut profil V-60° versus profil persegi 0° dan trapesium 29°/30°.</p><h4>Definisi &amp; notasi</h4><p>Ulir pengikat memakai sudut puncak 2α = 60° untuk memaksimalkan tekanan normal dan gesekan agar tahan kendur, sedangkan ulir daya memakai sudut kecil (0°–30°) guna menekan gesekan aksial.</p><h4>Rumus &amp; prosedur</h4><p>1) Identifikasi fungsi utama rakitan (penjepitan tetap atau translasi beban). 2) Periksa frekuensi siklus gerak. 3) Pilih profil V-60° untuk pengikat statik atau trapesium/persegi untuk aktuator linear.</p><h4>Contoh &amp; latihan</h4><p>Sebuah mesin press memakai ulir M20×2,5 (V-60°) untuk mengikat pelat cetakan (statik) dan ulir Tr24×5 (30°) untuk menggerakkan meja naik-turun. Pada beban angkat F = 10 kN, sudut profil 30° mengurangi komponen gaya radial dibanding profil 60°. Latihan: Jelaskan mengapa baut M16 tidak layak dipakai sebagai poros penggerak meja mesin frais.</p><h4>Batas Cakupan</h4><p>Belum membahas penurunan rumus torsi angkat dan efisiensi mekanis ulir daya (dibahas di Bab 15–16).</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, McGraw-Hill, ISBN 978-0-07-339821-1, Bab 8 §8-1 & §8-2; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, Wiley, ISBN 978-1-119-47568-2, Bab 10 §10.1–10.2.</p><h4>Kesalahan umum</h4><p>Memakai baut pengikat standar ISO metrik sebagai ulir penggerak kontinyu sehingga ulir cepat aus dan efisiensi turun di bawah 25%.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Perbedaan ulir pengikat statik dan ulir pemindah daya gerak</h3></summary>
+<details>
+<summary><h3>B. Konfigurasi Baut Tembus, Sekrup Mesin pada Lubang Berulir, dan Baut Tanam</h3></summary>
+<p><strong>Catatan:</strong> Menentukan arsitektur pengikatan sesuai akses perakitan dan material pelat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih konfigurasi baut-mur tembus (through bolt), sekrup tudung (cap screw), atau baut tanam (stud) berdasarkan ketebalan flensa, akses sisi belakang, dan kekakuan material induk.</p><h4>Poin bahasan</h4><p>Baut tembus dengan mur dan ring pada pelat berlubang lolos; Sekrup tudung masuk ke lubang ulir pada blok cor atau baja tebal.</p><h4>Definisi &amp; notasi</h4><p>Baut tembus menjepit pelat sepanjang l = Σt menggunakan mur terpisah; sekrup tudung mengandalkan ulir dalam komponen induk dengan panjang keterlibatan L<sub>e</sub>; baut tanam terpasang permanen di satu sisi dan dikencangkan mur di sisi luar.</p><h4>Rumus &amp; prosedur</h4><p>1) Cek akses kunci di kedua sisi sambungan. 2) Evaluasi material induk (besi cor/aluminium atau baja). 3) Jika sering dibongkar pada blok lunak, pilih baut tanam; jika tembus dan ada ruang mur, pilih baut tembus.</p><h4>Contoh &amp; latihan</h4><p>Penutup silinder mesin berbahan paduan aluminium (tebal flensa 18 mm) sering dibuka untuk inspeksi. Memakai baut M10 langsung ke ulir aluminium berisiko merusak ulir rumah; beralih ke stud M10 kelas 8.8 dengan L<sub>e</sub> = 20 mm di blok mencegah keausan ulir aluminium. Latihan: Tentukan panjang jepitan total jika dua pelat baja 14 mm dan 16 mm dijepit baut tembus dengan dua ring masing-masing tebal 2,5 mm.</p><h4>Batas Cakupan</h4><p>Perhitungan detail kuat tarik lucut ulir dalam pada material lunak dibahas di Bab 9.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-3; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, CRC Press, ISBN 978-0-8493-8176-8, Bab 1.</p><h4>Kesalahan umum</h4><p>Memakai sekrup mesin berulang kali langsung pada lubang ulir aluminium tanpa stud atau sisipan ulir sehingga ulir rumah rontok setelah beberapa siklus bongkar-pasang.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Jenis Kepala Baut, Soket Kunci Dalam, dan Profil Penggerak Torsi</h3></summary>
+<p><strong>Catatan:</strong> Memilih geometri kepala pengikat menurut ruang kunci dan kapasitas torsi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mencocokkan kepala segi enam (hex), soket segi enam dalam (SHCS), dan kepala flensa bergerigi dengan ruang bebas alat pengencang serta kebutuhan luasan tumpu.</p><h4>Poin bahasan</h4><p>Kepala segi enam standar (ISO 4014/4017) dan ruang ayun kunci pas; Sekrup kepala soket silindris (ISO 4762) untuk ruang sempit dan lubang benam.</p><h4>Definisi &amp; notasi</h4><p>Diameter lingkar luar kepala soket d<sub>k</sub> umumnya 1,5d (M12 → d<sub>k</sub> = 18 mm), lebih ringkas daripada lebar antar-sisi kepala hex s = 19 mm yang masih butuh ruang ayun kunci ring sekitar 32 mm.</p><h4>Rumus &amp; prosedur</h4><p>1) Ukur jarak pusat baut ke dinding atau rusuk rumah mesin. 2) Cek kecukupan luasan tumpu di bawah kepala terhadap tegangan luluh pelat. 3) Pilih SHCS untuk ruang sempit atau hex/flensa untuk perakitan terbuka.</p><h4>Contoh &amp; latihan</h4><p>Baut M12 dipasang pada flensa berjarak pusat lubang e = 16 mm dari dinding rumah pompa. Kepala hex M12 (s = 19 mm, setengah diagonal = 11,0 mm) tidak memberi ruang kunci ring, sedangkan SHCS M12 (d<sub>k</sub> = 18 mm, r = 9 mm) masuk ke lubang counterbore Ø20 mm dengan ruang kunci L-hex 6 mm. Latihan: Hitung tekanan tumpu rata-rata di bawah kepala SHCS M12 (Ø18 mm, lubang lolos Ø13,5 mm) pada pra-beban 40 kN.</p><h4>Batas Cakupan</h4><p>Tidak membahas prosedur manufaktur penempaan dingin kepala baut (ranah Teknik Produksi).</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, Pearson, ISBN 978-0-13-444118-4, Bab 19 §19-7; ISO 4014 / ISO 4762 (standar dimensi baut hex dan soket).</p><h4>Kesalahan umum</h4><p>Merancang jarak pusat baut ke dinding terlalu rapat untuk kunci soket sehingga baut hanya bisa diputar seperenam putaran dan gagal mencapai torsi target.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan ulir pengikat statik dan ulir pemindah daya gerak secara tepat dalam rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan ulir pengikat statik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details>
+<summary><h3>D. Varian Mur Standar, Mur Flensa, dan Fungsi Ring Pelat Datar</h3></summary>
+<p><strong>Catatan:</strong> Menentukan kombinasi mur dan ring untuk menjaga distribusi tekanan tumpu.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih mur heksagonal standar (ISO 4032), mur tebal, mur flensa, serta ring pelat datar (ISO 7089/7090) untuk menjembatani lubang lolos dan melindungi permukaan komponen.</p><h4>Poin bahasan</h4><p>Tinggi mur standar (~0,8d pada ISO 4032) versus mur tipis (jam nut); Mur flensa untuk membagi gaya apit ke area lebih lebar tanpa ring lepas.</p><h4>Definisi &amp; notasi</h4><p>Luas tumpu ring atau kepala baut A<sub>b</sub> = (π/4)(d<sub>w</sub>² − d<sub>h</sub>²), dengan d<sub>w</sub> diameter bidang kontak dan d<sub>h</sub> diameter lubang lolos. Tekanan tumpu p<sub>b</sub> = F<sub>i</sub> / A<sub>b</sub> harus lebih kecil dari batas luluh tekan pelat S<sub>y,pelat</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung luas kontak A<sub>b</sub> di bawah mur/kepala baut. 2) Hitung p<sub>b</sub> = F<sub>i</sub> / A<sub>b</sub> pada pra-beban maksimum. 3) Jika p<sub>b</sub> melampaui 0,8·S<sub>y,pelat</sub> atau lubang berbentuk slot, tambahkan ring datar diperkeras.</p><h4>Contoh &amp; latihan</h4><p>Baut M12 kelas 10.9 (F<sub>i</sub> = 62 kN) menjepit pelat aluminium 6061-T6 (S<sub>y</sub> = 275 MPa) dengan lubang lolos d<sub>h</sub> = 13,5 mm dan diameter bidang tumpu mur d<sub>w</sub> = 18 mm. A<sub>b</sub> = (π/4)(18² − 13,5²) = 111,3 mm², menghasilkan p<sub>b</sub> = 62.000 / 111,3 = 557 MPa > 275 MPa (meluluh!). Menambah ring keras OD 24 mm memberi A<sub>b</sub> = (π/4)(24² − 13,5²) = 309,3 mm² sehingga p<sub>b</sub> turun menjadi 200,5 MPa (aman). Latihan: Hitung p<sub>b</sub> jika d<sub>h</sub> diperbesar ke 14,5 mm dengan ring OD 24 mm.</p><h4>Batas Cakupan</h4><p>Ring pengunci pegas, Nord-Lock, dan mur pengunci nilon dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 1 & Bab 6; ISO 4032 & ISO 7089 (standar mur hex dan ring datar).</p><h4>Kesalahan umum</h4><p>Memasang baut kekuatan tinggi kelas 10.9/12.9 langsung di atas pelat aluminium tanpa ring keras sehingga mur ambles dan pra-beban hilang akibat relaksasi.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbedaan ulir pengikat statik dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</li>
-    <li>Pokok ulir pemindah daya gerak pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan ulir pengikat statik dan ulir pemindah daya gerak dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — perbedaan ulir pengikat statik; ulir pemindah daya gerak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan ulir pengikat statik dan ulir pemindah daya gerak bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan ulir pengikat statik dan ulir pemindah daya gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir diambil kasus yang memuat perbedaan ulir pengikat statik, lalu perbedaan ulir pengikat statik dan ulir pemindah daya gerak dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan ulir pengikat statik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan ulir pengikat statik dan ulir pemindah daya gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan ulir pengikat statik dan ulir pemindah daya gerak meletakkan bekal bagi seluruh rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Ke depan, hasilnya diteruskan ke "Konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam secara tepat dalam rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konfigurasi sambungan baut tembus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok konfigurasi sambungan baut tembus dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</li>
-    <li>Pokok sekrup mesin pada lubang berulir pada subbab ini</li>
-    <li>Pokok dan baut tanam pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — konfigurasi sambungan baut tembus; sekrup mesin pada lubang berulir; dan baut tanam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir diambil kasus yang memuat konfigurasi sambungan baut tembus, lalu konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam dikerjakan mengikuti pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data konfigurasi sambungan baut tembus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbedaan ulir pengikat statik dan ulir pemindah daya gerak" sebagai bekal masuk; tanpa bekal itu, konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jenis kepala baut, soket kunci dalam, dan profil penggerak torsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Jenis kepala baut, soket kunci dalam, dan profil penggerak torsi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis kepala baut, soket kunci dalam, dan profil penggerak torsi secara tepat dalam rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis kepala baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jenis kepala baut dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</li>
-    <li>Pokok soket kunci dalam pada subbab ini</li>
-    <li>Pokok dan profil penggerak torsi pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis kepala baut, soket kunci dalam, dan profil penggerak torsi dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — jenis kepala baut; soket kunci dalam; dan profil penggerak torsi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis kepala baut, soket kunci dalam, dan profil penggerak torsi bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis kepala baut, soket kunci dalam, dan profil penggerak torsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir diambil kasus yang memuat jenis kepala baut, lalu jenis kepala baut, soket kunci dalam, dan profil penggerak torsi dikerjakan mengikuti pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis kepala baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis kepala baut, soket kunci dalam, dan profil penggerak torsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konfigurasi sambungan baut tembus, sekrup mesin pada lubang berulir, dan baut tanam" sebagai bekal masuk; tanpa bekal itu, jenis kepala baut, soket kunci dalam, dan profil penggerak torsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Varian mur standar, mur mahkota, mur flensa, dan ring pelat datar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Varian mur standar, mur mahkota, mur flensa, dan ring pelat datar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan varian mur standar, mur mahkota, mur flensa, dan ring pelat datar secara tepat dalam rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai varian mur standar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok varian mur standar dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</li>
-    <li>Pokok mur mahkota pada subbab ini</li>
-    <li>Pokok mur flensa pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah varian mur standar, mur mahkota, mur flensa, dan ring pelat datar, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — varian mur standar; mur mahkota; mur flensa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks varian mur standar, mur mahkota, mur flensa, dan ring pelat datar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada varian mur standar, mur mahkota, mur flensa, dan ring pelat datar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir yang memuat varian mur standar: diketahui dan ditanyakan ditulis lebih dulu, pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi diterapkan pada varian mur standar, mur mahkota, mur flensa, dan ring pelat datar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada varian mur standar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada varian mur standar, mur mahkota, mur flensa, dan ring pelat datar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jenis kepala baut, soket kunci dalam, dan profil penggerak torsi" sebagai bekal masuk; tanpa bekal itu, varian mur standar, mur mahkota, mur flensa, dan ring pelat datar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sekrup penekan atau set screw untuk penahan aksial dan torsi ringan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sekrup penekan atau set screw untuk penahan aksial dan torsi ringan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sekrup penekan atau set screw untuk penahan aksial dan torsi ringan secara tepat dalam rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sekrup penekan atau set screw untuk penahan aksial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sekrup penekan atau set screw untuk penahan aksial dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</li>
-    <li>Pokok torsi ringan pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sekrup penekan atau set screw untuk penahan aksial dan torsi ringan, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — sekrup penekan atau set screw untuk penahan aksial; torsi ringan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sekrup penekan atau set screw untuk penahan aksial dan torsi ringan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sekrup penekan atau set screw untuk penahan aksial dan torsi ringan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir yang memuat sekrup penekan atau set screw untuk penahan aksial: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada sekrup penekan atau set screw untuk penahan aksial dan torsi ringan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sekrup penekan atau set screw untuk penahan aksial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sekrup penekan atau set screw untuk penahan aksial dan torsi ringan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Varian mur standar, mur mahkota, mur flensa, dan ring pelat datar" sebagai bekal masuk; tanpa bekal itu, sekrup penekan atau set screw untuk penahan aksial dan torsi ringan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak secara tepat dalam rangkaian fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Pada akhir subbab, pembaca sanggup membedakan batas cakupan sambungan ulir terhadap sambungan las dari keling dan memilih pendekatan yang tepat untuk masing-masing di dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas cakupan sambungan ulir terhadap sambungan las dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir</li>
-    <li>Pokok keling pada subbab ini</li>
-    <li>Pokok dan pasak pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — batas cakupan sambungan ulir terhadap sambungan las; keling; dan pasak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir diambil kasus yang memuat batas cakupan sambungan ulir terhadap sambungan las, lalu batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas cakupan sambungan ulir terhadap sambungan las dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sekrup penekan atau set screw untuk penahan aksial dan torsi ringan" sebagai bekal masuk; tanpa bekal itu, batas cakupan sambungan ulir terhadap sambungan las, keling, dan pasak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir untuk dipakai pada bab berikutnya, "Geometri Ulir Sekrup dan Terminologi Baku". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fungsi Sambungan Ulir dan Klasifikasi Pengikat Berulir dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Pemetaan Aplikasi Pengikat dan Batas Cakupan Sambungan Non-Ulir</h3></summary>
+<p><strong>Catatan:</strong> Memisahkan lingkup desain sambungan ulir dari sambungan las.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memetakan kapan sambungan ulir lebih unggul dibanding las atau keling, sekaligus menetapkan batas cakupan desain sebelum memilih komponen.</p><h4>Poin bahasan</h4><p>Keunggulan bongkar-pasang, inspeksi lapangan, dan penyesuaian celah; Batasan sambungan ulir: konsentrasi tegangan takik dan sensitivitas getaran.</p><h4>Definisi &amp; notasi</h4><p>Sambungan ulir dipilih bila komponen menuntut perawatan berkala, penyetelan aksial, atau penyambungan material tak-sejenis (misalnya baja ke komposit/aluminium) yang sulit dilas.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan apakah sambungan permanen atau dapat dibongkar. 2) Cek apakah presisi posisi lateral boleh ditahan oleh gesekan baut atau wajib memakai pin dowel terpisah. 3) Tetapkan standar referensi (ISO atau ASME).</p><h4>Contoh &amp; latihan</h4><p>Penutup rumah roda gigi memerlukan pemisahan berkala setiap 2.000 jam operasi dan keselarasan sumbu bantalan ±0,02 mm. Solusi tepat adalah memakai 2 buah pin dowel Ø10 m6 untuk akurasi posisi dan 8 buah baut M10 kelas 8.8 untuk gaya apit penutup, bukan mengandalkan lubang baut sebagai penepat. Latihan: Sebutkan tiga alasan teknis mengapa pengelasan langsung tidak cocok untuk tutup inspeksi tangki bertekanan.</p><h4>Batas Cakupan</h4><p>Sambungan keling, las, dan adhesif dibahas di Buku 03.</p><h4>Keterkaitan</h4><p>Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.1; Norton (2020), Machine Design: An Integrated Approach, Ed. 6, Pearson, ISBN 978-0-13-520439-9, Bab 15.</p><h4>Kesalahan umum</h4><p>Mengandalkan baut standar di dalam lubang lolos (clearance hole) sebagai penentu keselarasan presisi tanpa pin dowel, menyebabkan pergeseran posisi saat perakitan ulang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Geometri Ulir Sekrup dan Terminologi Baku</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan anatomi heliks ulir.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk; Diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter; Sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar; Ulir kanan dan ulir kiri beserta konvensi arah pengencangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri Ulir Sekrup dan Terminologi Baku sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Diameter Mayor, Diameter Pitch, Diameter Minor, dan Tinggi Profil Dasar</h3></summary>
+<p><strong>Catatan:</strong> Mendefinisikan parameter geometris utama penampang profil ulir.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tinggi segitiga dasar H, diameter pitch d<sub>p</sub>, dan diameter minor d<sub>r</sub> dari diameter nominal d dan jarak bagi p pada profil ulir standar 60°.</p><h4>Poin bahasan</h4><p>Definisi diameter mayor d, diameter pitch d<sub>p</sub>, dan diameter minor d<sub>r</sub>; Tinggi segitiga dasar profil 60°: H = (√3 / 2)·p ≈ 0,866025·p.</p><h4>Definisi &amp; notasi</h4><p>Untuk profil dasar ISO metrik (2α = 60°), H = 0,866025·p; pemotongan puncak H/8 dan lembah H/4 menghasilkan d<sub>p</sub> = d − (3/4)·H = d − 0,649519·p dan diameter minor desain d<sub>3</sub> = d − 1,226869·p.</p><h4>Rumus &amp; prosedur</h4><p>1) Ambil diameter nominal d dan pit p dari kode ulir (M d×p). 2) Hitung H = 0,866025·p. 3) Hitung d<sub>p</sub> = d − 0,649519·p dan d<sub>3</sub> = d − 1,226869·p.</p><h4>Contoh &amp; latihan</h4><p>Untuk ulir kasar M16×2 (d = 16 mm, p = 2 mm): H = 0,866025 × 2 = 1,7321 mm; d<sub>p</sub> = 16 − 0,649519 × 2 = 14,701 mm; dan d<sub>3</sub> = 16 − 1,226869 × 2 = 13,546 mm. Latihan: Hitung H, d<sub>p</sub>, dan d<sub>3</sub> untuk ulir halus M16×1,5.</p><h4>Batas Cakupan</h4><p>Toleransi suaian dan kelas kelonggaran ulir (6g/6H) dibahas di Bab 3.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1; ISO 724 (ISO general-purpose metric screw threads — Basic dimensions).</p><h4>Kesalahan umum</h4><p>Menggunakan diameter minor dasar D<sub>1</sub> = d − 1,082532·p milik mur untuk menghitung tegangan tarik batang baut alih-alih d<sub>3</sub> atau luas tegangan tarik A<sub>t</sub>.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk</h3></summary>
+<details>
+<summary><h3>B. Jarak Bagi (Pitch), Kisar (Lead), Ulir Tunggal, dan Ulir Majemuk</h3></summary>
+<p><strong>Catatan:</strong> Membedakan jarak antar-puncak ulir dari jarak tempuh aksial per putaran.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kisar L = n<sub>s</sub>·p dan sudut angkat heliks λ pada ulir tunggal maupun ulir berawal ganda/rangkap (multi-start).</p><h4>Poin bahasan</h4><p>Definisi pitch p (mm atau 1/N inci) dan lead L (jarak maju satu putaran penuh); Jumlah awal ulir n<sub>s</sub> (single-start n<sub>s</sub> = 1, double-start n<sub>s</sub> = 2).</p><h4>Definisi &amp; notasi</h4><p>Kisar L = n<sub>s</sub> · p. Pada ulir tunggal, L = p. Sudut angkat heliks dihitung pada diameter pitch melalui tan λ = L / (π · d<sub>p</sub>).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan p dan jumlah awal ulir n<sub>s</sub>. 2) Hitung L = n<sub>s</sub> · p. 3) Hitung λ = arctan(L / (π · d<sub>p</sub>)) untuk mengecek kecepatan gerak atau potensi self-locking.</p><h4>Contoh &amp; latihan</h4><p>Sebuah ulir penggerak trapesium berdiameter pitch d<sub>p</sub> = 22 mm mempunyai pitch p = 4 mm dengan 2 awal ulir (double-start, n<sub>s</sub> = 2). Kisar L = 2 × 4 = 8 mm/putaran, sehingga sudut heliks λ = arctan(8 / (π × 22)) = arctan(0,11575) = 6,60°. Pada 300 rpm, laju translasi linier v = 300 × 8 / 60 = 40 mm/s. Latihan: Hitung sudut heliks jika ulir tersebut dibuat tunggal (n<sub>s</sub> = 1).</p><h4>Batas Cakupan</h4><p>Analisis kesetimbangan gaya bidang miring pada ulir daya dibahas lengkap di Bab 16.</p><h4>Keterkaitan</h4><p>Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.2; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Menyamakan pitch p dengan lead L pada ulir berawal ganda sehingga kecepatan aktuator dan torsi angkat meleset hingga 50%.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Arah Ulir Kanan, Ulir Kiri, dan Aplikasi Anti-Pelonggaran Rotasional</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan konvensi arah putaran ulir serta kegunaan khusus ulir kiri.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengidentifikasi ulir kanan (RH) dan ulir kiri (LH) secara visual serta menentukan kapan ulir kiri wajib dipasang pada komponen berputar.</p><h4>Poin bahasan</h4><p>Aturan tangan kanan dan kemiringan heliks tampak depan; Penandaan standar LH dan alur takik pada sisi heksagonal mur kiri.</p><h4>Definisi &amp; notasi</h4><p>Ulir kanan (RH) maju menjauhi pengamat saat diputar searah jarum jam; ulir kiri (LH) maju saat diputar berlawanan arah jarum jam dan ditandai akhiran '-LH' pada gambar teknik.</p><h4>Rumus &amp; prosedur</h4><p>1) Amati arah putaran poros atau gaya gesek luar saat mesin berakselerasi. 2) Pilih arah ulir sedemikian rupa sehingga momen reaksi inersia cenderung mengencangkan mur, bukan melepasnya.</p><h4>Contoh &amp; latihan</h4><p>Sebuah pengikat (turnbuckle) penegang kawat penguat menara memiliki ulir M16×2 RH di ujung kiri dan M16×2 LH di ujung kanan. Saat badan turnbuckle diputar 5 putaran penuh searah pengencangan, kedua batang tertarik mendekat total sebesar ΔL = 2 × (5 × 2 mm) = 20 mm tanpa memuntir kawat. Latihan: Tentukan arah ulir pengunci roda gerinda di sisi kiri mesin jika poros berputar searah jarum jam dilihat dari sisi kanan.</p><h4>Batas Cakupan</h4><p>Mekanisme pelonggaran akibat getaran transversal dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1; Norton (2020), Machine Design: An Integrated Approach, Ed. 6, ISBN 978-0-13-520439-9, Bab 15.</p><h4>Kesalahan umum</h4><p>Memasang mur ulir kanan pada kedua ujung poros gerinda dua sisi sehingga satu sisi selalu mengendur saat motor start.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk secara tepat dalam rangkaian geometri Ulir Sekrup dan Terminologi Baku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heliks silindris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details>
+<summary><h3>D. Luas Tegangan Tarik (Tensile Stress Area) dan Diameter Ekuivalen</h3></summary>
+<p><strong>Catatan:</strong> Menghitung penampang efektif batang berulir untuk analisis kekuatan tarik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menurunkan dan menghitung luas tegangan tarik A<sub>t</sub> pada ulir metrik dan Unified serta memahami mengapa kekuatannya lebih besar daripada luas akar murni.</p><h4>Poin bahasan</h4><p>Pengaruh penguatan heliks ulir terhadap penampang tarik efektif; Rumus luas tegangan tarik metrik: A<sub>t</sub> = (π/4)·(d − 0,938194·p)².</p><h4>Definisi &amp; notasi</h4><p>Luas tegangan tarik A<sub>t</sub> didefinisikan sebagai luas lingkaran berdiameter rata-rata antara d<sub>p</sub> dan d<sub>r</sub>: A<sub>t</sub> = (π/4)·((d<sub>p</sub> + d<sub>r</sub>)/2)² = (π/4)·(d − 0,938194·p)² untuk ulir metrik ISO.</p><h4>Rumus &amp; prosedur</h4><p>1) Ambil nilai d dan p (atau N untuk inci). 2) Hitung d<sub>eff</sub> = d − 0,938194·p. 3) Hitung A<sub>t</sub> = (π/4)·d<sub>eff</sub>² dan bandingkan dengan tabel standar ISO 898-1.</p><h4>Contoh &amp; latihan</h4><p>Untuk baut M12×1,75 (ulir kasar): d<sub>eff</sub> = 12 − 0,938194 × 1,75 = 10,358 mm, sehingga A<sub>t</sub> = (π/4) × 10,358² = 84,27 mm² (dibulatkan standar 84,3 mm²). Sebagai pembanding, luas nominal batang polos A = (π/4)×12² = 113,1 mm² (A<sub>t</sub> hanya 74,5% dari luas nominal!). Latihan: Hitung A<sub>t</sub> untuk ulir halus M12×1,25 dan persentase kenaikannya dibanding M12×1,75.</p><h4>Batas Cakupan</h4><p>Pengujian tarik aktual baut dan beban bukti (proof load) dibahas di Bab 4.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1 Tabel 8-1 & 8-2; ISO 898-1 (2013), Mechanical properties of fasteners, Pasal 9.1.</p><h4>Kesalahan umum</h4><p>Menggunakan luas batang polos (π/4)·d² dalam perhitungan tegangan tarik baut sehingga kapasitas tarik ditaksir berlebih sekitar 25–35%.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok heliks silindris dalam geometri Ulir Sekrup dan Terminologi Baku</li>
-    <li>Pokok kisar pada subbab ini</li>
-    <li>Pokok jarak bagi pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (heliks silindris; kisar; jarak bagi) diurai lebih dulu, sebab kekeliruan pada geometri Ulir Sekrup dan Terminologi Baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri Ulir Sekrup dan Terminologi Baku yang memuat heliks silindris: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada heliks silindris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri Ulir Sekrup dan Terminologi Baku. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk meletakkan bekal bagi seluruh rangkaian geometri Ulir Sekrup dan Terminologi Baku. Ke depan, hasilnya diteruskan ke "Diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter secara tepat dalam rangkaian geometri Ulir Sekrup dan Terminologi Baku. Pada akhir subbab, pembaca sanggup membedakan diameter mayor dari diameter minor dan memilih pendekatan yang tepat untuk masing-masing di dalam geometri Ulir Sekrup dan Terminologi Baku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok diameter mayor dalam geometri Ulir Sekrup dan Terminologi Baku</li>
-    <li>Pokok diameter minor pada subbab ini</li>
-    <li>Pokok dan diameter tusuk atau pitch diameter pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (diameter mayor; diameter minor; dan diameter tusuk atau pitch diameter) diurai lebih dulu, sebab kekeliruan pada geometri Ulir Sekrup dan Terminologi Baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diameter mayor dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diameter mayor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri Ulir Sekrup dan Terminologi Baku. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Heliks silindris, kisar, jarak bagi, dan sudut kisar pada ulir tunggal maupun majemuk" sebagai bekal masuk; tanpa bekal itu, diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar secara tepat dalam rangkaian geometri Ulir Sekrup dan Terminologi Baku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sudut profil ulir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut profil ulir dalam geometri Ulir Sekrup dan Terminologi Baku</li>
-    <li>Pokok tinggi segitiga dasar pada subbab ini</li>
-    <li>Pokok pemotongan puncak pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (sudut profil ulir; tinggi segitiga dasar; pemotongan puncak) diurai lebih dulu, sebab kekeliruan pada geometri Ulir Sekrup dan Terminologi Baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar diringkas oleh pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut profil ulir dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut profil ulir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri Ulir Sekrup dan Terminologi Baku. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diameter mayor, diameter minor, dan diameter tusuk atau pitch diameter" sebagai bekal masuk; tanpa bekal itu, sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ulir kanan dan ulir kiri beserta konvensi arah pengencangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Ulir kanan dan ulir kiri beserta konvensi arah pengencangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ulir kanan dan ulir kiri beserta konvensi arah pengencangan secara tepat dalam rangkaian geometri Ulir Sekrup dan Terminologi Baku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ulir kanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ulir kanan dalam geometri Ulir Sekrup dan Terminologi Baku</li>
-    <li>Pokok ulir kiri beserta konvensi arah pengencangan pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ulir kanan dan ulir kiri beserta konvensi arah pengencangan dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (ulir kanan; ulir kiri beserta konvensi arah pengencangan) diurai lebih dulu, sebab kekeliruan pada geometri Ulir Sekrup dan Terminologi Baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ulir kanan dan ulir kiri beserta konvensi arah pengencangan bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ulir kanan dan ulir kiri beserta konvensi arah pengencangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri Ulir Sekrup dan Terminologi Baku diambil kasus yang memuat ulir kanan, lalu ulir kanan dan ulir kiri beserta konvensi arah pengencangan dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ulir kanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ulir kanan dan ulir kiri beserta konvensi arah pengencangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri Ulir Sekrup dan Terminologi Baku. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut profil ulir, tinggi segitiga dasar, pemotongan puncak, dan jari-jari akar" sebagai bekal masuk; tanpa bekal itu, ulir kanan dan ulir kiri beserta konvensi arah pengencangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Luas penampang tegangan tarik atau tensile stress area At", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan geometri Ulir Sekrup dan Terminologi Baku dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Luas penampang tegangan tarik atau tensile stress area At</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas penampang tegangan tarik atau tensile stress area At secara tepat dalam rangkaian geometri Ulir Sekrup dan Terminologi Baku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil luas penampang tegangan tarik atau tensile stress area At dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas penampang tegangan tarik atau tensile stress area At dalam geometri Ulir Sekrup dan Terminologi Baku</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: luas penampang tegangan tarik atau tensile stress area At dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — luas penampang tegangan tarik atau tensile stress area At — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri Ulir Sekrup dan Terminologi Baku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada luas penampang tegangan tarik atau tensile stress area At bertumpu pada pakem kelompok ini: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal luas penampang tegangan tarik atau tensile stress area At dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri Ulir Sekrup dan Terminologi Baku diambil kasus yang memuat luas penampang tegangan tarik atau tensile stress area At, lalu luas penampang tegangan tarik atau tensile stress area At dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data luas penampang tegangan tarik atau tensile stress area At dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga luas penampang tegangan tarik atau tensile stress area At harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri Ulir Sekrup dan Terminologi Baku. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ulir kanan dan ulir kiri beserta konvensi arah pengencangan" sebagai bekal masuk; tanpa bekal itu, luas penampang tegangan tarik atau tensile stress area At kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri Ulir Sekrup dan Terminologi Baku untuk dipakai pada bab berikutnya, "Standar Ulir ISO Metrik dan Standar Ulir Unified Inci". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan geometri Ulir Sekrup dan Terminologi Baku dengan pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Konsentrasi Tegangan pada Akar Ulir dan Profil Jari-Jari Lembah (MJ/UNR)</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan distribusi tegangan pada takik ulir dan peran pembulatan akar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan perbedaan jari-jari akar standar M/UN dengan seri MJ/UNR berketahanan tinggi serta lokasi kegagalan tarik-lelah pada sambungan mur-baut.</p><h4>Poin bahasan</h4><p>Profil akar datar/tajam (UN) versus akar membulat terkontrol (UNR, MJ); Faktor konsentrasi tegangan geometris K<sub>t</sub> sekitar 3,0–3,8 pada akar ulir.</p><h4>Definisi &amp; notasi</h4><p>Sekitar 65% kegagalan baut terjadi di ulir pertama yang masuk ke mur akibat kombinasi tekuk lokal, konsentrasi tegangan K<sub>t</sub>, dan regangan tarik maksimum; pembulatan akar pada seri MJ (jari-jari akar 0,15011p–0,18042p) menekan K<sub>t</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Evaluasi apakah sambungan memikul beban berulang tinggi (misalnya batang hubung mesin). 2) Jika kritis kelelahan, pilih ulir berakar bulat (MJ/UNR) hasil proses roll-threaded. 3) Beri minimal 2 ulir bebas di luar mur sebelum tangkai polos.</p><h4>Contoh &amp; latihan</h4><p>Baut pengikat tutup bantalan utama mesin diesel diganti dari M14 standar (akar membulat minimum) ke MJ14×1,5 dengan radius akar terkontrol R = 0,24 mm dan pengerjaan thread rolling setelah heat treatment. Hasilnya faktor konsentrasi tegangan lelah K<sub>f</sub> turun dari 3,0 menjadi 2,2 sehingga margin kelelahan naik signifikan. Latihan: Mengapa ulir pertama di muka mur paling sering patah lebih dulu?</p><h4>Batas Cakupan</h4><p>Analisis umur lelah S-N dan diagram Goodman lengkap pada baut berada di cakupan lanjutan dan buku kelelahan material.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1 & §8-11; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 4 & Bab 15.</p><h4>Kesalahan umum</h4><p>Memotong ulir dengan pahat bubut (cut thread) tanpa radius akar memadai pada baut berbeban dinamis kritis.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Standar Ulir ISO Metrik dan Standar Ulir Unified Inci</h2></summary>
+<p><strong>Catatan:</strong> Memahami sistem penandaan.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261; Perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan; Sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci; Kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan standar Ulir ISO Metrik dan Standar Ulir Unified Inci sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Seri Ulir Kasar (Coarse) dan Halus (Fine) pada ISO 261 / ISO 262</h3></summary>
+<p><strong>Catatan:</strong> Memilih jarak bagi ulir metrik sesuai kebutuhan kekuatan dan getaran.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membaca kode ulir ISO metrik dan menentukan kapan memakai seri kasar (default) versus seri halus.</p><h4>Poin bahasan</h4><p>Penulisan baku ISO: M12 (kasar, p = 1,75 mm) dan M12×1,25 (halus); Keunggulan seri kasar: perakitan cepat, tahan kotoran, kuat lucut ulir dalam lunak.</p><h4>Definisi &amp; notasi</h4><p>Pada diameter d = 16 mm, seri kasar M16 memakai p = 2,0 mm (A<sub>t</sub> = 157 mm²), sedangkan seri halus M16×1,5 memakai p = 1,5 mm (A<sub>t</sub> = 167 mm², naik 6,4%) dengan sudut heliks λ lebih kecil sehingga lebih tahan kendur.</p><h4>Rumus &amp; prosedur</h4><p>1) Mulai selalu dengan seri kasar ISO 262 sebagai pilihan baku. 2) Beralih ke seri halus hanya jika ruang ulir tipis, butuh penyetelan presisi, atau perlu luas tarik ekstra pada dinding tipis.</p><h4>Contoh &amp; latihan</h4><p>Pipa bertekanan dengan tebal dinding hanya 3,5 mm membutuhkan ulir luar pada diameter 24 mm. Ulir kasar M24×3 memotong kedalaman alur h<sub>3</sub> = 1,84 mm (>50% tebal dinding), sedangkan ulir halus M24×1,5 hanya memotong h<sub>3</sub> = 0,92 mm sehingga menyisakan tebal dinding efektif 2,58 mm. Latihan: Bandingkan A<sub>t</sub> antara M20×2,5 dan M20×1,5.</p><h4>Batas Cakupan</h4><p>Belum membahas standar ulir pipa tirus (NPT/BSP) yang menjadi cakupan sistem perpipaan.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1; ISO 261 & ISO 262 (ISO general purpose metric screw threads — Selected sizes).</p><h4>Kesalahan umum</h4><p>Memakai ulir halus pada baut lapangan yang sering dibongkar dalam kondisi berdebu sehingga mudah terjadi macet dan rusak ulir.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261</h3></summary>
+<details>
+<summary><h3>B. Standar Ulir Unified Inci (UNC, UNF, UNEF) Menurut ASME B1.1</h3></summary>
+<p><strong>Catatan:</strong> Menguasai sistem ukuran inci berbasis TPI (Threads Per Inch).</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerjemahkan kode ulir Unified (ukuran bernomor #0–#12 hingga fraksional) serta menghitung pitch ekuivalen dan A<sub>t</sub> dari TPI.</p><h4>Poin bahasan</h4><p>Konversi ukuran bernomor: d = 0,060 + 0,013·(#) inci untuk #0 s.d. #12; Hubungan pitch dan TPI: p = 1 / N (inci) atau 25,4 / N (mm).</p><h4>Definisi &amp; notasi</h4><p>Untuk ukuran #10-24 UNC: d = 0,060 + 0,013×10 = 0,190 in (4,826 mm), N = 24 TPI (p = 1,058 mm). Untuk 1/2-13 UNC: d = 0,500 in (12,7 mm), N = 13 TPI, dan A<sub>t</sub> = 0,1419 in² (91,5 mm²).</p><h4>Rumus &amp; prosedur</h4><p>1) Ubah nomor sekrup menjadi inci desimal jika < 1/4 in. 2) Hitung p = 1/N. 3) Ambil A<sub>t</sub> dari ASME B1.1 atau hitung (π/4)(d − 0,9743/N)².</p><h4>Contoh &amp; latihan</h4><p>Sebuah rangka mesin impor memakai baut 3/8-16 UNC-2A. Luas tegangan tarik dihitung: A<sub>t</sub> = (π/4) × (0,375 − 0,9743/16)² = (π/4) × (0,3141)² = 0,0775 in² = 50,0 mm². Latihan: Hitung diameter nominal (mm) dan A<sub>t</sub> (mm²) untuk baut #8-32 UNC.</p><h4>Batas Cakupan</h4><p>Dimensi kepala baut inci ASME B18.2.1 dirujuk hanya saat penentuan ruang kunci.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1 Tabel 8-2; ASME B1.1 (Unified Inch Screw Threads).</p><h4>Kesalahan umum</h4><p>Menukar baut M12×1,75 dengan baut 1/2-13 UNC saat perbaikan darurat hanya karena diameternya mirip (12 mm vs 12,7 mm) sehingga merusak ulir lubang.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Kelas Toleransi Suaian Ulir ISO (6g/6H) dan Kelas Unified (1A/1B, 2A/2B, 3A/3B)</h3></summary>
+<p><strong>Catatan:</strong> Menentukan kelas suaian ulir untuk kelonggaran perakitan dan pelapisan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membaca kode kelas toleransi ulir ISO (misal 6g/6H) dan ASME (2A/2B) serta memilih kelas sesuai kebutuhan pelapisan seng atau presisi.</p><h4>Poin bahasan</h4><p>Arti angka mutu toleransi (4, 6, 8) dan huruf posisi deviasi (g, h vs G, H); Kombinasi standar komersial: 6g (baut) dengan 6H (mur).</p><h4>Definisi &amp; notasi</h4><p>Huruf kecil (g, h) menyatakan ulir luar (baut) dan huruf kapital (G, H) menyatakan ulir dalam (mur); posisi 'g' memiliki kelonggaran fundamental negatif kecil agar tidak macet dan memberi ruang lapisan tipis (~5–8 μm), sedangkan 'h/H' berdeviasi nol.</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih 6g/6H (atau 2A/2B) untuk aplikasi teknik umum. 2) Pilih 6e/6H atau periksa batas pitch sebelum pelapisan jika baut akan digalvanis celup panas (ketebalan ~45–65 μm). 3) Pilih 4h/5H (atau 3A/3B) untuk instrumen presisi.</p><h4>Contoh &amp; latihan</h4><p>Baut M16-6g memiliki batas diameter pitch 14,503–14,663 mm (kelonggaran dasar 0,038 mm di bawah nominal 14,701 mm). Jika baut dilapisi galvanis celup panas setebal 50 μm per sisi (menambah diameter pitch efektif ~200 μm pada profil 60°), baut 6g tidak akan masuk ke mur 6H standar tanpa over-tapping mur. Latihan: Berapa pertambahan diameter pitch efektif pada ulir V-60° untuk setiap ketebalan lapisan t?</p><h4>Batas Cakupan</h4><p>Prosedur inspeksi kaliber Go/No-Go ring dan plug gauge dibahas singkat di aspek verifikasi.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 4; ISO 965-1 & ASME B1.1 (sistem toleransi ulir).</p><h4>Kesalahan umum</h4><p>Mengirim baut M16-6g standar ke proses galvanis celup panas tanpa memakai mur oversize (6AZ/6AX) sehingga seluruh baut gagal dirakit di lapangan.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 secara tepat dalam rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Pada akhir subbab, pembaca sanggup membedakan profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dari ISO 261 dan memilih pendekatan yang tepat untuk masing-masing di dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci.</p>
+<details>
+<summary><h3>D. Kesetaraan Praktis Ukuran Baut Metrik dan Unified dalam Rekayasa</h3></summary>
+<p><strong>Catatan:</strong> Memetakan padanan ukuran terdekat saat mengonversi gambar teknik lintas standar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membandingkan diameter nominal dan luas tegangan tarik antara seri ISO metrik dan seri Unified inci untuk substitusi desain ulang (bukan tukar-pakai langsung).</p><h4>Poin bahasan</h4><p>Tabel perbandingan M6–M24 terhadap #10 hingga 1 inci; Perbedaan rasio pitch terhadap diameter antara metrik dan Unified.</p><h4>Definisi &amp; notasi</h4><p>Padanan desain terdekat: M6 (A<sub>t</sub> = 20,1 mm²) mendekati 1/4-20 UNC (A<sub>t</sub> = 20,5 mm²); M10 (58,0 mm²) mendekati 3/8-16 UNC (50,0 mm²); M12 (84,3 mm²) mendekati 1/2-13 UNC (91,5 mm²); M16 (157 mm²) mendekati 5/8-11 UNC (145,8 mm²).</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung kebutuhan A<sub>t</sub> atau kapasitas beban dalam desain asal. 2) Pilih ukuran metrik terdekat yang memiliki A<sub>t</sub> ≥ nilai asal. 3) Perbarui lubang lolos, ruang kunci, dan gambar lubang tap lengkap.</p><h4>Contoh &amp; latihan</h4><p>Desain awal dari Amerika Serikat memakai 4 baut 1/2-13 UNC Grade 5 (A<sub>t</sub> = 91,5 mm², S<sub>p</sub> = 85 ksi = 586 MPa, beban bukti per baut = 53,6 kN). Jika dikonversi ke metrik, M12×1,75 kelas 8.8 hanya memberi A<sub>t</sub> = 84,3 mm² × 600 MPa = 50,6 kN (kurang 5,6%); solusinya naik ke M12 kelas 10.9 (84,3 × 830 = 70,0 kN) atau M14×2 kelas 8.8 (115 × 600 = 69,0 kN). Latihan: Cari padanan metrik untuk baut 3/4-10 UNC Grade 8.</p><h4>Batas Cakupan</h4><p>Konversi sistem ukuran hanya berlaku pada tahap perancangan ulang komponen, bukan penggantian di lapangan.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 §19-3; Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-1.</p><h4>Kesalahan umum</h4><p>Mengganti baut M10×1,5 dengan 3/8-16 UNC pada lubang berulir yang sudah ada karena diameter luarnya mirip (10 mm vs 9,53 mm).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci</li>
-    <li>Pokok ISO 261 pada subbab ini</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+<details>
+<summary><h3>E. Ukuran Lubang Bor Tap (Tap Drill Size) dan Persentase Keterlibatan Ulir</h3></summary>
+<p><strong>Catatan:</strong> Menentukan diameter bor lubang sebelum proses pengetapan ulir dalam.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung ukuran lubang bor tap untuk keterlibatan tinggi ulir 75% dan memahami dampak persentase keterlibatan terhadap torsi pemotongan tap maupun kekuatan ulir.</p><h4>Poin bahasan</h4><p>Rumus dasar diameter bor tap untuk keterlibatan 75%: D<sub>bor</sub> ≈ d − p (metrik); Rumus persentase ulir (thread engagement %): %T = (d − D<sub>bor</sub>) / (1,0825·p) × 100%.</p><h4>Definisi &amp; notasi</h4><p>Tinggi ulir penuh teoritis ulir dalam adalah 5H/8 = 0,541266·p (selisih diameter 1,082532·p). Untuk keterlibatan 75%, D<sub>bor</sub> = d − 0,75 × 1,082532·p = d − 0,812·p; praktisnya aturan cepat ISO memakai D<sub>bor</sub> = d − p (memberi ~92% pada pit kecil hingga ~75–85% pada standar).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan ukuran ulir d×p dan material blok. 2) Hitung D<sub>bor</sub> untuk target 70–75% keterlibatan ulir (atau cek tabel standar ISO/DIN 336). 3) Bulatkan ke mata bor standar terdekat tanpa melebihi batas D<sub>1,maks</sub> toleransi 6H.</p><h4>Contoh &amp; latihan</h4><p>Untuk membuat lubang ulir M10×1,5 pada baja tahan karat AISI 304 yang liat, rumus d − p memberi 8,5 mm (%T = (10 − 8,5)/(1,0825 × 1,5) = 92,4%, terlalu ketat dan rawan mematahkan tap!). Untuk target 75% keterlibatan, D<sub>bor</sub> = 10 − 0,75 × 1,0825 × 1,5 = 8,78 mm → dipilih mata bor standar 8,8 mm (%T = 73,9%, masih di dalam batas D<sub>1</sub> kelas 6H: 8,376–8,676 mm? Perhatian: D<sub>1,maks</sub> = 8,676 mm, jadi untuk 6H pakai 8,5 mm atau 8,6 mm agar lolos kaliber!). Latihan: Hitung %T untuk ulir M12×1,75 dengan bor Ø10,2 mm.</p><h4>Batas Cakupan</h4><p>Kecepatan potong mesin tap dan cairan pendingin merupakan cakupan Teknik Produksi.</p><h4>Keterkaitan</h4><p>Oberg et al., Machinery's Handbook (dirujuk melalui tabel standar ISO 2306 / DIN 336) dan Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 4.</p><h4>Kesalahan umum</h4><p>Mengebor lubang terlalu kecil demi mengejar 100% keterlibatan ulir pada baja tahan karat sehingga tap patah di dalam komponen mahal.</p>
+</details>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1; ISO 261 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di standar Ulir ISO Metrik dan Standar Ulir Unified Inci, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 bertumpu pada pakem kelompok ini: faktor keamanan = tegangan maksimum dibagi tegangan izin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi standar Ulir ISO Metrik dan Standar Ulir Unified Inci diambil kasus yang memuat profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1, lalu profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 dikerjakan mengikuti pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261 meletakkan bekal bagi seluruh rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Ke depan, hasilnya diteruskan ke "Perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan standar Ulir ISO Metrik dan Standar Ulir Unified Inci dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan secara tepat dalam rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan deret ulir metrik kasar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan deret ulir metrik kasar dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci</li>
-    <li>Pokok ulir metrik halus dalam perancangan pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (perbandingan deret ulir metrik kasar; ulir metrik halus dalam perancangan) diurai lebih dulu, sebab kekeliruan pada standar Ulir ISO Metrik dan Standar Ulir Unified Inci umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi standar Ulir ISO Metrik dan Standar Ulir Unified Inci diambil kasus yang memuat perbandingan deret ulir metrik kasar, lalu perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan deret ulir metrik kasar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Profil dasar ulir segitiga ISO metrik 60 derajat menurut ISO 68-1 dan ISO 261" sebagai bekal masuk; tanpa bekal itu, perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan standar Ulir ISO Metrik dan Standar Ulir Unified Inci dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci secara tepat dalam rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Pada akhir subbab, pembaca sanggup membedakan sistem ulir Unified UNC dari dan UNEF dalam penomoran fraksi serta jumlah ulir per inci dan memilih pendekatan yang tepat untuk masing-masing di dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sistem ulir Unified UNC dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci</li>
-    <li>Pokok dan UNEF dalam penomoran fraksi serta jumlah ulir per inci pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — sistem ulir Unified UNC; dan UNEF dalam penomoran fraksi serta jumlah ulir per inci — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang standar Ulir ISO Metrik dan Standar Ulir Unified Inci yang memuat sistem ulir Unified UNC: diketahui dan ditanyakan ditulis lebih dulu, pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi diterapkan pada sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem ulir Unified UNC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan deret ulir metrik kasar dan ulir metrik halus dalam perancangan" sebagai bekal masuk; tanpa bekal itu, sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A secara tepat dalam rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kelas toleransi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kelas toleransi dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci</li>
-    <li>Pokok suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A pada subbab ini</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — kelas toleransi; suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di standar Ulir ISO Metrik dan Standar Ulir Unified Inci, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A diringkas oleh pakem kelompok berikut: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kelas toleransi dari awal sampai akhir: rumusan soal, penerapan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi pada kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kelas toleransi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sistem ulir Unified UNC, UNF, dan UNEF dalam penomoran fraksi serta jumlah ulir per inci" sebagai bekal masuk; tanpa bekal itu, kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go secara tepat dalam rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan keterukuran ulir memakai kaliber batas Go tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemeriksaan keterukuran ulir memakai kaliber batas Go dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci</li>
-    <li>Pokok no-Go pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan keterukuran ulir memakai kaliber batas Go; no-Go — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di standar Ulir ISO Metrik dan Standar Ulir Unified Inci, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go bertumpu pada pakem kelompok ini: faktor keamanan = tegangan maksimum dibagi tegangan izin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi standar Ulir ISO Metrik dan Standar Ulir Unified Inci diambil kasus yang memuat pemeriksaan keterukuran ulir memakai kaliber batas Go, lalu pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go dikerjakan mengikuti pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan keterukuran ulir memakai kaliber batas Go dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelas toleransi dan suai ulir metrik 6H/6g serta kelas Unified 1A/2A/3A" sebagai bekal masuk; tanpa bekal itu, pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan standar Ulir ISO Metrik dan Standar Ulir Unified Inci dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat secara tepat dalam rangkaian standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketidakcocokan silang ulir metrik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ketidakcocokan silang ulir metrik dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci</li>
-    <li>Pokok unified pada subbab ini</li>
-    <li>Pokok dan Whitworth 55 derajat pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — ketidakcocokan silang ulir metrik; unified; dan Whitworth 55 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat bertumpu pada pakem kelompok ini: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi standar Ulir ISO Metrik dan Standar Ulir Unified Inci diambil kasus yang memuat ketidakcocokan silang ulir metrik, lalu ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketidakcocokan silang ulir metrik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam standar Ulir ISO Metrik dan Standar Ulir Unified Inci. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan keterukuran ulir memakai kaliber batas Go dan No-Go" sebagai bekal masuk; tanpa bekal itu, ketidakcocokan silang ulir metrik, Unified, dan Whitworth 55 derajat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal standar Ulir ISO Metrik dan Standar Ulir Unified Inci untuk dipakai pada bab berikutnya, "Material Pengikat dan Kelas Kekuatan Baut serta Mur". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan standar Ulir ISO Metrik dan Standar Ulir Unified Inci dengan pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details>
+<summary><h3>F. Lubang Lolos (Clearance Hole), Chamfer Masuk, dan Jarak Tepi Minimum</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan dimensi lubang lolos pelat jepit dan tata letak jarak baut.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih seri lubang lolos ISO 273 (halus, sedang, kasar) serta memeriksa jarak minimum antar-baut dan ke tepi pelat agar tidak terjadi sobek tepi maupun benturan kunci.</p><h4>Poin bahasan</h4><p>Seri lubang lolos ISO 273: fine (H12), medium (H13, standar), coarse (H14); Peran chamfer masuk 45° untuk mencegah konsentrasi tegangan tepi lubang.</p><h4>Definisi &amp; notasi</h4><p>Menurut ISO 273 seri medium (H13), lubang lolos untuk M10 adalah Ø11 mm, M12 adalah Ø13,5 mm, M16 adalah Ø17,5 mm, dan M20 adalah Ø22 mm.</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih seri ISO 273 medium untuk rakitan umum atau fine untuk sambungan dengan pergeseran ketat. 2) Pastikan jarak antar-sumbu baut ≥ 3,0d dan jarak ke tepi pelat ≥ 1,5d. 3) Tambahkan chamfer 0,5–1,0 mm × 45° di mulut lubang.</p><h4>Contoh &amp; latihan</h4><p>Pelat flensa berlubang 4 baut M16 (ISO 273 medium: d<sub>h</sub> = 17,5 mm) menerima beban geser sejajar tepi. Jarak pusat lubang ke tepi pelat dipilih e<sub>1</sub> = 1,5 × 16 = 24 mm (menyisakan daging pelat 24 − 8,75 = 15,25 mm) dan jarak antar-baut p<sub>baut</sub> = 3 × 16 = 48 mm agar kunci soket M16 (OD 32 mm) leluasa masuk. Latihan: Tentukan ukuran lubang lolos M20 seri medium dan cek sisa ruang antar-kepala hex M20 (s = 30 mm) pada jarak pusat 50 mm.</p><h4>Batas Cakupan</h4><p>Analisis tegangan sobek (tear-out) pelat dibahas pada sambungan geser di Bab 10.</p><h4>Keterkaitan</h4><p>ISO 273 (Fasteners — Clearance holes for bolts and screws); Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 & Bab 20.</p><h4>Kesalahan umum</h4><p>Membuat lubang lolos terlalu ketat (misal Ø12,2 mm untuk baut M12 pada sambungan banyak baut) sehingga ketidaklurusan toleransi posisi membuat baut tidak bisa masuk.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Material Pengikat dan Kelas Kekuatan Baut serta Mur</h2></summary>
+<p><strong>Catatan:</strong> Membahas klasifikasi kekuatan mekanik baut dan mur menurut ISO 898-1/2 dan SAE J429.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1; Sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490; Pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506; Pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan material Pengikat dan Kelas Kekuatan Baut serta Mur sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 secara tepat dalam rangkaian material Pengikat dan Kelas Kekuatan Baut serta Mur. Pada akhir subbab, pembaca sanggup membedakan sistem kelas properti baut baja karbon dari paduan menurut ISO 898-1 dan memilih pendekatan yang tepat untuk masing-masing di dalam material Pengikat dan Kelas Kekuatan Baut serta Mur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sistem kelas properti baut baja karbon dalam material Pengikat dan Kelas Kekuatan Baut serta Mur</li>
-    <li>Pokok paduan menurut ISO 898-1 pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — sistem kelas properti baut baja karbon; paduan menurut ISO 898-1 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di material Pengikat dan Kelas Kekuatan Baut serta Mur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem kelas properti baut baja karbon dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem kelas properti baut baja karbon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam material Pengikat dan Kelas Kekuatan Baut serta Mur. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 meletakkan bekal bagi seluruh rangkaian material Pengikat dan Kelas Kekuatan Baut serta Mur. Ke depan, hasilnya diteruskan ke "Sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 secara tepat dalam rangkaian material Pengikat dan Kelas Kekuatan Baut serta Mur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem tingkat kekuatan baut inci menurut SAE J429 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sistem tingkat kekuatan baut inci menurut SAE J429 dalam material Pengikat dan Kelas Kekuatan Baut serta Mur</li>
-    <li>Pokok ASTM A325/A490 pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (sistem tingkat kekuatan baut inci menurut SAE J429; ASTM A325/A490) diurai lebih dulu, sebab kekeliruan pada material Pengikat dan Kelas Kekuatan Baut serta Mur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem tingkat kekuatan baut inci menurut SAE J429 dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem tingkat kekuatan baut inci menurut SAE J429 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam material Pengikat dan Kelas Kekuatan Baut serta Mur. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sistem kelas properti baut baja karbon dan paduan menurut ISO 898-1" sebagai bekal masuk; tanpa bekal itu, sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 secara tepat dalam rangkaian material Pengikat dan Kelas Kekuatan Baut serta Mur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengikat baja tahan karat austenitik seri A2 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengikat baja tahan karat austenitik seri A2 dalam material Pengikat dan Kelas Kekuatan Baut serta Mur</li>
-    <li>Pokok a4 menurut ISO 3506 pada subbab ini</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — pengikat baja tahan karat austenitik seri A2; a4 menurut ISO 3506 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di material Pengikat dan Kelas Kekuatan Baut serta Mur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengikat baja tahan karat austenitik seri A2 dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengikat baja tahan karat austenitik seri A2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam material Pengikat dan Kelas Kekuatan Baut serta Mur. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sistem tingkat kekuatan baut inci menurut SAE J429 dan ASTM A325/A490" sebagai bekal masuk; tanpa bekal itu, pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir secara tepat dalam rangkaian material Pengikat dan Kelas Kekuatan Baut serta Mur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir dalam material Pengikat dan Kelas Kekuatan Baut serta Mur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir) diurai lebih dulu, sebab kekeliruan pada material Pengikat dan Kelas Kekuatan Baut serta Mur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang material Pengikat dan Kelas Kekuatan Baut serta Mur yang memuat pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam material Pengikat dan Kelas Kekuatan Baut serta Mur. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengikat baja tahan karat austenitik seri A2 dan A4 menurut ISO 3506" sebagai bekal masuk; tanpa bekal itu, pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem faktor keamanan = tegangan maksimum dibagi tegangan izin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi secara tepat dalam rangkaian material Pengikat dan Kelas Kekuatan Baut serta Mur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas suhu operasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas suhu operasi dalam material Pengikat dan Kelas Kekuatan Baut serta Mur</li>
-    <li>Pokok bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — batas suhu operasi; bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di material Pengikat dan Kelas Kekuatan Baut serta Mur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi material Pengikat dan Kelas Kekuatan Baut serta Mur diambil kasus yang memuat batas suhu operasi, lalu batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas suhu operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam material Pengikat dan Kelas Kekuatan Baut serta Mur. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pencocokan kelas kekuatan mur terhadap kelas baut agar gagal tarik mendahului lucut ulir" sebagai bekal masuk; tanpa bekal itu, batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal material Pengikat dan Kelas Kekuatan Baut serta Mur untuk dipakai pada bab berikutnya, "Mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan material Pengikat dan Kelas Kekuatan Baut serta Mur dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi, kekeliruan khas pembaca adalah tertukar antara batas suhu operasi dan bahaya penggetasan hidrogen pada baut kekuatan sangat tinggi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Kelas Kekuatan Metrik ISO 898-1 (4.6, 5.8, 8.8, 10.9, 12.9)</h3></summary>
+<p><strong>Catatan:</strong> Membaca arti dua angka kelas kekuatan baut metrik beserta sifat tariknya.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kekuatan tarik minimum S<sub>ut</sub>, kekuatan luluh S<sub>y</sub>, dan beban bukti S<sub>p</sub> dari kode kelas kekuatan ISO 898-1.</p><h4>Poin bahasan</h4><p>Arti angka pertama (×100 MPa = S<sub>ut,min</sub>) dan angka kedua (×0,1 = rasio S<sub>y</sub>/S<sub>ut</sub>); Perbedaan baja karbon rendah (4.6, 5.8) vs baja paduan quenched & tempered (8.8, 10.9, 12.9).</p><h4>Definisi &amp; notasi</h4><p>Pada kelas 10.9: S<sub>ut,min</sub> = 10 × 100 = 1.000 MPa (aktual standar 1.040 MPa), S<sub>y</sub> = 0,9 × 1.000 = 900 MPa (aktual 940 MPa), dan S<sub>p</sub> = 830 MPa. Pada kelas 8.8 (d ≤ 16 mm): S<sub>ut,min</sub> = 800 MPa, S<sub>y</sub> = 640 MPa, dan S<sub>p</sub> = 580 MPa.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan kode kelas kekuatan yang dibutuhkan dari beban tarik/geser. 2) Ambil nilai S<sub>p</sub> dan S<sub>ut</sub> resmi dari tabel ISO 898-1 (perhatikan penurunan sedikit untuk d > 16 mm pada kelas 8.8). 3) Hitung beban bukti F<sub>p</sub> = S<sub>p</sub> · A<sub>t</sub>.</p><h4>Contoh &amp; latihan</h4><p>Baut M16 (A<sub>t</sub> = 157 mm²) kelas 8.8 (d ≤ 16 mm → S<sub>p</sub> = 580 MPa) memiliki beban bukti F<sub>p</sub> = 580 × 157 = 91.060 N ≈ 91,1 kN. Jika dinaikkan ke kelas 10.9 (S<sub>p</sub> = 830 MPa), F<sub>p</sub> melonjak menjadi 830 × 157 = 130,3 kN (+43%) tanpa memperbesar diameter lubang! Latihan: Hitung F<sub>p</sub> untuk baut M20 (A<sub>t</sub> = 245 mm²) kelas 8.8 dengan S<sub>p</sub> = 600 MPa (untuk d > 16 mm sesuai ISO 898-1).</p><h4>Batas Cakupan</h4><p>Batas keuletan (ductility) dan ketangguhan impak temperatur rendah dirujuk ke spesifikasi material terkait.</p><h4>Keterkaitan</h4><p>ISO 898-1 (2013), Mechanical properties of fasteners made of carbon steel and alloy steel — Part 1: Bolts, screws and studs; Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-6 Tabel 8-11.</p><h4>Kesalahan umum</h4><p>Menganggap angka kedua kelas 8.8 selalu berarti S<sub>y</sub> = 640 MPa untuk semua ukuran, padahal untuk d > 16 mm ISO 898-1 mensyaratkan S<sub>ut</sub> = 830 MPa, S<sub>y</sub> = 660 MPa, S<sub>p</sub> = 600 MPa.</p>
 </details>
 
 <details>
-<summary><h2>Bab 5: Mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar; Perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir; Model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km; Pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar secara tepat dalam rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Pada akhir subbab, pembaca sanggup membedakan mekanisme timbulnya gaya jepit dari pemanjangan baut saat mur diputar dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme timbulnya gaya jepit dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</li>
-    <li>Pokok pemanjangan baut saat mur diputar pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — mekanisme timbulnya gaya jepit; pemanjangan baut saat mur diputar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan diambil kasus yang memuat mekanisme timbulnya gaya jepit, lalu mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar dikerjakan mengikuti pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mekanisme timbulnya gaya jepit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar meletakkan bekal bagi seluruh rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Ke depan, hasilnya diteruskan ke "Perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar, kekeliruan khas pembaca adalah tertukar antara mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir secara tepat dalam rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perhitungan kekakuan aksial batang baut kb pada bagian polos — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perhitungan kekakuan aksial batang baut kb pada bagian polos dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</li>
-    <li>Pokok bagian berulir pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (perhitungan kekakuan aksial batang baut kb pada bagian polos; bagian berulir) diurai lebih dulu, sebab kekeliruan pada mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan yang memuat perhitungan kekakuan aksial batang baut kb pada bagian polos: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perhitungan kekakuan aksial batang baut kb pada bagian polos diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme timbulnya gaya jepit dan pemanjangan baut saat mur diputar" sebagai bekal masuk; tanpa bekal itu, perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem faktor keamanan = tegangan maksimum dibagi tegangan izin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sambungan baut dapat dibongkar pasang, bukan sambungan tetap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km secara tepat dalam rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km) diurai lebih dulu, sebab kekeliruan pada mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan diambil kasus yang memuat model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km, lalu model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km dikerjakan mengikuti pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perhitungan kekakuan aksial batang baut kb pada bagian polos dan bagian berulir" sebagai bekal masuk; tanpa bekal itu, model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan secara tepat dalam rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Pada akhir subbab, pembaca sanggup membedakan pengaruh gasket lunak penuh dari gasket terbatas cincin terhadap kekakuan sambungan dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengaruh gasket lunak penuh dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</li>
-    <li>Pokok gasket terbatas cincin terhadap kekakuan sambungan pada subbab ini</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — pengaruh gasket lunak penuh; gasket terbatas cincin terhadap kekakuan sambungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan yang memuat pengaruh gasket lunak penuh: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh gasket lunak penuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model kerucut tekan Rotscher atau frustum 30 derajat untuk kekakuan komponen apitan km" sebagai bekal masuk; tanpa bekal itu, pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem faktor keamanan = tegangan maksimum dibagi tegangan izin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya secara tepat dalam rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Pada akhir subbab, pembaca sanggup membedakan konstanta kekakuan sambungan C = kb / (kb + km) dari makna fisiknya dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok konstanta kekakuan sambungan C = kb / (kb + km) dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</li>
-    <li>Pokok makna fisiknya pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (konstanta kekakuan sambungan C = kb / (kb + km); makna fisiknya) diurai lebih dulu, sebab kekeliruan pada mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus konstanta kekakuan sambungan C = kb / (kb + km) dari awal sampai akhir: rumusan soal, penerapan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi pada konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data konstanta kekakuan sambungan C = kb / (kb + km) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh gasket lunak penuh dan gasket terbatas cincin terhadap kekakuan sambungan" sebagai bekal masuk; tanpa bekal itu, konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram segitiga beban-deformasi sambungan baut pra-beban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Diagram segitiga beban-deformasi sambungan baut pra-beban</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram segitiga beban-deformasi sambungan baut pra-beban secara tepat dalam rangkaian mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram segitiga beban-deformasi sambungan baut pra-beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok diagram segitiga beban-deformasi sambungan baut pra-beban dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram segitiga beban-deformasi sambungan baut pra-beban dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — diagram segitiga beban-deformasi sambungan baut pra-beban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram segitiga beban-deformasi sambungan baut pra-beban bertumpu pada pakem kelompok ini: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram segitiga beban-deformasi sambungan baut pra-beban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan diambil kasus yang memuat diagram segitiga beban-deformasi sambungan baut pra-beban, lalu diagram segitiga beban-deformasi sambungan baut pra-beban dikerjakan mengikuti pakem ulir baut adalah daerah konsentrasi tegangan tertinggi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram segitiga beban-deformasi sambungan baut pra-beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram segitiga beban-deformasi sambungan baut pra-beban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konstanta kekakuan sambungan C = kb / (kb + km) dan makna fisiknya" sebagai bekal masuk; tanpa bekal itu, diagram segitiga beban-deformasi sambungan baut pra-beban kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan untuk dipakai pada bab berikutnya, "Hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanika Gaya Pra-Beban dan Kekakuan pegas Baut terhadap Kekakuan Apitan dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Kelas Kekuatan Baut Inci SAE J429 dan ASTM (Grade 2, 5, 8, A325, A490)</h3></summary>
+<p><strong>Catatan:</strong> Memetakan sistem grade inci untuk aplikasi otomotif dan struktur baja.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengidentifikasi Grade 2, Grade 5, dan Grade 8 berdasarkan garis radial pada kepala baut serta memadankannya dengan kekuatan standar SAE J429 dan ASTM struktural.</p><h4>Poin bahasan</h4><p>Pola garis radial kepala baut: 0 garis (Grade 2), 3 garis (Grade 5), 6 garis (Grade 8); Nilai S<sub>p</sub>, S<sub>y</sub>, dan S<sub>ut</sub> menurut rentang diameter (misal Grade 5: 1/4–1 in vs 1–1,5 in).</p><h4>Definisi &amp; notasi</h4><p>SAE J429 Grade 5 (3 garis radial, 1/4–1 in) memiliki S<sub>p</sub> = 85 ksi (586 MPa), S<sub>y</sub> = 92 ksi (634 MPa), dan S<sub>ut</sub> = 120 ksi (827 MPa). Grade 8 (6 garis radial) memiliki S<sub>p</sub> = 120 ksi (827 MPa) dan S<sub>ut</sub> = 150 ksi (1.034 MPa).</p><h4>Rumus &amp; prosedur</h4><p>1) Cek tanda garis radial kepala baut di lapangan. 2) Cocokkan diameter baut dengan rentang tabel SAE J429. 3) Hitung kapasitas beban bukti F<sub>p</sub> = S<sub>p</sub> · A<sub>t</sub>.</p><h4>Contoh &amp; latihan</h4><p>Sebuah baut 5/8-11 UNC (A<sub>t</sub> = 0,226 in²) bertanda 6 garis radial (Grade 8, S<sub>p</sub> = 120 ksi). Beban bukti baut tersebut adalah F<sub>p</sub> = 120.000 × 0,226 = 27.120 lbf (120,6 kN). Jika tidak sengaja diganti Grade 2 (S<sub>p</sub> = 55 ksi), kapasitas turun menjadi 12.430 lbf (berisiko putus saat dikencangkan!). Latihan: Hitung F<sub>p</sub> dalam kN untuk baut 1/2-13 UNC Grade 5.</p><h4>Batas Cakupan</h4><p>Aturan pengelompokan sambungan slip-critical baja struktural AISC hanya disinggung seperlunya.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-6 Tabel 8-9 & 8-10; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 §19-2.</p><h4>Kesalahan umum</h4><p>Mencampur baut Grade 2 (tanpa garis) ke dalam rakitan yang dirancang untuk Grade 8 sehingga baut meluluh atau putus saat dikunci dengan torsi spesifikasi Grade 8.</p>
+</details>
+
+<details>
+<summary><h3>C. Pencocokan Kelas Kekuatan Mur (ISO 898-2) dan Prinsip Kegagalan Aman</h3></summary>
+<p><strong>Catatan:</strong> Menjamin baut patah secara tarik sebelum ulir mur mengalami pelucutan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memasangkan kelas mur (5, 8, 10, 12) dengan kelas baut (5.8, 8.8, 10.9, 12.9) agar mode kegagalan berlebih selalu berupa putus tarik batang baut yang mudah terdeteksi.</p><h4>Poin bahasan</h4><p>Arti kode satu angka kelas mur ISO 898-2 (misal mur kelas 8 = 0,01 × S<sub>ut</sub> baut pasangannya); Prinsip perakitan aman: tarik putus baut (ductile warning) lebih baik daripada lucut ulir tersembunyi.</p><h4>Definisi &amp; notasi</h4><p>Menurut ISO 898-2, mur kelas 8 dirancang berpasangan dengan baut kelas 8.8 (beban bukti mur = 800 MPa × A<sub>t</sub>, setara S<sub>ut,min</sub> baut 8.8); mur kelas 10 untuk baut 10.9; mur kelas 12 untuk baut 12.9.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan kelas kekuatan baut (misal 10.9). 2) Pilih kelas mur ≥ angka pertama kelas baut (mur kelas 10 atau 12). 3) Pastikan panjang ulir mur standar (tinggi ≥ 0,8d) terpakai penuh.</p><h4>Contoh &amp; latihan</h4><p>Rakitan flensa memakai baut M16 kelas 10.9 (F<sub>ut,min</sub> = 1.040 × 157 = 163,3 kN). Jika teknisi salah memasang mur kelas 8 (beban bukti ~800 × 157 = 125,6 kN), saat dikencangkan mendekati beban bukti baut (130,3 kN), ulir mur kelas 8 akan terlucut (strip) di dalam lubang secara senyap. Solusi wajib: gunakan mur kelas 10. Latihan: Apakah mur kelas 10 aman dipasangkan dengan baut kelas 8.8?</p><h4>Batas Cakupan</h4><p>Perhitungan detail panjang keterlibatan ulir pada mur lunak atau rumah komponen dibahas di Bab 9.</p><h4>Keterkaitan</h4><p>ISO 898-2 (2012), Mechanical properties of fasteners made of carbon steel and alloy steel — Part 2: Nuts with specified property classes; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 2 & Bab 4.</p><h4>Kesalahan umum</h4><p>Memasangkan mur kelas 8 yang lebih murah dengan baut kelas 10.9 atau 12.9 sehingga menimbulkan risiko kegagalan lucut ulir mendadak saat pengencangan.</p>
+</details>
+
+<details>
+<summary><h3>D. Baut Baja Tahan Karat (ISO 3506 A2/A4), Kekuatan, dan Risiko Macet Ulir (Galling)</h3></summary>
+<p><strong>Catatan:</strong> Memahami karakteristik baut stainless steel austenitik dan pencegahannya.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membaca kode baja tahan karat ISO 3506 (A2-70, A4-80) dan merancang tindakan pencegahan galling (cold welding) serta korosi galvanik.</p><h4>Poin bahasan</h4><p>Arti kode A2 (AISI 304) dan A4 (AISI 316) serta kelas kekuatan 50, 70, 80; Rasio luluh/tarik rendah pada stainless steel dan ketiadaan batas luluh tajam.</p><h4>Definisi &amp; notasi</h4><p>Baut A2-70 memiliki S<sub>ut,min</sub> = 700 MPa dan S<sub>y,0,2</sub> = 450 MPa; A4-80 memiliki S<sub>ut,min</sub> = 800 MPa dan S<sub>y,0,2</sub> = 600 MPa. Nilai ini turun untuk diameter > 24 mm atau > 20 mm tergantung jenis.</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih A2 untuk lingkungan lembap normal atau A4 untuk lingkungan laut/klorida. 2) Turunkan torsi pengencangan dan kecepatan kunci impak (jangan gunakan impact wrench kecepatan tinggi). 3) Oleskan pelumas anti-seize berbahan nikel/MoS<sub>2</sub> atau pakai mur paduan berbeda.</p><h4>Contoh &amp; latihan</h4><p>Baut M12 A4-70 (A<sub>t</sub> = 84,3 mm², S<sub>y,0,2</sub> = 450 MPa) memiliki beban luluh tarik F<sub>y</sub> = 450 × 84,3 = 37,9 kN (jauh di bawah baut baja karbon 8.8 yang mencapai 54,0 kN). Perakitan kering memakai kunci impak memicu macet total (galling) sebelum torsi tercapai; memakai kunci torsi manual + pasta anti-seize (μ ≈ 0,12) menghasilkan pra-beban target 28 kN dengan mulus. Latihan: Bandingkan kapasitas luluh tarik M16 A2-70 terhadap M16 kelas 8.8.</p><h4>Batas Cakupan</h4><p>Tidak membahas laju korosi elektrokimia lanjut (ranah Korosi dan Material).</p><h4>Keterkaitan</h4><p>ISO 3506-1 (2020), Mechanical properties of corrosion-resistant stainless steel fasteners — Bolts, screws and studs; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 2 & Bab 16.</p><h4>Kesalahan umum</h4><p>Mengencangkan baut stainless steel dalam kondisi kering berkecepatan tinggi sehingga ulir terkunci permanen (galling) dan harus dipotong gerinda.</p>
+</details>
+
+<details>
+<summary><h3>E. Pelapisan Permukaan, Penggetasan Hidrogen (Hydrogen Embrittlement), dan Batas Suhu</h3></summary>
+<p><strong>Catatan:</strong> Mengantisipasi kerusakan getas pada baut kekuatan tinggi dan efek temperatur.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali bahaya penggetasan hidrogen pada baut kelas ≥ 10.9 setelah elektroplating serta memilih batas suhu operasi pengikat.</p><h4>Poin bahasan</h4><p>Mekanisme penggetasan hidrogen pada baut kekerasan > 32 HRC (kelas 10.9 & 12.9); Pencegahan: pemanggangan pasca-plating (baking) atau pelapisan zinc-flake non-elektrolitik.</p><h4>Definisi &amp; notasi</h4><p>Baut kelas 10.9 (kekerasan 32–39 HRC) dan 12.9 (39–44 HRC) sangat rentan patah getas tertunda akibat difusi atom hidrogen selama proses pencucian asam (pickling) dan elektroplating seng konvensional.</p><h4>Rumus &amp; prosedur</h4><p>1) Untuk baut kelas 10.9/12.9 yang butuh proteksi korosi, hindari elektroplating konvensional tanpa baking; pilih pelapisan mekanis atau zinc-flake (Geomet/Dacromet, ISO 10683). 2) Untuk suhu > 300 °C, ganti baja 8.8 dengan paduan tahan panas (seperti B7).</p><h4>Contoh &amp; latihan</h4><p>Sebuah perakitan alat berat memakai 24 baut M16 kelas 12.9 yang dilapisi seng elektroplating tanpa proses baking hidrogen 200 °C selama 4–8 jam. Dalam 48 jam setelah dikencangkan ke 75% beban bukti, 3 baut putus spontan di akar ulir tanpa beban eksternal. Mengganti spesifikasi ke pelapisan zinc-flake non-asam menghilangkan kegagalan tertunda. Latihan: Mengapa baut kelas 12.9 tidak disarankan memakai galvanis celup panas atau elektroplating standar?</p><h4>Batas Cakupan</h4><p>Analisis metalurgi perambatan retak korosi tegangan (SCC) dibahas pada buku Material Teknik.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 2 & Bab 16; ISO 4042 / ISO 10683 (pelapisan pengikat dan mitigasi penggetasan hidrogen).</p><h4>Kesalahan umum</h4><p>Meminta bengkel pelapisan melakukan elektroplating seng biasa pada baut kelas 12.9 demi tampilan mengilap tanpa prosedur degassing/baking.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Mekanika Gaya Pra-Beban dan Kekakuan Baut terhadap Kekakuan Apitan</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis pemodelan sambungan baut sebagai dua pegas paralel: kekakuan aksial baut k_b dan kekakuan apitan pelat k_m.</p>
+
+<details>
+<summary><h3>A. Konsep Pra-Beban (Preload) dan Alasan Mekanis Penjepitan Awal</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan fungsi gaya tarik awal pada baut dan gaya tekan pada pelat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan mengapa baut harus ditarik ke gaya awal F<sub>i</sub> yang besar agar pelat tidak memisah dan geser dapat ditahan oleh gesekan.</p><h4>Poin bahasan</h4><p>Kesetimbangan gaya saat belum ada beban luar: F<sub>b</sub> = F<sub>i</sub>, F<sub>m</sub> = −F<sub>i</sub>; Rekomendasi pra-beban Shigley: F<sub>i</sub> = 0,75·F<sub>p</sub> (dapat dibongkar) dan 0,90·F<sub>p</sub> (permanen).</p><h4>Definisi &amp; notasi</h4><p>Pra-beban awal yang lazim dipakai: F<sub>i</sub> = 0,75·F<sub>p</sub> untuk sambungan dapat-dibongkar (reusable) dan F<sub>i</sub> = 0,90·F<sub>p</sub> untuk sambungan permanen, dengan F<sub>p</sub> = S<sub>p</sub>·A<sub>t</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung beban bukti F<sub>p</sub> = S<sub>p</sub>·A<sub>t</sub>. 2) Tentukan jenis sambungan (dapat-dibongkar atau permanen). 3) Hitung target F<sub>i</sub> = 0,75·F<sub>p</sub> atau 0,90·F<sub>p</sub> dan periksa tekanan tumpu pada pelat.</p><h4>Contoh &amp; latihan</h4><p>Baut M14×2 (A<sub>t</sub> = 115 mm²) kelas 8.8 (S<sub>p</sub> = 580 MPa) untuk sambungan tutup pompa yang dapat dibongkar: F<sub>p</sub> = 580 × 115 = 66.700 N = 66,7 kN. Target pra-beban F<sub>i</sub> = 0,75 × 66,7 = 50,0 kN. Latihan: Hitung F<sub>i</sub> untuk baut yang sama jika dipasang pada sambungan permanen (0,90·F<sub>p</sub>).</p><h4>Batas Cakupan</h4><p>Hubungan torsi kunci untuk mencapai F<sub>i</sub> dibahas pada Bab 6.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-9 Pers. (8-31); Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.7.</p><h4>Kesalahan umum</h4><p>Membiarkan baut hanya dikencangkan 'cukup rapat tangan' (snug-tight) tanpa pra-beban signifikan sehingga seluruh beban tarik luar langsung memikul batang baut dan cepat memisah.</p>
+</details>
+
+<details>
+<summary><h3>B. Perhitungan Kekakuan Aksial Baut (k_b) dengan Bagian Polos dan Berulir</h3></summary>
+<p><strong>Catatan:</strong> Memodelkan batang baut sebagai pegas seri antara tangkai polos dan ulir.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kekakuan aksial total baut k<sub>b</sub> dengan memisahkan panjang tangkai tak berulir l<sub>d</sub> dan panjang ulir dalam jepitan l<sub>t</sub>.</p><h4>Poin bahasan</h4><p>Panjang bagian tak berulir l<sub>d</sub> (luas A<sub>d</sub> = π·d²/4) dan berulir l<sub>t</sub> (luas A<sub>t</sub>); Rumus seri pegas: 1/k<sub>b</sub> = l<sub>d</sub>/(A<sub>d</sub>·E) + l<sub>t</sub>/(A<sub>t</sub>·E).</p><h4>Definisi &amp; notasi</h4><p>Untuk baut panjang standar L (mm): L<sub>T</sub> = 2d + 6 (jika L ≤ 125 mm), l<sub>d</sub> = L − L<sub>T</sub>, dan l<sub>t</sub> = l − l<sub>d</sub> dengan l adalah panjang jepitan total; kekakuan baut k<sub>b</sub> = (A<sub>d</sub>·A<sub>t</sub>·E<sub>b</sub>) / (A<sub>d</sub>·l<sub>t</sub> + A<sub>t</sub>·l<sub>d</sub>).</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung panjang jepitan l = Σt pelat + ring. 2) Pilih panjang baut L standar sehingga menembus mur minimal 2 ulir, lalu tentukan L<sub>T</sub>, l<sub>d</sub>, dan l<sub>t</sub>. 3) Hitung k<sub>b</sub> menggunakan E<sub>b</sub> = 207 GPa (baja).</p><h4>Contoh &amp; latihan</h4><p>Baut baja M12×1,75 (A<sub>d</sub> = 113,1 mm², A<sub>t</sub> = 84,3 mm², E = 207 GPa) menjepit dua pelat total l = 40 mm. Dipilih baut panjang L = 55 mm → L<sub>T</sub> = 2(12) + 6 = 30 mm, maka l<sub>d</sub> = 55 − 30 = 25 mm dan l<sub>t</sub> = 40 − 25 = 15 mm. Maka k<sub>b</sub> = (113,1 × 84,3 × 207.000) / (113,1 × 15 + 84,3 × 25) = 1.973,6 × 10⁶ / (1.696,5 + 2.107,5) = 518.822 N/mm ≈ 518,8 kN/mm. Latihan: Hitung k<sub>b</sub> jika dipakai baut berulir penuh (l<sub>d</sub> = 0, l<sub>t</sub> = 40 mm).</p><h4>Batas Cakupan</h4><p>Untuk sekrup tutup (cap screw) ke lubang tap, panjang jepitan efektif l' mengikuti aturan Shigley §8-5.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-4 Pers. (8-17); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 5.</p><h4>Kesalahan umum</h4><p>Memasukkan panjang ulir sisa di luar mur ke dalam panjang jepitan l sehingga nilai kekakuan baut k<sub>b</sub> terhitung lebih kecil dari kenyataan.</p>
+</details>
+
+<details>
+<summary><h3>C. Perhitungan Kekakuan Pelat Apitan (k_m) dengan Metode Kerucut Terpancung (Frustum)</h3></summary>
+<p><strong>Catatan:</strong> Memodelkan penyebaran tekanan tekan pelat membentuk kerucut berongga.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kekakuan apitan pelat k<sub>m</sub> untuk material homogen maupun multi-lapisan menggunakan metode kerucut terpancung Shigley dengan sudut kerucut α = 30°.</p><h4>Poin bahasan</h4><p>Asumsi penyebaran tekanan tekan 30° dari bidang kepala baut dan mur; Rumus kekakuan satu frustum kerucut Shigley §8-5 untuk diameter d<sub>w</sub> dan lubang d<sub>h</sub>.</p><h4>Definisi &amp; notasi</h4><p>Kekakuan satu kerucut terpancung berketebalan t, sudut α = 30°, diameter kecil D, dan lubang d adalah k<sub>f</sub> = (π·E·d·tan 30°) / ln[((2t·tan 30° + D − d)(D + d)) / ((2t·tan 30° + D + d)(D − d))]. Pada pelat simetris homogen (D = 1,5d, d<sub>h</sub> ≈ d), dua frustum identik menghasilkan k<sub>m</sub> = k<sub>f</sub> / 2.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan ketebalan t tiap lapisan pelat di sepanjang jepitan l. 2) Pecah zona tekan dari bidang tengah l/2 ke kepala baut dan ke mur. 3) Hitung k tiap frustum dan gabungkan secara seri: 1/k<sub>m</sub> = Σ(1/k<sub>i</sub>).</p><h4>Contoh &amp; latihan</h4><p>Dua pelat baja identik (E = 207 GPa) masing-masing tebal 20 mm (l = 40 mm) dijepit baut M12 (d = 12 mm, D = d<sub>w</sub> = 1,5d = 18 mm). Tiap paruh l/2 = 20 mm adalah satu frustum dengan t = 20 mm: 2t·tan 30° = 40 × 0,57735 = 23,094 mm. Pembilang ln = (23,094 + 6)(30) = 872,82; penyebut ln = (23,094 + 30)(6) = 318,56; ln(872,82/318,56) = 1,0079. Maka k<sub>f</sub> = (π × 207.000 × 12 × 0,57735) / 1,0079 = 4.470,1 kN/mm, dan k<sub>m</sub> = 4.470,1 / 2 = 2.235,1 kN/mm. Latihan: Hitung k<sub>m</sub> jika kedua pelat diganti aluminium (E = 70 GPa).</p><h4>Batas Cakupan</h4><p>Simulasi elemen hingga (FEA) distribusi tekanan kontak pelat dibahas pada cabang Simulasi.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-5 Pers. (8-19) s.d. (8-23); VDI 2230-1 (2015), Pasal 5.1 (perhitungan kelenturan pelat silinder).</p><h4>Kesalahan umum</h4><p>Menggunakan k<sub>m</sub> dengan luas sederhana (π/4)(D² − d²) sepanjang tebal pelat tanpa memperhitungkan pelebaran kerucut sehingga kekakuan pelat ditaksir terlalu rendah.</p>
+</details>
+
+<details>
+<summary><h3>D. Konstanta Kekakuan Sambungan (C) dan Prinsip Pembagian Beban Eksternal</h3></summary>
+<p><strong>Catatan:</strong> Menentukan fraksi beban tarik luar yang masuk ke baut vs yang melepas apitan pelat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung faktor kekakuan sambungan C = k<sub>b</sub> / (k<sub>b</sub> + k<sub>m</sub>) serta mengapa baut yang lentur dengan pelat yang kaku menghasilkan C kecil.</p><h4>Poin bahasan</h4><p>Definisi C = k<sub>b</sub> / (k<sub>b</sub> + k<sub>m</sub>) dan rentang tipikal 0,15–0,30; Pembagian beban eksternal P: ΔF<sub>b</sub> = C·P dan ΔF<sub>m</sub> = (1 − C)·P.</p><h4>Definisi &amp; notasi</h4><p>Konstanta kekakuan sambungan C = k<sub>b</sub> / (k<sub>b</sub> + k<sub>m</sub>). Jika beban tarik eksternal P bekerja pada bidang sambungan, tambahan gaya baut hanya ΔF<sub>b</sub> = C·P, sedangkan sisanya (1 − C)·P mengurangi gaya tekan pada pelat.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung k<sub>b</sub> dan k<sub>m</sub>. 2) Hitung C = k<sub>b</sub> / (k<sub>b</sub> + k<sub>m</sub>). 3) Evaluasi apakah nilai C cukup kecil (< 0,30); jika terlalu besar (misal > 0,5 karena pelat tipis/gasket lunak), pertimbangkan sleeve pemanjang atau eliminasi gasket lunak.</p><h4>Contoh &amp; latihan</h4><p>Dari contoh Bab 5.B dan 5.C (baut M12 baja, l = 40 mm pelat baja): k<sub>b</sub> = 518,8 kN/mm dan k<sub>m</sub> = 2.235,1 kN/mm. Diperoleh C = 518,8 / (518,8 + 2.235,1) = 0,1884 (18,84%). Jadi saat beban eksternal P = 20 kN bekerja, baut hanya bertambah bebannya sebesar 0,1884 × 20 = 3,77 kN, sementara gaya tekan pelat berkurang 16,23 kN! Latihan: Hitung C jika pelat baja diganti aluminium (k<sub>m</sub> = 755,8 kN/mm).</p><h4>Batas Cakupan</h4><p>Perilaku sambungan saat beban P melampaui titik pemisahan pelat dibahas di Bab 8.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-7 Pers. (8-24); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 10.</p><h4>Kesalahan umum</h4><p>Menghitung tegangan baut total dengan menjumlahkan F<sub>i</sub> + P secara penuh tanpa faktor C sehingga desain menjadi sangat boros.</p>
+</details>
+
+<details>
+<summary><h3>E. Diagram Sambungan Baut (Joint Diagram) dan Efek Relaksasi Penumpuan (Embedment)</h3></summary>
+<p><strong>Catatan:</strong> Memvisualisasikan segitiga gaya-defleksi dan hilangnya pra-beban awal akibat kekasaran.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menggambar dan membaca diagram gaya-defleksi segitiga sambungan serta mengkompensasi kehilangan pra-beban akibat penumpuan permukaan (embedment loss).</p><h4>Poin bahasan</h4><p>Sumbu gaya versus defleksi (δ<sub>b</sub> tarik baut, δ<sub>m</sub> tekan pelat); Pergeseran garis apitan saat terjadi beban eksternal P.</p><h4>Definisi &amp; notasi</h4><p>Pada sambungan pendek (l/d < 2), perataan kekasaran antar-muka sebesar f<sub>Z</sub> ≈ 6–12 μm menurunkan pra-beban sebesar ΔF<sub>Z</sub> = f<sub>Z</sub> · (k<sub>b</sub>·k<sub>m</sub>)/(k<sub>b</sub> + k<sub>m</sub>) = f<sub>Z</sub> · k<sub>b</sub> · (1 − C).</p><h4>Rumus &amp; prosedur</h4><p>1) Plot kemiringan k<sub>b</sub> (positif) dan k<sub>m</sub> (negatif) bertemu di F<sub>i</sub>. 2) Periksa rasio l/d; jika l/d < 3 dan banyak antarmuka pelat, hitung ΔF<sub>Z</sub> dari VDI 2230. 3) Tambahkan kompensasi ΔF<sub>Z</sub> pada pra-beban perakitan atau lakukan pengencangan ulang.</p><h4>Contoh &amp; latihan</h4><p>Sambungan pendek M12 (k<sub>b</sub> = 518,8 kN/mm, C = 0,1884) dengan total kekasaran antarmuka tertekan f<sub>Z</sub> = 0,008 mm (8 μm) mengalami penurunan pra-beban ΔF<sub>Z</sub> = 0,008 × 518.800 × (1 − 0,1884) = 3.368 N ≈ 3,37 kN (sekitar 6,7% dari F<sub>i</sub> = 50 kN). Latihan: Mengapa baut berdiameter sama dengan panjang jepitan lebih besar (l = 80 mm) lebih tahan terhadap embedment loss?</p><h4>Batas Cakupan</h4><p>Relaksasi mulur (creep) pada suhu tinggi maupun gasket polimer di luar cakupan.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 5 & Bab 10; VDI 2230-1 (2015), Pasal 5.4.2 (Embedding/Settling).</p><h4>Kesalahan umum</h4><p>Mengabaikan embedment loss pada sambungan berpelat banyak tipis sehingga pra-beban turun di bawah batas minimum sesaat setelah mesin dioperasikan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan konversi torsi kunci menjadi gaya pra-beban melalui rumus faktor mur K maupun koefisien gesek rinci.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur; Faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan; Sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual; Metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Rumus Torsi Faktor Mur (K) dan Komponen Pembagian Gesekan</h3></summary>
+<p><strong>Catatan:</strong> Menghitung torsi pengencangan dari pra-beban menggunakan faktor torsi K.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung torsi pengencangan T = K·F<sub>i</sub>·d serta menjelaskan ke mana perginya 90% energi torsi selama pengencangan.</p><h4>Poin bahasan</h4><p>Rumus pendekatan praktis: T = K · F<sub>i</sub> · d; Distribusi energi torsi: ~50% gesekan bawah kepala/mur, ~40% gesekan ulir, ~10% pra-beban berguna.</p><h4>Definisi &amp; notasi</h4><p>T = K · F<sub>i</sub> · d, dengan T torsi pengencangan (N·m), F<sub>i</sub> pra-beban (N), d diameter nominal baut (m), dan K faktor mur tak berdimensi (umumnya K = 0,20 untuk kondisi baja as-received).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan F<sub>i</sub> target dan diameter nominal d (meter). 2) Pilih K sesuai kondisi permukaan dan pelumas (verified). 3) Hitung T = K · F<sub>i</sub> · d dan periksa rentang variasi ±25–30% akibat sebaran gesekan.</p><h4>Contoh &amp; latihan</h4><p>Baut M16 (d = 0,016 m) kelas 8.8 dengan target F<sub>i</sub> = 68,3 kN (68.300 N) dikencangkan dalam kondisi standar sedikit berminyak (K = 0,20). Torsi yang diperlukan adalah T = 0,20 × 68.300 × 0,016 = 218,6 N·m. Jika ulir ternyata dilumasi pasta MoS<sub>2</sub> (K turun ke 0,12) namun tetap dipakai T = 218,6 N·m, maka F<sub>i</sub> melonjak ke 218,6 / (0,12 × 0,016) = 113,9 kN — melampaui beban bukti 91,1 kN dan mematahkan baut! Latihan: Hitung torsi T jika K = 0,15 untuk F<sub>i</sub> = 68,3 kN.</p><h4>Batas Cakupan</h4><p>Penurunan rumus eksak berbasis koefisien gesek μ<sub>t</sub> dan μ<sub>c</sub> dibahas di Subbab B.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-8 Pers. (8-27) & Tabel 8-15; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 7.</p><h4>Kesalahan umum</h4><p>Melumasi baut tanpa menurunkan spesifikasi torsi tabel pabrik (yang disusun untuk K = 0,20) sehingga baut mengalami over-tension dan putus.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur</h3></summary>
+<details>
+<summary><h3>B. Model Torsi Motosh (Tiga Komponen: Ulir, Kerah/Kepala, dan Kemiringan Heliks)</h3></summary>
+<p><strong>Catatan:</strong> Memecah torsi pengencangan ke komponen geometris dan gesekan aktual.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung T = T<sub>pitch</sub> + T<sub>ulir</sub> + T<sub>kerah</sub> menggunakan sudut heliks λ, sudut profil α, serta koefisien gesek ulir μ<sub>t</sub> dan kerah μ<sub>c</sub>.</p><h4>Poin bahasan</h4><p>Komponen T<sub>1</sub> (kerja aksial): F<sub>i</sub> · p / (2π); Komponen T<sub>2</sub> (gesekan ulir): F<sub>i</sub> · μ<sub>t</sub> · r<sub>t</sub> / cos α (dengan α = 30° pada ulir V-60°).</p><h4>Definisi &amp; notasi</h4><p>Rumus Motosh: T = F<sub>i</sub> · [ p/(2π) + (μ<sub>t</sub>·d<sub>p</sub>)/(2·cos 30°) + μ<sub>c</sub>·(d<sub>w</sub> + d<sub>h</sub>)/4 ], di mana d<sub>p</sub> diameter pitch, d<sub>w</sub> diameter luar bidang tumpu, dan d<sub>h</sub> diameter lubang lolos.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung r<sub>c</sub> = (d<sub>w</sub> + d<sub>h</sub>)/4 dan d<sub>p</sub>. 2) Substitusikan μ<sub>t</sub> dan μ<sub>c</sub> terukur. 3) Hitung masing-masing suku untuk melihat komponen dominan, lalu hitung K ekuivalen.</p><h4>Contoh &amp; latihan</h4><p>Baut M12×1,75 (d<sub>p</sub> = 10,863 mm, d<sub>w</sub> = 18 mm, d<sub>h</sub> = 13,5 mm) dengan F<sub>i</sub> = 40 kN dan μ<sub>t</sub> = μ<sub>c</sub> = 0,15. Suku-1 (pitch) = 1,75/(2π) = 0,2785 mm; Suku-2 (ulir) = (0,15 × 10,863)/(2 × 0,8660) = 0,9408 mm; Suku-3 (kerah) = 0,15 × (18 + 13,5)/4 = 1,1813 mm. Total lengan torsi = 2,4006 mm → T = 40.000 × 0,0024006 = 96,0 N·m (K = 2,4006 / 12 = 0,200!). Latihan: Hitung ulang T jika ring keras diolesi pelumas sehingga μ<sub>c</sub> turun ke 0,10 sementara μ<sub>t</sub> tetap 0,15.</p><h4>Batas Cakupan</h4><p>Efek kecepatan putar dinamis pada koefisien gesek tidak dimodelkan secara terpisah.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 7; VDI 2230-1 (2015), Pasal 5.4.1 (hubungan torsi-pra-beban dan koefisien gesek).</p><h4>Kesalahan umum</h4><p>Mengabaikan besarnya diameter lubang lolos d<sub>h</sub> atau ring lebar saat menghitung r<sub>c</sub> sehingga torsi meleset 10–15%.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Metode Pengendalian Torsi (Torque Control) dan Sebaran Akurasi Perakitan</h3></summary>
+<p><strong>Catatan:</strong> Mengevaluasi ketidakpastian pra-beban saat hanya mengandalkan kunci torsi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung rentang F<sub>i,min</sub> hingga F<sub>i,maks</sub> akibat toleransi alat kunci torsi dan fluktuasi koefisien gesek di lapangan.</p><h4>Poin bahasan</h4><p>Faktor ketidakpastian pengencangan α<sub>A</sub> (VDI 2230) pada berbagai alat; Sebaran pra-beban kunci torsi tangan (±25% hingga ±35%) vs kunci impak (±40–50%).</p><h4>Definisi &amp; notasi</h4><p>Faktor pengencangan α<sub>A</sub> = F<sub>i,maks</sub> / F<sub>i,min</sub> menurut VDI 2230 bernilai 1,4–1,6 untuk kunci torsi presisi terkalibrasi (atau sebaran ±17–23%) dan 1,7–2,5 untuk kunci biasa tanpa kendali gesek ketat.</p><h4>Rumus &amp; prosedur</h4><p>1) Tetapkan metode alat pengencangan dan nilai α<sub>A</sub>. 2) Rancang batas bawah F<sub>i,min</sub> agar mampu menahan beban luar tanpa memisah/slip. 3) Cek F<sub>i,maks</sub> = α<sub>A</sub> · F<sub>i,min</sub> agar tidak melampaui 0,9·F<sub>y</sub> saat pengencangan.</p><h4>Contoh &amp; latihan</h4><p>Sebuah sambungan memerlukan F<sub>i,min</sub> = 45 kN untuk mencegah pemisahan. Jika perakitan memakai kunci torsi standar dengan α<sub>A</sub> = 1,6, maka baut harus sanggup menahan F<sub>i,maks</sub> = 1,6 × 45 = 72 kN (termasuk tegangan puntir pengencangan) tanpa meluluh! Jika dipakai F<sub>i,rata</sub> = 58,5 kN, kunci disetel ke T = 0,20 × 58.500 × 0,016 = 187,2 N·m (untuk M16). Latihan: Berapa F<sub>i,maks</sub> jika alat diganti kunci impak dengan α<sub>A</sub> = 2,0?</p><h4>Batas Cakupan</h4><p>Detail desain sambungan flensa melingkar multi-baut dan pola silang gasket dibahas di literatur bejana tekan.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Tabel A8 (Tightening factor α<sub>A</sub>); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 7.</p><h4>Kesalahan umum</h4><p>Merancang baut pada 90% beban bukti namun menggunakan kunci torsi dengan ketidakpastian ±30%, menjamin sebagian baut di lini produksi pasti meluluh.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur secara tepat dalam rangkaian hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penurunan rumus torsi pengencangan dari gesekan ulir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details>
+<summary><h3>D. Metode Torsi-Sudut Putar (Torque-to-Angle) dan Pengendalian Luluh</h3></summary>
+<p><strong>Catatan:</strong> Meningkatkan akurasi pra-beban hingga ±10–15% dengan mengukur sudut rotasi mur.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung sudut putar target θ setelah torsi awal (snug torque) dari kekakuan elastis baut dan pelat, serta menjelaskan prinsip pengencangan ke zona luluh.</p><h4>Poin bahasan</h4><p>Tahap 1: Torsi duduk (snug torque) ~20–30% torsi akhir untuk merapatkan pelat; Tahap 2: Putaran sudut θ menghasilkan perpanjangan total δ<sub>tot</sub> = θ·p / 360°.</p><h4>Definisi &amp; notasi</h4><p>Setelah pelat rapat pada torsi duduk, penambahan sudut putar θ (derajat) memanjangkan baut dan menekan pelat dengan total defleksi gabungan δ<sub>tot</sub> = (θ/360°)·p, menghasilkan tambahan gaya ΔF<sub>i</sub> = δ<sub>tot</sub> · (k<sub>b</sub>·k<sub>m</sub>)/(k<sub>b</sub> + k<sub>m</sub>).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan snug preload (misal 25% F<sub>i</sub>) dan torsi duduknya. 2) Hitung defleksi sisa yang dibutuhkan untuk mencapai F<sub>i</sub> target: Δδ = (F<sub>i</sub> − F<sub>snug</sub>) · (1/k<sub>b</sub> + 1/k<sub>m</sub>). 3) Konversi ke sudut putar θ = (Δδ / p) × 360°.</p><h4>Contoh &amp; latihan</h4><p>Sambungan baut M12×1,75 (k<sub>b</sub> = 518,8 kN/mm, k<sub>m</sub> = 2.235,1 kN/mm) didudukkan pada F<sub>snug</sub> = 12 kN (T<sub>snug</sub> ≈ 30 N·m) dan ditargetkan mencapai F<sub>i</sub> = 50 kN (ΔF<sub>i</sub> = 38 kN). Kekakuan gabungan k<sub>eq</sub> = (518,8 × 2.235,1)/(518,8 + 2.235,1) = 421,1 kN/mm. Defleksi yang diperlukan Δδ = 38 / 421,1 = 0,0902 mm → sudut putar θ = (0,0902 / 1,75) × 360° = 18,6°. Latihan: Hitung tambahan sudut putar jika panjang jepitan dinaikkan sehingga k<sub>eq</sub> turun menjadi 210 kN/mm.</p><h4>Batas Cakupan</h4><p>Baut 'torque-to-yield' sekali pakai pada kepala silinder otomotif memerlukan pemeriksaan perpanjangan permanen dan larangan pemakaian ulang.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 8; VDI 2230-1 (2015), Pasal 5.4.1 (Angle-controlled tightening).</p><h4>Kesalahan umum</h4><p>Melakukan metode putar-sudut pada sambungan yang melengkung (warped) sebelum torsi duduk cukup merapatkan pelat, sehingga sebagian sudut habis untuk meluruskan pelat.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penurunan rumus torsi pengencangan dari gesekan ulir dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban</li>
-    <li>Pokok gesekan bidang bawah mur pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — penurunan rumus torsi pengencangan dari gesekan ulir; gesekan bidang bawah mur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban diambil kasus yang memuat penurunan rumus torsi pengencangan dari gesekan ulir, lalu penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penurunan rumus torsi pengencangan dari gesekan ulir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur meletakkan bekal bagi seluruh rangkaian hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Ke depan, hasilnya diteruskan ke "Faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur, kekeliruan khas pembaca adalah tertukar antara penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan secara tepat dalam rangkaian hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor nut atau koefisien torsi K tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok faktor nut atau koefisien torsi K dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban</li>
-    <li>Pokok ketergantungannya pada pelumasan permukaan pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan sebagaimana dirumuskan pakem kelompok Elemen Mesin: faktor keamanan = tegangan maksimum dibagi tegangan izin. Unsur istilah yang menyusunnya (faktor nut atau koefisien torsi K; ketergantungannya pada pelumasan permukaan) diurai lebih dulu, sebab kekeliruan pada hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan diringkas oleh pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor nut atau koefisien torsi K dari awal sampai akhir: rumusan soal, penerapan pakem ulir baut adalah daerah konsentrasi tegangan tertinggi pada faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor nut atau koefisien torsi K yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penurunan rumus torsi pengencangan dari gesekan ulir dan gesekan bidang bawah mur" sebagai bekal masuk; tanpa bekal itu, faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual secara tepat dalam rangkaian hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Pada akhir subbab, pembaca sanggup membedakan sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual diringkas oleh pakem kelompok berikut: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual dari awal sampai akhir: rumusan soal, penerapan pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap pada sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor nut atau koefisien torsi K dan ketergantungannya pada pelumasan permukaan" sebagai bekal masuk; tanpa bekal itu, sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh secara tepat dalam rangkaian hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok metode putaran sudut atau turn-of-the-nut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok metode putaran sudut atau turn-of-the-nut dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban</li>
-    <li>Pokok metode kontrol titik luluh pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — metode putaran sudut atau turn-of-the-nut; metode kontrol titik luluh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh diringkas oleh pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus metode putaran sudut atau turn-of-the-nut dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data metode putaran sudut atau turn-of-the-nut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sebaran nilai pra-beban akibat variasi koefisien gesekan pada kunci torsi manual" sebagai bekal masuk; tanpa bekal itu, metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar secara tepat dalam rangkaian hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Pada akhir subbab, pembaca sanggup membedakan penegang baut hidrolik langsung dari pengukuran pemanjangan ultrasonik pada baut besar dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penegang baut hidrolik langsung dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban</li>
-    <li>Pokok pengukuran pemanjangan ultrasonik pada baut besar pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (penegang baut hidrolik langsung; pengukuran pemanjangan ultrasonik pada baut besar) diurai lebih dulu, sebab kekeliruan pada hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penegang baut hidrolik langsung dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penegang baut hidrolik langsung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metode putaran sudut atau turn-of-the-nut dan metode kontrol titik luluh" sebagai bekal masuk; tanpa bekal itu, penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Torsi Pengencangan, Gesekan Ulir, dan Metode Pengendalian Pra-Beban untuk dipakai pada bab berikutnya, "Tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penegang baut hidrolik langsung dan pengukuran pemanjangan ultrasonik pada baut besar sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Metode Penarikan Hidraulik (Tensioning), Pemanasan, dan Pengukuran Ultrasonik</h3></summary>
+<p><strong>Catatan:</strong> Mengenal metode pra-beban tanpa torsi puntir untuk baut berdiameter besar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih metode penarikan aksial murni (hydraulic tensioner) atau pengukuran perpanjangan langsung (mikrometer/ultrasonik) untuk baut M24 ke atas.</p><h4>Poin bahasan</h4><p>Keuntungan hydraulic tensioner: nol tegangan puntir saat pengencangan; Faktor kehilangan beban balik (load transfer loss) saat mur diputar turun dan tekanan dilepas.</p><h4>Definisi &amp; notasi</h4><p>Dengan penarik hidraulik, baut ditarik ke gaya awal F<sub>hyd</sub> > F<sub>i</sub> (karena terjadi pemulihan elastis sebesar ~10–30% pada sambungan pendek saat mur didudukkan dan tekanan oli dilepas). Akurasi pra-beban metode ultrasonik mencapai ±1–3%.</p><h4>Rumus &amp; prosedur</h4><p>1) Untuk baut d ≥ M24 pada sambungan kritis, cek ketersediaan ruang silinder penarik hidraulik di atas mur. 2) Hitung perpanjangan baut target δ<sub>b</sub> = F<sub>i</sub> / k<sub>b</sub>. 3) Tambahkan faktor kompensasi transfer beban saat melepas tekanan hidraulik.</p><h4>Contoh &amp; latihan</h4><p>Baut stud M30×3,5 (k<sub>b</sub> = 1.450 kN/mm) ditargetkan memiliki pra-beban akhir F<sub>i</sub> = 260 kN. Perpanjangan baut target adalah δ<sub>b</sub> = 260 / 1.450 = 0,179 mm. Karena sambungan pendek mengalami transfer loss 20% saat mur didudukkan dan tensioner dilepas, penarik hidraulik dipompa ke F<sub>hyd</sub> = 260 / (1 − 0,20) = 325 kN. Latihan: Berapa akurasi selisih gaya jika mikrometer membaca δ<sub>b</sub> = 0,185 mm?</p><h4>Batas Cakupan</h4><p>Prosedur pengoperasian pompa hidraulik tekanan tinggi dan kalibrasi sensor ultrasonik merujuk manual pabrikan.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 9; VDI 2230-1 (2015), Pasal 5.4 & Lampiran A8.</p><h4>Kesalahan umum</h4><p>Menyetel tekanan hydraulic tensioner tepat sama dengan F<sub>i</sub> tanpa mengkompensasi load transfer loss sehingga pra-beban akhir turun hingga 25% di bawah target.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis tegangan tarik aksial dan tegangan geser puntir selama pengencangan kunci torsi serta penurunan puntiran setelah kunci dilepas.</p>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At; Tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir; Tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi; Pelepasan sebagian puntiran elastis setelah kunci torsi dilepas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Tegangan Tarik Aksial pada Luas Tegangan Tarik (A_t) dan Akar Ulir</h3></summary>
+<p><strong>Catatan:</strong> Menghitung tegangan tarik langsung pada penampang kritis batang baut.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tegangan tarik aksial σ<sub>t</sub> = F<sub>b</sub> / A<sub>t</sub> saat perakitan dan operasi, serta membandingkannya dengan tegangan pada penampang batang polos.</p><h4>Poin bahasan</h4><p>Definisi σ<sub>t</sub> = F<sub>b</sub> / A<sub>t</sub> pada bagian berulir dalam jepitan; Mengapa bagian tangkai polos (A<sub>d</sub> > A<sub>t</sub>) memiliki tegangan tarik lebih rendah.</p><h4>Definisi &amp; notasi</h4><p>Tegangan tarik rata-rata pada bagian berulir adalah σ<sub>t</sub> = F<sub>b</sub> / A<sub>t</sub>, di mana F<sub>b</sub> adalah gaya aksial total pada baut dan A<sub>t</sub> adalah luas tegangan tarik standar.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung gaya aksial baut F<sub>b</sub>. 2) Ambil A<sub>t</sub> dari standar ISO/ASME. 3) Hitung σ<sub>t</sub> = F<sub>b</sub> / A<sub>t</sub> dan cek σ<sub>t</sub> ≤ S<sub>p</sub> pada tahap awal sebelum memperhitungkan puntir.</p><h4>Contoh &amp; latihan</h4><p>Baut M16 (A<sub>t</sub> = 157 mm², A<sub>d</sub> = 201,1 mm²) kelas 8.8 (S<sub>p</sub> = 580 MPa) menerima gaya aksial F<sub>b</sub> = 70 kN. Tegangan tarik di bagian berulir adalah σ<sub>t</sub> = 70.000 / 157 = 445,9 MPa (76,9% dari S<sub>p</sub>), sedangkan di bagian polos hanya 70.000 / 201,1 = 348,1 MPa. Latihan: Hitung σ<sub>t</sub> pada M12×1,75 (A<sub>t</sub> = 84,3 mm²) jika F<sub>b</sub> = 45 kN.</p><h4>Batas Cakupan</h4><p>Konsentrasi tegangan takik lokal pada akar ulir hanya dihitung pada beban kelelahan, bukan pada pemeriksaan luluh statik material ulet.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-6 & §8-9; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.4.</p><h4>Kesalahan umum</h4><p>Memeriksa kelayakan tarik baut hanya memakai F<sub>b</sub> / A<sub>d</sub> pada diameter polos sehingga tegangan aktual di daerah ulir terlewat sebesar ~28%.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At</h3></summary>
+<details>
+<summary><h3>B. Tegangan Geser Puntir Akibat Torsi Gesekan Ulir Selama Pengencangan</h3></summary>
+<p><strong>Catatan:</strong> Menghitung torsi puntir yang masuk ke batang baut saat mur diputar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung torsi ulir T<sub>ulir</sub> yang memuntir batang baut dan tegangan geser puntir τ<sub>t</sub> pada diameter tegangan tarik d<sub>s</sub>.</p><h4>Poin bahasan</h4><p>Pemisahan T<sub>kerah</sub> (ditahan kepala/mur, tidak memuntir batang) vs T<sub>ulir</sub> (memuntir batang); Rumus torsi puntir batang baut: T<sub>t</sub> = F<sub>i</sub> · [p/(2π) + μ<sub>t</sub>·d<sub>p</sub>/(2·cos 30°)].</p><h4>Definisi &amp; notasi</h4><p>Selama pengencangan dengan kunci torsi, hanya komponen torsi ulir T<sub>t</sub> = T<sub>pitch</sub> + T<sub>gesek ulir</sub> yang memuntir batang baut, menghasilkan τ<sub>t</sub> = 16·T<sub>t</sub> / (π·d<sub>s</sub>³) dengan d<sub>s</sub> = (d<sub>p</sub> + d<sub>3</sub>)/2.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung torsi ulir T<sub>t</sub> = F<sub>i</sub> · [p/(2π) + μ<sub>t</sub>·d<sub>p</sub>/(2·cos 30°)]. 2) Hitung d<sub>s</sub> = d − 0,938194·p. 3) Hitung τ<sub>t</sub> = 16·T<sub>t</sub> / (π·d<sub>s</sub>³).</p><h4>Contoh &amp; latihan</h4><p>Baut M12×1,75 (d<sub>s</sub> = 10,358 mm, d<sub>p</sub> = 10,863 mm) dikencangkan ke F<sub>i</sub> = 40 kN dengan μ<sub>t</sub> = 0,15. Dari Bab 6.B: lengan torsi ulir = 0,2785 + 0,9408 = 1,2193 mm → T<sub>t</sub> = 40.000 × 1,2193 = 48.772 N·mm (48,77 N·m). Maka τ<sub>t</sub> = (16 × 48.772) / (π × 10,358³) = 780.352 / 3.491,2 = 223,5 MPa! Latihan: Hitung τ<sub>t</sub> jika ulir dilumasi hingga μ<sub>t</sub> = 0,10.</p><h4>Batas Cakupan</h4><p>Efek pengurangan puntir ketika baut memutar komponen yang memiliki pin penahan diabaikan.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.4.1 & 5.5.1; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 3 & Bab 7.</p><h4>Kesalahan umum</h4><p>Memasukkan torsi total kunci T (termasuk gesekan bawah kepala/mur) untuk menghitung puntiran batang baut sehingga τ<sub>t</sub> terhitung dua kali lipat lebih besar.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Tegangan Ekuivalen von Mises Saat Pengencangan (Batas Aman Luluh Perakitan)</h3></summary>
+<p><strong>Catatan:</strong> Menggabungkan σ_t dan τ_t dengan kriteria energi distorsi untuk batas pra-beban.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tegangan ekuivalen von Mises σ' = √(σ<sub>t</sub>² + 3·τ<sub>t</sub>²) selama pengencangan dan menjelaskan batas pra-beban izin menurut VDI 2230 (90% S_y).</p><h4>Poin bahasan</h4><p>Kriteria von Mises: σ' = √(σ<sub>t</sub>² + 3·τ<sub>t</sub>²); Mengapa σ' dapat melampaui S<sub>y</sub> meski σ<sub>t</sub> baru 75% S<sub>y</sub>.</p><h4>Definisi &amp; notasi</h4><p>Saat pengencangan dengan kunci torsi, kondisi tegangan adalah aksial σ<sub>t</sub> plus puntir τ<sub>t</sub> sehingga tegangan von Mises menjadi σ'<sub>rakit</sub> = √(σ<sub>t</sub>² + 3·τ<sub>t</sub>²). Agar tidak meluluh, VDI 2230 mensyaratkan σ'<sub>rakit</sub> ≤ 0,90·S<sub>y</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung σ<sub>t</sub> = F<sub>i</sub> / A<sub>t</sub>. 2) Hitung τ<sub>t</sub> dari T<sub>t</sub>. 3) Hitung σ' = √(σ<sub>t</sub>² + 3·τ<sub>t</sub>²) dan bandingkan terhadap 0,90·S<sub>y</sub> atau S<sub>y</sub>.</p><h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh M12 (A<sub>t</sub> = 84,3 mm²) kelas 8.8 (S<sub>y</sub> = 640 MPa) pada F<sub>i</sub> = 40 kN dan μ<sub>t</sub> = 0,15: σ<sub>t</sub> = 40.000 / 84,3 = 474,5 MPa; τ<sub>t</sub> = 223,5 MPa. Maka σ' = √(474,5² + 3 × 223,5²) = √(225.150 + 149.857) = √375.007 = 612,4 MPa (95,7% dari S<sub>y</sub> = 640 MPa, melebihi batas 0,90·S<sub>y</sub> = 576 MPa!). Jika F<sub>i</sub> diturunkan ke 36 kN atau μ<sub>t</sub> diturunkan ke 0,10, baut aman di bawah 576 MPa. Latihan: Hitung σ' jika μ<sub>t</sub> = 0,10 pada F<sub>i</sub> = 40 kN.</p><h4>Batas Cakupan</h4><p>Kriteria Tresca menghasilkan nilai sedikit lebih konservatif tetapi VDI 2230 membakukan von Mises.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.5.1 (Yielding during assembly); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 3.</p><h4>Kesalahan umum</h4><p>Hanya memeriksa σ<sub>t</sub> ≤ S<sub>p</sub> tanpa menghitung kontribusi 3·τ<sub>t</sub>² saat merakit baut kering berkoefisien gesek tinggi.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At secara tepat dalam rangkaian tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Relaksasi Torsi Puntir Sisa Setelah Kunci Dilepas dan Kondisi Operasi</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan nasib tegangan puntir residual ketika sambungan mulai memikul beban.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan fenomena pelepasan sebagian torsi puntir setelah kunci dilepas (springback) serta penurunan torsi sisa akibat gesekan getar kecil selama operasi.</p><h4>Poin bahasan</h4><p>Pelepasan puntir elastis pada batang baut saat torsi kunci dihentikan; Sisa tegangan puntir ~50% (atau k<sub>τ</sub> = 0,5 dalam VDI 2230) selama operasi statik.</p><h4>Definisi &amp; notasi</h4><p>Menurut VDI 2230, setelah kunci torsi dilepas dan sambungan beroperasi di bawah beban tarik F<sub>A</sub>, tegangan geser puntir sisa berkurang menjadi sekitar k<sub>τ</sub>·τ<sub>t</sub> (dengan k<sub>τ</sub> = 0,5) akibat gesekan mikro dan pegas balik.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung gaya baut maksimum operasi F<sub>b,maks</sub> = F<sub>i</sub> + C·P. 2) Hitung σ<sub>t,op</sub> = F<sub>b,maks</sub> / A<sub>t</sub>. 3) Gunakan τ<sub>op</sub> = 0,5·τ<sub>t</sub> untuk mengecek σ'<sub>op</sub> ≤ S<sub>y</sub>.</p><h4>Contoh &amp; latihan</h4><p>Pada baut M12 kelas 8.8 dengan F<sub>i</sub> = 36 kN (μ<sub>t</sub> = 0,15 → σ<sub>t,i</sub> = 427,0 MPa, τ<sub>t</sub> = 201,2 MPa) dan C = 0,19, beban luar P = 15 kN menambah gaya baut ΔF<sub>b</sub> = 2,85 kN → F<sub>b,maks</sub> = 38,85 kN (σ<sub>t,op</sub> = 460,9 MPa). Dengan k<sub>τ</sub> = 0,5 (τ<sub>op</sub> = 100,6 MPa), σ'<sub>op</sub> = √(460,9² + 3 × 100,6²) = √(212.429 + 30.361) = 492,7 MPa < 640 MPa (n<sub>y</sub> = 1,30). Latihan: Bandingkan σ'<sub>op</sub> tersebut dengan σ'<sub>rakit</sub> pada F<sub>i</sub> = 36 kN.</p><h4>Batas Cakupan</h4><p>Untuk beban fatik berulang, puntir residual dianggap cepat terrelaksasi sehingga amplitudo hanya dihitung aksial.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.5.2 (Yielding during working state); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 3 & Bab 10.</p><h4>Kesalahan umum</h4><p>Menganggap tegangan puntir 100% hilang seketika tanpa menyisakan faktor k<sub>τ</sub> pada pemeriksaan beban statik puncak pertama.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At) diurai lebih dulu, sebab kekeliruan pada tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At diringkas oleh pakem kelompok berikut: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At meletakkan bekal bagi seluruh rangkaian tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Ke depan, hasilnya diteruskan ke "Tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir secara tepat dalam rangkaian tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: faktor keamanan = tegangan maksimum dibagi tegangan izin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi yang memuat tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan tarik aksial murni dari gaya pra-beban pada luas efektif At" sebagai bekal masuk; tanpa bekal itu, tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi secara tepat dalam rangkaian tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi) diurai lebih dulu, sebab kekeliruan pada tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi bertumpu pada pakem kelompok ini: faktor keamanan = tegangan maksimum dibagi tegangan izin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi diambil kasus yang memuat tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi, lalu tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi dikerjakan mengikuti pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan geser torsi yang merambat ke batang baut akibat gesekan ulir" sebagai bekal masuk; tanpa bekal itu, tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pelepasan sebagian puntiran elastis setelah kunci torsi dilepas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pelepasan sebagian puntiran elastis setelah kunci torsi dilepas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelepasan sebagian puntiran elastis setelah kunci torsi dilepas secara tepat dalam rangkaian tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Pada akhir subbab, pembaca sanggup membedakan pelepasan sebagian puntiran elastis setelah kunci torsi dilepas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pelepasan sebagian puntiran elastis setelah kunci torsi dilepas dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelepasan sebagian puntiran elastis setelah kunci torsi dilepas dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (pelepasan sebagian puntiran elastis setelah kunci torsi dilepas) diurai lebih dulu, sebab kekeliruan pada tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelepasan sebagian puntiran elastis setelah kunci torsi dilepas bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelepasan sebagian puntiran elastis setelah kunci torsi dilepas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi diambil kasus yang memuat pelepasan sebagian puntiran elastis setelah kunci torsi dilepas, lalu pelepasan sebagian puntiran elastis setelah kunci torsi dilepas dikerjakan mengikuti pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelepasan sebagian puntiran elastis setelah kunci torsi dilepas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelepasan sebagian puntiran elastis setelah kunci torsi dilepas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan ekuivalen von Mises saat puncak pengencangan kunci torsi" sebagai bekal masuk; tanpa bekal itu, pelepasan sebagian puntiran elastis setelah kunci torsi dilepas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang secara tepat dalam rangkaian tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi</li>
-    <li>Pokok sambungan bongkar-pasang pada subbab ini</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen; sambungan bongkar-pasang) diurai lebih dulu, sebab kekeliruan pada tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi yang memuat rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor keamanan = tegangan maksimum dibagi tegangan izin diterapkan pada rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelepasan sebagian puntiran elastis setelah kunci torsi dilepas" sebagai bekal masuk; tanpa bekal itu, rekomendasi persentase pra-beban terhadap beban bukti untuk sambungan permanen dan sambungan bongkar-pasang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tegangan Kombinasi pada Batang Baut Selama Pengencangan dan Operasi untuk dipakai pada bab berikutnya, "Perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Tekanan Tumpu di Bawah Kepala Baut, Mur, dan Batas Peluluhan Pelat</h3></summary>
+<p><strong>Catatan:</strong> Mengecek kekuatan tekan lokal permukaan pelat yang dijepit baut.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tekanan tumpu antarmuka p<sub>b</sub> pada F<sub>i,maks</sub> dan memilih ring keras atau baut berflensa bila p<sub>b</sub> melampaui batas tekanan izin material pelat.</p><h4>Poin bahasan</h4><p>Luas bidang tumpu efektif A<sub>p</sub> = (π/4)(d<sub>w</sub>² − d<sub>h</sub>²); Tekanan tumpu pada kondisi operasi puncak F<sub>b,maks</sub>.</p><h4>Definisi &amp; notasi</h4><p>Tekanan tumpu p<sub>b</sub> = F<sub>b,maks</sub> / [(π/4)(d<sub>w</sub>² − d<sub>h</sub>²)] harus memenuhi p<sub>b</sub> ≤ p<sub>G</sub> (batas tekan permukaan pelat). Pada lubang lolos yang lebih besar dari normal (seri coarse), A<sub>p</sub> menyusut drastis.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan d<sub>w</sub> kepala/mur/ring dan diameter lubang d<sub>h</sub>. 2) Hitung A<sub>p</sub> = (π/4)(d<sub>w</sub>² − d<sub>h</sub>²). 3) Hitung p<sub>b</sub> = F<sub>b,maks</sub> / A<sub>p</sub> dan bandingkan dengan p<sub>G</sub> material pelat.</p><h4>Contoh &amp; latihan</h4><p>Baut M16 kelas 10.9 (F<sub>b,maks</sub> = 110 kN) kepala hex standar (d<sub>w</sub> = 22 mm) menjepit rumah besi cor kelabu GG25 (p<sub>G</sub> = 450 MPa) dengan lubang lolos d<sub>h</sub> = 17,5 mm. A<sub>p</sub> = (π/4)(22² − 17,5²) = 139,6 mm² → p<sub>b</sub> = 110.000 / 139,6 = 788 MPa > 450 MPa (berisiko meremukkan tepi lubang!). Solusi: pasang ring keras DIN 7349 ber-OD 30 mm sehingga A<sub>p</sub> = (π/4)(30² − 17,5²) = 466,3 mm² dan p<sub>b</sub> turun menjadi 235,9 MPa (aman). Latihan: Hitung p<sub>b</sub> jika baut diganti kepala flensa d<sub>w</sub> = 28 mm tanpa ring.</p><h4>Batas Cakupan</h4><p>Analisis tegangan kontak Hertzian pada ujung sekrup penekan dibahas di luar topik pengikat datar.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.5.4 & Tabel A9 (Limiting surface pressure p<sub>G</sub>); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 6.</p><h4>Kesalahan umum</h4><p>Memakai baut kelas 10.9 atau 12.9 pada pelat baja lunak/besi cor tanpa memeriksa tekanan tumpu di bawah kepala baut sehingga pelat ambles dan pra-beban hilang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</h2></summary>
+<p><strong>Catatan:</strong> Mengevaluasi faktor keamanan luluh baut.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P; Faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap; Kriteria batas keterbukaan sambungan atau joint separation factor n0; Perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Gaya Resultan Baut dan Pelat Saat Beban Tarik Eksternal Bekerja</h3></summary>
+<p><strong>Catatan:</strong> Menghitung F_b dan F_m selama pelat masih berada dalam kondisi terjepit rapat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung gaya total pada baut F<sub>b</sub> = F<sub>i</sub> + C·P dan gaya tekan sisa pada pelat F<sub>m</sub> = (1 − C)·P − F<sub>i</sub> selama kondisi apitan terjaga.</p><h4>Poin bahasan</h4><p>Asumsi linier elastis sebelum pemisahan pelat (F<sub>m</sub> < 0); Persamaan gaya baut F<sub>b</sub> = F<sub>i</sub> + C·P (untuk 1 baut memikul bagian beban P).</p><h4>Definisi &amp; notasi</h4><p>Selama pelat belum memisah (F<sub>i</sub> > (1 − C)·P), gaya tarik pada baut adalah F<sub>b</sub> = F<sub>i</sub> + C·P dan gaya tekan sisa pada pelat adalah F<sub>m,sisa</sub> = F<sub>i</sub> − (1 − C)·P.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung beban tarik per baut P = P<sub>tot</sub> / N. 2) Hitung F<sub>b</sub> = F<sub>i</sub> + C·P. 3) Hitung F<sub>m,sisa</sub> = F<sub>i</sub> − (1 − C)·P dan pastikan > 0.</p><h4>Contoh &amp; latihan</h4><p>Tutup bejana bertekanan dengan gaya tekan total 120 kN diikat oleh 6 baut simetris (P = 120 / 6 = 20 kN/baut). Tiap baut memiliki F<sub>i</sub> = 45 kN dan C = 0,22. Maka F<sub>b</sub> = 45 + 0,22 × 20 = 49,4 kN, dan gaya apit sisa pelat F<sub>m,sisa</sub> = 45 − (1 − 0,22) × 20 = 45 − 15,6 = 29,4 kN (masih terjepit rapat!). Latihan: Hitung F<sub>b</sub> dan F<sub>m,sisa</sub> jika jumlah baut dikurangi menjadi 4 buah (P = 30 kN/baut).</p><h4>Batas Cakupan</h4><p>Distribusi beban tak-merata akibat pelat flensa yang lentur atau beban eksentris dibahas di Bab 12.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-9 Pers. (8-24) & (8-25); Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 §19-5.</p><h4>Kesalahan umum</h4><p>Membagi beban luar P<sub>tot</sub> ke N baut tanpa memperhitungkan apakah beban eksentris atau simetris terhadap sumbu kekakuan.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P</h3></summary>
+<details>
+<summary><h3>B. Faktor Keamanan Luluh (n_p) dan Faktor Keamanan Beban Luar (n_L)</h3></summary>
+<p><strong>Catatan:</strong> Membedakan faktor keamanan terhadap kekuatan bukti vs kelipatan beban luar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung faktor keamanan bukti n<sub>p</sub> = F<sub>p</sub> / F<sub>b</sub> serta faktor beban luar n<sub>L</sub> = (F<sub>p</sub> − F<sub>i</sub>) / (C·P) dan mengapa n_L jauh lebih bermakna.</p><h4>Poin bahasan</h4><p>Faktor keamanan statik n<sub>p</sub> = (S<sub>p</sub>·A<sub>t</sub>) / (F<sub>i</sub> + C·P); Faktor beban luar n<sub>L</sub> = (S<sub>p</sub>·A<sub>t</sub> − F<sub>i</sub>) / (C·P) — kelipatan beban P hingga baut meluluh.</p><h4>Definisi &amp; notasi</h4><p>Dalam desain Shigley §8-9: n<sub>p</sub> = F<sub>p</sub> / (F<sub>i</sub> + C·P) mengukur kedekatan F<sub>b</sub> ke beban bukti, sedangkan faktor beban luar n<sub>L</sub> = (F<sub>p</sub> − F<sub>i</sub>) / (C·P) menyatakan berapa kali lipat beban eksternal P boleh naik sebelum baut mencapai beban bukti.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung F<sub>p</sub> = S<sub>p</sub>·A<sub>t</sub>. 2) Hitung n<sub>p</sub> = F<sub>p</sub> / (F<sub>i</sub> + C·P). 3) Hitung n<sub>L</sub> = (F<sub>p</sub> − F<sub>i</sub>) / (C·P) dan pastikan n<sub>L</sub> memenuhi target desain (umumnya ≥ 1,5–2,0).</p><h4>Contoh &amp; latihan</h4><p>Baut M14×2 (A<sub>t</sub> = 115 mm²) kelas 8.8 (S<sub>p</sub> = 580 MPa → F<sub>p</sub> = 66,7 kN) dipasang dengan F<sub>i</sub> = 50,0 kN, C = 0,20, dan P = 20 kN. F<sub>b</sub> = 50,0 + 0,20 × 20 = 54,0 kN. Faktor keamanan bukti n<sub>p</sub> = 66,7 / 54,0 = 1,24 (terlihat kecil!), tetapi faktor beban luar n<sub>L</sub> = (66,7 − 50,0) / (0,20 × 20) = 16,7 / 4,0 = 4,18 (beban P harus naik lebih dari 4 kali lipat untuk meluluhkan baut!). Latihan: Hitung n<sub>p</sub> dan n<sub>L</sub> jika P naik menjadi 45 kN.</p><h4>Batas Cakupan</h4><p>Pemeriksaan luluh statik ini tidak memasukkan tegangan puntir pengencangan karena hanya mengevaluasi beban aksial pasca-perakitan.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-9 Pers. (8-28) & (8-29); Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.7.</p><h4>Kesalahan umum</h4><p>Menolak rancangan baut hanya karena n<sub>p</sub> = 1,25 padahal nilai tersebut wajar akibat pra-beban awal F<sub>i</sub> = 0,75·F<sub>p</sub> dan n<sub>L</sub> sudah di atas 3,0.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Faktor Keamanan Pemisahan Pelat (n_0) dan Beban Kritis Pemisahan</h3></summary>
+<p><strong>Catatan:</strong> Menentukan batas beban luar saat tekanan antar-pelat turun menjadi nol.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung beban pemisahan P<sub>0</sub> = F<sub>i</sub> / (1 − C) dan faktor keamanan pemisahan n<sub>0</sub> = F<sub>i</sub> / [(1 − C)·P] agar sambungan tetap kedap.</p><h4>Poin bahasan</h4><p>Kondisi pemisahan: F<sub>m,sisa</sub> = 0 → P<sub>0</sub> = F<sub>i</sub> / (1 − C); Rumus faktor keamanan pemisahan: n<sub>0</sub> = F<sub>i</sub> / [(1 − C)·P].</p><h4>Definisi &amp; notasi</h4><p>Pelat mulai memisah (gapping) saat F<sub>m,sisa</sub> = 0, yaitu ketika P mencapai P<sub>0</sub> = F<sub>i</sub> / (1 − C). Faktor keamanan terhadap pemisahan pelat adalah n<sub>0</sub> = P<sub>0</sub> / P = F<sub>i</sub> / [(1 − C)·P].</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung P<sub>0</sub> = F<sub>i</sub> / (1 − C). 2) Hitung n<sub>0</sub> = P<sub>0</sub> / P. 3) Pastikan n<sub>0</sub> ≥ 1,2 (umum) atau ≥ 1,5 (bejana bertekanan/seal) pada kondisi F<sub>i,min</sub>.</p><h4>Contoh &amp; latihan</h4><p>Dari contoh Bab 8.B (F<sub>i</sub> = 50,0 kN, C = 0,20, P = 20 kN): beban kritis pemisahan P<sub>0</sub> = 50,0 / (1 − 0,20) = 62,5 kN. Faktor keamanan pemisahan n<sub>0</sub> = 62,5 / 20 = 3,125 (aman!). Namun jika P dinaikkan ke 65 kN (> P<sub>0</sub>), pelat sudah terpisah sehingga seluruh 65 kN langsung dipikul baut (F<sub>b</sub> = 65 kN, mendekati F<sub>p</sub> = 66,7 kN). Latihan: Hitung n<sub>0</sub> pada kondisi F<sub>i,min</sub> = 38 kN akibat ketidakpastian kunci torsi.</p><h4>Batas Cakupan</h4><p>Kebocoran gasket lunak memiliki kriteria tekanan kontak minimum gasket m·p yang di luar cakupan sambungan metal-to-metal.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-9 Pers. (8-30); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 10.</p><h4>Kesalahan umum</h4><p>Menggunakan F<sub>i</sub> nominal tanpa memperhitungkan F<sub>i,min</sub> saat mengecek n<sub>0</sub> sehingga pelat bertekanan bocor pada baut yang torsinya berada di batas bawah toleransi.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P secara tepat dalam rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Pada akhir subbab, pembaca sanggup membedakan porsi beban luar yang dipikul baut Pb = C*P dari pengurangan gaya apit Pm = (1-C)*P dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik.</p>
+<details>
+<summary><h3>D. Pengaruh Bidang Kerja Beban Eksternal (Faktor Pengenalan Beban n_load)</h3></summary>
+<p><strong>Catatan:</strong> Memperhitungkan posisi aktual titik tangkap beban di dalam ketebalan pelat jepitan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memodifikasi konstanta C menjadi C<sub>eff</sub> = n<sub>load</sub>·C berdasarkan letak bidang penerapan beban eksternal menurut VDI 2230.</p><h4>Poin bahasan</h4><p>Mengapa rumus C standar mengasumsikan beban P bekerja tepat di bawah kepala baut dan mur (n<sub>load</sub> = 1,0); Kenyataan di pelat: beban sering masuk di tengah tebal pelat (n<sub>load</sub> ≈ 0,5) atau dekat bidang pisah (n<sub>load</sub> ≈ 0,2–0,3).</p><h4>Definisi &amp; notasi</h4><p>Menurut VDI 2230, jika beban eksternal tidak bekerja di bawah kepala baut/mur melainkan di antara bidang-bidang dalam pelat dengan faktor pengenalan beban n<sub>load</sub> (0 < n<sub>load</sub> ≤ 1), maka konstanta beban efektif menjadi C<sub>eff</sub> = n<sub>load</sub> · C.</p><h4>Rumus &amp; prosedur</h4><p>1) Identifikasi posisi titik tangkap beban tarik (misal ulir di tengah flensa, atau bahu di 1/3 ketebalan). 2) Tentukan faktor n<sub>load</sub> (tipikal 0,5 untuk titik tengah masing-masing pelat). 3) Hitung ΔF<sub>b</sub> = n<sub>load</sub>·C·P dan ΔF<sub>m</sub> = (1 − n<sub>load</sub>·C)·P.</p><h4>Contoh &amp; latihan</h4><p>Pada sambungan dengan C = 0,25 dan P = 30 kN, jika beban bekerja di permukaan luar kepala baut (n<sub>load</sub> = 1,0), tambahan gaya baut ΔF<sub>b</sub> = 0,25 × 30 = 7,5 kN. Bila struktur flensa didesain ulang agar gaya bekerja di bidang tengah masing-masing pelat (n<sub>load</sub> = 0,5), tambahan gaya baut turun separuhnya menjadi ΔF<sub>b</sub> = 0,5 × 0,25 × 30 = 3,75 kN! Latihan: Apa konsekuensi pada gaya tekan sisa pelat F<sub>m,sisa</sub> saat n<sub>load</sub> mengecil?</p><h4>Batas Cakupan</h4><p>Penentuan n<sub>load</sub> secara presisi untuk geometri flensa tak-simetris mengikuti metode VDI 2230 Pasal 5.2.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.2 (Load introduction factor n); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 10.</p><h4>Kesalahan umum</h4><p>Selalu memakai n<sub>load</sub> = 1,0 tanpa sadar padahal untuk sambungan beban tengah, hal itu membuat gaya pemisahan pelat (1 − C<sub>eff</sub>)·P ditaksir lebih kecil dari kenyataan.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok porsi beban luar yang dipikul baut Pb = C*P dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</li>
-    <li>Pokok pengurangan gaya apit Pm = (1-C)*P pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+<details>
+<summary><h3>E. Sambungan Berpaking (Gasketed Joint) dan Pengaruh Kekakuan Gasket</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan sambungan metal-to-metal dengan sambungan yang memakai gasket lunak.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung C pada sambungan bergasket lunak dan mengapa gasket lunak menaikkan beban dinamis baut secara drastis.</p><h4>Poin bahasan</h4><p>Kombinasi seri kekakuan pelat baja dan gasket: 1/k<sub>m</sub> = 1/k<sub>pelat</sub> + 1/k<sub>gasket</sub>; Mengapa E<sub>gasket</sub> rendah (0,5–5 GPa) membuat k<sub>m</sub> anjlok dan C mendekati 0,8–0,95.</p><h4>Definisi &amp; notasi</h4><p>Ketika gasket lunak dengan kekakuan k<sub>g</sub> disisipkan di seluruh muka flensa, 1/k<sub>m,tot</sub> = 1/k<sub>pelat</sub> + 1/k<sub>g</sub>. Karena k<sub>g</sub> jauh lebih kecil daripada k<sub>pelat</sub>, k<sub>m,tot</sub> ≈ k<sub>g</sub> sehingga C = k<sub>b</sub>/(k<sub>b</sub> + k<sub>g</sub>) mendekati 1.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung kekakuan gasket k<sub>g</sub> = A<sub>g</sub>·E<sub>g</sub> / t<sub>g</sub>. 2) Gabungkan seri dengan pelat untuk mendapat k<sub>m,tot</sub>. 3) Hitung C; jika C > 0,6, pertimbangkan desain alur O-ring agar pelat bersentuhan langsung (metal-to-metal).</p><h4>Contoh &amp; latihan</h4><p>Sambungan M12 (k<sub>b</sub> = 518,8 kN/mm, k<sub>pelat</sub> = 2.235 kN/mm) disisipi gasket karet keras penuh (k<sub>g</sub> = 60 kN/mm). Kekakuan total pelat+gasket turun ke k<sub>m,tot</sub> = (2.235 × 60)/(2.235 + 60) = 58,4 kN/mm! Akibatnya C melonjak dari 0,188 menjadi 518,8 / (518,8 + 58,4) = 0,899 (90% beban luar langsung masuk ke baut!). Latihan: Hitung C jika gasket diganti O-ring di dalam alur sehingga flensa menumpu logam-ke-logam.</p><h4>Batas Cakupan</h4><p>Perhitungan kode ASME Boiler & Pressure Vessel Code Section VIII Div. 1 untuk flensa gasket dibahas di mata kuliah Perancangan Bejana Tekan.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-10; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 10.</p><h4>Kesalahan umum</h4><p>Memakai asumsi C = 0,20 pada tutup tangki yang seluruh permukaannya dilapisi paking karet tebal sehingga baut mengalami beban tarik berlebih dan cepat patah.</p>
+</details>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — porsi beban luar yang dipikul baut Pb = C*P; pengurangan gaya apit Pm = (1-C)*P — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik diambil kasus yang memuat porsi beban luar yang dipikul baut Pb = C*P, lalu porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data porsi beban luar yang dipikul baut Pb = C*P dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P meletakkan bekal bagi seluruh rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Ke depan, hasilnya diteruskan ke "Faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap secara tepat dalam rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Pada akhir subbab, pembaca sanggup membedakan faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap diringkas oleh pakem kelompok berikut: faktor keamanan = tegangan maksimum dibagi tegangan izin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap dari awal sampai akhir: rumusan soal, penerapan pakem ulir baut adalah daerah konsentrasi tegangan tertinggi pada faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Porsi beban luar yang dipikul baut Pb = C*P dan pengurangan gaya apit Pm = (1-C)*P" sebagai bekal masuk; tanpa bekal itu, faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kriteria batas keterbukaan sambungan atau joint separation factor n0", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kriteria batas keterbukaan sambungan atau joint separation factor n0</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria batas keterbukaan sambungan atau joint separation factor n0 secara tepat dalam rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Pada akhir subbab, pembaca sanggup membedakan kriteria batas keterbukaan sambungan atau joint separation factor n0 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kriteria batas keterbukaan sambungan atau joint separation factor n0 dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kriteria batas keterbukaan sambungan atau joint separation factor n0 sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — kriteria batas keterbukaan sambungan atau joint separation factor n0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kriteria batas keterbukaan sambungan atau joint separation factor n0 diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kriteria batas keterbukaan sambungan atau joint separation factor n0 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kriteria batas keterbukaan sambungan atau joint separation factor n0 dari awal sampai akhir: rumusan soal, penerapan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi pada kriteria batas keterbukaan sambungan atau joint separation factor n0, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kriteria batas keterbukaan sambungan atau joint separation factor n0 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kriteria batas keterbukaan sambungan atau joint separation factor n0 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor beban terhadap luluh baut dengan memperhitungkan pra-beban tetap" sebagai bekal masuk; tanpa bekal itu, kriteria batas keterbukaan sambungan atau joint separation factor n0 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kriteria batas keterbukaan sambungan atau joint separation factor n0 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah secara tepat dalam rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Pada akhir subbab, pembaca sanggup membedakan perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik yang memuat perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria batas keterbukaan sambungan atau joint separation factor n0" sebagai bekal masuk; tanpa bekal itu, perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik secara tepat dalam rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penentuan jumlah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penentuan jumlah dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</li>
-    <li>Pokok diameter baut minimum untuk flensa bejana bertekanan statik pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — penentuan jumlah; diameter baut minimum untuk flensa bejana bertekanan statik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik diambil kasus yang memuat penentuan jumlah, lalu penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik dikerjakan mengikuti pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penentuan jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perubahan prilaku linier menjadi seluruh beban dipikul baut sesudah pelat terpisah" sebagai bekal masuk; tanpa bekal itu, penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal secara tepat dalam rangkaian perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penentuan jumlah dan diameter baut minimum untuk flensa bejana bertekanan statik" sebagai bekal masuk; tanpa bekal itu, pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perilaku Sambungan Baut di Bawah Beban Tarik Eksternal Statik untuk dipakai pada bab berikutnya, "Kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh relaksasi duduk permukaan atau embedment terhadap penyusutan pra-beban awal sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>F. Efek Termal pada Sambungan Material Berbeda (Baut Baja dengan Pelat Aluminium)</h3></summary>
+<p><strong>Catatan:</strong> Menghitung perubahan pra-beban saat temperatur operasi berubah pada material tak-sejenis.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung perubahan pra-beban ΔF<sub>th</sub> akibat perbedaan koefisien muai termal α antara baut baja dan pelat aluminium atau kuningan.</p><h4>Poin bahasan</h4><p>Koefisien muai termal: α<sub>baja</sub> ≈ 11–12 × 10⁻⁶ /°C vs α<sub>Al</sub> ≈ 23 × 10⁻⁶ /°C; Rumus selisih pemuaian bebas: Δδ<sub>th</sub> = (α<sub>m</sub> − α<sub>b</sub>) · l · ΔT.</p><h4>Definisi &amp; notasi</h4><p>Jika baut baja (α<sub>b</sub> = 12 × 10⁻⁶ /°C) menjepit pelat aluminium (α<sub>m</sub> = 23 × 10⁻⁶ /°C) sepanjang l pada kenaikan suhu ΔT, aluminium memuai lebih besar sehingga pra-beban bertambah sebesar ΔF<sub>th</sub> = (α<sub>m</sub> − α<sub>b</sub>)·l·ΔT · [k<sub>b</sub>·k<sub>m</sub>/(k<sub>b</sub> + k<sub>m</sub>)].</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung Δα = α<sub>m</sub> − α<sub>b</sub> dan ΔT = T<sub>op</sub> − T<sub>rakit</sub>. 2) Hitung Δδ<sub>th</sub> = Δα·l·ΔT. 3) Hitung ΔF<sub>th</sub> = Δδ<sub>th</sub>·k<sub>eq</sub> dan jumlahkan ke F<sub>i</sub> untuk cek luluh (panas) atau pemisahan (dingin).</p><h4>Contoh &amp; latihan</h4><p>Baut baja M10 (k<sub>b</sub> = 320 kN/mm) menjepit blok rumah transmisi aluminium (k<sub>m</sub> = 680 kN/mm, l = 50 mm) yang dirakit pada 20 °C (F<sub>i</sub> = 25 kN) lalu beroperasi pada 120 °C (ΔT = +100 °C). k<sub>eq</sub> = (320 × 680)/(320 + 680) = 217,6 kN/mm. Δδ<sub>th</sub> = (23 − 12) × 10⁻⁶ × 50 × 100 = 0,055 mm. Tambahan gaya termal ΔF<sub>th</sub> = 0,055 × 217.600 = 11.968 N ≈ +12,0 kN (+48% kenaikan pra-beban!). Latihan: Berapa pra-beban tersisa jika rakitan yang sama didinginkan ke −30 °C (ΔT = −50 °C)?</p><h4>Batas Cakupan</h4><p>Perbedaan suhu transien mengikuti prinsip yang sama dengan nilai T<sub>b</sub> dan T<sub>m</sub> terpisah.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.4.3 (Changes in preload due to temperature); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 10.</p><h4>Kesalahan umum</h4><p>Merakit baut baja ke blok aluminium pada batas 90% luluh di suhu ruang tanpa mengecek lonjakan gaya termal pada suhu operasi 120 °C.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis mode kegagalan geser akar ulir luar dan dalam (thread stripping).</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui luas silinder geser akar ulir luar baut dan akar ulir dalam lubang; Distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir; Panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium; Pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Mekanisme Kegagalan Pelucutan Ulir (Thread Stripping) vs Putus Tarik Batang</h3></summary>
+<p><strong>Catatan:</strong> Menentukan mode kegagalan yang bersaing: tarik batang baut versus geser silinder ulir.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung luas geser ulir luar A<sub>s</sub> dan ulir dalam A<sub>n</sub> serta memastikan kekuatan lucut ulir lebih tinggi daripada kekuatan tarik putus baut.</p><h4>Poin bahasan</h4><p>Bidang geser silinder ulir luar (pada diameter minor mur D<sub>1</sub>) dan ulir dalam (pada diameter mayor baut d); Rumus pendekatan luas geser ulir per satuan panjang (ASME/ISO/Mott).</p><h4>Definisi &amp; notasi</h4><p>Untuk panjang keterlibatan efektif L<sub>e</sub>, luas geser ulir luar baut (pada D<sub>1</sub>) dan ulir dalam mur/blok (pada d) untuk profil V-60°: A<sub>s</sub> = π·D<sub>1</sub>·L<sub>e</sub>·[0,5 + (d<sub>p</sub> − D<sub>1</sub>)/(p·√3)] dan A<sub>n</sub> = π·d·L<sub>e</sub>·[0,5 + (d − D<sub>2</sub>)/(p·√3)].</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung gaya putus tarik baut F<sub>ut,baut</sub> = S<sub>ut,baut</sub> · A<sub>t</sub>. 2) Hitung gaya lucut ulir baut F<sub>s</sub> = (0,577·S<sub>ut,baut</sub>)·A<sub>s</sub> dan ulir blok F<sub>n</sub> = (0,577·S<sub>ut,blok</sub>)·A<sub>n</sub>. 3) Pilih L<sub>e</sub> sehingga min(F<sub>s</sub>, F<sub>n</sub>) ≥ F<sub>ut,baut</sub>.</p><h4>Contoh &amp; latihan</h4><p>Baut M12×1,75 kelas 8.8 (S<sub>ut</sub> = 800 MPa, A<sub>t</sub> = 84,3 mm², F<sub>ut</sub> = 67,4 kN) disekrupkan ke blok aluminium 6061-T6 (S<sub>ut,blok</sub> = 310 MPa, S<sub>sy</sub> ≈ 0,577 × 310 = 179 MPa). Per mm panjang keterlibatan, luas geser ulir aluminium A<sub>n</sub>/L<sub>e</sub> ≈ π × 12 × 0,75 = 28,3 mm²/mm → kapasitas geser per mm = 28,3 × 179 = 5,06 kN/mm. Agar menahan F<sub>ut</sub> = 67,4 kN dengan faktor 1,15, dibutuhkan L<sub>e</sub> ≥ (1,15 × 67,4) / 5,06 = 15,3 mm (plus chamfer ~2 mm → minimum kedalaman ulir 18 mm atau 1,5d). Latihan: Hitung L<sub>e</sub> minimum jika blok diganti baja S<sub>ut</sub> = 450 MPa.</p><h4>Batas Cakupan</h4><p>Analisis penuh koreksi pelebaran mur (nut dilation factor C<sub>2</sub>) mengikuti metode Alexander (1977) dalam VDI 2230.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 §19-6; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 4.</p><h4>Kesalahan umum</h4><p>Menyamakan kedalaman lubang tap pada blok aluminium (L<sub>e</sub> = 1,0d) dengan baja sehingga ulir aluminium terlucut sebelum baut mencapai pra-beban target.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Luas silinder geser akar ulir luar baut dan akar ulir dalam lubang</h3></summary>
+<details>
+<summary><h3>B. Aturan Praktis Panjang Keterlibatan Ulir Minimum (L_e) Berdasarkan Pasangan Material</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan aturan kedalaman lubang berulir standar di bengkel dan gambar teknik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan rasio L<sub>e</sub>/d baku untuk baja-baja, baja-besi cor, dan baja-aluminium serta memperhitungkan ulir tak efektif di ujung (chamfer dan runout).</p><h4>Poin bahasan</h4><p>Rasio standar L<sub>e</sub>: ≥ 1,0d (baja pada baja), ≥ 1,25d–1,5d (baja pada besi cor), ≥ 2,0d (baja pada aluminium/kuningan); Pengurangan panjang efektif akibat chamfer mulut lubang dan chamfer ujung baut (~1,5p–2p).</p><h4>Definisi &amp; notasi</h4><p>Panjang keterlibatan ulir efektif L<sub>e,eff</sub> = L<sub>ulir penuh</sub> − 1,5p (koreksi chamfer ujung dan mulut). Aturan desain aman: L<sub>e,eff</sub> ≥ 1,0d (baut 8.8 ke baja S<sub>ut</sub> ≥ 400 MPa), ≥ 1,5d (besi cor), dan ≥ 2,0d (paduan aluminium).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan rasio L<sub>e,eff</sub>/d sesuai pasangan material baut dan blok. 2) Tambahkan 2p untuk chamfer/lead-in agar mendapat panjang ulir penuh pada gambar. 3) Tambahkan ruang sisa chip/tap di dasar lubang buntu (minimal 3p–4p).</p><h4>Contoh &amp; latihan</h4><p>Sekrup M10×1,5 kelas 10.9 akan dipasang ke rumah gear aluminium tuang. Aturan 2,0d menuntut L<sub>e,eff</sub> = 20 mm. Ditambah koreksi chamfer 2 × 1,5 = 3 mm, panjang ulir penuh pada gambar ditetapkan 23 mm (dibulatkan 24 mm), dan kedalaman bor sebelum tap ditetapkan 24 + 4 × 1,5 = 30 mm. Latihan: Tentukan kedalaman ulir penuh dan kedalaman bor untuk baut M12×1,75 kelas 8.8 pada blok besi cor kelabu.</p><h4>Batas Cakupan</h4><p>Tidak membahas gaya pemotongan mesin CNC saat pengetapan lubang buntu.</p><h4>Keterkaitan</h4><p>Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.4; VDI 2230-1 (2015), Pasal 5.5.5 (Minimum length of engagement).</p><h4>Kesalahan umum</h4><p>Mengebor lubang buntu tepat sedalam panjang ulir sehingga tap dasar (bottoming tap) menabrak dasar lubang atau ujung baut mentok di ulir tak sempurna dan gagal menjepit pelat.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Sisipan Ulir Kawat (Helicoil / Wire Thread Insert) dan Bushing Berulir</h3></summary>
+<p><strong>Catatan:</strong> Memperkuat ulir dalam pada material lunak dan memperbaiki ulir rusak.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang penggunaan wire thread insert (Helicoil) atau solid bushing pada komponen aluminium/magnesium untuk menaikkan kapasitas beban dan umur bongkar-pasang.</p><h4>Poin bahasan</h4><p>Cara kerja Helicoil baja tahan karat dalam mendistribusikan beban lebih merata ke seluruh ulir; Kenaikan kapasitas tarik karena diameter geser efektif di blok membesar ke ulir STI (Screw Thread Insert).</p><h4>Definisi &amp; notasi</h4><p>Sisipan kawat Helicoil memperbesar diameter geser pada material induk lunak dari d menjadi diameter luar ulir STI (misalnya untuk M10×1,5, D<sub>STI</sub> ≈ 11,95 mm, menaikkan luas geser aluminium sekitar 20% dan meratakan distribusi beban antar-ulir).</p><h4>Rumus &amp; prosedur</h4><p>1) Identifikasi lubang ulir pada aluminium/magnesium yang memikul baut kelas 10.9 atau sering dibongkar. 2) Pilih panjang Helicoil (1,0d, 1,5d, atau 2,0d). 3) Pastikan tebal dinding di sekitar lubang STI cukup terhadap D<sub>STI</sub> + jarak tepi.</p><h4>Contoh &amp; latihan</h4><p>Blok mesin aluminium memiliki lubang M10×1,5 yang harus menahan baut kelas 10.9 (F<sub>ut</sub> = 58,0 kN) namun tebal bos hanya 16 mm (1,6d, tidak cukup untuk 2,0d ulir aluminium langsung). Dengan memasang Helicoil 1,5d (L = 15 mm), diameter geser di aluminium naik ke ~11,95 mm dan kelenturan kawat meratakan beban sehingga mampu menahan tarikan penuh baut 10.9 sebelum ulir induk melucut. Latihan: Sebutkan dua keuntungan lain pemakaian Helicoil dibanding ulir langsung di aluminium.</p><h4>Batas Cakupan</h4><p>Peralatan instalasi tap STI dan tang-break tool mengikuti katalog pabrikan (seperti Bollhoff/Recoil).</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 4; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 §19-6 & §19-7.</p><h4>Kesalahan umum</h4><p>Memasang Helicoil terlalu dekat ke tepi bos aluminium tipis tanpa memperhitungkan diameter luar bor STI yang lebih besar daripada ukuran nominal baut.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan luas silinder geser akar ulir luar baut dan akar ulir dalam lubang secara tepat dalam rangkaian kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Pada akhir subbab, pembaca sanggup membedakan luas silinder geser akar ulir luar baut dari akar ulir dalam lubang dan memilih pendekatan yang tepat untuk masing-masing di dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir.</p>
+<details>
+<summary><h3>D. Efek Pelebaran Mur (Nut Dilation) dan Panjang Efektif Baut pada Lubang Berulir</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan dampak kekakuan dinding mur/bos terhadap kapasitas lucut ulir.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali fenomena nut dilation pada mur berdinding tipis atau celah besar serta menghitung panjang jepitan efektif l' untuk baut yang masuk ke lubang tap.</p><h4>Poin bahasan</h4><p>Mekanisme melebarnya dinding mur ke arah radial akibat komponen gaya sudut 30°; Faktor reduksi kekuatan lucut C<sub>2</sub> ketika rasio lebar mur terhadap diameter s/d < 1,4.</p><h4>Definisi &amp; notasi</h4><p>Menurut Shigley §8-5, untuk sekrup tudung (cap screw) yang menembus pelat atas setebal h ke lubang ulir pada blok setebal t<sub>2</sub>, panjang jepitan efektifnya adalah l' = h + t<sub>2</sub>/2 (jika t<sub>2</sub> < d) atau l' = h + d/2 (jika t<sub>2</sub> ≥ d).</p><h4>Rumus &amp; prosedur</h4><p>1) Cek rasio lebar mur s/d (standar ~1,5–1,6) agar tidak terjadi nut dilation. 2) Untuk cap screw di lubang tap, tentukan l' menggunakan aturan h + d/2. 3) Hitung k<sub>b</sub> dan k<sub>m</sub> memakai l' tersebut.</p><h4>Contoh &amp; latihan</h4><p>Sebuah sekrup tudung M16 (d = 16 mm) menjepit pelat baja atas setebal h = 22 mm ke blok cor tebal t<sub>2</sub> = 45 mm (t<sub>2</sub> ≥ d). Panjang jepitan efektif yang dipakai menghitung k<sub>b</sub> dan k<sub>m</sub> adalah l' = 22 + 16/2 = 30 mm (bukan 22 mm!). Dengan demikian frustum bawah memiliki ketebalan efektif 8 mm sebelum mencapai tengah l' = 15 mm. Latihan: Hitung l' jika tebal pelat atas h = 15 mm dan tebal blok t<sub>2</sub> = 12 mm (< d).</p><h4>Batas Cakupan</h4><p>Model analitik lengkap faktor dilatasi C<sub>1</sub> dan C<sub>2</sub> menurut Alexander (1977) dirujuk ke VDI 2230.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-5 Pers. (8-21) & (8-22); VDI 2230-1 (2015), Pasal 5.5.5.</p><h4>Kesalahan umum</h4><p>Mengambil panjang jepitan l hanya sama dengan tebal pelat atas h pada pemasangan cap screw ke lubang tap sehingga kekakuan baut k<sub>b</sub> terhitung terlalu kaku.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok luas silinder geser akar ulir luar baut dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir</li>
-    <li>Pokok akar ulir dalam lubang pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti luas silinder geser akar ulir luar baut dan akar ulir dalam lubang sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — luas silinder geser akar ulir luar baut; akar ulir dalam lubang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur luas silinder geser akar ulir luar baut dan akar ulir dalam lubang diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi luas silinder geser akar ulir luar baut dan akar ulir dalam lubang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus luas silinder geser akar ulir luar baut dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada luas silinder geser akar ulir luar baut dan akar ulir dalam lubang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data luas silinder geser akar ulir luar baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang luas silinder geser akar ulir luar baut dan akar ulir dalam lubang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, luas silinder geser akar ulir luar baut dan akar ulir dalam lubang meletakkan bekal bagi seluruh rangkaian kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Ke depan, hasilnya diteruskan ke "Distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil luas silinder geser akar ulir luar baut dan akar ulir dalam lubang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir secara tepat dalam rangkaian kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir diringkas oleh pakem kelompok berikut: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir dari awal sampai akhir: rumusan soal, penerapan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi pada distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Luas silinder geser akar ulir luar baut dan akar ulir dalam lubang" sebagai bekal masuk; tanpa bekal itu, distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium secara tepat dalam rangkaian kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang keterlibatan ulir minimum pada lubang blok baja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang keterlibatan ulir minimum pada lubang blok baja dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir</li>
-    <li>Pokok besi cor pada subbab ini</li>
-    <li>Pokok dan aluminium pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — panjang keterlibatan ulir minimum pada lubang blok baja; besi cor; dan aluminium — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus panjang keterlibatan ulir minimum pada lubang blok baja dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data panjang keterlibatan ulir minimum pada lubang blok baja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Distribusi beban tidak merata antar-lilitan ulir pertama sampai terakhir" sebagai bekal masuk; tanpa bekal itu, panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak secara tepat dalam rangkaian kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak diringkas oleh pakem kelompok berikut: faktor keamanan = tegangan maksimum dibagi tegangan izin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang keterlibatan ulir minimum pada lubang blok baja, besi cor, dan aluminium" sebagai bekal masuk; tanpa bekal itu, pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak secara tepat dalam rangkaian kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan tekanan tumpu di bawah kepala baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemeriksaan tekanan tumpu di bawah kepala baut dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir</li>
-    <li>Pokok muka mur terhadap pelat lunak pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (pemeriksaan tekanan tumpu di bawah kepala baut; muka mur terhadap pelat lunak) diurai lebih dulu, sebab kekeliruan pada kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan tekanan tumpu di bawah kepala baut dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan tekanan tumpu di bawah kepala baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemakaian sisipan ulir kawat atau helical wire insert pada rumah logam lunak" sebagai bekal masuk; tanpa bekal itu, pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kekuatan Pengikatan Ulir, Panjang Keterlibatan, dan Pelucutan Ulir untuk dipakai pada bab berikutnya, "Sambungan Baut dalam Pembebanan Geser Sentris". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan tekanan tumpu di bawah kepala baut dan muka mur terhadap pelat lunak sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Baut Tanam (Stud) dan Pemasangan Ujung Interferensi vs Penguncian Dasar</h3></summary>
+<p><strong>Catatan:</strong> Merancang sambungan baut tanam yang andal pada blok mesin bertekanan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan ujung tap stud (interference fit/bottoming) dengan ujung mur, serta merancang urutan pemasangan agar stud tidak ikut berputar saat mur dilepas.</p><h4>Poin bahasan</h4><p>Anatomi stud: tap-end (ke blok), tangkai tengah, dan nut-end (untuk mur); Metode penguncian tap-end: ulir interferensi kelas 5, atau dasar ulir runout, atau pengunci kimia.</p><h4>Definisi &amp; notasi</h4><p>Stud memiliki dua ujung berulir: tap-end yang tertanam permanen di blok (dengan L<sub>e</sub> = 1,5d–2,0d pada besi cor/aluminium) dan nut-end yang menerima mur pengencang serta pelepas berulang.</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih panjang tap-end sesuai material blok. 2) Tetapkan metode penahan rotasi tap-end (double-nut drive + threadlocker kekuatan tinggi atau ulir interferensi). 3) Pastikan panjang nut-end mencukupi ketebalan flensa + ring + mur + 2 ulir sisa.</p><h4>Contoh &amp; latihan</h4><p>Kepala silinder aluminium tebal 35 mm diikat ke blok besi cor dengan stud M12×1,75. Tap-end masuk ke blok besi cor sedalam L<sub>e</sub> = 18 mm (1,5d) dengan pengunci kimia anaerobik kekuatan tinggi. Nut-end keluar sepanjang 35 mm (flensa) + 3 mm (ring) + 10,8 mm (mur ISO 4032) + 4 mm (sisa) ≈ 53 mm; panjang total stud dipilih 75 mm. Latihan: Jelaskan mengapa mur pada stud lebih aman dilepas berulang kali dibanding sekrup tudung di lubang aluminium.</p><h4>Batas Cakupan</h4><p>Stud kontinu berulir penuh (threaded rod DIN 975) pada flensa pipa di luar cakupan stud khusus blok mesin.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 1 & Bab 4; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 19 §19-7.</p><h4>Kesalahan umum</h4><p>Memasang stud berulir longgar tanpa pengunci di tap-end sehingga seluruh stud ikut terlepas keluar saat mur hendak dibuka untuk perawatan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Sambungan Baut dalam Pembebanan Geser Sentris</h2></summary>
+<p><strong>Catatan:</strong> Membedakan sambungan geser tipe tumpu (bearing-type) dengan sambungan geser berbasis gesekan pra-beban (friction-grip / slip-critical).</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat; Sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan; Perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir; Sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sambungan Baut dalam Pembebanan Geser Sentris sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Sambungan Geser Tipe Tumpu (Bearing-Type) pada Bidang Tunggal dan Ganda</h3></summary>
+<p><strong>Catatan:</strong> Menganalisis tegangan geser langsung pada batang baut saat pelat bergeser dan menumpu.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tegangan geser rata-rata τ = V / (m·N·A) pada baut geser tumpu tunggal (single shear) dan ganda (double shear), serta membedakan luas A<sub>d</sub> (polos) vs A<sub>s</sub> (ulir).</p><h4>Poin bahasan</h4><p>Bidang geser tunggal (m = 1) versus bidang geser ganda (m = 2); Posisi bidang geser: melewati tangkai polos (A<sub>d</sub> = πd²/4) atau daerah berulir (A<sub>s</sub> ≈ A<sub>t</sub>).</p><h4>Definisi &amp; notasi</h4><p>Pada sambungan geser sentris dengan N baut identik dan m bidang geser per baut memikul gaya geser total V, tegangan geser baut adalah τ = V / (m·N·A<sub>geser</sub>), dengan A<sub>geser</sub> = A<sub>d</sub> jika bidang geser melalui tangkai polos (unthreaded shank).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan jumlah bidang geser m (1 untuk lap joint, 2 untuk clevis/double-strap). 2) Pastikan panjang tangkai polos baut lebih panjang daripada tebal pelat pertama agar ulir tidak berada di bidang geser! 3) Hitung τ dan cek terhadap 0,577·S<sub>y</sub>.</p><h4>Contoh &amp; latihan</h4><p>Sambungan garpu (clevis, m = 2) memakai 1 baut pas M16 (d = 16 mm, A<sub>d</sub> = 201,1 mm²) kelas 8.8 (S<sub>y</sub> = 640 MPa) untuk memikul beban geser sentris V = 80 kN, dengan bidang geser berada di tangkai polos. Beban per bidang = 80 / 2 = 40 kN → τ = 40.000 / 201,1 = 198,9 MPa. Batas luluh geser von Mises = 0,577 × 640 = 369,3 MPa → faktor keamanan n<sub>s</sub> = 369,3 / 198,9 = 1,86 (aman). Latihan: Hitung ulang n<sub>s</sub> jika ulir berada di bidang geser (gunakan luas minor A<sub>r</sub> ≈ 144 mm²).</p><h4>Batas Cakupan</h4><p>Sambungan keling permanen dibahas pada Buku 03.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.4.</p><h4>Kesalahan umum</h4><p>Memasang baut berulir penuh pada sambungan geser tipe tumpu lalu menghitung kapasitasnya memakai luas polos A<sub>d</sub>.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat</h3></summary>
+<details>
+<summary><h3>B. Kegagalan Pelat pada Sambungan Geser Tumpu: Bearing, Net Tension, dan Tear-Out</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa ketiga mode kegagalan pelat yang ditumpu baut geser.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tegangan tumpu pelat (σ<sub>b</sub>), tegangan tarik penampang bersih (σ<sub>net</sub>), dan tegangan geser sobek tepi (τ<sub>tear</sub>) agar pelat tidak robek lebih dulu.</p><h4>Poin bahasan</h4><p>Tegangan tumpu (bearing stress) pada dinding lubang: σ<sub>b</sub> = F / (t · d); Tegangan tarik penampang bersih (net-section tension): σ<sub>net</sub> = F / [(w − N<sub>baris</sub>·d<sub>h</sub>)·t].</p><h4>Definisi &amp; notasi</h4><p>Untuk satu baut menumpu pelat tebal t, lebar w, lubang d<sub>h</sub>, dan jarak tepi e<sub>1</sub>: σ<sub>b</sub> = F/(t·d), σ<sub>net</sub> = F/[(w − d<sub>h</sub>)·t], dan τ<sub>tear</sub> ≈ F/[2·(e<sub>1</sub> − d<sub>h</sub>/2)·t].</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung beban izin geser baut. 2) Hitung beban izin tumpu pelat (σ<sub>b</sub> ≤ S<sub>y,pelat</sub>). 3) Hitung beban izin tarik penampang bersih (σ<sub>net</sub> ≤ S<sub>y,pelat</sub>) dan sobek tepi (τ<sub>tear</sub> ≤ 0,577·S<sub>y,pelat</sub>). 4) Ambil kapasitas minimum.</p><h4>Contoh &amp; latihan</h4><p>Pelat baja S235 (S<sub>y</sub> = 235 MPa) tebal t = 10 mm, lebar w = 60 mm, lubang d<sub>h</sub> = 17,5 mm, jarak tepi e<sub>1</sub> = 24 mm, ditumpu 1 baut M16 (F = 35 kN). Tumpu: σ<sub>b</sub> = 35.000 / (10 × 16) = 218,8 MPa (< 235 MPa). Tarik bersih: σ<sub>net</sub> = 35.000 / [(60 − 17,5) × 10] = 82,4 MPa (< 235 MPa). Sobek tepi: τ<sub>tear</sub> = 35.000 / [2 × (24 − 8,75) × 10] = 114,8 MPa (< 0,577 × 235 = 135,6 MPa). Semua mode aman! Latihan: Berapa F maksimum jika jarak tepi e<sub>1</sub> diperkecil menjadi 18 mm?</p><h4>Batas Cakupan</h4><p>Faktor konsentrasi tegangan pada lubang berpin yang longgar tidak dimasukkan pada pemeriksaan luluh statik ulet.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 19.</p><h4>Kesalahan umum</h4><p>Hanya mengecek kekuatan geser batang baut tanpa memeriksa apakah tepi pelat tipis cukup jauh (e<sub>1</sub> ≥ 1,5d) terhadap sobek geser.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Sambungan Geser Berbasis Gesekan (Friction-Grip / Slip-Critical Joint)</h3></summary>
+<p><strong>Catatan:</strong> Menahan gaya geser murni melalui gaya gesek apitan pra-beban tanpa selip.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kapasitas tahan gesek V<sub>slip</sub> = μ<sub>s</sub> · m · N · F<sub>i,min</sub> pada sambungan friction-grip dan mengapa sambungan ini wajib pada beban bolak-balik.</p><h4>Poin bahasan</h4><p>Prinsip friction-grip: gaya geser ditahan gesekan antar-pelat, baut hanya memikul tarik F<sub>i</sub>; Rumus kapasitas anti-selip: V<sub>slip</sub> = μ<sub>s</sub> · m · N · F<sub>i,min</sub> / n<sub>slip</sub>.</p><h4>Definisi &amp; notasi</h4><p>Pada sambungan friction-grip, pelat tidak boleh bergeser sehingga batang baut tidak bersentuhan dengan dinding lubang. Kapasitas gesernya adalah V<sub>slip</sub> = μ<sub>s</sub> · m · N · F<sub>i,min</sub>, dengan m jumlah bidang gesek kontak dan μ<sub>s</sub> koefisien gesek statik permukaan pelat.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan kondisi permukaan kontak pelat dan nilai μ<sub>s</sub> konservatif. 2) Hitung F<sub>i,min</sub> baut (perhitungkan α<sub>A</sub> alat pengencang). 3) Hitung V<sub>slip</sub> = μ<sub>s</sub>·m·N·F<sub>i,min</sub> dan cek n<sub>slip</sub> = V<sub>slip</sub> / V ≥ 1,2–1,5.</p><h4>Contoh &amp; latihan</h4><p>Sambungan balok menerima beban geser bolak-balik V = 40 kN melalui 1 bidang kontak (m = 1) pelat baja bersih tanpa cat (μ<sub>s</sub> = 0,30). Dipakai 4 baut M16 kelas 10.9 dengan F<sub>i,min</sub> = 75 kN per baut. Kapasitas tahan selip total V<sub>slip</sub> = 0,30 × 1 × 4 × 75 = 90 kN → faktor keamanan anti-selip n<sub>slip</sub> = 90 / 40 = 2,25 (aman tanpa selip!). Latihan: Berapa V<sub>slip</sub> jika permukaan kontak tidak sengaja tercat epoksi licin (μ<sub>s</sub> = 0,15)?</p><h4>Batas Cakupan</h4><p>Perhitungan detail baut struktural AISC (korek lubang oversize/slotted) dirujuk ke buku Teknik Sipil Struktur Baja.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 12 & Bab 19; VDI 2230-1 (2015), Pasal 5.5.3 (Transverse load / friction grip).</p><h4>Kesalahan umum</h4><p>Mengecat permukaan kontak sambungan friction-grip dengan cat licin atau oli pelindung karat sehingga koefisien gesek jatuh dan sambungan langsung selip.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat secara tepat dalam rangkaian sambungan Baut dalam Pembebanan Geser Sentris. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Baut Pas (Fitted Bolt / Reamed Bolt) vs Baut Lubang Lolos vs Pin Geser</h3></summary>
+<p><strong>Catatan:</strong> Memilih elemen penahan geser presisi ketika gaya gesekan tidak mencukupi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membandingkan baut pas (shoulder/fitted bolt dalam lubang reamer), baut standar dengan pin dowel, dan sambungan friction-grip dari sisi biaya dan presisi.</p><h4>Poin bahasan</h4><p>Baut pas (ISO 7379 / DIN 609) pada lubang reamer H7/k6 atau H7/m6; Pembagian tugas: baut standar menjepit aksial + pin dowel/bushing menahan geser.</p><h4>Definisi &amp; notasi</h4><p>Baut standar di dalam lubang lolos (kelonggaran 1–2 mm) tidak dapat menumpu secara serentak; jika posisi presisi dan penahan geser tanpa selip mutlak diperlukan sementara ruang friction-grip terbatas, gunakan baut pas pada lubang reamer atau pin dowel terpisah.</p><h4>Rumus &amp; prosedur</h4><p>1) Cek apakah selip 1–2 mm dapat ditoleransi. 2) Jika tidak boleh selip, hitung apakah friction-grip mencukupi. 3) Bila ruang baut terbatas untuk friction-grip, pasang pin dowel atau bushing geser (shear sleeve) dan biarkan baut hanya memikul apitan.</p><h4>Contoh &amp; latihan</h4><p>Penahan gaya geser kopling flensa memikul torsi kejut tinggi dengan diameter lingkar baut terbatas. Alih-alih memperbesar 8 baut menjadi M20 untuk friction-grip, perancang memasang 4 pin geser hardened Ø16 m6/H7 untuk menahan 100% geser, dan 4 baut M12 kelas 8.8 untuk mengapit aksial pelat agar pin tetap di tempatnya. Latihan: Mengapa baut pas (fitted bolt) jauh lebih mahal di produksi massal dibanding kombinasi baut biasa + pin?</p><h4>Batas Cakupan</h4><p>Toleransi suaian pin dan lubang reamer mengikuti sistem ISO 286.</p><h4>Keterkaitan</h4><p>Norton (2020), Machine Design: An Integrated Approach, Ed. 6, ISBN 978-0-13-520439-9, Bab 15; VDI 2230-1 (2015), Pasal 5.5.3.</p><h4>Kesalahan umum</h4><p>Mengasumsikan 10 baut M12 pada lubang lolos Ø13,5 mm akan membagi beban geser tumpu persis 1/10 sejak awal pembebanan.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat dalam sambungan Baut dalam Pembebanan Geser Sentris</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sambungan Baut dalam Pembebanan Geser Sentris. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dalam Pembebanan Geser Sentris. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat meletakkan bekal bagi seluruh rangkaian sambungan Baut dalam Pembebanan Geser Sentris. Ke depan, hasilnya diteruskan ke "Sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan secara tepat dalam rangkaian sambungan Baut dalam Pembebanan Geser Sentris. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan dalam sambungan Baut dalam Pembebanan Geser Sentris</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan) diurai lebih dulu, sebab kekeliruan pada sambungan Baut dalam Pembebanan Geser Sentris umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sambungan Baut dalam Pembebanan Geser Sentris yang memuat sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dalam Pembebanan Geser Sentris. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sambungan tipe gesekan atau slip-critical yang mengandalkan gaya jepit pelat" sebagai bekal masuk; tanpa bekal itu, sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem faktor keamanan = tegangan maksimum dibagi tegangan izin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir secara tepat dalam rangkaian sambungan Baut dalam Pembebanan Geser Sentris. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir dalam sambungan Baut dalam Pembebanan Geser Sentris</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sambungan Baut dalam Pembebanan Geser Sentris, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sambungan Baut dalam Pembebanan Geser Sentris yang memuat perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir: diketahui dan ditanyakan ditulis lebih dulu, pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi diterapkan pada perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dalam Pembebanan Geser Sentris. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sambungan tipe tumpu atau bearing-type ketika pergeseran kecil sampai menyentuh lubang diizinkan" sebagai bekal masuk; tanpa bekal itu, perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum secara tepat dalam rangkaian sambungan Baut dalam Pembebanan Geser Sentris. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sobek tepi pelat atau tear-out — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sobek tepi pelat atau tear-out dalam sambungan Baut dalam Pembebanan Geser Sentris</li>
-    <li>Pokok aturan jarak tepi serta jarak antar-lubang minimum pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — sobek tepi pelat atau tear-out; aturan jarak tepi serta jarak antar-lubang minimum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sambungan Baut dalam Pembebanan Geser Sentris, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sambungan Baut dalam Pembebanan Geser Sentris yang memuat sobek tepi pelat atau tear-out: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sobek tepi pelat atau tear-out diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dalam Pembebanan Geser Sentris. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbedaan kapasitas geser bila bidang geser memotong batang polos versus memotong bagian berulir" sebagai bekal masuk; tanpa bekal itu, sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemakaian pin penepat atau bushing geser bersama baut pengikat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemakaian pin penepat atau bushing geser bersama baut pengikat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian pin penepat atau bushing geser bersama baut pengikat secara tepat dalam rangkaian sambungan Baut dalam Pembebanan Geser Sentris. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemakaian pin penepat atau bushing geser bersama baut pengikat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemakaian pin penepat atau bushing geser bersama baut pengikat dalam sambungan Baut dalam Pembebanan Geser Sentris</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemakaian pin penepat atau bushing geser bersama baut pengikat, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — pemakaian pin penepat atau bushing geser bersama baut pengikat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sambungan Baut dalam Pembebanan Geser Sentris. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemakaian pin penepat atau bushing geser bersama baut pengikat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemakaian pin penepat atau bushing geser bersama baut pengikat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sambungan Baut dalam Pembebanan Geser Sentris yang memuat pemakaian pin penepat atau bushing geser bersama baut pengikat: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada pemakaian pin penepat atau bushing geser bersama baut pengikat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemakaian pin penepat atau bushing geser bersama baut pengikat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemakaian pin penepat atau bushing geser bersama baut pengikat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dalam Pembebanan Geser Sentris. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sobek tepi pelat atau tear-out dan aturan jarak tepi serta jarak antar-lubang minimum" sebagai bekal masuk; tanpa bekal itu, pemakaian pin penepat atau bushing geser bersama baut pengikat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sambungan Baut dalam Pembebanan Geser Sentris untuk dipakai pada bab berikutnya, "Sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Kombinasi Beban Tarik dan Geser Simultan pada Satu Baut</h3></summary>
+<p><strong>Catatan:</strong> Mengevaluasi interaksi gaya tarik dan geser pada sambungan tipe tumpu dan friction-grip.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan persamaan interaksi elips (AISC/VDI) untuk baut yang memikul gaya tarik F<sub>b</sub> dan gaya geser tumpu V secara bersamaan, serta dampak tarik terhadap kapasitas friction-grip.</p><h4>Poin bahasan</h4><p>Pada friction-grip: beban tarik luar mengurangi gaya apit pelat F<sub>m,sisa</sub> sehingga V<sub>slip</sub> turun menjadi μ<sub>s</sub>·F<sub>m,sisa</sub>; Pada tipe tumpu: interaksi tegangan normal σ<sub>t</sub> dan geser τ memakai elips (σ<sub>t</sub>/F<sub>t,izin</sub>)² + (τ/F<sub>v,izin</sub>)² ≤ 1.</p><h4>Definisi &amp; notasi</h4><p>Pada sambungan friction-grip yang juga memikul tarik luar P per baut, gaya tekan kontak pelat tersisa adalah F<sub>m,sisa</sub> = F<sub>i,min</sub> − (1 − C)·P, sehingga kapasitas anti-selip menyusut menjadi V<sub>slip</sub> = μ<sub>s</sub> · F<sub>m,sisa</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan tipe sambungan (friction-grip atau tumpu). 2) Untuk friction-grip, hitung F<sub>m,sisa</sub> terlebih dahulu lalu kalikan μ<sub>s</sub>. 3) Untuk tipe tumpu, cek persamaan interaksi elips atau von Mises √(σ² + 3τ²) ≤ S<sub>y</sub>/n.</p><h4>Contoh &amp; latihan</h4><p>Sambungan friction-grip 4 baut (μ<sub>s</sub> = 0,30, F<sub>i,min</sub> = 60 kN/baut, C = 0,20) memikul beban geser total V = 48 kN (12 kN/baut) sekaligus beban tarik total P<sub>tot</sub> = 80 kN (20 kN/baut). Gaya apit sisa per baut F<sub>m,sisa</sub> = 60 − (1 − 0,20) × 20 = 44 kN. Kapasitas tahan selip per baut = 0,30 × 44 = 13,2 kN ≥ 12 kN (n<sub>slip</sub> = 1,10 — terlalu tipis!). Solusi: naikkan jumlah baut atau F<sub>i,min</sub>. Latihan: Hitung F<sub>i,min</sub> agar tercapai n<sub>slip</sub> = 1,50.</p><h4>Batas Cakupan</h4><p>Aturan kurva interaksi trilinear AISC LRFD dirujuk ke kode konstruksi baja.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 5.5.3; Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12.</p><h4>Kesalahan umum</h4><p>Menghitung kapasitas tahan selip sambungan geser-tarik menggunakan pra-beban awal F<sub>i</sub> penuh tanpa mengurangkan efek pelepasan apitan (1 − C)·P.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis distribusi gaya geser pada pola kelompok baut akibat beban V yang garis kerjanya tidak melewati titik berat (centroid) pola baut.</p>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui penentuan titik pusat berat atau centroid dari susunan kelompok baut; Penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang; Penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut; Pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Penentuan Titik Berat (Centroid) Pola Baut dan Dekomposisi Beban Eksentris</h3></summary>
+<p><strong>Catatan:</strong> Menemukan pusat putar elastis pola baut dan memindahkan beban ke centroid.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung koordinat titik berat (x̄, ȳ) dari pola baut berpenampang sama maupun berbeda, serta memecah gaya V menjadi gaya sentris V dan momen puntir M = V·e.</p><h4>Poin bahasan</h4><p>Rumus centroid: x̄ = Σ(A<sub>i</sub>·x<sub>i</sub>)/ΣA<sub>i</sub> dan ȳ = Σ(A<sub>i</sub>·y<sub>i</sub>)/ΣA<sub>i</sub>; Penyederhanaan untuk semua baut berdiameter sama (A<sub>i</sub> sama).</p><h4>Definisi &amp; notasi</h4><p>Untuk pola N baut identik pada koordinat (x<sub>i</sub>, y<sub>i</sub>), centroid terletak di x̄ = (Σx<sub>i</sub>)/N dan ȳ = (Σy<sub>i</sub>)/N. Gaya eksentris V pada jarak tegak lurus e ekuivalen dengan gaya sentris V di centroid plus momen dalam bidang M = V·e.</p><h4>Rumus &amp; prosedur</h4><p>1) Tetapkan titik asal koordinat (0,0) di salah satu baut atau tepi pelat. 2) Hitung x̄ dan ȳ. 3) Hitung gaya primer F' = V / N pada tiap baut dengan arah sejajar V.</p><h4>Contoh &amp; latihan</h4><p>Empat baut identik membentuk pola persegi panjang 120 mm × 80 mm: (0,0), (120,0), (0,80), (120,80). Centroid berada di (x̄, ȳ) = (60, 40) mm. Gaya vertikal ke bawah V = 24 kN bekerja pada x = 260 mm, sehingga eksentrisitas e = 260 − 60 = 200 mm dan momen M = 24 × 0,200 = 4,8 kN·m searah jarum jam. Gaya primer tiap baut adalah F' = 24 / 4 = 6,0 kN ke bawah. Latihan: Tentukan centroid jika 1 baut lagi ditambahkan di (60, 0).</p><h4>Batas Cakupan</h4><p>Metode pusat sesaat plastis (instantaneous center of rotation) hanya dibahas singkat sebagai pembanding di Subbab D.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3.</p><h4>Kesalahan umum</h4><p>Mengukur jarak eksentrisitas e dari tepi pelat atau dari baut terdekat alih-alih dari titik berat (centroid) pola baut.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Penentuan titik pusat berat atau centroid dari susunan kelompok baut</h3></summary>
+<details>
+<summary><h3>B. Gaya Geser Sekunder (Puntir) Berbanding Lurus dengan Jarak Radial r_i</h3></summary>
+<p><strong>Catatan:</strong> Menghitung gaya reaksi puntir tiap baut berdasarkan momen inersia polar pola.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung gaya geser sekunder F''<sub>i</sub> = (M · r<sub>i</sub>) / Σr<sub>j</sub>² dan memetakan arahnya yang tegak lurus terhadap jari-jari r<sub>i</sub> dari centroid.</p><h4>Poin bahasan</h4><p>Asumsi pelat kaku berotasi kecil di sekitar centroid; Jarak radial tiap baut ke centroid: r<sub>i</sub> = √((x<sub>i</sub> − x̄)² + (y<sub>i</sub> − ȳ)²).</p><h4>Definisi &amp; notasi</h4><p>Dengan menganggap pelat kaku sempurna, regangan dan gaya geser sekunder berbanding lurus dengan jarak radial r<sub>i</sub> dari centroid: F''<sub>i</sub> = (M · r<sub>i</sub>) / Σr<sub>j</sub>², berarah tegak lurus garis hubung centroid-ke-baut mengikuti arah putar M.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung r<sub>i</sub>² = (x<sub>i</sub> − x̄)² + (y<sub>i</sub> − ȳ)² untuk setiap baut, lalu jumlahkan Σr<sub>j</sub>². 2) Hitung F''<sub>i</sub> = M · r<sub>i</sub> / Σr<sub>j</sub>². 3) Uraikan komponen (F''<sub>ix</sub>, F''<sub>iy</sub>) atau gunakan sudut vektor.</p><h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 11.A (4 baut pada ±60 mm, ±40 mm dari centroid; M = 4.800 N·m = 4.800.000 N·mm searah jarum jam). Untuk tiap baut: r<sub>i</sub>² = 60² + 40² = 3.600 + 1.600 = 5.200 mm² (r<sub>i</sub> = 72,11 mm). Jumlah Σr<sub>j</sub>² = 4 × 5.200 = 20.800 mm². Besar gaya sekunder setiap baut F'' = (4.800.000 × 72,11) / 20.800 = 16.641 N ≈ 16,64 kN. Latihan: Uraikan F'' ke komponen X dan Y untuk baut kanan atas (+60, +40).</p><h4>Batas Cakupan</h4><p>Jika baut memiliki diameter berbeda, bobot r<sub>j</sub>² dikalikan A<sub>j</sub>: F''<sub>i</sub> = M·A<sub>i</sub>·r<sub>i</sub> / Σ.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12 Pers. (8-52) & Contoh 8-7; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3.</p><h4>Kesalahan umum</h4><p>Lupa mengkuadratkan jarak r<sub>j</sub> pada penyebut Σr<sub>j</sub>² atau lupa mengalikan jumlah seluruh baut dalam penjumlahan.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Resultan Vektor Gaya Geser Total dan Penentuan Baut Paling Kritis</h3></summary>
+<p><strong>Catatan:</strong> Menjumlahkan gaya primer dan sekunder secara vektor untuk memilih ukuran baut.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjumlahkan F' + F''<sub>i</sub> secara vektor untuk mengidentifikasi baut dengan beban resultan maksimum dan menentukan ukuran baut aman.</p><h4>Poin bahasan</h4><p>Penjumlahan vektor komponen: F<sub>ix</sub> = F'<sub>x</sub> + F''<sub>ix</sub> dan F<sub>iy</sub> = F'<sub>y</sub> + F''<sub>iy</sub>; Mengapa baut paling kritis adalah baut terjauh yang arah F''-nya searah (sudut terkecil) dengan F'.</p><h4>Definisi &amp; notasi</h4><p>Baut paling kritis adalah baut dengan penjumlahan vektor F<sub>i</sub> = √((F'<sub>x</sub> + F''<sub>ix</sub>)² + (F'<sub>y</sub> + F''<sub>iy</sub>)²) terbesar. Umumnya berada di sisi yang sama dengan arah gaya luar V dari centroid.</p><h4>Rumus &amp; prosedur</h4><p>1) Identifikasi baut kandidat kritis (sisi dekat garis kerja gaya V). 2) Hitung komponen X dan Y dari F' dan F''. 3) Hitung F<sub>maks</sub> = √(F<sub>x</sub>² + F<sub>y</sub>²) dan rancang ukuran baut untuk menahan F<sub>maks</sub> (secara tumpu atau friction-grip).</p><h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 11.B (V = 24 kN ke bawah, F'<sub>y</sub> = −6,0 kN; M searah jarum jam, F'' = 16,64 kN pada r = 72,11 mm). Pada baut kanan atas (+60, +40): arah tegak lurus r (searah jarum jam) menunjuk ke kanan (+X) dan ke bawah (−Y): F''<sub>x</sub> = +(40/72,11) × 16,64 = +9,23 kN; F''<sub>y</sub> = −(60/72,11) × 16,64 = −13,85 kN. Total pada baut kanan atas/bawah: F<sub>x</sub> = 9,23 kN, F<sub>y</sub> = −6,0 − 13,85 = −19,85 kN → F<sub>maks</sub> = √(9,23² + 19,85²) = 21,89 kN (bandingkan baut sisi kiri hanya F<sub>y</sub> = −6,0 + 13,85 = +7,85 kN!). Latihan: Tentukan ukuran baut kelas 8.8 (single shear, tangkai polos, n = 2,0) untuk menahan 21,89 kN.</p><h4>Batas Cakupan</h4><p>Optimasi posisi baut untuk meminimalkan F<sub>maks</sub> dibahas pada Subbab E.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12 Contoh 8-7; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10.</p><h4>Kesalahan umum</h4><p>Menjumlahkan nilai skalar F' + F'' secara langsung (6,0 + 16,64 = 22,64 kN) tanpa penjumlahan vektor atau salah membalik tanda komponen baut sisi kritis.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan titik pusat berat atau centroid dari susunan kelompok baut secara tepat dalam rangkaian sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penentuan titik pusat berat atau centroid dari susunan kelompok baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+<details>
+<summary><h3>D. Perbandingan Metode Elastis vs Metode Pusat Sesaat Plastis pada Kelompok Baut</h3></summary>
+<p><strong>Catatan:</strong> Mengenal batas konservatisme metode elastis pada desain sambungan pelat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan perbedaan asumsi antara analisis elastis linier (Shigley/Mott) dengan analisis plastis (AISC), serta kapan metode elastis wajib dipertahankan.</p><h4>Poin bahasan</h4><p>Asumsi linier elastis: baut terjauh tidak boleh melampaui batas elastis atau batas selip; Asumsi plastis: semua baut mencapai kapasitas penuh sebelum runtuh di sekitar pusat sesaat.</p><h4>Definisi &amp; notasi</h4><p>Metode elastis linier mengasumsikan gaya proporsional terhadap r<sub>i</sub> dan menjaga baut paling kritis tetap elastis (atau tidak selip pada friction-grip), sedangkan metode plastis hanya dipakai untuk sambungan tipe tumpu struktur baja statik yang mengizinkan redistribusi plastis.</p><h4>Rumus &amp; prosedur</h4><p>1) Gunakan metode elastis linier untuk semua sambungan elemen mesin (karena tidak boleh terjadi deformasi permanen/selip). 2) Pastikan pelat penyangga cukup tebal/kaku agar tidak melengkung.</p><h4>Contoh &amp; latihan</h4><p>Pada braket mesin dengan 6 baut friction-grip, metode elastis memprediksi baut sudut terluar mencapai batas selip di V = 32 kN, sedangkan metode plastis memprediksi kapasitas runtuh akhir 41 kN. Untuk mesin presisi yang tidak boleh bergeser sedikit pun, batas desain wajib mengikuti 32 kN dari metode elastis. Latihan: Sebutkan syarat geometris agar pelat braket layak diasumsikan kaku.</p><h4>Batas Cakupan</h4><p>Algoritma iteratif pencarian pusat sesaat plastis AISC merupakan cakupan Teknik Sipil.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 19.</p><h4>Kesalahan umum</h4><p>Memakai kapasitas plastis penuh pada sambungan mesin yang menuntut ketiadaan selip atau memikul beban getar berulang.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penentuan titik pusat berat atau centroid dari susunan kelompok baut dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penentuan titik pusat berat atau centroid dari susunan kelompok baut dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — penentuan titik pusat berat atau centroid dari susunan kelompok baut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penentuan titik pusat berat atau centroid dari susunan kelompok baut bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penentuan titik pusat berat atau centroid dari susunan kelompok baut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat diambil kasus yang memuat penentuan titik pusat berat atau centroid dari susunan kelompok baut, lalu penentuan titik pusat berat atau centroid dari susunan kelompok baut dikerjakan mengikuti pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penentuan titik pusat berat atau centroid dari susunan kelompok baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penentuan titik pusat berat atau centroid dari susunan kelompok baut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penentuan titik pusat berat atau centroid dari susunan kelompok baut meletakkan bekal bagi seluruh rangkaian sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Ke depan, hasilnya diteruskan ke "Penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang secara tepat dalam rangkaian sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penguraian gaya eksentris menjadi gaya geser langsung merata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penguraian gaya eksentris menjadi gaya geser langsung merata dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat</li>
-    <li>Pokok momen putar dalam bidang pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (penguraian gaya eksentris menjadi gaya geser langsung merata; momen putar dalam bidang) diurai lebih dulu, sebab kekeliruan pada sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat yang memuat penguraian gaya eksentris menjadi gaya geser langsung merata: diketahui dan ditanyakan ditulis lebih dulu, pakem ulir baut adalah daerah konsentrasi tegangan tertinggi diterapkan pada penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguraian gaya eksentris menjadi gaya geser langsung merata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penentuan titik pusat berat atau centroid dari susunan kelompok baut" sebagai bekal masuk; tanpa bekal itu, penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut secara tepat dalam rangkaian sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penjumlahan vektor gaya geser primer — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penjumlahan vektor gaya geser primer dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat</li>
-    <li>Pokok gaya geser sekunder pada tiap baut pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (penjumlahan vektor gaya geser primer; gaya geser sekunder pada tiap baut) diurai lebih dulu, sebab kekeliruan pada sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penjumlahan vektor gaya geser primer dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penjumlahan vektor gaya geser primer yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penguraian gaya eksentris menjadi gaya geser langsung merata dan momen putar dalam bidang" sebagai bekal masuk; tanpa bekal itu, penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen secara tepat dalam rangkaian sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Pada akhir subbab, pembaca sanggup membedakan pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen) diurai lebih dulu, sebab kekeliruan pada sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat diambil kasus yang memuat pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen, lalu pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penjumlahan vektor gaya geser primer dan gaya geser sekunder pada tiap baut" sebagai bekal masuk; tanpa bekal itu, pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh terhitung konsol penumpu derek dengan empat dan enam baut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat dengan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh terhitung konsol penumpu derek dengan empat dan enam baut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh terhitung konsol penumpu derek dengan empat dan enam baut secara tepat dalam rangkaian sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh terhitung konsol penumpu derek dengan empat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh terhitung konsol penumpu derek dengan empat dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat</li>
-    <li>Pokok enam baut pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh terhitung konsol penumpu derek dengan empat dan enam baut sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (contoh terhitung konsol penumpu derek dengan empat; enam baut) diurai lebih dulu, sebab kekeliruan pada sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh terhitung konsol penumpu derek dengan empat dan enam baut diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh terhitung konsol penumpu derek dengan empat dan enam baut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh terhitung konsol penumpu derek dengan empat dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada contoh terhitung konsol penumpu derek dengan empat dan enam baut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh terhitung konsol penumpu derek dengan empat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh terhitung konsol penumpu derek dengan empat dan enam baut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh bentuk pola baut memanjang versus pola melingkar terhadap efisiensi tahanan momen" sebagai bekal masuk; tanpa bekal itu, contoh terhitung konsol penumpu derek dengan empat dan enam baut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat untuk dipakai pada bab berikutnya, "Sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh terhitung konsol penumpu derek dengan empat dan enam baut sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh terhitung konsol penumpu derek dengan empat dan enam baut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sambungan Baut di Bawah Beban Geser Eksentris dalam Bidang Pelat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ulir baut adalah daerah konsentrasi tegangan tertinggi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Strategi Tata Letak Pola Baut untuk Meminimalkan Beban Geser Eksentris</h3></summary>
+<p><strong>Catatan:</strong> Mengoptimalkan jarak dan orientasi kelompok baut guna menekan F_maks.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menata posisi baut agar momen inersia polar Σr<sub>j</sub>² maksimum pada jumlah baut yang sama dan memperkecil eksentrisitas e.</p><h4>Poin bahasan</h4><p>Menjauhkan baut ke sudut terluar pola untuk memperbesar Σr<sub>j</sub>² secara kuadratik; Menghindari meletakkan baut di dekat centroid (kontribusi r<sub>i</sub> ≈ 0 pada momen M).</p><h4>Definisi &amp; notasi</h4><p>Karena F''<sub>maks</sub> = M·r<sub>maks</sub> / Σr<sub>j</sub>², memperbesar jarak baut ke sudut terluar pola secara simetris menaikkan Σr<sub>j</sub>² secara kuadratik sehingga gaya sekunder turun secara linier terhadap kenaikan jarak.</p><h4>Rumus &amp; prosedur</h4><p>1) Kurangi jarak eksentrisitas e sebisa mungkin dalam batas ruang perakitan. 2) Tempatkan baut di empat sudut terluar (hindari baut di tengah pola kecuali butuh penahan gaya V murni). 3) Cek ulang F<sub>maks</sub> dan bandingkan rasio penghematannya.</p><h4>Contoh &amp; latihan</h4><p>Pada contoh Bab 11.C (pola 120 × 80 mm, e = 200 mm, F<sub>maks</sub> = 21,89 kN), jika jarak antar-baut diperlebar menjadi 180 × 120 mm (r<sub>i</sub> = 108,2 mm, Σr<sub>j</sub>² = 46.800 mm², naik 2,25×), gaya sekunder turun menjadi (4.800.000 × 108,2)/46.800 = 11,10 kN dan F<sub>maks</sub> turun ke 15,79 kN (−28% beban kritis dengan jumlah baut tetap 4!). Latihan: Hitung F<sub>maks</sub> jika jumlah baut tetap 4 dengan pola 120 × 80 mm tetapi ditambah 2 baut di sumbu tengah (0, 40) dan (120, 40).</p><h4>Batas Cakupan</h4><p>Simulasi topologi pelat braket di luar cakupan elemen sambungan.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 19.</p><h4>Kesalahan umum</h4><p>Menambahkan baut ekstra tepat di titik tengah (centroid) pola untuk mengurangi beban momen puntir — padahal r = 0 sehingga baut di centroid tidak menahan momen sama sekali!</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis braket dinding atau flensa yang menerima gaya tarik-guling (overturning moment) terhadap sumbu tumpu di tepi pelat.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak; Distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling; Pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding; Pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak secara tepat dalam rangkaian sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Pada akhir subbab, pembaca sanggup membedakan letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan diambil kasus yang memuat letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak, lalu letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak meletakkan bekal bagi seluruh rangkaian sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Ke depan, hasilnya diteruskan ke "Distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling secara tepat dalam rangkaian sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Letak sumbu guling pada tepi kaku branket versus sumbu netral penampang kontak" sebagai bekal masuk; tanpa bekal itu, distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding secara tepat dalam rangkaian sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan kombinasi tarik guling dari geser vertikal pada sambungan konsol dinding dan memilih pendekatan yang tepat untuk masing-masing di dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemeriksaan kombinasi tarik guling dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan</li>
-    <li>Pokok geser vertikal pada sambungan konsol dinding pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (pemeriksaan kombinasi tarik guling; geser vertikal pada sambungan konsol dinding) diurai lebih dulu, sebab kekeliruan pada sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding diringkas oleh pakem kelompok berikut: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan kombinasi tarik guling dari awal sampai akhir: rumusan soal, penerapan pakem ulir baut adalah daerah konsentrasi tegangan tertinggi pada pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan kombinasi tarik guling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Distribusi gaya tarik tambahan pada barisan baut berdasarkan jarak ke garis guling" sebagai bekal masuk; tanpa bekal itu, pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan secara tepat dalam rangkaian sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan yang memuat pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan kombinasi tarik guling dan geser vertikal pada sambungan konsol dinding" sebagai bekal masuk; tanpa bekal itu, pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tata letak baut atas lebih rapat untuk mereduksi beban puncak guling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tata letak baut atas lebih rapat untuk mereduksi beban puncak guling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tata letak baut atas lebih rapat untuk mereduksi beban puncak guling secara tepat dalam rangkaian sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tata letak baut atas lebih rapat untuk mereduksi beban puncak guling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tata letak baut atas lebih rapat untuk mereduksi beban puncak guling dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tata letak baut atas lebih rapat untuk mereduksi beban puncak guling dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (tata letak baut atas lebih rapat untuk mereduksi beban puncak guling) diurai lebih dulu, sebab kekeliruan pada sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tata letak baut atas lebih rapat untuk mereduksi beban puncak guling bertumpu pada pakem kelompok ini: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tata letak baut atas lebih rapat untuk mereduksi beban puncak guling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan diambil kasus yang memuat tata letak baut atas lebih rapat untuk mereduksi beban puncak guling, lalu tata letak baut atas lebih rapat untuk mereduksi beban puncak guling dikerjakan mengikuti pakem ulir baut adalah daerah konsentrasi tegangan tertinggi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tata letak baut atas lebih rapat untuk mereduksi beban puncak guling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tata letak baut atas lebih rapat untuk mereduksi beban puncak guling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan sisa tekanan kontak di sisi bawah agar branket tidak menghancurkan landasan" sebagai bekal masuk; tanpa bekal itu, tata letak baut atas lebih rapat untuk mereduksi beban puncak guling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan untuk dipakai pada bab berikutnya, "Pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sambungan Baut dengan Momen Guling Tegak Lurus Bidang Tumpuan dengan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Identifikasi Sumbu Putar (Pivot Line) pada Tepi Pelat di Bawah Momen Guling</h3></summary>
+<p><strong>Catatan:</strong> Menentukan lokasi garis tumpu tekan pelat saat braket cenderung terungkit.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan momen guling di luar bidang (out-of-plane) dari puntiran dalam bidang (Bab 11) dan menentukan posisi garis engsel/pivot di tepi tekan pelat.</p><h4>Poin bahasan</h4><p>Geometri braket dinding dengan beban V pada jarak lengan L dari dinding; Garis tumpu (pivot) di tepi bawah pelat akibat kekakuan tekan dinding penopang.</p><h4>Definisi &amp; notasi</h4><p>Saat gaya V bekerja sejajar dinding pada jarak L dari muka dinding, timbul momen guling M = V·L yang cenderung mengungkit braket berputar mengelilingi tepi bawah pelat (garis pivot y = 0).</p><h4>Rumus &amp; prosedur</h4><p>1) Gambar diagram benda bebas braket terhadap dinding. 2) Tetapkan garis pivot pada tepi pelat yang tertekan ke dinding. 3) Ukur jarak tegak lurus y<sub>i</sub> tiap baris baut dari garis pivot.</p><h4>Contoh &amp; latihan</h4><p>Sebuah braket dipasang ke kolom baja dengan 4 baut (2 baris masing-masing 2 baut): baris bawah berjarak y<sub>1</sub> = 40 mm dari tepi bawah braket dan baris atas berjarak y<sub>2</sub> = 200 mm dari tepi bawah. Beban vertikal V = 15 kN bekerja sejauh L = 300 mm dari muka kolom, menghasilkan momen guling M = 15 × 0,300 = 4,5 kN·m. Latihan: Tentukan garis pivot jika arah gaya V dibalik menarik ke atas.</p><h4>Batas Cakupan</h4><p>Model non-linier kontak dinding lunak (elastomeric pad) tidak dibahas di bab ini.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3.</p><h4>Kesalahan umum</h4><p>Menganggap sumbu putar berada di centroid pola baut tanpa memperhitungkan bahwa sisi tekan pelat tertahan oleh dinding yang kaku.</p>
 </details>
 
 <details>
-<summary><h2>Bab 13: Pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan</h2></summary>
+<summary><h3>B. Perhitungan Gaya Tarik Baut Akibat Momen Guling (Model Tanpa Pra-Beban vs Ber-Pra-Beban)</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan rumus pendekatan konservatif tanpa pra-beban dan model ber-pra-beban.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung gaya tarik luar per baut P<sub>i</sub> = (M · y<sub>i</sub>) / Σ(y<sub>j</sub>²) terhadap garis pivot dan memasukkannya ke persamaan sambungan tarik ber-pra-beban C·P<sub>i</sub>.</p><h4>Poin bahasan</h4><p>Pendekatan pelat kaku berotasi di garis pivot: P<sub>i</sub> = M · y<sub>i</sub> / Σ(y<sub>j</sub>²); Kombinasi dengan pra-beban baut: F<sub>b,i</sub> = F<sub>i</sub> + C · P<sub>i</sub>.</p><h4>Definisi &amp; notasi</h4><p>Dengan menganggap seluruh tarikan luar ditahan baut dan gaya tekan dipegang tepi pivot, gaya tarik eksternal pada baut ke-i adalah P<sub>i</sub> = (M · y<sub>i</sub>) / Σ(y<sub>j</sub>²), lalu gaya baut totalnya F<sub>b,i</sub> = F<sub>i</sub> + C·P<sub>i</sub> (selama belum memisah).</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung Σy<sub>j</sub>² untuk semua baut dari garis pivot (ingat: jika ada 2 baut per baris, kalikan 2). 2) Hitung P<sub>maks</sub> pada baris terjauh y<sub>maks</sub>. 3) Cek pemisahan P<sub>maks</sub> < F<sub>i</sub>/(1 − C) dan luluh F<sub>b,maks</sub> = F<sub>i</sub> + C·P<sub>maks</sub>.</p><h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 12.A (4 baut: 2 baut di y<sub>1</sub> = 40 mm, 2 baut di y<sub>2</sub> = 200 mm; M = 4.500.000 N·mm): Σy<sub>j</sub>² = 2 × (40²) + 2 × (200²) = 3.200 + 80.000 = 83.200 mm². Gaya tarik eksternal di tiap baut baris atas adalah P<sub>2</sub> = (4.500.000 × 200) / 83.200 = 10.817 N ≈ 10,82 kN, sedangkan di baris bawah hanya P<sub>1</sub> = 2,16 kN! Jika baut memiliki F<sub>i</sub> = 30 kN dan C = 0,20, maka F<sub>b,2</sub> = 30 + 0,20 × 10,82 = 32,16 kN dan n<sub>0</sub> = 30 / (0,80 × 10,82) = 3,47 (aman, tidak menganga). Latihan: Hitung P<sub>2</sub> jika jarak y<sub>2</sub> diperbesar menjadi 280 mm.</p><h4>Batas Cakupan</h4><p>Efek fleksibilitas flensa tipis (prying action) dibahas di Subbab C.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 18.</p><h4>Kesalahan umum</h4><p>Lupa mengalikan jumlah baut pada setiap baris saat menghitung Σy<sub>j</sub>² sehingga beban baut baris atas terhitung dua kali lipat.</p>
+</details>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut; Konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur; Batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain; Desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>C. Efek Pengungkit Flensa Lentur (Prying Action) dan Cara Menghindarinya</h3></summary>
+<p><strong>Catatan:</strong> Mengenali bahaya gaya ungkit tambahan Q akibat kelenturan pelat flensa tipis.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan mekanisme prying action (gaya ungkit Q di ujung flensa), menghitung estimasi kenaikan gaya baut F<sub>b</sub> = F<sub>i</sub> + C·(P + Q), serta merancang rusuk pengaku untuk menghilangkannya.</p><h4>Poin bahasan</h4><p>Mekanisme prying: pelat T-stub/flensa tipis melengkung, ujung luarnya menekan dinding menciptakan gaya reaksi Q; Kesetimbangan tuas: F<sub>baut</sub> = P + Q (Q dapat menambah beban tarik baut 20–40%!).</p><h4>Definisi &amp; notasi</h4><p>Ketika flensa tipis melengkung di bawah tarikan P pada lengan b terhadap sumbu baut, ujung flensa sepanjang a dari sumbu baut menekan dinding dengan gaya ungkit Q ≈ P·(b/a) pada kasus flensa sangat lentur, menaikkan tarikan eksternal baut menjadi P + Q.</p><h4>Rumus &amp; prosedur</h4><p>1) Periksa rasio ketebalan flensa terhadap diameter baut dan jarak b. 2) Jika t < 1,2d dan b > 1,5d, waspadai prying action. 3) Tambahkan gusset pengaku atau tebalkan pelat flensa sehingga pelat cukup kaku untuk mengeliminasi Q.</p><h4>Contoh &amp; latihan</h4><p>Braket T-stub memakai pelat tebal hanya 8 mm dengan baut M12 berjarak b = 45 mm dari pelat badan (web) dan a = 25 mm ke tepi luar. Saat tarikan per baut P = 18 kN bekerja, pelat 8 mm melengkung dan menekan tepi luar sehingga timbul gaya ungkit Q ≈ 6 kN (total beban eksternal ke baut naik 33% menjadi 24 kN!). Menebalkan flensa menjadi 16 mm plus rusuk pengaku menekan Q di bawah 5%. Latihan: Jelaskan mengapa mendekatkan posisi baut ke web (mengecilkan b) mengurangi prying action.</p><h4>Batas Cakupan</h4><p>Rumus empiris lengkap AISC Manual / VDI 2230 untuk perhitungan persis Q pada T-stub dibahas di literatur struktur baja lanjutan.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 18; VDI 2230-1 (2015), Pasal 5.2.3 (Eccentrically clamped and loaded joints).</p><h4>Kesalahan umum</h4><p>Memasang flensa tipis dengan jarak baut terlalu jauh dari badan braket sehingga prying action melipatgandakan tegangan baut tanpa terdeteksi rumus dasar.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut</h3></summary>
+<details>
+<summary><h3>D. Pemeriksaan Kombinasi Geser Vertikal dan Tarik Guling pada Baut Baris Atas</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi kelayakan baut teratas yang memikul P_maks dan beban geser V sekaligus.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengevaluasi baut baris paling atas di bawah aksi simultan tarik guling P<sub>maks</sub> dan geser vertikal V/N menggunakan metode friction-grip maupun tipe tumpu.</p><h4>Poin bahasan</h4><p>Beban pada baut baris atas: tarik P<sub>maks</sub> + geser V/N; Pengecekan friction-grip: V/N ≤ μ<sub>s</sub> · [F<sub>i,min</sub> − (1 − C)·P<sub>maks</sub>].</p><h4>Definisi &amp; notasi</h4><p>Pada sambungan braket dinding ber-pra-beban (friction-grip), baut baris atas paling kritis terhadap selip karena gaya apit sisanya paling kecil: F<sub>m,atas</sub> = F<sub>i,min</sub> − (1 − C)·P<sub>maks</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung P<sub>maks</sub> pada baris baut teratas dan gaya geser per baut V/N. 2) Jika memakai friction-grip, cek total kapasitas gesek seluruh baut Σ(μ<sub>s</sub>·F<sub>m,i</sub>) ≥ V. 3) Jika tidak cukup, tambahkan shear lug di dasar braket agar V ditahan tumpuan baja langsung.</p><h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 12.B (V = 15 kN, 4 baut, P<sub>2</sub> = 10,82 kN, P<sub>1</sub> = 2,16 kN, F<sub>i,min</sub> = 24 kN, C = 0,20, μ<sub>s</sub> = 0,30). Gaya apit sisa baris atas F<sub>m,2</sub> = 24 − 0,80 × 10,82 = 15,34 kN; baris bawah F<sub>m,1</sub> = 24 − 0,80 × 2,16 = 22,27 kN. Total gaya normal tersisa = 2(15,34 + 22,27) = 75,22 kN → kapasitas anti-selip V<sub>slip</sub> = 0,30 × 75,22 = 22,57 kN > 15 kN (n<sub>slip</sub> = 1,50, aman!). Latihan: Berapa V<sub>slip</sub> jika gaya V bekerja ke bawah namun baut hanya mengandalkan tipe tumpu?</p><h4>Batas Cakupan</h4><p>Desain pengelasan shear lug ke kolom baja dibahas pada Buku 03.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 18 & Bab 19; Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-12.</p><h4>Kesalahan umum</h4><p>Mengabaikan efek pelepasan gaya apit di baris baut atas saat memeriksa tahanan selip geser braket dinding.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>E. Perancangan Braket Penahan Momen Dua Arah dan Optimasi Jarak Baris Baut</h3></summary>
+<p><strong>Catatan:</strong> Menentukan dimensi pelat braket dan posisi baut agar efisien melawan guling.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang pola baut untuk momen guling dua sumbu (M<sub>x</sub> dan M<sub>y</sub>) serta menempatkan baut di zona efektif agar beban guling per baut minimum.</p><h4>Poin bahasan</h4><p>Superposisi momen guling dua arah (M<sub>x</sub> terhadap tepi horizontal, M<sub>y</sub> terhadap tepi vertikal); Aturan desain: memaksimalkan jarak y<sub>maks</sub> baris atas ke pivot tepi bawah.</p><h4>Definisi &amp; notasi</h4><p>Karena P<sub>maks</sub> berbanding terbalik dengan Σy<sub>j</sub>², menambah jarak baris baut teratas ke tepi pivot sebesar 50% menurunkan gaya tarik baut akibat momen guling hingga ~33–45% dengan ukuran baut yang sama.</p><h4>Rumus &amp; prosedur</h4><p>1) Perbesar tinggi pelat braket ke atas sejauh diizinkan ruang konstruksi. 2) Konsentrasikan baut di zona atas (menjauhi pivot bawah). 3) Jika ada momen guling dua arah, cek baut sudut terjauh terhadap kedua tepi pivot.</p><h4>Contoh &amp; latihan</h4><p>Pada contoh Bab 12.B (M = 4,5 kN·m, y<sub>1</sub> = 40 mm, y<sub>2</sub> = 200 mm → P<sub>2</sub> = 10,82 kN), jika tinggi braket ditambah 80 mm sehingga baris atas digeser ke y<sub>2</sub> = 280 mm, maka Σy<sub>j</sub>² naik ke 2(40²) + 2(280²) = 160.000 mm², dan P<sub>2</sub> turun menjadi (4.500.000 × 280) / 160.000 = 7,88 kN (−27% beban tarik baut!). Latihan: Jelaskan mengapa meletakkan 2 baut tambahan di y = 280 mm jauh lebih efektif daripada menaruhnya di y = 120 mm.</p><h4>Batas Cakupan</h4><p>Analisis tekuk pelat braket di sekitar gusset dibahas di cabang Kekuatan Material.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 20 §20-3; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 18.</p><h4>Kesalahan umum</h4><p>Menempatkan seluruh baut terlalu rapat di tengah tinggi pelat braket sehingga lengan momen penahan guling sangat pendek dan baut atas kelebihan beban.</p>
+</details>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut secara tepat dalam rangkaian pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h2>Bab 13: Pengantar Ketahanan Beban Berulang pada Sambungan Baut</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan secara terfokus bagaimana pra-beban F_i dan kekakuan C mengendalikan amplitudo tegangan bolak-balik pada baut tanpa menurunkan teori fatik umum.</p>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
+<details>
+<summary><h3>A. Amplitudo Tegangan Bolak-Balik (σ_a) dan Tegangan Rata-Rata (σ_m) pada Baut Ber-Pra-Beban</h3></summary>
+<p><strong>Catatan:</strong> Menghitung komponen tegangan siklik akibat beban tarik eksternal berfluktuasi 0 hingga P_maks.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung σ<sub>a</sub> = C·(P<sub>maks</sub> − P<sub>min</sub>)/(2·A<sub>t</sub>) dan σ<sub>m</sub> = F<sub>i</sub>/A<sub>t</sub> + C·(P<sub>maks</sub> + P<sub>min</sub>)/(2·A<sub>t</sub>).</p><h4>Poin bahasan</h4><p>Beban berfluktuasi dari P<sub>min</sub> = 0 hingga P<sub>maks</sub>; Mengapa C yang kecil (~0,15–0,20) menekan σ<sub>a</sub> menjadi seperlima beban luar.</p><h4>Definisi &amp; notasi</h4><p>Untuk beban tarik berulang 0 hingga P, amplitudo tegangan baut adalah σ<sub>a</sub> = (C·P)/(2·A<sub>t</sub>) dan tegangan rata-ratanya σ<sub>m</sub> = F<sub>i</sub>/A<sub>t</sub> + (C·P)/(2·A<sub>t</sub>) = σ<sub>i</sub> + σ<sub>a</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung ΔF<sub>b</sub> = C·(P<sub>maks</sub> − P<sub>min</sub>). 2) Hitung σ<sub>a</sub> = ΔF<sub>b</sub>/(2·A<sub>t</sub>). 3) Hitung σ<sub>m</sub> = σ<sub>i</sub> + σ<sub>a</sub> untuk evaluasi batas ketahanan lelah.</p><h4>Contoh &amp; latihan</h4><p>Baut M12 (A<sub>t</sub> = 84,3 mm²) dengan F<sub>i</sub> = 40 kN (σ<sub>i</sub> = 474,5 MPa) dan C = 0,20 memikul beban tarik berulang P = 0–25 kN. Amplitudo gaya baut F<sub>a</sub> = 0,20 × 25 / 2 = 2,5 kN → σ<sub>a</sub> = 2.500 / 84,3 = 29,7 MPa, dan σ<sub>m</sub> = 474,5 + 29,7 = 504,2 MPa. Tanpa pra-beban (F<sub>i</sub> = 0, C = 1), σ<sub>a</sub> melonjak ke 148,3 MPa (5× lebih besar!). Latihan: Hitung σ<sub>a</sub> jika C naik menjadi 0,40.</p><h4>Batas Cakupan</h4><p>Penurunan kurva S-N, diagram Haigh, dan teori kumulatif Miner dibahas di buku Teori Kegagalan.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-11 Pers. (8-35) s.d. (8-37); VDI 2230-1 (2015), Pasal 5.5.2.</p><h4>Kesalahan umum</h4><p>Menganggap pra-beban tinggi merugikan umur lelah karena menaikkan σ<sub>m</sub>, lalu menurunkan F<sub>i</sub> sehingga pelat memisah dan σ<sub>a</sub> melonjak fatal.</p>
+</details>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+<details>
+<summary><h3>B. Batas Ketahanan Lelah Baut (S_e) dan Efek Proses Pembentukan Ulir (Rolled vs Cut)</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan ketahanan lelah ulir gulung (roll-threaded) dan ulir potong (cut-threaded).</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih nilai batas ketahanan lelah terkoreksi S<sub>e</sub> dan faktor konsentrasi tegangan fatik K<sub>f</sub> dari tabel Shigley §8-11.</p><h4>Poin bahasan</h4><p>Tabel Shigley 8-16 & 8-17: K<sub>f</sub> = 3,0 (rolled) vs 3,8 (cut) untuk baut kelas 8.8–10.9; Nilai S<sub>e</sub> baku baut metrik berulir gulung: ~129 MPa (kelas 8.8) hingga ~162 MPa (kelas 10.9).</p><h4>Definisi &amp; notasi</h4><p>Menurut Shigley Tabel 8-17 (sudah memperhitungkan K<sub>f</sub>), batas ketahanan lelah penuh pada R = −1 untuk baut rolled-thread kelas 8.8 adalah S<sub>e</sub> = 129 MPa, kelas 9.8 adalah 140 MPa, dan kelas 10.9 adalah 162 MPa.</p><h4>Rumus &amp; prosedur</h4><p>1) Pastikan spesifikasi gambar menuntut ulir gulung (rolled thread). 2) Ambil S<sub>e</sub> dari Tabel Shigley 8-17 (atau σ<sub>ASV</sub> VDI 2230). 3) Hindari pengelasan atau takik tambahan di tangkai baut.</p><h4>Contoh &amp; latihan</h4><p>Sebuah baut M12 kelas 8.8 rolled-thread memiliki S<sub>e</sub> = 129 MPa (sudah mencakup faktor takik K<sub>f</sub> = 3,0). Jika bengkel menggantinya dengan batang berulir bubut (cut-thread), K<sub>f</sub> naik ke 3,8 sehingga S<sub>e</sub> efektif turun menjadi 129 × (3,0/3,8) = 101,8 MPa (−21% kapasitas siklik!). Latihan: Sebutkan alasan metalurgi mengapa thread rolling pasca-heat-treatment lebih tahan lelah.</p><h4>Batas Cakupan</h4><p>Perhitungan koreksi faktor suhu ekstrem atau korosi air laut dirujuk ke literatur fatik material.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-11 Tabel 8-16 & 8-17; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 15.</p><h4>Kesalahan umum</h4><p>Memesan baut khusus dari batang as yang dibubut ulirnya (cut thread) untuk sambungan batang hubung mesin berkecepatan tinggi.</p>
+</details>
 
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+<details>
+<summary><h3>C. Pemeriksaan Keamanan Lelah Praktis dengan Kriteria Goodman Modifikasi</h3></summary>
+<p><strong>Catatan:</strong> Menghitung faktor keamanan lelah baut n_f pada sambungan ber-pra-beban.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung faktor keamanan lelah n<sub>f</sub> menggunakan persamaan Goodman untuk sambungan ber-pra-beban konstan (Shigley Pers. 8-38).</p><h4>Poin bahasan</h4><p>Persamaan Goodman baut ber-pra-beban: n<sub>f</sub> = [S<sub>e</sub>·(S<sub>ut</sub> − σ<sub>i</sub>)] / [σ<sub>a</sub>·(S<sub>ut</sub> + S<sub>e</sub>)]; Syarat keberlakuan: pelat tidak memisah (σ<sub>i</sub> terjaga) dan beban berawal dari 0.</p><h4>Definisi &amp; notasi</h4><p>Untuk beban siklik 0 hingga P dengan pra-beban awal σ<sub>i</sub> = F<sub>i</sub>/A<sub>t</sub>, faktor keamanan Goodman (garis beban dari titik (σ<sub>i</sub>, 0) bergradien 1) adalah n<sub>f</sub> = [S<sub>e</sub>·(S<sub>ut</sub> − σ<sub>i</sub>)] / [σ<sub>a</sub>·(S<sub>ut</sub> + S<sub>e</sub>)].</p><h4>Rumus &amp; prosedur</h4><p>1) Ambil S<sub>e</sub> (Tabel 8-17) dan S<sub>ut</sub> dari ISO 898-1. 2) Hitung σ<sub>i</sub> dan σ<sub>a</sub>. 3) Hitung n<sub>f</sub>; jika n<sub>f</sub> < 1,5, turunkan C (perpanjang baut) atau naikkan diameter/kelas baut.</p><h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 13.A (M12 kelas 8.8: S<sub>ut</sub> = 800 MPa, S<sub>e</sub> = 129 MPa, σ<sub>i</sub> = 474,5 MPa, σ<sub>a</sub> = 29,7 MPa). n<sub>f</sub> = [129 × (800 − 474,5)] / [29,7 × (800 + 129)] = (129 × 325,5) / (29,7 × 929) = 41.990 / 27.591 = 1,52 (memenuhi umur tak hingga!). Latihan: Hitung n<sub>f</sub> jika C ditekan ke 0,15 (σ<sub>a</sub> = 22,3 MPa).</p><h4>Batas Cakupan</h4><p>Kriteria Gerber dan ASME-elliptic memberikan n<sub>f</sub> sedikit lebih tinggi tetapi Goodman menjadi standar konservatif desain.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-11 Pers. (8-38) & Contoh 8-6; Norton (2020), Machine Design: An Integrated Approach, Ed. 6, ISBN 978-0-13-520439-9, Bab 15.</p><h4>Kesalahan umum</h4><p>Menggunakan persamaan Goodman berpusat di titik asal (0,0) alih-alih garis beban dari (σ<sub>i</sub>, 0) sehingga nilai n<sub>f</sub> salah kaprah.</p>
+</details>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+<details>
+<summary><h3>D. Baut Pinggang Ramping (Waisted-Shank Bolt) dan Lengan Penjepit (Sleeve) untuk Menekan C</h3></summary>
+<p><strong>Catatan:</strong> Memodifikasi geometri tangkai baut untuk meningkatkan kelenturan aksial.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang baut pinggang ramping (reduced-shank) dengan diameter tangkai ~0,9·d<sub>3</sub> atau menambah sleeve guna menurunkan C dan menaikkan umur lelah.</p><h4>Poin bahasan</h4><p>Prinsip menurunkan k<sub>b</sub>: memperkecil luas tangkai polos ke ~0,8·A<sub>t</sub> (diameter ~0,9·d<sub>3</sub>); Penambahan spacer/sleeve kaku di bawah kepala baut untuk memperpanjang l.</p><h4>Definisi &amp; notasi</h4><p>Membubut tangkai polos baut hingga berdiameter d<sub>w</sub> ≈ 0,9·d<sub>3</sub> menurunkan kekakuan baut k<sub>b</sub> sebesar 25–35% dan menaikkan energi regangan elastisnya tanpa mengurangi kapasitas tarik (karena luas kritis tetap A<sub>t</sub>).</p><h4>Rumus &amp; prosedur</h4><p>1) Cek apakah ruang memungkinkan pemasangan sleeve/spacer atau baut pinggang ramping. 2) Rancang diameter pinggang d<sub>w</sub> ≈ 0,9·d<sub>3</sub> dengan fillet transisi R ≥ 0,2d. 3) Hitung ulang k<sub>b</sub>, C, dan n<sub>f</sub>.</p><h4>Contoh &amp; latihan</h4><p>Baut M16 (d<sub>3</sub> = 13,55 mm, A<sub>t</sub> = 157 mm²) memiliki tangkai polos standar d = 16 mm (A<sub>d</sub> = 201,1 mm²). Jika tangkai sepanjang 50 mm dirampingkan ke d<sub>w</sub> = 12,2 mm (A<sub>w</sub> = 116,9 mm² < A<sub>t</sub>? Tunggu: untuk menjaga kapasitas tarik tetap di A<sub>t</sub> = 157 mm², d<sub>w</sub> minimal √(4×157/π) = 14,14 mm, atau 12,2 mm hanya pada material dirombak khusus; dengan d<sub>w</sub> = 14,2 mm, A<sub>w</sub> = 158,4 mm² ≥ A<sub>t</sub>!), kekakuan tangkai turun 21% dan tahanan terhadap beban kejut meningkat nyata. Latihan: Hitung penurunan k<sub>b</sub> jika l ditambah sleeve 30 mm.</p><h4>Batas Cakupan</h4><p>Analisis beban impak aksial tinggi di luar cakupan sambungan kuasi-statik.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 15; VDI 2230-1 (2015), Pasal 5.1.1 (Reduced-shank bolts).</p><h4>Kesalahan umum</h4><p>Merampingkan tangkai baut terlalu tipis (A<sub>w</sub> < A<sub>t</sub>) tanpa menjaga transisi fillet sehingga baut malah patah di tangkai polos.</p>
+</details>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut meletakkan bekal bagi seluruh rangkaian pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Ke depan, hasilnya diteruskan ke "Konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur secara tepat dalam rangkaian pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai konsentrasi tegangan tinggi di akar ulir pertama — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok konsentrasi tegangan tinggi di akar ulir pertama dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan</li>
-    <li>Pokok peralihan batang-kepala pada subbab ini</li>
-    <li>Pokok dan muka mur pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — konsentrasi tegangan tinggi di akar ulir pertama; peralihan batang-kepala; dan muka mur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan yang memuat konsentrasi tegangan tinggi di akar ulir pertama: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada konsentrasi tegangan tinggi di akar ulir pertama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran kekakuan apitan tinggi dalam mengecilkan amplitudo tegangan bolak-balik baut" sebagai bekal masuk; tanpa bekal itu, konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain secara tepat dalam rangkaian pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain) diurai lebih dulu, sebab kekeliruan pada pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan yang memuat batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor keamanan = tegangan maksimum dibagi tegangan izin diterapkan pada batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Konsentrasi tegangan tinggi di akar ulir pertama, peralihan batang-kepala, dan muka mur" sebagai bekal masuk; tanpa bekal itu, batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal secara tepat dalam rangkaian pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan</li>
-    <li>Pokok termal pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (desain baut pinggang ramping atau waisted shank bolt untuk beban kejut; termal) diurai lebih dulu, sebab kekeliruan pada pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan diambil kasus yang memuat desain baut pinggang ramping atau waisted shank bolt untuk beban kejut, lalu desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas amplitudo tegangan izin praktis untuk kelas baut standar menurut pedoman desain" sebagai bekal masuk; tanpa bekal itu, desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut secara tepat dalam rangkaian pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan diambil kasus yang memuat bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut, lalu bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Desain baut pinggang ramping atau waisted shank bolt untuk beban kejut dan termal" sebagai bekal masuk; tanpa bekal itu, bahaya kehilangan pra-beban terhadap lonjakan drastis amplitudo beban pada baut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan untuk dipakai pada bab berikutnya, "Mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengantar Ketahanan Beban Berulang pada Sambungan Baut Tanpa Menurunkan Teori Kelelahan dengan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Lokasi Kritis Patah Lelah dan Praktik Perakitan Pencegah Kegagalan Lelah</h3></summary>
+<p><strong>Catatan:</strong> Mengidentifikasi tiga titik rawan patah lelah pada baut serta langkah pencegahannya.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memetakan tiga titik patah lelah utama (ulir pertama di muka mur, ujung habis ulir runout, dan fillet bawah kepala) beserta desain pencegahannya.</p><h4>Poin bahasan</h4><p>Titik 1 (~65% kasus): ulir pertama yang masuk ke mur; Titik 2 (~20% kasus): akhir ulir (thread runout) di perbatasan tangkai polos.</p><h4>Definisi &amp; notasi</h4><p>Sebanyak ~65% patah lelah terjadi di ulir pertama muka mur, ~20% di akhir ulir (thread runout), dan ~15% di fillet bawah kepala. Kemiringan bidang tumpu sebesar 2° saja dapat memicu tegangan lentur tambahan lebih dari 100 MPa.</p><h4>Rumus &amp; prosedur</h4><p>1) Pastikan permukaan tumpu kepala dan mur tegak lurus sumbu lubang (spotface pada permukaan cor). 2) Gunakan ring spherical atau chamfer pelindung fillet bawah kepala. 3) Jaga pra-beban F<sub>i</sub> tetap tinggi agar sambungan tidak pernah memisah.</p><h4>Contoh &amp; latihan</h4><p>Baut pengikat kaki motor bergetar patah di bawah kepala setelah 3 juta siklus karena duduk di permukaan rangka cor kasar yang miring 3°. Penambahan spotface Ø32 mm tegak lurus lubang plus F<sub>i</sub> = 0,75·F<sub>p</sub> menghilangkan momen lentur parasit dan menghentikan kegagalan lelah. Latihan: Mengapa baut tidak boleh dikencangkan hingga akhir ulir menumpu langsung pada pelat jepitan?</p><h4>Batas Cakupan</h4><p>Inspeksi retak non-destruktif (MPI/ultrasonik) merupakan prosedur pemeliharaan lapangan.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 15; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10.</p><h4>Kesalahan umum</h4><p>Memasang baut di atas flensa cor yang tidak di-spotface sehingga kepala baut menumpu miring di satu sisi dan mengalami tekuk bolak-balik.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</h2></summary>
+<p><strong>Catatan:</strong> Memahami fisika pelonggaran akibat getaran transversal maupun relaksasi non-rotasional.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket; Mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka; Evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon; Cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Fisika Pelonggaran Sendiri (Self-Loosening) Akibat Pergeseran Transversal</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan teori Junker tentang bagaimana getaran tegak lurus sumbu memutar mundur mur.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan mengapa getaran transversal jauh lebih berbahaya daripada getaran aksial dan bagaimana gaya gesek nol sementara memicu putaran kendur.</p><h4>Poin bahasan</h4><p>Dua fase hilang pra-beban: relaksasi non-rotasional (embedment) vs pelonggaran rotasional; Mekanisme Junker (1969): geseran bolak-balik antar-pelat melebihi gaya gesek di bawah kepala dan ulir.</p><h4>Definisi &amp; notasi</h4><p>Menurut teori Junker, pelonggaran rotasional terjadi bila gaya geser siklik transversal V<sub>siklik</sub> melampaui tahanan gesek statik antarmuka (V<sub>siklik</sub> > μ<sub>s</sub>·F<sub>i</sub>), menyebabkan selip mikro berulang yang menihilkan gesekan ulir sesaat sehingga komponen F<sub>i</sub>·tan(λ) memutar mundur mur.</p><h4>Rumus &amp; prosedur</h4><p>1) Periksa arah getaran mesin (aksial atau transversal). 2) Pastikan pra-beban F<sub>i,min</sub> cukup besar agar V<sub>siklik</sub> < μ<sub>s</sub>·F<sub>i,min</sub>. 3) Tambahkan pengunci mekanis atau kimia bila selip mikro tak terhindarkan.</p><h4>Contoh &amp; latihan</h4><p>Sambungan braket mesin getar menerima beban geser siklik transversal ±8 kN dengan 2 baut M10 (μ<sub>s</sub> = 0,25). Jika F<sub>i,min</sub> hanya 15 kN/baut, tahanan gesek total = 0,25 × 30 = 7,5 kN < 8 kN → terjadi selip mikro setiap siklus dan mur terlepas dalam beberapa ribu siklus (uji Junker). Menaikkan baut ke M12 kelas 8.8 (F<sub>i,min</sub> = 32 kN/baut → tahanan 16 kN) menghentikan selip sama sekali! Latihan: Mengapa getaran aksial murni jarang memutar lepas mur dibanding getaran transversal?</p><h4>Batas Cakupan</h4><p>Pengujian bangku uji getaran Junker mengikuti standar DIN 65151 / ISO 16130.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 14; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.8.</p><h4>Kesalahan umum</h4><p>Menganggap baut sudah aman dari getaran hanya karena memakai ulir halus tanpa menjaga pra-beban di atas ambang anti-selip transversal.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket</h3></summary>
+<details>
+<summary><h3>B. Keterbatasan Ring Per (Split Lock Washer) dan Ring Bintang Menurut Uji Getaran</h3></summary>
+<p><strong>Catatan:</strong> Membongkar mitos ring per konvensional (DIN 127) pada baut kekuatan tinggi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan mengapa ring per heliks standar (split washer) tidak efektif mencegah pelonggaran pada baut kelas ≥ 8.8 dan justru dapat mempercepat hilangnya pra-beban.</p><h4>Poin bahasan</h4><p>Uji Junker DIN 65151: ring per heliks DIN 127 kehilangan pra-beban hampir secepat baut polos; Alasan mekanis: pada pra-beban baut 8.8, ring per sudah tertekan rata total seperti pelat biasa.</p><h4>Definisi &amp; notasi</h4><p>Ring per heliks (DIN 127) rata sepenuhnya pada gaya tekan hanya ~5–15% dari pra-beban baut kelas 8.8, sehingga tidak memberi gaya pegas aksial berarti saat baut sudah kencang dan tidak mengunci rotasi di bawah getaran transversal.</p><h4>Rumus &amp; prosedur</h4><p>1) Hapus penggunaan split lock washer DIN 127 pada semua sambungan baut struktural dan mesin bergetar (kelas 8.8/10.9/12.9). 2) Ganti dengan ring datar keras + pengunci tervalidasi (wedge-locking, mur pengunci, atau threadlocker).</p><h4>Contoh &amp; latihan</h4><p>Pada sambungan dudukan motor 15 kW, pemakaian ring per DIN 127 di bawah kepala baut M12 kelas 8.8 justru memotong alur di permukaan pelat cat, menyebabkan hilangnya 18% pra-beban akibat embedment dalam minggu pertama. Menggantinya dengan ring datar keras + mur pengunci nilon atau wedge-locking mempertahankan >95% pra-beban. Latihan: Jelaskan perbedaan efek ring per pada sekrup kecil M4 vs baut struktural M16.</p><h4>Batas Cakupan</h4><p>Standar DIN 127 bahkan telah ditarik dari katalog wajib pengikat kritis oleh berbagai badan standar otomotif dan dirgantara.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 14; Junker & DIN 65151 (pengujian getaran elemen pengunci).</p><h4>Kesalahan umum</h4><p>Mengandalkan ring per belah (split washer) sebagai pengaman utama pada baut kelas 10.9 di lingkungan mesin bergetar tinggi.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Ring Pengunci Baji (Wedge-Locking / Nord-Lock) dan Mur Ganda (Jam Nut)</h3></summary>
+<p><strong>Catatan:</strong> Memahami mekanisme penguncian geometris berbasis sudut baji dan efek penjamuan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan prinsip kerja ring pengunci baji (α<sub>baji</sub> > λ<sub>ulir</sub>) serta urutan pemasangan yang benar pada konfigurasi mur ganda (jam nut).</p><h4>Poin bahasan</h4><p>Prinsip wedge-locking: dua ring bergerigi di sisi luar dan memiliki sudut cam α<sub>baji</sub> > sudut heliks ulir λ di sisi dalam; Mengapa setiap upaya mur berputar kendur justru menaikkan tegangan tarik baut dan mengunci diri.</p><h4>Definisi &amp; notasi</h4><p>Pada ring pengunci baji sepasang, sudut lereng cam antar-ring (α<sub>baji</sub>) dibuat lebih besar daripada sudut heliks ulir (λ). Jika mur berupaya memutar mundur, gerigi luar mengunci di pelat dan cam saling naik sehingga jarak aksial bertambah — baut tertarik makin kencang sehingga mustahil mengendur sendiri.</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih ring wedge-locking untuk baut kelas 8.8–12.9 pada getaran transversal ekstrem (pelat harus lebih lunak dari kekerasan gerigi ring). 2) Untuk jam nut, pasang mur tipis terlebih dahulu ke ~25–50% torsi, lalu kencangkan mur tebal penuh di atasnya sambil menahan mur tipis dengan kunci kedua.</p><h4>Contoh &amp; latihan</h4><p>Pada poros berulir M20×2,5 (d<sub>p</sub> = 18,376 mm), sudut heliks λ = arctan(2,5/(π×18,376)) = 2,48°. Ring wedge-locking dengan sudut cam α<sub>baji</sub> = 8° (> 2,48°) menjamin setiap rotasi kendur 1° menaikkan regangan aksial alih-alih melonggarkan. Untuk jam nut M20, mur tipis (tebal 10 mm) dikunci di bawah ke 80 N·m, lalu mur standar (tebal 18 mm) dikencangkan di atasnya hingga 350 N·m sambil menahan mur bawah. Latihan: Mengapa mur tebal harus berada di posisi luar pada konfigurasi jam nut?</p><h4>Batas Cakupan</h4><p>Tidak membahas desain pin pengunci pesawat (castle nut + cotter pin) secara mendetail selain sebagai opsi penguncian positif.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 14; Norton (2020), Machine Design: An Integrated Approach, Ed. 6, ISBN 978-0-13-520439-9, Bab 15.</p><h4>Kesalahan umum</h4><p>Memasang mur tipis (jam nut) di posisi paling luar di atas mur standar sehingga mur tipis memikul beban tarikan penuh saat dikunci dan ulirnya melucut.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket secara tepat dalam rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kehilangan pra-beban non-rotasi akibat perataan asperitas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Mur Pengunci Nilon (Nyloc), Mur Logam Terdeformasi (Prevailing Torque), dan Mur Mahkota</h3></summary>
+<p><strong>Catatan:</strong> Memilih jenis mur pengunci berdasarkan suhu operasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan mur sisipan nilon (DIN 985/ISO 10511), mur logam elips (all-metal prevailing torque), dan mur mahkota berpena belah (slotted nut + cotter pin).</p><h4>Poin bahasan</h4><p>Mur sisipan nilon (ISO 7040/10511): batas suhu ≤ 120 °C, torsi gesek konstan, dapat dipakai ulang ~5×; Mur logam elips/terbelah (ISO 7042): tahan suhu hingga 300 °C+, risiko aus ulir baut saat bongkar.</p><h4>Definisi &amp; notasi</h4><p>Mur pengunci tipe gesekan (prevailing-torque nut) memerlukan torsi putar bebas T<sub>prev</sub> bahkan sebelum menyentuh pelat; oleh karena itu torsi kunci akhir wajib dinaikkan menjadi T<sub>akhir</sub> = T<sub>target</sub> + T<sub>prev</sub> agar pra-beban tidak kurang.</p><h4>Rumus &amp; prosedur</h4><p>1) Cek suhu operasi (< 120 °C → Nyloc; > 120 °C → all-metal locknut atau castle nut). 2) Ukur T<sub>prev</sub> sebelum mur duduk, lalu tambahkan ke spesifikasi torsi target. 3) Untuk sumbu roda/clevis berputar, utamakan mur mahkota + pena belah.</p><h4>Contoh &amp; latihan</h4><p>Sebuah baut M12 kelas 8.8 dengan target torsi pengencangan T<sub>target</sub> = 85 N·m memakai mur Nyloc yang memiliki torsi gesek sisipan terukur T<sub>prev</sub> = 7 N·m. Jika kunci disetel 85 N·m, torsi efektif pembuat pra-beban hanya 78 N·m (−8,2% pra-beban). Kunci harus disetel 85 + 7 = 92 N·m (atau memakai nilai T<sub>prev</sub> terukur tepat sebelum dudukan). Latihan: Mengapa mur Nyloc tidak boleh dipakai di dekat knalpot bersuhu 220 °C?</p><h4>Batas Cakupan</h4><p>Batas keausan ulir saat pemakaian ulang mengacu pada standar ISO 2320.</p><h4>Keterkaitan</h4><p>ISO 2320 (Fasteners — Prevailing torque type steel nuts — Mechanical and performance properties); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 14.</p><h4>Kesalahan umum</h4><p>Memasang mur Nyloc tanpa menambahkan T<sub>prev</sub> ke torsi akhir atau memakainya di area bersuhu di atas 120 °C sehingga cincin nilon meleleh.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kehilangan pra-beban non-rotasi akibat perataan asperitas dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</li>
-    <li>Pokok rayapan pelapis pada subbab ini</li>
-    <li>Pokok dan susut gasket pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (kehilangan pra-beban non-rotasi akibat perataan asperitas; rayapan pelapis; dan susut gasket) diurai lebih dulu, sebab kekeliruan pada mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir diambil kasus yang memuat kehilangan pra-beban non-rotasi akibat perataan asperitas, lalu kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kehilangan pra-beban non-rotasi akibat perataan asperitas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket meletakkan bekal bagi seluruh rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Ke depan, hasilnya diteruskan ke "Mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka secara tepat dalam rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka) diurai lebih dulu, sebab kekeliruan pada mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir yang memuat mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kehilangan pra-beban non-rotasi akibat perataan asperitas, rayapan pelapis, dan susut gasket" sebagai bekal masuk; tanpa bekal itu, mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sambungan baut dapat dibongkar pasang, bukan sambungan tetap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon secara tepat dalam rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi kritis ring pegas belah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok evaluasi kritis ring pegas belah dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</li>
-    <li>Pokok mur ganda jam nut pada subbab ini</li>
-    <li>Pokok dan mur sisipan nilon pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — evaluasi kritis ring pegas belah; mur ganda jam nut; dan mur sisipan nilon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi kritis ring pegas belah dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi kritis ring pegas belah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pelonggaran rotasi Junker akibat geseran melintang bolak-balik di antarmuka" sebagai bekal masuk; tanpa bekal itu, evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah secara tepat dalam rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cincin pengunci baji atau wedge-locking washer — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cincin pengunci baji atau wedge-locking washer dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</li>
-    <li>Pokok kawat pengikat pada subbab ini</li>
-    <li>Pokok dan mur mahkota berpeniti belah pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — cincin pengunci baji atau wedge-locking washer; kawat pengikat; dan mur mahkota berpeniti belah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cincin pengunci baji atau wedge-locking washer dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cincin pengunci baji atau wedge-locking washer yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Evaluasi kritis ring pegas belah, mur ganda jam nut, dan mur sisipan nilon" sebagai bekal masuk; tanpa bekal itu, cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi secara tepat dalam rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perekat pengunci ulir anaerobik kekuatan rendah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perekat pengunci ulir anaerobik kekuatan rendah dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</li>
-    <li>Pokok sedang pada subbab ini</li>
-    <li>Pokok dan tinggi pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Istilah penyusunnya — perekat pengunci ulir anaerobik kekuatan rendah; sedang; dan tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perekat pengunci ulir anaerobik kekuatan rendah dari awal sampai akhir: rumusan soal, penerapan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson pada perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perekat pengunci ulir anaerobik kekuatan rendah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cincin pengunci baji atau wedge-locking washer, kawat pengikat, dan mur mahkota berpeniti belah" sebagai bekal masuk; tanpa bekal itu, perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran secara tepat dalam rangkaian mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir diambil kasus yang memuat aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran, lalu aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perekat pengunci ulir anaerobik kekuatan rendah, sedang, dan tinggi" sebagai bekal masuk; tanpa bekal itu, aturan panjang cengkeram minimum terhadap diameter l/d guna meredam pelonggaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir untuk dipakai pada bab berikutnya, "Geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mekanisme Pelonggaran Sendiri dan Metode Penguncian Sambungan Ulir dengan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Pengunci Ulir Kimia Anaerobik (Threadlocker) dan Pelapisan Pre-Applied</h3></summary>
+<p><strong>Catatan:</strong> Memilih pengunci cair anaerobik berdasarkan kekuatan bongkar dan kebersihan permukaan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih grade threadlocker anaerobik (rendah/ungu, sedang/biru, tinggi/merah), memeriksa pengaruhnya terhadap koefisien gesek K, dan merencanakan prosedur pembongkaran.</p><h4>Poin bahasan</h4><p>Mekanisme polimerisasi anaerobik: mengeras tanpa udara dengan katalis ion logam aktif; Klasifikasi warna: Ungu (kekuatan rendah M2–M12), Biru (sedang, bisa dibongkar tangan), Merah (tinggi/permanen, butuh pemanasan ~250 °C untuk melepas).</p><h4>Definisi &amp; notasi</h4><p>Threadlocker anaerobik cair mengeras di celah antar-ulir membentuk termoset padat yang mengunci secara mekanis pada kekasaran mikro ulir sekaligus bertindak sebagai pelumas cair saat baut diputar basah (menurunkan K ke ~0,15–0,17).</p><h4>Rumus &amp; prosedur</h4><p>1) Bersihkan ulir dari oli/gemuk dengan pelarut. 2) Untuk stainless steel atau aluminium, semprotkan primer/aktivator terlebih dahulu. 3) Pilih biru (servis) atau merah (permanen), lalu sesuaikan torsi pengencangan untuk kondisi basah.</p><h4>Contoh &amp; latihan</h4><p>Baut penutup pompa M10×1,5 berbahan stainless A4-70 memerlukan penguncian tahan getaran namun tetap harus bisa dibuka saat perawatan tahunan. Digunakan threadlocker kekuatan sedang (biru) bersama primer aktivator (karena stainless pasif tidak memicu pengerasan anaerobik cepat). Torsi pengencangan diturunkan 15% dibanding kondisi kering karena sifat pelumasan cairan sebelum mengeras. Latihan: Apa yang terjadi jika threadlocker merah dipakai pada baut M6 yang memakai kunci obeng?</p><h4>Batas Cakupan</h4><p>Kekuatan geser spesifik perekat mengacu pada lembar data teknis (TDS) standar ASTM D5363.</p><h4>Keterkaitan</h4><p>Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 14; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.8.</p><h4>Kesalahan umum</h4><p>Mengoleskan threadlocker anaerobik pada baut berminyak atau pada bahan plastik/stainless tanpa primer sehingga cairan tidak pernah mengeras.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan jenis profil ulir daya (persegi.</p>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas; Profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya; Profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat; Profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Profil Ulir Persegi (Square Thread): Keunggulan Efisiensi dan Kendala Manufaktur</h3></summary>
+<p><strong>Catatan:</strong> Memahami bentuk dasar ulir daya bersudut sisi nol derajat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung diameter pitch, akar, dan kedalaman ulir persegi dari pitch p serta menjelaskan alasan mekanis dan manufaktur di balik pemakaiannya.</p><h4>Poin bahasan</h4><p>Geometri persegi: sudut profil α = 0°, kedalaman gigi h = p/2, lebar gigi p/2; Hubungan diameter: d<sub>p</sub> = d − p/2 dan d<sub>r</sub> = d − p.</p><h4>Definisi &amp; notasi</h4><p>Untuk ulir persegi dengan diameter mayor d dan pitch p: tebal dan tinggi gigi = 0,5·p, diameter pitch d<sub>p</sub> = d − 0,5·p, dan diameter minor d<sub>r</sub> = d − p. Sudut profil α = 0° menghilangkan gaya penyebar radial.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan d dan p. 2) Hitung d<sub>p</sub> = d − 0,5·p dan d<sub>r</sub> = d − p. 3) Gunakan profil persegi untuk analisis dasar atau dongkrak kecepatan rendah beban berat tanpa kompensasi backlash.</p><h4>Contoh &amp; latihan</h4><p>Dongkrak ulir persegi berdiameter mayor d = 32 mm dengan pitch p = 6 mm memiliki tinggi gigi 3 mm, diameter pitch d<sub>p</sub> = 32 − 3 = 29 mm, dan diameter akar d<sub>r</sub> = 32 − 6 = 26 mm. Luas akar batang adalah A<sub>r</sub> = (π/4)×26² = 530,9 mm². Latihan: Hitung sudut heliks λ jika ulir persegi ini dibuat tunggal (L = p = 6 mm).</p><h4>Batas Cakupan</h4><p>Pemrograman pahat bubut ulir persegi berada di cakupan Teknik Produksi.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.2–10.3.</p><h4>Kesalahan umum</h4><p>Menganggap ulir persegi selalu lebih baik daripada Acme tanpa menyadari sulitnya pemesinan massal dan ketiadaan penyesuaian keausan.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas</h3></summary>
+<details>
+<summary><h3>B. Profil Ulir Acme (ASME B1.5, 2α = 29°) dan Ulir Trapesium ISO Metrik (DIN 103, 2α = 30°)</h3></summary>
+<p><strong>Catatan:</strong> Memahami standar ulir trapesium industri yang paling umum digunakan pada mesin perkakas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung dimensi dasar profil Acme (2α = 29°) dan Trapesium DIN 103 (2α = 30°) serta menjelaskan keuntungan sisi miring terhadap pemesinan dan backlash.</p><h4>Poin bahasan</h4><p>Sudut profil: 2α = 29° (α = 14,5°) pada ASME B1.5 Acme vs 2α = 30° (α = 15°) pada DIN 103 Tr; Diameter pitch: d<sub>p</sub> = d − 0,5·p.</p><h4>Definisi &amp; notasi</h4><p>Ulir Trapesium DIN 103 (kode Tr d×p, misalnya Tr24×5) memiliki sudut profil 2α = 30° (α = 15°), tinggi profil kerja H<sub>1</sub> = 0,5·p, dan diameter pitch d<sub>p</sub> = d − 0,5·p. Pada Acme ASME B1.5, 2α = 29° (α = 14,5°).</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih ukuran standar DIN 103 (Tr) atau ASME B1.5 (Acme). 2) Hitung d<sub>p</sub> = d − 0,5·p dan d<sub>r</sub> (perhitungkan celah puncak-lembah a<sub>c</sub> = 0,25–0,5 mm pada DIN 103). 3) Pakai faktor cos α dalam perhitungan gesekan.</p><h4>Contoh &amp; latihan</h4><p>Ulir daya Tr30×6 (DIN 103, 2α = 30°, celah puncak a<sub>c</sub> = 0,5 mm): d = 30 mm, p = 6 mm, d<sub>p</sub> = 30 − 3 = 27 mm, diameter akar d<sub>3</sub> = 30 − 6 − 2(0,5) = 23 mm. Sudut α = 15° (cos 15° = 0,9659) hanya menaikkan gesekan efektif ~3,5% dibanding ulir persegi! Latihan: Bandingkan cos 14,5° (Acme) dan cos 15° (DIN 103).</p><h4>Batas Cakupan</h4><p>Toleransi khusus ulir Acme Stub untuk dinding tipis dirujuk ke ASME B1.8.</p><h4>Keterkaitan</h4><p>ASME B1.5 (Acme Screw Threads) & DIN 103-1 (ISO metric trapezoidal screw threads); Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Menggunakan sudut α = 29° atau 30° (sudut penuh 2α) ke dalam rumus cos α pada persamaan torsi ulir daya, padahal rumus memakai setengah sudut α = 14,5° atau 15°.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Profil Ulir Buttress (Gigi Gergaji) untuk Beban Aksial Berat Satu Arah</h3></summary>
+<p><strong>Catatan:</strong> Memilih ulir buttress yang menggabungkan efisiensi ulir persegi dengan kekuatan akar lebar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali aplikasi khas ulir buttress (7° sisi dorong / 45° sisi belakang) pada mesin press, ragum berat, dan katup bertekanan tinggi.</p><h4>Poin bahasan</h4><p>Profil asimetris: muka penahan beban hampir tegak lurus (7° atau 0°), muka belakang miring 45°; Kekuatan geser akar gigi jauh lebih besar dibanding persegi/trapesium.</p><h4>Definisi &amp; notasi</h4><p>Ulir buttress (ASME B1.9 / DIN 513) memadukan sudut dorong kecil (α = 7° atau 3°) dengan sudut belakang landai (45°/30°), menghasilkan dasar akar gigi yang tebal untuk ketahanan geser tinggi pada beban satu arah.</p><h4>Rumus &amp; prosedur</h4><p>1) Pastikan arah beban aksial utama selalu satu arah (misalnya mesin press ke bawah atau penahan tekanan satu sisi). 2) Periksa orientasi muka 7° agar menumpu beban (jangan terbalik!). 3) Hitung torsi angkat dengan α = 7°.</p><h4>Contoh &amp; latihan</h4><p>Sebuah dongkrak hidrolik-mekanis berulir penahan beban 150 kN ke bawah memakai ulir buttress 45°/7°. Dengan muka 7° menghadap ke atas menahan mur, cos 7° = 0,9925 sehingga kerugian gesekan akibat sudut profil hampir nol (< 1%), sementara lebar akar gigi 1,4× lebih tebal daripada ulir persegi. Latihan: Apa yang terjadi jika ulir buttress dipasang terbalik sehingga beban ditahan muka 45°?</p><h4>Batas Cakupan</h4><p>Profil buttress khusus industri perminyakan (API) berada di luar cakupan umum elemen mesin.</p><h4>Keterkaitan</h4><p>Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.2; ASME B1.9 (Buttress Inch Screw Threads).</p><h4>Kesalahan umum</h4><p>Memasang ulir buttress pada aktuator dorong-tarik dua arah berkekuatan sama sehingga beban arah balik melucuti atau mendorong mur keluar secara radial.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas secara tepat dalam rangkaian geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fungsi ulir daya pada dongkrak mekanis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Pasangan Material Poros Ulir dan Mur serta Koefisien Gesek Operasi</h3></summary>
+<p><strong>Catatan:</strong> Memilih pasangan material anti-aus dan pelumasan untuk umur pakai ulir daya.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih kombinasi material poros baja keras dengan mur perunggu/polimer teknik serta menentukan koefisien gesek μ<sub>t</sub> dan μ<sub>c</sub> yang realistis.</p><h4>Poin bahasan</h4><p>Mengapa poros baja + mur perunggu fosfor/aluminium-bronze menjadi standar industri; Prinsip komponen pengorbanan (mur lunak lebih mudah dan murah diganti daripada poros panjang).</p><h4>Definisi &amp; notasi</h4><p>Pasangan baku ulir daya adalah poros baja karbon/paduan (seperti AISI 1045/4140) dengan mur perunggu (SAE 660 / CuSn12) atau besi cor. Koefisien gesek terlumasi baja-perunggu tipikal μ = 0,10–0,15 (start awal kering/batas ~0,18).</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih poros baja dengan kekasaran permukaan ulir halus (Ra ≤ 1,6 μm). 2) Pilih mur perunggu (beban berat/kecepatan sedang) atau polimer berpelumas mandiri (beban ringan/bersih). 3) Pakai nilai μ tinggi (start-up) saat menghitung torsi motor dan nilai μ rendah saat mengecek risiko turun sendiri (self-locking)!</p><h4>Contoh &amp; latihan</h4><p>Aktuator meja angkat memakai poros Tr28×5 baja 4140 dan mur perunggu SAE 660 berpelumas gemuk litium. Perancang memakai μ<sub>maks</sub> = 0,15 untuk memilih ukuran motor agar sanggup start di kondisi dingin, dan μ<sub>min</sub> = 0,08 untuk memverifikasi bahwa meja tetap terkunci sendiri tanpa rem! Latihan: Mengapa memakai mur baja keras pada poros baja keras di ulir daya berkecepatan tinggi sangat berisiko?</p><h4>Batas Cakupan</h4><p>Laju keausan PV (tekanan × kecepatan) detail dijelaskan bersama pemeriksaan tekanan tumpu di Bab 17.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Tabel 8-5 & 8-6; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Menggunakan nilai μ tunggal untuk memeriksa torsi motor dan kondisi mengunci sendiri secara bersamaan.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok fungsi ulir daya pada dongkrak mekanis dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban</li>
-    <li>Pokok ragum pada subbab ini</li>
-    <li>Pokok katup pintu pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (fungsi ulir daya pada dongkrak mekanis; ragum; katup pintu) diurai lebih dulu, sebab kekeliruan pada geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban yang memuat fungsi ulir daya pada dongkrak mekanis: diketahui dan ditanyakan ditulis lebih dulu, pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson diterapkan pada fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fungsi ulir daya pada dongkrak mekanis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas meletakkan bekal bagi seluruh rangkaian geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Ke depan, hasilnya diteruskan ke "Profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya secara tepat dalam rangkaian geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil profil ulir persegi atau square thread dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok profil ulir persegi atau square thread dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban</li>
-    <li>Pokok keterbatasan pemesinan pahatnya pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — profil ulir persegi atau square thread; keterbatasan pemesinan pahatnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya bertumpu pada pakem kelompok ini: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban diambil kasus yang memuat profil ulir persegi atau square thread, lalu profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya dikerjakan mengikuti pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data profil ulir persegi atau square thread dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fungsi ulir daya pada dongkrak mekanis, ragum, katup pintu, dan meja mesin perkakas" sebagai bekal masuk; tanpa bekal itu, profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat secara tepat dalam rangkaian geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai profil ulir trapesium metrik ISO sudut 30 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok profil ulir trapesium metrik ISO sudut 30 derajat dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban</li>
-    <li>Pokok ulir Acme 29 derajat pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (profil ulir trapesium metrik ISO sudut 30 derajat; ulir Acme 29 derajat) diurai lebih dulu, sebab kekeliruan pada geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus profil ulir trapesium metrik ISO sudut 30 derajat dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data profil ulir trapesium metrik ISO sudut 30 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Profil ulir persegi atau square thread dan keterbatasan pemesinan pahatnya" sebagai bekal masuk; tanpa bekal itu, profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah secara tepat dalam rangkaian geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah) diurai lebih dulu, sebab kekeliruan pada geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban diambil kasus yang memuat profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah, lalu profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Profil ulir trapesium metrik ISO sudut 30 derajat dan ulir Acme 29 derajat" sebagai bekal masuk; tanpa bekal itu, profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban dengan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi secara tepat dalam rangkaian geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban yang memuat ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor keamanan = tegangan maksimum dibagi tegangan izin diterapkan pada ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Profil ulir gergaji atau buttress thread untuk gaya aksial sangat besar satu arah" sebagai bekal masuk; tanpa bekal itu, ulir bola sirkulasi atau ball screw tingkat pengantar sebagai pembanding efisiensi tinggi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal geometri dan Profil Ulir Daya untuk Pemindah Gerak serta Beban untuk dipakai pada bab berikutnya, "Analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Perbandingan Singkat Ulir Daya Geser (Power Screw) vs Sekrup Bola (Ball Screw)</h3></summary>
+<p><strong>Catatan:</strong> Menentukan batas aplikasi kapan ulir trapesium harus diganti sekrup bola.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membandingkan efisiensi, kapasitas mengunci sendiri, dan biaya antara ulir daya geser (Acme/Tr) dan sekrup bola (ball screw) sebagai pengantar.</p><h4>Poin bahasan</h4><p>Efisiensi mekanis: ulir daya ~25–45% vs ball screw ~85–95%; Sifat mengunci sendiri: ulir daya bisa self-locking vs ball screw selalu back-drivable (wajib rem).</p><h4>Definisi &amp; notasi</h4><p>Ulir daya (Acme/Tr) memiliki efisiensi 25–45% namun mampu mengunci beban sendiri dan murah untuk beban statik/kecepatan rendah; ball screw mengubah geseran luncur menjadi gelinding bola (efisiensi > 90%) sehingga bebas stick-slip tetapi tidak mengunci sendiri.</p><h4>Rumus &amp; prosedur</h4><p>1) Cek siklus tugas (duty cycle) dan kecepatan translasi. 2) Jika butuh efisiensi > 50%, presisi CNC, atau gerak kontinyu cepat, beralih ke ball screw + rem. 3) Jika butuh penahan beban vertikal aman tanpa rem (dongkrak/pengepres), pertahankan ulir daya.</p><h4>Contoh &amp; latihan</h4><p>Aktuator penggerak sumbu Z mesin CNC beroperasi 8 jam/hari pada 1.500 rpm. Jika memakai ulir Tr20×4 (efisiensi ~35%), 65% daya motor terbuang menjadi panas dan mur cepat aus; beralih ke ball screw Ø20×5 (efisiensi 92%) memangkas daya motor hampir sepertiga, dengan syarat wajib menambah rem elektromagnetik saat listrik padam. Latihan: Mengapa dongkrak mobil manual tetap memakai ulir trapesium/persegi bukan ball screw?</p><h4>Batas Cakupan</h4><p>Perhitungan umur fatik dinamik L10 ball screw menggunakan metode bantalan gelinding dan dibahas di buku elemen gerak linear khusus.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-3 & §17-4; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.3.</p><h4>Kesalahan umum</h4><p>Memasang ball screw pada pengangkat vertikal tanpa sistem rem penahan sehingga beban langsung meluncur jatuh saat motor dimatikan.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan dan menerapkan persamaan kesetimbangan gaya bidang miring pada ulir daya beserta gesekan kerah dorong (collar).</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial; Rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi; Kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial; Syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Model Bidang Miring Terbuka dan Torsi Mengangkat Beban (T_R) pada Ulir Persegi</h3></summary>
+<p><strong>Catatan:</strong> Menurunkan rumus torsi angkat untuk profil persegi (α = 0°).</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menurunkan dan menghitung torsi untuk menaikkan beban F pada ulir persegi: T<sub>R</sub> = (F·d<sub>p</sub>/2)·[(L + π·μ·d<sub>p</sub>)/(π·d<sub>p</sub> − μ·L)].</p><h4>Poin bahasan</h4><p>Membuka satu putaran heliks menjadi segitiga bidang miring (alas π·d<sub>p</sub>, tinggi L, sudut λ); Kesetimbangan gaya normal N dan gaya gesek μ·N melawan gerak naik.</p><h4>Definisi &amp; notasi</h4><p>Untuk mengangkat beban aksial F menggunakan ulir persegi berdiameter pitch d<sub>p</sub>, kisar L, dan koefisien gesek ulir μ, torsi ulir yang diperlukan adalah T<sub>R</sub> = (F · d<sub>p</sub> / 2) · [(L + π·μ·d<sub>p</sub>) / (π·d<sub>p</sub> − μ·L)].</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung d<sub>p</sub> dan L. 2) Pastikan π·d<sub>p</sub> > μ·L (selalu terpenuhi untuk sudut heliks wajar). 3) Hitung T<sub>R</sub> dalam N·mm atau N·m.</p><h4>Contoh &amp; latihan</h4><p>Dongkrak ulir persegi (d<sub>p</sub> = 29 mm, L = 6 mm, μ = 0,14) mengangkat beban F = 15 kN. Pembilang = 6 + π(0,14)(29) = 6 + 12,755 = 18,755 mm; Penyebut = π(29) − 0,14(6) = 91,106 − 0,84 = 90,266 mm. Maka T<sub>R</sub> = (15.000 × 29 / 2) × (18,755 / 90,266) = 217.500 × 0,20777 = 45.191 N·mm = 45,19 N·m (belum termasuk gesekan kerah). Latihan: Hitung T<sub>R</sub> jika L digandakan menjadi 12 mm (double-start).</p><h4>Batas Cakupan</h4><p>Gesekan kerah dorong (collar friction) ditambahkan pada Subbab D.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Pers. (8-1); Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.3.</p><h4>Kesalahan umum</h4><p>Memasukkan diameter mayor d alih-alih diameter pitch d<sub>p</sub> ke dalam rumus torsi T<sub>R</sub>.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial</h3></summary>
+<details>
+<summary><h3>B. Torsi Menurunkan Beban (T_L) dan Kondisi Mengunci Sendiri (Self-Locking) vs Overhauling</h3></summary>
+<p><strong>Catatan:</strong> Menentukan apakah beban tetap tertahan atau meluncur turun sendiri saat torsi dilepas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung torsi menurunkan beban T<sub>L</sub> dan menguji syarat mengunci sendiri (π·μ·d<sub>p</sub> > L atau μ > tan λ) untuk ulir persegi.</p><h4>Poin bahasan</h4><p>Pembalikan arah gaya dorong P<sub>L</sub> dan gaya gesek μ·N saat beban diturunkan; Rumus torsi turun persegi (Shigley 8-2): T<sub>L</sub> = (F·d<sub>p</sub>/2)·[(π·μ·d<sub>p</sub> − L)/(π·d<sub>p</sub> + μ·L)].</p><h4>Definisi &amp; notasi</h4><p>Torsi untuk menurunkan beban F pada ulir persegi: T<sub>L</sub> = (F·d<sub>p</sub>/2)·[(π·μ·d<sub>p</sub> − L)/(π·d<sub>p</sub> + μ·L)]. Syarat mengunci sendiri (self-locking) adalah T<sub>L</sub> > 0, yaitu π·μ·d<sub>p</sub> > L atau μ > tan λ.</p><h4>Rumus &amp; prosedur</h4><p>1) Gunakan nilai koefisien gesek terendah yang mungkin terjadi (μ<sub>min</sub>, saat terlumasi baik/getaran ringan). 2) Hitung μ<sub>min</sub> dan tan λ = L/(π·d<sub>p</sub>). 3) Pastikan μ<sub>min</sub> > tan λ jika fungsi self-locking dibutuhkan untuk keselamatan.</p><h4>Contoh &amp; latihan</h4><p>Pada contoh Bab 16.A (d<sub>p</sub> = 29 mm, L = 6 mm): tan λ = 6 / (π × 29) = 0,06586 (λ = 3,77°). Dengan μ = 0,14 (> 0,06586), T<sub>L</sub> = 217.500 × (12,755 − 6) / (91,106 + 0,84) = 15.963 N·mm = +15,96 N·m (mengunci sendiri!). Namun jika ulir dibuat 3-start (L = 18 mm, tan λ = 0,1976), pada μ = 0,14 nilai T<sub>L</sub> menjadi negatif (−11,8 N·m, artinya overhauling!). Latihan: Hitung μ kritis tepat di ambang batas overhauling untuk ulir L = 12 mm, d<sub>p</sub> = 29 mm.</p><h4>Batas Cakupan</h4><p>Pada kondisi getaran berat, ulir yang secara statik self-locking tetap bisa merangkak turun sehingga butuh rem mekanis.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Pers. (8-2) & (8-3); Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Menyatakan ulir aman mengunci sendiri hanya karena uji statik kering μ = 0,20, lalu beban meluncur turun setelah ulir diberi pelumas atau mesin bergetar.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Koreksi Sudut Profil pada Ulir Acme (2α = 29°) dan Trapesium (2α = 30°)</h3></summary>
+<p><strong>Catatan:</strong> Memasukkan faktor sec α (1/cos α) pada suku gesekan ulir trapesium dan Acme.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung T<sub>R</sub>, T<sub>L</sub>, dan syarat self-locking termodifikasi untuk ulir Acme dan trapesium DIN 103.</p><h4>Poin bahasan</h4><p>Kenaikan gaya normal pada sisi miring: N' = N / cos α (α = 14,5° atau 15°); Rumus Shigley (8-5) untuk T<sub>R</sub> Acme/Tr: ganti μ dengan μ·sec α = μ / cos α.</p><h4>Definisi &amp; notasi</h4><p>Untuk ulir Acme/Trapesium bersetengah sudut α (14,5° atau 15°), gaya gesek ulir meningkat oleh faktor 1/cos α: T<sub>R</sub> = (F·d<sub>p</sub>/2)·[(L + π·μ·d<sub>p</sub>·sec α)/(π·d<sub>p</sub> − μ·L·sec α)] dan T<sub>L</sub> = (F·d<sub>p</sub>/2)·[(π·μ·d<sub>p</sub>·sec α − L)/(π·d<sub>p</sub> + μ·L·sec α)].</p><h4>Rumus &amp; prosedur</h4><p>1) Ambil α = 14,5° (Acme) atau 15° (Tr DIN 103). 2) Hitung μ<sub>eff</sub> = μ / cos α. 3) Masukkan μ<sub>eff</sub> ke persamaan torsi ulir persegi.</p><h4>Contoh &amp; latihan</h4><p>Jika ulir pada contoh Bab 16.A memakai profil Trapesium DIN 103 (d<sub>p</sub> = 29 mm, L = 6 mm, α = 15°, cos 15° = 0,9659, μ = 0,14, F = 15 kN): μ<sub>eff</sub> = 0,14 / 0,9659 = 0,1449. Maka π·μ<sub>eff</sub>·d<sub>p</sub> = 13,205 mm → T<sub>R</sub> = 217.500 × (6 + 13,205) / (91,106 − 0,870) = 46.291 N·mm = 46,29 N·m (hanya naik 2,4% dibanding persegi 45,19 N·m). Latihan: Hitung T<sub>L</sub> untuk ulir trapesium tersebut.</p><h4>Batas Cakupan</h4><p>Untuk sudut heliks besar (λ > 10°), pendekatan rumus Shigley berbeda < 1% dari rumus eksak yang menyertakan cos λ.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Pers. (8-5); Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.3.</p><h4>Kesalahan umum</h4><p>Mengalikan μ dengan cos α alih-alih membagi dengan cos α sehingga torsi gesekan terhitung lebih kecil daripada ulir persegi.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial secara tepat dalam rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Torsi Gesekan Kerah Dorong (Collar Friction T_c) dan Bantalan Dorong Pengganti</h3></summary>
+<p><strong>Catatan:</strong> Menghitung kontribusi gesekan permukaan dorong dan dampak penggantian dengan bantalan gelinding.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung T<sub>c</sub> = F · μ<sub>c</sub> · d<sub>c</sub> / 2 dan membandingkan torsi total T<sub>total</sub> saat memakai ring gesek datar vs bantalan aksial (thrust bearing).</p><h4>Poin bahasan</h4><p>Diameter rata-rata kerah dorong: d<sub>c</sub> = (d<sub>o</sub> + d<sub>i</sub>) / 2; Rumus torsi kerah: T<sub>c</sub> = F · μ<sub>c</sub> · d<sub>c</sub> / 2.</p><h4>Definisi &amp; notasi</h4><p>Beban aksial F harus ditumpu oleh kerah atau bantalan dorong berdiameter rata-rata d<sub>c</sub> = (d<sub>o</sub> + d<sub>i</sub>)/2. Torsi kerah adalah T<sub>c</sub> = F·μ<sub>c</sub>·d<sub>c</sub> / 2, dan torsi total angkat T<sub>tot</sub> = T<sub>R</sub> + T<sub>c</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung d<sub>c</sub> = (d<sub>o</sub> + d<sub>i</sub>)/2 dari bidang kontak kerah. 2) Hitung T<sub>c</sub> = F·μ<sub>c</sub>·d<sub>c</sub> / 2. 3) Tambahkan ke T<sub>R</sub> (atau T<sub>L</sub>) untuk mendapat torsi engkol/motor total; jika T<sub>c</sub> terlalu besar, ganti kerah luncur dengan thrust bearing.</p><h4>Contoh &amp; latihan</h4><p>Pada dongkrak Tr29 (d<sub>p</sub> = 29 mm, F = 15 kN, T<sub>R</sub> = 46,29 N·m), beban ditumpu kerah pelat baja-perunggu dengan d<sub>i</sub> = 32 mm, d<sub>o</sub> = 52 mm (d<sub>c</sub> = 42 mm) dan μ<sub>c</sub> = 0,15. Torsi kerah T<sub>c</sub> = 15.000 × 0,15 × 0,042 / 2 = 47,25 N·m! Torsi total angkat menjadi 46,29 + 47,25 = 93,54 N·m (lebih dari separuhnya habis di kerah!). Jika kerah diganti thrust bearing (μ<sub>c</sub> = 0,01), T<sub>c</sub> anjlok ke 3,15 N·m dan T<sub>tot</sub> turun ke 49,44 N·m! Latihan: Hitung T<sub>tot</sub> turun beban dengan dan tanpa thrust bearing.</p><h4>Batas Cakupan</h4><p>Pemilihan kapasitas umur L10 thrust bearing dibahas di buku Bantalan Gelinding.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Pers. (8-6); Norton (2020), Machine Design: An Integrated Approach, Ed. 6, ISBN 978-0-13-520439-9, Bab 15.</p><h4>Kesalahan umum</h4><p>Mengabaikan torsi gesekan kerah T<sub>c</sub> saat memilih ukuran motor penggerak ulir daya sehingga motor gagal berputar karena torsi aktual dua kali lipat dari T<sub>R</sub>.</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</li>
-    <li>Pokok gaya tangensial pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
+<details>
+<summary><h3>E. Efisiensi Mekanis Ulir Daya (η) dan Daya Motor Penggerak</h3></summary>
+<p><strong>Catatan:</strong> Menghitung efisiensi transmisi mekanis dan daya yang dibutuhkan penggerak.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung efisiensi ulir murni η<sub>ulir</sub> dan efisiensi sistem total η<sub>tot</sub> = (F·L) / (2π·T<sub>tot</sub>), serta daya motor P = T<sub>tot</sub>·ω.</p><h4>Poin bahasan</h4><p>Kerja berguna per putaran: W<sub>out</sub> = F · L; kerja masuk: W<sub>in</sub> = 2π · T<sub>tot</sub>.</p><h4>Definisi &amp; notasi</h4><p>Efisiensi mekanis total sistem ulir daya adalah η = W<sub>out</sub> / W<sub>in</sub> = (F · L) / (2π · T<sub>tot,R</sub>). Untuk ulir yang mampu mengunci sendiri (μ ≥ tan λ, tanpa kerah), efisiensi maksimum teoritis tidak pernah melampaui 50%.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung kerja berguna per putaran F·L (N·m). 2) Hitung T<sub>tot,R</sub> (N·m). 3) Hitung η = (F·L)/(2π·T<sub>tot,R</sub>). 4) Untuk penggerak motor berkecepatan n (rpm), hitung P = T<sub>tot,R</sub> · 2π · n / 60.</p><h4>Contoh &amp; latihan</h4><p>Dari contoh Bab 16.D (F = 15 kN, L = 0,006 m): kerja berguna per putaran = 15.000 × 0,006 = 90 N·m. Dengan kerah luncur (T<sub>tot</sub> = 93,54 N·m), η = 90 / (2π × 93,54) = 15,3%. Dengan thrust bearing (T<sub>tot</sub> = 49,44 N·m), η melonjak hampir dua kali lipat menjadi 90 / (2π × 49,44) = 29,0%! Jika ulir diputar pada n = 120 rpm, daya poros P = 49,44 × (2π × 120 / 60) = 621,3 W. Latihan: Hitung efisiensi jika ulir diganti double-start (L = 12 mm) dengan thrust bearing.</p><h4>Batas Cakupan</h4><p>Efisiensi kotak roda gigi reduksi antara motor dan ulir daya dikalikan terpisah.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Pers. (8-4); Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Mengasumsikan efisiensi 80% pada ulir trapesium self-locking sehingga daya motor dan sistem pendingin mur jauh di bawah kebutuhan nyata.</p>
+</details>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial; gaya tangensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial diringkas oleh pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial meletakkan bekal bagi seluruh rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Ke depan, hasilnya diteruskan ke "Rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi secara tepat dalam rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rumus torsi menaikkan beban TR dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus torsi menaikkan beban TR dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</li>
-    <li>Pokok torsi menurunkan beban TL pada ulir trapesium maupun persegi pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — rumus torsi menaikkan beban TR; torsi menurunkan beban TL pada ulir trapesium maupun persegi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya yang memuat rumus torsi menaikkan beban TR: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rumus torsi menaikkan beban TR diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembentangan satu lilitan ulir menjadi bidang miring dengan gaya aksial dan gaya tangensial" sebagai bekal masuk; tanpa bekal itu, rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial secara tepat dalam rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontribusi torsi gesek kerah tumpu atau thrust collar luncur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kontribusi torsi gesek kerah tumpu atau thrust collar luncur dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</li>
-    <li>Pokok bantalan aksial pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — kontribusi torsi gesek kerah tumpu atau thrust collar luncur; bantalan aksial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial bertumpu pada pakem kelompok ini: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya diambil kasus yang memuat kontribusi torsi gesek kerah tumpu atau thrust collar luncur, lalu kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial dikerjakan mengikuti pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontribusi torsi gesek kerah tumpu atau thrust collar luncur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus torsi menaikkan beban TR dan torsi menurunkan beban TL pada ulir trapesium maupun persegi" sebagai bekal masuk; tanpa bekal itu, kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran secara tepat dalam rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai syarat mengunci sendiri atau self-locking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok syarat mengunci sendiri atau self-locking dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</li>
-    <li>Pokok bahaya meluncur turun akibat getaran pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Istilah penyusunnya — syarat mengunci sendiri atau self-locking; bahaya meluncur turun akibat getaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran bertumpu pada pakem kelompok ini: faktor keamanan = tegangan maksimum dibagi tegangan izin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya diambil kasus yang memuat syarat mengunci sendiri atau self-locking, lalu syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran dikerjakan mengikuti pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data syarat mengunci sendiri atau self-locking dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kontribusi torsi gesek kerah tumpu atau thrust collar luncur dan bantalan aksial" sebagai bekal masuk; tanpa bekal itu, syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya dengan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi secara tepat dalam rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Pada akhir subbab, pembaca sanggup membedakan efisiensi mekanis ulir daya dari kompromi antara fungsi mengunci sendiri dengan hemat energi dan memilih pendekatan yang tepat untuk masing-masing di dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok efisiensi mekanis ulir daya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</li>
-    <li>Pokok kompromi antara fungsi mengunci sendiri dengan hemat energi pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (efisiensi mekanis ulir daya; kompromi antara fungsi mengunci sendiri dengan hemat energi) diurai lebih dulu, sebab kekeliruan pada analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi diringkas oleh pakem kelompok berikut: momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efisiensi mekanis ulir daya dari awal sampai akhir: rumusan soal, penerapan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi pada efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efisiensi mekanis ulir daya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat mengunci sendiri atau self-locking dan bahaya meluncur turun akibat getaran" sebagai bekal masuk; tanpa bekal itu, efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat secara tepat dalam rangkaian analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat) diurai lebih dulu, sebab kekeliruan pada analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat diringkas oleh pakem kelompok berikut: faktor keamanan = tegangan maksimum dibagi tegangan izin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat dari awal sampai akhir: rumusan soal, penerapan pakem sambungan baut dapat dibongkar pasang, bukan sambungan tetap pada pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Efisiensi mekanis ulir daya dan kompromi antara fungsi mengunci sendiri dengan hemat energi" sebagai bekal masuk; tanpa bekal itu, pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal analisis Gaya, Torsi Angkat-Turun, Efisiensi, dan Kondisi Mengunci Sendiri pada Ulir Daya untuk dipakai pada bab berikutnya, "Pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemanfaatan ulir majemuk dua atau tiga jalan untuk kecepatan linier cepat sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>F. Efisiensi Penggerak Balik (Back-Driving Efficiency) dan Dinamika Penurunan Beban</h3></summary>
+<p><strong>Catatan:</strong> Mengevaluasi perilaku ulir majemuk efisiensi tinggi yang dapat diputar balik oleh beban.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung torsi penahan yang dibutuhkan rem ketika ulir daya dibuat multi-start (overhauling) dengan efisiensi di atas 50%.</p><h4>Poin bahasan</h4><p>Kapan back-driving diinginkan (misal pengunci cepat atau mekanisme peredam inersia); Rumus torsi keluaran balik T<sub>back</sub> = −T<sub>L</sub> saat L > π·μ·d<sub>p</sub>·sec α.</p><h4>Definisi &amp; notasi</h4><p>Apabila sudut heliks λ melampaui sudut gesek (tan λ > μ/cos α), beban aksial F menghasilkan torsi penggerak balik T<sub>back</sub> = (F·d<sub>p</sub>/2)·[(L − π·μ·d<sub>p</sub>·sec α)/(π·d<sub>p</sub> + μ·L·sec α)] − T<sub>c</sub> yang harus ditahan oleh rem motor atau ratchet.</p><h4>Rumus &amp; prosedur</h4><p>1) Periksa tanda T<sub>L</sub> pada μ<sub>min</sub>. 2) Jika T<sub>L</sub> < 0 (atau < 0,05·T<sub>R</sub> pada lingkungan bergetar), hitung besar torsi balik |T<sub>L</sub>|. 3) Rancang rem dengan torsi tahan ≥ 1,5·|T<sub>L</sub>|.</p><h4>Contoh &amp; latihan</h4><p>Aktuator Tr29 memakai ulir 4-start (L = 24 mm, tan λ = 24/(π×29) = 0,2634, λ = 14,76°) dengan thrust bearing (T<sub>c</sub> ≈ 3,15 N·m), α = 15°, dan μ<sub>min</sub> = 0,10 (μ<sub>eff</sub> = 0,1035). T<sub>L</sub> = 217.500 × (9,43 − 24)/(91,11 + 2,48) = −33.860 N·mm = −33,86 N·m. Dikurangi tahanan bearing 3,15 N·m, torsi balik neto ke poros adalah 30,71 N·m! Rem motor wajib menahan minimal 1,5 × 30,71 = 46,1 N·m. Latihan: Berapa L maksimum agar ulir tersebut tetap self-locking pada μ<sub>min</sub> = 0,10?</p><h4>Batas Cakupan</h4><p>Analisis pengereman termal darurat saat beban jatuh bebas di luar cakupan buku ini.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2 & §17-4; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.3.</p><h4>Kesalahan umum</h4><p>Memakai ulir multi-start (efisiensi > 55%) untuk pengangkat vertikal tanpa memasang rem penahan di poros penggerak.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya</h2></summary>
+<p><strong>Catatan:</strong> Memeriksa kelayakan kekuatan batang inti ulir daya (tekan/tarik + puntir).</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu; Tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar; Tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya; Pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Tegangan Aksial dan Puntir Kombinasi pada Diameter Akar Poros Ulir Daya</h3></summary>
+<p><strong>Catatan:</strong> Mengecek kekuatan luluh batang inti ulir daya di bawah beban F dan torsi T.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tegangan aksial σ<sub>a</sub> = ±4F/(π·d<sub>r</sub>²), tegangan geser puntir τ = 16T/(π·d<sub>r</sub>³), dan tegangan von Mises σ' pada diameter akar d<sub>r</sub>.</p><h4>Poin bahasan</h4><p>Penampang kritis poros ulir daya: lingkaran berdiameter akar d<sub>r</sub>; Pemilihan nilai torsi yang bekerja di bagian ulir: T<sub>ulir</sub> (= T<sub>R</sub>) vs T<sub>tot</sub> (tergantung posisi kerah).</p><h4>Definisi &amp; notasi</h4><p>Di bagian ulir antara mur dan kerah, batang poros berdiameter akar d<sub>r</sub> memikul tegangan aksial σ = ±4F/(π·d<sub>r</sub>²) dan tegangan geser puntir τ = 16·T<sub>R</sub>/(π·d<sub>r</sub>³) (atau T<sub>tot</sub> jika torsi kerah melewati ruas ulir); kriteria von Mises: σ' = √(σ² + 3·τ²) ≤ S<sub>y</sub>/n.</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan ruas poros kritis (apakah memikul T<sub>R</sub> saja atau T<sub>tot</sub>). 2) Hitung σ dan τ pada d<sub>r</sub>. 3) Hitung σ' = √(σ² + 3τ²) dan cek n<sub>y</sub> = S<sub>y</sub>/σ' ≥ 2,0.</p><h4>Contoh &amp; latihan</h4><p>Poros ulir Tr30×6 (d<sub>r</sub> = 23 mm, A<sub>r</sub> = 415,5 mm²) baja AISI 1045 (S<sub>y</sub> = 310 MPa) memikul beban tekan F = 25 kN dan torsi ulir T<sub>R</sub> = 77,2 N·m (77.200 N·mm). Tegangan aksial tekan σ = −25.000 / 415,5 = −60,17 MPa; tegangan puntir τ = (16 × 77.200) / (π × 23³) = 1.235.200 / 38.223 = 32,32 MPa. Tegangan von Mises σ' = √(60,17² + 3 × 32,32²) = √(3.620 + 3.134) = 82,18 MPa → n<sub>y</sub> = 310 / 82,18 = 3,77 (sangat aman!). Latihan: Hitung σ' jika kerah berada di ujung bawah sehingga ruas ulir memikul T<sub>tot</sub> = 155 N·m.</p><h4>Batas Cakupan</h4><p>Tegangan geser langsung (transverse shear) dari gaya radial diabaikan jika pemandu linier memikul beban samping.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Contoh 8-1; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.3.</p><h4>Kesalahan umum</h4><p>Memeriksa kekuatan poros ulir daya memakai diameter mayor d atau diameter pitch d<sub>p</sub> alih-alih diameter akar d<sub>r</sub>.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu</h3></summary>
+<details>
+<summary><h3>B. Tegangan Geser Akar Gigi Ulir dan Lentur Gigi pada Poros serta Mur</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa apakah gigi ulir poros atau mur cukup kuat menahan geser dan lentur.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tegangan geser akar gigi τ<sub>gigi</sub> dan tegangan lentur akar gigi σ<sub>b,gigi</sub> serta memperhatikan bahwa hanya ~38% beban dipikul gigi pertama.</p><h4>Poin bahasan</h4><p>Faktor ketidakmerataan beban gigi Shigley: gigi ke-1 memikul ~0,38·F (bukan F/n<sub>gigi</sub> rata!); Luas geser akar satu gigi pada poros (d<sub>r</sub>) dan mur (d).</p><h4>Definisi &amp; notasi</h4><p>Menurut Shigley §8-2, gigi ulir pertama pada mur memikul sekitar 0,38·F dari beban aksial total (dengan jumlah gigi efektif n<sub>t</sub>). Tegangan geser akar gigi pada mur (berdiameter mayor d, lebar akar b<sub>r</sub> ≈ 0,5p untuk persegi atau ~0,65p untuk trapesium): τ<sub>mur</sub> = F<sub>kritis</sub> / (π·d·b<sub>r</sub>).</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung jumlah gigi terikat n<sub>t</sub> = L<sub>mur</sub> / p. 2) Cek beban gigi rata-rata dan beban puncak gigi pertama (0,38·F). 3) Hitung τ<sub>mur</sub> dan bandingkan dengan 0,577·S<sub>y,mur</sub>.</p><h4>Contoh &amp; latihan</h4><p>Mur perunggu (S<sub>y</sub> = 180 MPa, S<sub>sy</sub> = 104 MPa) pada poros Tr30×6 (d = 30 mm, p = 6 mm, lebar akar trapesium di d ≈ 0,63p = 3,78 mm) memikul F = 25 kN dengan panjang mur L<sub>mur</sub> = 36 mm (6 gigi). Pada pemeriksaan rata-rata, τ<sub>rata</sub> = 25.000 / (π × 30 × 6 × 3,78) = 11,7 MPa; pada gigi pertama (0,38 × 25 = 9,5 kN), τ<sub>maks</sub> = 9.500 / (π × 30 × 3,78) = 26,7 MPa < 104 MPa (aman!). Latihan: Hitung τ<sub>maks</sub> gigi pertama jika profilnya persegi (b<sub>r</sub> = 0,5p = 3,0 mm).</p><h4>Batas Cakupan</h4><p>Efek deformasi plastis lokal gigi pertama yang justru meratakan beban pada beban statik sangat tinggi dibahas di literatur lanjutan.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Contoh 8-1; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Menganggap seluruh 10 gigi ulir pada mur panjang memikul beban persis 10% per gigi secara elastis.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Tekanan Tumpu Kontak (Bearing Pressure) dan Faktor PV untuk Keausan Mur</h3></summary>
+<p><strong>Catatan:</strong> Menentukan panjang mur minimum agar lapisan pelumas tidak terjepit habis dan mur tidak cepat aus.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tekanan tumpu kontak p<sub>c</sub> = F / (π·d<sub>p</sub>·h<sub>1</sub>·n<sub>t</sub>) serta angka PV = p<sub>c</sub>·V<sub>geser</sub> terhadap batas izin material mur.</p><h4>Poin bahasan</h4><p>Luas proyeksi kontak satu gigi: A<sub>kontak</sub> = π · d<sub>p</sub> · h<sub>1</sub> (h<sub>1</sub> = 0,5p); Tekanan tumpu rata-rata: p<sub>c</sub> = F / (π · d<sub>p</sub> · 0,5p · n<sub>t</sub>).</p><h4>Definisi &amp; notasi</h4><p>Tekanan tumpu pada sisi ulir mur dengan jumlah gigi terikat n<sub>t</sub> = L<sub>mur</sub>/p dan tinggi kerja gigi h<sub>1</sub> = 0,5p adalah p<sub>c</sub> = F / (π · d<sub>p</sub> · h<sub>1</sub> · n<sub>t</sub>). Nilai p<sub>c</sub> dan produk PV = p<sub>c</sub>·V<sub>geser</sub> menentukan panjang mur L<sub>mur</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Pilih p<sub>c,izin</sub> sesuai material dan kecepatan dari Tabel 8-4 Shigley. 2) Hitung jumlah gigi minimum n<sub>t,min</sub> = F / (π·d<sub>p</sub>·0,5p·p<sub>c,izin</sub>). 3) Hitung panjang mur L<sub>mur</sub> = n<sub>t,min</sub>·p (umumnya 1,0d–2,0d).</p><h4>Contoh &amp; latihan</h4><p>Pada Tr30×6 (d<sub>p</sub> = 27 mm, h<sub>1</sub> = 3 mm) dengan F = 25 kN, mur perunggu bekerja di kecepatan rendah (p<sub>c,izin</sub> = 12 MPa). Jumlah gigi minimum n<sub>t,min</sub> = 25.000 / (π × 27 × 3 × 12) = 25.000 / 3.053,6 = 8,19 gigi → pilih n<sub>t</sub> = 9 gigi sehingga L<sub>mur</sub> = 9 × 6 = 54 mm (1,8d), menghasilkan p<sub>c</sub> = 10,9 MPa < 12 MPa. Pada 100 rpm, V<sub>geser</sub> = π × 0,027 × 100 / 60 = 0,141 m/s → PV = 10,9 × 0,141 = 1,54 MPa·m/s. Latihan: Berapa L<sub>mur</sub> jika kecepatan dinaikkan sehingga p<sub>c,izin</sub> turun ke 5 MPa?</p><h4>Batas Cakupan</h4><p>Jika panjang mur > 2d, penambahan panjang tidak lagi efektif menaikkan kapasitas beban gigi pertama tanpa mur berpegas.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2 Tabel 8-4; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Membuat panjang mur terlalu pendek (0,5d) seperti mur pengikat standar sehingga mur perunggu cepat aus habis akibat tekanan tumpu melebihi batas pelumasan.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu secara tepat dalam rangkaian pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tekanan kontak permukaan bidang ulir antara poros baja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Stabilitas Tekuk (Buckling) Poros Ulir Daya Panjang di Bawah Beban Tekan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa kelangsingan poros ulir daya panjang dengan rumus Euler dan Johnson.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung rasio kelangsingan S<sub>r</sub> = L<sub>eff</sub> / k<sub>g</sub> menggunakan diameter akar d<sub>r</sub> dan menentukan beban kritis tekuk P<sub>cr</sub>.</p><h4>Poin bahasan</h4><p>Penentuan panjang efektif L<sub>eff</sub> = K<sub>end</sub> · L<sub>kolom</sub> sesuai kondisi tumpuan ujung; Jari-jari girasi penampang akar: k<sub>g</sub> = d<sub>r</sub> / 4 dan S<sub>r</sub> = L<sub>eff</sub> / k<sub>g</sub>.</p><h4>Definisi &amp; notasi</h4><p>Poros ulir berpanjang tak-tertopang L<sub>kolom</sub> dengan kondisi ujung K<sub>end</sub> (misal 1,0 pinned-pinned, 0,7 fixed-pinned, 2,0 fixed-free) memiliki jari-jari girasi k<sub>g</sub> = d<sub>r</sub>/4 dan rasio kelangsingan S<sub>r</sub> = (K<sub>end</sub>·L<sub>kolom</sub>) / (d<sub>r</sub>/4). Jika S<sub>r</sub> ≥ √(2π²E/S<sub>y</sub>), pakai Euler: P<sub>cr</sub> = π²·E·I<sub>r</sub> / L<sub>eff</sub>².</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung d<sub>r</sub>, I<sub>r</sub> = π·d<sub>r</sub>⁴/64, dan k<sub>g</sub> = d<sub>r</sub>/4. 2) Tentukan K<sub>end</sub> sesuai bantalan ujung dan mur. 3) Hitung S<sub>r</sub> dan bandingkan dengan (S<sub>r</sub>)<sub>D</sub>; pilih rumus Euler atau Johnson untuk menghitung P<sub>cr</sub> dan n<sub>buck</sub> = P<sub>cr</sub> / F.</p><h4>Contoh &amp; latihan</h4><p>Poros Tr30×6 (d<sub>r</sub> = 23 mm, A<sub>r</sub> = 415,5 mm², I<sub>r</sub> = 13.737 mm⁴, k<sub>g</sub> = 5,75 mm) baja 1045 (E = 207 GPa, S<sub>y</sub> = 310 MPa) sepanjang L<sub>kolom</sub> = 800 mm tertumpu pinned-pinned (K<sub>end</sub> = 1,0, L<sub>eff</sub> = 800 mm). S<sub>r</sub> = 800 / 5,75 = 139,1; batas transisi (S<sub>r</sub>)<sub>D</sub> = √(2π² × 207.000 / 310) = 114,8. Karena 139,1 > 114,8 (kolom langsing → Euler): P<sub>cr</sub> = π² × 207.000 × 13.737 / 800² = 43.848 N ≈ 43,85 kN. Pada beban kerja F = 15 kN, n<sub>buck</sub> = 43,85 / 15 = 2,92 (aman!). Latihan: Hitung P<sub>cr</sub> jika panjang poros dinaikkan menjadi 1.200 mm.</p><h4>Batas Cakupan</h4><p>Untuk beban tekan tinggi, pertimbangkan mekanisme tarik (tension screw) atau tambahkan bantalan penopang tetap.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2 (merujuk Bab 6 Kolom); Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 4 §4-15.</p><h4>Kesalahan umum</h4><p>Menggunakan diameter mayor d (30 mm) untuk menghitung I dan k<sub>g</sub> pada pemeriksaan tekuk ulir daya sehingga P<sub>cr</sub> ditaksir 2,9× lebih tinggi dari kenyataan!</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tekanan kontak permukaan bidang ulir antara poros baja dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya</li>
-    <li>Pokok mur perunggu pada subbab ini</li>
-    <li>Fokus bahasan: catatan pokok ini sebelum subbab berikutnya</li>
-    <li>Fokus lanjutan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu dipahami mengikuti pakem kelompok Elemen Mesin — poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Unsur istilah yang menyusunnya (tekanan kontak permukaan bidang ulir antara poros baja; mur perunggu) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya diambil kasus yang memuat tekanan kontak permukaan bidang ulir antara poros baja, lalu tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tekanan kontak permukaan bidang ulir antara poros baja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu meletakkan bekal bagi seluruh rangkaian pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Ke depan, hasilnya diteruskan ke "Tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya dengan pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar secara tepat dalam rangkaian pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tegangan geser akar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tegangan geser akar dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya</li>
-    <li>Pokok lentur gigi ulir sebagai balok kantilever pendek melingkar pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar, dibaca persis dalam pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (tegangan geser akar; lentur gigi ulir sebagai balok kantilever pendek melingkar) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya yang memuat tegangan geser akar: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor keamanan = tegangan maksimum dibagi tegangan izin diterapkan pada tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tegangan geser akar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekanan kontak permukaan bidang ulir antara poros baja dan mur perunggu" sebagai bekal masuk; tanpa bekal itu, tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya secara tepat dalam rangkaian pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tegangan gabungan tekan-tarik aksial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tegangan gabungan tekan-tarik aksial dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya</li>
-    <li>Pokok puntir torsi pada penampang inti ulir daya pada subbab ini</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya, dibaca persis dalam pakem kelompok Elemen Mesin: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Unsur istilah yang menyusunnya (tegangan gabungan tekan-tarik aksial; puntir torsi pada penampang inti ulir daya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya yang memuat tegangan gabungan tekan-tarik aksial: diketahui dan ditanyakan ditulis lebih dulu, pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) diterapkan pada tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tegangan gabungan tekan-tarik aksial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan geser akar dan lentur gigi ulir sebagai balok kantilever pendek melingkar" sebagai bekal masuk; tanpa bekal itu, tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem faktor keamanan = tegangan maksimum dibagi tegangan izin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan secara tepat dalam rangkaian pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan dipahami mengikuti pakem kelompok Elemen Mesin — ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan bertumpu pada pakem kelompok ini: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya diambil kasus yang memuat pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan, lalu pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan gabungan tekan-tarik aksial dan puntir torsi pada penampang inti ulir daya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya dengan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang secara tepat dalam rangkaian pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kecepatan kritis putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kecepatan kritis putaran dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya</li>
-    <li>Pokok pelumasan berkala pada ulir trapesium panjang pada subbab ini</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Unsur istilah yang menyusunnya (kecepatan kritis putaran; pelumasan berkala pada ulir trapesium panjang) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang diringkas oleh pakem kelompok berikut: poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kecepatan kritis putaran dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kecepatan kritis putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan bahaya tekuk kolom pada batang ulir panjang yang bekerja dalam tekan" sebagai bekal masuk; tanpa bekal itu, kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Tegangan, Tekanan Tumpu Ulir, dan Stabilitas Poros Ulir Daya untuk dipakai pada bab berikutnya, "Perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kecepatan kritis putaran dan pelumasan berkala pada ulir trapesium panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Kecepatan Kritis Putar Poros Ulir Daya Panjang (Whirling Speed)</h3></summary>
+<p><strong>Catatan:</strong> Mencegah resonansi getaran lentur pada poros ulir penggerak berkecepatan putar tinggi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kecepatan kritis pertama n<sub>cr</sub> poros ulir panjang dan memastikan putaran operasi maksimum n<sub>op</sub> ≤ 0,80 · n<sub>cr</sub>.</p><h4>Poin bahasan</h4><p>Penyebab whirling: ketidakseimbangan massa poros panjang akibat toleransi kelurusan; Rumus kecepatan kritis pertama poros seragam (dalam rpm) berbasis d<sub>r</sub> dan L<sub>kolom</sub>.</p><h4>Definisi &amp; notasi</h4><p>Untuk poros baja seragam berdiameter akar d<sub>r</sub> (mm) dan panjang bentang L (mm) pada tumpuan sederhana (simple-simple), kecepatan kritis lentur pertama adalah n<sub>cr</sub> ≈ (30/π)·(π/L)²·√(E·I<sub>r</sub>/(ρ·A<sub>r</sub>)) ≈ 1,21 × 10⁸ · (d<sub>r</sub> / L²) rpm (dengan faktor kali ~1,56 untuk fixed-simple dan ~2,27 untuk fixed-fixed).</p><h4>Rumus &amp; prosedur</h4><p>1) Tentukan bentang bebas terpanjang L antara bantalan dan mur. 2) Pilih faktor konstanta tumpuan ujung. 3) Hitung n<sub>cr</sub> menggunakan d<sub>r</sub> dan pastikan n<sub>op</sub> ≤ 0,80·n<sub>cr</sub>.</p><h4>Contoh &amp; latihan</h4><p>Poros ulir Tr30×6 (d<sub>r</sub> = 23 mm) bertumpu fixed-simple sepanjang L = 1.500 mm. Untuk tumpuan sederhana n<sub>cr,ss</sub> = 1,21 × 10⁸ × 23 / 1.500² = 1.237 rpm; untuk fixed-simple (×1,56) diperoleh n<sub>cr</sub> = 1.930 rpm. Putaran operasi aman maksimum adalah 0,80 × 1.930 = 1.544 rpm. Latihan: Berapa n<sub>cr</sub> jika panjang bentang diperpanjang menjadi 2.200 mm?</p><h4>Batas Cakupan</h4><p>Analisis kecepatan kritis bertingkat (Rayleigh-Dunkerley) dengan massa kopling tambahan dibahas di buku Dinamika Poros.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2; Norton (2020), Machine Design: An Integrated Approach, Ed. 6, ISBN 978-0-13-520439-9, Bab 10 & Bab 15.</p><h4>Kesalahan umum</h4><p>Menjalankan poros ulir penggerak panjang pada putaran tinggi tanpa mengecek n<sub>cr</sub> sehingga poros bergetar hebat (whipping) dan merusak bantalan ujung.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menyatukan seluruh prinsip Buku 02 dalam dua studi kasus desain lengkap ujung-ke-ujung: flensa bertekanan dinamis dan dongkrak ulir trapesium.</p>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sambungan Ulir: Baut, Mur, Sekrup, dan Ulir Daya" (rumpun Elemen Mesin). Isi bab bergerak melalui perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan; Perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling; Perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur; Pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>A. Studi Kasus 1: Pemilihan Baut, Pra-Beban, dan Torsi pada Flensa Penutup Bertekanan</h3></summary>
+<p><strong>Catatan:</strong> Menjalankan alur desain sambungan tarik ber-pra-beban secara terpadu.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang ukuran baut, kelas kekuatan, pra-beban, dan torsi kunci untuk tutup bejana bertekanan dengan beban berulang.</p><h4>Poin bahasan</h4><p>Spesifikasi desain: beban tarik total berfluktuasi 0–160 kN pada 8 baut simetris (P = 20 kN/baut); Pemilihan material pelat baja (l = 48 mm) tanpa gasket lunak penuh (O-ring terkurung).</p><h4>Definisi &amp; notasi</h4><p>Rancangan flensa O-ring terkurung (kontak logam-ke-logam) dengan 8 baut baja M12×1,75 kelas 8.8 (A<sub>t</sub> = 84,3 mm², S<sub>p</sub> = 580 MPa, F<sub>p</sub> = 48,9 kN) pada l = 48 mm menghasilkan k<sub>b</sub> = 445 kN/mm, k<sub>m</sub> = 2.020 kN/mm, dan C = 0,1805.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung beban per baut P = 160 / 8 = 20 kN. 2) Tetapkan F<sub>i</sub> = 0,75 × 48,9 = 36,7 kN. 3) Cek torsi kunci (K = 0,20): T = 0,20 × 36.700 × 0,012 = 88,1 N·m. 4) Lanjutkan ke verifikasi luluh, pemisahan, dan lelah di Subbab B.</p><h4>Contoh &amp; latihan</h4><p>Untuk baut M12 panjang L = 65 mm (L<sub>T</sub> = 30 mm → l<sub>d</sub> = 35 mm, l<sub>t</sub> = 13 mm) pada l = 48 mm: k<sub>b</sub> = (113,1 × 84,3 × 207.000)/(113,1 × 13 + 84,3 × 35) = 1.973,6×10⁶ / 4.420,8 = 446,4 kN/mm; dengan k<sub>m</sub> = 2.020 kN/mm diperoleh C = 446,4 / 2.466,4 = 0,1810. Dengan F<sub>i</sub> = 36,7 kN dan P = 20 kN, gaya baut puncak F<sub>b</sub> = 36,7 + 0,181 × 20 = 40,32 kN. Latihan: Hitung F<sub>i,min</sub> jika alat pengencang memiliki toleransi ±20%.</p><h4>Batas Cakupan</h4><p>Desain alur O-ring dan ketebalan tutup pelat bundar mengikuti standar bejana tekan.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-9 & §8-11; VDI 2230-1 (2015), Pasal 5.</p><h4>Kesalahan umum</h4><p>Memasang gasket karet penuh di seluruh muka flensa tanpa menghitung ulang lonjakan nilai C sehingga baut M12 mengalami patah lelah.</p>
+</details>
 
-  <details>
-  <summary><h3>A. Perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan</h3></summary>
+<details>
+<summary><h3>B. Verifikasi Faktor Keamanan Luluh, Pemisahan, Lelah, dan Tumpu Studi Kasus 1</h3></summary>
+<p><strong>Catatan:</strong> Mengaudit empat kriteria kelayakan sekaligus pada sambungan baut flensa.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memverifikasi n<sub>p</sub>, n<sub>L</sub>, n<sub>0</sub>, n<sub>f</sub>, dan tekanan tumpu p<sub>b</sub> untuk memastikan sambungan flensa lolos semua kriteria.</p><h4>Poin bahasan</h4><p>Cek luluh bukti n<sub>p</sub> dan faktor beban luar n<sub>L</sub>; Cek pemisahan pelat n<sub>0</sub> (terutama pada kondisi F<sub>i,min</sub>).</p><h4>Definisi &amp; notasi</h4><p>Semua kriteria wajib terpenuhi serentak: n<sub>p</sub> > 1, n<sub>L</sub> ≥ 1,5, n<sub>0</sub> ≥ 1,2, n<sub>f</sub> ≥ 1,5, dan p<sub>b</sub> ≤ p<sub>G</sub>.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung n<sub>p</sub>, n<sub>L</sub>, dan n<sub>0</sub> dari hasil Subbab A. 2) Hitung σ<sub>a</sub> dan n<sub>f</sub> memakai S<sub>e</sub> = 129 MPa dan S<sub>ut</sub> = 800 MPa (kelas 8.8 rolled). 3) Hitung p<sub>b</sub> pada A<sub>p</sub> = (π/4)(18² − 13,5²) = 111,3 mm².</p><h4>Contoh &amp; latihan</h4><p>Dari Subbab A (M12 kelas 8.8: F<sub>p</sub> = 48,9 kN, F<sub>i</sub> = 36,7 kN, C = 0,181, P = 20 kN): n<sub>p</sub> = 48,9 / 40,32 = 1,21; n<sub>L</sub> = (48,9 − 36,7) / (0,181 × 20) = 3,37; n<sub>0</sub> = 36,7 / (0,819 × 20) = 2,24. Untuk lelah: σ<sub>i</sub> = 36.700 / 84,3 = 435,3 MPa, σ<sub>a</sub> = (0,181 × 20.000) / (2 × 84,3) = 21,5 MPa → n<sub>f</sub> = [129 × (800 − 435,3)] / [21,5 × (800 + 129)] = 47.046 / 19.974 = 2,36 (lolos!). Tekanan tumpu p<sub>b</sub> = 40.320 / 111,3 = 362,3 MPa (aman untuk baja S355). Latihan: Cek ulang n<sub>0</sub> jika F<sub>i,min</sub> = 29,4 kN.</p><h4>Batas Cakupan</h4><p>Pengaruh efek pengencangan puntir residual sudah tertutup karena S<sub>p</sub> > 0,9·S<sub>y</sub> terverifikasi.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-9 & §8-11; Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 18.</p><h4>Kesalahan umum</h4><p>Hanya mengecek n<sub>p</sub> dan lupa mengecek n<sub>f</sub> serta n<sub>0</sub> pada beban siklik bertekanan.</p>
+</details>
 
-  <p><strong>Brief:</strong></p>
+<details>
+<summary><h3>C. Studi Kasus 2: Penentuan Ukuran Poros dan Mur Dongkrak Ulir Trapesium 30 kN</h3></summary>
+<p><strong>Catatan:</strong> Merancang dongkrak ulir manual kapasitas 30 kN dengan tinggi angkat 350 mm.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih ukuran ulir trapesium DIN 103, menghitung torsi angkat-turun dengan bantalan dorong, serta memeriksa self-locking dan efisiensi.</p><h4>Poin bahasan</h4><p>Spesifikasi: F = 30 kN, langkah angkat maksimum L<sub>kolom</sub> = 350 mm, material poros baja 1045 (S<sub>y</sub> = 310 MPa), mur perunggu SAE 660; Pemilihan ulir Tr32×6 (d<sub>p</sub> = 29 mm, d<sub>r</sub> = 25 mm) dengan bantalan dorong bola (μ<sub>c</sub> = 0,012).</p><h4>Definisi &amp; notasi</h4><p>Untuk Tr32×6 (d = 32 mm, p = 6 mm, d<sub>p</sub> = 29 mm, d<sub>r</sub> = 25 mm, α = 15°, μ = 0,14 → μ<sub>eff</sub> = 0,1449) pada F = 30 kN: T<sub>R</sub> = 92,58 N·m, dan dengan thrust bearing (d<sub>c</sub> = 44 mm, μ<sub>c</sub> = 0,012), T<sub>c</sub> = 7,92 N·m → T<sub>tot</sub> = 100,50 N·m.</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung T<sub>R</sub> dan T<sub>c</sub> untuk mendapatkan T<sub>tot</sub>. 2) Cek self-locking pada μ<sub>min</sub> = 0,10 (tan λ = 6/(π×29) = 0,0659 < 0,1035 → aman mengunci sendiri!). 3) Hitung efisiensi η = (F·L)/(2π·T<sub>tot</sub>). 4) Hitung panjang mur L<sub>mur</sub> untuk p<sub>c,izin</sub> = 12 MPa.</p><h4>Contoh &amp; latihan</h4><p>Verifikasi numerik: T<sub>R</sub> = (30.000 × 29 / 2) × (6 + π×0,1449×29) / (π×29 − 0,1449×6) = 435.000 × (19,205 / 90,236) = 92.581 N·mm = 92,58 N·m. T<sub>c</sub> = 30.000 × 0,012 × 0,044 / 2 = 7,92 N·m → T<sub>tot</sub> = 100,50 N·m. Efisiensi η = (30.000 × 0,006) / (2π × 100,50) = 180 / 631,5 = 28,5%. Panjang mur: n<sub>t</sub> ≥ 30.000 / (π × 29 × 3 × 12) = 9,15 → pilih 10 gigi (L<sub>mur</sub> = 60 mm, p<sub>c</sub> = 10,98 MPa). Latihan: Berapa panjang tuas engkol manual yang dibutuhkan jika gaya dorong tangan operator maksimum 250 N?</p><h4>Batas Cakupan</h4><p>Desain tuas ratchet dan badan rangka cor dongkrak dibahas di Subbab D atau buku konstruksi rangka.</p><h4>Keterkaitan</h4><p>Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, Ed. 11, ISBN 978-0-07-339821-1, Bab 8 §8-2; Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2.</p><h4>Kesalahan umum</h4><p>Memilih panjang tuas terlalu pendek atau tidak memakai bantalan dorong sehingga operator tidak sanggup memutar beban 30 kN secara manual.</p>
+</details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan secara tepat dalam rangkaian perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+<details>
+<summary><h3>D. Verifikasi Kekuatan Batang, Geser Gigi, dan Tekuk Euler pada Studi Kasus 2</h3></summary>
+<p><strong>Catatan:</strong> Menyelesaikan audit keamanan struktural penuh untuk dongkrak ulir 30 kN.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung faktor keamanan luluh poros n<sub>y</sub>, geser gigi pertama mur, dan tekuk Euler pada panjang angkat penuh 350 mm.</p><h4>Poin bahasan</h4><p>Tegangan tekan aksial dan puntir di diameter akar d<sub>r</sub> = 25 mm; Tegangan geser akar gigi pertama mur perunggu (0,38·F).</p><h4>Definisi &amp; notasi</h4><p>Pada Tr32×6 (d<sub>r</sub> = 25 mm, A<sub>r</sub> = 490,9 mm², I<sub>r</sub> = 19.175 mm⁴, k<sub>g</sub> = 6,25 mm) dengan kondisi ujung fixed-free (K<sub>end</sub> = 2,0, L<sub>eff</sub> = 700 mm): S<sub>r</sub> = 700 / 6,25 = 112 < (S<sub>r</sub>)<sub>D</sub> = 114,8 (zona transisi Johnson).</p><h4>Rumus &amp; prosedur</h4><p>1) Hitung σ = −30.000/490,9 = −61,11 MPa dan τ = 16×92.581/(π×25³) = 30,18 MPa, lalu σ' dan n<sub>y</sub>. 2) Cek geser gigi pertama mur perunggu. 3) Hitung beban kritis tekuk Johnson P<sub>cr</sub> = A<sub>r</sub>·[S<sub>y</sub> − (S<sub>y</sub>·S<sub>r</sub>/(2π))² / E] dan n<sub>buck</sub> = P<sub>cr</sub> / F.</p><h4>Contoh &amp; latihan</h4><p>Tegangan von Mises poros: σ' = √(61,11² + 3 × 30,18²) = √(3.734 + 2.733) = 80,42 MPa → n<sub>y</sub> = 310 / 80,42 = 3,85 (aman). Geser gigi pertama mur (0,38 × 30 = 11,4 kN, b<sub>r</sub> = 3,78 mm pada d = 32 mm): τ<sub>gigi</sub> = 11.400 / (π × 32 × 3,78) = 30,0 MPa < 104 MPa (aman). Tekuk Johnson (S<sub>r</sub> = 112): P<sub>cr</sub> = 490,9 × [310 − (310 × 112 / (2π))² / 207.000] = 490,9 × [310 − 147,5] = 79.771 N ≈ 79,8 kN → n<sub>buck</sub> = 79,8 / 30 = 2,66 (lolos aman!). Latihan: Hitung n<sub>buck</sub> jika tinggi angkat L<sub>kolom</sub> ditambah menjadi 450 mm (L<sub>eff</sub> = 900 mm, pakai rumus Euler).</p><h4>Batas Cakupan</h4><p>Keamanan tuas penghenti langkah maksimum (over-travel stop) wajib ditambahkan pada gambar rakitan.</p><h4>Keterkaitan</h4><p>Mott, Vavrek, & Wang (2018), Machine Elements in Mechanical Design, Ed. 6, ISBN 978-0-13-444118-4, Bab 17 §17-2; Juvinall & Marshek (2020), Fundamentals of Machine Component Design, Ed. 7, ISBN 978-1-119-47568-2, Bab 10 §10.3.</p><h4>Kesalahan umum</h4><p>Memakai K<sub>end</sub> = 1,0 (pinned-pinned) untuk dongkrak ulir yang kepala atasnya tidak dipandu secara lateral (seharusnya K<sub>end</sub> = 2,0 fixed-free).</p>
+</details>
 
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan, dibaca persis dalam pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Unsur istilah yang menyusunnya (perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan) diurai lebih dulu, sebab kekeliruan pada perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir yang memuat perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktor keamanan = tegangan maksimum dibagi tegangan izin diterapkan pada perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan meletakkan bekal bagi seluruh rangkaian perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Ke depan, hasilnya diteruskan ke "Perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling secara tepat dalam rangkaian perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Pada akhir subbab, pembaca sanggup membedakan perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dari guling dan memilih pendekatan yang tepat untuk masing-masing di dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir</li>
-    <li>Pokok guling pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — perancangan sambungan pelat branket derek bengkel dengan kombinasi geser; guling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perancangan sambungan pelat branket derek bengkel dengan kombinasi geser yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perancangan sambungan baut tutup silinder hidrolik bertekanan kerja siklik ringan" sebagai bekal masuk; tanpa bekal itu, perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur secara tepat dalam rangkaian perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-    <li>Fokus lanjutan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur sebagaimana dirumuskan pakem kelompok Elemen Mesin: ulir baut adalah daerah konsentrasi tegangan tertinggi. Pembaca dikenalkan pada kosakata pokoknya — perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur diringkas oleh pakem kelompok berikut: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur dari awal sampai akhir: rumusan soal, penerapan pakem faktor keamanan = tegangan maksimum dibagi tegangan izin pada perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perancangan sambungan pelat branket derek bengkel dengan kombinasi geser dan guling" sebagai bekal masuk; tanpa bekal itu, perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak secara tepat dalam rangkaian perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan keamanan mengunci sendiri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pemeriksaan keamanan mengunci sendiri dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir</li>
-    <li>Pokok tekanan permukaan ulir pada subbab ini</li>
-    <li>Pokok dan stabilitas batang dongkrak pada subbab ini</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-    <li>Fokus lanjutan: catatan pokok ini sebelum subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak dipahami mengikuti pakem kelompok Elemen Mesin — sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan keamanan mengunci sendiri; tekanan permukaan ulir; dan stabilitas batang dongkrak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak bertumpu pada pakem kelompok ini: ulir baut adalah daerah konsentrasi tegangan tertinggi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir diambil kasus yang memuat pemeriksaan keamanan mengunci sendiri, lalu pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak dikerjakan mengikuti pakem faktor keamanan = tegangan maksimum dibagi tegangan izin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan keamanan mengunci sendiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perancangan mekanisme dongkrak ulir trapesium manual berkapasitas angkat terukur" sebagai bekal masuk; tanpa bekal itu, pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir dengan pakem poros bertangga menimbulkan konsentrasi tegangan; diagram Peterson; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya secara tepat dalam rangkaian perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Pada akhir subbab, pembaca sanggup membedakan daftar periksa spesifikasi bengkel untuk sambungan berulir dari ulir daya dan memilih pendekatan yang tepat untuk masing-masing di dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok daftar periksa spesifikasi bengkel untuk sambungan berulir dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir</li>
-    <li>Pokok ulir daya pada subbab ini</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-    <li>Fokus lanjutan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya sebagaimana dirumuskan pakem kelompok Elemen Mesin: sambungan baut dapat dibongkar pasang, bukan sambungan tetap. Pembaca dikenalkan pada kosakata pokoknya — daftar periksa spesifikasi bengkel untuk sambungan berulir; ulir daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya diringkas oleh pakem kelompok berikut: ulir baut adalah daerah konsentrasi tegangan tertinggi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus daftar periksa spesifikasi bengkel untuk sambungan berulir dari awal sampai akhir: rumusan soal, penerapan pakem momen puntir rencana T = 9,74 x 10^5 x P/n (kg.mm) pada daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data daftar periksa spesifikasi bengkel untuk sambungan berulir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan Terpadu Rakitan Sambungan Baut dan Mekanisme Dongkrak Ulir. Perluasan ke sambungan keling, las, dan adhesif (milik Buku 03 (Konstruksi dan Perancangan Mekanikal) serta rumpun Pengelasan dan Penyambungan), dan tidak membahas analisis kelelahan sambungan baut secara mendalam (milik rumpun Kekuatan Material dan Teori Kegagalan) mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan keamanan mengunci sendiri, tekanan permukaan ulir, dan stabilitas batang dongkrak" sebagai bekal masuk; tanpa bekal itu, daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Elemen Mesin. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Sularso: Sf1 = 6,0 faktor bahan, Sf2 = 2,0 faktor konsentrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil daftar periksa spesifikasi bengkel untuk sambungan berulir dan ulir daya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>E. Daftar Periksa Akhir Gambar Teknik, Spesifikasi Pengencangan, dan Peta Lanjut Buku 03</h3></summary>
+<p><strong>Catatan:</strong> Menyusun checklist gambar teknik sambungan ulir dan menutup Buku 02.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun spesifikasi gambar teknik sambungan ulir yang lengkap (kode ulir, kelas kekuatan, metode pengencangan, torsi, pengunci) dan memetakan transisi ke Buku 03.</p><h4>Poin bahasan</h4><p>Checklist wajib gambar teknik: kode ulir + kelas toleransi, kelas kekuatan baut & mur, ring keras, panjang jepitan; Catatan perakitan wajib: kondisi pelumasan, urutan pengencangan, torsi target/sudut, dan jenis pengunci.</p><h4>Definisi &amp; notasi</h4><p>Gambar rakitan sambungan ulir yang lengkap wajib mencantumkan: kode ulir & kelas toleransi (misal M12×1,75-6g), kelas kekuatan (ISO 898-1 8.8 / ISO 898-2 8), ring (ISO 7089 200HV), metode & torsi pengencangan (misal 88 N·m, μ = 0,14), serta elemen pengunci.</p><h4>Rumus &amp; prosedur</h4><p>1) Periksa 100% kecukupan ruang kunci dan lubang lolos ISO 273. 2) Verifikasi kecocokan kelas mur ≥ kelas baut. 3) Cantumkan catatan torsi + kondisi pelumas secara eksplisit di blok catatan gambar. 4) Lanjutkan ke Buku 03 jika desain membutuhkan sambungan permanen.</p><h4>Contoh &amp; latihan</h4><p>Untuk Studi Kasus 1, blok catatan gambar memuat: '8× Baut Hex ISO 4014 M12×65-8.8 + Mur ISO 4032 M12-8 + Ring ISO 7089 12-200HV; kencangkan bertahap pola silang (30% → 60% → 100%) hingga 88 N·m kondisi ulir bersih sedikit berminyak (K = 0,20)'. Latihan: Sebutkan tiga item informasi yang sering terlupa di blok catatan gambar sambungan ulir.</p><h4>Batas Cakupan</h4><p>Menutup seluruh cakupan Buku 02; sambungan las, keling, dan adhesif struktural dibahas pada Buku 03.</p><h4>Keterkaitan</h4><p>VDI 2230-1 (2015), Pasal 6 (Design notes and documentation); Bickford (2008), Introduction to the Design and Behavior of Bolted Joints, Ed. 4, ISBN 978-0-8493-8176-8, Bab 6 & Bab 7.</p><h4>Kesalahan umum</h4><p>Hanya menulis 'Baut M12×65' di daftar komponen (BOM) tanpa mencantumkan kelas kekuatan (8.8/10.9), kelas mur, ring, dan torsi pengencangan.</p>
+</details>
 </details>
