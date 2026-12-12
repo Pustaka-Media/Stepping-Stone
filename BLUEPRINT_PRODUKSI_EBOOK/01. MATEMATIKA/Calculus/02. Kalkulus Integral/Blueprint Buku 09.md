@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 09</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku “Integral Tak Tentu dan Antiturunan” menguraikan 20 bab berikut: Bab 1 Antiturunan sebagai Operasi Balik Turunan; Bab 2 Notasi Integral Tak Tentu dan Keluarga Solusi; Bab 3 Linearitas: Penjumlahan dan Pengeluaran Konstanta; Bab 4 Aturan Pangkat dan Pengaruh Pangkat Khusus −1; Bab 5 Antiturunan Eksponensial dan Bentuk Akar; Bab 6 Antiturunan Sinus, Kosinus, dan Sekan Kuadrat; Bab 7 Bentuk Trigonometri yang Memerlukan Penulisan Ulang; Bab 8 Antiturunan Tangen, Kotangen, dan Hasil Kali Sekan; Bab 9 Antiturunan Logaritma dan Bentuk arctan Dasar; Bab 10 Pemeriksaan Balik dan Verifikasi Hasil Integral; Bab 11 Peta Bentuk Dasar dan Keterbacaan Notasi; Bab 12 Integran Bernilai Mutlak dan Fungsi Sepotong; Bab 13 Antiturunan Fungsi Periodik dan Sifat Periodenya; Bab 14 Penyederhanaan Aljabar Sebelum Integrasi; Bab 15 Substitusi Linear sebagai Jembatan ke Buku 11; Bab 16 Peran Konstanta Integrasi pada Keluarga Kurva; Bab 17 Nilai Awal dan Penentuan Konstanta dari Satu Titik; Bab 18 Kesalahan Umum Penulisan dan Pemeriksaan Antiturunan; Bab 19 Membaca Tabel Antiturunan dan Batas Keberlakuannya; Bab 20 Studi Kasus: Menyusun Antiturunan Langkah demi Langkah. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral — Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 12 Integral Tak Wajar, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata — membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 04 pada rumpun 01. Fondasi dan Kalkulus Diferensial memuat prasyarat yang dipakai, yaitu bentuk aljabar, fungsi transenden, dan seluruh aturan diferensiasi.</p>
+<p><strong>Batas Cakupan:</strong> Buku “Integral Tak Tentu dan Antiturunan” menguraikan 20 bab berikut: Bab 1 Antiturunan sebagai Operasi Balik Turunan; Bab 2 Notasi Integral Tak Tentu dan Keluarga Solusi; Bab 3 Linearitas: Penjumlahan dan Pengeluaran Konstanta; Bab 4 Aturan Pangkat dan Pengaruh Pangkat Khusus −1; Bab 5 Antiturunan Eksponensial dan Bentuk Akar; Bab 6 Antiturunan Sinus, Kosinus, dan Sekan Kuadrat; Bab 7 Bentuk Trigonometri yang Memerlukan Penulisan Ulang; Bab 8 Antiturunan Tangen, Kotangen, dan Hasil Kali Sekan; Bab 9 Antiturunan Logaritma dan Bentuk arctan Dasar; Bab 10 Pemeriksaan Balik dan Verifikasi Hasil Integral; Bab 11 Peta Bentuk Dasar dan Keterbacaan Notasi; Bab 12 Integran Bernilai Mutlak dan Fungsi Sepotong; Bab 13 Antiturunan Fungsi Periodik dan Sifat Periodenya; Bab 14 Penyederhanaan Aljabar Sebelum Integrasi; Bab 15 Substitusi Linear sebagai Jembatan ke Buku 11; Bab 16 Peran Konstanta Integrasi pada Keluarga Kurva; Bab 17 Nilai Awal dan Penentuan Konstanta dari Satu Titik; Bab 18 Kesalahan Umum Penulisan dan Pemeriksaan Antiturunan; Bab 19 Membaca Tabel Antiturunan dan Batas Keberlakuannya; Bab 20 Studi Kasus: Menyusun Antiturunan Langkah demi Langkah. Kedua puluh bab itu seluruhnya menjadi cakupan buku ini. Buku lain dalam rumpun 02. Kalkulus Integral, Buku 10 Integral Tentu dan Teorema Dasar Kalkulus, Buku 11 Teknik Integrasi, Buku 12 Integral Tak Wajar, Buku 13 Aplikasi Integral pada Luas, Volume, dan Panjang Kurva, Buku 14 Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata, membahas pokoknya masing-masing dan tidak diulang di sini. Buku 01 sampai Buku 04 pada rumpun 01. Fondasi dan Kalkulus Diferensial memuat prasyarat yang dipakai, yaitu bentuk aljabar, fungsi transenden, dan seluruh aturan diferensiasi.</p>
 
 <details>
 <summary><h2>Bab 1: Antiturunan sebagai Operasi Balik Turunan</h2></summary>
@@ -13,6 +13,8 @@
 
   <details>
   <summary><h3>A. Membaca pertanyaan balik: dari turunan menuju fungsi asal</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan fungsi f adalah fungsi F yang turunannya sama dengan f pada suatu selang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -33,7 +35,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan belum memakai notasi integral dan belum menghasilkan rumus umum; keduanya dibahas pada Bab 2 dan Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai aturan pangkat Buku 04 Bab 2 dan menjadi dasar seluruh bab berikutnya. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 definisi antiturunan.</p>
+  <p>Subbab ini memakai aturan pangkat Buku 04 Bab 2 dan menjadi dasar seluruh bab berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 definisi antiturunan. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjawab dengan fungsi yang diturunkan sekali lagi, sehingga arah pertanyaannya terbalik dan hasilnya bukan antiturunan.</p>
 
@@ -41,6 +43,8 @@
 
   <details>
   <summary><h3>B. Antiturunan tidak tunggal: mengapa muncul keluarga fungsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Jika F adalah antiturunan f pada sebuah selang, maka setiap antiturunan lain berbentuk F + C dengan C konstanta.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -61,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada keluarga fungsi; penentuan satu anggota melalui nilai awal dibahas pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi alasan keberadaan notasi pada Bab 2. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.9 keluarga antiturunan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi alasan keberadaan notasi pada Bab 2. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10 keluarga antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hanya satu antiturunan lalu menganggapnya jawaban lengkap, sehingga konstanta hilang dari hasil.</p>
 
@@ -69,6 +73,8 @@
 
   <details>
   <summary><h3>C. Selang keberlakuan: antiturunan selalu pada satu selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan didefinisikan pada selang, bukan pada himpunan titik yang terputus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -83,13 +89,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Antiturunan didefinisikan pada selang, bukan pada himpunan titik yang terputus. Bila domain fungsi terbagi menjadi beberapa selang, konstanta pada setiap selang boleh berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan domain integran, lalu bagi menjadi selang yang bersambung, kemudian tuliskan konstanta terpisah untuk setiap selang, misalnya 1/x pada x < 0 dan x > 0.</p>
+  <p>Pertama tentukan domain integran, lalu bagi menjadi selang yang bersambung, kemudian tuliskan konstanta terpisah untuk setiap selang, misalnya 1/x pada x &lt; 0 dan x &gt; 0.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: antiturunan 1/x adalah ln|x| + C, tetapi C pada selang negatif boleh berbeda dari C pada selang positif. Latihan: sebutkan dua selang tempat antiturunan 1/x² sah.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas antiturunan yang melintasi titik terputus; kasus semacam itu ditangani secara terpisah pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi peringatan bagi Bab 9 dan Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 selang antiturunan.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi peringatan bagi Bab 9 dan Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 selang antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan satu konstanta untuk seluruh domain yang terputus, seolah antiturunan dapat melintasi titik nol.</p>
 
@@ -97,6 +103,8 @@
 
   <details>
   <summary><h3>D. Uji antiturunan melalui kemiringan dan grafik</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan grafis memanfaatkan tafsiran turunan sebagai kemiringan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -113,11 +121,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca kemiringan kurva antiturunan di beberapa titik, lalu bandingkan dengan tinggi integran di titik yang sama, kemudian cari titik yang tidak sesuai, misalnya x² miring negatif di kiri nol dan 2x juga bernilai negatif di sana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk f(x) = 2x, kurva F(x) = x² menurun di x < 0 dan menaik di x > 0, persis seperti tanda 2x. Latihan: periksa apakah sin x merupakan antiturunan cos x.</p>
+  <p>Contoh: untuk f(x) = 2x, kurva F(x) = x² menurun di x &lt; 0 dan menaik di x &gt; 0, persis seperti tanda 2x. Latihan: periksa apakah sin x merupakan antiturunan cos x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai pemeriksaan kualitatif; penafsiran luas dan akumulasi belum dipakai karena integral tentu belum didefinisikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai tafsiran kemiringan Buku 04 Bab 1 dan menjadi bekal pemeriksaan Bab 10. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.1 pemeriksaan grafis antiturunan.</p>
+  <p>Subbab ini memakai tafsiran kemiringan Buku 04 Bab 1 dan menjadi bekal pemeriksaan Bab 10. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.1 pemeriksaan grafis antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan tinggi kedua grafik alih-alih kemiringan, sehingga pasangan yang benar dinyatakan salah.</p>
 
@@ -125,6 +133,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: fungsi yang tidak memiliki antiturunan dasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Setiap fungsi kontinu memiliki antiturunan, tetapi tidak setiap antiturunan dapat ditulis dengan gabungan fungsi dasar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -145,7 +155,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret maupun integrasi numerik; keduanya menjadi bahan Buku 10 Bab 17 dan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 1 dan menandai batas yang dipegang sepanjang buku. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 fungsi tanpa antiturunan elementer.</p>
+  <p>Subbab ini menutup Bab 1 dan menandai batas yang dipegang sepanjang buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 fungsi tanpa antiturunan elementer. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan bahwa fungsi tanpa antiturunan dasar tidak memiliki antiturunan sama sekali, sehingga soal ditinggalkan padahal jawabannya dapat dihampiri.</p>
 
@@ -160,6 +170,8 @@
 
   <details>
   <summary><h3>A. Membaca lambang integral tak tentu dan diferensial</h3></summary>
+
+  <p><strong>Catatan:</strong> Notasi ∫f(x) dx menyatakan himpunan seluruh antiturunan f terhadap x.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -180,7 +192,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan belum menafsirkan dx sebagai diferensial tersendiri; tafsiran itu baru dipakai pada Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar penulisan seluruh bab berikutnya. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 notasi integral tak tentu.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar penulisan seluruh bab berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 notasi integral tak tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan dx ketika menuliskan soal, sehingga peubah integrasinya tidak jelas dan hasil tidak dapat diperiksa.</p>
 
@@ -188,6 +200,8 @@
 
   <details>
   <summary><h3>B. Peubah integrasi dan salah tulis peubah</h3></summary>
+
+  <p><strong>Catatan:</strong> Peubah integrasi menentukan terhadap apa antiturunan dicari.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -208,7 +222,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral lipat dengan lebih dari satu diferensial; bentuk itu menjadi bahan Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi peringatan bagi Bab 18 Subbab A. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 peubah integrasi.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi peringatan bagi Bab 18 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 peubah integrasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua huruf di dalam integran sebagai peubah integrasi, sehingga konstanta ikut diintegrasikan.</p>
 
@@ -216,6 +230,8 @@
 
   <details>
   <summary><h3>C. Keluarga kurva dan arti grafik konstanta integrasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Keluarga antiturunan tampak sebagai satu kurva yang digeser naik atau turun.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -236,7 +252,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membahas geseran tegak; perubahan bentuk kurva akibat konstanta di dalam fungsi bukan lagi anggota keluarga yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi bahan Bab 16. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 keluarga kurva antiturunan.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi bahan Bab 16. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 keluarga kurva antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggeser kurva ke kiri atau ke kanan saat menggambar konstanta, padahal konstanta integrasi menggeser secara tegak.</p>
 
@@ -244,6 +260,8 @@
 
   <details>
   <summary><h3>D. Membedakan integral tak tentu dari integral tentu</h3></summary>
+
+  <p><strong>Catatan:</strong> Integral tentu memuat batas dan menghasilkan bilangan, sedangkan integral tak tentu tidak memuat batas dan menghasilkan keluarga fungsi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -264,7 +282,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menegaskan perbedaan hasil; cara menghitung integral tentu dibahas sepenuhnya pada Buku 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi jembatan ke Buku 10 Bab 1. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §5.3 perbedaan integral tentu dan tak tentu.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi jembatan ke Buku 10 Bab 1. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 perbedaan integral tentu dan tak tentu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan konstanta C pada hasil integral tentu, padahal hasilnya bilangan tunggal yang tidak memuat konstanta.</p>
 
@@ -272,6 +290,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: notasi yang benar tetapi hasil salah</h3></summary>
+
+  <p><strong>Catatan:</strong> Notasi yang rapi tidak menjamin hasil yang benar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -292,7 +312,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebab kesalahan hitung satu per satu; daftarnya disusun pada Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 2 dan menjadi pengantar pemeriksaan Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan hasil integral.</p>
+  <p>Subbab ini menutup Bab 2 dan menjadi pengantar pemeriksaan Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 pemeriksaan hasil integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil hanya dari kerapian tulisannya, sehingga kesalahan koefisien lolos tanpa terdeteksi.</p>
 
@@ -307,6 +327,8 @@
 
   <details>
   <summary><h3>A. Antiturunan jumlah sebagai jumlah antiturunan</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan jumlah dua fungsi sama dengan jumlah antiturunan masing-masing, dan aturan yang sama berlaku untuk selisih.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -327,7 +349,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak berlaku untuk hasil kali dan hasil bagi, karena keduanya tidak dapat dipecah dengan cara yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai linearitas turunan Buku 04 Bab 3 dan menjadi dasar seluruh perhitungan berikutnya. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 aturan jumlah.</p>
+  <p>Subbab ini memakai linearitas turunan Buku 04 Bab 3 dan menjadi dasar seluruh perhitungan berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 aturan jumlah. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan konstanta pada setiap suku lalu menjumlahkannya, sehingga hasil memuat beberapa konstanta yang tidak diperlukan.</p>
 
@@ -335,6 +357,8 @@
 
   <details>
   <summary><h3>B. Mengeluarkan faktor konstanta dari tanda integral</h3></summary>
+
+  <p><strong>Catatan:</strong> Faktor yang tidak bergantung pada peubah integrasi bersifat konstan terhadap integrasi, sehingga boleh dipindahkan ke luar tanda integral.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -355,7 +379,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengeluaran konstanta dari integran yang memuat parameter lain; perlakuan parameter itu sudah dibahas pada Bab 2 Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab B dan menjadi alat utama Bab 4 sampai Bab 9. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 aturan konstanta berganda.</p>
+  <p>Subbab ini memakai Bab 2 Subbab B dan menjadi alat utama Bab 4 sampai Bab 9. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 aturan konstanta berganda. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan x dari integral karena bentuknya menyerupai koefisien, sehingga hasilnya salah secara mendasar.</p>
 
@@ -363,6 +387,8 @@
 
   <details>
   <summary><h3>C. Menggabungkan linearitas dengan penulisan ulang bentuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Banyak integran yang tampak rumit sebenarnya berupa jumlah setelah ditulis ulang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -383,7 +409,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membolehkan pembagian suku per suku pada pembilang; pembagian pada penyebut jumlah tidak sah dan dibahas sebagai kekeliruan pada Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta penulisan pangkat Bab 4 Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 penulisan ulang sebelum integrasi.</p>
+  <p>Subbab ini memakai Subbab A dan B serta penulisan pangkat Bab 4 Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.2 penulisan ulang sebelum integrasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi penyebut jumlah menjadi suku terpisah, misalnya menulis 1/(x + 1) sebagai 1/x + 1, padahal bentuk itu tidak sama.</p>
 
@@ -391,6 +417,8 @@
 
   <details>
   <summary><h3>D. Perlakuan koefisien pecahan dan penulisan hasil akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Koefisien pecahan diperlakukan sebagai konstanta biasa.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -411,7 +439,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas koefisien irasional yang menuntut penulisan ulang; contoh serupa muncul pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi latihan ketelitian bagi Bab 18. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 koefisien pecahan pada antiturunan.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan ketelitian bagi Bab 18. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 koefisien pecahan pada antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan penyebut dua kali saat menggabungkan pecahan, sehingga koefisien hasilnya menjadi terlalu kecil.</p>
 
@@ -419,6 +447,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: linearitas yang tidak berlaku pada hasil kali dan hasil bagi</h3></summary>
+
+  <p><strong>Catatan:</strong> Linearitas hanya menjamin perlakuan terhadap jumlah dan selisih.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -439,7 +469,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi teknik untuk hasil kali yang rumit; teknik itu baru tersedia pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 3 dan menandai batas linearitas bagi seluruh buku. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 batas aturan linearitas.</p>
+  <p>Subbab ini menutup Bab 3 dan menandai batas linearitas bagi seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 batas aturan linearitas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memecah hasil kali menjadi dua integral terpisah karena bentuknya menyerupai penjumlahan.</p>
 
@@ -454,6 +484,8 @@
 
   <details>
   <summary><h3>A. Aturan pangkat terbalik untuk pangkat selain −1</h3></summary>
+
+  <p><strong>Catatan:</strong> Untuk n ≠ −1, antiturunan x^n adalah x^{n+1}/(n+1) ditambah konstanta.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -474,7 +506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tak rasional yang memerlukan penulisan ulang; bentuk semacam itu muncul pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai aturan pangkat Buku 04 Bab 2 dan menjadi dasar Bab 5 dan Bab 7. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 aturan pangkat.</p>
+  <p>Subbab ini memakai aturan pangkat Buku 04 Bab 2 dan menjadi dasar Bab 5 dan Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 aturan pangkat. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi dengan pangkat lama alih-alih pangkat baru, sehingga hasilnya terlalu besar dengan faktor (n + 1)/n.</p>
 
@@ -482,6 +514,8 @@
 
   <details>
   <summary><h3>B. Mengapa pangkat −1 ditangani terpisah</h3></summary>
+
+  <p><strong>Catatan:</strong> Rumus pangkat menuntut pembagian dengan n + 1.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -502,7 +536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan bentuk logaritma dari definisi; penurunannya dibahas pada Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 9 Subbab A. Sumber: Strang dan Herman, *Calculus Volume 2*, OpenStax (2016), §1.6 kasus khusus pangkat −1.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 9 Subbab A. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.6 kasus khusus pangkat −1. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil x⁰/0 sebagai nol karena pangkatnya nol, padahal bentuk itu tidak terdefinisi.</p>
 
@@ -511,13 +545,15 @@
   <details>
   <summary><h3>C. Memeriksa antiturunan 1/x melalui penurunan logaritma</h3></summary>
 
+  <p><strong>Catatan:</strong> Turunan ln|x| sama dengan 1/x pada setiap selang tempat fungsi itu terdefinisi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa bahwa turunan ln|x| sama dengan 1/x pada kedua selang, lalu memakai hasil itu sebagai antiturunan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Turunan ln x untuk x > 0 dan ln(−x) untuk x < 0</li>
+    <li>Turunan ln x untuk x &gt; 0 dan ln(−x) untuk x &lt; 0</li>
     <li>Peran nilai mutlak dalam menyatukan kedua selang</li>
     <li>Contoh ∫(1/x) dx dan ∫(3/x) dx</li>
   </ul>
@@ -530,7 +566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggabungan dua konstanta pada domain terputus; hal itu sudah dibahas pada Bab 1 Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi dasar Bab 9. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 antiturunan 1/x.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi dasar Bab 9. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 antiturunan 1/x. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan ln x tanpa nilai mutlak, sehingga hasilnya tidak sah untuk x negatif.</p>
 
@@ -538,6 +574,8 @@
 
   <details>
   <summary><h3>D. Pangkat pecahan dan penulisan akar sebelum integrasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Aturan pangkat hanya berlaku pada bentuk pangkat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -558,7 +596,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas akar yang berada di dalam akar; penulisan ulang bentuk semacam itu menjadi bahan Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bekal Bab 7. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 pangkat pecahan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bekal Bab 7. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 pangkat pecahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi dengan pangkat baru yang masih berbentuk pecahan tanpa menyederhanakan, sehingga hasilnya ditulis sebagai pecahan bertingkat yang sulit dibaca.</p>
 
@@ -566,6 +604,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: selang yang memuat nol pada pangkat negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Pangkat negatif tidak terdefinisi di nol, sehingga antiturunannya hanya sah pada selang yang tidak memuat nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -586,7 +626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas antiturunan yang mengambil nilai berbeda pada kedua sisi nol; kasus itu termasuk fungsi sepotong pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 selang keberlakuan antiturunan pangkat negatif.</p>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 selang keberlakuan antiturunan pangkat negatif. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap hasil −1/x berlaku di seluruh garis bilangan, termasuk di nol yang tidak termasuk domain.</p>
 
@@ -601,6 +641,8 @@
 
   <details>
   <summary><h3>A. Antiturunan e^x dan sifat tetap dirinya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi e^x memiliki turunan yang sama dengan dirinya sendiri, sehingga antiturunannya juga e^x ditambah konstanta.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -621,7 +663,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas e^{kx} untuk k ≠ 1; bentuk itu memerlukan penulisan ulang dan dibahas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan eksponensial Buku 04 Bab 6 dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 antiturunan eksponensial.</p>
+  <p>Subbab ini memakai turunan eksponensial Buku 04 Bab 6 dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 antiturunan eksponensial. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap antiturunan e^x sama dengan e^x/x karena pangkatnya diperlakukan seperti pangkat biasa.</p>
 
@@ -629,6 +671,8 @@
 
   <details>
   <summary><h3>B. Antiturunan a^x dan peran faktor ln a</h3></summary>
+
+  <p><strong>Catatan:</strong> Basis selain e memerlukan faktor pembagi ln a karena turunan a^x memuat ln a.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -649,7 +693,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas basis yang berupa parameter; bentuk semacam itu dipakai pada Buku 14 Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan turunan a^x pada Buku 04 Bab 6. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.6 antiturunan fungsi eksponensial umum.</p>
+  <p>Subbab ini memakai Subbab A dan turunan a^x pada Buku 04 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.6 antiturunan fungsi eksponensial umum. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor 1/ln a, sehingga hasil turunannya menjadi ln a kali terlalu besar.</p>
 
@@ -657,6 +701,8 @@
 
   <details>
   <summary><h3>C. Akar pangkat tiga dan pangkat rasional lain</h3></summary>
+
+  <p><strong>Catatan:</strong> Akar pangkat tiga dan akar berpangkat lain mengikuti aturan pangkat begitu ditulis sebagai pangkat pecahan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -677,7 +723,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas akar yang berada di penyebut bersama suku lain; bentuk itu memerlukan penulisan ulang pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi bekal Bab 7. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 akar pangkat tiga.</p>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi bekal Bab 7. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 akar pangkat tiga. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik pembilang dan penyebut pada pangkat baru, sehingga hasilnya menjadi kebalikan dari yang benar.</p>
 
@@ -685,6 +731,8 @@
 
   <details>
   <summary><h3>D. Bentuk yang tampak eksponensial tetapi bukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi yang tampak serupa dapat berasal dari keluarga berbeda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -705,7 +753,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas x^x yang memerlukan penulisan ulang khusus; bentuk itu menjadi bahan Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta menegaskan kembali Bab 3 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.4 bentuk eksponensial dan pangkat.</p>
+  <p>Subbab ini memakai Subbab A dan B serta menegaskan kembali Bab 3 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4 bentuk eksponensial dan pangkat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai aturan eksponensial pada x^e, sehingga hasilnya memuat ln x yang tidak seharusnya muncul.</p>
 
@@ -713,6 +761,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: integran eksponensial yang tidak elementer</h3></summary>
+
+  <p><strong>Catatan:</strong> Sebagian integran eksponensial tidak memiliki antiturunan elementer walaupun fungsinya kontinu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -733,7 +783,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 integran eksponensial tanpa antiturunan elementer.</p>
+  <p>Subbab ini menutup Bab 5 dan menjadi peringatan bagi Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 integran eksponensial tanpa antiturunan elementer. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan aturan eksponensial pada e^{−x²} lalu melaporkan hasil yang salah sebagai antiturunan.</p>
 
@@ -748,6 +798,8 @@
 
   <details>
   <summary><h3>A. Pasangan sinus dan kosinus beserta tanda negatifnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan diperoleh dengan membalik pasangan turunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -768,7 +820,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sudut bersatuan derajat; seluruh bab memakai radian seperti pada Buku 04 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan trigonometri Buku 04 Bab 6 dan menjadi dasar Bab 7. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 antiturunan trigonometri.</p>
+  <p>Subbab ini memakai turunan trigonometri Buku 04 Bab 6 dan menjadi dasar Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 antiturunan trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan sin x sebagai cos x, sehingga tanda hasilnya terbalik dan pemeriksaan gagal.</p>
 
@@ -776,6 +828,8 @@
 
   <details>
   <summary><h3>B. Radian sebagai satuan wajib pada antiturunan trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Rumus turunan trigonometri yang dipakai seluruh buku berlaku untuk sudut dalam radian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -796,7 +850,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan faktor konversi derajat ke radian; penurunannya ada pada buku trigonometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 satuan radian pada antiturunan trigonometri.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 satuan radian pada antiturunan trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satuan sudut, sehingga hasil antiturunan dilaporkan tanpa faktor konversi yang diperlukan.</p>
 
@@ -804,6 +858,8 @@
 
   <details>
   <summary><h3>C. Antiturunan sekan kuadrat dan kosekan kuadrat</h3></summary>
+
+  <p><strong>Catatan:</strong> Sekan kuadrat dan kosekan kuadrat muncul sebagai turunan tangen dan kotangen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -824,7 +880,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekan berpangkat lain; bentuk itu memerlukan penulisan ulang pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan turunan tangen Buku 04 Bab 6. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.6 antiturunan sekan dan kosekan kuadrat.</p>
+  <p>Subbab ini memakai Subbab A dan turunan tangen Buku 04 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.6 antiturunan sekan dan kosekan kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan csc²x sebagai cot x tanpa tanda negatif, sehingga hasilnya berlawanan tanda.</p>
 
@@ -832,6 +888,8 @@
 
   <details>
   <summary><h3>D. Bentuk linear di dalam argumen trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Argumen linear menyumbang faktor k pada turunan, sehingga antiturunannya dibagi dengan k.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -852,7 +910,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada argumen linear; argumen kuadrat atau hasil kali memerlukan teknik Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pratinjau Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.3 argumen linear pada antiturunan trigonometri.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pratinjau Bab 15. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.3 argumen linear pada antiturunan trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan dengan k alih-alih membaginya, sehingga hasil turunannya menjadi k² kali terlalu besar.</p>
 
@@ -860,6 +918,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: tanda yang berubah pada selang berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Kesalahan tanda pada antiturunan trigonometri tidak selalu terlihat bila pemeriksaan hanya dilakukan pada satu titik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -880,7 +940,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas antiturunan yang berbeda bentuk pada selang berbeda; kasus itu muncul pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menjadi latihan bagi pemeriksaan Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan antiturunan trigonometri.</p>
+  <p>Subbab ini menutup Bab 6 dan menjadi latihan bagi pemeriksaan Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 pemeriksaan antiturunan trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil hanya pada x = 0, tempat banyak kesalahan tanda tidak terlihat karena nilainya nol.</p>
 
@@ -895,6 +955,8 @@
 
   <details>
   <summary><h3>A. Identitas Pythagoras untuk mengubah sin²x dan cos²x</h3></summary>
+
+  <p><strong>Catatan:</strong> Pangkat dua sinus atau kosinus tidak memiliki antiturunan dasar dalam bentuk itu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -915,7 +977,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tiga atau lebih; bentuk itu memerlukan pemisahan faktor dan dibahas pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab D dan identitas sudut ganda buku trigonometri. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 pangkat genap sinus dan kosinus.</p>
+  <p>Subbab ini memakai Bab 6 Subbab D dan identitas sudut ganda buku trigonometri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 pangkat genap sinus dan kosinus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas sin²x + cos²x = 1 untuk mengubah kuadrat menjadi satu, sehingga integran hilang seluruhnya.</p>
 
@@ -923,6 +985,8 @@
 
   <details>
   <summary><h3>B. Hasil kali sin mx cos nx dan penjumlahan ke bentuk selisih</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil kali dua fungsi trigonometri berargumen berbeda tidak memiliki antiturunan dasar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -943,7 +1007,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali tiga fungsi atau lebih; bentuk semacam itu diuraikan bertahap dengan rumus yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 8. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 hasil kali ke jumlah.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 8. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 hasil kali ke jumlah. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus jumlah ke hasil kali dengan arah terbalik, sehingga integran berubah menjadi hasil kali yang lebih rumit.</p>
 
@@ -951,6 +1015,8 @@
 
   <details>
   <summary><h3>C. Bentuk tangen kuadrat melalui identitas 1 + tan²x = sec²x</h3></summary>
+
+  <p><strong>Catatan:</strong> Tangen kuadrat tidak memiliki antiturunan dasar, tetapi dapat ditulis sebagai sekan kuadrat dikurangi satu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -971,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tangen yang lebih tinggi; bentuk itu memerlukan pengurangan pangkat berulang pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 tangen kuadrat.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 tangen kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas sin²x + cos²x = 1 pada tangen tanpa membagi dengan kosinus, sehingga hasilnya tidak sederhana.</p>
 
@@ -979,6 +1045,8 @@
 
   <details>
   <summary><h3>D. Bentuk hasil kali dengan satu faktor sebagai turunan faktor lain</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil kali sin x cos x dapat ditulis sebagai turunan sin²x dibagi dua atau sebagai negatif turunan cos²x dibagi dua.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -999,7 +1067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hasil kali yang menuntut penggantian peubah penuh; bentuk itu menjadi bahan Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta menjadi pratinjau Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 hasil kali sinus kosinus.</p>
+  <p>Subbab ini memakai Subbab A dan B serta menjadi pratinjau Bab 15. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.2 hasil kali sinus kosinus. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan dua antiturunan yang berbeda sebagai dua jawaban yang saling bertentangan, padahal keduanya hanya berbeda konstanta.</p>
 
@@ -1007,6 +1075,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: identitas yang mengubah domain hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Sebagian identitas hanya berlaku pada titik tertentu, sehingga penulisan ulang dapat mengubah domain integran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1027,7 +1097,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggolongan titik hilang secara rinci; penggolongan itu ada pada Buku 04 Bab 11 dan Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 12 dan Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 syarat identitas trigonometri.</p>
+  <p>Subbab ini menutup Bab 7 dan menjadi peringatan bagi Bab 12 dan Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 syarat identitas trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas tanpa mencatat titik yang hilang, sehingga hasilnya dipakai di titik yang tidak termasuk domain.</p>
 
@@ -1042,6 +1112,8 @@
 
   <details>
   <summary><h3>A. Antiturunan tan x melalui penulisan sin x/cos x</h3></summary>
+
+  <p><strong>Catatan:</strong> Tangen tidak memiliki antiturunan dasar, tetapi bentuk hasil baginya memuat pembilang yang merupakan negatif turunan penyebutnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1062,7 +1134,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi teknik umum untuk hasil bagi; pola yang dipakai di sini hanya berlaku karena pembilangnya turunan penyebut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi pratinjau Bab 15. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 antiturunan tangen.</p>
+  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi pratinjau Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 antiturunan tangen. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil sebagai ln|cos x| tanpa tanda negatif, sehingga turunannya menjadi −tan x.</p>
 
@@ -1070,6 +1142,8 @@
 
   <details>
   <summary><h3>B. Antiturunan cot x dan pasangan tandanya</h3></summary>
+
+  <p><strong>Catatan:</strong> Kotangen memiliki pola hasil bagi yang sama, tetapi susunan pembilang dan penyebutnya menghasilkan tanda yang berbeda dari tangen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1090,7 +1164,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kotangen berpangkat; bentuk itu memerlukan pengurangan pangkat pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menegaskan pola hasil bagi. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.2 antiturunan kotangen.</p>
+  <p>Subbab ini memakai Subbab A dan menegaskan pola hasil bagi. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 antiturunan kotangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar tanda kedua hasil karena menganggap tangen dan kotangen bersifat simetris sepenuhnya.</p>
 
@@ -1098,6 +1172,8 @@
 
   <details>
   <summary><h3>C. Hasil kali sekan dengan tangen dan kosekan dengan kotangen</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil kali sekan dengan tangen adalah turunan sekan, dan hasil kali kosekan dengan kotangen adalah negatif turunan kosekan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1118,7 +1194,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekan berpangkat dua atau lebih; bentuk itu dibahas pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 hasil kali sekan dan tangen.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 hasil kali sekan dan tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan csc x cot x sebagai csc x tanpa tanda negatif.</p>
 
@@ -1126,6 +1202,8 @@
 
   <details>
   <summary><h3>D. Sekan dan kosekan tunggal: bentuk yang memerlukan penulisan khusus</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan sekan tunggal memuat logaritma dari gabungan sekan dan tangen, bukan bentuk sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1146,7 +1224,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan bentuk baku itu; penurunannya memerlukan perkalian dengan bentuk sekawan yang dibahas pada Buku 11 Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi alasan keberadaan Bab 19. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 antiturunan sekan.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi alasan keberadaan Bab 19. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.2 antiturunan sekan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap ∫sec x dx termasuk bentuk dasar seperti ∫sec²x dx, sehingga hasilnya ditulis tan x.</p>
 
@@ -1154,6 +1232,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: antiturunan yang hanya sah pada selang tanda tertentu</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan tangen dan kotangen memuat logaritma dari fungsi yang berubah tanda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1174,7 +1254,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi sepotong yang menyatukan dua selang; bentuk itu menjadi bahan Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 8 dan menyerahkan pembaca ke keluarga logaritma Bab 9. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 batas selang antiturunan trigonometri.</p>
+  <p>Subbab ini menutup Bab 8 dan menyerahkan pembaca ke keluarga logaritma Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 batas selang antiturunan trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan ln(cos x) tanpa nilai mutlak, sehingga hasilnya tidak terdefinisi pada separuh domain.</p>
 
@@ -1189,6 +1269,8 @@
 
   <details>
   <summary><h3>A. Antiturunan 1/(x + a) dan peran konstanta geser</h3></summary>
+
+  <p><strong>Catatan:</strong> Penyebut linear menghasilkan logaritma nilai mutlak dengan argumen yang sama seperti penyebutnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1209,7 +1291,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut linear berulang; bentuk itu memerlukan pecahan parsial pada Buku 11 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi dasar pecahan parsial. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 bentuk logaritma dasar.</p>
+  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi dasar pecahan parsial. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 bentuk logaritma dasar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan faktor ½ pada penyebut berkoefisien 2, sehingga hasilnya dua kali terlalu besar.</p>
 
@@ -1217,6 +1299,8 @@
 
   <details>
   <summary><h3>B. Antiturunan 1/(x² + a²) sebagai arctangen</h3></summary>
+
+  <p><strong>Catatan:</strong> Penyebut kuadrat yang tidak dapat difaktorkan menghasilkan arctangen, bukan logaritma.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1237,7 +1321,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut kuadrat yang dapat difaktorkan; bentuk itu diselesaikan dengan pecahan parsial pada Buku 11 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pembanding bagi Bab 7 Subbab C. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 bentuk arctangen.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pembanding bagi Bab 7 Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5 bentuk arctangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil sebagai logaritma karena penyebutnya kuadrat, padahal bentuk itu tidak dapat difaktorkan.</p>
 
@@ -1245,6 +1329,8 @@
 
   <details>
   <summary><h3>C. Bentuk 1/(x² − a²) dan pemfaktoran penyebut</h3></summary>
+
+  <p><strong>Catatan:</strong> Penyebut berbentuk selisih kuadrat dapat difaktorkan, sehingga hasilnya berupa logaritma, bukan arctangen.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1265,7 +1351,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penyebut dua faktor linear; penyebut dengan lebih dari dua faktor memerlukan pecahan parsial pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Buku 11 Bab 6. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 selisih kuadrat.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Buku 11 Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 selisih kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bentuk arctangen pada penyebut yang dapat difaktorkan, sehingga hasilnya mengandung arctan yang tidak seharusnya muncul.</p>
 
@@ -1273,6 +1359,8 @@
 
   <details>
   <summary><h3>D. Antiturunan logaritma dan bentuk x ln x</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan logaritma natural memuat hasil kali x dengan ln x itu sendiri.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1293,7 +1381,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan bentuk baku tersebut; penurunannya memerlukan integrasi parsial pada Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi alasan pencantuman bentuk pada tabel Bab 19. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 antiturunan logaritma.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi alasan pencantuman bentuk pada tabel Bab 19. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.2 antiturunan logaritma. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan ln x sebagai 1/x, padahal 1/x adalah turunannya sehingga arahnya terbalik.</p>
 
@@ -1301,6 +1389,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: penyebut kuadrat dengan suku linear</h3></summary>
+
+  <p><strong>Catatan:</strong> Penyebut kuadrat dengan suku linear tidak langsung berbentuk baku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1321,7 +1411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembilang yang memuat suku x; bentuk itu memerlukan pemisahan menjadi dua bagian pada Buku 11 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menjadi jembatan ke pemeriksaan Bab 10. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.4 kuadrat sempurna pada penyebut.</p>
+  <p>Subbab ini menutup Bab 9 dan menjadi jembatan ke pemeriksaan Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4 kuadrat sempurna pada penyebut. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap penyebut yang memuat suku linear dapat langsung memakai bentuk baku tanpa melengkapi kuadrat.</p>
 
@@ -1336,6 +1426,8 @@
 
   <details>
   <summary><h3>A. Pemeriksaan dasar: turunkan hasil dan bandingkan dengan integran</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan balik memakai definisi antiturunan itu sendiri.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1356,7 +1448,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui grafik; cara itu sudah dipakai pada Bab 1 Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai definisi Bab 1 dan menjadi patokan seluruh bab berikutnya. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan antiturunan melalui penurunan.</p>
+  <p>Subbab ini memakai definisi Bab 1 dan menjadi patokan seluruh bab berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 pemeriksaan antiturunan melalui penurunan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa dengan mengintegrasikan ulang hasilnya, sehingga kesalahan yang sama dapat terulang tanpa terdeteksi.</p>
 
@@ -1364,6 +1456,8 @@
 
   <details>
   <summary><h3>B. Pemeriksaan pada beberapa titik dan selang berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan simbolik mungkin panjang, sedangkan pemeriksaan numerik pada dua atau tiga titik jauh lebih cepat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1384,7 +1478,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan otomatis dengan perangkat lunak; hal itu menjadi bahan Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 12. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 pemeriksaan numerik antiturunan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 12. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 pemeriksaan numerik antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji hanya pada x = 0, tempat banyak kesalahan tidak terlihat karena nilai integran atau hasilnya nol.</p>
 
@@ -1392,6 +1486,8 @@
 
   <details>
   <summary><h3>C. Membedakan kesalahan koefisien dari kesalahan tanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Kesalahan koefisien membuat turunan hasil menjadi kelipatan tetap integran, sedangkan kesalahan tanda membuatnya berlawanan tanda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1412,7 +1508,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kesalahan yang berasal dari salah membaca soal; jenis itu dibahas pada Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bekal Bab 18. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 perbaikan faktor tetap.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bekal Bab 18. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 perbaikan faktor tetap. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengulang seluruh perhitungan padahal kesalahannya hanya satu faktor tetap yang mudah diperbaiki.</p>
 
@@ -1420,6 +1516,8 @@
 
   <details>
   <summary><h3>D. Pemeriksaan hasil yang memuat logaritma dan nilai mutlak</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil yang memuat logaritma nilai mutlak hanya dapat diperiksa dengan benar bila kedua selang diuji.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1440,7 +1538,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penurunan ln|u| secara formal; penurunannya ada pada Buku 04 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi pemeriksaan wajib bagi Bab 12. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan hasil logaritma.</p>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi pemeriksaan wajib bagi Bab 12. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 pemeriksaan hasil logaritma. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melepas nilai mutlak pada hasil lalu menganggapnya tetap sah, sehingga pemeriksaan pada x negatif gagal.</p>
 
@@ -1448,6 +1546,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: pemeriksaan yang lolos pada satu selang tetapi gagal pada selang lain</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan yang hanya dijalankan pada satu selang dapat meloloskan hasil yang sebenarnya tidak sah di selang lain.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1464,11 +1564,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa seluruh domain, lalu tentukan selang yang gagal, kemudian tuliskan konstanta terpisah, misalnya x^{−1} pada (−∞, 0) dan (0, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antiturunan 1/x yang ditulis ln x gagal pada x < 0, sedangkan ln|x| lulus di kedua selang. Latihan: periksa antiturunan 1/x² pada x = −1.</p>
+  <p>Contoh: antiturunan 1/x yang ditulis ln x gagal pada x &lt; 0, sedangkan ln|x| lulus di kedua selang. Latihan: periksa antiturunan 1/x² pada x = −1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi sepotong yang menyusun dua cabang; bentuk itu menjadi bahan Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 pemeriksaan pada domain terputus.</p>
+  <p>Subbab ini menutup Bab 10 dan menjadi peringatan bagi Bab 18. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 pemeriksaan pada domain terputus. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hasil sudah benar setelah satu pemeriksaan pada satu titik, padahal titik itu berada di selang yang paling mudah.</p>
 
@@ -1483,6 +1583,8 @@
 
   <details>
   <summary><h3>A. Peta bentuk dasar: dari pangkat sampai arctangen</h3></summary>
+
+  <p><strong>Catatan:</strong> Peta bentuk dasar menyusun seluruh antiturunan yang sudah dibahas menurut jenis fungsinya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1503,7 +1605,7 @@
   <h4>Batas Cakupan</h4>
   <p>Peta ini hanya memuat bentuk yang sudah dibahas; bentuk yang belum muncul diserahkan ke Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 4 sampai Bab 9 dan menjadi rujukan Bab 19. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 tabel rumus antiturunan dasar.</p>
+  <p>Subbab ini merangkum Bab 4 sampai Bab 9 dan menjadi rujukan Bab 19. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 tabel rumus antiturunan dasar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih bentuk dasar hanya dari kemiripan huruf tanpa memeriksa jenis fungsinya, sehingga 1/x² disamakan dengan 1/x.</p>
 
@@ -1511,6 +1613,8 @@
 
   <details>
   <summary><h3>B. Menuliskan hasil dalam bentuk yang paling terbaca</h3></summary>
+
+  <p><strong>Catatan:</strong> Bentuk hasil yang berbeda dapat sama nilainya, tetapi tidak sama keterbacaannya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1531,7 +1635,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan satu bentuk baku untuk seluruh buku; pilihan disesuaikan dengan pemakaian berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pedoman penulisan Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 penulisan hasil antiturunan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pedoman penulisan Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 penulisan hasil antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan pecahan dengan penyebut berbeda tanpa menyamakan penyebut, sehingga bentuknya berubah nilai.</p>
 
@@ -1539,6 +1643,8 @@
 
   <details>
   <summary><h3>C. Batas keberlakuan setiap bentuk dasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Setiap bentuk dasar memiliki syarat yang membatasinya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1559,7 +1665,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat analitis yang menuntut bukti; syarat di sini dinyatakan secara praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 18 Subbab B. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 batas keberlakuan bentuk dasar.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 18 Subbab B. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 batas keberlakuan bentuk dasar. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bentuk dasar di luar batasnya karena tabel hanya dibaca pada kolom hasil tanpa kolom syarat.</p>
 
@@ -1567,6 +1673,8 @@
 
   <details>
   <summary><h3>D. Konsistensi lambang dan penulisan konstanta</h3></summary>
+
+  <p><strong>Catatan:</strong> Lambang konstanta yang berganti-ganti tanpa penjelasan membuat hasil sulit dibaca dan sering disalahartikan sebagai konstanta berbeda.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1587,7 +1695,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengatur tata tulis buku secara menyeluruh; aturan di sini hanya berlaku pada penulisan antiturunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pedoman Bab 16 sampai Bab 17. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 penulisan konstanta integrasi.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pedoman Bab 16 sampai Bab 17. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 penulisan konstanta integrasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan C dan K untuk hal yang sama dalam satu hasil, sehingga pembaca mengira keduanya berbeda peran.</p>
 
@@ -1595,6 +1703,8 @@
 
   <details>
   <summary><h3>E. Notasi mana yang dipakai pada penulisan lanjut</h3></summary>
+
+  <p><strong>Catatan:</strong> Notasi integral lebih ringkas untuk perhitungan, sedangkan notasi turunan terbalik lebih jelas untuk pembuktian dan pemeriksaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1615,7 +1725,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi Leibniz pada tingkat lanjut; bentuk itu menjadi bahan Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan menjadi jembatan ke penulisan formal Bab 16. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 notasi antiturunan dan notasi integral.</p>
+  <p>Subbab ini memakai Subbab D dan menjadi jembatan ke penulisan formal Bab 16. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 notasi antiturunan dan notasi integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur kedua notasi dalam satu persamaan, sehingga persamaan menjadi tidak sah secara penulisan.</p>
 
@@ -1623,6 +1733,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: tabel yang memuat bentuk di luar cakupan buku ini</h3></summary>
+
+  <p><strong>Catatan:</strong> Tabel antiturunan yang lengkap memuat banyak bentuk yang belum dapat diturunkan dengan alat buku ini.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1643,7 +1755,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi jalan pintas untuk bentuk tunda; seluruhnya diserahkan ke Buku 11 Bab 1 sampai Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 11 dan menjadi peta jalan menuju buku berikutnya. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 bentuk yang memerlukan teknik khusus.</p>
+  <p>Subbab ini menutup Bab 11 dan menjadi peta jalan menuju buku berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 bentuk yang memerlukan teknik khusus. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan aturan pangkat pada x sin x karena bentuknya memuat pangkat, sehingga hasilnya tidak dapat diperiksa.</p>
 
@@ -1658,6 +1770,8 @@
 
   <details>
   <summary><h3>A. Membuka nilai mutlak menjadi rumus per selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai mutlak bukan fungsi elementer tunggal, melainkan gabungan dua rumus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1674,11 +1788,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama buka nilai mutlaknya menjadi selang, lalu integrasikan setiap cabang, kemudian periksa sambungannya, misalnya |x| menjadi −x²/2 dan x²/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫|x| dx = x|x|/2 + C, yang sama dengan −x²/2 pada x < 0 dan x²/2 pada x ≥ 0. Latihan: hitung ∫|x − 2| dx pada [0, 4].</p>
+  <p>Contoh: ∫|x| dx = x|x|/2 + C, yang sama dengan −x²/2 pada x &lt; 0 dan x²/2 pada x ≥ 0. Latihan: hitung ∫|x − 2| dx pada [0, 4].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perhitungan nilai tertentu pada selang; integral tentu dibahas pada Buku 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi pola bagi Subbab B sampai E. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 integran bernilai mutlak.</p>
+  <p>Subbab ini memakai Bab 4 Subbab A dan menjadi pola bagi Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 integran bernilai mutlak. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan |x| sebagai x²/2 di seluruh garis bilangan, sehingga hasilnya negatif di x negatif.</p>
 
@@ -1686,6 +1800,8 @@
 
   <details>
   <summary><h3>B. Menyambung cabang antiturunan pada titik ganti</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan fungsi kontinu sebaiknya juga kontinu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1706,7 +1822,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas antiturunan yang sengaja tidak kontinu; pilihan itu hanya sah bila dinyatakan secara eksplisit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 antiturunan fungsi sepotong kontinu.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.2 antiturunan fungsi sepotong kontinu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dua konstanta bebas yang berbeda, sehingga antiturunan meloncat di titik sambung tanpa alasan.</p>
 
@@ -1714,6 +1830,8 @@
 
   <details>
   <summary><h3>C. Fungsi tangga dan antiturunan yang berupa garis</h3></summary>
+
+  <p><strong>Catatan:</strong> Fungsi tangga bernilai konstan pada setiap selang, sehingga antiturunannya berupa garis lurus pada selang itu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1734,7 +1852,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi tangga dengan tak hingga banyak loncatan; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi latihan penyambungan. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.3 integran fungsi sepotong.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi latihan penyambungan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.3 integran fungsi sepotong. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap antiturunan fungsi tangga juga fungsi tangga, padahal hasilnya berupa garis yang bersambung.</p>
 
@@ -1742,6 +1860,8 @@
 
   <details>
   <summary><h3>D. Pemeriksaan antiturunan sepotong melalui penurunan per cabang</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan antiturunan sepotong dilakukan per cabang, karena aturan turunan di titik sambung belum tentu berlaku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1758,11 +1878,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama turunkan setiap cabang pada selangnya, lalu periksa nilai di titik sambung, kemudian periksa kelandaiannya, misalnya x|x|/2 diturunkan menjadi x di kedua cabang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x|x|/2 diturunkan menjadi x untuk x < 0 dan x > 0, dengan nilai 0 di titik sambung. Latihan: periksa antiturunan |x − 1| per cabang.</p>
+  <p>Contoh: x|x|/2 diturunkan menjadi x untuk x &lt; 0 dan x &gt; 0, dengan nilai 0 di titik sambung. Latihan: periksa antiturunan |x − 1| per cabang.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas keterdiferensialan antiturunan di titik sambung secara formal; hal itu ada pada Buku 04 Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi bekal Bab 18 Subbab D. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 pemeriksaan antiturunan sepotong.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bekal Bab 18 Subbab D. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 pemeriksaan antiturunan sepotong. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hanya cabang kanan lalu menyimpulkan seluruh antiturunan benar, padahal cabang kiri belum diuji.</p>
 
@@ -1770,6 +1890,8 @@
 
   <details>
   <summary><h3>E. Nilai mutlak di dalam fungsi lain</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai mutlak yang membungkus fungsi lain berganti tanda di titik nol fungsi dalamnya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1790,7 +1912,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk semacam itu dibuka dari dalam ke luar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi latihan pencarian titik ganti. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 nilai mutlak fungsi majemuk.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan pencarian titik ganti. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 nilai mutlak fungsi majemuk. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap |x² − 4| hanya berganti tanda di satu titik, sehingga satu selang terlewat.</p>
 
@@ -1798,6 +1920,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: antiturunan sepotong yang tidak dapat disatukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Tidak setiap antiturunan sepotong dapat ditulis sebagai satu rumus tunggal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1818,7 +1942,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang tidak terintegralkan; seluruh integran di sini kontinu kecuali di titik ganti.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 20. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 penulisan antiturunan per selang.</p>
+  <p>Subbab ini menutup Bab 12 dan menjadi peringatan bagi Bab 20. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.2 penulisan antiturunan per selang. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan satu rumus tunggal untuk antiturunan sepotong, sehingga hasilnya salah pada salah satu selang.</p>
 
@@ -1833,6 +1957,8 @@
 
   <details>
   <summary><h3>A. Integran periodik: antiturunan yang tetap periodik</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan fungsi periodik tetap periodik hanya bila nilai rata-rata integran pada satu periode nol.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1853,7 +1979,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret Fourier; penguraian menjadi suku-suku periodik menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 antiturunan fungsi periodik.</p>
+  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 antiturunan fungsi periodik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan antiturunan fungsi periodik selalu periodik, sehingga suku tumbuh tidak diperhatikan.</p>
 
@@ -1861,6 +1987,8 @@
 
   <details>
   <summary><h3>B. Suku tumbuh dan penafsirannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai rata-rata yang tidak nol menambah sedikit akumulasi pada setiap periode, sehingga muncul suku linear.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1881,7 +2009,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penafsiran fisisnya; penerapan pada kerja dan massa menjadi bahan Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §6.1 suku tumbuh pada antiturunan periodik.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 suku tumbuh pada antiturunan periodik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang suku x karena dianggap mengganggu sifat periodik, padahal suku itu bagian sah dari antiturunan.</p>
 
@@ -1889,6 +2017,8 @@
 
   <details>
   <summary><h3>C. Pergeseran fase pada antiturunan trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan trigonometri dapat ditulis sebagai fungsi yang sama dengan pergeseran fase.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1909,7 +2039,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas amplitudo dan fase secara fisis; pembahasan getaran menjadi bahan Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan identitas pergeseran buku trigonometri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.3 pergeseran fase antiturunan.</p>
+  <p>Subbab ini memakai Subbab A dan identitas pergeseran buku trigonometri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.3 pergeseran fase antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap dua bentuk yang berbeda fase sebagai hasil yang saling bertentangan, lalu menghapus salah satunya.</p>
 
@@ -1917,6 +2047,8 @@
 
   <details>
   <summary><h3>D. Periode antiturunan yang lebih panjang</h3></summary>
+
+  <p><strong>Catatan:</strong> Periode antiturunan tidak selalu sama dengan periode integran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1937,7 +2069,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi periodik dengan periode tak rasional; bentuk semacam itu jarang muncul pada buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 7 Subbab A. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.2 periode fungsi trigonometri berpangkat.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 7 Subbab A. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 periode fungsi trigonometri berpangkat. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan periode antiturunan dengan periode integran tanpa memeriksa pangkat atau argumennya.</p>
 
@@ -1945,6 +2077,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: antiturunan yang tidak dapat ditulis dengan fungsi dasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Periodisitas integran tidak menjamin antiturunannya dapat ditulis dengan fungsi dasar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1965,7 +2099,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat secara rinci; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menegaskan batas yang sama seperti Bab 1 Subbab E. Sumber: Boelkins, Austin, and Schlicker, *Active Calculus* 2e (2025), §6.1 batas antiturunan elementer.</p>
+  <p>Subbab ini menutup Bab 13 dan menegaskan batas yang sama seperti Bab 1 Subbab E. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 batas antiturunan elementer. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua integran periodik memiliki antiturunan periodik yang tertutup, sehingga hasilnya dipaksakan.</p>
 
@@ -1980,6 +2114,8 @@
 
   <details>
   <summary><h3>A. Membagi suku per suku pada pembilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil bagi yang pembilangnya berupa jumlah dapat dipecah menjadi beberapa suku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2000,7 +2136,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut yang berupa jumlah; bentuk semacam itu memerlukan pecahan parsial pada Buku 11 Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai linearitas Bab 3 Subbab A dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 penyederhanaan aljabar sebelum integrasi.</p>
+  <p>Subbab ini memakai linearitas Bab 3 Subbab A dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 penyederhanaan aljabar sebelum integrasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi penyebut jumlah secara terpisah, sehingga integran berubah menjadi bentuk yang nilainya berbeda.</p>
 
@@ -2008,6 +2144,8 @@
 
   <details>
   <summary><h3>B. Mengalikan keluar hasil kali polinomial</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil kali polinomial dapat diuraikan menjadi jumlah suku, sehingga integrasinya hanya memerlukan aturan pangkat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2028,7 +2166,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengalian pangkat tinggi; bentuk seperti (x + 1)^{20} lebih baik memakai aturan rantai terbalik pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pilihan pertama pada Bab 15 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 pengalian keluar sebelum integrasi.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pilihan pertama pada Bab 15 Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 pengalian keluar sebelum integrasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan keluar pangkat tinggi sehingga pekerjaan menjadi sangat panjang tanpa manfaat.</p>
 
@@ -2036,6 +2174,8 @@
 
   <details>
   <summary><h3>C. Menyatukan pangkat dan akar menjadi satu pangkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil kali pangkat dan akar dengan basis sama dapat disatukan menjadi satu pangkat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2056,7 +2196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas basis berbeda; bentuk seperti 2^x x² tidak dapat disatukan dengan cara ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi bekal Bab 15. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 penyatuan pangkat.</p>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi bekal Bab 15. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 penyatuan pangkat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan pangkat pada penjumlahan suku, padahal aturan itu hanya berlaku pada hasil kali.</p>
 
@@ -2064,6 +2204,8 @@
 
   <details>
   <summary><h3>D. Memfaktorkan dan membatalkan faktor sekutu</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembatalan faktor sekutu mengubah hasil bagi menjadi bentuk sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2084,7 +2226,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggolongan titik lubang; hal itu ada pada Buku 04 Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai pemfaktoran Buku 01 dan menjadi peringatan bagi Bab 18. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.4 penyederhanaan sebelum integrasi.</p>
+  <p>Subbab ini memakai pemfaktoran Buku 01 dan menjadi peringatan bagi Bab 18. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.4 penyederhanaan sebelum integrasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Membatalkan faktor tanpa mencatat titik yang hilang, sehingga antiturunan dilaporkan berlaku di luar domain.</p>
 
@@ -2092,6 +2234,8 @@
 
   <details>
   <summary><h3>E. Substitusi bentuk aljabar sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Peubah bantu sederhana mengubah integran menjadi bentuk yang lebih mudah dibaca.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2112,7 +2256,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggantian diferensial; langkah itu menjadi inti Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Bab 15. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 peubah bantu sederhana.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Bab 15. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 peubah bantu sederhana. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti peubah tetapi lupa mengembalikan hasil ke peubah asal, sehingga jawaban tidak memakai x.</p>
 
@@ -2120,6 +2264,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: penyederhanaan yang mengubah domain</h3></summary>
+
+  <p><strong>Catatan:</strong> Penyederhanaan yang mengubah domain adalah penyederhanaan yang sah pada sebagian domain saja.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2140,7 +2286,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas domain bentuk trigonometri; hal itu sudah dibahas pada Bab 7 Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 penyederhanaan yang mengubah domain.</p>
+  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 penyederhanaan yang mengubah domain. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyederhanakan tanpa memeriksa domain, sehingga antiturunan dilaporkan berlaku di titik yang tidak termasuk domain.</p>
 
@@ -2155,6 +2301,8 @@
 
   <details>
   <summary><h3>A. Pola argumen linear: membagi dengan turunan argumen</h3></summary>
+
+  <p><strong>Catatan:</strong> Argumen linear memiliki turunan berupa konstanta, sehingga antiturunan fungsi luarnya cukup dibagi dengan konstanta itu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2175,7 +2323,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya berlaku untuk argumen linear; argumen kuadrat atau hasil kali diserahkan ke Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab D dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 pola argumen linear.</p>
+  <p>Subbab ini memakai Bab 6 Subbab D dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pola argumen linear. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi dengan konstanta geser alih-alih koefisien peubah, sehingga hasilnya salah walaupun bentuknya mirip.</p>
 
@@ -2183,6 +2331,8 @@
 
   <details>
   <summary><h3>B. Substitusi linear dalam penulisan u = ax + b</h3></summary>
+
+  <p><strong>Catatan:</strong> Substitusi linear menuliskan ulang integran dalam peubah bantu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2203,7 +2353,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memerlukan penyesuaian faktor peubah; bentuk itu dibahas pada Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pratinjau teknik penuh. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 substitusi linear.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pratinjau teknik penuh. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 substitusi linear. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti peubah tanpa mengganti diferensialnya, sehingga dx tertinggal dan hasilnya tidak sah.</p>
 
@@ -2211,6 +2361,8 @@
 
   <details>
   <summary><h3>C. Mengenali bentuk yang belum siap disubstitusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Substitusi linear hanya berhasil bila seluruh integran dapat ditulis dalam peubah bantu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2231,7 +2383,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyelesaian lengkap bentuk semacam itu; penyelesaiannya memerlukan integrasi parsial pada Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi batas kejujuran bab ini. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.2 kesiapan bentuk substitusi.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi batas kejujuran bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.2 kesiapan bentuk substitusi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa substitusi pada bentuk yang belum siap, lalu menyisakan x di dalam integral tanpa penjelasan.</p>
 
@@ -2239,6 +2391,8 @@
 
   <details>
   <summary><h3>D. Memilih antara pengalian keluar dan substitusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Pilihan antara pengalian keluar dan substitusi bergantung pada derajat pangkat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2259,7 +2413,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi patokan angka pasti; batas pilihan bergantung pada bentuk dan kebiasaan pengerjanya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 14 Subbab B dan menjadi latihan keputusan. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.5 perbandingan cara.</p>
+  <p>Subbab ini memakai Bab 14 Subbab B dan menjadi latihan keputusan. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5 perbandingan cara. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan keluar pangkat dua belas karena terbiasa, sehingga pekerjaan berlangsung sangat panjang.</p>
 
@@ -2267,6 +2421,8 @@
 
   <details>
   <summary><h3>E. Pemeriksaan hasil substitusi melalui penurunan berantai</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil substitusi selalu dapat diperiksa dengan aturan rantai, karena substitusi adalah kebalikan aturan itu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2287,7 +2443,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan aturan rantai lagi; aturan itu sudah dibahas pada Buku 04 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menutup rangkaian pemeriksaan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.5 pemeriksaan hasil substitusi.</p>
+  <p>Subbab ini memakai Subbab A dan menutup rangkaian pemeriksaan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pemeriksaan hasil substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hasil tanpa aturan rantai, sehingga faktor turunan argumen tidak ikut diperiksa.</p>
 
@@ -2295,6 +2451,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: substitusi yang mengubah batas domain</h3></summary>
+
+  <p><strong>Catatan:</strong> Sebagian substitusi menuntut syarat tambahan agar dapat dibalik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2315,7 +2473,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembalikan substitusi trigonometri; hal itu menjadi bahan Buku 11 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 15 dan menegaskan batas teknik yang dipakai. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.3 syarat pembalikan substitusi.</p>
+  <p>Subbab ini menutup Bab 15 dan menegaskan batas teknik yang dipakai. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 syarat pembalikan substitusi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik substitusi tanpa memeriksa tanda, sehingga hasilnya berlaku hanya pada separuh domain.</p>
 
@@ -2330,6 +2488,8 @@
 
   <details>
   <summary><h3>A. Satu derajat kebebasan pada setiap antiturunan</h3></summary>
+
+  <p><strong>Catatan:</strong> Setiap kali integrasi menambahkan satu konstanta sembarang, sehingga jumlah konstanta sama dengan jumlah integrasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2350,7 +2510,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas persamaan diferensial orde tinggi; penyelesaiannya menjadi bahan Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi dasar Bab 17. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 konstanta pada integrasi berulang.</p>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi dasar Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 konstanta pada integrasi berulang. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu konstanta untuk dua kali integrasi, sehingga satu derajat kebebasan hilang dan hasilnya tidak umum.</p>
 
@@ -2358,6 +2518,8 @@
 
   <details>
   <summary><h3>B. Keluarga kurva sebagai satu bentuk dengan banyak salinan</h3></summary>
+
+  <p><strong>Catatan:</strong> Anggota keluarga antiturunan berbeda hanya pada geseran tegak, sehingga jarak tegak antaranggota tetap.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2378,7 +2540,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membahas geseran tegak; perubahan bentuk kurva tidak termasuk anggota keluarga yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi bekal Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.1 keluarga kurva.</p>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi bekal Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.1 keluarga kurva. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggambar anggota keluarga sebagai kurva yang berpotongan, sehingga sifat keluarga antiturunan menjadi tidak konsisten.</p>
 
@@ -2386,6 +2548,8 @@
 
   <details>
   <summary><h3>C. Memilih anggota keluarga yang memenuhi syarat tambahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Syarat tambahan berupa satu titik menetapkan nilai konstanta secara tunggal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2406,7 +2570,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat berupa nilai kemiringan; syarat semacam itu memerlukan integrasi kedua pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pratinjau Bab 17. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 penentuan konstanta dari satu titik.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pratinjau Bab 17. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 penentuan konstanta dari satu titik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menebak konstanta dari gambar tanpa menghitung, sehingga titik yang diketahui tidak benar-benar dipenuhi.</p>
 
@@ -2414,6 +2578,8 @@
 
   <details>
   <summary><h3>D. Konstanta integrasi pada hasil yang memakai nilai mutlak</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan pada domain terputus boleh memakai konstanta berbeda pada setiap selang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2434,7 +2600,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyatuan konstanta melalui syarat sambung; hal itu dibahas pada Bab 12 Subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 konstanta per selang.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 12 Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 konstanta per selang. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu konstanta untuk dua selang terputus, seolah antiturunan melintasi titik nol.</p>
 
@@ -2442,6 +2608,8 @@
 
   <details>
   <summary><h3>E. Konstanta yang hilang saat hasil diturunkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Penurunan menghapus konstanta, sehingga pemeriksaan balik tidak dapat menetapkan nilainya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2462,7 +2630,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penentuan konstanta dari data terukur; hal itu dibahas pada Bab 17 dan Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menutup rangkaian konstanta. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 konstanta yang hilang pada penurunan.</p>
+  <p>Subbab ini memakai Subbab A dan menutup rangkaian konstanta. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 konstanta yang hilang pada penurunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap pemeriksaan balik dapat membuktikan nilai konstanta, sehingga konstanta yang salah tetap dilaporkan benar.</p>
 
@@ -2470,6 +2638,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: dua antiturunan yang tampak berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Dua antiturunan fungsi yang sama selalu berbeda dengan konstanta.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2490,7 +2660,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian identitas trigonometri; identitas yang dipakai ada pada buku trigonometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 16 dan menjadi latihan penting bagi Bab 20. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 kesetaraan bentuk antiturunan.</p>
+  <p>Subbab ini menutup Bab 16 dan menjadi latihan penting bagi Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1 kesetaraan bentuk antiturunan. Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan salah satu hasil pasti salah karena bentuknya berbeda, padahal keduanya sah.</p>
 
@@ -2505,6 +2675,8 @@
 
   <details>
   <summary><h3>A. Pola nilai awal: dari keluarga menuju satu fungsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Nilai awal adalah satu pasangan data yang menghubungkan masukan dengan keluaran antiturunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2525,7 +2697,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai data berbentuk nilai fungsi; data berbentuk kemiringan dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 16 Subbab C dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 masalah nilai awal.</p>
+  <p>Subbab ini memakai Bab 16 Subbab C dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 masalah nilai awal. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan konstanta hasil penyelesaian sebagai C lagi, sehingga nilainya tidak tampak pada hasil akhir.</p>
 
@@ -2533,6 +2705,8 @@
 
   <details>
   <summary><h3>B. Dua data untuk dua kali integrasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Integrasi dua kali menghasilkan dua konstanta, sehingga diperlukan dua data.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2553,7 +2727,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas masalah nilai batas dengan data di dua ujung berbeda; bentuk itu menjadi bahan Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi latihan urutan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 masalah dua data.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan urutan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 masalah dua data. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai kedua data pada tahap yang sama, sehingga satu konstanta tidak pernah ditetapkan dan hasilnya masih memuat C.</p>
 
@@ -2561,6 +2735,8 @@
 
   <details>
   <summary><h3>C. Data awal yang berupa laju dan tafsirannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Data awal dapat berupa nilai fungsi maupun laju.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2581,7 +2757,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak dengan percepatan berubah; bentuk itu menjadi bahan Buku 35.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan tafsiran laju Buku 04 Bab 8. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 data awal berupa laju.</p>
+  <p>Subbab ini memakai Subbab A dan tafsiran laju Buku 04 Bab 8. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 data awal berupa laju. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satuan data, sehingga konstanta hasilnya dilaporkan tanpa satuan yang sesuai.</p>
 
@@ -2589,6 +2765,8 @@
 
   <details>
   <summary><h3>D. Pemeriksaan hasil setelah konstanta ditetapkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil akhir nilai awal harus lulus dua pemeriksaan: turunannya harus kembali ke fungsi yang diketahui, dan nilainya di titik awal harus sama dengan data.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2609,7 +2787,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah pemeriksaan ketiga; dua cara itu sudah cukup untuk kasus satu dan dua konstanta.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup rangkaian nilai awal. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 pemeriksaan hasil nilai awal.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup rangkaian nilai awal. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 pemeriksaan hasil nilai awal. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hanya penurunan, sehingga konstanta yang salah tetap lolos karena turunannya tidak berubah.</p>
 
@@ -2617,6 +2795,8 @@
 
   <details>
   <summary><h3>E. Data yang tidak konsisten dan cara mengenalinya</h3></summary>
+
+  <p><strong>Catatan:</strong> Data awal yang saling bertentangan menghasilkan dua nilai konstanta berbeda untuk satu antiturunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2637,7 +2817,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan data terukur yang mengandung galat; hal itu menjadi bahan Buku 08 Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menjadi peringatan bagi soal terapan. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.9 data yang tidak konsisten.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi peringatan bagi soal terapan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9 data yang tidak konsisten. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan satu konstanta pada dua data yang bertentangan, lalu melaporkan hasil yang tidak memenuhi salah satu data.</p>
 
@@ -2645,6 +2825,8 @@
 
   <details>
   <summary><h3>F. Data awal pada soal yang memuat nilai mutlak</h3></summary>
+
+  <p><strong>Catatan:</strong> Pada antiturunan sepotong, data awal hanya menetapkan konstanta pada selang tempat data itu berada.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2665,7 +2847,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal dengan dua data pada dua selang berbeda; bentuk semacam itu jarang dan diselesaikan dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 12 Subbab B dan menjadi gabungan dua bab. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.2 nilai awal pada antiturunan sepotong.</p>
+  <p>Subbab ini memakai Bab 12 Subbab B dan menjadi gabungan dua bab. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.2 nilai awal pada antiturunan sepotong. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai data dari satu selang untuk menetapkan konstanta selang lain, sehingga hasilnya tidak bersambung.</p>
 
@@ -2673,6 +2855,8 @@
 
   <details>
   <summary><h3>G. Kasus batas: data awal yang berada di luar domain</h3></summary>
+
+  <p><strong>Catatan:</strong> Data awal harus berada di dalam domain antiturunan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2693,7 +2877,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggantian data melalui pendekatan limit; bentuk itu menjadi bahan Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi soal terapan Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 kelayakan data awal.</p>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi soal terapan Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 kelayakan data awal. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai data di luar domain karena angkanya mudah, sehingga hasilnya tidak sah walau tampak rapi.</p>
 
@@ -2708,6 +2892,8 @@
 
   <details>
   <summary><h3>A. Kesalahan notasi: dx hilang dan peubah tertukar</h3></summary>
+
+  <p><strong>Catatan:</strong> Kesalahan notasi tidak mengubah nilai hasil, tetapi membuat pekerjaan tidak dapat diperiksa.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2728,7 +2914,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi diferensial tingkat tinggi; bentuk itu menjadi bahan Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi kesalahan pertama galeri ini. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kesalahan notasi.</p>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi kesalahan pertama galeri ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kesalahan notasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan dx karena dianggap tanda baca, sehingga hasilnya tidak dapat diperiksa melalui penurunan.</p>
 
@@ -2736,6 +2922,8 @@
 
   <details>
   <summary><h3>B. Kesalahan bentuk: memakai aturan pangkat pada pangkat −1 dan sebaliknya</h3></summary>
+
+  <p><strong>Catatan:</strong> Aturan pangkat dan bentuk logaritma tertukar hanya pada pangkat −1.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2756,7 +2944,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat yang sangat dekat dengan −1; bentuk itu tetap memakai aturan pangkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi kesalahan kedua galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 kesalahan pangkat −1.</p>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi kesalahan kedua galeri. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 kesalahan pangkat −1. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai logaritma untuk semua pangkat negatif, sehingga integran x^{−2} menghasilkan hasil yang salah.</p>
 
@@ -2764,6 +2952,8 @@
 
   <details>
   <summary><h3>C. Kesalahan tanda pada antiturunan trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Kesalahan tanda muncul karena pasangan turunan trigonometri memuat tanda negatif.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2784,7 +2974,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas tanda pada argumen linear; hal itu sudah dibahas pada Bab 6 Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 dan Bab 8 dan menjadi kesalahan ketiga galeri. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 kesalahan tanda antiturunan.</p>
+  <p>Subbab ini memakai Bab 6 dan Bab 8 dan menjadi kesalahan ketiga galeri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 kesalahan tanda antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memeriksa hanya pada x = 0, sehingga kesalahan tanda tidak terlihat karena nilai fungsinya nol.</p>
 
@@ -2792,6 +2982,8 @@
 
   <details>
   <summary><h3>D. Kesalahan penanganan: antiturunan sepotong yang tidak bersambung</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan fungsi kontinu seharusnya kontinu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2812,7 +3004,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas antiturunan yang sengaja tidak kontinu; pilihan itu harus dinyatakan eksplisit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 12 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 kesalahan antiturunan sepotong.</p>
+  <p>Subbab ini memakai Bab 12 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kesalahan antiturunan sepotong. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai dua konstanta berbeda tanpa memeriksa sambungan, sehingga antiturunan meloncat di titik ganti.</p>
 
@@ -2820,6 +3012,8 @@
 
   <details>
   <summary><h3>E. Kesalahan konstanta: C hilang atau C dipakai terlalu banyak</h3></summary>
+
+  <p><strong>Catatan:</strong> Jumlah konstanta harus sesuai dengan jumlah integrasi dan jumlah selang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2840,7 +3034,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penamaan konstanta pada hasil panjang; penamaan yang konsisten sudah dibahas pada Bab 11 Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 16 Subbab A dan D dan menjadi kesalahan kelima galeri. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 kesalahan penulisan konstanta.</p>
+  <p>Subbab ini memakai Bab 16 Subbab A dan D dan menjadi kesalahan kelima galeri. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 kesalahan penulisan konstanta. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan C pada setiap suku hasil, sehingga hasil memuat beberapa konstanta yang sebenarnya satu.</p>
 
@@ -2848,6 +3042,8 @@
 
   <details>
   <summary><h3>F. Kesalahan pemeriksaan: lolos satu uji, disimpulkan benar</h3></summary>
+
+  <p><strong>Catatan:</strong> Satu pemeriksaan hanya menguji satu sifat.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2868,7 +3064,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan dengan perangkat lunak; hal itu menjadi bahan Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 10 Subbab A sampai C dan menjadi penutup galeri. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 pemeriksaan berlapis.</p>
+  <p>Subbab ini memakai Bab 10 Subbab A sampai C dan menjadi penutup galeri. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 pemeriksaan berlapis. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hasil benar setelah satu pemeriksaan, padahal pemeriksaan itu tidak menguji koefisien.</p>
 
@@ -2883,6 +3079,8 @@
 
   <details>
   <summary><h3>A. Struktur tabel dan kolom syarat yang sering terlewat</h3></summary>
+
+  <p><strong>Catatan:</strong> Tabel antiturunan memuat tiga informasi: bentuk integran, hasil, dan syarat keberlakuan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2903,7 +3101,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memuat tabel lengkap; tabel yang dipakai dibatasi pada bentuk yang sudah dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 11 Subbab A dan C dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.6 penggunaan tabel integral.</p>
+  <p>Subbab ini memakai Bab 11 Subbab A dan C dan menjadi dasar Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6 penggunaan tabel integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca hasil tanpa syarat, sehingga antiturunan dipakai pada titik yang tidak termasuk domain.</p>
 
@@ -2911,6 +3109,8 @@
 
   <details>
   <summary><h3>B. Mencocokkan bentuk dengan baris tabel yang paling dekat</h3></summary>
+
+  <p><strong>Catatan:</strong> Integran yang tidak persis sama sering dapat dicocokkan setelah penulisan ulang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2931,7 +3131,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pencocokan bentuk trigonometri majemuk; bentuk itu memerlukan penulisan ulang pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bekal Subbab C. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 pencocokan bentuk tabel.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bekal Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3 pencocokan bentuk tabel. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencocokkan bentuk tanpa menyesuaikan konstanta, sehingga hasilnya berbeda faktor tetap dari yang benar.</p>
 
@@ -2939,6 +3139,8 @@
 
   <details>
   <summary><h3>C. Mengembalikan hasil tabel ke peubah asal</h3></summary>
+
+  <p><strong>Catatan:</strong> Hasil tabel sering dinyatakan dalam peubah bantu atau bentuk baku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2959,7 +3161,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengembalian bentuk trigonometri terbalik yang memerlukan gambar segitiga; hal itu menjadi bahan Buku 11 Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan wajib. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.4 pengembalian peubah.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pemeriksaan wajib. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.4 pengembalian peubah. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil dalam peubah bantu, sehingga jawaban tidak dalam peubah yang diminta soal.</p>
 
@@ -2967,6 +3169,8 @@
 
   <details>
   <summary><h3>D. Batas tabel: bentuk yang memerlukan teknik di luar tabel</h3></summary>
+
+  <p><strong>Catatan:</strong> Tabel dasar hanya memuat bentuk yang sudah dibahas pada buku ini.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2987,7 +3191,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi petunjuk teknik lanjut; seluruhnya diserahkan ke Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi peta jalan ke Buku 11. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.5 batas penggunaan tabel.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi peta jalan ke Buku 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5 batas penggunaan tabel. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan baris tabel yang mirip, sehingga hasilnya tidak dapat diperiksa melalui penurunan.</p>
 
@@ -2995,6 +3199,8 @@
 
   <details>
   <summary><h3>E. Memakai tabel bersama penulisan ulang aljabar</h3></summary>
+
+  <p><strong>Catatan:</strong> Tabel menjadi jauh lebih berguna bila didahului penyederhanaan aljabar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3015,7 +3221,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; hal itu sudah dibahas pada Bab 14 Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 14 dan Subbab B dan menjadi latihan terpadu. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §3.5 penggunaan tabel bersama aljabar.</p>
+  <p>Subbab ini memakai Bab 14 dan Subbab B dan menjadi latihan terpadu. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.5 penggunaan tabel bersama aljabar. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencocokkan tabel pada bentuk yang belum disederhanakan, sehingga baris yang tepat tidak ditemukan.</p>
 
@@ -3023,6 +3229,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: tabel yang memberi hasil setara dengan bentuk berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Sebagian tabel memuat dua baris yang hasilnya setara sampai konstanta.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3043,7 +3251,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian identitas yang dipakai; identitas itu diambil dari buku trigonometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 19 dan menjadi bekal studi kasus Bab 20. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 kesetaraan hasil tabel.</p>
+  <p>Subbab ini menutup Bab 19 dan menjadi bekal studi kasus Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3 kesetaraan hasil tabel. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan tabel yang berbeda salah karena hasilnya tidak sama bentuk, padahal keduanya setara.</p>
 
@@ -3058,6 +3266,8 @@
 
   <details>
   <summary><h3>A. Kasus satu: integran polinomial dengan campuran bentuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Integran campuran diselesaikan dengan memecahnya menjadi suku-suku yang masing-masing termasuk bentuk dasar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3078,7 +3288,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah aturan baru; seluruh aturan yang dipakai sudah dibahas pada Bab 3 sampai Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan Bab 11 Subbab A dan menjadi kasus pembuka. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §5.4 latihan terpadu.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan Bab 11 Subbab A dan menjadi kasus pembuka. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 latihan terpadu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan satu suku karena bentuknya berbeda, sehingga hasilnya tidak lengkap walaupun setiap suku benar.</p>
 
@@ -3086,6 +3296,8 @@
 
   <details>
   <summary><h3>B. Kasus dua: integran trigonometri yang memerlukan penulisan ulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Integran trigonometri gabungan sering memerlukan dua identitas berbeda dalam satu soal.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3106,7 +3318,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tiga atau lebih; bentuk itu diserahkan ke Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab A dan C dan menjadi kasus kedua. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.5 latihan terpadu trigonometri.</p>
+  <p>Subbab ini memakai Bab 7 Subbab A dan C dan menjadi kasus kedua. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 latihan terpadu trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas yang sama untuk kedua suku, sehingga salah satu suku tidak berubah menjadi bentuk dasar.</p>
 
@@ -3114,6 +3326,8 @@
 
   <details>
   <summary><h3>C. Kasus tiga: nilai awal pada model sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Model sederhana memberi laju perubahan sebagai fungsi waktu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3134,7 +3348,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model pendinginan eksponensial; model itu memerlukan Buku 35 Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 17 Subbab A dan C dan menjadi kasus ketiga. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §6.2 model nilai awal.</p>
+  <p>Subbab ini memakai Bab 17 Subbab A dan C dan menjadi kasus ketiga. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 model nilai awal. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satuan data awal, sehingga konstanta hasilnya tidak dapat ditafsirkan.</p>
 
@@ -3142,6 +3356,8 @@
 
   <details>
   <summary><h3>D. Kasus empat: antiturunan sepotong yang harus disambung</h3></summary>
+
+  <p><strong>Catatan:</strong> Antiturunan sepotong memerlukan penyambungan agar hasilnya kontinu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3158,11 +3374,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama buka nilai mutlaknya, lalu integrasikan setiap cabang, kemudian sambungkan dan periksa, misalnya |2x − 4| berganti tanda di x = 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫|2x − 4| dx = (2x − 4)|2x − 4|/4 + C, yang sama dengan −(x − 2)² + 2 pada x < 2 dan (x − 2)² + 2 pada x ≥ 2. Latihan: kerjakan ∫|x + 3| dx.</p>
+  <p>Contoh: ∫|2x − 4| dx = (2x − 4)|2x − 4|/4 + C, yang sama dengan −(x − 2)² + 2 pada x &lt; 2 dan (x − 2)² + 2 pada x ≥ 2. Latihan: kerjakan ∫|x + 3| dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk itu dibuka dari dalam ke luar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 12 Subbab A dan B dan menjadi kasus keempat. Sumber: Strang and Herman, *Calculus Volume 2*, OpenStax (2016), §1.4 latihan antiturunan sepotong.</p>
+  <p>Subbab ini memakai Bab 12 Subbab A dan B dan menjadi kasus keempat. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 latihan antiturunan sepotong. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyambung cabang dengan menebak konstanta, sehingga hasilnya meloncat atau tidak memenuhi data.</p>
 
@@ -3171,33 +3387,37 @@
   <details>
   <summary><h3>E. Kasus lima: memeriksa hasil yang tampak berbeda</h3></summary>
 
+  <p><strong>Catatan:</strong> Dua bentuk antiturunan yang berlainan tetap setara pada satu selang jika turunannya identik dan selisihnya konstan.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa dua hasil yang tampak berbeda, lalu menyimpulkan kesetaraannya melalui selisih konstanta.</p>
+  <p>Pembaca mampu menguji kesetaraan dua bentuk jawaban integral yang berbeda menggunakan identitas aljabar atau trigonometri serta uji turunan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan melalui pengurangan dan penurunan selisih</li>
-    <li>Penyusunan kalimat kesimpulan yang tepat</li>
-    <li>Kasus dua antiturunan sin x cos x</li>
+    <li>Mengenali bentuk jawaban berbeda akibat pilihan substitusi yang berlainan</li>
+    <li>Menguji kesetaraan lewat selisih dua fungsi pada selang domain yang sama</li>
+    <li>Kasus terpadu dua antiturunan ∫ tan x sec²x dx pada (−π/2, π/2)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua hasil yang berbeda bentuk dapat sama sampai konstanta. Pemeriksaan selisih menunjukkan kesetaraan itu tanpa perlu menyamakan bentuk keduanya.</p>
+  <p>Dua bentuk antiturunan yang berlainan tetap setara pada satu selang jika turunannya identik dan selisihnya konstan. Perbedaan penulisan sering muncul ketika dua orang memilih substitusi berbeda untuk integran yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama kurangkan kedua hasil, lalu turunkan selisihnya, kemudian simpulkan apakah selisih itu konstanta, misalnya sin²x/2 dan −cos²x/2.</p>
+  <p>Pertama pastikan kedua hasil memiliki domain selang yang sama, lalu hitung selisih F₁(x) − F₂(x), kemudian sederhanakan memakai identitas untuk membuktikan hasilnya konstanta, misalnya sec²x/2 − tan²x/2 = ½ pada (−π/2, π/2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin²x/2 dan −cos²x/2 berbeda dengan konstanta ½, sehingga keduanya sah. Latihan: periksa kesetaraan −cos 2x/4 dan sin²x/2 − ¼.</p>
+  <p>Contoh: substitusi u = tan x menghasilkan tan²x/2 + C sedangkan v = sec x menghasilkan sec²x/2 + C; karena sec²x − tan²x = 1, selisih kedua bentuk tersebut tepat ½ pada (−π/2, π/2). Latihan: buktikan bahwa (x + 3)²/2 dan x²/2 + 3x merupakan antiturunan setara bagi x + 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pembuktian identitas; identitas yang dipakai diambil dari buku trigonometri.</p>
+  <p>Pembahasan berfokus pada kesetaraan pada satu selang terhubung; perubahan konstanta di seberang asimtot tegak dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 16 Subbab F dan menjadi kasus kelima. Sumber: Stewart, Clegg, and Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §7.1 kesetaraan bentuk antiturunan.</p>
+  <p>Subbab ini menerapkan konsep Bab 16 Subbab F pada kasus pilihan substitusi ganda. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 kesetaraan hasil substitusi berbeda. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan salah satu hasil salah karena bentuknya berbeda, sehingga pekerjaan yang benar dibuang.</p>
+  <p>Langsung mencoret jawaban yang bentuknya berbeda dari kunci jawaban tanpa mengecek apakah selisihnya berupa konstanta.</p>
 
   </details>
 
   <details>
   <summary><h3>F. Kasus enam: membaca tabel dengan syarat dan mengembalikan peubah</h3></summary>
+
+  <p><strong>Catatan:</strong> Pembacaan tabel yang benar memerlukan penulisan ulang, penyesuaian konstanta, dan pengembalian peubah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3218,7 +3438,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas baris tabel yang memerlukan substitusi trigonometri; baris itu ada pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 19 Subbab A sampai C dan menjadi kasus keenam. Sumber: Hughes-Hallett dkk., *Calculus: Single Variable* 7e, Wiley (2017), §7.1 latihan tabel terpadu.</p>
+  <p>Subbab ini memakai Bab 19 Subbab A sampai C dan menjadi kasus keenam. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.3 latihan tabel terpadu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil dalam peubah bantu tanpa dikembalikan, sehingga jawaban tidak menjawab soal.</p>
 
@@ -3226,6 +3446,8 @@
 
   <details>
   <summary><h3>G. Laporan akhir dan daftar periksa penyerahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Laporan antiturunan yang lengkap memuat soal, langkah, hasil, pemeriksaan, dan syarat domain.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3246,7 +3468,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan format baku penulisan; susunan yang dianjurkan bersifat praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 20 dan menutup Buku 09 secara keseluruhan. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §5.1 pedoman penulisan jawaban antiturunan.</p>
+  <p>Subbab ini menutup Bab 20 dan menutup Buku 09 secara keseluruhan. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.1 pedoman penulisan jawaban antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyerahkan laporan tanpa daftar periksa, sehingga syarat domain dan konstanta sering tertinggal.</p>
 
