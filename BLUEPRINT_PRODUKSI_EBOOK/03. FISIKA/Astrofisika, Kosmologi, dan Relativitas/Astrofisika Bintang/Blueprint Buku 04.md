@@ -166,7 +166,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung x_ion = N_II / N_I dari Saha. 2) Hitung N_I / N_tot = 1 / (1 + x_ion). 3) Kalikan dengan N_2 / N_I dari Boltzmann untuk mendapat N_2 / N_tot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada n_e = 1,5 × 10²⁰ m⁻³: (a) di T = 5.772 K (G2), N_I/N_tot ≈ 1,0 tetapi N_2/N_I = 4,97×10⁻⁹, sehingga N_2/N_tot = 5,0×10⁻⁹; (b) di T = 9.500 K (A0), N_2/N_I = 1,55×10⁻⁵ dan N_I/N_tot ≈ 0,52, menghasilkan puncak N_2/N_tot ≈ 8,1×10⁻⁶; (c) di T = 20.000 K (B2), meski N_2/N_I = 0,011, ionisasi Saha membuat N_I/N_tot ≈ 5×10⁻⁶ sehingga N_2/N_tot turun menjadi ~5,5×10⁻⁸! Latihan: Mengapa urutan huruf Harvard (A, B, C...) dulu disusun berdasarkan kekuatan garis Balmer, lalu disusun ulang menjadi OBAFGKM?</p>
+  <p>Contoh: Pada n_e = 1,5 × 10²⁰ m⁻³: (a) di T = 5.772 K (G2), N_I/N_tot ≈ 1,0 tetapi N_2/N_I = 4,97×10⁻⁹, sehingga N_2/N_tot = 5,0×10⁻⁹; (b) di T = 9.500 K (A0), N_2/N_I = 1,55×10⁻⁵ dan N_I/N_tot ≈ 0,52, menghasilkan puncak N_2/N_tot ≈ 8,1×10⁻⁶; (c) di T = 20.000 K (B2), meski N_2/N_I = 0,011, ionisasi Saha membuat N_I/N_tot ≈ 5,9×10⁻⁵ sehingga N_2/N_tot turun menjadi ~6,5×10⁻⁷! Latihan: Mengapa urutan huruf Harvard (A, B, C...) dulu disusun berdasarkan kekuatan garis Balmer, lalu disusun ulang menjadi OBAFGKM?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: analisis fraksi populasi; profil lebar ekuivalen kurva pertumbuhan atmosfer rinci milik Bab 9 Carroll &amp; Ostlie (tidak dibahas di sini).</p>
   <h4>Keterkaitan</h4>
@@ -230,7 +230,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung R / R☉ = (L / L☉)^(1/2) × (T_eff,☉ / T_eff)², dengan T_eff,☉ = 5.772 K. 2) Dalam plot HR (T_eff meningkat ke kiri), garis R konstan miring naik dari kanan-bawah ke kiri-atas dengan kemiringan +4 dalam log T_eff.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang raksasa merah Aldebaran (K5III) memiliki T_eff ≈ 3.910 K dan L ≈ 439 L☉. Jari-jarinya adalah R/R☉ = √439 × (5.772 / 3.910)² = 20,95 × 2,179 = 45,7 R☉! Sebaliknya, Sirius B (T_eff = 25.200 K, L = 0,056 L☉) berjari-jari R/R☉ = √0,056 × (5.772 / 25.200)² = 0,2366 × 0,05246 = 0,0124 R☉ (seukuran Bumi). Latihan: Hitung jari-jari R/R☉ bintang di L = 10⁴ L☉ dan T_eff = 2.886 K.</p>
+  <p>Contoh: Bintang raksasa merah Aldebaran (K5III) memiliki T_eff ≈ 3.910 K dan L ≈ 439 L☉. Jari-jarinya adalah R/R☉ = √439 × (5.772 / 3.910)² = 20,95 × 2,179 = 45,7 R☉! Sebaliknya, Sirius B pada data HST/Gaia modern (T_eff = 25.200 K, L = 0,0256 L☉) berjari-jari R/R☉ = √0,0256 × (5.772 / 25.200)² = 0,1600 × 0,05246 = 0,0084 R☉ (seukuran Bumi). Latihan: Hitung jari-jari R/R☉ bintang di L = 10⁴ L☉ dan T_eff = 2.886 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: mengasumsikan simetri bola dan suhu efektif seragam; bintang terdistorsi rotasi cepat dibahas di Bab 17.C.</p>
   <h4>Keterkaitan</h4>
@@ -338,7 +338,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: tidak menurunkan persamaan diferensial struktur bintang secara penuh (milik Buku 03 dan struktur interior).</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka hukum-hukum pangkat sepanjang ZAMS pada Subbab 4.B–4.D. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 22 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 10 (§10.5).</p>
+  <p>Membuka hukum-hukum pangkat sepanjang ZAMS pada Subbab 4.B–4.D. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 22 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 10 (§10.5).</p>
   </details>
 
   <details>
@@ -398,7 +398,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: estimasi orde pertama tanpa memperhitungkan variasi fraksi massa inti f_core secara rinci (yang dibahas di Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kunci utama konsep Titik Belok Deret Utama (MSTO) pada isochron di Bab 14–15. Rujukan: Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 10 (§10.3, §10.5).</p>
+  <p>Menjadi kunci utama konsep Titik Belok Deret Utama (MSTO) pada isochron di Bab 14–15. Rujukan: Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 10 (§10.3, §10.5).</p>
   </details>
 
   <details>
@@ -462,7 +462,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: penjelasan mekanisme evolusi di diagram HR; solusi numerik persamaan diferensial Henyey tidak diturunkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan arah gerak horizontal pasca-deret utama di Bab 8–11. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30–31 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
+  <p>Menjelaskan arah gerak horizontal pasca-deret utama di Bab 8–11. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30–31 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
   </details>
 
   <details>
@@ -502,7 +502,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: efek makro transpor energi terhadap lintasan HR; teori panjang pencampuran (MLT) rinci milik struktur atmosfer.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi mekanisme fisis langsung di balik Garis Hayashi pada Subbab 5.E. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 24 and Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 15 &amp; Bab 17.</p>
+  <p>Menjadi mekanisme fisis langsung di balik Garis Hayashi pada Subbab 5.E. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 24 dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 15 &amp; Bab 17.</p>
   </details>
 
   <details>
@@ -518,11 +518,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung τ_dyn = (R³/(GM))^(1/2), τ_KH = 3GM²/(10RL), dan τ_nuc = η M_fuel c² / L. 2) Urutkan τ_dyn ≪ τ_KH ≪ τ_nuc. 3) Identifikasi fase penyeberangan Celah Hertzsprung sebagai fase berskala τ_KH (sekitar 100–1.000 kali lebih cepat daripada τ_nuc).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang 5 M☉ memiliki τ_MS ≈ 9 × 10⁷ tahun (skala nuklir, sangat padat di MS). Saat hidrogen inti habis dan bintang menyeberangi Celah Hertzsprung menuju RGB pada L ≈ 800 L☉ dan R ≈ 25 R☉, penyeberangan berlangsung pada skala termal τ_KH ≈ 3 × 6,674×10⁻¹¹ × (5 × 1,989×10³⁰)² / (10 × 25 × 6,957×10⁸ × 800 × 3,828×10²⁶) = 3,7 × 10¹² s ≈ 1,2 × 10⁵ tahun—hampir 750 kali lebih singkat daripada umur MS-nya! Latihan: Mengapa hampir tidak pernah terlihat bintang sedang mengalami kilatan helium di diagram HR?</p>
+  <p>Contoh: Bintang 5 M☉ memiliki τ_MS ≈ 9 × 10⁷ tahun (skala nuklir, sangat padat di MS). Saat hidrogen inti habis dan bintang menyeberangi Celah Hertzsprung menuju RGB pada L ≈ 800 L☉ dan R ≈ 25 R☉, penyeberangan berlangsung pada skala termal τ_KH ≈ 3 × 6,674×10⁻¹¹ × (5 × 1,989×10³⁰)² / (10 × 25 × 6,957×10⁸ × 800 × 3,828×10²⁶) = 3,7 × 10¹¹ s ≈ 1,2 × 10⁴ tahun—sekitar 7.500 kali lebih singkat daripada umur MS-nya! Latihan: Mengapa hampir tidak pernah terlihat bintang sedang mengalami kilatan helium di diagram HR?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: pemetaan kecepatan lintasan HR berdasarkan skala waktu; perhitungan detail reaksi fusi milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan fenomena Celah Hertzsprung di Bab 8.D dan kepadatan cabang di Bab 10. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 10 &amp; Bab 31 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
+  <p>Menjelaskan fenomena Celah Hertzsprung di Bab 8.D dan kepadatan cabang di Bab 10. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 2–3 &amp; Bab 31 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
   </details>
 
   <details>
@@ -542,7 +542,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: analisis konseptual dan skala batas Hayashi; integrasi numerik politrop n = 1,5 milik fisika interior.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi penghubung langsung ke lintasan pra-deret utama di Bab 6 dan pendakian RGB di Bab 9. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 24 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2).</p>
+  <p>Menjadi penghubung langsung ke lintasan pra-deret utama di Bab 6 dan pendakian RGB di Bab 9. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 24 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2).</p>
   </details>
 </details>
 
@@ -566,7 +566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada posisi awal di diagram HR; dinamika runtuhan awan molekul dan piringan akresi milik pembentukan bintang lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi titik start lintasan Hayashi pada Subbab 6.B. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 27.</p>
+  <p>Menjadi titik start lintasan Hayashi pada Subbab 6.B. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 27.</p>
   </details>
 
   <details>
@@ -586,7 +586,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas geometri lintasan di HR; profil termodinamika pembakaran deuterium awal disinggung ringkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan transisi menuju lintasan horizontal Henyey pada Subbab 6.C. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 24 &amp; Bab 27 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2).</p>
+  <p>Menyiapkan transisi menuju lintasan horizontal Henyey pada Subbab 6.C. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 24 &amp; Bab 27 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2).</p>
   </details>
 
   <details>
@@ -606,7 +606,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada bintang M ≈ 0,5–8 M☉; mekanisme matematis kode Henyey tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi peta gerak pra-MS dan mengantar ke perbandingan skala waktu pada Subbab 6.D. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 27.</p>
+  <p>Melengkapi peta gerak pra-MS dan mengantar ke perbandingan skala waktu pada Subbab 6.D. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 27.</p>
   </details>
 
   <details>
@@ -626,7 +626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: perbandingan waktu kontraksi tunggal antar massa; analisis gugus muda spesifik (seperti Pleiades) milik Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek waktu pra-MS dan mengantar ke penyetelan akhir ZAMS pada Subbab 6.E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2) and Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17.</p>
+  <p>Menutup aspek waktu pra-MS dan mengantar ke penyetelan akhir ZAMS pada Subbab 6.E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 12 (§12.2) dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17.</p>
   </details>
 
   <details>
@@ -646,7 +646,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: efek reaksi awal terhadap lintasan di diagram HR; rincian rantai pp dan CNO adalah materi Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6 dan membuka evolusi di sepanjang Pita Deret Utama pada Bab 7. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 27 &amp; Bab 29 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5.</p>
+  <p>Menutup Bab 6 dan membuka evolusi di sepanjang Pita Deret Utama pada Bab 7. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 27 &amp; Bab 29 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5.</p>
   </details>
 </details>
 
@@ -670,7 +670,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas pelebaran pita deret utama tunggal; efek binari tak terpisah dan rotasi cepat dibahas pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kerangka umum sebelum membedakan lintasan inti radiatif (7.B) dan inti konvektif (7.C). Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5 &amp; Bab 8 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1).</p>
+  <p>Menjadi kerangka umum sebelum membedakan lintasan inti radiatif (7.B) dan inti konvektif (7.C). Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5 &amp; Bab 8 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1).</p>
   </details>
 
   <details>
@@ -690,7 +690,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada bentuk lintasan HR bintang 0,5–1,2 M☉; detail rantai pp milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Berkontras langsung dengan lintasan berkait bintang masif menengah pada Subbab 7.C. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 29 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1).</p>
+  <p>Berkontras langsung dengan lintasan berkait bintang masif menengah pada Subbab 7.C. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 29 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1).</p>
   </details>
 
   <details>
@@ -710,7 +710,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: mekanisme kait pada lintasan HR; pengaruh overshooting terhadap age dating dibahas pada Bab 15.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi penanda visual penting pada isochron muda di Bab 14.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1).</p>
+  <p>Menjadi penanda visual penting pada isochron muda di Bab 14.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1).</p>
   </details>
 
   <details>
@@ -720,17 +720,17 @@
   <h4>Tujuan</h4>
   <p>Menghitung kenaikan luminositas dan jari-jari Matahari selama 4,57 miliar tahun terakhir serta menjelaskan hubungannya dengan iklim Bumi purba.</p>
   <h4>Poin bahasan</h4>
-  <p>Parameter ZAMS Matahari (L ≈ 0,70 L☉, R ≈ 0,89 R☉, T_eff ≈ 5.620 K), kondisi kini (L = 1,00 L☉, R = 1,00 R☉, T_eff = 5.772 K), dan laju ~7% per miliar tahun.</p>
+  <p>Parameter ZAMS Matahari (L ≈ 0,70 L☉, R ≈ 0,89 R☉, T_eff ≈ 5.580 K), kondisi kini (L = 1,00 L☉, R = 1,00 R☉, T_eff = 5.772 K), dan laju ~7% per miliar tahun.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Paradoks Matahari Muda Redup adalah persoalan paleoklimat bahwa 4 miliar tahun lalu Matahari ~25–30% lebih redup di diagram HR, namun Bumi purba tetap memiliki air cair.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan L_ZAMS = 0,70 L☉ dengan L_now = 1,00 L☉: L = (R/R☉)² (T_eff/T_eff,☉)⁴. 2) Verifikasi: (0,89)² × (5.620 / 5.772)⁴ = 0,7921 × 0,8987 = 0,712 L☉. 3) Hitung laju rata-rata ΔL / Δt ≈ 0,30 L☉ / 4,57 Gyr ≈ 6,6% per Gyr.</p>
+  <p>1) Bandingkan L_ZAMS = 0,70 L☉ dengan L_now = 1,00 L☉: L = (R/R☉)² (T_eff/T_eff,☉)⁴. 2) Verifikasi: (0,89)² × (5.580 / 5.772)⁴ = 0,7921 × 0,8733 = 0,692 L☉. 3) Hitung laju rata-rata ΔL / Δt ≈ 0,30 L☉ / 4,57 Gyr ≈ 6,6% per Gyr.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam magnitudo bolometrik, Matahari telah bertambah terang sebesar ΔM_bol = −2,5 log₁₀(1,00 / 0,70) = −0,39 mag sejak lahir di ZAMS, bergerak naik-kiri di dalam pita deret utama dari ~5.620 K (sekitar G5V) menuju 5.772 K (G2V) saat ini. Latihan: Berapa suhu efektif Matahari jika R = 1,10 R☉ dan L = 1,25 L☉ di masa depan?</p>
+  <p>Contoh: Dalam magnitudo bolometrik, Matahari telah bertambah terang sebesar ΔM_bol = −2,5 log₁₀(1,00 / 0,70) = −0,39 mag sejak lahir di ZAMS, bergerak naik-kiri di dalam pita deret utama dari ~5.580 K (sekitar G5V–G6V) menuju 5.772 K (G2V) saat ini. Latihan: Berapa suhu efektif Matahari jika R = 1,10 R☉ dan L = 1,25 L☉ di masa depan?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas pergeseran posisi Matahari di HR; pemodelan atmosfer gas rumah kaca Bumi purba milik ilmu kebumian.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pijakan langsung bagi proyeksi evolusi masa depan Matahari di Bab 16. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 29 and Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17.</p>
+  <p>Menjadi pijakan langsung bagi proyeksi evolusi masa depan Matahari di Bab 16. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 29 dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17.</p>
   </details>
 
   <details>
@@ -750,7 +750,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: transisi struktural di diagram HR; termodinamika reaksi tripel-alfa milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 dan membuka Cabang Subraksasa serta Celah Hertzsprung di Bab 8. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30.</p>
+  <p>Menutup Bab 7 dan membuka Cabang Subraksasa serta Celah Hertzsprung di Bab 8. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30.</p>
   </details>
 </details>
 
@@ -774,7 +774,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: analisis batas keseimbangan inti untuk membaca SGB; penurunan virial penuh batas SC milik struktur interior.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan perbedaan tajam antara gerak lambat (8.C) dan gerak kilat (8.D) di diagram HR. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30.</p>
+  <p>Menjelaskan perbedaan tajam antara gerak lambat (8.C) dan gerak kilat (8.D) di diagram HR. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30.</p>
   </details>
 
   <details>
@@ -794,7 +794,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada bintang bermassa rendah–menengah; dinamika pulsasi subraksasa tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa Cabang Subraksasa tampak terisi bintang pada populasi tua seperti dibahas di Subbab 8.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 and Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17.</p>
+  <p>Menjelaskan mengapa Cabang Subraksasa tampak terisi bintang pada populasi tua seperti dibahas di Subbab 8.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17.</p>
   </details>
 
   <details>
@@ -814,7 +814,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: mekanisme penopangan SGB di HR; persamaan keadaan degenerasi lengkap ada di Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Berkontras dengan Celah Hertzsprung pada bintang lebih masif di Subbab 8.D. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30–31.</p>
+  <p>Berkontras dengan Celah Hertzsprung pada bintang lebih masif di Subbab 8.D. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 30–31.</p>
   </details>
 
   <details>
@@ -834,7 +834,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fenomena Celah Hertzsprung di HR; klasifikasi variabel khusus di celah seperti Cepheid dibahas di Bab 10.D &amp; Bab 17.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman kecepatan gerak di HR dan membuka analisis perubahan kelas luminositas di Subbab 8.E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
+  <p>Melengkapi pemahaman kecepatan gerak di HR dan membuka analisis perubahan kelas luminositas di Subbab 8.E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
   </details>
 
   <details>
@@ -854,7 +854,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: menghubungkan evolusi jari-jari ke kelas MK di HR; teknik pengukuran log g dari profil spektrum milik Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dan mengantar ke pendakian Cabang Raksasa Merah di Bab 9. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 2 &amp; Bab 7 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 8 &amp; Bab 13.</p>
+  <p>Menutup Bab 8 dan mengantar ke pendakian Cabang Raksasa Merah di Bab 9. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 2 &amp; Bab 7 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 8 &amp; Bab 13.</p>
   </details>
 </details>
 
@@ -878,7 +878,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada morfologi pendakian RGB di diagram HR; termodinamika opasitas H⁻ telah dibahas di Bab 5.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka dampak pengadukan konvektif ke permukaan pada Subbab 9.B dan hukum luminositas inti pada Subbab 9.C. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
+  <p>Membuka dampak pengadukan konvektif ke permukaan pada Subbab 9.B dan hukum luminositas inti pada Subbab 9.C. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
   </details>
 
   <details>
@@ -898,7 +898,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: perubahan komposisi yang memengaruhi atmosfer/spektrum raksasa di HR; rincian penampang lintang CNO milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan bump luminositas dan hubungan M_core–L pada Subbab 9.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31.</p>
+  <p>Menyiapkan pembahasan bump luminositas dan hubungan M_core–L pada Subbab 9.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31.</p>
   </details>
 
   <details>
@@ -918,7 +918,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: berlaku hanya selama inti helium masih terdegenerasi (bintang bermassa rendah M ≲ 2 M☉).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar fisis mengapa puncak RGB memiliki kecerlangan seragam di Subbab 9.D. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31–32 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
+  <p>Menjadi dasar fisis mengapa puncak RGB memiliki kecerlangan seragam di Subbab 9.D. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31–32 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
   </details>
 
   <details>
@@ -938,7 +938,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: menjelaskan dasar fisis TRGB di diagram HR; aplikasi pengukuran jarak galaksi milik kosmologi/ekstragalaksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka peristiwa pemicu berakhirnya TRGB yaitu Kilatan Helium pada Subbab 9.E. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
+  <p>Membuka peristiwa pemicu berakhirnya TRGB yaitu Kilatan Helium pada Subbab 9.E. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
   </details>
 
   <details>
@@ -958,7 +958,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: efek kilatan helium terhadap lintasan diagram HR; detail termodinamika reaksi tripel-alfa milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan puncak RGB ke Cabang Horizontal di Bab 10. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32.</p>
+  <p>Menghubungkan puncak RGB ke Cabang Horizontal di Bab 10. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32.</p>
   </details>
 
   <details>
@@ -978,7 +978,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: transisi perilaku ujung RGB di sekitar massa kritis ~1,8–2,2 M☉ (tergantung Z dan overshooting).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan mengantar ke fase pembakaran helium inti di Bab 10. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32–33.</p>
+  <p>Menutup Bab 9 dan mengantar ke fase pembakaran helium inti di Bab 10. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32–33.</p>
   </details>
 </details>
 
@@ -1002,7 +1002,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas posisi dan fisika HB di diagram HR; analisis statistik bintang HB pada gugus bola spesifik milik Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar bagi padanan kaya logamnya (Red Clump) di Subbab 10.B. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
+  <p>Menjadi dasar bagi padanan kaya logamnya (Red Clump) di Subbab 10.B. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
   </details>
 
   <details>
@@ -1022,7 +1022,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: identifikasi dan mekanisme Red Clump di HR; kalibrasi ekstingsi observasional milik Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan sensitivitas Z dan kehilangan massa di Subbab 10.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 and Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 7.</p>
+  <p>Menyiapkan pembahasan sensitivitas Z dan kehilangan massa di Subbab 10.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 dan Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 7.</p>
   </details>
 
   <details>
@@ -1042,7 +1042,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: pengaruh parameter intrinsik pada posisi HB di HR; perdebatan 'second parameter' gugus bola milik Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani pembahasan bintang bermassa rendah ke bintang bermassa menengah pada Subbab 10.D. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32.</p>
+  <p>Menjembatani pembahasan bintang bermassa rendah ke bintang bermassa menengah pada Subbab 10.D. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6 &amp; Bab 9 dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32.</p>
   </details>
 
   <details>
@@ -1062,7 +1062,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada bentuk lintasan Loop Biru di HR; fisika mekanisme katup kappa pulsasi Cepheid dibahas ringkas di Bab 17.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal-usul bintang superraksasa kuning dan variabel Cepheid di puncak tengah HR. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 14.</p>
+  <p>Menjelaskan asal-usul bintang superraksasa kuning dan variabel Cepheid di puncak tengah HR. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 14.</p>
   </details>
 
   <details>
@@ -1082,7 +1082,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: perbandingan statistik durasi cabang di HR; perhitungan rinci laju 3α dan ¹²C(α,γ)¹⁶O milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dan mengantar ke pendakian kedua di Cabang Raksasa Asimtotik pada Bab 11. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32–33 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
+  <p>Menutup Bab 10 dan mengantar ke pendakian kedua di Cabang Raksasa Asimtotik pada Bab 11. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 32–33 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
   </details>
 </details>
 
@@ -1106,7 +1106,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: evolusi jalur AGB di diagram HR; kondisi termodinamika penyalaan karbon (M ≳ 8 M☉) milik Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka fase denyut termal dan pengadukan ketiga pada Subbab 11.B. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7.</p>
+  <p>Membuka fase denyut termal dan pengadukan ketiga pada Subbab 11.B. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7.</p>
   </details>
 
   <details>
@@ -1126,7 +1126,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: dampak denyut termal terhadap posisi HR dan kelas spektral AGB; sintesis neutron proses-s pada AGB adalah materi Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan TP-AGB dengan kehilangan massa hebat dan lahirnya bintang karbon di Subbab 11.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
+  <p>Menghubungkan TP-AGB dengan kehilangan massa hebat dan lahirnya bintang karbon di Subbab 11.C. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2).</p>
   </details>
 
   <details>
@@ -1146,7 +1146,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: efek kehilangan massa dan perubahan spektrum pada ujung kanan-atas diagram HR; fisika kondensasi debu terperinci tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menentukan kapan bintang berbelok tajam meninggalkan AGB pada Subbab 11.D. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 7–8 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7.</p>
+  <p>Menentukan kapan bintang berbelok tajam meninggalkan AGB pada Subbab 11.D. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 7–8 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7.</p>
   </details>
 
   <details>
@@ -1166,7 +1166,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada titik balik di diagram HR; analisis garis emisi terlarang [O III] pada nebula milik medium antarbintang.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka perjalanan horizontal supercepat pada Subbab 11.E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) and Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 18.</p>
+  <p>Membuka perjalanan horizontal supercepat pada Subbab 11.E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 18.</p>
   </details>
 
   <details>
@@ -1186,7 +1186,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: lintasan horizontal di HR; detail hidrodinamika interaksi angin cepat–lambat Nebula Planet tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan titik belok turun menuju jalur katai putih di Subbab 11.F. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33 &amp; Bab 35 and Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7.</p>
+  <p>Menyiapkan titik belok turun menuju jalur katai putih di Subbab 11.F. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33 &amp; Bab 35 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 7.</p>
   </details>
 
   <details>
@@ -1206,7 +1206,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: transisi akhir pasca-AGB menuju daerah katai putih di HR; fisika pendinginan jangka panjang katai putih dibahas lengkap di Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 dan menjadi jembatan ke Bab 13 (Katai Putih) setelah meninjau bintang masif di Bab 12. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 16 and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 35.</p>
+  <p>Menutup Bab 11 dan menjadi jembatan ke Bab 13 (Katai Putih) setelah meninjau bintang masif di Bab 12. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) &amp; Bab 16 dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 35.</p>
   </details>
 </details>
 
@@ -1230,7 +1230,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas lintasan di HR untuk M ≳ 8 M☉; rincian pembakaran C, Ne, O, Si hingga Fe adalah materi Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka pembagian zona superraksasa biru, kuning, dan merah pada Subbab 12.B. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1–§15.3) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33–34.</p>
+  <p>Membuka pembagian zona superraksasa biru, kuning, dan merah pada Subbab 12.B. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1–§15.3) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 33–34.</p>
   </details>
 
   <details>
@@ -1250,7 +1250,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: posisi dan konversi magnitudo superraksasa di HR; mekanisme ketidakstabilan atmosfer masing-masing tidak dibahas rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengantar ke batas atas superraksasa merah (Batas Humphreys–Davidson) pada Subbab 12.C. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 3–7 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 8 &amp; Bab 15.</p>
+  <p>Mengantar ke batas atas superraksasa merah (Batas Humphreys–Davidson) pada Subbab 12.C. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 3–7 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 8 &amp; Bab 15.</p>
   </details>
 
   <details>
@@ -1270,7 +1270,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: fenomena batas atas HR bagi bintang sangat masif; detail hidrodinamika letusan LBV tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan langsung kemunculan bintang Wolf–Rayet di sisi kiri-atas pada Subbab 12.D. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1–§15.2) and Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 34.</p>
+  <p>Menjelaskan langsung kemunculan bintang Wolf–Rayet di sisi kiri-atas pada Subbab 12.D. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1–§15.2) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 34.</p>
   </details>
 
   <details>
@@ -1290,7 +1290,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: posisi evolusioner WR di HR; garis emisi lebar dan fisika angin WR tidak dibahas secara spektroskopis rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi peta puncak HR sebelum menjelaskan akhir bintang masif pada Subbab 12.E. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 11 and Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1–§15.2).</p>
+  <p>Melengkapi peta puncak HR sebelum menjelaskan akhir bintang masif pada Subbab 12.E. Rujukan: Gray &amp; Corbally (2009, ISBN 978-0-691-12511-4) Bab 11 dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 15 (§15.1–§15.2).</p>
   </details>
 
   <details>
@@ -1316,6 +1316,7 @@
 
 <details>
 <summary><h2>Bab 13: Katai Putih (Kelas D) dan Jalur Pendinginan di Diagram HR</h2></summary>
+<p><strong>Catatan:</strong> Memetakan wilayah akhir bintang bermassa rendah–menengah di pojok kiri-bawah diagram HR beserta fisika pendinginan dan kosmokronologinya.</p>
 
 <details>
   <summary><h3>A. Garis Jari-Jari Konstan 0,008–0,02 R☉ di Pojok Kiri Bawah</h3></summary>
@@ -1421,6 +1422,7 @@
 
 <details>
 <summary><h2>Bab 14: Isochron vs Lintasan Evolusi: Konsep dan Konstruksi</h2></summary>
+<p><strong>Catatan:</strong> Membedakan lintasan massa tetap dan kurva umur tetap serta menjelaskan konstruksi dan pembacaan MSTO sebagai jam kosmik.</p>
 
 <details>
   <summary><h3>A. Perbedaan Mendasar: Lintasan Massa Tetap vs Kurva Umur Tetap</h3></summary>
@@ -1526,6 +1528,7 @@
 
 <details>
 <summary><h2>Bab 15: Penentuan Umur (Age Dating) dengan Isochron dan Sensitivitas Parameter</h2></summary>
+<p><strong>Catatan:</strong> Mengulas prosedur penentuan umur dari isochron dan mengkuantifikasi sumber bias utama seperti degenerasi metalisitas, helium, overshooting, dan ekstingsi.</p>
 
 <details>
   <summary><h3>A. Metode Penentuan Umur dari L dan T_eff pada Titik Balik</h3></summary>
@@ -1651,6 +1654,7 @@
 
 <details>
 <summary><h2>Bab 16: Evolusi Masa Depan Matahari di Diagram HR (Studi Kasus Lengkap)</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh mekanisme evolusi diagram HR ke dalam satu studi kasus lengkap perjalanan Matahari dari ZAMS hingga menjadi katai putih.</p>
 
 <details>
   <summary><h3>A. Dari ZAMS hingga Matahari Kini (Umur 4,57 Gyr)</h3></summary>
@@ -1663,7 +1667,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik Matahari kini (Solar Present-Day Point) adalah acuan mutlak (T_eff = 5.772 K, L = 1,00 L☉, kelas spektral G2V) pada diagram HR yang dicapai Matahari setelah membakar sekitar separuh hidrogen intinya selama 4,57 Gyr di deret utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung luminositas ZAMS dari Stefan-Boltzmann: L_ZAMS = (0,89)² × (5.580 / 5.772)⁴ ≈ 0,792 × 0,873 ≈ 0,69 L☉. 2) Catat laju pencerahan deret utama Matahari sebesar ~7–10% per gigatahun akibat kenaikan μ (paradoks Matahari Muda Redup). 3) Plot vektor pergeseran dari (5.580 K, 0,69 L☉) menuju (5.772 K, 1,00 L☉).</p>
+  <p>1) Hitung luminositas ZAMS dari Stefan-Boltzmann: L_ZAMS = (0,89)² × (5.580 / 5.772)⁴ ≈ 0,792 × 0,873 ≈ 0,69 L☉. 2) Catat peningkatan luminositas deret utama dari 0,69 L☉ ke 1,00 L☉ sebagai vektor awal (pembahasan rinci mekanisme μ dan Paradoks Matahari Muda Redup telah dibahas pada Subbab 7.D). 3) Plot vektor pergeseran dari (5.580 K, 0,69 L☉) menuju (5.772 K, 1,00 L☉).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat Tata Surya baru terbentuk dan Matahari duduk di ZAMS sekitar 4,57 Gyr lalu, luminositasnya hanya ~0,70 L☉ dan jari-jarinya 0,89 R☉, sehingga gravitasi permukaannya sedikit lebih tinggi (log g ≈ 4,54 dibanding 4,44 kini). Selama 4,57 Gyr terakhir, Matahari bergerak naik sebesar Δlog L ≈ +0,155 dex dan menghangat sebesar ΔT_eff ≈ +192 K di dalam pita deret utama! Latihan: Jika Matahari terus mencerah ~1% setiap 100 juta tahun, di sekitar luminositas berapa posisi Matahari berada pada umur 7,0 Gyr?</p>
   <h4>Batas Cakupan</h4>
@@ -1776,6 +1780,7 @@
 
 <details>
 <summary><h2>Bab 17: Anomali, Kasus Khusus, dan Bintang di Luar Lintasan Standar</h2></summary>
+<p><strong>Catatan:</strong> Mengenali objek-objek yang menyimpang dari lintasan tunggal standar di diagram HR agar tidak keliru ditafsirkan sebagai perbedaan umur atau massa.</p>
 
 <details>
   <summary><h3>A. Subkatai Panas (sdO / sdB) dan Bintang Horizontal Biru Ekstrem</h3></summary>
@@ -1881,6 +1886,7 @@
 
 <details>
 <summary><h2>Bab 18: Sintesis: Membaca Diagram HR Secara Utuh Tanpa Salah Tafsir</h2></summary>
+<p><strong>Catatan:</strong> Merangkum matriks diagnostik, perbandingan lintasan empat rezim massa, dan daftar periksa pembacaan diagram HR yang utuh.</p>
 
 <details>
   <summary><h3>A. Tiga Kesalahan Klasik dalam Membaca Diagram HR</h3></summary>
