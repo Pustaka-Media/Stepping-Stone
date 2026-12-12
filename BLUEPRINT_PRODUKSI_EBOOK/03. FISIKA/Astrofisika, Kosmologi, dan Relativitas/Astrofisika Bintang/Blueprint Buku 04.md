@@ -146,7 +146,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis N_II / N_I = (2 Z_II / Z_I) / n_e × (2π m_e k_B T / h²)^(3/2) exp(−χ_I / (k_B T)). 2) Gunakan m_e = 9,109 × 10⁻³¹ kg dan h = 6,626 × 10⁻³⁴ J·s. 3) Hitung fraksi netral N_I / N_tot = 1 / (1 + N_II / N_I).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk hidrogen murni pada n_e = 1,5 × 10²⁰ m⁻³ (Z_II = 1, Z_I = 2, χ_I = 13,60 eV), pada T = 5.772 K faktor Saha memberi N_II / N_I ≈ 1,3 × 10⁻⁴ (99,99% netral). Pada T = 9.600 K, suku (2π m_e k_B T / h²)^(3/2) = 2,27 × 10²⁷ m⁻³ dan exp(−13,60 / 0,827) = 7,22 × 10⁻⁸, sehingga N_II / N_I ≈ (2,27×10²⁷ × 7,22×10⁻⁸) / 1,5×10²⁰ ≈ 1,09 (52% terionisasi!). Latihan: Bagaimana N_II / N_I berubah jika n_e turun 100 kali lipat pada T tetap?</p>
+  <p>Contoh: Untuk hidrogen murni pada n_e = 1,5 × 10²⁰ m⁻³ (Z_II = 1, Z_I = 2, χ_I = 13,60 eV), pada T = 5.772 K faktor Saha memberi N_II / N_I ≈ 9,4 × 10⁻⁶ (99,999% netral). Pada T = 9.600 K, suku (2π m_e k_B T / h²)^(3/2) = 2,27 × 10²⁷ m⁻³ dan exp(−13,60 / 0,827) = 7,22 × 10⁻⁸, sehingga N_II / N_I ≈ (2,27×10²⁷ × 7,22×10⁻⁸) / 1,5×10²⁰ ≈ 1,09 (52% terionisasi!). Latihan: Bagaimana N_II / N_I berubah jika n_e turun 100 kali lipat pada T tetap?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: bentuk standar atom tunggal tanpa penurunan tekanan ionisasi (pressure ionization) di interior padat.</p>
   <h4>Keterkaitan</h4>
@@ -516,7 +516,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kepadatan populasi bintang di suatu wilayah diagram HR berbanding lurus dengan skala waktu evolusi fase tersebut: fase cepat tampak kosong, fase lambat tampak padat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung τ_dyn = (R³/(GM))^(1/2), τ_KH = 3GM²/(10RL), dan τ_nuc = η M_fuel c² / L. 2) Urutkan τ_dyn ≪ τ_KH ≪ τ_nuc. 3) Identifikasi fase penyeberangan Celah Hertzsprung sebagai fase berskala τ_KH (sekitar 100–1.000 kali lebih cepat daripada τ_nuc).</p>
+  <p>1) Hitung τ_dyn = (R³/(GM))^(1/2), τ_KH = 3GM²/(10RL), dan τ_nuc = η M_fuel c² / L. 2) Urutkan τ_dyn ≪ τ_KH ≪ τ_nuc. 3) Identifikasi fase penyeberangan Celah Hertzsprung sebagai fase berskala τ_KH (sekitar 100–10.000 kali lebih cepat daripada τ_nuc).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bintang 5 M☉ memiliki τ_MS ≈ 9 × 10⁷ tahun (skala nuklir, sangat padat di MS). Saat hidrogen inti habis dan bintang menyeberangi Celah Hertzsprung menuju RGB pada L ≈ 800 L☉ dan R ≈ 25 R☉, penyeberangan berlangsung pada skala termal τ_KH ≈ 3 × 6,674×10⁻¹¹ × (5 × 1,989×10³⁰)² / (10 × 25 × 6,957×10⁸ × 800 × 3,828×10²⁶) = 3,7 × 10¹¹ s ≈ 1,2 × 10⁴ tahun—sekitar 7.500 kali lebih singkat daripada umur MS-nya! Latihan: Mengapa hampir tidak pernah terlihat bintang sedang mengalami kilatan helium di diagram HR?</p>
   <h4>Batas Cakupan</h4>
@@ -686,7 +686,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) X_c turun perlahan → μ_c naik → T_c dan L naik bertahap. 2) Saat X_c = 0 tepat di r = 0, pembakaran bergeser mulus ke lapisan tepat di atas pusat tanpa kontraksi mendadak seluruh inti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang 1,0 M☉, dari ZAMS (0 Gyr, L = 0,70 L☉, T_eff = 5.620 K) ke TAMS (~10 Gyr, L = 1,9 L☉, T_eff = 5.800 K lalu berbalik sedikit ke ~5.650 K), lintasan membentuk kurva lengkung halus naik ke kanan-atas tanpa zig-zag tajam. Perubahan Δlog L ≈ +0,43 terjadi secara kontinu selama 10 miliar tahun! Latihan: Mengapa tidak terjadi pengosongan hidrogen serentak di wilayah inti bintang 0,8 M☉?</p>
+  <p>Contoh: Pada bintang 1,0 M☉, dari ZAMS (0 Gyr, L = 0,69 L☉, T_eff = 5.580 K) ke TAMS (~10 Gyr, L = 1,9 L☉, T_eff = 5.800 K lalu berbalik sedikit ke ~5.650 K), lintasan membentuk kurva lengkung halus naik ke kanan-atas tanpa zig-zag tajam. Perubahan Δlog L ≈ +0,43 terjadi secara kontinu selama 10 miliar tahun! Latihan: Mengapa tidak terjadi pengosongan hidrogen serentak di wilayah inti bintang 0,8 M☉?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada bentuk lintasan HR bintang 0,5–1,2 M☉; detail rantai pp milik Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -1331,7 +1331,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan persamaan Stefan-Boltzmann dalam satuan Matahari: L/L☉ = (R/R☉)² × (T_eff / 5.772 K)⁴. 2) Pada R konstan, log(L/L☉) = 2 log(R/R☉) + 4 log(T_eff / 5.772), membentuk garis lurus miring bergradien +4 pada plot log L terhadap log T_eff. 3) Hitung gravitasi permukaan dengan log g = 4,44 + log(M/M☉) − 2 log(R/R☉), yang menghasilkan log g ≈ 7,5–8,5 (sekitar 10⁴ kali lebih tinggi daripada bintang deret utama).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah katai putih karbon-oksigen bermassa M = 0,60 M☉ memiliki jari-jari tetap R = 0,012 R☉. Saat suhu efektifnya masih panas di T_eff = 25.000 K, luminositasnya adalah L = (0,012)² × (25.000 / 5.772)⁴ ≈ 0,0507 L☉ dan gravitasi permukaannya log g = 4,44 + log(0,60) − 2 log(0,012) ≈ 8,06. Ketika mendingin ke T_eff = 10.000 K pada jari-jari yang sama, luminositasnya anjlok ke L ≈ 0,00130 L☉, dan pada T_eff = 5.000 K menjadi L ≈ 8,1 × 10⁻⁵ L☉! Latihan: Jika katai putih kedua bermassa lebih besar memiliki R = 0,008 R☉ dan T_eff = 25.000 K, di sebelah mana garis pendinginan R = 0,012 R☉ posisinya terletak pada diagram HR?</p>
+  <p>Contoh: Sebuah katai putih karbon-oksigen bermassa M = 0,80 M☉ memiliki jari-jari tetap R = 0,010 R☉. Saat suhu efektifnya masih panas di T_eff = 25.000 K, luminositasnya adalah L = (0,010)² × (25.000 / 5.772)⁴ ≈ 0,0352 L☉ dan gravitasi permukaannya log g = 4,44 + log(0,80) − 2 log(0,010) ≈ 8,34. Ketika mendingin ke T_eff = 10.000 K pada jari-jari yang sama, luminositasnya anjlok ke L ≈ 9,0 × 10⁻⁴ L☉, dan pada T_eff = 5.000 K menjadi L ≈ 5,6 × 10⁻⁵ L☉! Latihan: Jika katai putih kedua bermassa lebih kecil memiliki R = 0,014 R☉ dan T_eff = 25.000 K, di sebelah mana garis pendinginan R = 0,010 R☉ posisinya terletak pada diagram HR?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: membaca posisi, kemiringan garis R konstan, dan evolusi T_eff–L katai putih di diagram HR; persamaan keadaan materi terdegenerasi secara mikroskopis dibahas pada buku struktur bintang.</p>
   <h4>Keterkaitan</h4>
@@ -1607,7 +1607,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: pengaruh parameter overshooting terhadap bentuk kait MSTO dan umur isochron di diagram HR; teori hidrodinamika konveksi 3D berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung mekanisme kait Henyey dari Bab 8 dengan kalibrasi umur isochron menengah di Bab 15. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 7 &amp; 30 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5 (§5.5).</p>
+  <p>Menyambung mekanisme kait Henyey dari Subbab 7.C dengan kalibrasi umur isochron menengah di Bab 15. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 7 &amp; 30 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5 (§5.5).</p>
 </details>
 
 <details>
@@ -1647,7 +1647,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: sensitivitas pembacaan umur di diagram HR terhadap kesalahan nilai L, T_eff, dan α_MLT; teknik observasional pengukuran paralaks dan peta debu 3D dibahas di Buku 02 dan Buku 09.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan menjadi dasar kewaspadaan pembaca saat menafsirkan diagram HR pada studi kasus Bab 16–18. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5–6 (§5.4, §6.4) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 10 &amp; 12.</p>
+  <p>Menutup Bab 15 dan menjadi dasar kewaspadaan pembaca saat menafsirkan diagram HR pada studi kasus Bab 16–18. Rujukan: Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 5–6 (§5.4, §6.4) dan Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 10 (§10.4).</p>
 </details>
 
 </details>
@@ -1667,13 +1667,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik Matahari kini (Solar Present-Day Point) adalah acuan mutlak (T_eff = 5.772 K, L = 1,00 L☉, kelas spektral G2V) pada diagram HR yang dicapai Matahari setelah membakar sekitar separuh hidrogen intinya selama 4,57 Gyr di deret utama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung luminositas ZAMS dari Stefan-Boltzmann: L_ZAMS = (0,89)² × (5.580 / 5.772)⁴ ≈ 0,792 × 0,873 ≈ 0,69 L☉. 2) Catat peningkatan luminositas deret utama dari 0,69 L☉ ke 1,00 L☉ sebagai vektor awal (pembahasan rinci mekanisme μ dan Paradoks Matahari Muda Redup telah dibahas pada Subbab 7.D). 3) Plot vektor pergeseran dari (5.580 K, 0,69 L☉) menuju (5.772 K, 1,00 L☉).</p>
+  <p>1) Ambil titik jangkar ZAMS Matahari dari Subbab 7.D (T_eff = 5.580 K, L = 0,69 L☉, R = 0,89 R☉, log g = 4,54) menuju titik kini (5.772 K, 1,00 L☉, 1,00 R☉, log g = 4,44). 2) Hitung vektor pergeseran historisnya: Δlog T_eff = +0,015 dex, Δlog L = +0,160 dex, dan Δlog g = −0,10 dex selama 4,57 Gyr. 3) Gunakan laju pencerahan kini (~7–10% per Gyr) untuk memproyeksikan posisi Matahari menuju umur 7,0 Gyr dan TAMS pada Subbab 16.B.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat Tata Surya baru terbentuk dan Matahari duduk di ZAMS sekitar 4,57 Gyr lalu, luminositasnya hanya ~0,70 L☉ dan jari-jarinya 0,89 R☉, sehingga gravitasi permukaannya sedikit lebih tinggi (log g ≈ 4,54 dibanding 4,44 kini). Selama 4,57 Gyr terakhir, Matahari bergerak naik sebesar Δlog L ≈ +0,155 dex dan menghangat sebesar ΔT_eff ≈ +192 K di dalam pita deret utama! Latihan: Jika Matahari terus mencerah ~1% setiap 100 juta tahun, di sekitar luminositas berapa posisi Matahari berada pada umur 7,0 Gyr?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: evolusi posisi Matahari (T_eff, L, R) di diagram HR dari ZAMS ke usia 4,57 Gyr; implikasi iklim Bumi dan zona laik huni berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengawali rangkaian enam tahap evolusi Matahari di Bab 16 dengan menerapkan prinsip MS dari Bab 6. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1) dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17 (§17.1).</p>
+  <p>Mengawali rangkaian enam tahap evolusi Matahari di Bab 16 dengan menerapkan prinsip evolusi Deret Utama dari Bab 7. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.1) dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17 (§17.1).</p>
 </details>
 
 <details>
@@ -1713,7 +1713,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: evolusi koordinat (T_eff, L, R) Matahari selama fase SGB; mekanisme fisika batas Schönberg-Chandrasekhar dirujuk dari Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan prinsip efek cermin Bab 9 ke kasus nyata Matahari sebelum pendakian RGB pada Subbab D. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31 dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17 (§17.2).</p>
+  <p>Menerapkan prinsip efek cermin Subbab 5.A ke kasus nyata Matahari sebelum pendakian RGB pada Subbab D. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 31 dan Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 17 (§17.2).</p>
 </details>
 
 <details>
@@ -1733,7 +1733,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: evolusi posisi (T_eff, L, R) Matahari di sepanjang RGB dan lokasi Kilatan Helium di HR; nasib fisis planet dalam Tata Surya berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan mekanisme RGB dan Kilatan Helium Bab 9–10 langsung pada Matahari sebelum melompat ke HB pada Subbab E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
+  <p>Mengaplikasikan mekanisme RGB dan Kilatan Helium Bab 9 langsung pada Matahari sebelum melompat ke fase HB (Bab 10) pada Subbab E. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 13 (§13.2) dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 6.</p>
 </details>
 
 <details>
@@ -1859,7 +1859,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: geometri pergeseran titik di diagram HR akibat cahaya biner tergabung; metode spektroskopi bintang ganda (SB1/SB2) dan kurva cahaya gerhana dibahas pada buku bintang ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Membantu pembaca membedakan bintang biner tak terpisah dari bintang subraksasa atau pra-deret utama (Bab 5 &amp; 15). Rujukan: Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 13 &amp; 17 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 9.</p>
+  <p>Membantu pembaca membedakan bintang biner tak terpisah dari bintang pra-deret utama atau subraksasa (Bab 6 &amp; 8). Rujukan: Ryden &amp; Peterson (2021, ISBN 978-1-108-83195-6) Bab 13 &amp; 17 dan Salaris &amp; Cassisi (2005, ISBN 978-0-470-09222-4) Bab 9.</p>
 </details>
 
 <details>
@@ -1869,7 +1869,7 @@
   <h4>Tujuan</h4>
   <p>Menggambarkan letak Pita Ketidakstabilan di diagram HR, menjelaskan mekanisme katup opasitas (mekanisme κ) di zona ionisasi helium kedua, serta membedakan jenis variabel berdenyut yang melintasinya.</p>
   <h4>Poin bahasan</h4>
-  <p>Kemiringan hampir vertikal Pita Ketidakstabilan di T_eff ≈ 5.500–8.500 K dari superraksasa hingga deret utama/katai putih, perlintasan Cepheid Klasik pada loop biru (Bab 12), RR Lyrae di persimpangan HB (Bab 10), δ Scuti di sekitar MS kelas A–F, serta peran kepadatan dalam relasi Periode–Luminositas.</p>
+  <p>Kemiringan hampir vertikal Pita Ketidakstabilan di T_eff ≈ 5.500–8.500 K dari superraksasa hingga deret utama/katai putih, perlintasan Cepheid Klasik pada loop biru (Subbab 10.D), RR Lyrae di persimpangan HB (Bab 10), δ Scuti di sekitar MS kelas A–F, serta peran kepadatan dalam relasi Periode–Luminositas.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pita Ketidakstabilan (Instability Strip) adalah koridor miring hampir vertikal di bagian tengah-atas hingga bawah diagram HR di mana bintang berdenyut secara radial karena mekanisme κ pada zona ionisasi parsial helium kedua (He⁺ → He⁺⁺) memerangkap energi radiasi saat kontraksi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1879,7 +1879,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: pemetaan posisi, suhu, dan skala luminositas zona variabel berdenyut pada diagram HR; derivasi kurva cahaya Cepheid sebagai tangga jarak kosmik dibahas di Buku 09.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 dengan menghubungkan lintasan evolusi HB (Bab 10) dan loop biru (Bab 12) pada koridor variabel di diagram HR. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 14 (§14.1–14.3) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 40.</p>
+  <p>Menutup Bab 17 dengan menghubungkan lintasan evolusi HB (Bab 10) dan loop biru (Subbab 10.D) pada koridor variabel di diagram HR. Rujukan: Carroll &amp; Ostlie (2017, ISBN 978-1-108-42216-1) Bab 14 (§14.1–14.3) dan Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 40.</p>
 </details>
 
 </details>
