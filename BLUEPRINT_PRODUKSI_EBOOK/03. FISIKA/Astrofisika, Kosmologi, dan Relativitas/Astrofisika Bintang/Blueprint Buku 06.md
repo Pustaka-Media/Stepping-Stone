@@ -786,7 +786,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung puncak panjang gelombang emisi via Hukum Wien λ_max = 2.898 μm·K / T_eff. 2) Bandingkan fraksi fluks dalam pita V (0,55 μm) saat T = 3.000 K vs T = 2.000 K. 3) Tambahkan penurunan transmisi pita TiO untuk menjelaskan rasio fluks F_max/F_min = 10^(0,4 × 8,1) ≈ 1.740 kali di V.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Ketika suhu permukaan Mira turun dari 3.000 K (λ_max = 0,97 μm) ke 2.000 K (λ_max = 1,45 μm), pita visual V (0,55 μm) terlempar jauh ke ekor eksponensial pendek Hukum Wien sehingga kecerlangan kontinum V turun ~15×, lalu pembentukan padat awan molekul TiO memangkasnya lagi ~100× — total membuat V meredup ~1.500–1.700 kali (8 mag) sementara di pita inframerah K (2,2 μm) perubahan terangnya kurang dari 1 mag! Latihan: Mengapa pengamatan Mira dengan teleskop inframerah dekat jauh lebih baik mencerminkan perubahan energi sejati bintang daripada pengamatan mata telanjang?</p>
+<p>Contoh: Ketika suhu permukaan Mira turun dari 3.000 K (λ_max = 0,97 μm) ke 2.000 K (λ_max = 1,45 μm), pita visual V (0,55 μm) terlempar jauh ke ekor eksponensial pendek Hukum Wien sehingga kecerlangan kontinum V turun ~78× (~4,7 mag), lalu pembentukan padat awan molekul TiO memangkasnya lagi ~20–22× (~3,3 mag) — total membuat V meredup ~1.500–1.700 kali (~8 mag) sementara di pita inframerah K (2,2 μm) perubahan terangnya kurang dari 1 mag! Latihan: Mengapa pengamatan Mira dengan teleskop inframerah dekat jauh lebih baik mencerminkan perubahan energi sejati bintang daripada pengamatan mata telanjang?</p>
 <h4>Batas Cakupan</h4>
 <p>Fotometri molekuler dan pergeseran bolometrik Mira; kimia pembentukan debu dibahas di Subbab 8.D.</p>
 <h4>Keterkaitan</h4>
@@ -1847,7 +1847,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Bantah #2 lewat integrasi v_rad(t) (Bab 2.D): L_max jatuh pada v_puls ≈ maksimum menuju pengamat (R ≈ R_mean), bukan v_puls = 0 (R_min). 2) Bantah #3 lewat ΔF_sec / ΔF_prim = (T_cool / T_hot)⁴ (Bab 10.B): kedalaman primer tak bergantung pada rasio R₁/R₂ di orbit lingkaran.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada sistem Algol, bintang K2IV berjari-jari 3,5 R☉ (T = 4.500 K) lebih besar daripada bintang B8V berjari-jari 2,7 R☉ (T = 13.000 K). Meski bintang K2IV jauh lebih besar ukurannya, Minimum Primer (−1,28 mag) justru terjadi saat bintang B8V yang lebih kecil tetapi 8,4 kali lebih panas itu tertutup di belakang bintang K2IV — sedangkan saat bintang B8V melintas di depan K2IV hanya terjadi gerhana sekunder dangkal ~0,05 mag! Latihan: Mengapa pemahaman bahwa bintang deret utama muda juga bisa bervariabel (seperti flare UV Ceti dan biner kontak W UMa) penting dalam menafsirkan survei bintang seluruh langit?</p>
+<p>Contoh: Pada sistem Algol, bintang K2IV berjari-jari 3,5 R☉ (T = 4.500 K) lebih besar daripada bintang B8V berjari-jari 2,7 R☉ (T = 13.000 K). Meski bintang K2IV jauh lebih besar ukurannya, Minimum Primer (−1,28 mag) justru terjadi saat bintang B8V yang lebih kecil tetapi hampir 2,9 kali lebih panas (dengan kecerlangan permukaan bolometrik ~70 kali lebih tinggi) itu tertutup di belakang bintang K2IV — sedangkan saat bintang B8V melintas di depan K2IV hanya terjadi gerhana sekunder dangkal ~0,05 mag! Latihan: Mengapa pemahaman bahwa bintang deret utama muda juga bisa bervariabel (seperti flare UV Ceti dan biner kontak W UMa) penting dalam menafsirkan survei bintang seluruh langit?</p>
 <h4>Batas Cakupan</h4>
 <p>Pelurusan miskonsepsi konseptual Buku 06; miskonsepsi gugus bintang dibahas di Buku 05.</p>
 <h4>Keterkaitan</h4>
