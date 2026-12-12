@@ -1,5162 +1,639 @@
 <h1>Biogas: Teknologi Digester Anaerobik</h1>
-
 <h2>Daftar Bab Buku 12</h2>
-
-<p><strong>Batas Cakupan:</strong> Biogas (digester: fixed dome hingga floating drum hingga plug flow; proses: metanogenesis; aplikasi: energi rumah tangga, peternakan), aplikasi di Indonesia (peternakan sapi, tahu). TIDAK membahas POME (dibahas di Buku 15)</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas fondasi sains, biokimia, stoikiometri, kinetika, parameter operasi, perancangan teknik digester anaerobik (kubah tetap, drum terapung, aliran sumbat, CSTR, UASB, EGSB, laguna tertutup), pemurnian biogas, pemanfaatan energi (kompor hingga CHP), keselamatan pabrik, serta analisis tekno-ekonomi. Buku ini <strong>TIDAK</strong> membahas budidaya dan pengolahan khusus limbah peternakan atau tahu-tempe UMKM (dibahas di Buku 13), pembangkit listrik tenaga sampah kota/PLTSa dan insinerasi (Buku 14), pengolahan limbah cair pabrik kelapa sawit/POME (Buku 15), maupun pembakaran langsung biomassa padat sekam dan ampas tebu (Buku 16).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian biogas: Teknologi Digester Anaerobik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud peta dan kedudukan bahasan buku ini dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh peta dan kedudukan bahasan buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks biogas: Teknologi Digester Anaerobik dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada peta dan kedudukan bahasan buku ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian biogas: Teknologi Digester Anaerobik. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian biogas: Teknologi Digester Anaerobik di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian biogas: Teknologi Digester Anaerobik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud peta dan kedudukan bahasan buku ini dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh peta dan kedudukan bahasan buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks biogas: Teknologi Digester Anaerobik dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada peta dan kedudukan bahasan buku ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada peta dan kedudukan bahasan buku ini karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian peta dan kedudukan bahasan buku ini yang dapat dipertanggungjawabkan di dalam biogas: Teknologi Digester Anaerobik. Setiap klaim tentang peta dan kedudukan bahasan buku ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada peta dan kedudukan bahasan buku ini diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biogas: Teknologi Digester Anaerobik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan suhu optimum mesofilik sekitar 35 derajat Celsius. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dan kedudukan bahasan buku ini dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan biogas: Teknologi Digester Anaerobik dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian biogas: Teknologi Digester Anaerobik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada biogas: Teknologi Digester Anaerobik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan suhu optimum mesofilik sekitar 35 derajat Celsius. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh peta dan kedudukan bahasan buku ini yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada biogas: Teknologi Digester Anaerobik. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian peta dan kedudukan bahasan buku ini yang dapat dipertanggungjawabkan di dalam biogas: Teknologi Digester Anaerobik. Setiap klaim tentang peta dan kedudukan bahasan buku ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada peta dan kedudukan bahasan buku ini diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biogas: Teknologi Digester Anaerobik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh peta dan kedudukan bahasan buku ini yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada biogas: Teknologi Digester Anaerobik. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan peta dan kedudukan bahasan buku ini dengan kata-kata sendiri serta menerapkannya pada rangkaian biogas: Teknologi Digester Anaerobik. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok peta dan kedudukan bahasan buku ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biogas: Teknologi Digester Anaerobik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh peta dan kedudukan bahasan buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks biogas: Teknologi Digester Anaerobik dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada peta dan kedudukan bahasan buku ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian biogas: Teknologi Digester Anaerobik di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam biogas: Teknologi Digester Anaerobik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian biogas: Teknologi Digester Anaerobik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biogas: Teknologi Digester Anaerobik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biogas: Teknologi Digester Anaerobik diambil kasus yang memuat peta dan kedudukan bahasan buku ini, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, penguasaan peta dan kedudukan bahasan buku ini menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada biogas: Teknologi Digester Anaerobik. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian biogas: Teknologi Digester Anaerobik di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 1: Prinsip Dasar Pencernaan Anaerobik dan Peran Teknologi Biogas</h2></summary>
+<p><strong>Catatan:</strong> Konversi anaerobik, komposisi gas, neraca energi, dan peran digester dalam transisi energi terbarukan.</p>
+<details>
+<summary><h3>A. Definisi Pencernaan Anaerobik dan Komposisi Baku Biogas</h3></summary>
+<p><strong>Catatan:</strong> Bagian ini membahas komposisi kimia biogas mentah dan variasi nilai kalornya menurut fraksi metana.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengidentifikasi komponen utama dan pengotor biogas mentah serta menghitung LHV berdasarkan fraksi volume metana.</p><h4>Poin bahasan</h4><ul><li>Respirasi aerobik, fermentasi, dan pencernaan anaerobik (metanogenesis) merupakan proses berbeda.</li><li>Biogas: CH₄ (50–75%), CO₂ (25–45%), N₂ (0–5%), H₂O jenuh, H₂S (50–5.000 ppm), serta jejak NH₃ dan siloksan.</li><li>Metana murni bermassa jenis 0,717 kg/Nm³ dan LHV 35,8 MJ/Nm³ atau 9,94 kWh/Nm³; bandingkan dengan gas alam dan LPG.</li></ul><h4>Definisi &amp; notasi</h4><p>Biogas ialah campuran gas mudah terbakar hasil degradasi bahan organik oleh konsorsium mikroorganisme tanpa oksigen molekuler (O₂). y<sub>CH4</sub> = fraksi volume metana (-); LHV<sub>CH4</sub> = 35,8 MJ/Nm³ pada kondisi normal (0 °C, 101,325 kPa).</p><h4>Rumus &amp; prosedur</h4><p>LHV<sub>biogas</sub> = y<sub>CH4</sub> × 35,8 MJ/Nm³. Konversi ke kWh: 1 kWh = 3,6 MJ; E<sub>spesifik</sub> = LHV<sub>biogas</sub> ÷ 3,6.</p><h4>Contoh &amp; latihan</h4><p>Biogas berkadar 62% CH₄, 36% CO₂, dan 2% gas lain pada kondisi normal memiliki LHV<sub>biogas</sub> = 0,62 × 35,8 = 22,196 MJ/Nm³, atau 22,196 ÷ 3,6 = 6,17 kWh/Nm³. Latihan: Hitung energi termal harian (MJ/hari) untuk debit 45 Nm³/hari dan kadar metana 58%.</p><h4>Batas Cakupan</h4><p>Sifat termodinamika gas mentah kondisi normal; penyingkiran pengotor dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Dasar perhitungan energi Bab 4 (stoikiometri) dan Bab 17 (mesin gas, boiler).</p><h4>Kesalahan umum</h4><p>Menggunakan LHV metana murni (35,8 MJ/Nm³) tanpa mengalikannya dengan y<sub>CH4</sub> dapat melebihkan perkiraan daya hingga 40%.</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 2.1, hlm. 27–34; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 1.1–1.2, hlm. 3–11.</p>
+</details>
+<details>
+<summary><h3>B. Siklus Karbon Netral dan Reduksi Emisi Gas Rumah Kaca</h3></summary>
+<p><strong>Catatan:</strong> Mitigasi perubahan iklim melalui penangkapan metana dibanding pelepasan terbuka atau bahan bakar fosil.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung potensi reduksi emisi CO₂e saat metana hasil dekomposisi limbah ditangkap dan dibakar menjadi CO₂ biogenik.</p><h4>Poin bahasan</h4><ul><li>Karbon biogenik berasal dari siklus pendek, sedangkan karbon fosil berasal dari sumber geologis.</li><li>GWP₁₀₀ metana menurut IPCC AR6: 27,9–29,8 kali CO₂ untuk metana non-fosil/fosil.</li><li>Substitusi LPG/batu bara dan pencegahan metana liar (fugitive emission) menghindari emisi.</li></ul><h4>Definisi &amp; notasi</h4><p>GWP₁₀₀ ialah rasio pemanasan terintegrasi 100 tahun dari 1 kg gas rumah kaca terhadap 1 kg CO₂. m<sub>CH4</sub> = massa metana tertangkap (kg); GWP<sub>CH4,biogenik</sub> = 27,0 kg CO₂e/kg CH₄ (nilai non-fosil IPCC AR6).</p><h4>Rumus &amp; prosedur</h4><p>Reduksi langsung penangkapan metana liar: E<sub>red</sub> = m<sub>CH4</sub> × (GWP<sub>CH4</sub> − 2,75). Pembakaran 1 kg CH₄ menghasilkan 44/16 = 2,75 kg CO₂ biogenik; jika dianggap netral karbon, E<sub>red,net</sub> = m<sub>CH4</sub> × GWP<sub>CH4</sub>. Massa metana: m<sub>CH4</sub> = V<sub>biogas</sub> × y<sub>CH4</sub> × 0,717 kg/Nm³.</p><h4>Contoh &amp; latihan</h4><p>Penangkapan 120 Nm³/hari biogas berkadar 60% CH₄ yang sebelumnya terlepas menghasilkan massa metana = 120 × 0,60 × 0,717 = 51,62 kg CH₄/hari. Dengan GWP<sub>CH4</sub> = 27,0, reduksi = 51,62 × 27,0 = 1.393,74 kg CO₂e/hari (508,7 ton CO₂e/tahun). Latihan: Hitung reduksi emisi tahunan jika kebocoran pipa mencapai 3%.</p><h4>Batas Cakupan</h4><p>Terbatas pada neraca emisi langsung proses anaerobik; LCA lengkap dibahas di Bab 18.</p><h4>Keterkaitan</h4><p>Terhubung dengan Subbab 1.A untuk konversi volume normal ke massa dan kelayakan kredit karbon Bab 18.</p><h4>Kesalahan umum</h4><p>Jangan menghitung dari volume total biogas, bukan massa metana, atau memakai nilai GWP lama 21 dari IPCC SAR.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 11.1–11.3, hlm. 249–261; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 1.1, hlm. 9–11.</p>
+</details>
+<details>
+<summary><h3>C. Perbandingan Pengolahan Anaerobik vs. Aerobik pada Limbah Organik</h3></summary>
+<p><strong>Catatan:</strong> Bagian ini membandingkan neraca massa, energi aerasi, dan produksi lumpur proses aerobik dan anaerobik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengevaluasi pengolahan limbah organik berkadar COD tinggi berdasarkan konsumsi listrik, hasil lumpur, dan energi bersih.</p><h4>Poin bahasan</h4><ul><li>Sistem aerobik mengubah 50% energi substrat menjadi biomassa baru, sedangkan anaerobik mengubah 5–10%.</li><li>Lumpur aktif memerlukan oksigen dan daya blower (~1,0–1,2 kWh/kg COD tersisihkan); digester menghasilkan energi bersih positif (~3,2–3,5 kWh listrik/kg COD tersisihkan via CHP).</li><li>Reaksi anaerobik terbatas pada limbah encer (COD di bawah 1.000 mg/L) bersuhu rendah.</li></ul><h4>Definisi &amp; notasi</h4><p>Yield biomassa (Y) ialah massa sel mikroba baru (g VSS) per massa substrat dikonsumsi (g COD). Nilai tipikal: Y<sub>aerob</sub> ≈ 0,40–0,50 g VSS/g COD; Y<sub>anaerob</sub> ≈ 0,04–0,08 g VSS/g COD.</p><h4>Rumus &amp; prosedur</h4><p>Produksi lumpur berlebih: P<sub>x</sub> = Y × Q × (S₀ − S) × 10<sup>−3</sup> kg VSS/hari; Q dalam m³/hari, S₀ dan S dalam mg COD/L. Seleksi: (1) Hitung beban COD harian; (2) Bandingkan biaya listrik aerasi dengan potensi metana; (3) Evaluasi biaya pembuangan lumpur.</p><h4>Contoh &amp; latihan</h4><p>Limbah dengan Q = 200 m³/hari dan penurunan COD (S₀ − S) = 8.000 mg/L memiliki beban tersisih 1.600 kg COD/hari. Aerobik (Y = 0,45) menghasilkan lumpur 0,45 × 1.600 = 720 kg VSS/hari dan memerlukan aerasi ≈ 1.600 kWh/hari. Anaerobik (Y = 0,06) menghasilkan 0,06 × 1.600 = 96 kg VSS/hari, turun 86,7%. Latihan: Hitung selisih biaya pembuangan lumpur per bulan jika biaya pengolahan Rp 450.000/ton kering.</p><h4>Batas Cakupan</h4><p>Neraca makro COD dan biomassa; kinetika mikroba anaerobik dibahas di Bab 5.</p><h4>Keterkaitan</h4><p>Menjelaskan dasar teknis pemilihan reaktor laju tinggi di Bab 12 dan 13.</p><h4>Kesalahan umum</h4><p>Efluen digester anaerobik belum tentu memenuhi baku mutu badan air tanpa pasca-pengolahan aerobik untuk menyisihkan sisa BOD dan amonia.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 1, hlm. 1–14; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 985–992.</p>
+</details>
+<details>
+<summary><h3>D. Sejarah Evolusi Teknologi Digester Global dan Konteks Indonesia</h3></summary>
+<p><strong>Catatan:</strong> Bagian ini menelusuri desain digester sejak abad ke-19 serta adopsi program biogas nasional dan komunal.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengklasifikasikan evolusi desain reaktor serta memahami faktor keberhasilan dan kegagalan adopsi teknologi di negara berkembang.</p><h4>Poin bahasan</h4><ul><li>Tonggak awal: digester tangki septik Mumbai (1859), lampu jalan Exeter, Inggris (1895), dan tangki Imhoff di Jerman.</li><li>Arsitektur klasik: drum terapung KVIC India (1950-an) dan kubah tetap Tiongkok (1970-an).</li><li>Perkembangan mencakup digester industri CSTR, UASB (Lettinga, 1970-an), program biogas rumah tangga (BIRU), dan standar SNI Indonesia.</li></ul><h4>Definisi &amp; notasi</h4><p>Reaktor generasi pertama memiliki waktu tinggal hidraulik sama dengan waktu tinggal padatan (HRT = SRT); reaktor laju tinggi modern memisahkan retensi biomassa (SRT ≫ HRT).</p><h4>Rumus &amp; prosedur</h4><p>Faktor pemekatan biomassa: f<sub>ret</sub> = SRT ÷ HRT. Digester konvensional memiliki f<sub>ret</sub> = 1, sedangkan UASB/EGSB dapat mencapai 10–30.</p><h4>Contoh &amp; latihan</h4><p>Reaktor tercampur sempurna dengan HRT = 25 hari dan SRT = 25 hari memiliki f<sub>ret</sub> = 1. Jika menjadi reaktor retensi biomassa dengan HRT = 2 hari dan SRT = 40 hari, f<sub>ret</sub> = 40 ÷ 2 = 20; volume tangki berkurang 92% untuk debit sama. Latihan: Identifikasi tiga penyebab utama mangkraknya digester kubah tetap pedesaan berdasarkan tinjauan Eawag.</p><h4>Batas Cakupan</h4><p>Garis waktu dan tipologi generasi reaktor; konstruksi sipil dibahas di Bab 10–13.</p><h4>Keterkaitan</h4><p>Memberi konteks perbandingan untuk pemilihan reaktor di Bab 10, 11, 12, dan 13.</p><h4>Kesalahan umum</h4><p>Jangan membandingkan efisiensi volumetrik reaktor pedesaan kecil dan industri tanpa mempertimbangkan perawatan serta modal lokal.</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 1.3–1.4, hlm. 9–22; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 1.2, hlm. 11–13.</p>
+</details>
+<details>
+<summary><h3>E. Rantai Nilai Sistem Biogas Terpadu: Hulu, Inti Reaktor, dan Hilir</h3></summary>
+<p><strong>Catatan:</strong> Keterkaitan pengumpanan, proses biologis, pengolahan gas, dan pemanfaatan residu padat-cair.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun diagram alir sistem biogas terpadu dan mengidentifikasi titik kritis kegagalan rantai pasok dari hulu hingga hilir.</p><h4>Poin bahasan</h4><ul><li>Hulu mencakup penerimaan, sortasi pengotor anorganik, pencacahan, dan pencampuran pengenceran substrat.</li><li>Inti mencakup digester kedap udara, penyimpan gas (gas holder), pengadukan, dan kontrol suhu.</li><li>Hilir mencakup pemurnian gas, pembakaran atau pembangkitan energi, serta pemisahan padat-cair digestat sebagai pupuk.</li></ul><h4>Definisi &amp; notasi</h4><p>Efisiensi sistem (η<sub>sys</sub>) ialah perkalian efisiensi konversi substrat menjadi metana (η<sub>bio</sub>), penangkapan gas (η<sub>cap</sub>), dan konversi alat pengguna akhir (η<sub>util</sub>).</p><h4>Rumus &amp; prosedur</h4><p>Daya keluaran efektif: P<sub>eff</sub> = m<sub>VS</sub> × BMP × η<sub>bio</sub> × η<sub>cap</sub> × η<sub>util</sub> × LHV<sub>CH4</sub> ÷ 86.400 (kW; m<sub>VS</sub> dalam kg VS/hari, BMP dalam Nm³ CH₄/kg VS, dan LHV<sub>CH4</sub> = 35.800 kJ/Nm³).</p><h4>Contoh &amp; latihan</h4><p>Untuk input 500 kg VS/hari, BMP = 0,35 Nm³ CH₄/kg VS, η<sub>bio</sub> = 0,80, η<sub>cap</sub> = 0,98, dan efisiensi generator mesin gas η<sub>util</sub> = 0,34, energi metana harian = 500 × 0,35 × 0,80 × 0,98 = 137,2 Nm³ CH₄/hari. Daya listrik kontinu = (137,2 × 35.800 × 0,34) ÷ 86.400 = 19,33 kW<sub>e</sub>. Latihan: Hitung peningkatan daya listrik jika panas buangan mesin dimanfaatkan (CHP) dengan efisiensi termal tambahan 42%.</p><h4>Batas Cakupan</h4><p>Arsitektur makro; rancangan teknis tiap komponen dibahas pada bab berikutnya.</p><h4>Keterkaitan</h4><p>Hubungan Bab 3 (substrat), Bab 10–15 (reaktor), Bab 16 (pemurnian), dan Bab 17 (utilisasi).</p><h4>Kesalahan umum</h4><p>Jangan merancang kapasitas mesin dari BMP laboratorium tanpa koreksi efisiensi biologis skala penuh (0,75–0,85) dan waktu henti perawatan.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 1.3, hlm. 13–15; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 1, hlm. 1–18.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug; Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata; Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug; Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug sebagai bagian utuh dari Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: pH optimum fermentasi anaerob 6,4 sampai 7,9. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug, lalu besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab berikutnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug meletakkan bekal bagi seluruh rangkaian Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ke depan, hasilnya diteruskan ke "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata sebagai bagian utuh dari Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan suhu optimum mesofilik sekitar 35 derajat Celsius. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug, lalu pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem volume digester efektif adalah debit harian dikali HRT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: suhu optimum mesofilik sekitar 35 derajat Celsius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug dari awal sampai akhir: rumusan soal, penerapan pakem suhu optimum mesofilik sekitar 35 derajat Celsius pada perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Mekanisme di balik biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Mikrobiologi dan Empat Tahap Biokimia Pencernaan Anaerobik</h2></summary>
+<p><strong>Catatan:</strong> Jejaring trofik anaerobik, pemecahan makromolekul, sintesis metana, dan keseimbangan elektron antarspesies.</p>
+<details>
+<summary><h3>A. Tahap Hidrolisis: Pemecahan Polimer oleh Enzim Ekstraseluler</h3></summary>
+<p><strong>Catatan:</strong> Hidrolisis mengubah karbohidrat, protein, dan lipid menjadi monomer; dapat membatasi laju substrat padat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan enzim hidrolitik ekstraseluler dan menghitung konstanta laju hidrolisis orde pertama substrat partikulat.</p><h4>Poin bahasan</h4><ul><li>Selulase/amilase mengubah selulosa/pati menjadi monosakarida; protease mengubah protein menjadi asam amino.</li><li>Lipase mengubah lipid menjadi asam lemak rantai panjang (LCFA) dan gliserol.</li><li>Clostridium, Bacteroides, dan Ruminococcus dominan; bakteri hidrolitik membentuk biofilm pada partikel.</li><li>Hidrolisis membatasi laju limbah lignoselulosa, tetapi bukan limbah cair terlarut.</li></ul><h4>Definisi &amp; notasi</h4><p>Hidrolisis memutus polimer tidak larut menjadi monomer terlarut melalui molekul air dan katalisis eksoenzim. Notasi: k<sub>hyd</sub> = konstanta laju orde pertama (hari<sup>−1</sup>); X<sub>p</sub> = konsentrasi padatan partikulat biodegradable (kg COD/m³).</p><h4>Rumus &amp; prosedur</h4><p>Laju orde pertama: r<sub>hyd</sub> = −k<sub>hyd</sub> × X<sub>p</sub>. Nilai tipikal k<sub>hyd</sub>: 0,05–0,15 hari<sup>−1</sup> untuk serat selulosa dan 0,25–0,80 hari<sup>−1</sup> untuk karbohidrat mudah larut. Pada batch, X<sub>p</sub>(t) = X<sub>p,0</sub> × exp(−k<sub>hyd</sub> × t).</p><h4>Contoh &amp; latihan</h4><p>Selulosa dengan X<sub>p,0</sub> = 12 kg COD/m³, k<sub>hyd</sub> = 0,08 hari<sup>−1</sup>, dan waktu 15 hari: fraksi tersisa = 12 × exp(−0,08 × 15) = 12 × exp(−1,2) = 12 × 0,3012 = 3,61 kg COD/m³; hidrolisis 69,9%. Latihan: Tentukan waktu mencapai hidrolisis 90% jika pra-perlakuan menaikkan k<sub>hyd</sub> menjadi 0,18 hari<sup>−1</sup>.</p><h4>Batas Cakupan</h4><p>Mencakup enzim dan kinetika hidrolisis alami; rekayasa pra-perlakuan untuk mempercepat k<sub>hyd</sub> dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Monomer hasil hidrolisis menjadi umpan bakteri asidogenik pada Subbab 2.B.</p><h4>Kesalahan umum</h4><p>Jangan menerapkan model Monod langsung pada substrat berserat kasar tanpa persamaan laju hidrolisis partikulat.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 4, hlm. 31–42; 2) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 3.1, hlm. 15–18.</p>
+</details>
+<details>
+<summary><h3>B. Tahap Asidogenesis: Fermentasi Monomer menjadi Asam Lemak Volatil</h3></summary>
+<p><strong>Catatan:</strong> Asidogenesis memfermentasi gula dan asam amino menjadi VFA, alkohol, hidrogen, dan amonia.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menuliskan stoikiometri asetat, propionat, dan butirat dari glukosa serta memprediksi pengaruh tekanan parsial hidrogen.</p><h4>Poin bahasan</h4><ul><li>Streptococcus, Lactobacillus, dan Enterobacterium ialah bakteri asidogenik fakultatif atau anaerob obligat; generasinya 0,5–2 jam.</li><li>Produk fermentasi meliputi HAc, HPr, HBu, HVa, laktat, etanol, H₂, dan CO₂.</li><li>Deaminasi asam amino menghasilkan NH₃ dan H₂S.</li><li>Ketertinggalan metanogenesis menyebabkan VFA terakumulasi dan pH turun.</li></ul><h4>Definisi &amp; notasi</h4><p>VFA ialah asam monokarboksilat rantai pendek (C2–C5), biasanya dinyatakan sebagai ekuivalen asam asetat (mg HAc/L atau mg COD/L). Faktor COD: 1 g HAc = 1,067 g COD; 1 g HPr = 1,514 g COD; 1 g HBu = 1,818 g COD.</p><h4>Rumus &amp; prosedur</h4><p>Fermentasi glukosa ke asetat: C₆H₁₂O₆ + 2 H₂O → 2 CH₃COOH + 2 CO₂ + 4 H₂ (4 mol H₂/mol glukosa). Ke butirat: C₆H₁₂O₆ → CH₃CH₂CH₂COOH + 2 CO₂ + 2 H₂. Ke propionat, dengan konsumsi H₂: C₆H₁₂O₆ + 2 H₂ → 2 CH₃CH₂COOH + 2 H₂O.</p><h4>Contoh &amp; latihan</h4><p>Kromatografi gas mengukur 1.200 mg/L asetat, 600 mg/L propionat, dan 300 mg/L butirat. Total VFA berbasis COD = (1.200 × 1,067) + (600 × 1,514) + (300 × 1,818) = 1.280,4 + 908,4 + 545,4 = 2.734,2 mg COD/L. Latihan: Hitung total ekuivalen asam asetat (mg HAc/L) menggunakan rasio massa molar masing-masing.</p><h4>Batas Cakupan</h4><p>Biokimia asidogenesis; pengendalian rasio VFA terhadap alkalinitas dibahas di Bab 7.</p><h4>Keterkaitan</h4><p>Propionat dan butirat memerlukan asetogenesis sintrofik pada Subbab 2.C sebelum dikonsumsi metanogen.</p><h4>Kesalahan umum</h4><p>Jangan jumlahkan massa VFA dalam mg/L tanpa konversi ekuivalen molar atau COD untuk neraca elektron.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 2.2, hlm. 32–36; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 3.1, hlm. 89–98.</p>
+</details>
+<details>
+<summary><h3>C. Tahap Asetogenesis dan Transfer Hidrogen Antar-Spesies (Sintrofi)</h3></summary>
+<p><strong>Catatan:</strong> Asetogenesis mengoksidasi propionat dan butirat secara sintrofik dengan pengonsumsi hidrogen.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan syarat ΔG &lt; 0 bagi oksidasi propionat dan butirat serta menentukan rentang tekanan parsial hidrogen.</p><h4>Poin bahasan</h4><ul><li>Syntrophobacter mengoksidasi propionat; Syntrophomonas mengoksidasi butirat/LCFA sebagai OHPA.</li><li>Pada tekanan H₂ 1 atm, ΔG°′ positif: propionat +76,1 kJ/mol dan butirat +48,1 kJ/mol.</li><li>IHT dan DIET melibatkan metanogen hidrogenotrofik.</li></ul><h4>Definisi &amp; notasi</h4><p>Sintrofi ialah ketergantungan metabolik: reaksi termodinamika berlangsung hanya jika mikroba mitra terus mengonsumsi produk antara, seperti H₂ atau format. Notasi: p<sub>H2</sub> = tekanan parsial hidrogen (atm atau Pa); ΔG′ = energi bebas Gibbs aktual pada pH 7 (kJ/mol).</p><h4>Rumus &amp; prosedur</h4><p>Oksidasi propionat: CH₃CH₂COO<sup>−</sup> + 3 H₂O → CH₃COO<sup>−</sup> + HCO₃<sup>−</sup> + H⁺ + 3 H₂ (ΔG°′ = +76,1 kJ/mol). Menurut persamaan Nernst-Gibbs, pada 25 °C dan konsentrasi ion ~10 mM, ΔG′ &lt; 0 jika p<sub>H2</sub> di bawah 10<sup>−4</sup> atm (sekitar 10 Pa).</p><h4>Contoh &amp; latihan</h4><p>Pada 35 °C (308,15 K), koefisien 3RT ln(10) untuk 3 mol H₂ = 3 × 8,314 × 308,15 × 2,3026 = 17,70 kJ/mol per penurunan satu orde magnitudo p<sub>H2</sub>. Penurunan p<sub>H2</sub> dari 1 atm ke 10<sup>−5</sup> atm memberi kontribusi ΔG′ = −5 × 17,70 = −88,50 kJ/mol; ΔG′ = +76,1 − 88,50 = −12,40 kJ/mol (spontan). Latihan: Hitung batas maksimum p<sub>H2</sub> agar oksidasi butirat (2 mol H₂, ΔG°′ = +48,1 kJ/mol) spontan.</p><h4>Batas Cakupan</h4><p>Membahas sintrofi asetogenesis; penurunan termodinamika umum dibahas di Bab 5.</p><h4>Keterkaitan</h4><p>Kepekaan penumpukan propionat terhadap gangguan metanogen hidrogenotrofik pada Subbab 2.D.</p><h4>Kesalahan umum</h4><p>Jangan menganggap bakteri asetogenik mampu mengoksidasi propionat sendiri tanpa penangkap H₂.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 2.3, hlm. 36–39; 2) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 7, hlm. 57–64.</p>
+</details>
+<details>
+<summary><h3>D. Tahap Metanogenesis: Jalur Asetoklastik vs. Hidrogenotrofik</h3></summary>
+<p><strong>Catatan:</strong> Metanogenesis melibatkan arkea asetoklastik dan hidrogenotrofik dengan fisiologi serta kontribusi berbeda.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan dua jalur metana arkea dan memprediksi genus dominan berdasarkan beban asetat serta suhu operasi.</p><h4>Poin bahasan</h4><ul><li>Arkea metanogen sangat peka terhadap oksigen; potensial redoks wajib di bawah −300 mV.</li><li>Jalur asetoklastik menyumbang ~70% CH₄ pada kondisi mesofilik.</li><li>Methanosaeta berafinitas tinggi, K<sub>s</sub> rendah, dan tumbuh lambat.</li><li>Methanosarcina tumbuh lebih cepat serta tahan VFA dan amonia tinggi.</li><li>Jalur hidrogenotrofik menyumbang ~30% CH₄ dan melibatkan Methanobacterium serta Methanobrevibacter.</li><li>Oksidasi asetat sintrofik (SAO) terjadi pada suhu termofilik atau amonia tinggi.</li></ul><h4>Definisi &amp; notasi</h4><p>Metanogen asetoklastik memecah asetat menjadi CH₄ dan CO₂; metanogen hidrogenotrofik mereduksi CO₂ dengan H₂. Notasi: E<sub>h</sub> = potensial oksidasi-reduksi (mV); μ<sub>max</sub> = laju pertumbuhan spesifik maksimum (hari<sup>−1</sup>).</p><h4>Rumus &amp; prosedur</h4><p>Asetoklastik: CH₃COOH → CH₄ + CO₂ (ΔG°′ = −31,0 kJ/mol). Hidrogenotrofik: CO₂ + 4 H₂ → CH₄ + 2 H₂O (ΔG°′ = −135,6 kJ/mol). Pembentukan 1 mol CH₄ setara penyisihan 64 g COD.</p><h4>Contoh &amp; latihan</h4><p>Digester mengonsumsi 3,0 kg/hari asam asetat melalui jalur asetoklastik: 3.000 g ÷ 60 g/mol = 50 mol/hari; jalur hidrogenotrofik mengonsumsi 20 mol/hari CO₂. Total metana = 50 + 20 = 70 mol/hari. Pada kondisi normal (22,414 L/mol), volume CH₄ = 70 × 22,414 = 1.568,98 L = 1,57 Nm³/hari. Latihan: Hitung persentase kontribusi asetoklastik dan verifikasi kesetimbangan COD total.</p><h4>Batas Cakupan</h4><p>Fisiologi arkea metanogen; identifikasi molekuler diringkas pada Subbab 2.E.</p><h4>Keterkaitan</h4><p>Waktu generasi metanogen asetoklastik (3–10 hari) menentukan SRT minimum di Bab 9.</p><h4>Kesalahan umum</h4><p>Arkea bukan “bakteri” sejati: dinding selnya tanpa peptidoglikan dan koenzimnya mencakup F₄₂₀ serta koenzim M.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 3 &amp; 8, hlm. 21–30, 65–74; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 5.2, hlm. 106–112.</p>
+</details>
+<details>
+<summary><h3>E. Persaingan Bakteri Pereduksi Sulfat (SRB) dan Dinamika Konsorsium</h3></summary>
+<p><strong>Catatan:</strong> SRB dan metanogen bersaing memperoleh asetat serta hidrogen, sehingga memengaruhi produksi metana.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kehilangan potensi metana akibat reduksi sulfat dari rasio COD/SO₄<sup>2−</sup> dan memprediksi dominasi SRB.</p><h4>Poin bahasan</h4><ul><li>Desulfovibrio dan Desulfobacter unggul secara termodinamika dan kinetika dalam memperoleh elektron dari H₂ dan asetat.</li><li>Rasio COD/SO₄<sup>2−</sup> di atas 10 menandakan metanogenesis dominan.</li><li>Rasio 1,7–2,7 menandakan kompetisi transisi; di bawah 1,7, SRB dominan.</li><li>SRB menurunkan hasil metana dan menghasilkan H₂S toksik serta korosif.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio COD/SO₄<sup>2−</sup> membandingkan massa kebutuhan oksigen kimia dengan massa sulfat terlarut. Reduksi 1 mol SO₄<sup>2−</sup> (96 g) menjadi H₂S memerlukan 8 elektron atau 64 g COD (0,67 g COD/g SO₄<sup>2−</sup>).</p><h4>Rumus &amp; prosedur</h4><p>Kehilangan COD: COD<sub>SRB</sub> = 0,67 × [SO₄<sup>2−</sup>]<sub>tereduksi</sub>. Setiap 1 g COD yang digunakan SRB mengurangi potensi metana 0,35 NL CH₄ (STP). Prosedur: (1) ukur sulfat influen; (2) hitung rasio COD/SO₄<sup>2−</sup>; (3) kurangi COD tersedia bagi metanogenesis sebesar COD<sub>SRB</sub>.</p><h4>Contoh &amp; latihan</h4><p>Limbah mengandung COD = 4.000 mg/L dan SO₄<sup>2−</sup> = 1.200 mg/L; rasio = 3,33. Jika 80% sulfat tereduksi, yaitu 960 mg/L, maka COD<sub>SRB</sub> = 0,67 × 960 = 643,2 mg/L. Sisa COD untuk metana = 4.000 − 643,2 = 3.356,8 mg/L; kehilangan produksi metana = 16,1%. Latihan: Hitung volume CH₄ yang hilang (Nm³/hari) pada debit 50 m³/hari.</p><h4>Batas Cakupan</h4><p>Persaingan biologis reaktor; toksisitas H₂S terlarut dan desulfurisasi gas dibahas di Bab 8 dan 16.</p><h4>Keterkaitan</h4><p>Melengkapi interaksi mikroba sebelum pengukuran karakteristik substrat pada Bab 3.</p><h4>Kesalahan umum</h4><p>Jangan abaikan sulfat saat memperkirakan biogas dari limbah industri kimia atau air payau, karena hasil gas bisa jauh lebih rendah.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 7.1–7.3, hlm. 133–145; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 3.2.3, hlm. 112–116.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Perbandingan pendekatan dalam memahami proses: metanogenesis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian proses: metanogenesis dan kedudukannya dalam bab ini; Mekanisme proses: metanogenesis langkah demi langkah; Salah tafsir yang lazim mengenai proses: metanogenesis; Perbandingan dengan pendekatan lain dalam proses: metanogenesis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami proses: metanogenesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian proses: metanogenesis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian proses: metanogenesis dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian proses: metanogenesis dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian proses: metanogenesis dalam perbandingan pendekatan dalam memahami proses: metanogenesis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian proses: metanogenesis dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pengertian proses: metanogenesis dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: volume digester efektif adalah debit harian dikali HRT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pengertian proses: metanogenesis dan kedudukannya dalam bab ini yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami proses: metanogenesis. Ruang subbab berikutnya ("Mekanisme proses: metanogenesis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian proses: metanogenesis dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis. Ke depan, hasilnya diteruskan ke "Mekanisme proses: metanogenesis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami proses: metanogenesis dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme proses: metanogenesis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme proses: metanogenesis langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme proses: metanogenesis langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme proses: metanogenesis langkah demi langkah dalam perbandingan pendekatan dalam memahami proses: metanogenesis</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud mekanisme proses: metanogenesis langkah demi langkah dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme proses: metanogenesis langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme proses: metanogenesis langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami proses: metanogenesis dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme proses: metanogenesis langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami proses: metanogenesis. Ruang subbab sebelumnya ("Pengertian proses: metanogenesis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian proses: metanogenesis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme proses: metanogenesis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme proses: metanogenesis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai proses: metanogenesis dalam perbandingan pendekatan dalam memahami proses: metanogenesis</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tafsir yang lazim mengenai proses: metanogenesis sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami proses: metanogenesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada salah tafsir yang lazim mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai proses: metanogenesis yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami proses: metanogenesis. Ruang subbab sebelumnya ("Mekanisme proses: metanogenesis langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme proses: metanogenesis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan dengan pendekatan lain dalam proses: metanogenesis secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada perbandingan dengan pendekatan lain dalam proses: metanogenesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam proses: metanogenesis dalam perbandingan pendekatan dalam memahami proses: metanogenesis</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud perbandingan dengan pendekatan lain dalam proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh perbandingan dengan pendekatan lain dalam proses: metanogenesis secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami proses: metanogenesis dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada perbandingan dengan pendekatan lain dalam proses: metanogenesis telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") dan subbab berikutnya ("Sintesis sementara mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai sintesis sementara mengenai proses: metanogenesis sebagai bagian utuh dari Perbandingan pendekatan dalam memahami proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sintesis sementara mengenai proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai proses: metanogenesis dalam perbandingan pendekatan dalam memahami proses: metanogenesis</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sintesis sementara mengenai proses: metanogenesis yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami proses: metanogenesis. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Perbandingan pendekatan dalam memahami proses: metanogenesis. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Karakterisasi Substrat, Analisis Proksimat, dan Uji Potensi Metana (BMP)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan pengukuran padatan, bahan organik, COD, dan potensi metana biokimia bahan baku.</p>
+<details>
+<summary><h3>A. Total Solids (TS), Volatile Solids (VS), dan Kadar Abu</h3></summary>
+<p><strong>Catatan:</strong> Gravimetri mengukur fraksi bahan organik yang dapat dicerna.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung TS, VS, dan abu dari penimbangan serta mengubah basis berat basah menjadi padatan volatil.</p><h4>Poin bahasan</h4><ul><li>Keringkan pada 105 °C hingga berat konstan untuk menentukan TS dan kadar air.</li><li>Abukan pada 550 °C selama 2 jam untuk memisahkan VS dan abu (Fixed Solids).</li><li>Koreksi kehilangan VFA volatil saat pengeringan 105 °C pada substrat terfermentasi, misalnya silase.</li></ul><h4>Definisi &amp; notasi</h4><p>TS ialah residu kering pada 105 °C (% berat basah); VS ialah massa hilang saat pembakaran 550 °C (% berat basah atau % TS). Notasi: W₁ = cawan kosong (g); W₂ = cawan + sampel basah (g); W₃ = cawan + residu 105 °C (g); W₄ = cawan + abu 550 °C (g).</p><h4>Rumus &amp; prosedur</h4><p>TS (%) = [(W₃ − W₁) ÷ (W₂ − W₁)] × 100%. VS (% basah) = [(W₃ − W₄) ÷ (W₂ − W₁)] × 100%. VS (% TS) = [(W₃ − W₄) ÷ (W₃ − W₁)] × 100%.</p><h4>Contoh &amp; latihan</h4><p>Sampel limbah sayuran: W₁ = 25,00 g; W₂ = 75,00 g (sampel 50,00 g); W₃ = 31,50 g; W₄ = 25,95 g. TS = (6,50 ÷ 50,00) × 100% = 13,0%. VS (% basah) = (5,55 ÷ 50,00) × 100% = 11,1%. VS (% TS) = (5,55 ÷ 6,50) × 100% = 85,38%. Latihan: Untuk umpan 2 ton/hari, hitung massa VS harian (kg VS/hari).</p><h4>Batas Cakupan</h4><p>Gravimetri fisik; pemisahan lignin non-biodegradable dibahas di Subbab 3.C.</p><h4>Keterkaitan</h4><p>TS dan VS mendasari perhitungan OLR di Bab 9 serta hasil metana spesifik.</p><h4>Kesalahan umum</h4><p>Mencampur VS % berat basah dengan VS % TS dapat mengacaukan beban organik hingga 5–10 kali lipat.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 3.2, hlm. 53–58; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 2.2, hlm. 22–25.</p>
+</details>
+<details>
+<summary><h3>B. Pengukuran COD Total, COD Terlarut, dan BOD dalam Limbah Cair</h3></summary>
+<p><strong>Catatan:</strong> COD menilai kesetimbangan energi dan daya dukung beban limbah cair.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memakai COD total (tCOD), COD terlarut (sCOD), dan rasio BOD₅/COD untuk menilai biodegradabilitas substrat cair sebelum masuk digester.</p><h4>Poin bahasan</h4><ul><li>Oksidasi dikromat (K₂Cr₂O₇) pada 150 °C selama 2 jam mengukur tCOD; saring 0,45 μm untuk sCOD.</li><li>Rasio BOD₅/COD: di atas 0,5 mudah terurai; 0,3–0,5 moderat; di bawah 0,3 sulit terurai atau perlu pra-perlakuan.</li><li>COD terbatas untuk senyawa aromatik dan terganggu klorida tinggi (ion Cl<sup>−</sup> &gt; 2.000 mg/L).</li></ul><h4>Definisi &amp; notasi</h4><p>COD (mg O₂/L) ialah massa oksigen untuk mengoksidasi senyawa organik secara kimiawi. sCOD menunjukkan fraksi terlarut yang siap dikonsumsi mikroba tanpa hidrolisis partikulat.</p><h4>Rumus &amp; prosedur</h4><p>COD partikulat: pCOD = tCOD − sCOD. Efisiensi penyisihan: η<sub>COD</sub> (%) = [(tCOD<sub>in</sub> − tCOD<sub>out</sub>) ÷ tCOD<sub>in</sub>] × 100%. Biodegradabilitas awal = BOD₅ ÷ tCOD.</p><h4>Contoh &amp; latihan</h4><p>Limbah: tCOD = 18.500 mg/L, sCOD = 11.100 mg/L, BOD₅ = 10.730 mg/L. pCOD = 18.500 − 11.100 = 7.400 mg/L (40% partikulat); BOD₅/tCOD = 10.730 ÷ 18.500 = 0,58 (biodegradabilitas tinggi). Latihan: Jika tCOD efluen 2.960 mg/L, hitung efisiensi penyisihan COD.</p><h4>Batas Cakupan</h4><p>Karakterisasi cairan; korelasi COD dengan metana dibahas di Bab 4.</p><h4>Keterkaitan</h4><p>COD wajib sebagai parameter masukan reaktor laju tinggi UASB dan EGSB di Bab 13.</p><h4>Kesalahan umum</h4><p>BOD₅ mengukur hanya fraksi teroksidasi aerobik selama 5 hari, mengabaikan karbon lambat urai, sehingga tak tepat untuk neraca massa digester.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 2, hlm. 85–97; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3, hlm. 43–48.</p>
+</details>
+<details>
+<summary><h3>C. Analisis Komposisi Makromolekul: Karbohidrat, Protein, Lipid, dan Lignin</h3></summary>
+<p><strong>Catatan:</strong> Analisis Van Soest dan Weende mengaitkan komposisi biokimia dengan laju dan potensi metana.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memperkirakan potensi biogas dan kandungan metana dari proporsi karbohidrat, protein, lipid, dan serat tak terurai (ADL).</p><h4>Poin bahasan</h4><ul><li>Hasil teoretis per kg VS: lipid ~1,014 Nm³ CH₄/kg VS (70% CH₄), protein ~0,496 (50% CH₄), karbohidrat ~0,415 (50% CH₄).</li><li>Van Soest: NDF = selulosa + hemiselulosa + lignin; ADF = selulosa + lignin; ADL = lignin deterjen asam inert anaerobik.</li><li>Lipid di atas 30% total VS umpan berisiko membentuk LCFA penghambat.</li></ul><h4>Definisi &amp; notasi</h4><p>ADL (Acid Detergent Lignin) ialah polimer aromatik dinding sel tumbuhan yang tidak terdegradasi secara anaerobik. Selulosa = ADF − ADL; hemiselulosa = NDF − ADF.</p><h4>Rumus &amp; prosedur</h4><p>Estimasi metana: B<sub>est</sub> = 0,415·f<sub>karb</sub> + 0,496·f<sub>prot</sub> + 1,014·f<sub>lip</sub> (Nm³ CH₄/kg VS biodegradable); f<sub>karb</sub>, f<sub>prot</sub>, dan f<sub>lip</sub> ialah fraksi massa terhadap VS. Keluarkan lignin dari fraksi karbohidrat aktif.</p><h4>Contoh &amp; latihan</h4><p>VS limbah pangan kering terdiri atas 55% karbohidrat terurai, 20% protein, 15% lipid, dan 10% lignin inert. Hasil = (0,415 × 0,55) + (0,496 × 0,20) + (1,014 × 0,15) = 0,228 + 0,099 + 0,152 = 0,479 Nm³ CH₄/kg VS. Latihan: Hitung selulosa dan hemiselulosa jika NDF = 62%, ADF = 38%, dan ADL = 11% TS.</p><h4>Batas Cakupan</h4><p>Subbab ini memetakan komponen kimia; rumus empiris C<sub>a</sub>H<sub>b</sub>O<sub>c</sub>N<sub>d</sub> dibahas di Bab 4.</p><h4>Keterkaitan</h4><p>Menjelaskan perlunya pra-perlakuan delignifikasi bagi bahan berlignin tinggi (Bab 14).</p><h4>Kesalahan umum</h4><p>Menganggap lignin sebagai karbohidrat terurai menyebabkan estimasi hasil metana terlalu tinggi.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 3.3–3.4, hlm. 58–66; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 2.2, hlm. 38–52.</p>
+</details>
+<details>
+<summary><h3>D. Uji Potensi Metana Biokimia (BMP): Protokol VDI 4630 dan Rasio I/S</h3></summary>
+<p><strong>Catatan:</strong> Uji laboratorium standar mengukur produksi metana maksimum aktual substrat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang BMP menurut VDI 4630 atau Holliger dkk. (2016), menghitung rasio inokulum/substrat (I/S), dan mengoreksi blanko.</p><h4>Poin bahasan</h4><ul><li>Pilih inokulum aktif dan lakukan pra-inkubasi (degassing) untuk mengurangi produksi gas endogen.</li><li>Gunakan I/S umumnya 2:1–4:1 berbasis massa VS untuk mencegah asidifikasi dini.</li><li>Ukur gas melalui pergeseran cairan (NaOH 3% menyerap CO₂) atau manometrik + GC; hentikan saat produksi harian di bawah 1% kumulatif selama 3 hari berturut-turut.</li></ul><h4>Definisi &amp; notasi</h4><p>BMP (Biochemical Methane Potential) ialah volume metana kumulatif pada kondisi STP/normal per massa VS substrat. V<sub>sampel</sub> = CH₄ botol uji (NmL); V<sub>blanko</sub> = CH₄ botol inokulum saja (NmL); m<sub>VS,sub</sub> = massa VS substrat (g).</p><h4>Rumus &amp; prosedur</h4><p>BMP = (V<sub>sampel</sub> − V<sub>blanko</sub>) ÷ m<sub>VS,sub</sub> (NmL CH₄/g VS). Koreksi ke kondisi normal kering (0 °C, 101,325 kPa): V<sub>N</sub> = V<sub>ukur</sub> × [(P<sub>atm</sub> − P<sub>uap</sub>) ÷ 101,325] × [273,15 ÷ (273,15 + T)].</p><h4>Contoh &amp; latihan</h4><p>Botol BMP 500 mL berisi 10 g VS inokulum dan 4 g VS substrat (I/S = 2,5). Setelah 30 hari pada 37 °C dan 101,325 kPa (P<sub>uap</sub> air = 6,28 kPa), sampel menghasilkan 1.950 mL CH₄ basah dan blanko 310 mL. Selisih = 1.640 mL. Faktor koreksi = [(101,325 − 6,28) ÷ 101,325] × (273,15 ÷ 310,15) = 0,938 × 0,8807 = 0,8261. V<sub>N</sub> = 1.640 × 0,8261 = 1.354,8 NmL CH₄; BMP = 1.354,8 ÷ 4 = 338,7 NmL CH₄/g VS. Latihan: Hitung massa VS substrat untuk 300 g inokulum berkadar VS 2,8% dan I/S = 3.</p><h4>Batas Cakupan</h4><p>Uji batch laboratorium; skala-naik ke reaktor kontinu memerlukan koreksi HRT (Bab 9).</p><h4>Keterkaitan</h4><p>Bandingkan BMP aktual dan teoretis (Bab 4) untuk menentukan biodegradabilitas anaerobik (f<sub>d</sub>).</p><h4>Kesalahan umum</h4><p>Gas basah pada 37 °C tanpa koreksi tekanan uap air dan hukum gas ideal ke kondisi normal (0 °C, 1 atm) membesarkan hasil ~18%.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 3.5, hlm. 66–75; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 3, hlm. 53–68.</p>
+</details>
+<details>
+<summary><h3>E. Pengambilan Sampel Representatif, Preparasi, dan Uji Kontaminasi Fisik</h3></summary>
+<p><strong>Catatan:</strong> Kuartering sampel heterogen dan pengukuran pengotor inert meningkatkan keakuratan analisis.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun sampling komposit representatif untuk substrat padat heterogen dan menghitung fraksi pengotor non-organik.</p><h4>Poin bahasan</h4><ul><li>Heterogenitas spasial dan temporal menyebabkan ketidaksesuaian sampel, sumber kesalahan besar dalam evaluasi pabrik biogas.</li><li>Gunakan coning and quartering untuk padatan; kompositkan cairan proporsional terhadap waktu/debit.</li><li>Identifikasi pasir/grit yang mengendap di dasar tangki, plastik, logam, dan kaca.</li></ul><h4>Definisi &amp; notasi</h4><p>Kontaminan inert fisik tidak terurai atau menghasilkan biogas, serta mengurangi volume aktif digester saat terakumulasi. f<sub>inert</sub> = fraksi massa pengotor terhadap total umpan basah (%).</p><h4>Rumus &amp; prosedur</h4><p>Akumulasi volume sedimen pasir per tahun: V<sub>pasir</sub> = (M<sub>umpan</sub> × 365 × f<sub>pasir</sub>) ÷ (ρ<sub>curah,pasir</sub> × (1 − ε)), dengan ρ<sub>curah,pasir</sub> ≈ 1.600 kg/m³. Kuartering: (1) Aduk tumpukan primer; (2) Bentuk kerucut, lalu ratakan menjadi cakram; (3) Bagi empat kuadran dan ambil dua yang berseberangan; (4) Ulangi hingga sampel ~1–2 kg.</p><h4>Contoh &amp; latihan</h4><p>Umpan 10.000 kg/hari mengandung 0,8% pasir halus (80 kg/hari). Pasir tahunan = 80 × 365 = 29.200 kg/tahun. Pada densitas curah basah terpadatkan 1.600 kg/m³, volume yang tersita = 29.200 ÷ 1.600 = 18,25 m³/tahun tanpa penyaringan di perangkap pasir (grit trap). Latihan: Hitung persentase kehilangan volume efektif selama 3 tahun pada digester 300 m³.</p><h4>Batas Cakupan</h4><p>Sampling dan akumulasi grit; desain mekanis bak pemisah pasir dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Sampling representatif menjaga validitas data untuk perhitungan stoikiometri Bab 4.</p><h4>Kesalahan umum</h4><p>Mengambil cairan permukaan tanpa pengadukan mengabaikan padatan mengendap dan merendahkan hasil TS.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 3.1, hlm. 51–53; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 2.3, hlm. 25–28.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Model teoretis untuk proses: metanogenesis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian proses: metanogenesis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar proses: metanogenesis; Mekanisme proses: metanogenesis langkah demi langkah; Penerapan proses: metanogenesis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk proses: metanogenesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian proses: metanogenesis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian proses: metanogenesis dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian proses: metanogenesis dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian proses: metanogenesis dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian proses: metanogenesis dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pengertian proses: metanogenesis dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: pH optimum fermentasi anaerob 6,4 sampai 7,9. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pengertian proses: metanogenesis dan kedudukannya dalam bab ini yang dibangun di atas pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dengan angka dan keadaan yang dekat ke persoalan nyata pada Model teoretis untuk proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk proses: metanogenesis. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian proses: metanogenesis dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Model teoretis untuk proses: metanogenesis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Model teoretis untuk proses: metanogenesis dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar proses: metanogenesis sebagai bagian utuh dari Model teoretis untuk proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Pokok hubungan dasar proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud besaran penentu dan hubungan dasar proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar proses: metanogenesis bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besaran penentu dan hubungan dasar proses: metanogenesis dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada besaran penentu dan hubungan dasar proses: metanogenesis, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian proses: metanogenesis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme proses: metanogenesis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian proses: metanogenesis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme proses: metanogenesis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Model teoretis untuk proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada besaran penentu dan hubungan dasar proses: metanogenesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Model teoretis untuk proses: metanogenesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme proses: metanogenesis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme proses: metanogenesis langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme proses: metanogenesis langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme proses: metanogenesis langkah demi langkah dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme proses: metanogenesis langkah demi langkah dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan mekanisme proses: metanogenesis langkah demi langkah sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan suhu optimum mesofilik sekitar 35 derajat Celsius. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk proses: metanogenesis diambil kasus yang memuat mekanisme proses: metanogenesis langkah demi langkah, lalu mekanisme proses: metanogenesis langkah demi langkah dikerjakan mengikuti pakem volume digester efektif adalah debit harian dikali HRT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") dan subbab berikutnya ("Penerapan proses: metanogenesis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, mekanisme proses: metanogenesis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan proses: metanogenesis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Model teoretis untuk proses: metanogenesis dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mekanisme proses: metanogenesis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Model teoretis untuk proses: metanogenesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem volume digester efektif adalah debit harian dikali HRT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan proses: metanogenesis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian penerapan proses: metanogenesis pada kasus nyata yang dapat dipertanggungjawabkan di dalam Model teoretis untuk proses: metanogenesis. Setiap klaim tentang penerapan proses: metanogenesis pada kasus nyata harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada penerapan proses: metanogenesis pada kasus nyata diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan proses: metanogenesis pada kasus nyata dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan proses: metanogenesis pada kasus nyata dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada penerapan proses: metanogenesis pada kasus nyata dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh penerapan proses: metanogenesis pada kasus nyata secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk proses: metanogenesis dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada penerapan proses: metanogenesis pada kasus nyata telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme proses: metanogenesis langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme proses: metanogenesis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penerapan proses: metanogenesis pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penerapan proses: metanogenesis pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai proses: metanogenesis dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud salah tafsir yang lazim mengenai proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada salah tafsir yang lazim mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tafsir yang lazim mengenai proses: metanogenesis dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada salah tafsir yang lazim mengenai proses: metanogenesis, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk proses: metanogenesis. Ruang subbab sebelumnya ("Penerapan proses: metanogenesis pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan proses: metanogenesis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait proses: metanogenesis dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud pertanyaan terbuka terkait proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pertanyaan terbuka terkait proses: metanogenesis bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pertanyaan terbuka terkait proses: metanogenesis secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk proses: metanogenesis dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pertanyaan terbuka terkait proses: metanogenesis telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk proses: metanogenesis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Model teoretis untuk proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan dengan pendekatan lain dalam proses: metanogenesis secara tepat dalam rangkaian Model teoretis untuk proses: metanogenesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada perbandingan dengan pendekatan lain dalam proses: metanogenesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam proses: metanogenesis dalam model teoretis untuk proses: metanogenesis</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud perbandingan dengan pendekatan lain dalam proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan dengan pendekatan lain dalam proses: metanogenesis bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh perbandingan dengan pendekatan lain dalam proses: metanogenesis secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk proses: metanogenesis dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada perbandingan dengan pendekatan lain dalam proses: metanogenesis telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk proses: metanogenesis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Model teoretis untuk proses: metanogenesis. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Stoikiometri Konversi Anaerobik: Persamaan Buswell, Boyle, dan Kesetimbangan COD</h2></summary>
+<p><strong>Catatan:</strong> Menghitung batas atas teoretis hasil CH₄, CO₂, NH₃, dan H₂S berdasarkan komposisi unsur substrat.</p>
+<details>
+<summary><h3>A. Persamaan Buswell untuk Senyawa C-H-O Murni</h3></summary>
+<p><strong>Catatan:</strong> Menghitung mol CH₄ dan CO₂ teoretis dari rumus molekul atau analisis ultimat C, H, dan O.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menggunakan persamaan Buswell dan Mueller (1952) untuk menghitung volume metana serta fraksi CH₄/CO₂ teoretis karbohidrat, alkohol, dan asam lemak.</p><h4>Poin bahasan</h4><ul><li>Asumsi: seluruh bahan organik menjadi CH₄ dan CO₂, tanpa biomassa baru atau pelarutan CO₂.</li><li>Tingkat oksidasi karbon memengaruhi fraksi metana; lemak tereduksi menghasilkan fraksi CH₄ lebih tinggi daripada glukosa.</li><li>Konversi volume gas normal: 22,414 NL/mol pada 0 °C dan 1 atm.</li></ul><h4>Definisi &amp; notasi</h4><p>Substrat C<sub>c</sub>H<sub>h</sub>O<sub>o</sub> bermassa molar M<sub>w</sub> = 12c + 1h + 16o (atau berat atom presisi 12,011; 1,008; 15,999 g/mol). Hasil dinyatakan sebagai B<sub>th</sub> (Nm³ CH₄/kg VS).</p><h4>Rumus &amp; prosedur</h4><p>Persamaan Buswell: C<sub>c</sub>H<sub>h</sub>O<sub>o</sub> + (c − h/4 − o/2) H₂O → (c/2 + h/8 − o/4) CH₄ + (c/2 − h/8 + o/4) CO₂. Maka B<sub>th</sub> = [(c/2 + h/8 − o/4) × 22,414] ÷ (12c + h + 16o) Nm³ CH₄/kg substrat.</p><h4>Contoh &amp; latihan</h4><p>Asam asetat C₂H₄O₂ memiliki M<sub>w</sub> = 60 g/mol, c = 2, h = 4, dan o = 2. Koefisien CH₄ = 2/2 + 4/8 − 2/4 = 1,0 mol; CO₂ = 2/2 − 4/8 + 2/4 = 1,0 mol, sehingga komposisinya 50% CH₄ dan 50% CO₂. B<sub>th</sub> = (1,0 × 22,414) ÷ 60 = 0,3736 Nm³ CH₄/kg asam asetat. Latihan: Hitung B<sub>th</sub> dan persentase CH₄ teoretis untuk asam butirat (C₄H₈O₂) dan etanol (C₂H₆O).</p><h4>Batas Cakupan</h4><p>Persamaan berlaku untuk senyawa C, H, O; substrat N atau S dibahas dengan Boyle di Subbab 4.B.</p><h4>Keterkaitan</h4><p>Hasilnya menjadi dasar pembandingan biodegradabilitas aktual di Subbab 4.D.</p><h4>Kesalahan umum</h4><p>Jangan bandingkan volume molar 25 °C (24,465 L/mol) langsung dengan standar normal (22,414 NL/mol) tanpa konversi.</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 2.3, hlm. 53–56; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4, hlm. 65–68.</p>
+</details>
+<details>
+<summary><h3>B. Persamaan Boyle untuk Substrat Mengandung Nitrogen dan Sulfur</h3></summary>
+<p><strong>Catatan:</strong> Boyle memperluas Buswell untuk memprediksi NH₃ dan H₂S dari protein serta limbah kompleks.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengubah analisis ultimat (% C, H, O, N, S) menjadi rumus empiris C<sub>c</sub>H<sub>h</sub>O<sub>o</sub>N<sub>n</sub>S<sub>s</sub>, lalu menghitung produk gas dengan Boyle.</p><h4>Poin bahasan</h4><ul><li>Ubah persen berat unsur menjadi mol relatif dengan membagi berat atom masing-masing.</li><li>NH₃ dapat larut sebagai NH₄⁺ dan meningkatkan alkalinitas bikarbonat.</li><li>H₂S dari sistein dan metionin protein menjadi dasar rancangan desulfurisasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Persamaan Boyle (1976) memodelkan C<sub>c</sub>H<sub>h</sub>O<sub>o</sub>N<sub>n</sub>S<sub>s</sub> dengan koefisien air w = c − h/4 − o/2 + 3n/4 + s/2.</p><h4>Rumus &amp; prosedur</h4><p>C<sub>c</sub>H<sub>h</sub>O<sub>o</sub>N<sub>n</sub>S<sub>s</sub> + (c − h/4 − o/2 + 3n/4 + s/2) H₂O → (c/2 + h/8 − o/4 − 3n/8 − s/4) CH₄ + (c/2 − h/8 + o/4 + 3n/8 + s/4) CO₂ + n NH₃ + s H₂S. Fraksi CH₄ = mol CH₄ ÷ (mol CH₄ + mol CO₂).</p><h4>Contoh &amp; latihan</h4><p>Protein model C₅H₇O₂N memiliki M<sub>w</sub> = 113 g/mol, c = 5, h = 7, o = 2, n = 1, dan s = 0. Koefisien H₂O = 5 − 7/4 − 2/2 + 3/4 = 3,0 mol; CH₄ = 5/2 + 7/8 − 2/4 − 3/8 = 2,5 mol; CO₂ = 5/2 − 7/8 + 2/4 + 3/8 = 2,5 mol. B<sub>th</sub> = (2,5 × 22,414) ÷ 113 = 0,4959 Nm³ CH₄/kg VS. Produk NH₃ = 1 mol; 17 g NH₃/113 g = 150 g NH₃/kg VS. Latihan: Hitung koefisien gas dan massa H₂S untuk C₁₀H₁₈O₄N<sub>0,5</sub>S<sub>0,05</sub>.</p><h4>Batas Cakupan</h4><p>Menghitung potensi stoikiometris; kesetimbangan pelarutan CO₂ dan NH₃ dibahas di Bab 6 dan 7.</p><h4>Keterkaitan</h4><p>Hasil NH₃ dan H₂S menjadi masukan analisis risiko inhibisi di Bab 8.</p><h4>Kesalahan umum</h4><p>Mengabaikan suku −3n/8 melebihkan potensi metana limbah kaya protein dan mengubah rasio CH₄/CO₂.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 5.3, hlm. 113–115; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 994–996.</p>
+</details>
+<details>
+<summary><h3>C. Kesetimbangan COD dan Konversi 0,35 Nm³ Metana per Kilogram COD</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan kesetaraan COD tersisihkan dan metana terbentuk berdasarkan oksidasi sempurna.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menurunkan konstanta 0,35 Nm³ CH₄/kg COD dari oksidasi metana serta mengoreksinya untuk suhu reaktor dan sintesis biomassa.</p><h4>Poin bahasan</h4><ul><li>Oksidasi sempurna 1 mol CH₄ menjadi CO₂ dan H₂O memerlukan 2 mol O₂ (64 g COD).</li><li>22,414 L ÷ 64 g = 0,3502 Nm³ CH₄/kg COD pada 0 °C dan 1 atm; pada 35 °C nilainya 0,395 m³/kg COD.</li><li>Neraca tertutup: COD<sub>masuk</sub> = COD<sub>keluar</sub> + COD<sub>CH4</sub> + COD<sub>biomassa</sub>.</li></ul><h4>Definisi &amp; notasi</h4><p>COD<sub>CH4</sub> adalah kesetaraan COD metana yang diproduksi (kg COD/hari). Faktor suhu T (°C), pada 1 atm, ialah 0,3502 × [(273,15 + T) ÷ 273,15].</p><h4>Rumus &amp; prosedur</h4><p>Reaksi: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Volume CH₄ normal: V<sub>CH4</sub> = 0,3502 × (COD<sub>tersisih</sub> − 1,42 × P<sub>x</sub>), dengan 1,42 sebagai faktor COD biomassa sel C₅H₇O₂N dan P<sub>x</sub> sebagai produksi bersih lumpur VSS (kg/hari).</p><h4>Contoh &amp; latihan</h4><p>Reaktor menyisihkan 1.000 kg COD/hari dengan biomassa bersih P<sub>x</sub> = 45 kg VSS/hari. COD sel = 1,42 × 45 = 63,9 kg COD/hari; COD untuk metana = 1.000 − 63,9 = 936,1 kg COD/hari. Produksi CH₄ = 936,1 × 0,3502 = 327,8 Nm³/hari, atau 327,8 × 310,15 ÷ 273,15 = 372,2 m³/hari pada 37 °C. Latihan: Audit neraca COD jika metana terukur 300 Nm³/hari, efluen membawa 150 kg COD/hari, dan umpan 1.100 kg COD/hari.</p><h4>Batas Cakupan</h4><p>Berlaku tunak tanpa akumulasi padatan atau kehilangan sulfat/nitrat signifikan; koreksi sulfat di Subbab 2.E.</p><h4>Keterkaitan</h4><p>Menjadi alat verifikasi kebocoran gas atau kesalahan sensor aliran di Bab 9.</p><h4>Kesalahan umum</h4><p>Jangan gunakan 0,35 m³/kg COD untuk gas basah pada 35 °C tanpa koreksi ekspansi termal dan COD pertumbuhan sel.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4.2, hlm. 68–71; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 996–998.</p>
+</details>
+<details>
+<summary><h3>D. Biodegradabilitas Anaerobik (f<sub>d</sub>) dan Selisih BMP Teoretis vs. Aktual</h3></summary>
+<p><strong>Catatan:</strong> Mengukur bagian karbon organik yang terkonversi biologis dibandingkan batas stoikiometri.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung faktor biodegradabilitas anaerobik (f<sub>d</sub>) dari BMP eksperimen terhadap potensi Buswell/Boyle untuk mengoreksi desain reaktor.</p><h4>Poin bahasan</h4><ul><li>Selisih BMP<sub>aktual</sub> dan B<sub>th</sub> dapat berasal dari lignin refrakter, matriks selulosa-lignin, dan sintesis sel (5–10%).</li><li>Rentang f<sub>d</sub>: limbah makanan/gula (0,75–0,90), kotoran sapi (0,35–0,50), jerami padi tanpa pra-perlakuan (0,30–0,45).</li><li>f<sub>d</sub> membantu menentukan residu inert yang keluar bersama digestat padat.</li></ul><h4>Definisi &amp; notasi</h4><p>Faktor biodegradabilitas f<sub>d</sub> = BMP<sub>aktual</sub> ÷ B<sub>th</sub>, bernilai 0–1. Fraksi tak terurai = (1 − f<sub>d</sub>).</p><h4>Rumus &amp; prosedur</h4><p>Untuk umpan padatan volatil M<sub>VS</sub> (kg VS/hari), produksi metana aktual batas tak hingga = M<sub>VS</sub> × B<sub>th</sub> × f<sub>d</sub>. VS digestat setelah degradasi sempurna = M<sub>VS</sub> × (1 − f<sub>d</sub>).</p><h4>Contoh &amp; latihan</h4><p>Substrat agro-residu memiliki B<sub>th</sub> = 0,440 Nm³ CH₄/kg VS dan BMP 45 hari sebesar 0,242 Nm³ CH₄/kg VS. f<sub>d</sub> = 0,242 ÷ 0,440 = 0,55 (55%). Untuk umpan 1.200 kg VS/hari, maksimum 660 kg VS/hari terdegradasi dan minimal 540 kg VS/hari keluar bersama digestat. Latihan: Tentukan f<sub>d</sub> dan sisa VS untuk B<sub>th</sub> 0,510 Nm³/kg VS dan BMP 0,408 Nm³/kg VS.</p><h4>Batas Cakupan</h4><p>Batas degradasi; pengaruh waktu tinggal terhadap konversi reaktor kontinu dibahas di Bab 5 dan 9.</p><h4>Keterkaitan</h4><p>Menggabungkan BMP Subbab 3.D dan B<sub>th</sub> Subbab 4.A–4.B untuk kalibrasi desain.</p><h4>Kesalahan umum</h4><p>Jangan memakai B<sub>th</sub> Buswell langsung untuk kelayakan finansial tanpa f<sub>d</sub>; proyeksi pendapatan listrik dapat meleset hingga 50%.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 3.5, hlm. 69–72; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 2, hlm. 34–42.</p>
+</details>
+<details>
+<summary><h3>E. Kelarutan CO₂ dalam Fase Cair dan Prediksi Rasio CH₄/CO₂ Aktual</h3></summary>
+<p><strong>Catatan:</strong> CO₂ terlarut sebagai bikarbonat dapat menaikkan kadar metana biogas aktual dibanding prediksi Buswell.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung CO₂ terlarut dalam cairan digester memakai hukum Henry dan konstanta disosiasi asam karbonat pada pH operasi.</p><h4>Poin bahasan</h4><ul><li>Pada 35 °C, CO₂ sekitar 25–30 kali lebih larut dalam air daripada CH₄.</li><li>Kesetimbangan karbonat: CO<sub>2(g)</sub> ⇌ CO<sub>2(aq)</sub> + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃<sup>−</sup> ⇌ 2H⁺ + CO₃<sup>2−</sup>.</li><li>NH₃ substrat kaya protein mengikat CO₂ sebagai NH₄HCO₃; kadar metana gas dapat melampaui prediksi Boyle.</li></ul><h4>Definisi &amp; notasi</h4><p>Konstanta Henry K<sub>H,CO2</sub> pada 35 °C ≈ 0,026 mol/(L·atm). Pada pH 7,2, rasio [HCO₃<sup>−</sup>]/[CO<sub>2(aq)</sub>] ditentukan pK<sub>a1</sub> = 6,31 pada 35 °C.</p><h4>Rumus &amp; prosedur</h4><p>CO₂ bebas terlarut: [CO<sub>2(aq)</sub>] = K<sub>H,CO2</sub> × p<sub>CO2</sub>. Bikarbonat: [HCO₃<sup>−</sup>] = [CO<sub>2(aq)</sub>] × 10<sup>(pH − pKa1)</sup>. Total karbon anorganik terlarut yang tertahan dalam efluen (DIC) = [CO<sub>2(aq)</sub>] + [HCO₃<sup>−</sup>].</p><h4>Contoh &amp; latihan</h4><p>Digester pada 35 °C dan pH 7,2 memiliki tekanan parsial CO₂ p<sub>CO2</sub> = 0,38 atm. [CO<sub>2(aq)</sub>] = 0,026 × 0,38 = 0,00988 mol/L. Dengan pK<sub>a1</sub> = 6,31, [HCO₃<sup>−</sup>] = 0,00988 × 10<sup>(7,2 − 6,31)</sup> = 0,00988 × 7,762 = 0,0767 mol/L. DIC yang terbawa efluen = 0,0866 mol C/L, setara 1,94 NL CO₂ per liter efluen. Latihan: Hitung kenaikan kadar CH₄ fase gas jika 1 m³ limbah cair encer mengangkut 1,94 Nm³ CO₂ terlarut.</p><h4>Batas Cakupan</h4><p>Partisi CO₂ gas-cair digester; pelucutan eksternal (water scrubbing) dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Menghubungkan stoikiometri Bab 4 dengan sistem penyangga pH bikarbonat di Bab 7.</p><h4>Kesalahan umum</h4><p>Gas asetoklastik tidak selalu 50% CH₄ dan 50% CO₂; limbah encer ber-HRT pendek dapat membawa banyak CO₂ terlarut dalam efluen.</p>
+<p><strong>Sumber:</strong> 1) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 3.2, hlm. 22–26; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 2.1, hlm. 30–33.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di; Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di; Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Setiap klaim tentang bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di meletakkan bekal bagi seluruh rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi: energi rumah tangga dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata diringkas oleh pakem kelompok berikut: volume digester efektif adalah debit harian dikali HRT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini diambil kasus yang memuat penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata, lalu penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dikerjakan mengikuti pakem volume digester efektif adalah debit harian dikali HRT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi: energi rumah tangga dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Keterkaitan aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bahasan lain di buku ini di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 5: Termodinamika, Kinetika Pertumbuhan Mikroba, dan Model Monod</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan reaksi anaerobik, pertumbuhan dan peluruhan biomassa, serta waktu tinggal kritis.</p>
+<details>
+<summary><h3>A. Termodinamika Redoks dan Energi Bebas Gibbs Reaksi Anaerobik</h3></summary>
+<p><strong>Catatan:</strong> Menilai kelayakan reaksi biokimia berdasarkan potensial redoks dan energi bebas Gibbs aktual.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung ΔG′ dari ΔG°′ dan memprediksi spontanitas reaksi metabolik dalam digester.</p><h4>Poin bahasan</h4><ul><li>Respirasi aerobik glukosa menghasilkan −2.870 kJ/mol, sedangkan metanogenesis anaerobik −393 kJ/mol; perbedaan ini menjelaskan rendahnya yield biomassa anaerobik.</li><li>Suhu dan rasio produk/reaktan (kuosien reaksi Q) memengaruhi ΔG′.</li><li>Sintesis 1 mol ATP memerlukan sekitar 45–70 kJ/mol dalam sel hidup; translokasi proton sintrofik sekitar 20 kJ/mol.</li></ul><h4>Definisi &amp; notasi</h4><p>ΔG°′ adalah energi bebas Gibbs pada pH 7, suhu 298,15 K, dan aktivitas 1 M / 1 atm. R = 8,314 × 10<sup>−3</sup> kJ/(mol·K); T = suhu absolut (K); Q = kuosien reaksi.</p><h4>Rumus &amp; prosedur</h4><p>Energi bebas aktual: ΔG′ = ΔG°′ + R·T·ln(Q). Untuk A + B → C + D, Q = ([C]·[D]) ÷ ([A]·[B]); gunakan tekanan parsial (atm) untuk gas dan molaritas (mol/L) untuk zat terlarut.</p><h4>Contoh &amp; latihan</h4><p>Metanogenesis hidrogenotrofik CO₂ + 4 H₂ → CH₄ + 2 H₂O memiliki ΔG°′ = −135,6 kJ/mol. Pada 35 °C (308,15 K), dengan p<sub>CO2</sub> = 0,35 atm, p<sub>CH4</sub> = 0,65 atm, dan p<sub>H2</sub> = 10<sup>−5</sup> atm: Q = 0,65 ÷ [0,35 × (10<sup>−5</sup>)⁴] = 1,857 × 10²⁰. R·T·ln(Q) = 8,314 × 10<sup>−3</sup> × 308,15 × ln(1,857 × 10²⁰) = 2,562 × 46,67 = +119,57 kJ/mol. Jadi, ΔG′ = −135,6 + 119,57 = −16,03 kJ/mol, dekat ambang energi minimum sel. Latihan: hitung ΔG′ jika p<sub>H2</sub> naik menjadi 10<sup>−3</sup> atm.</p><h4>Batas Cakupan</h4><p>Fokus pada termodinamika kesetimbangan; laju reaksi dibahas di Subbab 5.B–5.E.</p><h4>Keterkaitan</h4><p>Memformulasikan analisis sintrofi asetogenesis pada Subbab 2.C.</p><h4>Kesalahan umum</h4><p>Menilai kelayakan proses hanya dari ΔG°′ standar (1 atm), tanpa memperhitungkan konsentrasi dan tekanan parsial aktual reaktor.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 2.1, hlm. 29–32; 2) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 2, hlm. 11–14.</p>
+</details>
+<details>
+<summary><h3>B. Model Kinetika Monod, Laju Peluruhan Sel (k<sub>d</sub>), dan Penggunaan Substrat</h3></summary>
+<p><strong>Catatan:</strong> Merumuskan hubungan substrat terlarut, pertumbuhan mikroba, dan kematian sel.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung laju pertumbuhan spesifik (μ), konsumsi substrat (r<sub>su</sub>), dan substrat efluen CSTR menggunakan parameter Monod.</p><h4>Poin bahasan</h4><ul><li>μ<sub>max</sub> adalah laju pertumbuhan maksimum; K<sub>s</sub> adalah konstanta setengah-jenuh, saat μ = 0,5 μ<sub>max</sub>.</li><li>Asidogen: μ<sub>max</sub> = 2,0–6,0 hari<sup>−1</sup>; metanogen asetoklastik: μ<sub>max</sub> = 0,15–0,40 hari<sup>−1</sup> dan k<sub>d</sub> = 0,02–0,04 hari<sup>−1</sup>.</li><li>Monod mendekati orde nol saat S ≫ K<sub>s</sub> dan orde pertama saat S ≪ K<sub>s</sub>.</li></ul><h4>Definisi &amp; notasi</h4><p>μ = laju pertumbuhan spesifik (hari<sup>−1</sup>); S = substrat pembatas (mg COD/L); X = biomassa aktif (mg VSS/L); k<sub>d</sub> = koefisien peluruhan endogen (hari<sup>−1</sup>); Y = yield sejati (mg VSS/mg COD).</p><h4>Rumus &amp; prosedur</h4><p>Monod dengan peluruhan: μ<sub>net</sub> = [μ<sub>max</sub>·S ÷ (K<sub>s</sub> + S)] − k<sub>d</sub>. Laju penggunaan substrat: r<sub>su</sub> = −(μ<sub>max</sub>·X·S) ÷ [Y·(K<sub>s</sub> + S)]. Pada CSTR tunak tanpa daur ulang, μ<sub>net</sub> = 1 ÷ SRT.</p><h4>Contoh &amp; latihan</h4><p>Metanogen asetoklastik pada 35 °C memiliki μ<sub>max</sub> = 0,35 hari<sup>−1</sup>, K<sub>s</sub> = 160 mg COD/L, dan k<sub>d</sub> = 0,03 hari<sup>−1</sup>. Pada SRT = 20 hari (1/SRT = 0,05 hari<sup>−1</sup>): 0,05 = [0,35·S ÷ (160 + S)] − 0,03 → 0,08·(160 + S) = 0,35·S → 12,8 = 0,27·S → S = 47,41 mg COD/L. Latihan: hitung S jika SRT diturunkan menjadi 10 hari.</p><h4>Batas Cakupan</h4><p>Mengasumsikan kondisi tunak, satu substrat pembatas, tanpa inhibisi; faktor inhibisi di Subbab 5.D.</p><h4>Keterkaitan</h4><p>Nilai S digunakan untuk menghitung efisiensi penyisihan CSTR di Bab 12.</p><h4>Kesalahan umum</h4><p>Mengabaikan peluruhan sel (k<sub>d</sub>) pada SRT panjang sehingga biomassa aktif diprediksi terlalu tinggi.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4.3, hlm. 72–78; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 998–1005.</p>
+</details>
+<details>
+<summary><h3>C. Waktu Tinggal Padatan Minimum (SRT<sub>min</sub>) dan Fenomena Washout</h3></summary>
+<p><strong>Catatan:</strong> Menentukan batas ketika pencucian sel melampaui pertumbuhan dan populasi metanogen runtuh.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung waktu tinggal padatan minimum (SRT<sub>min</sub>) dan faktor keamanan (SF) untuk mencegah washout.</p><h4>Poin bahasan</h4><ul><li>Washout terjadi saat substrat efluen mendekati influen (S → S₀) dan biomassa terbawa keluar.</li><li>Di bawah 20 °C, SRT<sub>min</sub> metanogen meningkat tajam, sehingga tangki lebih besar diperlukan.</li><li>Untuk limbah berfluktuasi, faktor keamanan desain (SF = SRT<sub>desain</sub> ÷ SRT<sub>min</sub>) berkisar 3–10.</li></ul><h4>Definisi &amp; notasi</h4><p>SRT<sub>min</sub> adalah waktu tinggal padatan terendah saat pertumbuhan bersih masih mengimbangi pengeluaran sel pada S = S₀.</p><h4>Rumus &amp; prosedur</h4><p>1 ÷ SRT<sub>min</sub> = [μ<sub>max</sub>·S₀ ÷ (K<sub>s</sub> + S₀)] − k<sub>d</sub>. Untuk limbah berkadar tinggi (S₀ ≫ K<sub>s</sub>): SRT<sub>min,lim</sub> ≈ 1 ÷ (μ<sub>max</sub> − k<sub>d</sub>). SRT desain = SF × SRT<sub>min</sub>.</p><h4>Contoh &amp; latihan</h4><p>Dengan μ<sub>max</sub> = 0,32 hari<sup>−1</sup>, K<sub>s</sub> = 150 mg/L, k<sub>d</sub> = 0,025 hari<sup>−1</sup>, dan S₀ = 4.500 mg COD/L: 1 ÷ SRT<sub>min</sub> = [0,32 × 4.500 ÷ (150 + 4.500)] − 0,025 = 0,3097 − 0,025 = 0,2847 hari<sup>−1</sup>; maka SRT<sub>min</sub> = 3,51 hari. Jika SF = 5, SRT<sub>desain</sub> = 5 × 3,51 = 17,55 hari, dibulatkan menjadi 18 hari. Latihan: hitung SRT<sub>min</sub> pada 20 °C jika μ<sub>max</sub> turun menjadi 0,14 hari<sup>−1</sup>.</p><h4>Batas Cakupan</h4><p>Berlaku untuk reaktor tersuspensi tanpa imobilisasi; reaktor granular/biofilm memisahkan SRT dari HRT (Bab 13).</p><h4>Keterkaitan</h4><p>Menjadi pengaman penetapan volume digester di Bab 9 dan Bab 10.</p><h4>Kesalahan umum</h4><p>Mengoperasikan CSTR dekat SRT<sub>min</sub> teoretis tanpa faktor keamanan terhadap beban kejut atau penurunan suhu musiman.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1005–1008; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4.4, hlm. 78–81.</p>
+</details>
+<details>
+<summary><h3>D. Model Kinetika Orde Pertama, Modified Gompertz, dan Efek Inhibisi</h3></summary>
+<p><strong>Catatan:</strong> Memperkenalkan model empiris produksi biogas batch dan inhibisi pertumbuhan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memodelkan produksi metana kumulatif uji BMP dengan model orde pertama dan Modified Gompertz, serta mengakomodasi inhibisi non-kompetitif atau Haldane.</p><h4>Poin bahasan</h4><ul><li>Model orde pertama cocok untuk substrat tanpa fase jeda (lag phase) dan memakai parameter k (hari<sup>−1</sup>).</li><li>Modified Gompertz memetakan potensi maksimum (P), laju produksi maksimum (R<sub>m</sub>), dan fase jeda (λ).</li><li>Inhibisi non-kompetitif: I = 1 ÷ (1 + S<sub>I</sub>/K<sub>I</sub>) untuk amonia/VFA; Haldane memodelkan inhibisi akibat substrat berlebih.</li></ul><h4>Definisi &amp; notasi</h4><p>Dalam Modified Gompertz, M(t) = metana kumulatif pada waktu t (NmL/g VS); P = potensi puncak (NmL/g VS); R<sub>m</sub> = laju puncak (NmL/(g VS·hari)); λ = waktu jeda (hari); e = 2,71828.</p><h4>Rumus &amp; prosedur</h4><p>Orde pertama: M(t) = P × [1 − exp(−k·t)]. Modified Gompertz: M(t) = P × exp{−exp[(R<sub>m</sub>·e ÷ P)·(λ − t) + 1]}. Inhibisi Haldane: μ = μ<sub>max</sub>·S ÷ [K<sub>s</sub> + S + (S² ÷ K<sub>I</sub>)].</p><h4>Contoh &amp; latihan</h4><p>Parameter Gompertz terkalibrasi: P = 340 NmL/g VS, R<sub>m</sub> = 28 NmL/(g VS·hari), dan λ = 3 hari. Pada hari ke-10, eksponen dalam kurung siku = (28 × 2,71828 ÷ 340) × (3 − 10) + 1 = 0,2239 × (−7) + 1 = −0,567. Maka M(10) = 340 × exp(−exp(−0,567)) = 340 × exp(−0,5672) = 340 × 0,5671 = 192,8 NmL/g VS. Latihan: hitung laju pertumbuhan terhambat dengan Haldane saat S = 2.000 mg/L, μ<sub>max</sub> = 0,35 hari<sup>−1</sup>, K<sub>s</sub> = 150 mg/L, dan K<sub>I</sub> = 1.000 mg/L.</p><h4>Batas Cakupan</h4><p>Satu komponen/kurva kumulatif; model dinamis multi-spesies terintegrasi dibahas di Bab 6 (ADM1).</p><h4>Keterkaitan</h4><p>Menghubungkan data uji BMP (Subbab 3.D) dengan parameter kinetika untuk desain reaktor kontinu.</p><h4>Kesalahan umum</h4><p>Memaksakan regresi orde pertama pada data BMP dengan fase jeda panjang akibat inokulum belum teradaptasi, sehingga k bias rendah.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4.5–4.6, hlm. 81–88; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 3.3, hlm. 69–76.</p>
+</details>
+<details>
+<summary><h3>E. Pengaruh Suhu terhadap Konstanta Laju Kinetika (Persamaan Arrhenius)</h3></summary>
+<p><strong>Catatan:</strong> Pengukuran percepatan pertumbuhan dan hidrolisis saat sistem beralih dari kondisi psikrofilik ke mesofilik atau termofilik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengonversi μ<sub>max</sub>, k<sub>d</sub>, dan k<sub>hyd</sub> antar suhu dengan model van’t Hoff-Arrhenius serta memahami batas kestabilan termal.</p><h4>Poin bahasan</h4><ul><li>Rezim suhu: psikrofilik (10–20 °C), mesofilik (32–42 °C; optimum 37 °C), dan termofilik (50–58 °C; optimum 55 °C).</li><li>Pada 55 °C, laju konversi sekitar 1,5–2 kali laju pada 35 °C, tetapi lebih sensitif terhadap perubahan mendadak (±1 °C/hari).</li><li>Suhu termofilik meningkatkan kesetimbangan amonia bebas (NH₃) secara tajam.</li></ul><h4>Definisi &amp; notasi</h4><p>Koefisien suhu van’t Hoff-Arrhenius (θ) menghubungkan konstanta laju pada suhu T₂ dengan suhu referensi T₁ (°C). Nilai tipikal proses anaerobik: 1,035–1,075.</p><h4>Rumus &amp; prosedur</h4><p>Koreksi suhu: k(T₂) = k(T₁) × θ<sup>(T₂ − T₁)</sup>. Dengan energi aktivasi E<sub>a</sub>: k(T₂) = k(T₁) × exp[(E<sub>a</sub> ÷ R)·(1/T<sub>1,K</sub> − 1/T<sub>2,K</sub>)].</p><h4>Contoh &amp; latihan</h4><p>Jika k<sub>hyd</sub> pada 35 °C = 0,12 hari<sup>−1</sup> dan θ = 1,05, maka pada 22 °C: k<sub>hyd</sub>(22 °C) = 0,12 × 1,05<sup>(22 − 35)</sup> = 0,12 × 1,05<sup>−13</sup> = 0,12 × 0,5303 = 0,0636 hari<sup>−1</sup>. Penurunan 47% ini memerlukan waktu tinggal hampir dua kali lipat. Latihan: hitung μ<sub>max</sub> pada 52 °C jika μ<sub>max</sub>(35 °C) = 0,35 hari<sup>−1</sup> dan θ = 1,045.</p><h4>Batas Cakupan</h4><p>Berlaku dalam tiap rezim suhu aktif, bukan zona transisi 43–48 °C saat komunitas melemah.</p><h4>Keterkaitan</h4><p>Dasar kontrol suhu operasi di Bab 7 dan kebutuhan pemanasan reaktor di Bab 15.</p><h4>Kesalahan umum</h4><p>Jangan ekstrapolasi Arrhenius monoton melewati 45 °C memakai parameter mesofilik; komunitas mesofilik mengalami denaturasi termal di atas 43 °C.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1002–1004; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 3.3, hlm. 117–121.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini; Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah; Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata; Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara tepat dalam rangkaian Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biogas (digester: fixed dome hingga floating drum hingga plug dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab berikutnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ke depan, hasilnya diteruskan ke "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata yang dapat dipertanggungjawabkan di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug, lalu sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 6: Pengenalan Model Dinamik IWA ADM1 untuk Simulasi Digester</h2></summary>
+<p><strong>Catatan:</strong> Matriks Petersen ADM1 untuk simulasi dinamik reaktor anaerobik, tanpa pembahasan kode numerik.</p>
+<details>
+<summary><h3>A. Struktur Variabel Keadaan dan Konsistensi Satuan COD dalam ADM1</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa 26 variabel keadaan terlarut dan partikulat serta akuntansi COD dan molar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memetakan komponen komposit, makromolekul, produk antara, dan 7 kelompok mikroba ADM1 dalam kg COD/m³ dan kmol/m³.</p><h4>Poin bahasan</h4><ul><li>Pemisahan 12 komponen terlarut (S<sub>i</sub>), 12 partikulat (X<sub>i</sub>), serta komponen gas/ion.</li><li>Basis COD spesi organik otomatis menutup neraca elektron.</li><li>Basis molar (kmol C/m³ dan kmol N/m³) khusus untuk karbon anorganik (IC) dan nitrogen anorganik (IN).</li></ul><h4>Definisi &amp; notasi</h4><p>X<sub>c</sub> = partikulat komposit (kg COD/m³); S<sub>su</sub> = monosakarida; S<sub>aa</sub> = asam amino; S<sub>fa</sub> = LCFA; S<sub>ac</sub> = total asetat.</p><h4>Rumus &amp; prosedur</h4><p>Biomassa sel C₅H₇O₂N (M<sub>w</sub> = 113 g/mol): 113 g sel membutuhkan 5 mol O₂ (160 g), sehingga faktor konversi COD = 160 ÷ 113 = 1,416 kg COD/kg VSS. Kandungan nitrogen biomassa = 14 ÷ 160 = 0,0875 kmol N/kg COD (atau 0,00625 kmol N/kg COD).</p><h4>Contoh &amp; latihan</h4><p>Biomassa metanogen asetoklastik (X<sub>ac</sub>) 2,5 kg VSS/m³ memberi input ADM1 = 2,5 × 1,416 = 3,54 kg COD/m³. Latihan: Hitung nitrogen terikat pada biomassa tersebut dalam mg N/L.</p><h4>Batas Cakupan</h4><p>Terbatas pada variabel keadaan ADM1 standar IWA (2002); modifikasi sulfat dan fosfor tidak dibahas.</p><h4>Keterkaitan</h4><p>Melanjutkan neraca COD Bab 4 ke simulasi multi-spesies.</p><h4>Kesalahan umum</h4><p>Memasukkan hasil uji padatan volatil (kg VS/m³) langsung sebagai X<sub>c</sub>, tanpa mengalikan rasio COD/VS substrat.</p>
+<p><strong>Sumber:</strong> 1) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 2, hlm. 11–14; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4.6, hlm. 85–88.</p>
+</details>
+<details>
+<summary><h3>B. Proses Disintegrasi dan Hidrolisis Paralel dalam Matriks Petersen</h3></summary>
+<p><strong>Catatan:</strong> Membedakan disintegrasi komposit non-spesifik dari hidrolisis enzimatik karbohidrat, protein, dan lipid.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membaca koefisien stoikiometri disintegrasi dan membedakan f<sub>ch,xc</sub>, f<sub>pr,xc</sub>, f<sub>li,xc</sub>, serta fraksi inert.</p><h4>Poin bahasan</h4><ul><li>Disintegrasi mengubah X<sub>c</sub> menjadi karbohidrat (X<sub>ch</sub>), protein (X<sub>pr</sub>), lipid (X<sub>li</sub>), dan partikulat/terlarut inert (X<sub>I</sub>, S<sub>I</sub>).</li><li>Tiga hidrolisis orde pertama berlangsung paralel tanpa inhibisi substrat.</li><li>Peluruhan biomassa (X<sub>su</sub> s.d. X<sub>h2</sub>) didaur ulang ke kolam X<sub>c</sub>.</li></ul><h4>Definisi &amp; notasi</h4><p>k<sub>dis</sub> = konstanta laju disintegrasi (hari<sup>−1</sup>); f<sub>ch,xc</sub> + f<sub>pr,xc</sub> + f<sub>li,xc</sub> + f<sub>xI,xc</sub> + f<sub>sI,xc</sub> = 1,0 (kekekalan COD).</p><h4>Rumus &amp; prosedur</h4><p>Laju disintegrasi: ρ₁ = k<sub>dis</sub> × X<sub>c</sub>. Pembentukan karbohidrat partikulat = f<sub>ch,xc</sub> × ρ₁ − k<sub>hyd,ch</sub> × X<sub>ch</sub>. Sel mati seluruhnya kembali ke X<sub>c</sub> dengan laju k<sub>dec</sub> × X<sub>i</sub>.</p><h4>Contoh &amp; latihan</h4><p>Untuk X<sub>c</sub> = 20 kg COD/m³, k<sub>dis</sub> = 0,5 hari<sup>−1</sup>, dan fraksi f<sub>ch,xc</sub> = 0,20, f<sub>pr,xc</sub> = 0,20, f<sub>li,xc</sub> = 0,30, f<sub>xI,xc</sub> = 0,20, f<sub>sI,xc</sub> = 0,10: laju total = 0,5 × 20 = 10 kg COD/(m³·hari), menghasilkan 3,0 kg COD/(m³·hari) lipid dan 2,0 kg COD/(m³·hari) partikulat inert. Latihan: Periksa jumlah fraksi COD jika f<sub>sI,xc</sub> diubah menjadi 0,05.</p><h4>Batas Cakupan</h4><p>Terbatas pada konversi partikulat; asidogenesis terlarut dibahas di Subbab 6.C.</p><h4>Keterkaitan</h4><p>Menghubungkan fraksi makromolekul (Bab 3.C) dengan vektor input simulasi.</p><h4>Kesalahan umum</h4><p>Mengubah satu fraksi komposit tanpa menyesuaikan lainnya, sehingga jumlah koefisien stoikiometri bukan 1,0 dan kekekalan massa terganggu.</p>
+<p><strong>Sumber:</strong> 1) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 3.1, hlm. 15–18; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1012–1014.</p>
+</details>
+<details>
+<summary><h3>C. Kinetika Pengambilan Substrat Terlarut dan Fungsi Inhibisi Terkopel</h3></summary>
+<p><strong>Catatan:</strong> Mengulas pengambilan (uptake) 7 kelompok mikroba dengan inhibisi pH, hidrogen, dan amonia bebas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menuliskan laju pengambilan ADM1 dan menggabungkan inhibisi pH serta amonia bebas pada metanogen asetoklastik.</p><h4>Poin bahasan</h4><ul><li>Tujuh kelompok mikroba mengonsumsi gula, asam amino, LCFA, valerat/butirat, propionat, asetat, dan hidrogen.</li><li>Pengali inhibisi I<sub>total</sub> = I<sub>pH</sub> × I<sub>IN,lim</sub> × I<sub>NH3</sub> (atau I<sub>h2</sub> untuk asetogen).</li><li>Saklar pH empiris menjaga kestabilan numerik saat pH di bawah 6,0.</li></ul><h4>Definisi &amp; notasi</h4><p>k<sub>m</sub> = laju pengambilan spesifik maksimum (kg COD substrat / (kg COD biomassa·hari)); K<sub>S</sub> = konstanta setengah-jenuh (kg COD/m³); K<sub>I,NH3</sub> = konstanta inhibisi amonia bebas (kmol N/m³).</p><h4>Rumus &amp; prosedur</h4><p>Laju pengambilan asetat: ρ₁₁ = k<sub>m,ac</sub> × [S<sub>ac</sub> ÷ (K<sub>S,ac</sub> + S<sub>ac</sub>)] × X<sub>ac</sub> × I<sub>pH,ac</sub> × I<sub>IN,lim</sub> × I<sub>NH3,Xac</sub>, dengan I<sub>NH3,Xac</sub> = 1 ÷ (1 + S<sub>nh3</sub> ÷ K<sub>I,NH3</sub>).</p><h4>Contoh &amp; latihan</h4><p>Dengan k<sub>m,ac</sub> = 8 kg COD/(kg COD·hari), K<sub>S,ac</sub> = 0,15 kg COD/m³, S<sub>ac</sub> = 0,45 kg COD/m³, X<sub>ac</sub> = 1,5 kg COD/m³, I<sub>pH</sub> = 0,95, S<sub>nh3</sub> = 0,0036 kmol/m³, dan K<sub>I,NH3</sub> = 0,0018 kmol/m³: I<sub>NH3</sub> = 1 ÷ (1 + 2) = 0,333. Maka ρ₁₁ = 8 × (0,45 ÷ 0,60) × 1,5 × 0,95 × 0,333 = 2,85 kg COD/(m³·hari). Latihan: Hitung persentase penurunan laju jika S<sub>nh3</sub> naik menjadi 0,0054 kmol/m³.</p><h4>Batas Cakupan</h4><p>Terbatas pada kinetika biokimia; reaksi asam-basa penentu pH dan S<sub>nh3</sub> dibahas di Subbab 6.D.</p><h4>Keterkaitan</h4><p>Memperluas model Monod tunggal (Bab 5.B) menjadi jaringan laju reaksi paralel.</p><h4>Kesalahan umum</h4><p>Menggunakan amonia nitrogen total (TAN) langsung untuk inhibisi ADM1, padahal K<sub>I,NH3</sub> berlaku bagi amonia bebas tak terionisasi.</p>
+<p><strong>Sumber:</strong> 1) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 3.1.2, hlm. 19–22; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 3.4, hlm. 76–82.</p>
+</details>
+<details>
+<summary><h3>D. Kesetimbangan Asam-Basa, Penentuan pH, dan Transfer Gas-Cair</h3></summary>
+<p><strong>Catatan:</strong> Menjabarkan subsistem fisikokimia cepat untuk menghitung ion H⁺ dan pelepasan gas CH₄, CO₂, serta H₂.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun neraca muatan ion (charge balance) untuk menentukan pH dan menghitung fluks gas-cair dengan koefisien k<sub>L</sub>a.</p><h4>Poin bahasan</h4><ul><li>Reaksi asam-basa cepat (VFA, bikarbonat, amonium, air) diselesaikan sebagai persamaan aljabar atau diferensial kaku (DAE/ODE).</li><li>Neraca muatan: [Na⁺] + [NH₄⁺] + [H⁺] − [HCO₃<sup>−</sup>] − [Ac<sup>−</sup>] − [Pr<sup>−</sup>] − [Bu<sup>−</sup>] − [Va<sup>−</sup>] − [OH<sup>−</sup>] − [Cl<sup>−</sup>] = 0.</li><li>Transfer gas-cair: ρ<sub>T,i</sub> = k<sub>L</sub>a × (S<sub>liq,i</sub> − K<sub>H,i</sub> × p<sub>gas,i</sub>).</li></ul><h4>Definisi &amp; notasi</h4><p>k<sub>L</sub>a = koefisien transfer massa volumetrik cair-gas (hari<sup>−1</sup>, nilai bawaan ADM1 = 200 hari<sup>−1</sup>); p<sub>gas,i</sub> = tekanan parsial gas i di ruang kepala (bar).</p><h4>Rumus &amp; prosedur</h4><p>Laju transfer CO₂: ρ<sub>T,CO2</sub> = k<sub>L</sub>a × (S<sub>co2</sub> − K<sub>H,co2</sub> × p<sub>gas,co2</sub>). Debit gas total (q<sub>gas</sub>) diatur oleh selisih tekanan ruang kepala terhadap tekanan atmosfer atau regulator gas.</p><h4>Contoh &amp; latihan</h4><p>Pada 35 °C, K<sub>H,co2</sub> = 0,0271 M/bar, p<sub>gas,co2</sub> = 0,35 bar, S<sub>co2</sub> = 0,012 M, dan k<sub>L</sub>a = 200 hari<sup>−1</sup>. Konsentrasi jenuh = 0,0271 × 0,35 = 0,009485 M. Fluks ke fase gas = 200 × (0,012 − 0,009485) = 0,503 kmol CO₂/(m³·hari). Latihan: Konversikan fluks tersebut menjadi Nm³ CO₂/(m³·hari).</p><h4>Batas Cakupan</h4><p>Terbatas pada persamaan aljabar muatan dan film ganda gas-cair ADM1; instrumentasi pH dibahas di Bab 7.</p><h4>Keterkaitan</h4><p>Menyediakan pH aktual untuk inhibisi Subbab 6.C dan memprediksi tekanan parsial gas ruang kepala.</p><h4>Kesalahan umum</h4><p>Menetapkan k<sub>L</sub>a terlalu rendah, sehingga gas terlarut mengalami kejenuhan semu ekstrem dan pH reaktor tertekan artifisial dalam simulasi.</p>
+<p><strong>Sumber:</strong> 1) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 3.2–3.3, hlm. 22–28; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 4.6, hlm. 86–88.</p>
+</details>
+<details>
+<summary><h3>E. Kalibrasi Parameter, Analisis Sensitivitas, dan Simulasi Beban Kejut</h3></summary>
+<p><strong>Catatan:</strong> Membahas kalibrasi konstanta kunci ADM1 terhadap data laboratorium/pabrik dan uji beban kejut.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih parameter sensitif untuk kalibrasi dan menafsirkan respons VFA, pH, serta metana saat beban organik melonjak.</p><h4>Poin bahasan</h4><ul><li>Prioritaskan kalibrasi fraksi biodegradabilitas komposit dan konstanta hidrolisis (k<sub>hyd</sub>); jangan sembarang mengubah konstanta mikroba universal.</li><li>Analisis sensitivitas lokal memisahkan parameter berpengaruh tinggi pada kondisi tunak dan transien.</li><li>Uji skenario darurat: beban kejut COD 2× lipat, kegagalan pemanas, dan gelombang amonia.</li></ul><h4>Definisi &amp; notasi</h4><p>Indeks sensitivitas ternormalisasi: S<sub>ij</sub> = (Δy<sub>i</sub> / y<sub>i</sub>) ÷ (Δθ<sub>j</sub> / θ<sub>j</sub>), yaitu persentase perubahan keluaran y<sub>i</sub> per 1% perubahan parameter θ<sub>j</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Kalibrasi 4 tahap: (1) Karakterisasi influen menjadi fraksi COD ADM1; (2) Jalankan kondisi tunak, cocokkan produksi metana dengan mengatur f<sub>xI,xc</sub> dan k<sub>hyd</sub>; (3) Cocokkan puncak VFA pada uji pulsa dengan menyesuaikan k<sub>m,ac</sub> atau K<sub>S,ac</sub>; (4) Validasi dengan data independen.</p><h4>Contoh &amp; latihan</h4><p>Untuk limbah terlarut, kenaikan k<sub>hyd,ch</sub> 20% (10 menjadi 12 hari<sup>−1</sup>) hanya menaikkan debit metana 0,8% (S<sub>ij</sub> = 0,04, tidak sensitif). Untuk jerami, kenaikan 20% (0,10 menjadi 0,12 hari<sup>−1</sup>) menaikkan metana 14% (S<sub>ij</sub> = 0,70, sangat sensitif). Latihan: Identifikasi tiga variabel keluaran yang perlu dipantau selama simulasi beban kejut 24 jam.</p><h4>Batas Cakupan</h4><p>Terbatas pada metodologi kalibrasi dan interpretasi keluaran; solver ODE perangkat lunak tidak dibahas.</p><h4>Keterkaitan</h4><p>Menutup pemodelan proses sebelum pengendalian operasional praktis pada Bab 7.</p><h4>Kesalahan umum</h4><p>Mengubah puluhan parameter kinetika untuk mencocokkan satu kurva produksi gas menyebabkan overfitting dan kegagalan prediksi kondisi operasi baru.</p>
+<p><strong>Sumber:</strong> 1) Batstone dkk. (2002), Anaerobic Digestion Model No. 1 (ISBN 1-900222-78-7), Bab 4, hlm. 29–38; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 5.6, hlm. 122–126.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini; Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata; Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug; Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara tepat dalam rangkaian Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biogas (digester: fixed dome hingga floating drum hingga plug dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: pH optimum fermentasi anaerob 6,4 sampai 7,9. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata sebagai bagian utuh dari Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Ruang subbab sebelumnya ("Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Setiap klaim tentang batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</li>
-    <li>Pokok kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Ruang subbab sebelumnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Setiap klaim tentang salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem pH optimum fermentasi anaerob 6,4 sampai 7,9, dengan angka dan keadaan yang dekat ke persoalan nyata pada Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Setiap klaim tentang sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata diambil kasus yang memuat sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug, lalu sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan pH optimum fermentasi anaerob 6,4 sampai 7,9. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Studi kasus: biogas (digester: fixed dome hingga floating drum hingga plug pada sistem nyata dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
+<summary><h2>Bab 7: Parameter Operasi Kunci: Suhu, pH, Alkalinitas, dan Rasio VFA/Alkalinitas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas indikator stabilitas harian dan titrasi cepat untuk mencegah asidifikasi digester.</p>
+<details>
+<summary><h3>A. Manajemen Rezim Suhu dan Kontrol Laju Perubahan Termal</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan suhu operasi, toleransi fluktuasi harian, dan strategi transisi mesofilik ke termofilik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih rezim suhu sesuai substrat dan menetapkan laju perubahan harian agar metanogen tidak mengalami kejutan termal.</p><h4>Poin bahasan</h4><ul><li>Mesofilik (35–38 °C) lebih stabil; termofilik (52–55 °C) mempercepat degradasi dan higienisasi.</li><li>Batas fluktuasi harian: maksimal ±1,0 °C/hari pada mesofilik dan ±0,5 °C/hari pada termofilik.</li><li>Aklimatisasi bertahap: naikkan suhu maksimal 1 °C setiap 3–4 hari saat transisi ke termofilik.</li></ul><h4>Definisi &amp; notasi</h4><p>Stabilitas termal (ΔT<sub>harian</sub>) ialah selisih suhu rata-rata inti cairan digester selama 24 jam. Higienisasi patogen tercapai pada 55 °C dengan paparan minimal 24 jam tanpa pembuangan langsung.</p><h4>Rumus &amp; prosedur</h4><p>Estimasi waktu transisi: t<sub>transisi</sub> = |T<sub>target</sub> − T<sub>awal</sub>| ÷ r<sub>naik</sub>, dengan r<sub>naik</sub> ≤ 0,3 °C/hari untuk menjaga kesetimbangan metanogen. Pantau rasio VFA/alkalinitas sebelum menaikkan suhu.</p><h4>Contoh &amp; latihan</h4><p>Reaktor stabil pada 37 °C akan dinaikkan ke 55 °C (ΔT = 18 °C) dengan laju aman 0,3 °C/hari. Waktu minimal = 18 ÷ 0,3 = 60 hari. Latihan: Jelaskan mengapa kenaikan langsung 5 °C dalam sehari melonjakkkan asam propionat dan menurunkan produksi metana.</p><h4>Batas Cakupan</h4><p>Dampak biologis dan kontrol suhu; kehilangan panas dinding tangki serta ukuran penukar kalor dibahas di Bab 15.</p><h4>Keterkaitan</h4><p>Menerapkan ketergantungan kinetika terhadap suhu dari Bab 5.E dalam prosedur operasi standar.</p><h4>Kesalahan umum</h4><p>Memasukkan banyak air pengencer bersuhu 20 °C langsung ke digester mesofilik tanpa pemanasan awal sehingga terjadi guncangan termal lokal.</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 3.3, hlm. 117–121; 2) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 10, hlm. 83–90.</p>
+</details>
+<details>
+<summary><h3>B. Rentang pH Optimal Terpisah bagi Kelompok Asidogen dan Metanogen</h3></summary>
+<p><strong>Catatan:</strong> Membedakan toleransi pH pembentuk asam dan metana serta alasan penggunaan digester dua tahap.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan rentang pH reaktor satu dan dua tahap serta mendiagnosis ketidakseimbangan proses dari tren pH.</p><h4>Poin bahasan</h4><ul><li>pH optimum metanogen 6,8–7,4; aktivitas turun drastis di bawah 6,2 atau di atas 8,2.</li><li>Asidogen lebih toleran (pH 5,0–6,5) dan tetap menghasilkan VFA ketika metanogen terhenti.</li><li>Pemisahan fasa (two-stage anaerobic digestion): reaktor hidrolisis/asidogenesis pH 5,5 dan metanogenesis pH 7,2.</li></ul><h4>Definisi &amp; notasi</h4><p>pH = −log₁₀[H⁺]. pH merupakan indikator terlambat (lagging indicator) karena penyangga bikarbonat menahan perubahan hingga VFA terakumulasi tinggi.</p><h4>Rumus &amp; prosedur</h4><p>Jaga pH reaktor satu tahap pada 6,8–7,5. Jika turun di bawah 6,6: (1) hentikan sementara umpan substrat segar; (2) periksa rasio FOS/TAC; (3) tambahkan penyangga alkali terukur jika alkalinitas di bawah 2.000 mg CaCO₃/L.</p><h4>Contoh &amp; latihan</h4><p>Digester A: pH turun dari 7,2 ke 7,0 dalam 3 hari, CO₂ gas naik dari 35% ke 44%. Digester B: pH 6,3. B mengalami asidifikasi lanjut; A menunjukkan peringatan dini berupa lonjakan CO₂. Latihan: Jelaskan keuntungan pemisahan pH dua tahap untuk limbah kaya gula yang mudah difermentasi.</p><h4>Batas Cakupan</h4><p>Interpretasi pH; dosis bahan kimia penetral dibahas pada Subbab 7.C dan 7.D.</p><h4>Keterkaitan</h4><p>Berpasangan dengan pengukuran kapasitas penyangga pada Subbab 7.C.</p><h4>Kesalahan umum</h4><p>Mengandalkan pH meter saja menunda deteksi hingga pH di bawah 6,5 dan metanogen terlanjur mati.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3.2, hlm. 48–52; 2) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 11, hlm. 91–98.</p>
+</details>
+<details>
+<summary><h3>C. Kapasitas Penyangga Alkalinitas Bikarbonat dan Penetralan pH</h3></summary>
+<p><strong>Catatan:</strong> Mengukur ketahanan sistem terhadap asam organik dan menghitung dosis peningkat alkalinitas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengukur alkalinitas total dan bikarbonat sejati (BA) serta menghitung dosis NaHCO₃ atau Ca(OH)₂ untuk memulihkan penyangga.</p><h4>Poin bahasan</h4><ul><li>Pasangan CO₂/HCO₃<sup>−</sup> menjaga kestabilan pH pada 6,5–7,5.</li><li>Alkalinitas bikarbonat aman pada digester sehat: 2.000–5.000 mg CaCO₃/L.</li><li>NaHCO₃ tidak menaikkan pH di atas 8,3; kapur tohor berisiko menimbulkan kerak CaCO₃ dan kejutan pH lokal, sedangkan NaOH berisiko toksisitas Na⁺ di atas 3.500 mg/L.</li></ul><h4>Definisi &amp; notasi</h4><p>Alkalinitas total (TA) diukur lewat titrasi hingga pH 4,3 (atau 4,0) dan dinyatakan sebagai mg CaCO₃/L. Alkalinitas bikarbonat sejati (BA) mengoreksi garam VFA: BA = TA − 0,85 × 0,833 × VFA.</p><h4>Rumus &amp; prosedur</h4><p>Koreksi alkalinitas: BA = TA − (0,708 × VFA), dengan TA dalam mg CaCO₃/L dan VFA dalam mg HAc/L. Dosis NaHCO₃ (M<sub>w</sub> = 84 g/mol, setara 50 g CaCO₃ per mol ekivalen): Massa NaHCO₃ = ΔBA × (84 ÷ 50) × V<sub>reaktor</sub> × 10<sup>−3</sup> kg = 1,68 × ΔBA (mg/L) × V<sub>reaktor</sub> (m³) × 10<sup>−3</sup> kg.</p><h4>Contoh &amp; latihan</h4><p>Digester bervolume cairan 100 m³ memiliki TA = 2.400 mg CaCO₃/L dan VFA = 1.500 mg HAc/L. BA = 2.400 − (0,708 × 1.500) = 2.400 − 1.062 = 1.338 mg CaCO₃/L, di bawah batas aman 2.000 mg/L. Untuk menaikkan BA sebesar 1.000 mg CaCO₃/L, dosis NaHCO₃ = 1,68 × 1.000 × 100 × 10<sup>−3</sup> = 168 kg. Latihan: Hitung kenaikan konsentrasi ion Na⁺ dalam mg/L akibat penambahan 168 kg NaHCO₃.</p><h4>Batas Cakupan</h4><p>Kimia larutan penyangga; titrasi dua titik FOS/TAC dibahas rinci pada Subbab 7.D.</p><h4>Keterkaitan</h4><p>Melengkapi pemantauan pH pada Subbab 7.B dan menjadi penyebut rasio stabilitas Subbab 7.D.</p><h4>Kesalahan umum</h4><p>TA tinggi tidak selalu berarti penyangga bikarbonat kuat; pada digester mulai asam, sebagian besar TA dapat berasal dari garam asetat.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), ISBN 978-0-07-340118-8, Bab 14, hlm. 1515–1520; 2) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 12, hlm. 99–106.</p>
+</details>
+<details>
+<summary><h3>D. Rasio VFA/Alkalinitas dan Metode Titrasi Dua Titik (FOS/TAC)</h3></summary>
+<p><strong>Catatan:</strong> Prosedur titrasi cepat Nordmann (FOS/TAC) sebagai peringatan dini ketidakseimbangan digester.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu melakukan titrasi dua titik (pH 5,0 dan 4,4) dengan H₂SO₄ 0,1 N, menghitung FOS, TAC, dan rasionya, serta menetapkan tindakan korektif.</p><h4>Poin bahasan</h4><ul><li>Titrasi tahap 1, dari pH awal ke 5,0: mengukur penyangga karbonat total (TAC, mg CaCO₃/L).</li><li>Titrasi tahap 2, dari pH 5,0 ke 4,4: mengukur asam organik volatil (FOS, mg HAc/L).</li><li>Zona FOS/TAC: di bawah 0,3 stabil/beban dapat dinaikkan; 0,3–0,4 optimal; 0,4–0,6 peringatan/tahan umpan; di atas 0,6 kritis asidifikasi.</li></ul><h4>Definisi &amp; notasi</h4><p>FOS (Flüchtige Organische Säuren) = VFA empiris (mg HAc/L); TAC (Totales Anorganisches Carbonat) = alkalinitas total (mg CaCO₃/L). Untuk 20 mL filtrat, A = volume H₂SO₄ 0,1 N dari pH awal ke 5,0 (mL); B = volume dari pH 5,0 ke 4,4 (mL).</p><h4>Rumus &amp; prosedur</h4><p>Rumus empiris Nordmann untuk 20 mL supernatan dengan H₂SO₄ 0,1 N: TAC = A × 250 mg CaCO₃/L. FOS = [(B × 1,66) − 0,15] × 500 mg HAc/L. Rasio stabilitas = FOS ÷ TAC.</p><h4>Contoh &amp; latihan</h4><p>Sampel filtrat 20 mL dititrasi dengan H₂SO₄ 0,1 N: A = 14,0 mL hingga pH 5,0 dan tambahan B = 1,8 mL hingga pH 4,4. TAC = 14,0 × 250 = 3.500 mg CaCO₃/L. FOS = [(1,8 × 1,66) − 0,15] × 500 = (2,988 − 0,15) × 500 = 1.419 mg HAc/L. FOS/TAC = 1.419 ÷ 3.500 = 0,405, batas atas optimal; awasi ketat dan tunda kenaikan OLR. Latihan: Hitung FOS/TAC jika A = 10,5 mL dan B = 2,6 mL.</p><h4>Batas Cakupan</h4><p>Titrasi praktis FOS/TAC; identifikasi VFA individual dibahas di Subbab 7.E.</p><h4>Keterkaitan</h4><p>Menjadi parameter pengendalian harian utama bagi reaktor pada Bab 10–13.</p><h4>Kesalahan umum</h4><p>Menitrasi lumpur pekat tanpa sentrifugasi atau penyaringan mengganggu elektroda pH dan membuat padatan tersuspensi mengonsumsi asam.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 3.4, hlm. 63–65; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.5, hlm. 285–289.</p>
+</details>
+<details>
+<summary><h3>E. Profil Spesies VFA, Rasio Propionat/Asetat, dan Potensi Redoks (ORP)</h3></summary>
+<p><strong>Catatan:</strong> Rasio propionat/asetat dan potensial oksidasi-reduksi membantu menilai kondisi sintrofik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menafsirkan profil VFA kromatografi, terutama rasio propionat/asetat, dan pembacaan ORP untuk mendeteksi kebocoran oksigen atau ketidakseimbangan hidrogen.</p><h4>Poin bahasan</h4><ul><li>Propionat lebih sulit terdegradasi daripada asetat dan menandai stres sintrofi lebih awal.</li><li>Ambang bahaya: rasio propionat/asetat di atas 1,4 atau propionat absolut di atas 1.000 mg/L.</li><li>ORP metanogen optimal −300 hingga −550 mV terhadap elektroda Ag/AgCl; udara/oksigen dapat masuk saat pemberian dosis udara untuk desulfurisasi biologis.</li></ul><h4>Definisi &amp; notasi</h4><p>ORP (Oxidation-Reduction Potential) mengukur kecenderungan elektron dalam cairan reaktor (mV). Rasio P/A membandingkan massa atau mol asam propionat dengan asam asetat.</p><h4>Rumus &amp; prosedur</h4><p>Rasio P/A = [Asam Propionat] ÷ [Asam Asetat]. Kriteria: P/A ≤ 1,0 sehat; 1,0 &lt; P/A ≤ 1,4 waspada; P/A &gt; 1,4 menunjukkan gangguan asetogenesis/metanogen hidrogenotrofik. Jaga ORP lebih negatif dari −300 mV.</p><h4>Contoh &amp; latihan</h4><p>Analisis GC: asetat = 450 mg/L, propionat = 810 mg/L; pH 7,1 dan FOS/TAC = 0,34. P/A = 810 ÷ 450 = 1,80 (&gt; 1,4), menandakan gangguan dini konsumsi H₂ meski pH dan FOS/TAC tampak normal. Latihan: Tentukan mitigasi jika ORP naik dari −420 mV menjadi −210 mV setelah pompa resirkulasi diperbaiki.</p><h4>Batas Cakupan</h4><p>Diagnostik mikroba; injeksi udara mikro untuk menyisihkan H₂S dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Menutup Bab 7, menghubungkan keseimbangan sintrofi (Bab 2.C) dengan analisis inhibisi kimia Bab 8.</p><h4>Kesalahan umum</h4><p>Mengabaikan kenaikan propionat karena total VFA masih rendah, lalu tetap menaikkan beban hingga reaktor gagal seminggu kemudian.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 9 &amp; 13, hlm. 75–82, 107–114; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3.3, hlm. 52–56.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug; Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug; Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biogas (digester: fixed dome hingga floating drum hingga plug dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: pH optimum fermentasi anaerob 6,4 sampai 7,9. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan pH optimum fermentasi anaerob 6,4 sampai 7,9. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: suhu optimum mesofilik sekitar 35 derajat Celsius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug, lalu bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata bertumpu pada pakem kelompok ini: volume digester efektif adalah debit harian dikali HRT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug sebagai bagian utuh dari Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug dalam perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug dari awal sampai akhir: rumusan soal, penerapan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen pada perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 8: Nutrien, Rasio C/N/P, Elemen Jejak, dan Mekanisme Inhibisi</h2></summary>
+<p><strong>Catatan:</strong> Makronutrien, mikronutrien logam kelumit, serta ambang toksisitas amonia, sulfida, kation, dan logam berat.</p>
+<details>
+<summary><h3>A. Keseimbangan Makronutrien: Rasio C/N dan C/N/P</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merumuskan campuran substrat untuk mencegah kekurangan nitrogen dan kelebihan amonia.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung rasio C/N campuran dan menentukan suplemen nitrogen serta fosfor bagi limbah defisien nutrien.</p><h4>Poin bahasan</h4><ul><li>Rasio C/N optimal untuk pencernaan anaerobik ialah 20:1–30:1.</li><li>Rasio di atas 35:1 menyebabkan kekurangan N untuk sintesis protein enzim mikroba dan memperlambat degradasi.</li><li>Rasio di bawah 15:1 dapat mengakibatkan akumulasi amonia bebas toksik bagi metanogen.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio C/N ialah massa karbon organik total terhadap nitrogen total Kjeldahl (TKN). Untuk limbah cair berbasis COD, kebutuhan minimum makronutrien anaerobik ialah COD : N : P ≈ 350 : 5 : 1 pada reaktor berbeban tinggi hingga 1.000 : 5 : 1.</p><h4>Rumus &amp; prosedur</h4><p>Untuk n bahan: (C/N)<sub>mix</sub> = Σ(m<sub>i</sub> × %TS<sub>i</sub> × %C<sub>i</sub>) ÷ Σ(m<sub>i</sub> × %TS<sub>i</sub> × %N<sub>i</sub>); m<sub>i</sub> ialah massa basah bahan ke-i (kg).</p><h4>Contoh &amp; latihan</h4><p>Campuran 100 kg limbah buah (TS = 15%, C = 45% TS, N = 1,0% TS; C/N = 45) dan 50 kg kotoran unggas (TS = 30%, C = 36% TS, N = 4,5% TS; C/N = 8). C total = (100×0,15×0,45) + (50×0,30×0,36) = 6,75 + 5,40 = 12,15 kg C. N total = (100×0,15×0,01) + (50×0,30×0,045) = 0,15 + 0,675 = 0,825 kg N. Jadi, (C/N)<sub>mix</sub> = 12,15 ÷ 0,825 = 14,73, masih terlalu rendah. Latihan: Hitung kg limbah buah tambahan agar (C/N)<sub>mix</sub> mencapai 22,0.</p><h4>Batas Cakupan</h4><p>Fokus pada neraca C, N, dan P; strategi operasional ko-digesti dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Subbab ini menjadi dasar pencegahan toksisitas amonia pada Subbab 8.C.</p><h4>Kesalahan umum</h4><p>Jangan merata-ratakan rasio C/N bahan tanpa membobot massa kering (TS) dan kadar unsur aktual.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 2.1, hlm. 19–22; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 2.2, hlm. 45–48.</p>
+</details>
+<details>
+<summary><h3>B. Kebutuhan Elemen Jejak (Ni, Co, Fe, Mo, Se) pada Kofaktor Enzim Metanogen</h3></summary>
+<p><strong>Catatan:</strong> Fungsi logam kelumit dalam enzim metanogenesis dan dampak defisiensinya pada mono-digesti nabati.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali gejala defisiensi elemen jejak dan menghitung dosis suplemen garam logam yang aman.</p><h4>Poin bahasan</h4><ul><li>Ni mendukung koenzim F₄₃₀; Co, kobalamin/metiltransferase; Fe, feredoksin dan pengendapan sulfida; Mo dan Se, format dehidrogenase.</li><li>Mono-digesti tanaman energi atau limbah makanan dapat gagal pada HRT rendah tanpa kotoran ternak atau suplemen elemen jejak.</li><li>Rentang dosis optimum terlarut: Fe 1–10 mg/L; Ni 0,05–0,5 mg/L; Co 0,02–0,2 mg/L; Se 0,01–0,1 mg/L.</li></ul><h4>Definisi &amp; notasi</h4><p>Bioavailabilitas ialah fraksi logam berupa ion terlarut atau kompleks lemah yang dapat diserap sel mikroba, bukan logam yang mengendap sebagai sulfida atau karbonat tak larut.</p><h4>Rumus &amp; prosedur</h4><p>Massa garam harian: M<sub>garam</sub> = (C<sub>target</sub> × Q<sub>in</sub>) ÷ (f<sub>logam</sub> × 10³) kg/hari. C<sub>target</sub> dalam mg/L, Q<sub>in</sub> dalam m³/hari, dan f<sub>logam</sub> ialah fraksi massa logam dalam garam hidrat; untuk CoCl₂·6H₂O, f<sub>Co</sub> = 58,93 ÷ 237,93 = 0,248.</p><h4>Contoh &amp; latihan</h4><p>Debit umpan Q<sub>in</sub> = 40 m³/hari, target Co = 0,10 mg/L. Dengan CoCl₂·6H₂O (f<sub>Co</sub> = 0,248), dosis = (0,10 × 40) ÷ (0,248 × 1.000) = 4 ÷ 248 = 0,0161 kg/hari (16,1 g/hari). Latihan: Hitung kebutuhan NiCl₂·6H₂O (f<sub>Ni</sub> = 0,247) untuk target 0,25 mg Ni/L pada debit sama.</p><h4>Batas Cakupan</h4><p>Kebutuhan mikronutrien logam; toksisitas akibat kelebihan logam berat dibahas di Subbab 8.E.</p><h4>Keterkaitan</h4><p>Akumulasi VFA mungkin tak pulih hanya dengan menurunkan OLR jika metanogen kekurangan Ni/Co.</p><h4>Kesalahan umum</h4><p>Jangan menambahkan elemen jejak berlebih tanpa memeriksa sulfida bebas; logam dapat mengendap sebagai NiS atau CoS yang tak tersedia bagi sel.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 5.4, hlm. 116–119; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3.4, hlm. 56–59.</p>
+</details>
+<details>
+<summary><h3>C. Inhibisi Amonia: Kesetimbangan NH₄⁺ / NH₃ Bebas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghitung amonia bebas (FAN) berdasarkan suhu dan pH serta menentukan ambang toksisitasnya.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung fraksi NH₃ tak terionisasi dari Total Ammonia Nitrogen (TAN) pada beragam suhu dan pH untuk mencegah kegagalan digester kaya protein.</p><h4>Poin bahasan</h4><ul><li>NH₄⁺ relatif tidak toksik, sedangkan NH₃ netral menembus membran sel dan mengganggu gradien proton.</li><li>Kenaikan pH dari 7,0 ke 8,0 atau suhu dari 35 °C ke 55 °C melipatgandakan fraksi NH₃ bebas secara eksponensial.</li><li>TAN 1.500–3.000 mg/L mulai menghambat pada pH tinggi; NH₃ bebas di atas 150–250 mg N/L menghambat metanogen tak teraklimatisasi, hingga 600–800 mg/L pada yang teraklimatisasi.</li></ul><h4>Definisi &amp; notasi</h4><p>TAN = [NH₄⁺-N] + [NH₃-N] (mg N/L). FAN (Free Ammonia Nitrogen) ialah konsentrasi NH₃-N bebas (mg N/L).</p><h4>Rumus &amp; prosedur</h4><p>Persamaan Hansen dkk. (1998): FAN = TAN ÷ [1 + 10<sup>(pKa − pH)</sup>], dengan pK<sub>a</sub> bergantung pada suhu absolut T (K): pK<sub>a</sub> = 0,09018 + (2729,92 ÷ T).</p><h4>Contoh &amp; latihan</h4><p>Digester memiliki TAN = 3.200 mg N/L dan pH = 7,6. Pada 37 °C (310,15 K): pK<sub>a</sub> = 0,09018 + (2729,92 ÷ 310,15) = 8,891. FAN = 3.200 ÷ [1 + 10<sup>(8,891 − 7,6)</sup>] = 3.200 ÷ (1 + 19,54) = 155,8 mg N/L. Pada 55 °C (328,15 K), pH sama: pK<sub>a</sub> = 0,09018 + (2729,92 ÷ 328,15) = 8,409 → FAN = 3.200 ÷ [1 + 10<sup>(8,409 − 7,6)</sup>] = 3.200 ÷ 7,44 = 430,1 mg N/L, berisiko tinggi menghambat. Latihan: Hitung FAN pada 37 °C jika pH turun menjadi 7,1.</p><h4>Batas Cakupan</h4><p>Kesetimbangan kimia dan ambang inhibisi; pengenceran atau ko-digesti bahan kaya karbon dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Tantangan operasi termofilik (Bab 5.E dan 7.A) untuk limbah kaya protein.</p><h4>Kesalahan umum</h4><p>Menaikkan pH dengan soda kaustik saat VFA naik pada digester ber-TAN tinggi dapat melonjakkan NH₃ bebas dan memperparah kematian metanogen.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3.5, hlm. 59–61; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 5.5, hlm. 119–121.</p>
+</details>
+<details>
+<summary><h3>D. Toksisitas Sulfida Terlarut (H₂S<sub>aq</sub>) dan Strategi Pengendapan Besi</h3></summary>
+<p><strong>Catatan:</strong> H₂S terlarut tak terdisosiasi sebagai toksikan utama dan perhitungan kebutuhan garam besi pengendap.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung fraksi H₂S bebas pada pH reaktor dan dosis FeCl₂ atau FeCl₃ untuk mengendapkan sulfida berlebih.</p><h4>Poin bahasan</h4><ul><li>Kesetimbangan sulfida: H₂S<sub>(aq)</sub> ⇌ HS<sup>−</sup> + H⁺, dengan pK<sub>a1</sub> ≈ 7,0 pada 25–35 °C.</li><li>H₂S tak terdisosiasi menembus membran dan mendenaturasi protein enzim; ambang toksik IC₅₀ metanogen ≈ 50–150 mg H₂S-S/L, atau total sulfida terlarut 150–250 mg/L pada pH 7.</li><li>Fe²⁺ atau Fe³⁺ mengendapkan sulfida di reaktor sebagai FeS hitam inert.</li></ul><h4>Definisi &amp; notasi</h4><p>TS<sub>diss</sub> = total sulfida terlarut ([H₂S] + [HS<sup>−</sup>], mg S/L). Fraksi bebas: f<sub>H2S</sub> = 1 ÷ [1 + 10<sup>(pH − pKa1)</sup>].</p><h4>Rumus &amp; prosedur</h4><p>[H₂S<sub>aq</sub>] = TS<sub>diss</sub> × f<sub>H2S</sub>. Untuk pengendapan dengan FeCl₂ (M<sub>w</sub> = 126,75 g/mol), 1 mol Fe²⁺ (55,85 g) mengikat 1 mol S<sup>2−</sup> (32,06 g). Rasio teoretis FeCl₂ : S = 126,75 ÷ 32,06 = 3,95 kg FeCl₂/kg S; praktiknya 4,5–5,0 kg/kg S.</p><h4>Contoh &amp; latihan</h4><p>Pada pH 6,8 (pK<sub>a1</sub> = 7,0), TS<sub>diss</sub> = 180 mg S/L. f<sub>H2S</sub> = 1 ÷ [1 + 10<sup>(6,8 − 7,0)</sup>] = 1 ÷ (1 + 0,631) = 0,613. Jadi, [H₂S<sub>aq</sub>] = 180 × 0,613 = 110,3 mg S/L, masuk zona inhibisi kuat. Untuk mengendapkan 100 mg S/L pada debit 25 m³/hari (2,5 kg S/hari), dengan faktor praktis 4,5 diperlukan 2,5 × 4,5 = 11,25 kg FeCl₂/hari. Latihan: Hitung [H₂S<sub>aq</sub>] pada pH 7,4 dengan TS<sub>diss</sub> sama.</p><h4>Batas Cakupan</h4><p>Pengendalian sulfida fase cair; penyingkiran H₂S fase gas setelah tangki dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Subbab ini melengkapi pembahasan persaingan SRB pada Subbab 2.E.</p><h4>Kesalahan umum</h4><p>Jangan menghitung dosis FeCl₃ dengan rasio 1:1 terhadap S tanpa memperhitungkan reduksi Fe³⁺ menjadi Fe²⁺ melalui oksidasi sebagian sulfida menjadi belerang elementer.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 7.4–7.5, hlm. 145–153; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 3.2.3, hlm. 113–116.</p>
+</details>
+<details>
+<summary><h3>E. Inhibisi Kation Ringan, Logam Berat, dan Asam Lemak Rantai Panjang (LCFA)</h3></summary>
+<p><strong>Catatan:</strong> Penghambatan oleh salinitas tinggi, logam berat terlarut, dan penyalutan sel oleh LCFA.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengenali batas inhibisi kation, logam berat, dan LCFA serta mekanisme antagonismenya.</p><h4>Poin bahasan</h4><ul><li>Ambang inhibisi sedang: Na⁺ 3.500–5.500 mg/L; K⁺ 2.500–4.500 mg/L; Ca²⁺ 2.500–4.500 mg/L; Mg²⁺ 1.000–1.500 mg/L.</li><li>Ca²⁺ atau Mg²⁺ pada kadar rendah (100–300 mg/L) dapat meredam sebagian toksisitas Na⁺.</li><li>LCFA menyelimuti dinding sel, menghambat transfer massa, dan menyebabkan pengapungan biomassa (flotation).</li></ul><h4>Definisi &amp; notasi</h4><p>IC₅₀ ialah konsentrasi inhibitor yang menurunkan laju aktivitas metanogenik spesifik (SMA) sebesar 50% dibanding kontrol tanpa inhibitor.</p><h4>Rumus &amp; prosedur</h4><p>Untuk mengatasi inhibisi LCFA (di atas 500–1.000 mg/L oleat): (1) hentikan sementara umpan lipid agar biomassa mencerna LCFA teradsorpsi; (2) tambahkan CaCl₂ untuk mengendapkan LCFA sebagai sabun kalsium tak larut.</p><h4>Contoh &amp; latihan</h4><p>Digester limbah berminyak mengalami penurunan SMA 60% dan pengapungan granul saat LCFA mencapai 850 mg/L. Dengan berat molar setara asam oleat 282,46 g/mol, konsentrasi = 3,01 mmol/L. Untuk mengendapkan 50% LCFA (1,505 mmol/L) sebagai Ca(Oleat)₂ diperlukan 0,7525 mmol/L Ca²⁺ = 0,7525 × 40,08 = 30,16 mg Ca²⁺/L. Latihan: Hitung massa CaCl₂·2H₂O (M<sub>w</sub> = 147 g/mol) untuk volume reaktor 50 m³.</p><h4>Batas Cakupan</h4><p>Toksikan terlarut dan organik non-sintetik; degradasi xenobiotik terhalogenasi tidak dibahas rinci.</p><h4>Keterkaitan</h4><p>Menutup faktor pembatas biologis sebelum perancangan laju pembebanan di Bab 9.</p><h4>Kesalahan umum</h4><p>Penggunaan NaOH berulang untuk menetralkan asam dapat menaikkan Na⁺ melampaui 6.000 mg/L hingga tekanan osmotik membunuh sel.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3.6–3.7, hlm. 61–64; 2) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 14, hlm. 115–122.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian proses: metanogenesis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar proses: metanogenesis; Mekanisme proses: metanogenesis langkah demi langkah; Sejarah singkat pemahaman tentang proses: metanogenesis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan proses: metanogenesis dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian proses: metanogenesis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian proses: metanogenesis dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian proses: metanogenesis dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian proses: metanogenesis dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian proses: metanogenesis dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pengertian proses: metanogenesis dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: volume digester efektif adalah debit harian dikali HRT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pengertian proses: metanogenesis dan kedudukannya dalam bab ini yang dibangun di atas pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dengan angka dan keadaan yang dekat ke persoalan nyata pada Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian proses: metanogenesis dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar proses: metanogenesis sebagai bagian utuh dari Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud besaran penentu dan hubungan dasar proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar proses: metanogenesis bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besaran penentu dan hubungan dasar proses: metanogenesis dari awal sampai akhir: rumusan soal, penerapan pakem suhu optimum mesofilik sekitar 35 derajat Celsius pada besaran penentu dan hubungan dasar proses: metanogenesis, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian proses: metanogenesis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme proses: metanogenesis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian proses: metanogenesis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme proses: metanogenesis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada besaran penentu dan hubungan dasar proses: metanogenesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme proses: metanogenesis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme proses: metanogenesis langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme proses: metanogenesis langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme proses: metanogenesis langkah demi langkah dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme proses: metanogenesis langkah demi langkah dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan mekanisme proses: metanogenesis langkah demi langkah sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini diambil kasus yang memuat mekanisme proses: metanogenesis langkah demi langkah, lalu mekanisme proses: metanogenesis langkah demi langkah dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, mekanisme proses: metanogenesis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mekanisme proses: metanogenesis langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang proses: metanogenesis dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sejarah singkat pemahaman tentang proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah singkat pemahaman tentang proses: metanogenesis bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini diambil kasus yang memuat sejarah singkat pemahaman tentang proses: metanogenesis, lalu sejarah singkat pemahaman tentang proses: metanogenesis dikerjakan mengikuti pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan proses: metanogenesis dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme proses: metanogenesis langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme proses: metanogenesis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian teknik pengukuran yang terkait dengan proses: metanogenesis yang dapat dipertanggungjawabkan di dalam Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Setiap klaim tentang teknik pengukuran yang terkait dengan proses: metanogenesis harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada teknik pengukuran yang terkait dengan proses: metanogenesis diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan proses: metanogenesis dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud teknik pengukuran yang terkait dengan proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur teknik pengukuran yang terkait dengan proses: metanogenesis diringkas oleh pakem kelompok berikut: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini diambil kasus yang memuat teknik pengukuran yang terkait dengan proses: metanogenesis, lalu teknik pengukuran yang terkait dengan proses: metanogenesis dikerjakan mengikuti pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Keterkaitan proses: metanogenesis dengan bahasan lain di buku ini dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan proses: metanogenesis, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
+<summary><h2>Bab 9: Keseimbangan Massa, Laju Pembebanan Organik (OLR), HRT, dan SRT</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perhitungan volume aktif digester dan kapasitas beban harian.</p>
+<details>
+<summary><h3>A. Waktu Tinggal Hidraulik (HRT) dan Penentuan Volume Aktif Digester</h3></summary>
+<p><strong>Catatan:</strong> Hubungan debit umpan, HRT, volume cairan efektif, dan ruang bebas gas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung volume aktif cairan digester (V<sub>L</sub>) dan volume total tangki (V<sub>total</sub>) berdasarkan debit umpan dan target HRT.</p><h4>Poin bahasan</h4><ul><li>HRT (Hydraulic Retention Time) adalah waktu rata-rata cairan berada di reaktor.</li><li>Rentang standar: 20–40 hari untuk CSTR mesofilik tanpa resirkulasi, 12–20 hari untuk termofilik, dan 6–24 jam untuk UASB limbah cair terlarut.</li><li>Ruang bebas (headspace/freeboard) 15–25% di atas cairan menampung fluktuasi gas dan busa.</li></ul><h4>Definisi &amp; notasi</h4><p>HRT = V<sub>L</sub> ÷ Q (hari); V<sub>L</sub> = volume aktif cairan (m³), Q = debit umpan termasuk air pengencer (m³/hari).</p><h4>Rumus &amp; prosedur</h4><p>V<sub>L</sub> = Q × HRT. Volume total: V<sub>total</sub> = V<sub>L</sub> ÷ (1 − f<sub>head</sub>), dengan f<sub>head</sub> = fraksi ruang gas (0,15–0,25). Untuk mengencerkan umpan padat dari TS₀ ke TS<sub>target</sub>: Q = (M<sub>umpan</sub> × TS₀) ÷ (ρ<sub>slurry</sub> × TS<sub>target</sub>).</p><h4>Contoh &amp; latihan</h4><p>Umpan limbah organik basah 1.500 kg/hari dengan TS 18% dan densitas slurry 1.000 kg/m³ diencerkan hingga TS<sub>target</sub> 9%. Q = (1.500 × 0,18) ÷ (1.000 × 0,09) = 3,0 m³/hari; kebutuhan air pengencer 1,5 m³/hari. Pada HRT 30 hari, V<sub>L</sub> = 3,0 × 30 = 90 m³. Dengan ruang kepala 20%, V<sub>total</sub> = 90 ÷ 0,80 = 112,5 m³. Latihan: Hitung V<sub>L</sub> jika HRT dipersingkat menjadi 22 hari.</p><h4>Batas Cakupan</h4><p>Berlaku untuk desain berbasis debit; verifikasi batas konsentrasi padatan melalui OLR di Subbab 9.B.</p><h4>Keterkaitan</h4><p>Menjadi parameter awal dimensi digester di Bab 10–13.</p><h4>Kesalahan umum</h4><p>Menghitung volume cairan dari massa limbah mentah saja, tanpa air pengencer atau cairan resirkulasi.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.2, hlm. 36–39; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4, hlm. 242–246.</p>
+</details>
+<details>
+<summary><h3>B. Laju Pembebanan Organik (OLR) dan Kapasitas Maksimum Reaktor</h3></summary>
+<p><strong>Catatan:</strong> OLR mengukur masukan organik per volume reaktor harian untuk mencegah kelebihan beban.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung OLR berbasis padatan volatil atau COD dan membandingkannya dengan kapasitas maksimum reaktor.</p><h4>Poin bahasan</h4><ul><li>OLR (Organic Loading Rate) menunjukkan intensitas kerja biologis per meter kubik reaktor.</li><li>Rentang aman: 0,5–1,5 kg VS/(m³·hari) untuk digester pasif tanpa pengaduk (kubah tetap), 2,0–5,0 kg VS/(m³·hari) untuk CSTR mesofilik berpengaduk, dan 10–25 kg COD/(m³·hari) untuk UASB.</li><li>OLR berbanding terbalik dengan konsentrasi umpan dan HRT.</li></ul><h4>Definisi &amp; notasi</h4><p>OLR<sub>VS</sub> = (Q × C<sub>VS</sub>) ÷ V<sub>L</sub> = C<sub>VS</sub> ÷ HRT (kg VS/(m³·hari)); C<sub>VS</sub> = konsentrasi VS umpan (kg VS/m³). Untuk limbah cair: OLR<sub>COD</sub> = (Q × COD<sub>in</sub>) ÷ (V<sub>L</sub> × 1.000).</p><h4>Rumus &amp; prosedur</h4><p>Jika massa harian M<sub>VS</sub> (kg VS/hari) diketahui, volume minimum berbasis OLR ialah V<sub>L,OLR</sub> = M<sub>VS</sub> ÷ OLR<sub>izin</sub>. Volume desain akhir adalah nilai terbesar antara V<sub>L,HRT</sub> dan V<sub>L,OLR</sub>.</p><h4>Contoh &amp; latihan</h4><p>CSTR mengolah 4.000 kg/hari limbah dengan TS 20% dan VS = 85% TS. M<sub>VS</sub> = 4.000 × 0,20 × 0,85 = 680 kg VS/hari. Pada OLR maksimum 3,4 kg VS/(m³·hari), V<sub>L,OLR</sub> = 680 ÷ 3,4 = 200 m³. Jika debit setelah pengenceran hingga TS 10% adalah 8 m³/hari, HRT aktual = 200 ÷ 8 = 25 hari (aman, lebih dari 20 hari). Latihan: Hitung OLR baru jika VS naik menjadi 92% TS pada volume tetap 200 m³.</p><h4>Batas Cakupan</h4><p>Mengatur pembebanan organik tunak; kenaikan beban saat start-up dibahas di Subbab 9.E.</p><h4>Keterkaitan</h4><p>Berkaitan langsung dengan batas aman FOS/TAC di Bab 7.D.</p><h4>Kesalahan umum</h4><p>Substrat sangat padat, misalnya TS 25%, dengan HRT 25 hari dapat menghasilkan OLR melebihi 8 kg VS/(m³·hari) dan memicu asidifikasi.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 5.3, hlm. 112–115; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.2, hlm. 38–40.</p>
+</details>
+<details>
+<summary><h3>C. Pemisahan SRT dan HRT pada Sistem Resirkulasi dan Biofilm</h3></summary>
+<p><strong>Catatan:</strong> Pemekatan biomassa aktif memperpanjang waktu tinggal lumpur dibanding cairan.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung SRT pada sistem pengendap eksternal dan resirkulasi lumpur (anaerobic contact), serta membedakannya dari HRT.</p><h4>Poin bahasan</h4><ul><li>SRT umum adalah massa biomassa dalam reaktor dibagi laju pengeluaran biomassa harian.</li><li>Limbah cair encer (COD 2.000–5.000 mg/L) tidak ekonomis diolah dengan CSTR (SRT = HRT), tetapi sesuai untuk sistem retensi biomassa.</li><li>Rasio resirkulasi lumpur (R) memengaruhi konsentrasi biomassa reaktor (X).</li></ul><h4>Definisi &amp; notasi</h4><p>SRT = (V<sub>L</sub> × X) ÷ [(Q<sub>w</sub> × X<sub>w</sub>) + (Q<sub>e</sub> × X<sub>e</sub>)] (hari). Q<sub>w</sub> = debit lumpur berlebih (m³/hari), X<sub>w</sub> = kadar VSS lumpur buang, dan X<sub>e</sub> = kadar VSS efluen.</p><h4>Rumus &amp; prosedur</h4><p>Konsentrasi biomassa rata-rata pada sistem resirkulasi: X = (SRT ÷ HRT) × [Y·(S₀ − S) ÷ (1 + k<sub>d</sub>·SRT)]. Rasio SRT/HRT yang meningkat menaikkan kapasitas OLR tanpa memperbesar tangki.</p><h4>Contoh &amp; latihan</h4><p>Reaktor kontak anaerobik bervolume V<sub>L</sub> = 400 m³ mengolah Q = 200 m³/hari (HRT = 2 hari), dengan X = 6.000 mg VSS/L. Efluen membawa X<sub>e</sub> = 120 mg VSS/L dan Q<sub>e</sub> = 195 m³/hari; lumpur pekat dibuang dengan Q<sub>w</sub> = 5 m³/hari dan X<sub>w</sub> = 15.000 mg VSS/L. Massa biomassa = 400 × 6 = 2.400 kg VSS. Kehilangan harian = (195 × 0,12) + (5 × 15) = 23,4 + 75,0 = 98,4 kg VSS/hari. SRT = 2.400 ÷ 98,4 = 24,39 hari (12,2 kali HRT). Latihan: Hitung SRT jika X<sub>e</sub> naik menjadi 400 mg/L akibat kegagalan pengendapan.</p><h4>Batas Cakupan</h4><p>Terbatas pada SRT sistem resirkulasi mekanis; granulasi alami dibahas di Bab 13.</p><h4>Keterkaitan</h4><p>Menghubungkan batas SRT<sub>min</sub> Bab 5.C dengan rekayasa reaktor laju tinggi Bab 12 dan 13.</p><h4>Kesalahan umum</h4><p>Mengabaikan kehilangan biomassa melalui efluen (Q<sub>e</sub> × X<sub>e</sub>) saat pengendapan buruk.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1005–1010; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.2, hlm. 96–99.</p>
+</details>
+<details>
+<summary><h3>D. Neraca Massa Total, Air, dan Padatan (TS/VS) Melintasi Digester</h3></summary>
+<p><strong>Catatan:</strong> Neraca massa tertutup menghubungkan aliran masuk, gas keluar, serta residu digestat basah dan kering.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun neraca massa untuk menghitung massa dan kadar TS digestat setelah sebagian VS berubah menjadi biogas.</p><h4>Poin bahasan</h4><ul><li>Kekekalan massa: Massa<sub>umpan</sub> = Massa<sub>biogas</sub> + Massa<sub>digestat</sub>, termasuk uap air yang terbawa gas.</li><li>VS terdegradasi menjadi biogas sekitar 1,15–1,25 kg per kg VS karena air turut terpakai dalam hidrolisis.</li><li>Padatan tetap (abu) kekal: Abu<sub>keluar</sub> = Abu<sub>masuk</sub>.</li></ul><h4>Definisi &amp; notasi</h4><p>η<sub>VS</sub> = efisiensi penyisihan padatan volatil (-); ρ<sub>biogas</sub> = massa jenis biogas kering (kg/Nm³), dihitung dengan y<sub>CH4</sub> × 0,717 + (1 − y<sub>CH4</sub>) × 1,977.</p><h4>Rumus &amp; prosedur</h4><p>Massa VS keluar = M<sub>VS,in</sub> × (1 − η<sub>VS</sub>). Massa abu keluar = M<sub>TS,in</sub> − M<sub>VS,in</sub>. Massa TS keluar = massa VS keluar + massa abu keluar. Massa digestat basah = massa umpan basah − massa biogas terproduksi.</p><h4>Contoh &amp; latihan</h4><p>Slurry 5.000 kg/hari masuk dengan TS 10% (500 kg TS) dan VS 80% TS (400 kg VS, 100 kg abu). Efisiensi penyisihan VS η<sub>VS</sub> = 60%; produksi biogas 200 Nm³/hari dengan 60% CH₄ dan 40% CO₂. Massa jenis biogas = (0,60 × 0,717) + (0,40 × 1,977) = 0,430 + 0,791 = 1,221 kg/Nm³. Massa biogas = 200 × 1,221 = 244,2 kg/hari. Massa digestat = 5.000 − 244,2 = 4.755,8 kg/hari. Sisa VS = 400 × (1 − 0,60) = 160 kg; TS keluar = 160 + 100 = 260 kg, sehingga TS digestat = 260 ÷ 4.755,8 = 5,47%. Latihan: Hitung persentase reduksi TS sistem tersebut.</p><h4>Batas Cakupan</h4><p>Neraca makro; pemisahan mekanis padatan-cairan digestat dan hara N-P-K dibahas di Bab 17.</p><h4>Keterkaitan</h4><p>Menjadi acuan logistik penyimpanan dan pengangkutan pupuk digestat di Bab 17.</p><h4>Kesalahan umum</h4><p>Menganggap massa digestat basah sama dengan massa umpan dan mengabaikan gas keluar (sekitar 1,2 kg/Nm³).</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4, hlm. 247–252; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.2, hlm. 155–160.</p>
+</details>
+<details>
+<summary><h3>E. Prosedur Inokulasi, Start-Up Bertahap, dan Peningkatan Beban</h3></summary>
+<p><strong>Catatan:</strong> Jadwal aman mengaktifkan digester baru, dari pengisian awal hingga OLR desain penuh.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun protokol start-up reaktor anaerobik: uji kebocoran, pembersihan oksigen (purging), inokulasi, dan kenaikan beban.</p><h4>Poin bahasan</h4><ul><li>Inokulum awal ideal 20–50% volume aktif cairan, dari digester aktif sejenis.</li><li>Buang udara dengan N₂ purging atau buang biogas awal yang masih mengandung O₂ untuk mencegah campuran ledak CH₄ 5–15% di udara.</li><li>Mulai pada OLR 0,3–0,5 kg VS/(m³·hari); naikkan maksimal 20–25% per minggu hanya jika FOS/TAC &lt; 0,35.</li></ul><h4>Definisi &amp; notasi</h4><p>Laju kenaikan beban (ΔOLR) adalah pertambahan massa umpan harian per periode stabilisasi. Tanpa inokulum cukup, adaptasi awal memerlukan 4–8 minggu.</p><h4>Rumus &amp; prosedur</h4><p>Jika OLR awal = OLR₀ dan faktor kenaikan mingguan = (1 + r), jumlah minggu menuju OLR<sub>desain</sub> ialah n = ln(OLR<sub>desain</sub> ÷ OLR₀) ÷ ln(1 + r). Syarat kenaikan: pH 6,8–7,4 dan FOS/TAC ≤ 0,35.</p><h4>Contoh &amp; latihan</h4><p>CSTR 100 m³ memiliki target OLR<sub>desain</sub> = 3,0 kg VS/(m³·hari). Start-up dimulai pada OLR₀ = 0,5 kg VS/(m³·hari), dengan kenaikan 25% per minggu (r = 0,25) jika FOS/TAC di bawah 0,35. Jumlah minggu = ln(3,0 ÷ 0,5) ÷ ln(1,25) = ln(6) ÷ ln(1,25) = 1,7918 ÷ 0,2231 = 8,03 minggu (sekitar 8 minggu atau 56 hari). Latihan: Hitung waktu start-up jika kenaikan dibatasi 15% per minggu untuk substrat berlemak tinggi.</p><h4>Batas Cakupan</h4><p>Start-up biologis; inspeksi struktur sipil dan uji tekan mekanis dibahas di Bab 10 dan 18.</p><h4>Keterkaitan</h4><p>Mengintegrasikan FOS/TAC (Bab 7.D) dan OLR (Bab 9.B) dalam komisioning pabrik.</p><h4>Kesalahan umum</h4><p>Mengisi digester baru dengan substrat segar tanpa inokulum lalu menutupnya rapat berisiko menyebabkan asidifikasi berat (pH < 5,0) dan kegagalan produksi gas mudah terbakar.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 15, hlm. 123–130; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 4.1, hlm. 53–56.</p>
+</details>
+<details>
+<summary><h3>F. Evaluasi Kinerja Volumetrik: Laju Produksi Gas Spesifik (GPR) dan Reduksi VS</h3></summary>
+<p><strong>Catatan:</strong> Produksi biogas per volume reaktor per hari mengukur efisiensi pemanfaatan ruang tangki.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung Laju Produksi Gas Volumetrik (GPR) dan menghubungkannya dengan OLR serta hasil gas spesifik substrat.</p><h4>Poin bahasan</h4><ul><li>GPR (Gas Production Rate) menunjukkan produktivitas tangki per hari (Nm³/(m³·hari)).</li><li>Rentang tipikal: 0,3–0,6 Nm³/(m³·hari) untuk kubah tetap tanpa pemanas, 1,2–2,5 untuk CSTR industri, dan 3,0–6,0 untuk UASB.</li><li>Jika OLR naik tetapi GPR tidak meningkat proporsional, efisiensi konversi menurun.</li></ul><h4>Definisi &amp; notasi</h4><p>GPR = Q<sub>biogas</sub> ÷ V<sub>L</sub> (Nm³ biogas/(m³ reaktor·hari)). SGP (Specific Gas Production) = Q<sub>biogas</sub> ÷ M<sub>VS,in</sub> (Nm³/kg VS masuk).</p><h4>Rumus &amp; prosedur</h4><p>GPR = OLR × SGP. Jika data abu tersedia, penyisihan VS dihitung dengan pendekatan Van Kleeck: η<sub>VS</sub> (%) = {[(%VS<sub>in</sub> − %VS<sub>out</sub>)] ÷ [%VS<sub>in</sub> × (1 − %VS<sub>out</sub>)]} × 100%, dengan %VS sebagai fraksi desimal terhadap TS.</p><h4>Contoh &amp; latihan</h4><p>CSTR 500 m³ beroperasi pada OLR = 3,2 kg VS/(m³·hari), dengan SGP terukur 0,55 Nm³ biogas/kg VS. GPR = 3,2 × 0,55 = 1,76 Nm³/(m³·hari); total gas = 880 Nm³/hari. Jika %VS<sub>in</sub> = 0,85 TS dan %VS<sub>out</sub> = 0,68 TS, reduksi VS Van Kleeck = (0,85 − 0,68) ÷ [0,85 × (1 − 0,68)] = 0,17 ÷ 0,272 = 62,5%. Latihan: Hitung GPR baru jika OLR turun menjadi 2,5 kg VS/(m³·hari).</p><h4>Batas Cakupan</h4><p>Produktivitas volumetrik; analisis ekonomi modal per m³ tangki dibahas di Bab 18.D.</p><h4>Keterkaitan</h4><p>Menggabungkan OLR (Bab 9.B) dan neraca massa (Bab 9.D) sebagai metrik pemantauan kinerja harian.</p><h4>Kesalahan umum</h4><p>Menghitung penyisihan VS dengan selisih sederhana (%VS<sub>in</sub> − %VS<sub>out</sub>) ÷ %VS<sub>in</sub>, tanpa koreksi pengayaan abu melalui rumus Van Kleeck.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 14, hlm. 1518–1521; 2) Wellinger, A., et al. (2013), The Biogas Handbook, Woodhead Publishing, ISBN 978-0-85709-498-8, Bab 7.2, hlm. 155–157.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: proses: metanogenesis pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian proses: metanogenesis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar proses: metanogenesis; Bukti, data, dan contoh pendukung proses: metanogenesis; Salah tafsir yang lazim mengenai proses: metanogenesis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: proses: metanogenesis pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian proses: metanogenesis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian proses: metanogenesis dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Studi kasus: proses: metanogenesis pada sistem nyata. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian proses: metanogenesis dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian proses: metanogenesis dalam studi kasus: proses: metanogenesis pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian proses: metanogenesis dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: proses: metanogenesis pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pengertian proses: metanogenesis dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pengertian proses: metanogenesis dan kedudukannya dalam bab ini yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Studi kasus: proses: metanogenesis pada sistem nyata. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: proses: metanogenesis pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian proses: metanogenesis dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Studi kasus: proses: metanogenesis pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Studi kasus: proses: metanogenesis pada sistem nyata dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar proses: metanogenesis sebagai bagian utuh dari Studi kasus: proses: metanogenesis pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: proses: metanogenesis pada sistem nyata</li>
-    <li>Pokok hubungan dasar proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud besaran penentu dan hubungan dasar proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar proses: metanogenesis bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besaran penentu dan hubungan dasar proses: metanogenesis dari awal sampai akhir: rumusan soal, penerapan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 pada besaran penentu dan hubungan dasar proses: metanogenesis, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: proses: metanogenesis pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian proses: metanogenesis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian proses: metanogenesis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Studi kasus: proses: metanogenesis pada sistem nyata di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada besaran penentu dan hubungan dasar proses: metanogenesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Studi kasus: proses: metanogenesis pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukti, data, dan contoh pendukung proses: metanogenesis secara tepat dalam rangkaian Studi kasus: proses: metanogenesis pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada bukti, data, dan contoh pendukung proses: metanogenesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: proses: metanogenesis pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud bukti, data, dan contoh pendukung proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada bukti, data, dan contoh pendukung proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung proses: metanogenesis yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Studi kasus: proses: metanogenesis pada sistem nyata. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: proses: metanogenesis pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian salah tafsir yang lazim mengenai proses: metanogenesis yang dapat dipertanggungjawabkan di dalam Studi kasus: proses: metanogenesis pada sistem nyata. Setiap klaim tentang salah tafsir yang lazim mengenai proses: metanogenesis harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada salah tafsir yang lazim mengenai proses: metanogenesis diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai proses: metanogenesis dalam studi kasus: proses: metanogenesis pada sistem nyata</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tafsir yang lazim mengenai proses: metanogenesis, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: proses: metanogenesis pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai proses: metanogenesis bertumpu pada pakem kelompok ini: pH optimum fermentasi anaerob 6,4 sampai 7,9. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Studi kasus: proses: metanogenesis pada sistem nyata diambil kasus yang memuat salah tafsir yang lazim mengenai proses: metanogenesis, lalu salah tafsir yang lazim mengenai proses: metanogenesis dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: proses: metanogenesis pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung proses: metanogenesis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Studi kasus: proses: metanogenesis pada sistem nyata. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang proses: metanogenesis dalam studi kasus: proses: metanogenesis pada sistem nyata</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang proses: metanogenesis, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: proses: metanogenesis pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah singkat pemahaman tentang proses: metanogenesis bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang proses: metanogenesis secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Studi kasus: proses: metanogenesis pada sistem nyata dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang proses: metanogenesis telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: proses: metanogenesis pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian teknik pengukuran yang terkait dengan proses: metanogenesis yang dapat dipertanggungjawabkan di dalam Studi kasus: proses: metanogenesis pada sistem nyata. Setiap klaim tentang teknik pengukuran yang terkait dengan proses: metanogenesis harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada teknik pengukuran yang terkait dengan proses: metanogenesis diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan proses: metanogenesis dalam studi kasus: proses: metanogenesis pada sistem nyata</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud teknik pengukuran yang terkait dengan proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada teknik pengukuran yang terkait dengan proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan proses: metanogenesis secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Studi kasus: proses: metanogenesis pada sistem nyata dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan proses: metanogenesis telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: proses: metanogenesis pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Studi kasus: proses: metanogenesis pada sistem nyata. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada teknik pengukuran yang terkait dengan proses: metanogenesis ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
+<summary><h2>Bab 10: Rekayasa Digester Skala Rumah Tangga dan Komunitas: Tipe Kubah Tetap (Fixed Dome)</h2></summary>
+<p><strong>Catatan:</strong> Hidrolika, geometri bata atau beton, penyegelan gas, dan SNI digester kubah tetap.</p>
+<details>
+<summary><h3>A. Prinsip Kerja Hidrolika Kubah Tetap dan Tangki Kompensasi</h3></summary>
+<p><strong>Catatan:</strong> Gas bertekanan variabel disimpan dengan memindahkan cairan antara reaktor dan bak ekspansi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menjelaskan tekanan hidrostatik digester kubah tetap (model Tiongkok/Deenbandhu/SNI 7826) dan menghitung tekanan gas maksimum.</p><h4>Poin bahasan</h4><ul><li>Tanpa komponen logam bergerak, biogas terkumpul di puncak kubah dan mendorong slurry ke tangki kompensasi (expansion chamber).</li><li>Tekanan gas berubah 0–80–120 mbar (80–120 cm kolom air), bergantung pada volume tersimpan.</li><li>Saat gas digunakan, slurry kembali ke kubah dan menimbulkan pengadukan hidrolik alami.</li></ul><h4>Definisi &amp; notasi</h4><p>P<sub>gas</sub> = tekanan ukur biogas (Pa atau cm H₂O); Δh = selisih tinggi permukaan cairan di tangki kompensasi dan digester (m).</p><h4>Rumus &amp; prosedur</h4><p>Tekanan setara kolom cairan: P<sub>gas</sub> = ρ<sub>slurry</sub> × g × Δh. Dengan ρ<sub>slurry</sub> ≈ 1.020 kg/m³ dan g = 9,81 m/s², beda tinggi 1 m menghasilkan tekanan ~10,0 kPa (100 mbar).</p><h4>Contoh &amp; latihan</h4><p>Saat ruang gas penuh, slurry turun dan beda tinggi mencapai Δh = 0,85 m. Tekanan puncak kubah = 1.020 × 9,81 × 0,85 = 8.505 Pa = 85,05 mbar (8,51 kPa). Latihan: Tentukan Δh maksimum jika kompor biogas dan segel air pengaman dirancang untuk batas tekanan 100 mbar.</p><h4>Batas Cakupan</h4><p>Hidrolika penyimpanan gas; geometri kubah dan tangki kompensasi dibahas di Subbab 10.B.</p><h4>Keterkaitan</h4><p>Menjadi dasar perbandingan dengan tekanan konstan digester drum terapung di Bab 11.</p><h4>Kesalahan umum</h4><p>Bibir pelimpah terlalu rendah membuat slurry meluap ke saluran efluen sebelum tekanan operasi tercapai.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.1, hlm. 31–33; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.1, hlm. 253–257.</p>
+</details>
+<details>
+<summary><h3>B. Perhitungan Geometri Kubah, Ruang Penyimpan Gas, dan Bak Ekspansi</h3></summary>
+<p><strong>Catatan:</strong> Menghitung jari-jari kubah hemisfer/elipsoid dan menyesuaikan volume gas dengan bak kompensasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung dimensi digester, volume kubah penyimpan gas (V<sub>g</sub>), serta luas dan tinggi bak kompensasi menurut konsumsi harian.</p><h4>Poin bahasan</h4><ul><li>Zona kubah tetap terdiri atas ruang bebas puncak (5–10% total), ruang penyimpanan gas aktif (V<sub>g</sub>), dan ruang aktif pencernaan cairan (V<sub>L</sub>).</li><li>Volume efektif bak antara level minimum dan pelimpah harus ≥ volume gas aktif (V<sub>komp</sub> ≥ V<sub>g</sub>).</li><li>Volume kubah tetap rumah tangga standar menurut SNI 7826: 4, 6, 8, 10 m³.</li></ul><h4>Definisi &amp; notasi</h4><p>Pada tangki silinder bertutup tembereng bola: R = jari-jari dalam (m); H<sub>sil</sub> = tinggi dinding silinder (m); h<sub>kubah</sub> = tinggi tembereng kubah (m).</p><h4>Rumus &amp; prosedur</h4><p>Volume tembereng bola: V<sub>kubah</sub> = (π × h<sub>kubah</sub> ÷ 6) × (3R² + h<sub>kubah</sub>²). Volume silinder: V<sub>sil</sub> = π × R² × H<sub>sil</sub>. Untuk penggunaan memasak 2–3 kali sehari, tetapkan volume gas efektif 50–60% produksi harian rata-rata.</p><h4>Contoh &amp; latihan</h4><p>Untuk R = 1,40 m, H<sub>sil</sub> = 1,20 m, dan h<sub>kubah</sub> = 0,70 m, V<sub>sil</sub> = π × 1,40² × 1,20 = 7,389 m³. V<sub>kubah</sub> = (π × 0,70 ÷ 6) × (3 × 1,40² + 0,70²) = 0,3665 × (5,88 + 0,49) = 2,335 m³. Total struktur = 9,724 m³. Jika V<sub>g</sub> = 1,80 m³ dan beda tinggi kerja bak 0,75 m, luas penampang minimum = 1,80 ÷ 0,75 = 2,40 m². Latihan: Hitung panjang bak persegi panjang jika lebarnya 1,20 m.</p><h4>Batas Cakupan</h4><p>Geometri ruang dalam; ketebalan dinding dan pembesian dibahas di Subbab 10.C.</p><h4>Keterkaitan</h4><p>Menerapkan volume aktif V<sub>L</sub> dari Bab 9.A pada geometri bangunan sipil.</p><h4>Kesalahan umum</h4><p>Bak terlalu dalam dan sempit dapat membuat Δh melampaui batas aman tarik kubah bata dan memicu retak rambut.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.1, hlm. 32–33; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.1, hlm. 254–256.</p>
+</details>
+<details>
+<summary><h3>C. Konstruksi Sipil Bawah Tanah, Pipa Inlet-Outlet, dan Manajemen Muka Air Tanah</h3></summary>
+<p><strong>Catatan:</strong> Membahas galian, fondasi ant mengapung, kemiringan pipa umpan, dan kubah bata/beton cor.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang diameter minimum dan kemiringan pipa inlet serta mengurangi gaya angkat hidrostatik (buoyancy) di lahan bermuka air tanah tinggi.</p><h4>Poin bahasan</h4><ul><li>Pipa inlet lurus PVC/HDPE berdiameter minimum 110–160 mm, miring 45–60° ke dasar zona aktif, tanpa lekukan 90° tajam.</li><li>Pipa outlet/terowongan ke tangki kompensasi berukuran ≥ 60 × 60 cm untuk mencegah sumbatan dan memudahkan pengurasan.</li><li>Pemasangan bawah tanah memberi isolasi termal; timbunan padat menahan tekanan gas di atas kubah.</li></ul><h4>Definisi &amp; notasi</h4><p>Gaya angkat hidrostatik (F<sub>b</sub>) terjadi saat air tanah mendorong digester kosong ke atas: F<sub>b</sub> = ρ<sub>air</sub> × g × V<sub>terendam</sub>.</p><h4>Rumus &amp; prosedur</h4><p>Stabilitas tangki kosong mensyaratkan W<sub>struktur</sub> + W<sub>tanah_atas</sub> ≥ 1,25 × F<sub>b</sub>. Jika tidak terpenuhi, gunakan katup pelepas air tanah sementara atau pemberat pelat dasar (apron slab).</p><h4>Contoh &amp; latihan</h4><p>Digester dengan volume luar terendam 12 m³ dalam tanah jenuh (ρ<sub>air</sub> = 1.000 kg/m³) mengalami gaya angkat saat kosong = 1.000 × 9,81 × 12 = 117,72 kN (setara 12 ton gaya). Jika berat beton dan bata hanya 9,5 ton, tangki dapat terangkat dan retak. Tanah timbun pemadat minimal = 1,25 × 12 − 9,5 = 5,5 ton di atas bahu kubah, atau air tanah harus dikuras saat pengosongan. Latihan: Tentukan kedalaman ujung pipa inlet dan outlet terhadap level cairan minimum agar gas tidak bocor lewat pipa.</p><h4>Batas Cakupan</h4><p>Fokus pada struktur kubah tetap; pelapisan kedap gas dibahas di Subbab 10.D.</p><h4>Keterkaitan</h4><p>Integritas struktur mendukung keselamatan kebocoran di Bab 18.</p><h4>Kesalahan umum</h4><p>Ujung inlet di atas muka cairan minimum menyebabkan biogas keluar melalui saluran umpan.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.1, hlm. 32–34; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 4.2, hlm. 98–105.</p>
+</details>
+<details>
+<summary><h3>D. Teknik Plesteran Berlapis Kedap Gas dan Uji Kebocoran Tekanan (Manometer)</h3></summary>
+<p><strong>Catatan:</strong> Membahas plesteran penahan difusi metana dan uji tekan udara serta asap sebelum komisioning.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan spesifikasi plesteran kedap gas dan menguji kebocoran lewat penurunan tekanan manometer kolom air.</p><h4>Poin bahasan</h4><ul><li>Beton dan bata tanpa plester kedap berpori terhadap CH₄ bertekanan 80–100 mbar.</li><li>Plesteran 5 lapis ala Tiongkok/SNI mencakup acian semen murni, mortar pasir halus 1:2, serta aditif kedap air/lateks akrilik atau cat epoksi aman-pangan.</li><li>Pompa udara hingga 100–120 mbar (100–120 cm H₂O), stabilkan suhu 1 jam, lalu pantau tekanan selama 24 jam.</li></ul><h4>Definisi &amp; notasi</h4><p>Uji kedap gas lulus jika penurunan setelah koreksi suhu maksimum 2–3 cm kolom air (2–3 mbar) dalam 24 jam.</p><h4>Rumus &amp; prosedur</h4><p>Estimasi kebocoran pada volume uji tetap: ΔV<sub>bocor</sub> = V<sub>g</sub> × (ΔP ÷ P<sub>atm</sub>), dengan P<sub>atm</sub> ≈ 1.013 mbar. Koreksi suhu: P<sub>2,kor</sub> = P₂ × (T<sub>1,K</sub> ÷ T<sub>2,K</sub>).</p><h4>Contoh &amp; latihan</h4><p>Untuk V<sub>g</sub> = 2,5 m³, tekanan awal P₁ = 1.013 + 100 = 1.113 mbar pada 28 °C = 301,15 K. Setelah 24 jam pada suhu sama, manometer turun dari 100 menjadi 82 cm H₂O (ΔP = 18 mbar). Kebocoran = 2,5 × (18 ÷ 1.013) = 0,044 m³/hari (44 liter/hari; GAGAL, cari kebocoran dengan air sabun atau asap). Latihan: Hitung penurunan tekanan maksimum dalam cm H₂O agar kebocoran di bawah 5 liter/hari pada V<sub>g</sub> = 2,5 m³.</p><h4>Batas Cakupan</h4><p>Fokus pada penyegelan dan pengujian kubah; pipa distribusi dibahas di Bab 18.</p><h4>Keterkaitan</h4><p>Uji wajib dilakukan sebelum digester diisi air dan inokulum saat start-up (Bab 9.E).</p><h4>Kesalahan umum</h4><p>Menguji sebelum plester kering sempurna (curing kurang dari 7 hari) atau membiarkan sambungan pipa gas di puncak kubah (turret) tidak tersegel.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 4.1, hlm. 53–54; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.1, hlm. 256–257.</p>
+</details>
+<details>
+<summary><h3>E. Digester Kubah Tetap Fiberglass/HDPE Pracetak dan Perawatan Berkala</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan kubah bata/beton cor dengan unit fiberglass pracetak serta membahas pengurasan sedimen.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengevaluasi kubah pracetak FRP/HDPE dibanding bata dan menyusun jadwal pengurasan lumpur serta kerak.</p><h4>Poin bahasan</h4><ul><li>Kubah pracetak FRP (Fiber-Reinforced Plastic) cepat dipasang (1–2 hari) dan kedap gas dari pabrik, tetapi mahal diangkut serta berisiko retak jika timbunan tidak rata.</li><li>Pecahkan kerak apung (scum) dan kuras endapan pasir/lumpur mati setiap 2–5 tahun.</li><li>Sebelum pekerja masuk untuk pengosongan, lakukan ventilasi paksa total untuk mencegah keracunan H₂S dan asfiksia CO₂.</li></ul><h4>Definisi &amp; notasi</h4><p>Lapisan mati (dead zone) adalah volume berisi pasir atau kantong stagnan yang memperpendek HRT efektif: HRT<sub>eff</sub> = HRT<sub>desain</sub> × (1 − f<sub>dead</sub>).</p><h4>Rumus &amp; prosedur</h4><p>Jika sedimen pasir dan padatan inert bertambah sebesar r<sub>sed</sub> (m³/tahun), waktu maksimum antar-pengurasan agar f<sub>dead</sub> ≤ 0,15 adalah t<sub>kuras</sub> = (0,15 × V<sub>L</sub>) ÷ r<sub>sed</sub>.</p><h4>Contoh &amp; latihan</h4><p>Digester dengan V<sub>L</sub> = 8,0 m³ menerima sedimen pasir/inert sebesar r<sub>sed</sub> = 0,30 m³/tahun. Batas zona mati 15% = 0,15 × 8,0 = 1,20 m³. Interval pengurasan = 1,20 ÷ 0,30 = 4,0 tahun. Latihan: Hitung penurunan HRT efektif pada tahun ke-4 jika HRT desain 30 hari.</p><h4>Batas Cakupan</h4><p>Kubah tetap dan perawatannya; drum terapung serta digester tubular dibahas di Bab 11.</p><h4>Keterkaitan</h4><p>Menutup bahasan kubah tetap dan mengaitkan perawatan dengan inspeksi keselamatan ruang terbatas di Bab 18.</p><h4>Kesalahan umum</h4><p>Masuk ke kubah kosong untuk membersihkan kerak tanpa udara segar dan pengukuran O₂/H₂S; tindakan ini dapat berakibat fatal.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.1 &amp; 4.2, hlm. 33–34, 57–60; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 4.2, hlm. 105–109.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait proses: metanogenesis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar proses: metanogenesis; Mekanisme proses: metanogenesis langkah demi langkah; Bukti, data, dan contoh pendukung proses: metanogenesis; Penerapan proses: metanogenesis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait proses: metanogenesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan besaran penentu dan hubungan dasar proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Teknik analisis terkait proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok besaran penentu dan hubungan dasar proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Pokok hubungan dasar proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud besaran penentu dan hubungan dasar proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan besaran penentu dan hubungan dasar proses: metanogenesis sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh besaran penentu dan hubungan dasar proses: metanogenesis yang dibangun di atas pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dengan angka dan keadaan yang dekat ke persoalan nyata pada Teknik analisis terkait proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait proses: metanogenesis. Ruang subbab berikutnya ("Mekanisme proses: metanogenesis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar proses: metanogenesis meletakkan bekal bagi seluruh rangkaian Teknik analisis terkait proses: metanogenesis. Ke depan, hasilnya diteruskan ke "Mekanisme proses: metanogenesis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Teknik analisis terkait proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada besaran penentu dan hubungan dasar proses: metanogenesis karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme proses: metanogenesis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme proses: metanogenesis langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Teknik analisis terkait proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme proses: metanogenesis langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme proses: metanogenesis langkah demi langkah dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud mekanisme proses: metanogenesis langkah demi langkah dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme proses: metanogenesis langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme proses: metanogenesis langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Teknik analisis terkait proses: metanogenesis dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme proses: metanogenesis langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") dan subbab berikutnya ("Bukti, data, dan contoh pendukung proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, mekanisme proses: metanogenesis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme proses: metanogenesis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukti, data, dan contoh pendukung proses: metanogenesis secara tepat dalam rangkaian Teknik analisis terkait proses: metanogenesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada bukti, data, dan contoh pendukung proses: metanogenesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud bukti, data, dan contoh pendukung proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada bukti, data, dan contoh pendukung proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung proses: metanogenesis yang dibangun di atas pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dengan angka dan keadaan yang dekat ke persoalan nyata pada Teknik analisis terkait proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait proses: metanogenesis. Ruang subbab sebelumnya ("Mekanisme proses: metanogenesis langkah demi langkah") dan subbab berikutnya ("Penerapan proses: metanogenesis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme proses: metanogenesis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan proses: metanogenesis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan proses: metanogenesis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian penerapan proses: metanogenesis pada kasus nyata yang dapat dipertanggungjawabkan di dalam Teknik analisis terkait proses: metanogenesis. Setiap klaim tentang penerapan proses: metanogenesis pada kasus nyata harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada penerapan proses: metanogenesis pada kasus nyata diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan proses: metanogenesis pada kasus nyata dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan proses: metanogenesis pada kasus nyata dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Teknik analisis terkait proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada penerapan proses: metanogenesis pada kasus nyata dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh penerapan proses: metanogenesis pada kasus nyata secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Teknik analisis terkait proses: metanogenesis dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada penerapan proses: metanogenesis pada kasus nyata telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait proses: metanogenesis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung proses: metanogenesis") dan subbab berikutnya ("Batas keabsahan dan kegagalan model proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, penerapan proses: metanogenesis pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penerapan proses: metanogenesis pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai batas keabsahan dan kegagalan model proses: metanogenesis sebagai bagian utuh dari Teknik analisis terkait proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada batas keabsahan dan kegagalan model proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Pokok kegagalan model proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas keabsahan dan kegagalan model proses: metanogenesis sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Teknik analisis terkait proses: metanogenesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur batas keabsahan dan kegagalan model proses: metanogenesis diringkas oleh pakem kelompok berikut: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh batas keabsahan dan kegagalan model proses: metanogenesis yang dibangun di atas pakem pH optimum fermentasi anaerob 6,4 sampai 7,9, dengan angka dan keadaan yang dekat ke persoalan nyata pada Teknik analisis terkait proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan proses: metanogenesis pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan proses: metanogenesis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Teknik analisis terkait proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas keabsahan dan kegagalan model proses: metanogenesis, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam proses: metanogenesis yang dapat dipertanggungjawabkan di dalam Teknik analisis terkait proses: metanogenesis. Setiap klaim tentang perbandingan dengan pendekatan lain dalam proses: metanogenesis harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam proses: metanogenesis diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam proses: metanogenesis dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan dengan pendekatan lain dalam proses: metanogenesis sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Teknik analisis terkait proses: metanogenesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan dengan pendekatan lain dalam proses: metanogenesis bertumpu pada pakem kelompok ini: pH optimum fermentasi anaerob 6,4 sampai 7,9. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam proses: metanogenesis dari awal sampai akhir: rumusan soal, penerapan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 pada perbandingan dengan pendekatan lain dalam proses: metanogenesis, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model proses: metanogenesis") dan subbab berikutnya ("Sintesis sementara mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Teknik analisis terkait proses: metanogenesis dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai sintesis sementara mengenai proses: metanogenesis sebagai bagian utuh dari Teknik analisis terkait proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sintesis sementara mengenai proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai proses: metanogenesis dalam teknik analisis terkait proses: metanogenesis</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis sementara mengenai proses: metanogenesis dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Teknik analisis terkait proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur sintesis sementara mengenai proses: metanogenesis diringkas oleh pakem kelompok berikut: pH optimum fermentasi anaerob 6,4 sampai 7,9. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Teknik analisis terkait proses: metanogenesis diambil kasus yang memuat sintesis sementara mengenai proses: metanogenesis, lalu sintesis sementara mengenai proses: metanogenesis dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Teknik analisis terkait proses: metanogenesis. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Teknik analisis terkait proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 11: Rekayasa Digester Tipe Drum Terapung (Floating Drum) dan Aliran Sumbat (Plug-Flow)</h2></summary>
+<p><strong>Catatan:</strong> Rekayasa penyimpan gas KVIC bertekanan konstan serta reaktor aliran sumbat dan tubular polietilena.</p>
+<details>
+<summary><h3>A. Mekanika Drum Terapung (Model KVIC) dan Tekanan Gas Konstan</h3></summary>
+<p><strong>Catatan:</strong> Menghitung tekanan gas seragam dari berat drum terapung dan segel air.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung tekanan keluaran konstan dari massa drum dan merancang dimensi silinder pemandu vertikal.</p><h4>Poin bahasan</h4><ul><li>Sumur pencerna bawah tanah dan drum logam/FRP penampung gas berfungsi terpisah; drum bergerak bebas di atas slurry atau jaket air.</li><li>Tekanan stabil (10–25 mbar) mendukung nyala kompor dan lampu gas tanpa regulator kompleks.</li><li>Pipa pemandu pusat (central guide frame) mencegah drum miring atau macet oleh kerak apung.</li></ul><h4>Definisi &amp; notasi</h4><p>M<sub>drum</sub> = massa drum + pemberat (kg); D<sub>drum</sub> = diameter dalam drum (m); A<sub>drum</sub> = π × D<sub>drum</sub>² ÷ 4 (m²).</p><h4>Rumus &amp; prosedur</h4><p>Tekanan ukur biogas: P<sub>gas</sub> = (M<sub>drum</sub> × g) ÷ A<sub>drum</sub> (Pa). Kapasitas simpan gas aktif = A<sub>drum</sub> × h<sub>angkat</sub>; h<sub>angkat</sub> adalah langkah naik maksimum drum (m).</p><h4>Contoh &amp; latihan</h4><p>Drum berdiameter D<sub>drum</sub> = 1,80 m memiliki luas A<sub>drum</sub> = 2,545 m² dan massa 320 kg. Tekanan = (320 × 9,81) ÷ 2,545 = 1.233,5 Pa = 12,34 mbar (12,3 cm H₂O). Untuk langkah naik 1,10 m, kapasitas = 2,545 × 1,10 = 2,80 m³. Latihan: Hitung massa pemberat tambahan agar tekanan mencapai 18 mbar.</p><h4>Batas Cakupan</h4><p>Mekanika drum terapung basah; drum gas eksternal terpisah (gasometer) dibahas di Bab 17.</p><h4>Keterkaitan</h4><p>Menjadi pembanding tekanan fluktuatif kubah tetap pada Bab 10.A.</p><h4>Kesalahan umum</h4><p>Celah dinding sumur dan bibir drum yang terlalu lebar membuat gas menggelembung keluar melalui pinggiran slurry.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.2, hlm. 34–35; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.1, hlm. 257–259.</p>
+</details>
+<details>
+<summary><h3>B. Pencegahan Korosi Drum Logam dan Penggunaan Material Alternatif FRP/HDPE</h3></summary>
+<p><strong>Catatan:</strong> Mengevaluasi ketahanan penyimpan gas terhadap H₂S dan kelembapan jenuh.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih pelapis antikorosi untuk drum baja karbon serta membandingkan biaya daur hidupnya dengan drum FRP atau HDPE.</p><h4>Poin bahasan</h4><ul><li>Korosi elektrokimia terjadi di batas gas-cair akibat kondensat asam sulfida dan jejak oksigen.</li><li>Proteksi baja: sandblasting SA 2.5, primer kaya seng, lalu dua lapis epoksi bituminus/tar batubara (ketebalan DFT ≥ 250 μm).</li><li>Jaket segel air terpisah (water-jacket) dapat memperpanjang umur drum dari 5 menjadi lebih dari 15 tahun.</li></ul><h4>Definisi &amp; notasi</h4><p>DFT (Dry Film Thickness) ialah ketebalan cat kering (μm). Laju korosi baja tanpa pelindung dalam biogas basah dapat mencapai 0,3–0,8 mm/tahun.</p><h4>Rumus &amp; prosedur</h4><p>Umur teknis pelat: t<sub>korosi</sub> = (δ<sub>awal</sub> − δ<sub>min</sub>) ÷ r<sub>korosi</sub>, dengan δ = ketebalan pelat (mm) dan r<sub>korosi</sub> = laju penipisan (mm/tahun). Inspeksi lapisan dilakukan tiap 2 tahun.</p><h4>Contoh &amp; latihan</h4><p>Drum baja setebal awal 2,5 mm, batas aman minimum 1,0 mm, mengalami korosi 0,25 mm/tahun pada leher akibat lapisan epoksi terkelupas. Sisa umur = (2,5 − 1,0) ÷ 0,25 = 6,0 tahun sebelum berlubang. Latihan: Bandingkan biaya tahunan drum baja (umur 8 tahun, Rp 9 juta) dengan drum FRP (umur 20 tahun, Rp 15 juta).</p><h4>Batas Cakupan</h4><p>Fokus pada material drum penyimpan; korosi mesin pembangkit dibahas di Bab 17.</p><h4>Keterkaitan</h4><p>Menghubungkan risiko korosi H₂S dari Bab 8.D dengan perawatan fisik reaktor.</p><h4>Kesalahan umum</h4><p>Cat minyak konvensional di bagian dalam drum mudah melunak akibat uap air dan H₂S dalam beberapa bulan.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.2, hlm. 35; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 4.2, hlm. 109–112.</p>
+</details>
+<details>
+<summary><h3>C. Prinsip Aliran Sumbat (Plug-Flow) dan Reaktor Tubular Polietilena</h3></summary>
+<p><strong>Catatan:</strong> Mengkaji hidrodinamika tanpa pencampuran balik aksial pada digester kanal memanjang dan kantong tubular.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang parit penopang, rasio panjang terhadap diameter (L/D), serta volume cairan dan ruang gas digester tubular plastik (model Taiwan/Costa Rica).</p><h4>Poin bahasan</h4><ul><li>Aliran sumbat ideal (bilangan Peclet tinggi) menurunkan konsentrasi substrat dan VFA bertahap dari inlet ke outlet.</li><li>Minimnya hubungan pendek (short-circuiting) mendukung higienisasi alami dibanding CSTR.</li><li>Kantong tubular memakai polietilena (LDPE/HDPE) setebal 0,8–1,5 mm atau geomembran PVC/EPDM tahan UV dalam parit trapesium.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio aspek L/D<sub>eq</sub> umumnya 5:1–10:1. Fraksi cairan (f<sub>L</sub>) dalam tabung silinder sekitar 70–75%; ruang gas di bagian lengkung atas 25–30%.</p><h4>Rumus &amp; prosedur</h4><p>Volume tabung: V<sub>tabung</sub> = (π × D² ÷ 4) × L. Volume aktif cairan: V<sub>L</sub> = f<sub>L</sub> × V<sub>tabung</sub>. Tekanan rendah (3–10 mbar) diatur dengan pemberat atau segel air botol plastik transparan pada saluran keluar gas.</p><h4>Contoh &amp; latihan</h4><p>Digester tubular berdiameter D = 1,27 m (keliling 4,0 m) dan panjang L = 10,0 m diisi 75% (f<sub>L</sub> = 0,75). V<sub>tabung</sub> = π × 1,27² ÷ 4 × 10 = 12,67 m³; V<sub>L</sub> = 0,75 × 12,67 = 9,50 m³ (ruang gas 3,17 m³). Pada debit umpan 0,38 m³/hari, HRT = 9,50 ÷ 0,38 = 25,0 hari. Latihan: Hitung tinggi permukaan cairan dari dasar tabung saat pengisian 75%.</p><h4>Batas Cakupan</h4><p>Digester aliran sumbat kecil bertekanan rendah; PFR beton kering dibahas di Subbab 11.D.</p><h4>Keterkaitan</h4><p>Menghubungkan perhitungan HRT Bab 9.A dengan pilihan desain bermodal rendah.</p><h4>Kesalahan umum</h4><p>Digester tubular tanpa atap pelindung UV dan pagar hewan dapat bocor akibat sobekan mekanis dalam 1 tahun.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.3, hlm. 35–36; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.1, hlm. 259–261.</p>
+</details>
+<details>
+<summary><h3>D. Digester Aliran Sumbat Beton untuk Substrat Kering-Tinggi (TS 15–30%)</h3></summary>
+<p><strong>Catatan:</strong> Reaktor beton horisontal berpengaduk sumbu memanjang untuk sampah organik padat tanpa pengenceran berlebih.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih PFR kering horisontal (dry anaerobic digestion) dan menghitung resirkulasi digestat sebagai inokulum.</p><h4>Poin bahasan</h4><ul><li>Pencernaan kering (TS 15–30%) menghemat air pengencer hingga 70% serta mengurangi volume tangki dan digestat cair.</li><li>Pengaduk poros horisontal berkecepatan rendah (1–3 rpm) mencampur radial, bukan aksial.</li><li>Digestat keluaran perlu disirkulasikan (rasio 1:1–2:1 terhadap umpan segar) untuk memasok mikroba ke inlet dan mencegah asidifikasi lokal.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio resirkulasi inokulum: R<sub>inok</sub> = M<sub>digestat,balik</sub> ÷ M<sub>umpan,segar</sub>. PFR kering memerlukan slurry dengan viskositas yang masih dapat dipompa pompa ulir progresif (progressive cavity pump).</p><h4>Rumus &amp; prosedur</h4><p>TS campuran masuk: TS<sub>in,mix</sub> = (M<sub>umpan</sub>·TS<sub>umpan</sub> + M<sub>balik</sub>·TS<sub>digestat</sub>) ÷ (M<sub>umpan</sub> + M<sub>balik</sub>). HRT nyata dihitung dari debit gabungan (M<sub>umpan</sub> + M<sub>balik</sub>).</p><h4>Contoh &amp; latihan</h4><p>Umpan padat 10 ton/hari (TS = 28%) dicampur dengan 8 ton/hari digestat aktif (TS = 16%). TS<sub>in,mix</sub> = [(10×0,28) + (8×0,16)] ÷ 18 = (2,80 + 1,28) ÷ 18 = 22,67%. Dengan volume aktif 360 m³ (ρ ≈ 1 ton/m³), HRT gabungan = 360 ÷ 18 = 20 hari. Latihan: Hitung OLR jika VS = 82% TS pada umpan segar.</p><h4>Batas Cakupan</h4><p>PFR kontinu horisontal; sistem garasi batch kering menjadi pembanding di Subbab 11.E.</p><h4>Keterkaitan</h4><p>Mengatasi keterbatasan pengendapan kerak pada CSTR basah di Bab 12.</p><h4>Kesalahan umum</h4><p>Umpan TS 25% tanpa resirkulasi dapat mengasamkan zona inlet (pH &lt; 5) dan mematikan seluruh jalur reaktor.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.3, hlm. 160–166; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.2, hlm. 262–267.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi Perbandingan dan Seleksi Digester Skala Kecil-Menengah</h3></summary>
+<p><strong>Catatan:</strong> Pemilihan kubah tetap, drum terapung, atau tubular berdasarkan geoteknik, iklim, dan anggaran.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih digester rumah tangga/komunitas berdasarkan muka air tanah, suhu, dan tenaga terampil yang tersedia.</p><h4>Poin bahasan</h4><ul><li>Kubah tetap berumur 20+ tahun dan memerlukan tukang batu tersertifikasi; kurang sesuai di lahan berair tanah tinggi atau rawan gempa besar.</li><li>Drum terapung memberi tekanan stabil dan mudah diperiksa, tetapi modal serta perawatan antikarat baja lebih mahal.</li><li>Tubular bermodal paling rendah (~30–50% biaya kubah tetap) dan cepat dipasang, tetapi berumur 5–10 tahun serta memerlukan iklim tropis/hangat.</li></ul><h4>Definisi &amp; notasi</h4><p>Skor kelayakan teknis (S<sub>tek</sub>) menggabungkan bobot kondisi tanah, ketersediaan air pengencer, fluktuasi suhu, dan kapasitas perawatan lokal.</p><h4>Rumus &amp; prosedur</h4><p>Pembobotan multi-kriteria: Skor = Σ(w<sub>i</sub> × n<sub>i</sub>), dengan Σw<sub>i</sub> = 1,0. Syarat go/no-go: air tanah berkedalaman &lt; 1 m menyingkirkan kubah tetap dalam; suhu rata-rata &lt; 18 °C menyingkirkan tubular tanpa rumah kaca.</p><h4>Contoh &amp; latihan</h4><p>Lokasi pesisir memiliki muka air tanah 0,8 m dan suhu tahunan 29 °C dengan anggaran terbatas. Kubah tetap gagal syarat geoteknik karena gaya angkat tinggi dan galian sulit dikeringkan. Tubular dalam parit dangkal berpelindung paranet UV lolos dan dapat beroperasi pada 29 °C. Latihan: Susun tabel bobot untuk memilih digester di pegunungan bersuhu 16 °C dengan tanah liat stabil.</p><h4>Batas Cakupan</h4><p>Skala rumah tangga dan komunitas (2–50 m³); skala industri (>100 m³) dibahas di Bab 12 dan 13.</p><h4>Keterkaitan</h4><p>Menutup rangkaian teknologi skala kecil sebelum pembahasan reaktor teraduk industri.</p><h4>Kesalahan umum</h4><p>Menerapkan satu desain, misalnya kubah tetap, untuk program nasional tanpa memetakan muka air tanah atau tanah rawa gambut.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.1.4, hlm. 36–37; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 4.2, hlm. 112–116.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Sejarah perkembangan pemahaman tentang proses: metanogenesis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian proses: metanogenesis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar proses: metanogenesis; Pertanyaan terbuka terkait proses: metanogenesis; Sejarah singkat pemahaman tentang proses: metanogenesis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang proses: metanogenesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian proses: metanogenesis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian proses: metanogenesis dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian proses: metanogenesis dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian proses: metanogenesis dalam sejarah perkembangan pemahaman tentang proses: metanogenesis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian proses: metanogenesis dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sejarah perkembangan pemahaman tentang proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pengertian proses: metanogenesis dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: suhu optimum mesofilik sekitar 35 derajat Celsius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pengertian proses: metanogenesis dan kedudukannya dalam bab ini yang dibangun di atas pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sejarah perkembangan pemahaman tentang proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian proses: metanogenesis dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Sejarah perkembangan pemahaman tentang proses: metanogenesis dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar proses: metanogenesis sebagai bagian utuh dari Sejarah perkembangan pemahaman tentang proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang proses: metanogenesis</li>
-    <li>Pokok hubungan dasar proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud besaran penentu dan hubungan dasar proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar proses: metanogenesis bertumpu pada pakem kelompok ini: volume digester efektif adalah debit harian dikali HRT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besaran penentu dan hubungan dasar proses: metanogenesis dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada besaran penentu dan hubungan dasar proses: metanogenesis, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang proses: metanogenesis. Ruang subbab sebelumnya ("Pengertian proses: metanogenesis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian proses: metanogenesis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada besaran penentu dan hubungan dasar proses: metanogenesis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Sejarah perkembangan pemahaman tentang proses: metanogenesis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem volume digester efektif adalah debit harian dikali HRT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait proses: metanogenesis dalam sejarah perkembangan pemahaman tentang proses: metanogenesis</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud pertanyaan terbuka terkait proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pertanyaan terbuka terkait proses: metanogenesis bertumpu pada pakem kelompok ini: pH optimum fermentasi anaerob 6,4 sampai 7,9. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait proses: metanogenesis yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sejarah perkembangan pemahaman tentang proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang proses: metanogenesis dalam sejarah perkembangan pemahaman tentang proses: metanogenesis</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sejarah singkat pemahaman tentang proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah singkat pemahaman tentang proses: metanogenesis bertumpu pada pakem kelompok ini: pH optimum fermentasi anaerob 6,4 sampai 7,9. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Sejarah perkembangan pemahaman tentang proses: metanogenesis diambil kasus yang memuat sejarah singkat pemahaman tentang proses: metanogenesis, lalu sejarah singkat pemahaman tentang proses: metanogenesis dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait proses: metanogenesis") dan subbab berikutnya ("Sintesis sementara mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai sintesis sementara mengenai proses: metanogenesis sebagai bagian utuh dari Sejarah perkembangan pemahaman tentang proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sintesis sementara mengenai proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai proses: metanogenesis dalam sejarah perkembangan pemahaman tentang proses: metanogenesis</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sintesis sementara mengenai proses: metanogenesis yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sejarah perkembangan pemahaman tentang proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang proses: metanogenesis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Sejarah perkembangan pemahaman tentang proses: metanogenesis. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sejarah perkembangan pemahaman tentang proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 12: Reaktor Anaerobik Laju Tinggi: CSTR, Kontak Anaerobik, dan Covered Lagoon</h2></summary>
+<p><strong>Catatan:</strong> Rekayasa reaktor industri tersuspensi skala menengah-besar, dari CSTR hingga laguna tertutup geomembran.</p>
+<details>
+<summary><h3>A. Reaktor Tangki Berpengaduk Kontinu (CSTR) Skala Industri</h3></summary>
+<p><strong>Catatan:</strong> Tangki silinder baja/beton berpengaduk untuk substrat cair-kental dengan TS 6–12%.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan rasio tinggi-diameter (H/D) CSTR industri, memilih atap membran ganda penyimpan gas, dan menghitung efisiensi konversi orde pertama pada CSTR seri.</p><h4>Poin bahasan</h4><ul><li>Geometri silinder beton prategang atau baja berlapis kaca (glass-fused-to-steel), dengan H/D = 0,3–0,8.</li><li>Atap membran ganda EPDM/PVC dengan tekanan udara penyeimbang 10–30 mbar untuk menyimpan gas.</li><li>Dua CSTR seri (digester utama dan pasca-digester) mengurangi hubungan pendek (short-circuiting) dan memulihkan tambahan 10–15% biogas sisa.</li></ul><h4>Definisi &amp; notasi</h4><p>Untuk N CSTR seri identik, waktu tinggal tiap tangki τ<sub>i</sub> = HRT ÷ N; substrat tersisa pada kinetika orde pertama: S<sub>N</sub> = S₀ ÷ (1 + k·τ<sub>i</sub>)<sup>N</sup>.</p><h4>Rumus &amp; prosedur</h4><p>Bandingkan 1 CSTR dengan V<sub>total</sub> dan HRT 30 hari terhadap 2 CSTR seri, masing-masing 0,5 V<sub>total</sub> dan τ = 15 hari. Efisiensi 1 tangki = 1 − [1 ÷ (1 + k·30)]; efisiensi 2 tangki = 1 − [1 ÷ (1 + k·15)²].</p><h4>Contoh &amp; latihan</h4><p>Untuk k = 0,10 hari<sup>−1</sup> dan HRT total 30 hari, 1 CSTR menyisakan 1 ÷ (1 + 0,10 × 30) = 0,25 (efisiensi 75,0%). Dua CSTR seri, masing-masing HRT 15 hari, menyisakan 1 ÷ (1 + 0,10 × 15)² = 1 ÷ 2,5² = 0,16 (efisiensi 84,0%), tanpa tambahan volume total. Latihan: Hitung efisiensi 3 CSTR seri pada HRT total 30 hari.</p><h4>Batas Cakupan</h4><p>Konfigurasi dan hidrodinamika CSTR seri; daya pengadukan dan koil pemanas dibahas di Bab 15.</p><h4>Keterkaitan</h4><p>Menerapkan kinetika Bab 5 dan batas OLR Bab 9 pada desain tangki industri.</p><h4>Kesalahan umum</h4><p>HRT < 15 hari dalam satu CSTR untuk substrat berserat lambat urai dapat membuat sebagian umpan baru keluar bersama digestat.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.2, hlm. 152–160; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.2, hlm. 262–268.</p>
+</details>
+<details>
+<summary><h3>B. Proses Kontak Anaerobik dengan Pengendap dan Resirkulasi Lumpur</h3></summary>
+<p><strong>Catatan:</strong> Modifikasi CSTR dengan degasifikasi vakum dan klarifier eksternal untuk menahan biomassa limbah cair berkadar padatan sedang.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang proses kontak anaerobik dan degasifikasi untuk mencegah lumpur mengapung di klarifier.</p><h4>Poin bahasan</h4><ul><li>Seperti proses lumpur aktif aerobik, CSTR (HRT 2–5 hari, OLR 2–8 kg COD/(m³·hari)) terhubung ke klarifier gravitasi dan pompa lumpur balik (RAS).</li><li>Gelembung biogas yang melekat pada flok dapat membuat lumpur mengapung keluar bersama efluen.</li><li>Vacuum degasifier atau pengaduk kejut lambat sebelum klarifier melepaskan gelembung gas.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio resirkulasi lumpur R<sub>ras</sub> = Q<sub>r</sub> ÷ Q berkisar 0,5–2,0. Jaga beban permukaan klarifier (SOR) pada 8–15 m³/(m²·hari).</p><h4>Rumus &amp; prosedur</h4><p>Luas klarifier: A<sub>klar</sub> = Q ÷ SOR. Neraca padatan memberi R<sub>ras</sub> = X ÷ (X<sub>r</sub> − X), dengan X kadar MLVSS reaktor dan X<sub>r</sub> kadar lumpur bawah klarifier.</p><h4>Contoh &amp; latihan</h4><p>Untuk Q = 300 m³/hari, X = 5.000 mg/L, dan X<sub>r</sub> = 15.000 mg/L, rasio minimum R<sub>ras</sub> = 5.000 ÷ (15.000 − 5.000) = 0,50; jadi Q<sub>r</sub> = 150 m³/hari. Pada SOR = 12 m³/(m²·hari), luas = 300 ÷ 12 = 25 m² dan diameter = 5,64 m. Latihan: Hitung R<sub>ras</sub> jika X<sub>r</sub> turun menjadi 9.000 mg/L.</p><h4>Batas Cakupan</h4><p>Flok tersuspensi dengan pengembalian eksternal; biofilm dan granul internal dibahas di Bab 13.</p><h4>Keterkaitan</h4><p>Menerapkan persamaan pemisahan SRT/HRT dari Bab 9.C.</p><h4>Kesalahan umum</h4><p>Memasukkan lumpur panas langsung ke klarifier terbuka tanpa degasifikasi dapat membuat gelembung mengangkat seluruh selimut lumpur.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.2, hlm. 96–99; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), ISBN 978-0-07-340118-8, Bab 10, hlm. 1018–1021.</p>
+</details>
+<details>
+<summary><h3>C. Desain Laguna Anaerobik Tertutup (Covered Lagoon) Geomembran HDPE</h3></summary>
+<p><strong>Catatan:</strong> Kolam galian berlapis geomembran dasar dan penutup terapung untuk limbah cair bervolume besar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung dimensi laguna, memilih ketebalan HDPE dasar dan penutup, serta merancang jangkar tepi dan drainase hujan.</p><h4>Poin bahasan</h4><ul><li>Cocok untuk iklim hangat dan lahan murah: HRT 30–60 hari, OLR 0,3–1,0 kg COD/(m³·hari), kedalaman 4–7 m.</li><li>Liner dasar HDPE 1,5–2,0 mm mencegah rembesan ke air tanah; penutup terapung HDPE 1,5–2,0 mm dijangkar dalam parit keliling (anchor trench).</li><li>Air hujan di atas membran dialirkan dengan pemberat pipa pengumpul dan pompa otomatis.</li></ul><h4>Definisi &amp; notasi</h4><p>Volume prisma trapesium dengan panjang dan lebar dasar L<sub>b</sub>, W<sub>b</sub>, kedalaman H, dan talud 1:m (umumnya m = 2–3): V = (H ÷ 6) × [A<sub>atas</sub> + A<sub>bawah</sub> + 4·A<sub>tengah</sub>].</p><h4>Rumus &amp; prosedur</h4><p>Dimensi atas: L<sub>t</sub> = L<sub>b</sub> + 2m·H; W<sub>t</sub> = W<sub>b</sub> + 2m·H. Pasang pipa pengumpul gas berlubang di bawah tutup, sepanjang keliling atau jalur tengah, dengan kemiringan menuju hisap blower.</p><h4>Contoh &amp; latihan</h4><p>Untuk L<sub>b</sub> = 40 m, W<sub>b</sub> = 20 m, H = 5 m, dan m = 2, L<sub>t</sub> = 40 + 2(2)(5) = 60 m dan W<sub>t</sub> = 20 + 2(2)(5) = 40 m. Dimensi tengah 50 × 30 m; A<sub>bawah</sub> = 800 m², A<sub>atas</sub> = 2.400 m², A<sub>tengah</sub> = 1.500 m². Volume = (5 ÷ 6) × [2.400 + 800 + 4(1.500)] = (5 ÷ 6) × 9.200 = 7.666,7 m³. Latihan: Hitung HRT pada debit 160 m³/hari.</p><h4>Batas Cakupan</h4><p>Rekayasa sipil-membran laguna umum; laguna untuk limbah POME dibahas pada Buku 15.</p><h4>Keterkaitan</h4><p>Opsi bermodal rendah dibandingkan tangki baja CSTR pada Subbab 12.A.</p><h4>Kesalahan umum</h4><p>Tanpa pipa penguras gas dan air (under-drainage) di bawah liner, air tanah atau metana dapat mengangkat liner menjadi gelembung besar.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.1, hlm. 94–96; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 4.3, hlm. 117–122.</p>
+</details>
+<details>
+<summary><h3>D. Sistem Pengumpul Gas Tekanan Rendah dan Blower Hisap pada Laguna</h3></summary>
+<p><strong>Catatan:</strong> Ekstraksi biogas di bawah geomembran dengan vakum ringan tanpa merusak membran atau menarik udara luar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mengatur tekanan hisap blower dan merancang katup pelepas tekanan/vakum untuk melindungi membran.</p><h4>Poin bahasan</h4><ul><li>Side-channel blower tahan ledak (ATEX) menghisap gas dari bawah membran dan mendorongnya ke pemurnian pada 50–150 mbar.</li><li>Jaga tekanan ruang gas antara −0,5 mbar dan +2,0 mbar agar membran tidak menggelembung oleh angin atau tersedot ke permukaan air.</li><li>Pasang segel hidrolik pelepas tekanan berlebih (water-seal PRV) dan pemutus vakum otomatis.</li></ul><h4>Definisi &amp; notasi</h4><p>Tekanan diferensial aman membran (ΔP<sub>membran</sub>) umumnya di bawah ±5 mbar relatif terhadap atmosfer.</p><h4>Rumus &amp; prosedur</h4><p>Perkiraan daya poros blower isentropik: P<sub>blower</sub> = (Q<sub>gas</sub> × ΔP<sub>tot</sub>) ÷ (3.600 × η<sub>blower</sub> × η<sub>motor</sub>) kW. Gunakan Q<sub>gas</sub> dalam m³/jam dan ΔP<sub>tot</sub> dalam kPa.</p><h4>Contoh &amp; latihan</h4><p>Untuk Q<sub>gas</sub> = 250 m³/jam, ΔP<sub>tot</sub> = 12 kPa (120 mbar), η<sub>blower</sub> = 0,65, dan η<sub>motor</sub> = 0,88, daya listrik = (250 × 12) ÷ (3.600 × 0,65 × 0,88) = 3.000 ÷ 2.059,2 = 1,46 kW. Latihan: Jelaskan bahaya oksigen atmosfer tersedot melalui sambungan bocor saat sisi hisap beroperasi pada vakum −20 mbar.</p><h4>Batas Cakupan</h4><p>Terbatas pada ekstraksi gas dari tutup membran; pemurnian lanjut dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Melengkapi desain kolam Subbab 12.C untuk operasi pada beragam kondisi angin dan debit gas.</p><h4>Kesalahan umum</h4><p>Blower berkecepatan tetap tanpa VFD berbasis sensor tekanan dapat menimbulkan vakum berlebih dan menyedot slurry ke pipa gas.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.4, hlm. 166–170; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.1–6.2, hlm. 311–322.</p>
+</details>
+<details>
+<summary><h3>E. Pengurasan Sedimen dan Pemeliharaan Jangka Panjang Laguna serta CSTR</h3></summary>
+<p><strong>Catatan:</strong> Deteksi pendangkalan, pengurasan bertahap tanpa menghentikan produksi, dan pengelolaan lumpur dasar.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merencanakan sludge extraction manifold dan mengevaluasi penurunan kinerja akibat sedimen.</p><h4>Poin bahasan</h4><ul><li>Padatan mati di zona inlet dapat mengurangi volume efektif laguna konvensional 30–50% setelah 5–8 tahun.</li><li>Pasang pipa penyedot lumpur HDPE di dasar sebelum memasang penutup agar pengurasan berkala tidak memerlukan pembukaan membran.</li><li>Petakan batimetri atau ukur ketebalan lumpur dengan tongkat sonar/pengukur melalui lubang akses (sampling ports).</li></ul><h4>Definisi &amp; notasi</h4><p>Fraksi volume hidraulik efektif: η<sub>V</sub> = V<sub>aktif,aktual</sub> ÷ V<sub>desain</sub>. Jika η<sub>V</sub> turun di bawah 0,70, lumpur perlu segera dikuras.</p><h4>Rumus &amp; prosedur</h4><p>Dari uji pelacak (tracer test) atau volume sedimen, HRT<sub>aktual</sub> = (V<sub>desain</sub> − V<sub>sedimen</sub>) ÷ Q. Pompa lumpur bergilir antar-zona manifold setiap 3–6 bulan.</p><h4>Contoh &amp; latihan</h4><p>Laguna 8.000 m³ dirancang untuk HRT 40 hari pada Q = 200 m³/hari. Sedimen setebal rata-rata 1,2 m pada luas setara 2.000 m² memberi V<sub>sedimen</sub> = 2.400 m³. Volume aktif = 8.000 − 2.400 = 5.600 m³; η<sub>V</sub> = 70% dan HRT aktual = 5.600 ÷ 200 = 28 hari. Latihan: Hitung kenaikan OLR efektif akibat penyusutan volume tersebut.</p><h4>Batas Cakupan</h4><p>Pengelolaan sedimen fisik reaktor tersuspensi; pemisahan lumpur berlebih di luar tangki dibahas di Bab 17.</p><h4>Keterkaitan</h4><p>Menutup Bab 12 dan mengantar teknologi reaktor retensi tinggi untuk limbah cair rendah padatan di Bab 13.</p><h4>Kesalahan umum</h4><p>Laguna tertutup tanpa manifold penyedot lumpur dasar dapat mengharuskan pembongkaran seluruh penutup geomembran saat kolam penuh sedimen.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.1, hlm. 95–96; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), ISBN 978-0-07-340118-8, Bab 14, hlm. 1525–1528.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah; Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug; Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug; Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah, lalu mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dikerjakan mengikuti pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah meletakkan bekal bagi seluruh rangkaian Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug sebagai bagian utuh dari Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug, lalu bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dari awal sampai akhir: rumusan soal, penerapan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug secara tepat dalam rangkaian Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Pertanyaan terbuka seputar biogas (digester: fixed dome hingga floating drum hingga plug. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
+<summary><h2>Bab 13: Reaktor Granular dan Lapisan Tetap: UASB, EGSB, dan Filter Anaerobik</h2></summary>
+<p><strong>Catatan:</strong> Desain reaktor anaerobik laju tinggi berbasis granul dan biofilm untuk limbah industri dengan HRT singkat.</p>
+<details>
+<summary><h3>A. Reaktor UASB (Upflow Anaerobic Sludge Blanket) dan Mekanisme Granulasi</h3></summary>
+<p><strong>Catatan:</strong> Bahas granul lumpur berlapis sintrofik dan batas kecepatan aliran naik (upflow velocity).</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang luas penampang dan tinggi UASB berdasarkan kecepatan aliran naik (v<sub>up</sub>) serta beban COD volumetrik terlarut.</p><h4>Poin bahasan</h4><ul><li>Granul berdiameter 0,5–3,0 mm mengendap 20–60 m/jam; memungkinkan SRT &gt; 40 hari pada HRT 6–24 jam.</li><li>Tiga zona UASB: selimut lumpur (sludge bed), transisi (sludge blanket), dan pemisah tiga fasa (GLSS).</li><li>TSS influen ideal di bawah 1.000–2.000 mg/L agar selimut granul tidak tersumbat.</li></ul><h4>Definisi &amp; notasi</h4><p>Kecepatan aliran naik: v<sub>up</sub> = Q<sub>total</sub> ÷ A<sub>reaktor</sub> (m/jam); desain tipikal 0,5–1,5 m/jam. OLR UASB 5–15 kg COD/(m³·hari).</p><h4>Rumus &amp; prosedur</h4><p>Luas penampang: A<sub>reaktor</sub> = Q<sub>total</sub> ÷ v<sub>up</sub>. Tinggi total: H<sub>total</sub> = V<sub>reaktor</sub> ÷ A<sub>reaktor</sub>, umumnya 4,5–6,5 m. Ratakan distribusi influen dasar dengan 1 nosel per 1–2 m².</p><h4>Contoh &amp; latihan</h4><p>Limbah industri minuman: Q = 480 m³/hari (20 m³/jam), COD = 6.000 mg/L, sehingga beban = 2.880 kg COD/hari. Pada OLR desain 12 kg COD/(m³·hari), V = 2.880 ÷ 12 = 240 m³ (HRT = 12 jam). Untuk v<sub>up</sub> = 1,0 m/jam, A<sub>reaktor</sub> = 20 ÷ 1,0 = 20 m² dan H = 240 ÷ 20 = 12 m, terlalu tinggi. Dengan resirkulasi atau v<sub>up</sub> = 0,5 m/jam, A = 40 m² dan H = 6,0 m. Latihan: Hitung jumlah minimum nosel untuk dasar seluas 40 m².</p><h4>Batas Cakupan</h4><p>Fokus pada hidrodinamika kolom UASB; geometri GLSS dibahas di Subbab 13.B.</p><h4>Keterkaitan</h4><p>Contoh ini menerapkan pemisahan SRT dan HRT (Bab 9.C).</p><h4>Kesalahan umum</h4><p>Limbah berlemak atau berserat tinggi tanpa pra-klarifikasi dapat mengapungkan granul dan mencucinya keluar.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.4, hlm. 101–106; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1022–1031.</p>
+</details>
+<details>
+<summary><h3>B. Desain Pemisah Tiga Fasa Gas-Cair-Padat (GLSS) pada UASB</h3></summary>
+<p><strong>Catatan:</strong> Desain tudung gas dan ruang pengendapan puncak UASB mencegah granul terbawa efluen.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan sudut tudung gas (gas hood), lebar celah (aperture), dan tumpang tindih deflektor (baffle overlap) GLSS.</p><h4>Poin bahasan</h4><ul><li>GLSS menangkap gelembung biogas dan menyediakan zona tenang agar granul mengendap kembali.</li><li>Sudut tudung 45–55°; tumpang tindih deflektor 10–20 cm mencegah gas memasuki zona pengendap.</li><li>Beban pelepasan gas pada antarmuka tudung 1–3 m³ biogas/(m²·jam) mencegah buih padat.</li></ul><h4>Definisi &amp; notasi</h4><p>v<sub>celah</sub> = kecepatan cairan menuju zona pengendapan, dijaga di bawah 3–5 m/jam. v<sub>settler</sub> = laju beban permukaan zona pengendapan atas, dijaga di bawah 0,7–1,2 m/jam.</p><h4>Rumus &amp; prosedur</h4><p>Luas celah minimum: A<sub>celah</sub> = Q<sub>total</sub> ÷ v<sub>celah,max</sub>. Luas celah umumnya 15–25% luas reaktor. Luas efektif zona pengendapan di atas tudung = A<sub>reaktor</sub> − A<sub>proyeksi_gas</sub>.</p><h4>Contoh &amp; latihan</h4><p>UASB seluas 40 m² menerima Q = 20 m³/jam. Fraksi celah 20% memberi A<sub>celah</sub> = 8,0 m²; v<sub>celah</sub> = 20 ÷ 8,0 = 2,5 m/jam, di bawah 5 m/jam. Produksi biogas 50 m³/jam dan antarmuka tudung 25 m² memberi laju pelepasan 50 ÷ 25 = 2,0 m³/(m²·jam), nilai optimal. Latihan: Hitung kecepatan zona pengendapan jika luas bersih permukaan air di atas tudung 32 m².</p><h4>Batas Cakupan</h4><p>Fokus pada geometri GLSS internal UASB; kolom tinggi dengan resirkulasi cepat dibahas di Subbab 13.C.</p><h4>Keterkaitan</h4><p>GLSS mempertahankan biomassa dan mendukung operasi UASB pada Subbab 13.A.</p><h4>Kesalahan umum</h4><p>Sudut tudung terlalu landai (&lt; 40°) menyebabkan lumpur menempel di dinding dan menyumbat celah.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.4, hlm. 103–105; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1026–1029.</p>
+</details>
+<details>
+<summary><h3>C. Reaktor EGSB (Expanded Granular Sludge Bed) dan Internal Circulation (IC)</h3></summary>
+<p><strong>Catatan:</strong> Menara aliran naik ekstrem memperluas unggun granul dan meningkatkan OLR hingga 30 kg COD/(m³·hari).</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan hidrodinamika EGSB/IC dari UASB dan menghitung resirkulasi efluen untuk mencapai kecepatan aliran naik target.</p><h4>Poin bahasan</h4><ul><li>EGSB memakai kecepatan naik 4–10 m/jam, rasio tinggi-diameter besar (H = 12–22 m), dan resirkulasi internal atau pompa eksternal.</li><li>Ekspansi granul mengurangi zona mati, memperbaiki kontak substrat-mikroba, serta mengencerkan limbah pekat atau bertoksikan.</li><li>Reaktor IC (Internal Circulation) memakai gaya angkat gas (gas-lift) tahap pertama untuk mengalirkan efluen ke tahap kedua tanpa pompa besar.</li></ul><h4>Definisi &amp; notasi</h4><p>Q<sub>res</sub> = debit resirkulasi (m³/jam); v<sub>up,EGSB</sub> = (Q<sub>in</sub> + Q<sub>res</sub>) ÷ A<sub>reaktor</sub> (m/jam).</p><h4>Rumus &amp; prosedur</h4><p>Debit resirkulasi target: Q<sub>res</sub> = (v<sub>up,target</sub> × A<sub>reaktor</sub>) − Q<sub>in</sub>. Rasio resirkulasi R = Q<sub>res</sub> ÷ Q<sub>in</sub>. COD efektif dasar setelah pengenceran: COD<sub>dasar</sub> = (Q<sub>in</sub>·COD<sub>in</sub> + Q<sub>res</sub>·COD<sub>out</sub>) ÷ (Q<sub>in</sub> + Q<sub>res</sub>).</p><h4>Contoh &amp; latihan</h4><p>EGSB berdiameter 4,0 m (A = 12,57 m²), tinggi 16 m (V = 201 m³), menerima Q<sub>in</sub> = 25 m³/jam dan COD<sub>in</sub> = 10.000 mg/L; COD<sub>out</sub> = 1.500 mg/L. Untuk v<sub>up</sub> = 6,0 m/jam, debit total = 6,0 × 12,57 = 75,42 m³/jam; Q<sub>res</sub> = 75,42 − 25 = 50,42 m³/jam dan R ≈ 2,02. COD dasar = [(25×10.000) + (50,42×1.500)] ÷ 75,42 = 4.318 mg/L. Latihan: Hitung OLR menara ini dalam kg COD/(m³·hari).</p><h4>Batas Cakupan</h4><p>Fokus pada granul tersuspensi yang mengembang; media pengisi tetap dibahas di Subbab 13.D.</p><h4>Keterkaitan</h4><p>Solusi untuk lahan sempit dengan kapasitas beban 2–3 kali UASB standar (Subbab 13.A).</p><h4>Kesalahan umum</h4><p>Inokulum flokulen non-granular dapat tercuci seluruhnya saat EGSB beroperasi pada 5 m/jam.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.5, hlm. 106–108; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1031–1034.</p>
+</details>
+<details>
+<summary><h3>D. Filter Anaerobik (Anaerobic Filter) dan Reaktor Unggun Terfiksasi</h3></summary>
+<p><strong>Catatan:</strong> Reaktor bermedia plastik atau keramik menumbuhkan biofilm dan menahan biomassa dalam aliran naik maupun turun.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan luas spesifik dan porositas media biofilm serta menghitung beban organik filter anaerobik (UAF/DAF).</p><h4>Poin bahasan</h4><ul><li>Media berongga (cross-flow plastic media atau cincin Pall) memiliki luas spesifik 100–200 m²/m³ dan porositas 90–95%.</li><li>Aliran naik (upflow) tahan beban kejut dan mempertahankan lumpur celah; aliran turun (downflow) tahan penyumbatan padatan.</li><li>Cegah penyumbatan (clogging) dengan menguras ruang celah dan melakukan pembilasan balik (backwashing) berkala.</li></ul><h4>Definisi &amp; notasi</h4><p>Porositas bersih media (ε) = V<sub>pori</sub> ÷ V<sub>total_media</sub>. Waktu tinggal hidraulik kosong (EBCT) = V<sub>media</sub> ÷ Q; HRT nyata dalam pori = EBCT × ε.</p><h4>Rumus &amp; prosedur</h4><p>Luas biofilm total: A<sub>bio</sub> = V<sub>media</sub> × a<sub>s</sub> (m²), dengan a<sub>s</sub> luas spesifik media (m²/m³). Beban permukaan = (Q × COD<sub>in</sub>) ÷ A<sub>bio</sub> (g COD/(m²·hari)); umumnya 10–30 g COD/(m²·hari).</p><h4>Contoh &amp; latihan</h4><p>Zona media V<sub>media</sub> = 80 m³, ε = 0,92, dan a<sub>s</sub> = 150 m²/m³ memberi luas biofilm 80 × 150 = 12.000 m². Pada debit 160 m³/hari dan COD 2.500 mg/L, beban = 400 kg COD/hari; beban permukaan = 400.000 ÷ 12.000 = 33,3 g COD/(m²·hari). HRT nyata = (80 ÷ 160) × 0,92 = 0,46 hari (11,0 jam). Latihan: Hitung kenaikan volume media agar beban permukaan turun menjadi 25 g COD/(m²·hari).</p><h4>Batas Cakupan</h4><p>Fokus pada media tetap (fixed bed), bukan unggun terfluidisasi berpasir.</p><h4>Keterkaitan</h4><p>Dapat menjadi tahap pemolesan (polishing step) setelah CSTR atau UASB untuk limbah encer.</p><h4>Kesalahan umum</h4><p>Kerikil berporositas rendah (40–50%) untuk limbah padatan tinggi dapat menyumbat seluruh pori dalam hitungan bulan.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.3, hlm. 99–101; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1034–1039.</p>
+</details>
+<details>
+<summary><h3>E. Digester Anaerobik Dua Tahap (Two-Stage) dan Sistem Membran AnMBR</h3></summary>
+<p><strong>Catatan:</strong> Bandingkan pemisahan asidogenesis-metanogenesis dan ultrafiltrasi AnMBR untuk retensi biomassa 100%.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang dua tahap untuk limbah cepat terfermentasi serta memahami fluks permeat dan kendali fouling pada Anaerobic Membrane Bioreactor (AnMBR).</p><h4>Poin bahasan</h4><ul><li>Dua tahap: tangki 1 asidogenesis (HRT 1–3 hari, pH 5,2–6,0); tangki 2 metanogenesis cepat (pH 7,0–7,4); efektif meredam kejut asam.</li><li>AnMBR menggabungkan reaktor anaerobik dan membran mikro/ultrafiltrasi (0,04–0,1 μm), menghasilkan efluen bebas TSS dan patogen serta SRT tak terbatas.</li><li>Kendalikan penyumbatan membran (fouling) dengan resirkulasi biogas (biogas sparging) di permukaan modul.</li></ul><h4>Definisi &amp; notasi</h4><p>Fluks permeat: J = Q<sub>permeat</sub> ÷ A<sub>membran</sub> (L/(m²·jam) atau LMH). Fluks kerja aman umumnya 8–15 LMH pada tekanan transmembran (TMP) di bawah 0,3–0,5 bar.</p><h4>Rumus &amp; prosedur</h4><p>Luas membran: A<sub>membran</sub> = (Q<sub>in</sub> × 1.000) ÷ (24 × J<sub>desain</sub>) m². Tambahkan cadangan 15–20% untuk mengimbangi pencucian kimia berkala (CIP).</p><h4>Contoh &amp; latihan</h4><p>AnMBR dengan Q<sub>in</sub> = 120 m³/hari dan J<sub>desain</sub> = 10 LMH memerlukan luas bersih (120 × 1.000) ÷ (24 × 10) = 500 m². Dengan cadangan 20%, luas terpasang 600 m². Latihan: Hitung HRT tangki utama jika volumenya 60 m³.</p><h4>Batas Cakupan</h4><p>Bab menutup arsitektur reaktor berkinerja tinggi; peningkatan biodegradabilitas umpan dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Reaktor menjawab tantangan pemisahan pH Bab 7.B melalui rekayasa fisik.</p><h4>Kesalahan umum</h4><p>Udara (oksigen), bukan biogas resirkulasi, untuk membersihkan membran AnMBR dapat membunuh arkea metanogen.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 5.7, hlm. 110–113; 2) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 10, hlm. 1040–1045.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di; Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di; Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok hubungan dasar aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di diambil kasus yang memuat besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di, lalu besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di meletakkan bekal bagi seluruh rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai bagian utuh dari Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di diambil kasus yang memuat bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di, lalu bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dikerjakan mengikuti pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata secara tepat dalam rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi: energi rumah tangga dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dari awal sampai akhir: rumusan soal, penerapan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sejarah perkembangan pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 14: Pra-Perlakuan Substrat dan Strategi Ko-Digesti Anaerobik</h2></summary>
+<p><strong>Catatan:</strong> Pemecahan lignoselulosa penghambat hidrolisis dan pencampuran substrat untuk meningkatkan hasil metana spesifik.</p>
+<details>
+<summary><h3>A. Pra-Perlakuan Mekanis: Pencacahan, Penggilingan, dan Ultrasonikasi</h3></summary>
+<p><strong>Catatan:</strong> Menilai kenaikan luas permukaan spesifik dan efisiensi energi bersih akibat pengecilan ukuran partikel.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan ukuran partikel umpan dan menghitung energi bersih tambahan listrik biogas dikurangi konsumsi pencacah.</p><h4>Poin bahasan</h4><ul><li>Ukuran optimal residu berserat 2–10 mm; ukuran &lt; 0,5 mm berisiko memicu asidifikasi atau pengapungan.</li><li>Peralatan: pencacah pisau (shredder), hammer mill, ekstruder, dan disintegrator ultrasonik 20–40 kHz untuk lumpur sel mikroba.</li><li>Kelayakan energi mensyaratkan energi tambahan dari kenaikan BMP melebihi listrik motor pencacah atau ultrasonik.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio pengembalian energi pra-perlakuan (EROI<sub>pre</sub>) = ΔE<sub>CH4,listrik</sub> ÷ E<sub>listrik,alat</sub>; nilainya wajib lebih dari 1,0 (ideal &gt; 2,0).</p><h4>Rumus &amp; prosedur</h4><p>Tambahan energi listrik bersih per ton basah: ΔE<sub>net</sub> = (ΔBMP × m<sub>VS</sub> × LHV<sub>CH4</sub> × η<sub>e</sub> ÷ 3,6) − E<sub>alat</sub> (kWh/ton), dengan η<sub>e</sub> ≈ 0,35.</p><h4>Contoh &amp; latihan</h4><p>Pencacahan jerami (VS = 750 kg/ton kering) hingga 5 mm memerlukan E<sub>alat</sub> = 28 kWh/ton dan menaikkan BMP dari 0,18 menjadi 0,24 Nm³ CH₄/kg VS (ΔBMP = +0,06 Nm³/kg VS). Tambahan metana = 750 × 0,06 = 45 Nm³ CH₄/ton. Tambahan listrik CHP (η<sub>e</sub> = 0,35) = 45 × 9,94 × 0,35 = 156,56 kWh/ton. Energi bersih = 156,56 − 28 = +128,56 kWh/ton (EROI<sub>pre</sub> = 5,59). Latihan: Hitung kelayakan penggilingan mikro 0,2 mm yang memerlukan 180 kWh/ton dengan tambahan BMP +0,07 Nm³/kg VS.</p><h4>Batas Cakupan</h4><p>Fokus pada metode fisik dan mekanis; perlakuan panas, kimia, dan enzimatis dibahas di Subbab 14.B dan 14.C.</p><h4>Keterkaitan</h4><p>Meningkatkan konstanta laju hidrolisis k<sub>hyd</sub> yang diukur pada Bab 2.A.</p><h4>Kesalahan umum</h4><p>Memilih pra-perlakuan berenergi tinggi tanpa menghitung kecukupan tambahan gas untuk menutup konsumsi listrik alat.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 6.2, hlm. 132–137; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 11.2, hlm. 249–254.</p>
+</details>
+<details>
+<summary><h3>B. Pra-Perlakuan Termal dan Hidrolisis Termal Bertekanan (THP)</h3></summary>
+<p><strong>Catatan:</strong> Pemecahan dinding sel mikroba dan lignin pada 120–180 °C serta pencegahan senyawa Maillard penghambat.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu menetapkan suhu dan waktu tinggal optimum serta menghitung kebutuhan uap menggunakan panas buangan CHP.</p><h4>Poin bahasan</h4><ul><li>THP (proses Cambi) melisis dinding sel lumpur limbah aktif (WAS) dan melarutkan hemiselulosa pada 150–175 °C, 6–8 bar, selama 30–60 menit.</li><li>Suhu &gt; 190 °C memicu reaksi Maillard antara gula pereduksi dan asam amino, menghasilkan melanoidin refrakter dan toksik.</li><li>THP menurunkan viskositas, menaikkan TS umpan dari 5% menjadi 10–12%, sekaligus mensterilkan patogen.</li></ul><h4>Definisi &amp; notasi</h4><p>Faktor keparahan termal (Severity Factor, R₀): log₁₀(R₀) = log₁₀{t × exp[(T − 100) ÷ 14,75]}, dengan t dalam menit dan T dalam °C.</p><h4>Rumus &amp; prosedur</h4><p>Kalor pemanasan umpan dari T₀ ke T<sub>THP</sub>: Q<sub>panas</sub> = M<sub>umpan</sub> × c<sub>p</sub> × (T<sub>THP</sub> − T₀) ÷ η<sub>HX</sub>. Panas keluaran THP dapat dipulihkan sebagian melalui pendingin kilas (flash cooler) untuk memanaskan awal umpan.</p><h4>Contoh &amp; latihan</h4><p>Sebanyak 1.000 kg/jam lumpur (c<sub>p</sub> = 4,0 kJ/(kg·°C)) dipanaskan dari 30 °C ke 165 °C selama 30 menit. R₀ = 30 × exp(65 ÷ 14,75) = 30 × 81,98 = 2.459,4 → log₁₀(R₀) = 3,39 (zona aman di bawah 4,0). Kalor bruto = 1.000 × 4,0 × (165 − 30) = 540.000 kJ/jam (150 kW<sub>th</sub>). Latihan: Hitung penghematan daya pemanas jika 45% kalor dipulihkan melalui uap kilas.</p><h4>Batas Cakupan</h4><p>Terbatas pada pra-perlakuan termal dan uap; pemanasan digester dibahas pada Bab 15.</p><h4>Keterkaitan</h4><p>Memanfaatkan panas buangan gas buang CHP (Bab 17) untuk meningkatkan laju konversi hulu.</p><h4>Kesalahan umum</h4><p>Lumpur berprotein tinggi bersuhu > 190 °C yang tak didinginkan hingga 37 °C dapat mematikan metanogen akibat panas dan senyawa Maillard.</p>
+<p><strong>Sumber:</strong> 1) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 11.3, hlm. 254–258; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 6.3, hlm. 137–141.</p>
+</details>
+<details>
+<summary><h3>C. Pra-Perlakuan Kimia (Alkali, Asam, Ozonasi) dan Biologis-Enzimatik</h3></summary>
+<p><strong>Catatan:</strong> Delignifikasi kimia, toksisitas residu kation, serta penggunaan jamur pelapuk putih atau enzim.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih agen kimia atau biologis untuk delignifikasi dan menghitung batas dosis agar residu tidak menghambat metanogenesis.</p><h4>Poin bahasan</h4><ul><li>Alkali (NaOH, Ca(OH)₂, KOH, atau NH₃) memutus ikatan ester lignin-hemiselulosa, membengkakkan selulosa, dan menambah kapasitas penyangga.</li><li>Asam encer melarutkan hemiselulosa, tetapi konsentrasi berlebih berisiko membentuk furfural/HMF toksik.</li><li>Perlakuan biologis meliputi pengomposan aerobik singkat (micro-aeration), jamur pelapuk putih (Phanerochaete chrysosporium), dan enzim komersial.</li></ul><h4>Definisi &amp; notasi</h4><p>Dosis kimia adalah persen massa reagen terhadap berat kering total padatan (% g reagen / 100 g TS).</p><h4>Rumus &amp; prosedur</h4><p>Untuk alkali NaOH berdosis d<sub>NaOH</sub> (% TS) pada TS umpan TS<sub>in</sub> (g/L), konsentrasi ion Na⁺ yang masuk digester adalah [Na⁺] = d<sub>NaOH</sub> × TS<sub>in</sub> × (23 ÷ 40) × 10 mg/L. Pastikan [Na⁺] &lt; 3.500 mg/L.</p><h4>Contoh &amp; latihan</h4><p>Umpan jerami TS 80 g/L diberi 4% NaOH berbasis TS (4 g NaOH per 100 g TS = 3,2 g NaOH/L umpan). Na⁺ terbawa = 3.200 × (23 ÷ 40) = 1.840 mg Na⁺/L, masih di bawah ambang 3.500 mg/L. Latihan: Hitung [Na⁺] pada dosis 8% NaOH dan TS 100 g/L, lalu tentukan apakah Ca(OH)₂ lebih aman sebagai pengganti.</p><h4>Batas Cakupan</h4><p>Terbatas pada pra-perlakuan kimia dan biologis sebelum substrat masuk reaktor; kontrol pH reaktor dibahas di Bab 7.</p><h4>Keterkaitan</h4><p>Menggunakan ambang toksisitas kation dari Bab 8.E untuk membatasi dosis reagen.</p><h4>Kesalahan umum</h4><p>Memberi NaOH dosis tinggi tanpa mencuci atau mengencerkan substrat dapat menghentikan digester akibat keracunan natrium.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 6.4–6.5, hlm. 141–147; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 11.4–11.5, hlm. 258–263.</p>
+</details>
+<details>
+<summary><h3>D. Strategi Ko-Digesti Anaerobik (Co-Digestion) dan Efek Sinergis</h3></summary>
+<p><strong>Catatan:</strong> Perancangan campuran limbah komplementer untuk menyeimbangkan C/N, kelembapan, elemen jejak, dan hasil metana.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung sinergi ko-digesti dengan membandingkan BMP aktual campuran dan BMP proporsional substrat.</p><h4>Poin bahasan</h4><ul><li>Campurkan limbah kaya nitrogen dan penyangga/mikroba (kotoran ternak, lumpur IPAL) dengan limbah kaya karbon (lemak, limbah makanan, gliserol).</li><li>Pencampuran mengencerkan amonia, garam, atau logam berat tanpa menambah air bersih.</li><li>Produktivitas volumetrik digester dapat naik 50–200% dengan sedikit tambahan investasi tangki penerima.</li></ul><h4>Definisi &amp; notasi</h4><p>Indeks sinergi ko-digesti (α<sub>sin</sub>) = BMP<sub>campuran,aktual</sub> ÷ Σ(f<sub>VS,i</sub> × BMP<sub>i</sub>), dengan f<sub>VS,i</sub> sebagai fraksi VS substrat ke-i. α<sub>sin</sub> &gt; 1,0 menunjukkan sinergi positif; &lt; 1,0 menunjukkan antagonisme.</p><h4>Rumus &amp; prosedur</h4><p>BMP linier terhitung: BMP<sub>lin</sub> = Σ(f<sub>VS,i</sub> × BMP<sub>i</sub>). Optimalkan resep dengan (1) (C/N)<sub>mix</sub> 20–30; (2) TS sesuai tipe digester; (3) lipid total di bawah 25–30% VS.</p><h4>Contoh &amp; latihan</h4><p>Substrat A (BMP = 0,20 Nm³/kg VS) dicampur dengan B (BMP = 0,50 Nm³/kg VS) pada rasio VS 60:40. Prediksi linier = (0,60 × 0,20) + (0,40 × 0,50) = 0,12 + 0,20 = 0,32 Nm³/kg VS. BMP aktual 0,368 Nm³/kg VS, sehingga α<sub>sin</sub> = 0,368 ÷ 0,32 = 1,15 (sinergi positif +15%). Latihan: Hitung persentase kenaikan produksi gas harian jika digester yang semula menerima 100% A beralih ke campuran 60:40 dengan total massa VS masuk tetap.</p><h4>Batas Cakupan</h4><p>Berfokus pada prinsip pencampuran substrat; kasus UMKM peternakan dan tahu-tempe dibahas di Buku 13.</p><h4>Keterkaitan</h4><p>Menerapkan neraca C/N Bab 8.A dan uji BMP Bab 3.D.</p><h4>Kesalahan umum</h4><p>Penambahan mendadak ko-substrat lipid tinggi, seperti minyak jelantah atau lemak perangkap, melebihi 10–15% beban VS dapat menumpuk LCFA dan menghentikan reaktor.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 4, hlm. 85–100; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 5.2, hlm. 142–150.</p>
+</details>
+<details>
+<summary><h3>E. Manajemen Rantai Pasok Substrat, Silase, dan Tangki Ekualisasi</h3></summary>
+<p><strong>Catatan:</strong> Mengatasi pasokan musiman dengan silase anaerobik dan pengumpanan seragam melalui tangki penyangga.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang volume tangki ekualisasi harian dan memperkirakan kehilangan energi selama penyimpanan silase.</p><h4>Poin bahasan</h4><ul><li>Ensilase menyimpan biomassa musiman melalui fermentasi asam laktat pada pH 3,8–4,2, mempertahankan &gt; 90% energi hingga 12 bulan.</li><li>Tangki ekualisasi dengan waktu tinggal 1–3 hari menghomogenkan konsentrasi dan suhu limbah industri sebelum pengumpanan bertahap.</li><li>Tangki terbuka dengan waktu tinggal lebih dari 3 hari di iklim tropis berisiko pra-asidifikasi berlebih dan bau.</li></ul><h4>Definisi &amp; notasi</h4><p>Kehilangan massa kering penyimpanan (DM loss) silase terkompaksi baik berkisar 5–10%; tumpukan terbuka aerobik dapat mencapai 30–50%.</p><h4>Rumus &amp; prosedur</h4><p>Volume tangki ekualisasi: V<sub>eq</sub> = Q<sub>harian</sub> × t<sub>simpan</sub> × 1,2 (faktor ruang bebas 20%). Untuk menstabilkan OLR, bagi umpan menjadi 8–24 dosis kecil per hari (semi-continuous feeding).</p><h4>Contoh &amp; latihan</h4><p>Pabrik biogas menerima 14 ton/hari hanya selama 5 hari kerja per minggu, sedangkan kebutuhan rata-rata digester yang beroperasi 7 hari/minggu ialah 10 ton/hari. Pasokan akhir pekan (2 hari = 20 ton) ditambah cadangan 1 hari (10 ton), dengan ρ = 1,0 ton/m³ dan ruang bebas 20%, memerlukan tangki 30 × 1,2 = 36 m³. Latihan: Hitung silase basah yang perlu dipanen jika kehilangan DM selama penyimpanan 6 bulan sebesar 8%.</p><h4>Batas Cakupan</h4><p>Terbatas pada penyiapan dan penyanggaan umpan di pabrik; logistik panen pertanian tidak dibahas.</p><h4>Keterkaitan</h4><p>Menjamin OLR tunak (Bab 9.B) agar mikroba terhindar dari siklus kelaparan dan beban kejut.</p><h4>Kesalahan umum</h4><p>Membiarkan tangki ekualisasi terbuka tanpa pengadukan ringan di iklim tropis dapat menimbulkan bau H₂S dan VFA serta endapan padatan berat.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 2.4, hlm. 42–48; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.2, hlm. 225–234.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini; Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah; Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug; Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara tepat dalam rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biogas (digester: fixed dome hingga floating drum hingga plug dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab berikutnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ke depan, hasilnya diteruskan ke "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biogas (digester: fixed dome hingga floating drum hingga plug dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dengan angka dan keadaan yang dekat ke persoalan nyata pada Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem volume digester efektif adalah debit harian dikali HRT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dengan angka dan keadaan yang dekat ke persoalan nyata pada Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug, lalu pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug, lalu sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pendalaman: biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 15: Dinamika Pengadukan, Perpindahan Panas, dan Kontrol Buih</h2></summary>
+<p><strong>Catatan:</strong> Pengadukan slurry non-Newtonian, neraca energi digester, serta mitigasi kerak apung dan busa.</p>
+<details>
+<summary><h3>A. Reologi Slurry Non-Newtonian dan Daya Pengadukan Mekanis</h3></summary>
+<p><strong>Catatan:</strong> Perhitungan daya pengaduk baling-baling untuk mencegah zona mati dan pengendapan fluida pseudoplastik.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan daya pengadukan spesifik (W/m³) dan memilih pengaduk berdasarkan kadar padatan total (TS) slurry.</p><h4>Poin bahasan</h4><ul><li>Slurry TS 8–12% bersifat pseudoplastik (shear-thinning): viskositas efektif turun saat laju geser naik.</li><li>Pengadukan dapat dilakukan secara mekanis (submersible propeller sedang, paddle lambat), hidraulik (resirkulasi pompa nosel), atau pneumatik (injeksi biogas dari dasar).</li><li>Daya spesifik tipikal 5–15 W/m³ reaktor. Operasi intermiten, misalnya 15 menit nyala dan 45 menit mati, dapat menghemat listrik parasitik hingga 60%.</li></ul><h4>Definisi &amp; notasi</h4><p>Daya spesifik: P<sub>sp</sub> = P<sub>poros</sub> ÷ V<sub>L</sub> (W/m³). Gradien kecepatan rata-rata G = √(P<sub>poros</sub> ÷ (μ<sub>eff</sub> × V<sub>L</sub>)) (s<sup>−1</sup>); pengadukan lembut dijaga pada 50–80 s<sup>−1</sup>.</p><h4>Rumus &amp; prosedur</h4><p>Daya poros impeler: P<sub>poros</sub> = N<sub>p</sub> × ρ × N³ × D<sub>imp</sub>⁵ (W). N<sub>p</sub> adalah bilangan daya impeler, N putaran (rps), dan D<sub>imp</sub> diameter impeler (m). Energi harian = P<sub>listrik</sub> × jam operasi.</p><h4>Contoh &amp; latihan</h4><p>Digester CSTR aktif 1.000 m³ memakai dua pengaduk selam berdaya desain 10 W/m³, sehingga total daya terpasang 10 kW. Jika beroperasi 20 menit per jam selama 8 jam/hari dan efisiensi motor 0,85, konsumsi listrik = (10 ÷ 0,85) × 8 = 94,1 kWh/hari. Latihan: Hitung daya spesifik aktual jika satu pengaduk rusak dan satu unit 5 kW beroperasi.</p><h4>Batas Cakupan</h4><p>Mencakup pemilihan daya dan tipe pengaduk, bukan simulasi CFD aliran 3D.</p><h4>Keterkaitan</h4><p>Pengadukan mencegah zona mati yang mengurangi HRT efektif (Bab 9.A).</p><h4>Kesalahan umum</h4><p>Pengaduk berkecepatan tinggi yang beroperasi kontinu 24 jam memboroskan 15–25% listrik produksi dan merusak struktur flok sintrofik.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.2.2, hlm. 156–159; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.3, hlm. 268–274.</p>
+</details>
+<details>
+<summary><h3>B. Perhitungan Kehilangan Panas Dinding Tangki dan Kebutuhan Pemanasan Umpan</h3></summary>
+<p><strong>Catatan:</strong> Neraca energi untuk menjaga suhu digester mesofilik atau termofilik dan mengurangi kehilangan panas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kehilangan panas melalui dinding, lantai, dan atap serta beban pemanasan substrat masuk.</p><h4>Poin bahasan</h4><ul><li>Beban termal mencakup pemanasan umpan dingin ke suhu reaktor (Q<sub>umpan</sub>) dan penggantian panas yang hilang dari selubung tangki (Q<sub>rugi</sub>).</li><li>Wol mineral atau poliuretan setebal 80–120 mm pada dinding beton/baja menekan koefisien perpindahan panas menyeluruh (U) hingga di bawah 0,35 W/(m²·K).</li><li>Pipa pemanas internal atau penukar kalor eksternal tipe tube-in-tube membantu mencegah kerak (fouling).</li></ul><h4>Definisi &amp; notasi</h4><p>U = koefisien perpindahan panas menyeluruh (W/(m²·K)); A<sub>i</sub> = luas permukaan tangki ke-i (m²); ΔT = T<sub>digester</sub> − T<sub>lingkungan</sub> (K atau °C).</p><h4>Rumus &amp; prosedur</h4><p>Pemanasan umpan: Q<sub>umpan</sub> = m<sub>umpan</sub> × c<sub>p</sub> × (T<sub>digester</sub> − T<sub>umpan</sub>) ÷ 86.400 (kW), dengan m<sub>umpan</sub> dalam kg/hari dan c<sub>p</sub> ≈ 4,18 kJ/(kg·K). Kehilangan selubung: Q<sub>rugi</sub> = Σ(U<sub>i</sub> × A<sub>i</sub> × ΔT<sub>i</sub>) ÷ 1.000 (kW). Total kebutuhan panas = Q<sub>umpan</sub> + Q<sub>rugi</sub>.</p><h4>Contoh &amp; latihan</h4><p>Digester CSTR bersuhu 37 °C menerima 10.000 kg umpan/hari pada 25 °C, dengan c<sub>p</sub> = 4,18 kJ/(kg·K). Q<sub>umpan</sub> = 10.000 × 4,18 × (37 − 25) ÷ 86.400 = 5,81 kW. Dinding terisolasi seluas 250 m² memiliki U = 0,35 W/(m²·K); atap membran 150 m² memiliki U = 1,2 W/(m²·K). Pada suhu udara 22 °C, Q<sub>rugi</sub> = [(0,35×250×15) + (1,2×150×15)] ÷ 1.000 = (1.312,5 + 2.700) ÷ 1.000 = 4,01 kW. Total daya pemanas = 5,81 + 4,01 = 9,82 kW<sub>th</sub>. Latihan: Hitung fraksi panas CHP 50 kW<sub>e</sub> (efisiensi termal 45%) yang digunakan digester ini.</p><h4>Batas Cakupan</h4><p>Mencakup neraca panas kondisi tunak; pra-perlakuan uap THP dibahas pada Bab 14.B.</p><h4>Keterkaitan</h4><p>Menjaga kestabilan suhu operasi yang disyaratkan pada Bab 7.A.</p><h4>Kesalahan umum</h4><p>Air > 75 °C dalam penukar kalor berisi cairan kaya kalsium dapat membentuk kerak CaCO₃ keras dan memanggang bahan organik di pipa pemanas.</p>
+<p><strong>Sumber:</strong> 1) Tchobanoglous dkk. (2014), Wastewater Engineering (Ed. 5, McGraw-Hill), Bab 14, hlm. 1510–1515; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.4.4, hlm. 274–280.</p>
+</details>
+<details>
+<summary><h3>C. Pencegahan Kerak Apung (Scum) dan Masalah Busa Berlebih (Foaming)</h3></summary>
+<p><strong>Catatan:</strong> Membedakan penyebab kerak padat mengapung dan luapan busa gas serta menentukan penanggulangannya.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membedakan pemicu kerak serat (scum) dan busa biologis (foaming), lalu menerapkan tindakan mekanis atau kimiawi tanpa meracuni mikroba.</p><h4>Poin bahasan</h4><ul><li>Serat ringan, lemak, dan plastik yang terangkat gelembung gas membentuk scum setebal 20–80 cm dan dapat menyumbat pelepasan biogas.</li><li>Foaming dipicu beban kejut protein/lipid, surfaktan detergen, ketidakseimbangan VFA, atau bakteri berfilamen (Nocardia/Microthrix) dari lumpur aktif.</li><li>Mitigasi mencakup top-spray digestat bertekanan, pemecah kerak mekanis, penurunan OLR sementara, dan anti-busa silikon/minyak nabati yang mudah terurai.</li></ul><h4>Definisi &amp; notasi</h4><p>Potensi busa dinilai dari tinggi busa dan waktu paruh pecahnya (foam half-life). Sisakan ruang kepala minimum 15–20% agar busa tidak menyumbat pipa gas keluar.</p><h4>Rumus &amp; prosedur</h4><p>Prosedur darurat foaming: (1) Hentikan umpan 24–48 jam; (2) Turunkan level cairan 10–15% untuk memberi ruang ekspansi; (3) Periksa rasio FOS/TAC dan protein influen; (4) Jika perlu, injeksikan anti-busa 10–50 mg/L.</p><h4>Contoh &amp; latihan</h4><p>Digester 500 m³ mengalami busa setinggi 60 cm yang masuk perangkap buih (foam trap) setelah pergantian mendadak ke limbah katering tinggi minyak. Umpan dihentikan 36 jam dan supernatan disemprotkan balik; busa turun menjadi 10 cm dan FOS/TAC dari 0,48 menjadi 0,33. Latihan: Rancang posisi pipa keluar gas dan pelindung layar anti-buih di bawah atap CSTR.</p><h4>Batas Cakupan</h4><p>Mencakup pengendalian kerak dan busa dalam reaktor; pemisahan minyak/lemak hulu dibahas di Bab 14.</p><h4>Keterkaitan</h4><p>Mencegah buih slurry menyumbat pipa dan unit pemurnian gas (Bab 16).</p><h4>Kesalahan umum</h4><p>Sabun atau anti-busa berbasis siloksan berlebih dapat mencemari biogas dengan uap siloksan yang merusak mesin CHP.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 16, hlm. 131–138; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.2.2, hlm. 158–159.</p>
+</details>
+<details>
+<summary><h3>D. Instrumentasi Pemantauan Online dan Otomasi Kendali Proses</h3></summary>
+<p><strong>Catatan:</strong> Memilih sensor aliran dan tekanan gas, penganalisis komposisi, serta SCADA untuk pabrik biogas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Merancang instrumentasi minimum (P&amp;ID) untuk memantau stabilitas biologis dan keselamatan tekanan digester komersial.</p><h4>Poin bahasan</h4><ul><li>Fase cair: termokopel Pt100 (suhu), sensor level radar/hidrostatik, dan pengukur aliran magnetik pada pipa lumpur.</li><li>Fase gas: pengukur aliran massa termal (thermal mass flow meter) atau ultrasonik; penganalisis NDIR (CH₄, CO₂) dan sel elektrokimia (O₂, H₂S).</li><li>Gunakan pengukur aliran terkalibrasi untuk gas basah agar kondensasi uap air tidak menyimpangkan pembacaan.</li></ul><h4>Definisi &amp; notasi</h4><p>SCADA (Supervisory Control and Data Acquisition) menghubungkan sinyal sensor 4–20 mA ke PLC untuk mengendalikan pompa umpan, pengaduk, dan katup pengaman otomatis.</p><h4>Rumus &amp; prosedur</h4><p>Koreksi aliran gas volumetrik lapangan (Q<sub>aktual</sub> pada T<sub>gas</sub>, P<sub>gas</sub>) ke kondisi normal kering (Nm³/jam): Q<sub>N</sub> = Q<sub>aktual</sub> × [(P<sub>atm</sub> + P<sub>ukur</sub> − P<sub>uap</sub>) ÷ 101,325] × [273,15 ÷ (273,15 + T<sub>gas</sub>)].</p><h4>Contoh &amp; latihan</h4><p>Meter mengukur 120 m³/jam biogas jenuh uap air pada 35 °C (P<sub>uap</sub> = 5,63 kPa), tekanan ukur +2,0 kPa, dan P<sub>atm</sub> = 101,325 kPa. Maka Q<sub>N</sub> = 120 × [(101,325 + 2,0 − 5,63) ÷ 101,325] × (273,15 ÷ 308,15) = 120 × 0,9642 × 0,8864 = 102,56 Nm³/jam. Latihan: Tentukan set-point alarm tinggi O₂ pada pipa gas keluaran (umumnya &gt; 1–2% vol).</p><h4>Batas Cakupan</h4><p>Mencakup instrumentasi proses dan pembacaan aliran; deteksi kebocoran area ATEX dibahas di Bab 18.</p><h4>Keterkaitan</h4><p>Data waktu nyata mendukung neraca COD (Bab 4.C) dan kendali blower (Bab 12.D).</p><h4>Kesalahan umum</h4><p>Sensor elektrokimia H₂S yang terus terpapar 24 jam pada gas mentah jenuh dapat rusak dalam hitungan minggu akibat kejenuhan kimiawi.</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 5.5, hlm. 281–290; 2) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 7.5, hlm. 170–175.</p>
+</details>
+<details>
+<summary><h3>E. Pemulihan Digester yang Mengalami Asidifikasi dan Penghentian Darurat</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan tahapan penyelamatan metanogen pada reaktor dengan pH turun parah.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Mendiagnosis tingkat kegagalan proses dan memulihkan OLR bertahap hingga normal.</p><h4>Poin bahasan</h4><ul><li>Tahap pemulihan: (1) Hentikan umpan; (2) Naikkan pH bertahap ke 6,9–7,1 dengan NaHCO₃ sambil memantau FAN; (3) Biarkan metanogen mengonsumsi VFA hingga FOS/TAC &lt; 0,30 sebelum umpan dimulai kembali.</li><li>Jika pH di bawah 5,5 selama lebih dari 1 minggu, pertimbangkan pengurasan sebagian (partial reseeding) dan penambahan inokulum segar dari pabrik lain.</li><li>Tambahkan elemen jejak (Co/Ni/Fe) bila VFA tetap tinggi meski umpan dihentikan.</li></ul><h4>Definisi &amp; notasi</h4><p>Waktu pemulihan (recovery time) bergantung pada konsumsi asetat sisa oleh biomassa: t<sub>pulih</sub> ≈ [VFA<sub>sisa</sub>] ÷ (k<sub>m,ac</sub> × X<sub>ac</sub> × I<sub>pH</sub>).</p><h4>Rumus &amp; prosedur</h4><p>Setelah FOS/TAC turun ke 0,30, jangan langsung kembali ke beban 100%. Mulai pada 30–40% OLR normal, lalu naikkan 15–20% setiap 5–7 hari jika CH₄ kembali di atas 55%.</p><h4>Contoh &amp; latihan</h4><p>Digester 200 m³ terasidifikasi pada pH 6,1 dengan VFA 4.200 mg HAc/L dan BA 900 mg CaCO₃/L. Setelah umpan dihentikan, BA dinaikkan 1.500 mg/L dengan NaHCO₃: kebutuhan = 1,68 × 1.500 × 200 × 10<sup>−3</sup> = 504 kg, diberikan dalam 3 dosis terpisah. Dalam 10 hari, VFA turun menjadi 750 mg/L dan pH stabil pada 7,1. Latihan: Jelaskan mengapa penggantian 50% isi tangki dengan inokulum aktif lebih cepat daripada menunggu pertumbuhan alami jika X<sub>ac</sub> telah turun 80%.</p><h4>Batas Cakupan</h4><p>Mencakup pengendalian operasi reaktor sebelum pembahasan pembersihan gas hilir di Bab 16.</p><h4>Keterkaitan</h4><p>Menggabungkan pengendalian pH, alkalinitas, FOS/TAC (Bab 7), dan dosis penetral (Bab 7.C).</p><h4>Kesalahan umum</h4><p>Umpan segar meski sedikit saat pH masih di bawah 6,4 tetap memasok bahan bagi asidogen untuk menghasilkan lebih banyak asam.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 15, hlm. 126–130; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 3.2, hlm. 50–52.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di; Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di; Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di; Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok kegagalan model aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: volume digester efektif adalah debit harian dikali HRT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di meletakkan bekal bagi seluruh rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: energi rumah tangga dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi: energi rumah tangga dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan pH optimum fermentasi anaerob 6,4 sampai 7,9. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem suhu optimum mesofilik sekitar 35 derajat Celsius pada sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Parameter penentu dan sensitivitasnya pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
+<summary><h2>Bab 16: Pemurnian dan Upgrading Biogas: Penyingkiran H₂S, CO₂, Uap Air, dan Siloksan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penghilangan pengotor korosif dan peningkatan biogas menjadi biometana setara gas alam.</p>
+<details>
+<summary><h3>A. Dehumidifikasi (Pengeringan Uap Air) dan Perangkap Kondensat</h3></summary>
+<p><strong>Catatan:</strong> Hitung uap air jenuh serta rancang pendinginan dan perangkap kondensat pada pipa.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung kondensasi saat biogas didinginkan dari 37 °C ke suhu ruang atau 5 °C serta merancang titik rendah perangkap.</p><h4>Poin bahasan</h4><ul><li>Biogas digester jenuh uap air; kondensasi menyumbat pipa (water lock) dan melarutkan H₂S/CO₂ menjadi asam korosif.</li><li>Metode pasif: pipa miring minimum 1–2% menuju perangkap kondensat; pipa bawah tanah lebih dingin.</li><li>Metode aktif: chiller menurunkan titik embun ke 4–5 °C; pemanasan ulang menghasilkan kelembapan relatif di bawah 50%.</li></ul><h4>Definisi &amp; notasi</h4><p>Tekanan uap jenuh (P<sub>sat</sub>) pada 37 °C ≈ 6,28 kPa (~62 g H₂O/Nm³ gas), sedangkan pada 5 °C ≈ 0,87 kPa (~6,8 g H₂O/Nm³).</p><h4>Rumus &amp; prosedur</h4><p>Massa air terkondensasi per Nm³ gas kering: Δm<sub>H2O</sub> = M<sub>H2O</sub> ÷ 22,414 × {[P<sub>sat</sub>(T₁) ÷ (P<sub>tot</sub> − P<sub>sat</sub>(T₁))] − [P<sub>sat</sub>(T₂) ÷ (P<sub>tot</sub> − P<sub>sat</sub>(T₂))]} kg/Nm³, dengan M<sub>H2O</sub> = 0,018 kg/mol.</p><h4>Contoh &amp; latihan</h4><p>Biogas jenuh 200 Nm³/jam pada 37 °C mengandung 0,053 kg H₂O/Nm³; setelah didinginkan chiller ke 5 °C, kandungannya 0,007 kg/Nm³. Pada 101,3 kPa, kondensat = 200 × (0,053 − 0,007) = 9,20 kg/jam (220,8 liter/hari). Latihan: Hitung tinggi minimum segel air perangkap pasif jika tekanan pipa mencapai 40 mbar (40 cm H₂O).</p><h4>Batas Cakupan</h4><p>Fokus pada pemisahan fisik uap air; adsorpsi ekstrem untuk CNG/LNG dibahas di Subbab 16.D.</p><h4>Keterkaitan</h4><p>Gas wajib dikeringkan sebelum memasuki filter karbon aktif atau kompresor.</p><h4>Kesalahan umum</h4><p>Pipa tanpa kemiringan dan perangkap menampung air di lekukan, memutus aliran menuju kompor atau mesin.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 14.2, hlm. 329–332; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.3, hlm. 323–326.</p>
+</details>
+<details>
+<summary><h3>B. Desulfurisasi Biologis (Micro-Aeration &amp; Biotrickling Filter)</h3></summary>
+<p><strong>Catatan:</strong> Bakteri pengoksidasi sulfida (Thiobacillus) mengoksidasi H₂S menggunakan dosis udara mikro terkontrol.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung dosis udara/oksigen stoikiometrik untuk desulfurisasi in-situ dan merancang biotrickling filter eksternal.</p><h4>Poin bahasan</h4><ul><li>Oksidasi parsial: 2 H₂S + O₂ → 2 S⁰↓ + 2 H₂O; kebutuhan teoretisnya 0,5 mol O₂ per mol H₂S.</li><li>Injeksi udara mikro 2–6% volume biogas ke ruang kepala menurunkan H₂S dari 3.000 ppm menjadi di bawah 100–200 ppm.</li><li>Udara berlebih 8–10% berisiko mengencerkan biogas dengan N₂ dan memicu ledakan saat produksi mendadak turun.</li></ul><h4>Definisi &amp; notasi</h4><p>Rasio O₂/H₂S aktual umumnya 1,5–2,5 kali stoikiometrik, karena oksidasi lanjut S⁰ menjadi SO₄<sup>2−</sup> dan respirasi aerobik memakai O₂.</p><h4>Rumus &amp; prosedur</h4><p>Debit O₂: Q<sub>O2</sub> = 0,5 × f<sub>kelebihan</sub> × Q<sub>biogas</sub> × (C<sub>H2S,ppm</sub> × 10<sup>−6</sup>). Udara mengandung 21% O₂, sehingga debit udara = Q<sub>O2</sub> ÷ 0,21. Pasang interlock penghenti pompa udara jika O₂ gas keluar &gt; 1,0%.</p><h4>Contoh &amp; latihan</h4><p>Biogas 100 Nm³/jam mengandung 2.500 ppm H₂S (0,25% vol = 0,25 Nm³ H₂S/jam). Dengan f<sub>kelebihan</sub> = 2,0, Q<sub>O2</sub> = 0,5 × 2,0 × 0,25 = 0,25 Nm³/jam. Debit udara = 0,25 ÷ 0,21 = 1,19 Nm³/jam (1,19% debit biogas). Latihan: Hitung persentase penurunan CH₄ dari 60% akibat pengenceran oleh N₂ dalam udara tersebut.</p><h4>Batas Cakupan</h4><p>Fokus pada desulfurisasi biologis; penyerapan kimiawi kering hingga &lt; 10 ppm dibahas di Subbab 16.C.</p><h4>Keterkaitan</h4><p>Subbab ini melanjutkan penanganan sulfida fase cair (Bab 8.D) ke pembersihan fase gas.</p><h4>Kesalahan umum</h4><p>Injeksi udara konstan tanpa kontrol proporsional dapat menaikkan O₂ melewati batas aman saat produksi digester berhenti.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 14.2.2, hlm. 333–337; 2) Khanal (2008), Anaerobic Biotechnology for Bioenergy Production (ISBN 978-0-813-82346-1), Bab 7.6, hlm. 153–156.</p>
+</details>
+<details>
+<summary><h3>C. Desulfurisasi Kimia-Fisika (Oksida Besi, Karbon Aktif, dan Penyerap Siloksan)</h3></summary>
+<p><strong>Catatan:</strong> Desain kolom unggun tetap besi spons atau Fe₂O₃ dan karbon aktif untuk spesifikasi mesin atau biometana.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung ukuran kolom oksida besi dan masa penggantian media berdasarkan beban H₂S harian, serta memahami penyingkiran siloksan.</p><h4>Poin bahasan</h4><ul><li>Reaksi besi oksida terhidrasi: Fe₂O₃ + 3 H₂S → Fe₂S₃ + 3 H₂O; kapasitas praktis ~0,15–0,25 kg S/kg media Fe₂O₃/serpih besi.</li><li>Karbon aktif terimpregnasi KI/KOH memoles gas hingga &lt; 5–10 ppm H₂S dan menyerap siloksan pembentuk SiO₂ abrasif di silinder mesin.</li><li>Regenerasi besi oksida dengan udara bersifat eksotermik; media harus dibasahi untuk mencegah pembakaran spontan.</li></ul><h4>Definisi &amp; notasi</h4><p>EBCT (Empty Bed Contact Time) kolom unggun tetap dijaga ≥ 30–60 detik, dengan kecepatan superfisial gas 0,05–0,15 m/s.</p><h4>Rumus &amp; prosedur</h4><p>Laju massa sulfur masuk: m<sub>S</sub> = Q<sub>biogas</sub> × (C<sub>H2S,ppm</sub> × 10<sup>−6</sup>) × (32,06 ÷ 22,414) kg S/jam. Umur jenuh media (hari) = (M<sub>media</sub> × kapasitas serap) ÷ (m<sub>S</sub> × 24).</p><h4>Contoh &amp; latihan</h4><p>Biogas 50 Nm³/jam dengan 400 ppm H₂S melewati kolom pelet Fe₂O₃ 600 kg berkapasitas efektif 0,20 kg S/kg. Beban sulfur = 50 × (400 × 10<sup>−6</sup>) × (32,06 ÷ 22,414) = 0,0286 kg/jam = 0,686 kg/hari. Kapasitas kolom = 600 × 0,20 = 120 kg S. Umur pakai = 120 ÷ 0,686 = 174,9 hari (~5,8 bulan). Latihan: Hitung volume kolom jika densitas curah 750 kg/m³ dan periksa pemenuhan EBCT ≥ 30 detik.</p><h4>Batas Cakupan</h4><p>Terbatas pada jejak H₂S dan siloksan; pemisahan CO₂ dalam jumlah besar dibahas di Subbab 16.D dan 16.E.</p><h4>Keterkaitan</h4><p>Penanganan ini membantu memenuhi garansi kualitas gas pabrikan mesin CHP di Bab 17.</p><h4>Kesalahan umum</h4><p>Karbon aktif polos tanpa pendinginan dan pengeringan tersumbat kondensat sehingga gagal menyerap H₂S dan siloksan.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 14.2.3–14.2.4, hlm. 337–342; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.3, hlm. 326–334.</p>
+</details>
+<details>
+<summary><h3>D. Upgrading Biogas menjadi Biometana: Water Scrubbing dan PSA</h3></summary>
+<p><strong>Catatan:</strong> Pemisahan CO₂ melalui pencucian air bertekanan tinggi atau PSA untuk menghasilkan biometana dengan >96% CH₄.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membandingkan High-Pressure Water Scrubbing (HPWS) dan Pressure Swing Adsorption (PSA), serta menghitung daya kompresi dan kehilangan metana.</p><h4>Poin bahasan</h4><ul><li>Water Scrubbing (8–12 bar) memanfaatkan kelarutan CO₂ dalam air yang ~26 kali kelarutan CH₄; menara absorpsi diikuti flash pemulihan CH₄ dan stripper regenerasi air.</li><li>PSA (4–7 bar) memakai CMS atau zeolit untuk menahan CO₂ menurut ukuran/laju difusi; empat kolom bergantian menjalani adsorpsi, depresurisasi, purifikasi, dan represurisasi.</li><li>Energi upgrading 0,20–0,30 kWh listrik/Nm³ biogas mentah; methane slip dijaga &lt; 1,0–1,5%.</li></ul><h4>Definisi &amp; notasi</h4><p>Perolehan metana (Methane Recovery) = (Q<sub>biometana</sub> × y<sub>CH4,out</sub>) ÷ (Q<sub>biogas</sub> × y<sub>CH4,in</sub>) × 100%. Methane slip = 100% − Methane Recovery.</p><h4>Rumus &amp; prosedur</h4><p>Untuk Q<sub>biogas</sub> = 500 Nm³/jam, kadar CH₄ 60%, produk 97% CH₄, dan perolehan 98,5%: CH₄ produk = 500 × 0,60 × 0,985 = 295,5 Nm³/jam; Q<sub>biometana</sub> = 295,5 ÷ 0,97 = 304,64 Nm³/jam.</p><h4>Contoh &amp; latihan</h4><p>HPWS mengolah 400 Nm³/jam biogas dengan 62% CH₄, konsumsi 0,25 kWh/Nm³, produk 96% CH₄, dan methane slip 1,2% (recovery 98,8%). Daya = 400 × 0,25 = 100 kW. Produksi biometana = (400 × 0,62 × 0,988) ÷ 0,96 = 255,23 Nm³/jam. CH₄ terbuang = 400 × 0,62 × 0,012 = 2,98 Nm³/jam; bakar pada thermal oxidizer untuk mencegah dampak GWP. Latihan: Hitung persentase daya listrik 100 kW terhadap energi kimia biometana yang dihasilkan.</p><h4>Batas Cakupan</h4><p>Membahas HPWS dan PSA; membran polimer serta pencucian amina dibahas di Subbab 16.E.</p><h4>Keterkaitan</h4><p>Teknologi ini menghasilkan bahan bakar setara gas alam (CNG/jaringan pipa) untuk transportasi di Bab 17.</p><h4>Kesalahan umum</h4><p>H₂S tinggi pada biogas mentah dapat meracuni permanen situs aktif zeolit di kolom PSA.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 15.2–15.3, hlm. 345–359; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 6.3, hlm. 176–186.</p>
+</details>
+<details>
+<summary><h3>E. Pemisahan Membran Polimer, Pencucian Amina Kimia, dan Bio-LNG</h3></summary>
+<p><strong>Catatan:</strong> Bandingkan membran selektif, absorpsi amina berkemurnian 99%, dan pencairan kriogenik biometana.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Memilih membran multistage atau pencucian amina (MEA/MDEA) berdasarkan target CH₄, ketersediaan panas buangan, dan biaya modal.</p><h4>Poin bahasan</h4><ul><li>Membran poliimida/polisulfon (8–16 bar) meloloskan CO₂ 20–50 kali lebih cepat daripada CH₄; resirkulasi 2–3 tahap menghasilkan kemurnian &gt; 97% dan methane slip &lt; 0,5%.</li><li>Pencucian amina (MEA/DEA/MDEA) bekerja hampir pada tekanan atmosfer, dengan selektivitas nyaris 100% (methane slip &lt; 0,1%, kemurnian &gt; 99%); regenerasi memerlukan panas 120–150 °C (~0,55 kWh<sub>th</sub>/Nm³ biogas).</li><li>Bio-LNG dicairkan pada −162 °C; CO₂ harus &lt; 50 ppm dan uap air &lt; 1 ppm untuk mencegah es kering membeku di penukar panas kriogenik.</li></ul><h4>Definisi &amp; notasi</h4><p>Faktor selektivitas membran (α<sub>CO2/CH4</sub>) = permeabilitas CO₂ ÷ permeabilitas CH₄; nilai komersial umumnya 25–60.</p><h4>Rumus &amp; prosedur</h4><p>Beban panas regenerasi: Q<sub>reg</sub> = Q<sub>biogas</sub> × e<sub>reg</sub> (kW<sub>th</sub>), dengan e<sub>reg</sub> ≈ 0,50–0,60 kWh<sub>th</sub>/Nm³ biogas mentah. Amina cocok bila tersedia panas berlebih dari CHP atau boiler biomassa murah.</p><h4>Contoh &amp; latihan</h4><p>Pabrik mengolah 600 Nm³/jam biogas untuk Bio-LNG. Pencucian amina memakai listrik pompa 0,12 kWh<sub>e</sub>/Nm³ = 72 kW<sub>e</sub> dan panas regenerasi 0,55 kWh<sub>th</sub>/Nm³ = 330 kW<sub>th</sub>. Produk mengandung 99,5% CH₄ dengan kehilangan 0,08%. Latihan: Bandingkan konsumsi listrik tahunan (8.000 jam/tahun) unit amina dengan membran (0,24 kWh<sub>e</sub>/Nm³, tanpa panas).</p><h4>Batas Cakupan</h4><p>Subbab ini menutup pemurnian gas; pemanfaatan gas murni maupun mentah dibahas di Bab 17.</p><h4>Keterkaitan</h4><p>Subbab ini melengkapi matriks teknologi upgrading pada Subbab 16.D.</p><h4>Kesalahan umum</h4><p>Membran satu tahap tanpa resirkulasi retentat/permeat dapat meningkatkan methane slip hingga 8–12% dan merusak ekonomi proyek.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 15.4–15.6, hlm. 359–370; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.3–6.4, hlm. 334–342.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang proses: metanogenesis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian proses: metanogenesis dan kedudukannya dalam bab ini; Mekanisme proses: metanogenesis langkah demi langkah; Bukti, data, dan contoh pendukung proses: metanogenesis; Teknik pengukuran yang terkait dengan proses: metanogenesis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang proses: metanogenesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian proses: metanogenesis dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian proses: metanogenesis dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Batas keabsahan uraian tentang proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian proses: metanogenesis dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian proses: metanogenesis dalam batas keabsahan uraian tentang proses: metanogenesis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian proses: metanogenesis dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pengertian proses: metanogenesis dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: suhu optimum mesofilik sekitar 35 derajat Celsius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pengertian proses: metanogenesis dan kedudukannya dalam bab ini yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang proses: metanogenesis. Ruang subbab berikutnya ("Mekanisme proses: metanogenesis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian proses: metanogenesis dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Batas keabsahan uraian tentang proses: metanogenesis. Ke depan, hasilnya diteruskan ke "Mekanisme proses: metanogenesis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Batas keabsahan uraian tentang proses: metanogenesis dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme proses: metanogenesis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme proses: metanogenesis langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Batas keabsahan uraian tentang proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme proses: metanogenesis langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme proses: metanogenesis langkah demi langkah dalam batas keabsahan uraian tentang proses: metanogenesis</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud mekanisme proses: metanogenesis langkah demi langkah dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme proses: metanogenesis langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme proses: metanogenesis langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Batas keabsahan uraian tentang proses: metanogenesis dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme proses: metanogenesis langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang proses: metanogenesis. Ruang subbab sebelumnya ("Pengertian proses: metanogenesis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian proses: metanogenesis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme proses: metanogenesis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme proses: metanogenesis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukti, data, dan contoh pendukung proses: metanogenesis secara tepat dalam rangkaian Batas keabsahan uraian tentang proses: metanogenesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada bukti, data, dan contoh pendukung proses: metanogenesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang proses: metanogenesis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud bukti, data, dan contoh pendukung proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada bukti, data, dan contoh pendukung proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung proses: metanogenesis yang dibangun di atas pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang proses: metanogenesis. Ruang subbab sebelumnya ("Mekanisme proses: metanogenesis langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme proses: metanogenesis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknik pengukuran yang terkait dengan proses: metanogenesis secara tepat dalam rangkaian Batas keabsahan uraian tentang proses: metanogenesis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada teknik pengukuran yang terkait dengan proses: metanogenesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan proses: metanogenesis dalam batas keabsahan uraian tentang proses: metanogenesis</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan proses: metanogenesis dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang proses: metanogenesis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada teknik pengukuran yang terkait dengan proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Batas keabsahan uraian tentang proses: metanogenesis diambil kasus yang memuat teknik pengukuran yang terkait dengan proses: metanogenesis, lalu teknik pengukuran yang terkait dengan proses: metanogenesis dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung proses: metanogenesis") dan subbab berikutnya ("Sintesis sementara mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Batas keabsahan uraian tentang proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan proses: metanogenesis, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai sintesis sementara mengenai proses: metanogenesis sebagai bagian utuh dari Batas keabsahan uraian tentang proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sintesis sementara mengenai proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai proses: metanogenesis dalam batas keabsahan uraian tentang proses: metanogenesis</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sintesis sementara mengenai proses: metanogenesis yang dibangun di atas pakem pH optimum fermentasi anaerob 6,4 sampai 7,9, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang proses: metanogenesis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Batas keabsahan uraian tentang proses: metanogenesis. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Batas keabsahan uraian tentang proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h2>Bab 17: Pemanfaatan Biogas dan Pengelolaan Digestat</h2></summary>
+<p><strong>Catatan:</strong> Pemanfaatan biogas untuk panas, listrik CHP, dan bahan bakar; pengolahan digestat menjadi pupuk bernilai ekonomi.</p>
+<details>
+<summary><h3>A. Pemanfaatan Langsung: Kompor Biogas, Boiler, dan Indeks Wobbe</h3></summary>
+<p><strong>Catatan:</strong> Merancang pembakar berkecepatan nyala rendah dan menyetarakan masukan energi dengan Indeks Wobbe.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Membandingkan ukuran lubang nosel (orifice) kompor biogas dan LPG, menghitung efisiensi termal boiler, serta menentukan Indeks Wobbe.</p><h4>Poin bahasan</h4><ul><li>Kecepatan rambat api laminar biogas lambat (~0,25 m/s, dibandingkan 0,40 m/s untuk gas alam). Lubang nosel dan port pembakar perlu lebih besar, dengan tekanan kerja lebih rendah (8–25 mbar).</li><li>Biogas berkadar 60% CH₄ memerlukan ~5,7 m³ udara stoikiometrik per m³ biogas, jauh di bawah LPG (~28 m³/m³).</li><li>Boiler uap/air panas berbahan bakar biogas berefisiensi termal 82–88%. Desulfurisasi parsial (&lt; 500 ppm H₂S) memadai; kondensat dibuang.</li></ul><h4>Definisi &amp; notasi</h4><p>Indeks Wobbe (W<sub>s</sub>) = HHV<sub>gas</sub> ÷ √d; d adalah kerapatan relatif terhadap udara (udara = 1,0). Untuk biogas 60% CH₄, d = 1,221 ÷ 1,293 = 0,944.</p><h4>Rumus &amp; prosedur</h4><p>Daya panas pembakar: P<sub>th</sub> = Q<sub>biogas</sub> × LHV<sub>biogas</sub> × η<sub>bakar</sub> ÷ 3,6 (kW). Untuk mengubah kompor LPG, perbesar diameter nosel sekitar 2,0–2,5 kali dan kecilkan bukaan udara primer agar api tidak terangkat (lift-off).</p><h4>Contoh &amp; latihan</h4><p>Untuk biogas 60% CH₄, HHV = 0,60 × 39,8 = 23,88 MJ/Nm³ dan d = 0,944. Indeks Wobbe W<sub>s</sub> = 23,88 ÷ √0,944 = 24,58 MJ/Nm³ (gas alam ~50 MJ/Nm³). Kompor 1,5 kW<sub>th</sub> dengan η = 0,55 dan LHV = 21,48 MJ/Nm³ memerlukan debit = (1,5 × 3,6) ÷ (21,48 × 0,55) = 0,457 Nm³/jam (457 L/jam). Latihan: Hitung lama pemakaian kompor per hari jika digester menghasilkan 2,2 Nm³ biogas/hari.</p><h4>Batas Cakupan</h4><p>Mencakup pembakaran stasioner (kompor dan boiler); mesin pembakaran dalam untuk pembangkit listrik dibahas di Subbab 17.B.</p><h4>Keterkaitan</h4><p>Menggunakan nilai kalor gas dari Bab 1.A dan sistem pemurnian dasar dari Bab 16.A–B.</p><h4>Kesalahan umum</h4><p>Selang biogas pada kompor LPG standar tanpa perubahan diameter nosel dapat menyebabkan api gagal menyala atau padam karena terhembus udara.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.4, hlm. 45–47; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.5, hlm. 343–348.</p>
+</details>
+<details>
+<summary><h3>B. Pembangkit Listrik dan Panas Terpadu (CHP): Mesin Otto, Dual-Fuel, dan Turbin Mikro</h3></summary>
+<p><strong>Catatan:</strong> Mengevaluasi efisiensi listrik dan panas CHP berbahan bakar biogas serta persyaratan mutu gas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung daya listrik (kW<sub>e</sub>) dan panas pulih (kW<sub>th</sub>) dari produksi biogas harian serta membandingkan mesin Otto dan diesel dual-fuel.</p><h4>Poin bahasan</h4><ul><li>Mesin gas Otto (100% biogas) berefisiensi listrik 32–42% (meningkat pada skala 50 kW–2 MW), panas pulih 40–48%, dan total CHP 75–86%.</li><li>Mesin diesel dual-fuel memerlukan 10–15% solar penyala (pilot diesel). Metana tidak menyala sendiri oleh kompresi karena bilangan oktannya tinggi (~120–130).</li><li>Gas CHP perlu memenuhi H₂S &lt; 100–200 ppm, kelembapan relatif &lt; 80%, dan siloksan &lt; 5 mg/Nm³ untuk mencegah korosi oli serta keausan silinder.</li></ul><h4>Definisi &amp; notasi</h4><p>Konsumsi panas spesifik mesin (Heat Rate) = 3,6 ÷ η<sub>e</sub> (MJ<sub>LHV</sub>/kWh<sub>e</sub>). Beban parasitik listrik pabrik umumnya 8–15% listrik bruto.</p><h4>Rumus &amp; prosedur</h4><p>Daya listrik bruto: P<sub>e</sub> = (Q<sub>biogas,hari</sub> × LHV<sub>biogas</sub> × η<sub>e</sub>) ÷ (3,6 × t<sub>op</sub>) kW<sub>e</sub>, dengan t<sub>op</sub> = jam operasi per hari. Panas pulih dari jaket air dan gas buang: P<sub>th</sub> = P<sub>e</sub> × (η<sub>th</sub> ÷ η<sub>e</sub>).</p><h4>Contoh &amp; latihan</h4><p>Pabrik menghasilkan 2.400 Nm³/hari biogas 60% CH₄ (LHV = 21,48 MJ/Nm³). Energi kimia harian = 2.400 × 21,48 = 51.552 MJ/hari (14.320 kWh<sub>th</sub>/hari). Dengan operasi 24 jam, η<sub>e</sub> = 38%, dan η<sub>th</sub> = 44%, P<sub>e</sub> = (14.320 × 0,38) ÷ 24 = 226,7 kW<sub>e</sub> dan P<sub>th</sub> = (14.320 × 0,44) ÷ 24 = 262,5 kW<sub>th</sub>. Jika beban internal 12%, listrik bersih terjual = 226,7 × 0,88 = 199,5 kW<sub>e</sub>. Latihan: Hitung selisih kW<sub>e</sub> jika mesin kecil berefisiensi η<sub>e</sub> = 30% digunakan.</p><h4>Batas Cakupan</h4><p>Berfokus pada konversi energi CHP stasioner; biometana kendaraan dibahas di Subbab 17.C.</p><h4>Keterkaitan</h4><p>Panas P<sub>th</sub> dapat digunakan untuk pemanas digester (Bab 15.B) dan unit THP (Bab 14.B).</p><h4>Kesalahan umum</h4><p>Genset bensin/diesel modifikasi dengan biogas H₂S 1.500 ppm tanpa desulfurisasi dapat mengasamkan oli dan merusak blok mesin dalam 500–1.000 jam kerja.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 16, hlm. 375–396; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.5, hlm. 348–360.</p>
+</details>
+<details>
+<summary><h3>C. Injeksi Jaringan Gas Alam dan Bahan Bakar Kendaraan (Bio-CNG)</h3></summary>
+<p><strong>Catatan:</strong> Membahas standar biometana untuk injeksi pipa gas dan kompresi 200–250 bar sebagai Bio-CNG.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Pembaca mampu memeriksa kelayakan biometana untuk jaringan pipa atau Bio-CNG dan menghitung energi kompresi bertahap.</p><h4>Poin bahasan</h4><ul><li>Spesifikasi umum Bio-CNG/injeksi jaringan (acuan EN 16723): CH₄ ≥ 96–97%, CO₂ ≤ 2–3%, O₂ ≤ 0,5–1,0%, H₂S ≤ 5 mg/Nm³, dan titik embun air di bawah −20 °C pada tekanan kerja.</li><li>Jika jaringan menuntut Indeks Wobbe gas-H tinggi, nilai kalor dapat disesuaikan dengan propana (LPG).</li><li>Kompresi 3–4 tahap dengan pendingin antartahap (intercooler) hingga 200–250 bar membutuhkan ~0,15–0,22 kWh<sub>e</sub>/Nm³ biometana.</li></ul><h4>Definisi &amp; notasi</h4><p>Kesetaraan bahan bakar: 1 Nm³ biometana (97% CH₄, LHV = 34,7 MJ/Nm³) setara ~1,07 liter bensin atau ~0,96 liter solar.</p><h4>Rumus &amp; prosedur</h4><p>Kapasitas tabung pada tekanan P<sub>tab</sub> (bar) dan suhu T (K), dengan faktor kompresibilitas metana Z (≈ 0,82 pada 200 bar, 298 K): V<sub>N</sub> = V<sub>geometris</sub> × (P<sub>tab</sub> ÷ 1,013) × (273,15 ÷ T) ÷ Z.</p><h4>Contoh &amp; latihan</h4><p>Rak Bio-CNG berkapasitas fisik V<sub>geometris</sub> = 1,0 m³ (1.000 L air), diisi hingga 200 bar pada 25 °C (298,15 K, Z = 0,82). Volume normal = 1,0 × (200 ÷ 1,013) × (273,15 ÷ 298,15) ÷ 0,82 = 197,43 × 0,9161 ÷ 0,82 = 220,6 Nm³ biometana (setara ~212 liter solar). Latihan: Hitung jarak tempuh truk Bio-CNG jika konsumsi spesifiknya 0,35 Nm³/km.</p><h4>Batas Cakupan</h4><p>Mencakup spesifikasi pemanfaatan hilir Bio-CNG; pemisahan CO₂ dibahas di Bab 16.D–E.</p><h4>Keterkaitan</h4><p>Opsi ini dapat dimonetisasi jika pabrik jauh dari konsumen panas CHP.</p><h4>Kesalahan umum</h4><p>Kompresi biometana hingga 250 bar tanpa pengeringan molecular sieve ke titik embun −40 °C dapat membentuk hidrat es metana yang menyumbat katup pengisian.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 17, hlm. 397–416; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.6–6.7, hlm. 361–372.</p>
+</details>
+<details>
+<summary><h3>D. Manajemen Penyimpanan Gas: Gasometer Membran Ganda dan Tangki Penyangga</h3></summary>
+<p><strong>Catatan:</strong> Merancang penyangga gas antara produksi digester yang stabil dan konsumsi energi yang berfluktuasi.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan kapasitas minimum penyimpan gas (gas holder) dengan kurva massa kumulatif (Ripple diagram) dan memilih jenis membrannya.</p><h4>Poin bahasan</h4><ul><li>Digester menghasilkan gas kontinu selama 24 jam, sedangkan konsumsi kompor atau beban puncak listrik berubah tiap jam.</li><li>Penyimpan gas komersial/CHP biasanya berkapasitas 25–50% produksi harian atau 4–8 jam produksi untuk memenuhi beban puncak.</li><li>Jenis penyimpan meliputi kantong bantal fleksibel (PVC/TPU), atap membran ganda di atas CSTR, serta gasometer bola atau silinder eksternal.</li></ul><h4>Definisi &amp; notasi</h4><p>Volume minimum penyimpan (V<sub>holder</sub>) adalah selisih maksimum akumulasi surplus produksi dan konsumsi dalam siklus 24 jam.</p><h4>Rumus &amp; prosedur</h4><p>Jika produksi seragam q<sub>prod</sub> (m³/jam) dan mesin beroperasi t<sub>op</sub> jam/hari (misalnya 12 jam/hari dengan q<sub>kons</sub> = 2 × q<sub>prod</sub>), gas saat mesin mati ditampung: V<sub>holder</sub> = q<sub>prod</sub> × (24 − t<sub>op</sub>) × 1,15 (faktor aman 15%).</p><h4>Contoh &amp; latihan</h4><p>Digester menghasilkan biogas konstan 60 m³/jam (1.440 m³/hari). Genset CHP beroperasi 16 jam/hari saat tarif tinggi (06.00–22.00), mengonsumsi 90 m³/jam. Selama 8 jam mesin mati, surplus = 60 × 8 = 480 m³. Dengan faktor aman 15%, kapasitas minimum = 480 × 1,15 = 552 m³. Latihan: Hitung kapasitas penyimpan jika genset beroperasi 24 jam penuh, tetapi menjalani pemeliharaan rutin 4 jam setiap minggu.</p><h4>Batas Cakupan</h4><p>Mencakup penyangga gas tekanan rendah; kompresi CNG tekanan tinggi dibahas di Subbab 17.C.</p><h4>Keterkaitan</h4><p>Menghubungkan laju produksi reaktor dengan keandalan pasokan bahan bakar CHP (Subbab 17.B).</p><h4>Kesalahan umum</h4><p>Penyimpan terlalu kecil tanpa flare otomatis dapat membuat katup pengaman membuang metana langsung ke atmosfer setiap malam.</p>
+<p><strong>Sumber:</strong> 1) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 6.2, hlm. 316–323; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 4.4, hlm. 122–126.</p>
+</details>
+<details>
+<summary><h3>E. Pengelolaan Digestat: Pemisahan Padat-Cair, Nilai Pupuk NPK, dan Baku Mutu</h3></summary>
+<p><strong>Catatan:</strong> Pengolahan keluaran digester menjadi pupuk stabil, pemulihan air pengencer, dan pencegahan pencemaran nutrien.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung partisi N, P, dan K setelah pemisahan digestat serta merancang kapasitas bak penampung musim hujan.</p><h4>Poin bahasan</h4><ul><li>Selama pencernaan anaerobik, nitrogen organik berubah menjadi amonium (NH₄⁺) yang lebih tersedia bagi tanaman. Rasio NH₄⁺/TKN naik dari 20% menjadi 50–70%.</li><li>Pemisahan mekanis (screw press separator atau sentrifugal dekanter) menghasilkan fraksi cair (~80–85% massa, kaya N dan K) serta padat (~15–20% massa, TS 22–30%, kaya P dan serat humat).</li><li>Emisi amonia dari tangki digestat terbuka dapat ditangkap dengan penutup apung atau dicegah dengan injeksi langsung ke tanah saat aplikasi.</li></ul><h4>Definisi &amp; notasi</h4><p>Efisiensi pemisahan padatan (η<sub>sep</sub>) = massa TS dalam fraksi padat ÷ massa TS total digestat masuk. Resirkulasi supernatan ke tangki pencampur dapat mengurangi kebutuhan air bersih 70–80%.</p><h4>Rumus &amp; prosedur</h4><p>Dari 10 ton/hari digestat (TS = 6%, N total = 4,5 kg/ton), screw press menghasilkan 1,8 ton fraksi padat (TS = 25%, N = 6,5 kg/ton) dan 8,2 ton fraksi cair. TS yang terpisah ke padatan = (1,8 × 0,25) ÷ (10 × 0,06) = 0,45 ÷ 0,60 = 75%. Sisa N di cairan = (10 × 4,5) − (1,8 × 6,5) = 45 − 11,7 = 33,3 kg N/hari (74% N tetap di fase cair).</p><h4>Contoh &amp; latihan</h4><p>Berdasarkan neraca tersebut, lahan hanya boleh menerima pupuk 9 bulan/tahun; digestat bersih 8,2 m³/hari perlu ditampung selama 3 bulan musim hujan. Kapasitas bak tertutup = 8,2 × 90 = 738 m³. Latihan: Hitung kadar TS fraksi cair yang keluar dari screw press pada contoh di atas.</p><h4>Batas Cakupan</h4><p>Mencakup teknologi pengolahan dan neraca hara digestat; uji agronomi untuk tanaman tertentu tidak dibahas.</p><h4>Keterkaitan</h4><p>Menutup siklus massa dari Bab 9.D dan menambah sumber pendapatan dalam analisis ekonomi Bab 18.</p><h4>Kesalahan umum</h4><p>Mengembalikan seluruh fraksi cair tanpa bleed stream mengakumulasi amonia dan garam K⁺/Na⁺ hingga meracuni digester.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 12–13, hlm. 267–325; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 3.5, hlm. 47–52.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di; Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di; Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di; Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok hubungan dasar aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di diambil kasus yang memuat besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di, lalu besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di dikerjakan mengikuti pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di meletakkan bekal bagi seluruh rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai bagian utuh dari Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di diambil kasus yang memuat bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di, lalu bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dikerjakan mengikuti pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok kegagalan model aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi: energi rumah tangga dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-</details>
-
+<summary><h2>Bab 18: Keselamatan Pabrik Biogas, Standar Teknis, dan Analisis Tekno-Ekonomi</h2></summary>
+<p><strong>Catatan:</strong> Pencegahan ledakan gas, proteksi H₂S, standar ATEX dan SNI 7826, serta kelayakan investasi biogas.</p>
 <details>
-<summary><h2>Bab 19: Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug; Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah; Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata; Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug sebagai bagian utuh dari Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Pokok hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug diringkas oleh pakem kelompok berikut: suhu optimum mesofilik sekitar 35 derajat Celsius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug, lalu besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab berikutnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug meletakkan bekal bagi seluruh rangkaian Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ke depan, hasilnya diteruskan ke "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata yang dapat dipertanggungjawabkan di dalam Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme biogas (digester: fixed dome hingga floating drum hingga plug langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dapat dipertanggungjawabkan di dalam Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Setiap klaim tentang salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biogas (digester: fixed dome hingga floating drum hingga plug pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug diambil kasus yang memuat pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug, lalu pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug dikerjakan mengikuti pakem volume digester efektif adalah debit harian dikali HRT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug") dan subbab berikutnya ("Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dengan kata-kata sendiri serta menerapkannya pada rangkaian Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biogas (digester: fixed dome hingga floating drum hingga plug" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai biogas (digester: fixed dome hingga floating drum hingga plug menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada biogas (digester: fixed dome hingga floating drum hingga plug dengan pakem volume digester efektif adalah debit harian dikali HRT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>A. Bahaya Ledakan (LEL–UEL), Klasifikasi Zona ATEX, dan Peralatan Pengaman</h3></summary>
+<p><strong>Catatan:</strong> Batas ledakan metana-udara, zona bahaya, peralatan listrik tahan ledak, dan penahan api.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan LEL–UEL biogas, memetakan Zona 0, 1, dan 2, serta menetapkan pengaman wajib pada jalur gas.</p><h4>Poin bahasan</h4><ul><li>Batas ledakan metana di udara: LEL = 4,4–5,0% vol CH₄ dan UEL = 15–17% vol CH₄. Pada biogas 60% CH₄, batas mudah terbakar setara ~8–28% biogas di udara.</li><li>Zona ATEX: Zona 0 di dalam digester dan penyimpan gas; Zona 1, 1–3 m dari PRV, flare, dan blower; Zona 2 di area berventilasi sekitar ruang kompresor/genset.</li><li>Pengaman wajib: penahan nyala balik (flame arrester) sebelum kompor/boiler/flare, katup pelepas tekanan positif/vakum (PRV), dan pembumian antistatis (grounding).</li></ul><h4>Definisi &amp; notasi</h4><p>LEL (Lower Explosive Limit) ialah konsentrasi minimum gas mudah terbakar di udara yang memungkinkan nyala merambat. Alarm detektor di ruang tertutup disetel pada 10–20% LEL (0,5–1,0% CH₄).</p><h4>Rumus &amp; prosedur</h4><p>Untuk biogas berfraksi metana y<sub>CH4</sub>, LEL<sub>biogas</sub> ≈ LEL<sub>CH4</sub> ÷ y<sub>CH4</sub>. Saat pengosongan atau start-up digester, hindari rentang 5–15% CH₄ tanpa pembersihan dengan gas inert (N₂/CO₂) atau air.</p><h4>Contoh &amp; latihan</h4><p>Ruang kompresor 60 m³ mengalami kebocoran biogas 62% CH₄; LEL<sub>CH4</sub> = 4,4%. LEL campuran = 4,4% ÷ 0,62 = 7,10% volume biogas di udara. Jika terkumpul 0,85 m³, konsentrasi ruang = (0,85 ÷ 60) × 100% = 1,42% biogas (20% dari LEL); alarm darurat dan ventilasi paksa harus menyala otomatis. Latihan: Tentukan zona ATEX untuk motor pompa lumpur terendam di dalam digester dan panel kontrol listrik utama.</p><h4>Batas Cakupan</h4><p>Fokus pada api dan ledakan; toksisitas H₂S dan asfiksia dibahas pada Subbab 18.B.</p><h4>Keterkaitan</h4><p>Menjadi aturan pengaman pemasangan blower (Bab 12.D) dan mesin CHP (Bab 17.B).</p><h4>Kesalahan umum</h4><p>Memasang saklar lampu atau kipas rumah tangga di ruang tertutup yang menampung penyimpan gas atau kompresor biogas.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 1.4, hlm. 13–17; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 4.1, hlm. 151–162.</p>
 </details>
-
 <details>
-<summary><h2>Bab 20: Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di; Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di; Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi: energi rumah tangga dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok hubungan dasar aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai bagian utuh dari Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; dimensi hitung terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dengan kata-kata sendiri serta menerapkannya pada rangkaian Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi: energi rumah tangga dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai bagian utuh dari Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: energi rumah tangga dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi: energi rumah tangga dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan volume digester efektif adalah debit harian dikali HRT. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 pada sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Besaran dan hubungan kunci pada aplikasi: energi rumah tangga, peternakan), aplikasi di. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
+<summary><h3>B. Proteksi Toksisitas H₂S, Asfiksia Ruang Terbatas, dan Obor Flare</h3></summary>
+<p><strong>Catatan:</strong> Ambang paparan H₂S, prosedur masuk ruang terbatas, dan desain obor pembakar gas berlebih (flare).</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menentukan batas paparan H₂S, menyusun daftar periksa masuk ruang terbatas, dan menghitung kapasitas flare darurat.</p><h4>Poin bahasan</h4><ul><li>H₂S: 10 ppm ialah batas TWA 8 jam; 100 ppm melumpuhkan saraf penciuman; &gt; 500–700 ppm dapat menyebabkan kematian mendadak dalam hitungan menit.</li><li>Di sumur pompa/bak kompensasi, CO₂ lebih berat daripada udara (d = 1,53), mengendap di dasar galian dan mengusir O₂.</li><li>Emergency flare membakar biogas berlebih pada 850–1.000 °C saat CHP mati, sehingga metana mentah tidak terlepas.</li></ul><h4>Definisi &amp; notasi</h4><p>IDLH (Immediately Dangerous to Life or Health) H₂S menurut NIOSH = 100 ppm. Untuk masuk ruang terbatas, O₂ wajib 19,5–23,5% dan H₂S &lt; 10 ppm.</p><h4>Rumus &amp; prosedur</h4><p>Kapasitas flare dirancang untuk 110–125% laju produksi puncak biogas: Q<sub>flare</sub> = 1,25 × Q<sub>biogas,max</sub>. Lengkapi dengan pemantik otomatis, sensor nyala UV/ionisasi, dan penahan api.</p><h4>Contoh &amp; latihan</h4><p>Produksi puncak pabrik 180 Nm³/jam, LHV = 21,5 MJ/Nm³. Dengan faktor desain 1,25, debit flare = 1,25 × 180 = 225 Nm³/jam; daya termal = (225 × 21,5) ÷ 3,6 = 1.343,8 kW<sub>th</sub>. Latihan: Sebutkan tiga alat ukur portabel yang wajib digunakan sebelum teknisi turun ke bak penerima limbah sedalam 3 meter.</p><h4>Batas Cakupan</h4><p>Fokus pada keselamatan operasi dan gas berlebih; desulfurisasi dibahas di Bab 16.</p><h4>Keterkaitan</h4><p>Mendukung keselamatan pengurasan tangki pada Bab 10.E dan 12.E.</p><h4>Kesalahan umum</h4><p>Mengandalkan penciuman untuk mendeteksi H₂S di ruang pompa bawah tanah, padahal kadar tinggi dapat melumpuhkan saraf penciuman.</p>
+<p><strong>Sumber:</strong> 1) Gerardi (2003), The Microbiology of Anaerobic Digesters (ISBN 0-471-20693-8), Bab 17, hlm. 139–144; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 4.1, hlm. 162–168.</p>
 </details>
-
 <details>
-<summary><h2>Bab 21: Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di; Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah yang dapat dipertanggungjawabkan di dalam Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi: energi rumah tangga dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah bertumpu pada pakem kelompok ini: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah meletakkan bekal bagi seluruh rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai bagian utuh dari Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: energi rumah tangga pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di diringkas oleh pakem kelompok berikut: pH optimum fermentasi anaerob 6,4 sampai 7,9. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di diambil kasus yang memuat bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di, lalu bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata secara tepat dalam rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi: energi rumah tangga dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata dari awal sampai akhir: rumusan soal, penerapan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di bertumpu pada pakem kelompok ini: volume digester efektif adalah debit harian dikali HRT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: energi rumah tangga, peternakan), aplikasi di pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi: energi rumah tangga dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: gas terbentuk hari ke 4-5, memuncak hari ke 15-20; dimensi hitung terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan pH optimum fermentasi anaerob 6,4 sampai 7,9. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 pada sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Teknik analisis terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
+<summary><h3>C. Standar Teknis Konstruksi dan Pengujian (SNI 7826 &amp; Regulasi Keselamatan)</h3></summary>
+<p><strong>Catatan:</strong> Kerangka SNI 7826 dan pedoman internasional untuk pembangunan serta sertifikasi instalasi biogas.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menerapkan baku mutu desain, uji kedap, dan dokumentasi kepatuhan teknis sesuai standar nasional maupun internasional.</p><h4>Poin bahasan</h4><ul><li>SNI 7826 untuk unit biogas kubah tetap beton mencakup kapasitas 4–12 m³, mutu beton/mortar, dimensi pipa inlet-outlet, serta uji tekan air dan udara.</li><li>Jalur bertekanan menggunakan pipa HDPE/PVC tahan UV atau baja tahan karat SS304/316; hindari sambungan karet longgar.</li><li>Jika efluen tidak seluruhnya dimanfaatkan sebagai pupuk, pembuangannya wajib memenuhi baku mutu lingkungan.</li></ul><h4>Definisi &amp; notasi</h4><p>Komisioning meliputi tiga verifikasi: inspeksi dimensi sipil, uji kedap hidraulik (air bersih 24 jam tanpa penurunan muka air), lalu uji kedap pneumatik ruang gas.</p><h4>Rumus &amp; prosedur</h4><p>Untuk uji tangki terbuka sebelum penutupan/pengoperasian, kehilangan air akibat evaporasi dan rembesan dijaga di bawah 2–3 mm per 24 jam; gunakan penutup plastik untuk mencegah penguapan.</p><h4>Contoh &amp; latihan</h4><p>Tangki berdiameter dalam 3,0 m memiliki luas 7,07 m². Dalam uji 24 jam dengan penutup plastik, permukaan turun 1,5 mm: kehilangan volume = 7,07 × 0,0015 = 0,0106 m³ = 10,6 liter/hari; lulus ambang 3 mm. Latihan: Susun daftar periksa serah terima (commissioning checklist) digester komunitas 25 m³.</p><h4>Batas Cakupan</h4><p>Mencakup standar konstruksi dan pengujian; hukum lingkungan dibahas pada cabang Kebijakan Lingkungan.</p><h4>Keterkaitan</h4><p>Memperkuat uji kebocoran kubah tetap pada Bab 10.D.</p><h4>Kesalahan umum</h4><p>Mengisi digester baru dengan slurry sebelum uji kedap air dan udara, sehingga retakan sulit dicari dan ditambal tanpa pengurasan total.</p>
+<p><strong>Sumber:</strong> 1) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 4.1, hlm. 53–56; 2) Deublein &amp; Steinhauser (2011), Biogas from Waste &amp; Renewable Resources (Ed. 2, ISBN 978-3-527-64371-4), Bab 4.1–4.2, hlm. 151–174.</p>
 </details>
-
 <details>
-<summary><h2>Bab 22: Bukti dan data mengenai proses: metanogenesis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar proses: metanogenesis; Mekanisme proses: metanogenesis langkah demi langkah; Salah tafsir yang lazim mengenai proses: metanogenesis; Sejarah singkat pemahaman tentang proses: metanogenesis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai proses: metanogenesis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan besaran penentu dan hubungan dasar proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok besaran penentu dan hubungan dasar proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai proses: metanogenesis</li>
-    <li>Pokok hubungan dasar proses: metanogenesis pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud besaran penentu dan hubungan dasar proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan besaran penentu dan hubungan dasar proses: metanogenesis sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan suhu optimum mesofilik sekitar 35 derajat Celsius. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh besaran penentu dan hubungan dasar proses: metanogenesis yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme proses: metanogenesis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar proses: metanogenesis meletakkan bekal bagi seluruh rangkaian Bukti dan data mengenai proses: metanogenesis. Ke depan, hasilnya diteruskan ke "Mekanisme proses: metanogenesis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Bukti dan data mengenai proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada besaran penentu dan hubungan dasar proses: metanogenesis karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme proses: metanogenesis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme proses: metanogenesis langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme proses: metanogenesis langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme proses: metanogenesis langkah demi langkah dalam bukti dan data mengenai proses: metanogenesis</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud mekanisme proses: metanogenesis langkah demi langkah dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada mekanisme proses: metanogenesis langkah demi langkah dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh mekanisme proses: metanogenesis langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Bukti dan data mengenai proses: metanogenesis dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme proses: metanogenesis langkah demi langkah telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai proses: metanogenesis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar proses: metanogenesis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, mekanisme proses: metanogenesis langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mekanisme proses: metanogenesis langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai proses: metanogenesis dalam bukti dan data mengenai proses: metanogenesis</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tafsir yang lazim mengenai proses: metanogenesis sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Bukti dan data mengenai proses: metanogenesis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada salah tafsir yang lazim mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai proses: metanogenesis yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai proses: metanogenesis. Ruang subbab sebelumnya ("Mekanisme proses: metanogenesis langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme proses: metanogenesis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Bukti dan data mengenai proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang proses: metanogenesis dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai proses: metanogenesis. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang proses: metanogenesis tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang proses: metanogenesis dalam bukti dan data mengenai proses: metanogenesis</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sejarah singkat pemahaman tentang proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sejarah singkat pemahaman tentang proses: metanogenesis bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Bukti dan data mengenai proses: metanogenesis diambil kasus yang memuat sejarah singkat pemahaman tentang proses: metanogenesis, lalu sejarah singkat pemahaman tentang proses: metanogenesis dikerjakan mengikuti pakem suhu optimum mesofilik sekitar 35 derajat Celsius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai proses: metanogenesis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai proses: metanogenesis") dan subbab berikutnya ("Sintesis sementara mengenai proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang proses: metanogenesis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai proses: metanogenesis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai proses: metanogenesis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai sintesis sementara mengenai proses: metanogenesis sebagai bagian utuh dari Bukti dan data mengenai proses: metanogenesis, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sintesis sementara mengenai proses: metanogenesis dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai proses: metanogenesis dalam bukti dan data mengenai proses: metanogenesis</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sintesis sementara mengenai proses: metanogenesis dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sintesis sementara mengenai proses: metanogenesis dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sintesis sementara mengenai proses: metanogenesis yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai proses: metanogenesis. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai proses: metanogenesis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang proses: metanogenesis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang proses: metanogenesis" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai proses: metanogenesis kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai proses: metanogenesis menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Bukti dan data mengenai proses: metanogenesis. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Bukti dan data mengenai proses: metanogenesis di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem volume digester efektif adalah debit harian dikali HRT sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
+<summary><h3>D. Analisis Tekno-Ekonomi: CAPEX, OPEX, LCOE, NPV, dan IRR Proyek Biogas</h3></summary>
+<p><strong>Catatan:</strong> Kelayakan finansial biogas mencakup modal, operasi, pendapatan energi, pupuk, kredit karbon, dan balik modal.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menghitung Net Present Value (NPV), Internal Rate of Return (IRR), Payback Period, dan Levelized Cost of Electricity (LCOE).</p><h4>Poin bahasan</h4><ul><li>CAPEX: pekerjaan sipil/tangki (40–50%), peralatan mekanis-elektrikal dan CHP (30–40%), pemurnian gas, perpipaan, rekayasa/izin (10–20%).</li><li>OPEX tahunan (3–6% CAPEX): operator, perawatan dan ganti oli CHP tiap 1.000–2.000 jam, media desulfurisasi, serta bahan kimia penyangga.</li><li>Pendapatan: substitusi listrik/LPG/solar, penjualan listrik (feed-in tariff), tipping fee, digestat, dan kredit karbon.</li></ul><h4>Definisi &amp; notasi</h4><p>NPV = Σ[CF<sub>t</sub> ÷ (1 + r)<sup>t</sup>] − CAPEX₀. CF<sub>t</sub> ialah arus kas bersih tahun ke-t, r tingkat diskonto (discount rate), dan n umur proyek, umumnya 15–20 tahun.</p><h4>Rumus &amp; prosedur</h4><p>Faktor pemulihan modal: CRF = [r·(1 + r)<sup>n</sup>] ÷ [(1 + r)<sup>n</sup> − 1]. LCOE = [(CAPEX × CRF) + OPEX<sub>tahunan</sub>] ÷ E<sub>listrik,tahunan</sub> (Rp/kWh atau USD/kWh).</p><h4>Contoh &amp; latihan</h4><p>CHP bersih 200 kW<sub>e</sub>: CAPEX USD 900.000, OPEX tahunan USD 55.000, operasi 7.800 jam/tahun (E<sub>tahunan</sub> = 1.560.000 kWh/tahun), umur n = 15 tahun, diskonto r = 8% (0,08). CRF = [0,08 × 1,08¹⁵] ÷ [1,08¹⁵ − 1] = 0,25377 ÷ 2,17217 = 0,11683. LCOE = [(900.000 × 0,11683) + 55.000] ÷ 1.560.000 = (105.147 + 55.000) ÷ 1.560.000 = USD 0,1027/kWh. Pada tarif USD 0,135/kWh, pendapatan tahunan = USD 210.600; arus kas bersih = 210.600 − 55.000 = USD 155.600/tahun; payback sederhana = 900.000 ÷ 155.600 = 5,78 tahun. Latihan: Hitung NPV selama 15 tahun pada r = 8%.</p><h4>Batas Cakupan</h4><p>Terbatas pada finansial tingkat pabrik; dampak makro lingkungan dibahas di Subbab 18.E.</p><h4>Keterkaitan</h4><p>Menggabungkan parameter teknis Bab 1–17 untuk keputusan investasi.</p><h4>Kesalahan umum</h4><p>Jangan asumsikan CHP beroperasi 8.760 jam/tahun: target realistis 7.500–8.000 jam/tahun, dengan overhaul pada tahun ke-5 dan ke-10.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 10, hlm. 227–248; 2) Vögeli dkk. (2014), Anaerobic Digestion of Biowaste in Developing Countries (ISBN 978-3-906484-58-7), Bab 5, hlm. 61–70.</p>
 </details>
-
 <details>
-<summary><h2>Bab 23: Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini; Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah; Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di; Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20 sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah yang dapat dipertanggungjawabkan di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: suhu optimum mesofilik sekitar 35 derajat Celsius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah diringkas oleh pakem kelompok berikut: volume digester efektif adalah debit harian dikali HRT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah yang dibangun di atas pakem suhu optimum mesofilik sekitar 35 derajat Celsius, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: energi rumah tangga, peternakan), aplikasi di dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem suhu optimum mesofilik sekitar 35 derajat Celsius. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem volume digester efektif adalah debit harian dikali HRT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan pH optimum fermentasi anaerob 6,4 sampai 7,9. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: energi rumah tangga, peternakan), aplikasi di langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pada akhir subbab, pembaca diharapkan menguasai pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai bagian utuh dari Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di secara tepat dalam rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di yang dibangun di atas pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di yang dapat dipertanggungjawabkan di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Setiap klaim tentang teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di sebagai tata kerja yang dapat diaudit: pakem kelompok Biogas dan Energi dari Limbah menegaskan pH optimum fermentasi anaerob 6,4 sampai 7,9. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di dari awal sampai akhir: rumusan soal, penerapan pakem volume digester efektif adalah debit harian dikali HRT pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di</li>
-    <li>Pokok peternakan) pada subbab ini</li>
-    <li>Pokok aplikasi di pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: gas terbentuk hari ke 4-5, memuncak hari ke 15-20</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dipahami mengikuti pakem kelompok Biogas dan Energi dari Limbah — suhu optimum mesofilik sekitar 35 derajat Celsius. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem suhu optimum mesofilik sekitar 35 derajat Celsius sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: energi rumah tangga, peternakan), aplikasi di" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam aplikasi: energi rumah tangga, peternakan), aplikasi di menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Bukti dan data mengenai aplikasi: energi rumah tangga, peternakan), aplikasi di. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem gas terbentuk hari ke 4-5, memuncak hari ke 15-20. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
+<summary><h3>E. Penilaian Daur Hidup (LCA) Sistem Biogas dan Ekonomi Sirkular</h3></summary>
+<p><strong>Catatan:</strong> Penilaian jejak karbon biogas dari gerbang ke gerbang, termasuk listrik parasitik, kebocoran metana, dan kredit pupuk.</p>
+<p><strong>Brief:</strong></p><h4>Tujuan</h4><p>Menyusun inventori LCA sederhana dan mengidentifikasi titik panas (hotspot) emisi yang perlu ditekan.</p><h4>Poin bahasan</h4><ul><li>Batas sistem (system boundary): transportasi bahan baku, operasi reaktor dan upgrading, kebocoran (fugitive emissions), penyimpanan digestat terbuka, serta kredit substitusi energi fosil dan pupuk sintetis (urea/TSP).</li><li>Kebocoran metana 2–4% di atap membran atau methane slip upgrading dapat menghapus 30–50% manfaat mitigasi iklim proyek.</li><li>Ekonomi sirkular menutup siklus karbon, nitrogen, dan fosfor lokal serta mengurangi ketergantungan pada impor bahan bakar dan pupuk kimia.</li></ul><h4>Definisi &amp; notasi</h4><p>Unit fungsional LCA biogas: per 1 ton bahan baku basah terolah atau per 1 MJ energi biometana yang diserahkan kepada pengguna akhir (g CO₂e/MJ).</p><h4>Rumus &amp; prosedur</h4><p>Emisi bersih: E<sub>LCA</sub> = E<sub>transport</sub> + E<sub>listrik_parasitik</sub> + E<sub>bocor_CH4</sub> + E<sub>N2O_digestat</sub> − Kredit<sub>energi_fosil</sub> − Kredit<sub>pupuk_kimia</sub>. Kebocoran 1% CH₄ dengan GWP = 27 menambah ~18–22 g CO₂e/MJ.</p><h4>Contoh &amp; latihan</h4><p>Pabrik menghasilkan 10.000 GJ/tahun. Transportasi dan listrik parasitik menyumbang 12 g CO₂e/MJ; substitusi solar memberi kredit −84 g CO₂e/MJ dan pupuk −8 g CO₂e/MJ. Dengan kebocoran di bawah 0,5% (+10 g CO₂e/MJ), emisi bersih = 12 + 10 − 84 − 8 = −70 g CO₂e/MJ (karbon negatif). Pada kebocoran 4% (+80 g CO₂e/MJ), hasilnya 12 + 80 − 84 − 8 = 0 g CO₂e/MJ; manfaat iklim hilang. Latihan: Hitung pengurangan emisi tahunan (ton CO₂e/tahun) pada kebocoran 0,5% dan produksi 10.000 GJ/tahun.</p><h4>Batas Cakupan</h4><p>Menutup bahasan Buku 12; kebijakan ekonomi sirkular makro dibahas pada cabang Kebijakan Lingkungan dan Daur Ulang.</p><h4>Keterkaitan</h4><p>Melengkapi analisis siklus karbon Bab 1.B dengan evaluasi hulu hingga hilir.</p><h4>Kesalahan umum</h4><p>Mengklaim biogas bebas emisi tanpa mengukur kebocoran metana dari segel atap, katup pengaman, atau kolam digestat terbuka.</p>
+<p><strong>Sumber:</strong> 1) Wellinger dkk. (2013), The Biogas Handbook (ISBN 978-0-85709-498-8), Bab 11.2–11.5, hlm. 251–266; 2) Deng dkk. (2020), Biogas Technology (ISBN 978-981-15-4939-7), Bab 8, hlm. 221–238.</p>
 </details>
-
-<details>
-<summary><h2>Bab 24: Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Biogas: Teknologi Digester Anaerobik" (Bidang Ilmu Lingkungan, cabang Energi, Limbah, dan Daur Ulang, kelompok Biogas dan Energi dari Limbah). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: suhu optimum mesofilik sekitar 35 derajat Celsius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini dari awal sampai akhir: rumusan soal, penerapan pakem suhu optimum mesofilik sekitar 35 derajat Celsius pada besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: biogas mengandung metana 55-65 persen dan CO2 35-45 persen; kerangka kerja terkait: pH optimum fermentasi anaerob 6,4 sampai 7,9</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: pH optimum fermentasi anaerob 6,4 sampai 7,9. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dengan bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Energi, Limbah, dan Daur Ulang, subbab ini menempati simpul yang menghubungkan Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dengan pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang paling sering berulang pada batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Biogas dan Energi dari Limbah: volume digester efektif adalah debit harian dikali HRT. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pH optimum fermentasi anaerob 6,4 sampai 7,9. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik diambil kasus yang memuat salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini, lalu salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini yang dibangun di atas pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik di dalam cabang Energi, Limbah, dan Daur Ulang, dengan pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini yang dapat dipertanggungjawabkan di dalam Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Setiap klaim tentang sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pH optimum fermentasi anaerob 6,4 sampai 7,9; dimensi hitung terkait: biogas mengandung metana 55-65 persen dan CO2 35-45 persen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hubungan dasar pada sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini dinyatakan mengikuti pakem kelompok Biogas dan Energi dari Limbah: biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 sebagai pemeriksa silang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dengan bertumpu pada pakem biogas mengandung metana 55-65 persen dan CO2 35-45 persen. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Energi, Limbah, dan Daur Ulang, pokok ini bertumpu pada pakem pH optimum fermentasi anaerob 6,4 sampai 7,9 dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Subbab ini menuntun pembaca sampai mampu memaparkan teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: suhu optimum mesofilik sekitar 35 derajat Celsius; dimensi hitung terkait: volume digester efektif adalah debit harian dikali HRT</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Biogas dan Energi dari Limbah: suhu optimum mesofilik sekitar 35 derajat Celsius. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: suhu optimum mesofilik sekitar 35 derajat Celsius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pembaca diajak mengerjakan contoh teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini yang dibangun di atas pakem volume digester efektif adalah debit harian dikali HRT, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem volume digester efektif adalah debit harian dikali HRT. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pembaca kerap keliru pada teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini yang dapat dipertanggungjawabkan di dalam Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Setiap klaim tentang perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Biogas dan Energi dari Limbah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini diubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: volume digester efektif adalah debit harian dikali HRT; dimensi hitung terkait: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Yang dimaksud perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini dalam buku ini mengikuti pakem kelompok Biogas dan Energi dari Limbah: empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah yang mengatur perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: volume digester efektif adalah debit harian dikali HRT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Subbab ini menyajikan contoh perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini telah menjadi miliknya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Sintesis dan pertanyaan terbuka: biogas: Teknologi Digester Anaerobik. Kedudukan subbab ini pada cabang Energi, Limbah, dan Daur Ulang ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem empat tahap: hidrolisis, asidogenesis, asetogenesis, metanogenesis. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
-
-  </details>
-
 </details>
