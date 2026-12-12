@@ -735,14 +735,14 @@
 <ul>
 <li>Pemilihan arah uji: mendatar, tegak, dan dua arah miring</li>
 <li>Pembacaan hasil uji sebagai peta keberadaan kurva di sekitar titik</li>
-<li>Contoh uji titik pada x² − y² = 0 dan pada x² + y² = 0</li>
+<li>Contoh uji titik pada y² = x²(x + 1) di sekitar (0, 0)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Uji titik di sekitar singularitas adalah pemeriksaan keberadaan kurva pada arah tertentu dengan memasukkan nilai x atau y yang sangat dekat ke titik singular. Hasilnya memberi peta kasar bentuk kurva tanpa menyelesaikan persamaan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama pilih beberapa arah dari titik singular, lalu uji apakah persamaan mempunyai jawaban nyata pada arah itu, kemudian susun petanya, misalnya x² − y² = 0 memberi dua garis lurus sedangkan x² + y² = 0 hanya memberi satu titik.</p>
+<p>Pertama pilih beberapa arah dari titik singular, lalu uji apakah persamaan mempunyai jawaban nyata pada arah itu, kemudian susun petanya, misalnya pada y² = x²(x + 1) diuji nilai x = −1,5; x = −0,5; dan x = 0,5.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + y² = 0 hanya titik (0, 0) yang memenuhi, sehingga kurvanya berupa titik tunggal, sedangkan pada x² − y² = 0 kurvanya dua garis yang berpotongan. Latihan: uji bentuk x² + 4y² = 0 di sekitar titik asal.</p>
+<p>Contoh: pada y² = x²(x + 1) di sekitar (0, 0), uji x = −1,5 menghasilkan y² = −1,125 &lt; 0 (tidak ada titik nyata), x = −0,5 memberi y = ±√0,125 ≈ ±0,354, dan x = 0,5 memberi y = ±√0,375 ≈ ±0,612 sehingga tampak simpul tertutup di kiri (0, 0). Latihan: uji bentuk x² + 4y² = 0 di sekitar titik asal.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya memakai uji titik sederhana; analisis suku berderajat terendah tidak dituntut dan turunan parsial dibahas di Bab 16.</p>
 <h4>Keterkaitan</h4>
@@ -1364,7 +1364,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: turunan arcsec di x = 2 bernilai 1/(2√3) ≈ 0,2887, dan di x = −2 bernilai sama karena nilai mutlaknya. Latihan: turunkan arccsc(3x).</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak mengulang sifat sekan di kedua kuadran; sifat dari Buku 02 Bab 14 digunakan untuk menjelaskan nilai mutlak.</p>
+<p>Mengikuti konvensi nilai mutlak OpenStax §3.7; pembanding Stewart §3.5 memakai konvensi kuadran III tanpa nilai mutlak.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai hasil Subbab A dan menyiapkan perbandingan pada Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
@@ -1599,7 +1599,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak merinci metode numerik; Newton dan sekan telah dibahas pada Buku 05 Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi dasar Subbab B–E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.3; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8.</p>
+<p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi dasar Subbab B–E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.3; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Perubahan tanda saja tidak menjamin ketunggalan; periksa juga kemonotonan.</p>
 </details>
@@ -1699,7 +1699,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menetapkan jumlah solusi saja; penghitungan berketelitian tinggi diserahkan ke Bab 21.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 13 dan menyiapkan aplikasi Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.3; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8.</p>
+<p>Subbab ini menutup Bab 13 dan menyiapkan aplikasi Bab 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.3; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menyimpulkan jumlah solusi hanya dari grafik pada jendela yang terlalu sempit.</p>
 </details>
@@ -2055,9 +2055,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pemeriksaan turunan kedua melalui turunan parsial adalah cara memastikan tanda d²y/dx² tanpa menurunkan seluruh bentuk. Caranya memakai turunan parsial orde kedua dari F dan hasil dy/dx.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama hitung Fx, Fy, Fxx, Fxy, dan Fyy, lalu substitusi ke y″ = −(Fxx Fy² − 2 Fxy Fx Fy + Fyy Fx²) / Fy³; misalnya x² + y² = 25 di (3, 4) memberi y″ = −25/64 &lt; 0.</p>
+<p>Pertama hitung Fx, Fy, Fxx, Fxy, dan Fyy, lalu substitusi ke y″ = −(Fxx Fy² − 2 Fxy Fx Fy + Fyy Fx²) / Fy³; misalnya x² + 4y² = 20 di (2, 2) memberi Fx = 4, Fy = 16, Fxx = 2, Fxy = 0, Fyy = 8 sehingga y″ = −(2·256 + 8·16)/4096 = −5/32.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + y² = 25 di titik (3, 4), y″ = −25/64. Latihan: periksa tanda turunan kedua pada kurva x²y + y³ = 10 di titik (1, 2).</p>
+<p>Contoh: pada x² + 4y² = 20 di titik (2, 2), komponen Fx = 4, Fy = 16, Fxx = 2, Fxy = 0, Fyy = 8 menghasilkan y″ = −640/4096 = −5/32. Latihan: periksa tanda turunan kedua pada kurva x²y + y³ = 10 di titik (1, 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya membahas pemeriksaan tanda; penurunan penuh rumus turunan kedua menjadi bahan Buku 16.</p>
 <h4>Keterkaitan</h4>
@@ -2075,14 +2075,14 @@
 <ul>
 <li>Penyebut Fy = 0 yang membuat rumus tidak terdefinisi</li>
 <li>Hubungan Fy = 0 dengan garis singgung tegak pada kurva</li>
-<li>Contoh x² + y² = 25 di titik (±5, 0)</li>
+<li>Contoh x² − y² = 9 di titik (±3, 0)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Keadaan Fy = 0 menandakan bahwa rumus turunan parsial tidak dapat dipakai. Secara geometri keadaan itu berpadanan dengan garis singgung tegak, sehingga kemiringannya memang tidak berhingga.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung Fy dan cari titik pada kurva yang membuatnya nol. Rumus dy/dx = −Fx/Fy tidak berlaku di sana; jika Fx ≠ 0 dan kurva regular, garis singgungnya tegak. Pada x² + y² = 25, Fy = 2y = 0 saat y = 0.</p>
+<p>Hitung Fy dan cari titik pada kurva yang membuatnya nol. Rumus dy/dx = −Fx/Fy tidak berlaku di sana; jika Fx ≠ 0 dan kurva regular, garis singgungnya tegak. Pada x² − y² = 9, Fy = −2y = 0 saat y = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + y² = 25, titik (5, 0) dan (−5, 0) memiliki Fy = 0 dan Fx = ±10 ≠ 0, sehingga garis singgungnya tegak (x = 5 dan x = −5). Latihan: cari titik dengan Fy = 0 pada x² + 4y² = 16.</p>
+<p>Contoh: pada x² − y² = 9, titik (3, 0) dan (−3, 0) memiliki Fy = 0 dan Fx = ±6 ≠ 0, sehingga garis singgungnya tegak (x = 3 dan x = −3). Latihan: cari titik dengan Fy = 0 pada x² + 4y² = 16.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas titik singular dengan Fx = Fy = 0; hal itu telah dibahas pada Bab 6.</p>
 <h4>Keterkaitan</h4>
@@ -2258,14 +2258,14 @@
 <ul>
 <li>Gejala: nilai invers berada di luar selang cabang utama</li>
 <li>Penyebab: rumus dibalik tanpa memeriksa selang</li>
-<li>Contoh arccos(−0,5) yang dijawab −π/3 padahal seharusnya 2π/3</li>
+<li>Contoh arccos(−√2/2) yang dijawab −π/4 padahal seharusnya 3π/4</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Salah cabang adalah keadaan ketika nilai invers diambil dari selang yang bukan cabang utamanya. Akibatnya nilainya benar sebagai sudut, tetapi salah sebagai nilai fungsi invers.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama hitung nilai sudut yang mungkin, lalu periksa mana yang berada di selang cabang utama, kemudian ambil nilai itu, misalnya arccos(−0,5) harus 2π/3 karena −π/3 berada di luar [0, π].</p>
+<p>Pertama hitung nilai sudut yang mungkin, lalu periksa mana yang berada di selang cabang utama, kemudian ambil nilai itu, misalnya arccos(−√2/2) harus 3π/4 karena −π/4 berada di luar [0, π].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: arccos(−0,5) = 2π/3 ≈ 2,0944, bukan −π/3, dan arcsin(−0,5) = −π/6, bukan 7π/6. Latihan: tentukan arctan(−1) pada cabang utama dan jelaskan pilihan Anda.</p>
+<p>Contoh: arccos(−√2/2) = 3π/4 ≈ 2,3562, bukan −π/4, dan arcsin(−√3/2) = −π/3, bukan 4π/3. Latihan: tentukan arctan(−1) pada cabang utama dan jelaskan pilihan Anda.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terbatas pada cabang utama; cabang lain boleh digunakan jika dinyatakan.</p>
 <h4>Keterkaitan</h4>
@@ -2290,7 +2290,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tandai semua suku campuran pada persamaan, lalu turunkan masing-masing dengan aturan hasil kali, kemudian periksa jumlah sukunya, misalnya xy harus memberi y + x y′.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: penurunan x² + xy = 6 yang keliru memberi 2x + y = 0, padahal seharusnya 2x + y + x y′ = 0. Latihan: perbaiki penurunan x y² + y = 3 yang menghasilkan 2xy + 1 = 0.</p>
+<p>Contoh: penurunan x³ + xy² = 10 yang keliru memberi 3x² + y² = 0, padahal seharusnya 3x² + y² + 2xy y′ = 0. Latihan: perbaiki penurunan x y² + y = 3 yang menghasilkan 2xy + 1 = 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang aturan hasil kali Buku 04 Bab 5; fokus pada pengenalan gejala kesalahan.</p>
 <h4>Keterkaitan</h4>
@@ -2313,9 +2313,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Anggapan fungsi tunggal adalah kebiasaan memperlakukan hasil turunan implisit sebagai satu rumus yang berlaku sama di seluruh kurva. Pada kurva bercabang rumus yang sama memberi tanda berbeda di cabang berbeda.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama tentukan cabang melalui titik uji, lalu hitung kemiringan pada cabang itu, kemudian sebut cabangnya pada hasil, misalnya di x = 3 kemiringan lingkaran −0,75 pada cabang atas dan 0,75 pada cabang bawah.</p>
+<p>Pertama tentukan cabang melalui titik uji, lalu hitung kemiringan pada cabang itu, kemudian sebut cabangnya pada hasil, misalnya pada x² + 4y² = 20 di x = 2 kemiringannya −0,25 pada cabang atas (2, 2) dan 0,25 pada cabang bawah (2, −2).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + y² = 25 di x = 3 terdapat dua kemiringan berbeda, yaitu −0,75 dan 0,75, sehingga jawaban tanpa sebutan cabang tidak lengkap. Latihan: sebutkan kedua kemiringan pada x = 4 untuk kurva x² + y² = 25.</p>
+<p>Contoh: pada x² + 4y² = 20 di x = 2 terdapat dua kemiringan berbeda, yaitu −0,25 di (2, 2) dan 0,25 di (2, −2), sehingga jawaban tanpa sebutan cabang tidak lengkap. Latihan: sebutkan kedua kemiringan pada x = 4 untuk kurva x² + 4y² = 20.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terbatas pada penetapan cabang melalui titik uji; pembahasan tuntas cabang terdapat di Bab 7.</p>
 <h4>Keterkaitan</h4>
@@ -2387,14 +2387,14 @@
 <ul>
 <li>Titik ujung domain fungsi asal menjadi titik ujung daerah hasil invers</li>
 <li>Turunan invers yang menuju tak hingga di titik ujung itu</li>
-<li>Contoh f(x) = x² pada [0, ∞) dan inversnya √x di x = 0</li>
+<li>Contoh f(x) = (x − 1)² pada [1, ∞) dan inversnya 1 + √x di x = 0</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Titik ujung domain adalah batas tempat fungsi berhenti terdefinisi. Pada inversnya, titik itu menjadi batas daerah hasil, dan turunannya di sana tidak berhingga karena kemiringan asal bernilai nol.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama tentukan titik ujung domain fungsi asal, lalu periksa kemiringan fungsi di titik itu, kemudian simpulkan perilaku inversnya, misalnya x² pada [0, ∞) berkemiringan nol di 0 sehingga √x bergaris singgung tegak di 0.</p>
+<p>Pertama tentukan titik ujung domain fungsi asal, lalu periksa kemiringan fungsi di titik itu, kemudian simpulkan perilaku inversnya, misalnya (x − 1)² pada [1, ∞) berkemiringan nol di 1 sehingga g(x) = 1 + √x bergaris singgung tegak di ujung x = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: invers x² pada [0, ∞), yaitu √x, mempunyai turunan 1/(2√x) yang menuju tak hingga ketika x menuju 0. Latihan: tentukan perilaku invers f(x) = x⁴ pada [0, ∞) di titik asal.</p>
+<p>Contoh: invers f(x) = (x − 1)² pada [1, ∞), yaitu g(x) = 1 + √x, bernilai g(0) = 1 di titik ujung tetapi turunannya g′(x) = 1/(2√x) menuju tak hingga saat x → 0⁺. Latihan: tentukan perilaku invers f(x) = x⁴ pada [0, ∞) di titik asal.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penetapan perilaku; penggambaran grafik mengikuti kaidah Buku 06.</p>
 <h4>Keterkaitan</h4>
