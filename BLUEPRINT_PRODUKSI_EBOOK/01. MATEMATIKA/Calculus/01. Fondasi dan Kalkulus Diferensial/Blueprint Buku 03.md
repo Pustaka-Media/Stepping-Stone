@@ -12,7 +12,7 @@
 
 <details>
 <summary><h3>A. Kemiringan sekan sebagai sumber angka gagasan limit</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kemiringan sekan sebagai sumber angka gagasan limit; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Subbab ini membahas kecenderungan numerik, bukan pembuktian formal limit.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membangun intuisi limit melalui kemiringan sekan kurva y = x² yang bergerak mendekati kemiringan garis singgung di titik (2; 4), tanpa menganggap titik-titik sekan berimpit.</p>
 <h4>Poin bahasan</h4><p>Kemiringan sekan dari dua titik kurva; penyederhanaan hasil bagi selisih dengan syarat domain; kecenderungan angka ketika titik kedua mendekati titik pertama.</p>
@@ -25,7 +25,7 @@
 
 <details>
 <summary><h3>B. Nilai fungsi di titik dan nilai yang didekati di sekitar titik</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada nilai fungsi di titik dan nilai yang didekati di sekitar titik; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan memakai evaluasi langsung dan tabel sederhana, bukan penamaan formal jenis-jenis ketakselanjaran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan nilai f(a), nilai yang didekati f(x) ketika x menuju a, serta kenyataan bahwa keduanya tidak harus sama atau sama-sama terdefinisi.</p>
 <h4>Poin bahasan</h4><p>Evaluasi fungsi tepat di titik; perbandingan nilai dari sekitar titik melalui dua arah; limit dapat ada meskipun fungsi tidak terdefinisi di titik tersebut.</p>
@@ -38,7 +38,7 @@
 
 <details>
 <summary><h3>C. Dugaan limit dari tabel dua arah dan dari bacaan kurva</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada dugaan limit dari tabel dua arah dan dari bacaan kurva; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kesimpulan dari tabel dan grafik diperlakukan sebagai dugaan, bukan pembuktian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melatih pembaca memperkirakan limit dari tabel nilai dua arah dan grafik, lalu menyatakan dugaan disertai angka yang mendukungnya.</p>
 <h4>Poin bahasan</h4><p>Menyusun nilai dari kiri dan kanan; memilih masukan yang makin dekat ke titik; membandingkan tabel dengan bentuk kurva; mengenali bahwa titik uji yang jarang dapat menyamarkan perilaku fungsi.</p>
@@ -51,7 +51,7 @@
 
 <details>
 <summary><h3>D. Fungsi tanpa nilai di titik dan syarat domain hasil penyederhanaan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada fungsi tanpa nilai di titik dan syarat domain hasil penyederhanaan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembatalan dilakukan dengan syarat domain yang eksplisit, tanpa mengembangkan klasifikasi formal titik lubang atau jenis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa fungsi dapat memiliki nilai yang didekati meskipun tidak terdefinisi di titik itu, sekaligus menegaskan pentingnya menjaga syarat domain saat menyederhanakan bentuk aljabar.</p>
 <h4>Poin bahasan</h4><p>Faktorisasi pembilang dan penyebut; pembatalan faktor sekutu dengan syarat; pembandingan fungsi asal dengan bentuk sederhana yang berlaku pada domain berbeda.</p>
@@ -64,14 +64,14 @@
 
 <details>
 <summary><h3>E. Kasus batas: dua fungsi berbeda rumus dengan limit yang sama</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: dua fungsi berbeda rumus dengan limit yang sama; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Perbandingan terbatas pada nilai dan tabel di sekitar x = 3; angka-angka tersebut mendukung dugaan, tetapi tidak menggantikan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji pemahaman bahwa limit menggambarkan perilaku di sekitar titik, bukan kesamaan rumus atau kesamaan nilai fungsi tepat di titik tersebut.</p>
-<h4>Poin bahasan</h4><p>Membandingkan dua fungsi di sekitar x = 2; memeriksa domain serta nilai keduanya di titik; menggunakan tabel dua arah untuk mengamati limit bersama.</p>
-<h4>Definisi &amp; notasi</h4><p>Limit bersama adalah nilai yang didekati dua fungsi berbeda saat masukan mendekati titik yang sama. Kesamaan limit tidak mengharuskan kedua fungsi identik atau mempunyai nilai yang sama di titik. Bandingkan f(x) = x + 2, berdomain semua bilangan real, dengan g(x) = (x² − 4)/(x − 2), berdomain x ≠ 2.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung f(2) = 4, sedangkan g(2) tidak terdefinisi. Untuk x ≠ 2, faktorisasi memberi g(x) = x + 2; karena itu, g(1,9) = f(1,9) = 3,9 dan g(2,1) = f(2,1) = 4,1. Nilai dari kedua sisi mendukung dugaan bahwa keduanya mendekati 4.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x + 3, f(2,99) = 5,99 dan f(3,01) = 6,01, sementara f(3) = 6. Untuk g(x) = (x² − 9)/(x − 3), domainnya x ≠ 3; g(2,99) = (8,9401 − 9)/(−0,01) = 5,99 dan g(3,01) = (9,0601 − 9)/0,01 = 6,01. Hasil kedua fungsi cocok pada kedua masukan dan mendekati 6, tetapi g(3) tetap tidak ada. Latihan: hitung x² untuk x = 1,9; 1,99; 2,01; dan 2,1, lalu jelaskan bagaimana pemilihan titik uji membantu membaca perilaku dekat 2.</p>
-<h4>Batas Cakupan</h4><p>Perbandingan terbatas pada nilai dan tabel di sekitar x = 2; angka-angka tersebut mendukung dugaan, tetapi tidak menggantikan pembuktian formal. Fungsi sepotong dan notasinya dibahas pada Buku 01 Bab 18.</p>
+<h4>Poin bahasan</h4><p>Membandingkan dua fungsi di sekitar x = 3; memeriksa domain serta nilai keduanya di titik; menggunakan tabel dua arah untuk mengamati limit bersama.</p>
+<h4>Definisi &amp; notasi</h4><p>Limit bersama adalah nilai yang didekati dua fungsi berbeda saat masukan mendekati titik yang sama. Kesamaan limit tidak mengharuskan kedua fungsi identik atau bernilai sama di titik. Bandingkan f(x) = x + 3, berdomain semua bilangan real, dengan g(x) = (x² − 9)/(x − 3), berdomain x ≠ 3.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung f(3) = 6, sedangkan g(3) tidak terdefinisi. Untuk x ≠ 3, faktorisasi memberi g(x) = x + 3; karena itu, g(2,9) = f(2,9) = 5,9 dan g(3,1) = f(3,1) = 6,1. Nilai dari kedua sisi mendukung dugaan bahwa keduanya mendekati 6.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x + 3, f(2,99) = 5,99 dan f(3,01) = 6,01, sementara f(3) = 6. Untuk g(x) = (x² − 9)/(x − 3), domainnya x ≠ 3; g(2,99) = (8,9401 − 9)/(−0,01) = 5,99 dan g(3,01) = (9,0601 − 9)/0,01 = 6,01. Hasil kedua fungsi cocok pada kedua masukan dan mendekati 6, tetapi g(3) tetap tidak ada. Latihan: bandingkan h(x) = x + 5 dan k(x) = (x² − 25)/(x − 5) pada x = 4,99 dan 5,01, lalu jelaskan mengapa limitnya di x = 5 sama meski k(5) tak ada.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan terbatas pada nilai dan tabel di sekitar x = 3; angka-angka tersebut mendukung dugaan, tetapi tidak menggantikan pembuktian formal. Fungsi sepotong dan notasinya dibahas pada Buku 01 Bab 18.</p>
 <h4>Keterkaitan</h4><p>Subbab D menyiapkan contoh fungsi yang tidak bernilai di titik, sedangkan evaluasi fungsi sepotong dibahas pada Buku 01 Bab 18. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2 gagasan dan pendekatan limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2 limit fungsi lewat tabel dan grafik.</p>
 </details>
 </details>
@@ -82,7 +82,7 @@
 
 <details>
 <summary><h3>A. Urutan kuantor dan larangan delta bergantung pada x</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada urutan kuantor dan larangan delta bergantung pada x; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Fokusnya ialah membaca urutan kuantor dan menerjemahkannya menjadi syarat jarak; aksioma kelengkapan dan konstruksi bilangan real.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguraikan definisi limit menjadi urutan pilihan yang jelas agar epsilon, delta, dan peubah x tidak tertukar perannya.</p>
 <h4>Poin bahasan</h4><p>Urutan kuantor untuk setiap epsilon lalu terdapat delta; epsilon sebagai tantangan ketelitian; delta sebagai jawaban tetap; larangan membuat delta bergantung pada x.</p>
@@ -95,7 +95,7 @@
 
 <details>
 <summary><h3>B. Lingkungan dan pita nilai sebagai terjemahan geometris nilai mutlak</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada lingkungan dan pita nilai sebagai terjemahan geometris nilai mutlak; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Subbab ini menerjemahkan pertidaksamaan limit menjadi selang dan pita, bukan membahas penyelesaian umum pertidaksamaan nilai mutlak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerjemahkan pertidaksamaan nilai mutlak menjadi selang pada sumbu masukan dan pita pada sumbu nilai fungsi.</p>
 <h4>Poin bahasan</h4><p>Lingkungan masukan berbentuk selang buka; pita nilai berpusat di L; kesetaraan antara nilai mutlak dan pertidaksamaan berujung eksplisit.</p>
@@ -108,7 +108,7 @@
 
 <details>
 <summary><h3>C. Delta sebagai fungsi epsilon pada dua keluarga fungsi</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada delta sebagai fungsi epsilon pada dua keluarga fungsi; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh dibatasi pada fungsi linear dan kuadratik yang mempunyai taksiran aljabar sederhana.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan rumus delta untuk fungsi linear dan kuadratik, serta memahami kapan pembatasan awal diperlukan agar taksiran sah.</p>
 <h4>Poin bahasan</h4><p>Delta fungsi linear berbanding lurus dengan epsilon; delta kuadratik memakai batas lingkungan; fungsi minimum menggabungkan beberapa syarat.</p>
@@ -121,7 +121,7 @@
 
 <details>
 <summary><h3>D. Menyusun bukti yang berlaku untuk setiap epsilon</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada menyusun bukti yang berlaku untuk setiap epsilon; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Bukti yang dibahas menggunakan manipulasi aljabar dan taksiran langsung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun bukti yang berlaku untuk setiap ε &gt; 0, bukan sekadar menguji beberapa nilai epsilon tertentu.</p>
 <h4>Poin bahasan</h4><p>Kerja mundur dari kesimpulan menuju syarat; pemilihan delta sebagai rumus; penulisan bukti maju yang menguji implikasi secara umum.</p>
@@ -134,13 +134,13 @@
 
 <details>
 <summary><h3>E. Kasus batas: epsilon tunggal yang membuktikan terlalu sedikit</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: epsilon tunggal yang membuktikan terlalu sedikit; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kasus batas memakai fungsi kuadrat dan saksi numerik untuk membedakan pengujian dari bukti.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa keberhasilan untuk satu epsilon tidak membuktikan limit, dan memperbaiki delta agar jaminannya berlaku untuk setiap epsilon.</p>
 <h4>Poin bahasan</h4><p>Kandidat delta yang gagal pada epsilon ketat; penggunaan nilai x sebagai saksi; perbaikan melalui delta yang bergantung pada epsilon dan taksiran seragam.</p>
 <h4>Definisi &amp; notasi</h4><p>Pilihan delta hanya sah jika menjamin kesimpulan untuk setiap x dalam lingkungannya. Menguji satu epsilon atau satu x tidak menggantikan bukti umum; sebaliknya, satu x yang melanggar syarat dapat membantah jaminan tertentu. Untuk g(x) = x² di a = 2, selisihnya ialah |x² − 4| = |x − 2||x + 2|.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji δ₀ = 0,05 dan ε = 0,1 dengan x = 2,049. Karena |x − 2| = 0,049 &lt; 0,05, tetapi |x² − 4| = |4,198401 − 4| = 0,198401 &gt; 0,1, δ₀ gagal. Untuk membuktikan limit, batasi δ ≤ 1 agar |x + 2| &lt; 5, lalu pilih δ = min(1; ε/5). Maka |x² − 4| &lt; 5|x − 2| &lt; 5δ ≤ ε.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk ε = 0,01, pilihan δ = min(1; ε/5) = 0,002. Jika 0 &lt; |x − 2| &lt; 0,002, maka 1 &lt; x &lt; 3 dan |x + 2| &lt; 5; akibatnya |x² − 4| &lt; 5(0,002) = 0,01. Pada x = 2,00195, x² = 4,0078038025 dan selisihnya 0,0078038025 &lt; 0,01; jaraknya 0,00195 &lt; 0,002. Verifikasi ini cocok dengan batas seragam. Latihan: Jelaskan mengapa δ = ε/2 tidak membuktikan lim x→0 1/x = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk g(x) = x² di a = 3, L = 9, dan ε = 0,014, pilihan δ = min(1; ε/7) = 0,002. Jika 0 &lt; |x − 3| &lt; 0,002, maka 2 &lt; x &lt; 4 dan |x + 3| &lt; 7; akibatnya |x² − 9| &lt; 7(0,002) = 0,014. Pada x = 3,0015, x² = 9,00900225 dan selisihnya 0,00900225 &lt; 0,014; jaraknya 0,0015 &lt; 0,002. Verifikasi ini cocok dengan batas seragam. Latihan: Jelaskan mengapa δ = ε/2 tidak membuktikan lim x→0 1/x = 0.</p>
 <h4>Batas Cakupan</h4><p>Kasus batas memakai fungsi kuadrat dan saksi numerik untuk membedakan pengujian dari bukti. Pembahasan tidak mengelompokkan seluruh jenis kegagalan pembuktian atau membahas fungsi dengan perilaku berbeda pada titik percabangan.</p>
 <h4>Keterkaitan</h4><p>Subbab D menuntut bukti untuk setiap epsilon; contoh ini memperlihatkan mengapa pilihan delta harus memenuhi seluruh implikasi. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.4 definisi presisi limit epsilon-delta; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.5 definisi presisi limit.</p>
 </details>
@@ -151,7 +151,7 @@
 <p><strong>Catatan:</strong> Limit dua sisi ada jika limit kiri dan kanan tersedia serta sama, sedangkan di titik ujung domain hanya arah pendekatan yang tersedia yang diperiksa.</p>
 <details>
 <summary><h3>A. Lingkungan titik yang berlubang dan pembelahannya menjadi dua wilayah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada lingkungan titik yang berlubang dan pembelahannya menjadi dua wilayah; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Selang dituliskan dengan ujung numerik dan dapat digambarkan pada garis bilangan; penyelesaian pertidaksamaan yang membentuk selang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami bahwa pendekatan ke a berlangsung pada lingkungan yang mengecualikan a dan terbagi menjadi wilayah kiri serta kanan.</p>
 <h4>Poin bahasan</h4><p>Selang buka kiri dan kanan; gabungannya sebagai lingkungan berlubang; pemeriksaan domain fungsi pada tiap sisi.</p>
@@ -163,7 +163,7 @@
 </details>
 <details>
 <summary><h3>B. Definisi limit kiri dan limit kanan beserta notasinya</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada definisi limit kiri dan limit kanan beserta notasinya; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Definisi kuantor diperkenalkan dan diterapkan pada fungsi lantai, tanpa membuktikan sifat aljabar limit satu sisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mendefinisikan limit kiri dan kanan sebagai pendekatan pada satu wilayah, dengan notasi yang membedakan arah.</p>
 <h4>Poin bahasan</h4><p>Notasi x → a⁻ dan x → a⁺; syarat pendekatan pada satu sisi; nilai limit satu sisi yang dapat berbeda.</p>
@@ -175,19 +175,19 @@
 </details>
 <details>
 <summary><h3>C. Syarat kesamaan dua sisi bagi keberadaan limit</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada syarat kesamaan dua sisi bagi keberadaan limit; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Syarat kesamaan diterapkan pada fungsi lantai dan 1/x; klasifikasi jenis keterputusan tidak dibahas di sini, tetapi pada Bab 9 buku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menetapkan syarat perlu dan cukup bagi keberadaan limit dua sisi serta menggunakannya untuk menguji klaim limit.</p>
 <h4>Poin bahasan</h4><p>Kedua limit satu sisi harus ada; nilainya harus sama; kegagalan salah satu syarat menolak keberadaan limit dua sisi.</p>
 <h4>Definisi &amp; notasi</h4><p>Limit dua sisi lim x → a f(x) ada jika dan hanya jika limit kiri L⁻ dan limit kanan L⁺ ada sebagai bilangan hingga dan L⁻ = L⁺. Jika nilainya berbeda atau salah satunya tidak ada sebagai bilangan hingga, limit dua sisi tidak ada.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung L⁻ dan L⁺ secara terpisah, bandingkan, lalu nyatakan kesimpulan. Untuk ⌊x⌋ di a = 1, L⁻ = 0 dan L⁺ = 1, sehingga tidak ada limit dua sisi. Untuk 1/x di a = 0, kedua sisi tidak mendekati bilangan hingga yang sama.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada f(x) = ⌊x⌋ di a = 1, untuk 0,99 &lt; x &lt; 1 diperoleh f(x) = 0, jadi L⁻ = 0; untuk 1 &lt; x &lt; 2 diperoleh f(x) = 1, jadi L⁺ = 1. Verifikasi: 0 ≠ 1, maka limit dua sisi tidak ada, meskipun kedua limit satu sisi ada. Latihan: tentukan limit kiri dan kanan ⌊x⌋ di x = 2, lalu putuskan apakah limit dua sisi ada.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada f(x) = |x − 2|/(x − 2) di a = 2, untuk 1,99 &lt; x &lt; 2 diperoleh f(x) = −1, jadi L⁻ = −1; untuk 2 &lt; x &lt; 2,01 diperoleh f(x) = 1, jadi L⁺ = 1. Verifikasi: −1 ≠ 1, maka limit dua sisi tidak ada, meskipun kedua limit satu sisi ada. Latihan: tentukan limit kiri dan kanan ⌊x⌋ di x = 2, lalu putuskan apakah limit dua sisi ada.</p>
 <h4>Batas Cakupan</h4><p>Syarat kesamaan diterapkan pada fungsi lantai dan 1/x; klasifikasi jenis keterputusan tidak dibahas di sini, tetapi pada Bab 9 buku ini.</p>
 <h4>Keterkaitan</h4><p>Subbab B menyediakan notasi limit satu sisi, sedangkan analisis perilaku ujung kurva dibahas di Buku 01 Bab 20. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.3 limit satu sisi dan syarat keberadaan limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2 limit satu sisi.</p>
 </details>
 <details>
 <summary><h3>D. Titik ujung domain yang hanya memiliki satu arah pendekatan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada titik ujung domain yang hanya memiliki satu arah pendekatan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh menggunakan akar kuadrat dan logaritma natural.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan limit di tepi domain dengan memeriksa hanya arah pendekatan yang tersedia.</p>
 <h4>Poin bahasan</h4><p>Domain akar dan logaritma; arah limit yang sesuai; pembedaan limit berhingga dan perilaku tak berbatas.</p>
@@ -199,7 +199,7 @@
 </details>
 <details>
 <summary><h3>E. Kasus batas: dua aturan yang bertemu di titik percabangan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: dua aturan yang bertemu di titik percabangan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Perhitungan menggunakan dua aturan linear dan membandingkan limit sisi dengan nilai di titik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung limit fungsi yang aturannya berubah di titik percabangan dengan memisahkan kedua sisi.</p>
 <h4>Poin bahasan</h4><p>Fungsi dengan dua aturan; pemilihan aturan sesuai arah pendekatan; perbandingan limit sisi dengan nilai fungsi di titik.</p>
@@ -211,14 +211,14 @@
 </details>
 <details>
 <summary><h3>F. Menyusun ulang bentuk sebelum menghitung nilai</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada f. Menyusun ulang bentuk sebelum menghitung nilai; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Penyusunan ulang dibatasi pada bentuk aljabar dengan pembilang dan penyebut polinomial.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyederhanakan bentuk aljabar sebelum menghitung limit sambil mempertahankan perhatian pada domain asal.</p>
 <h4>Poin bahasan</h4><p>Faktorisasi dan pencoretan faktor; penghindaran bentuk tak tentu; pembatasan kesetaraan pada domain yang sah.</p>
 <h4>Definisi &amp; notasi</h4><p>Menyusun ulang berarti menulis ekspresi lain yang bernilai sama pada domain tempat kedua bentuk terdefinisi. Kesetaraan setelah penyederhanaan tidak otomatis memperluas domain bentuk awal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa pembilang dan penyebut, faktorkan jika sesuai, sederhanakan hanya untuk x yang memenuhi domain awal, lalu hitung limit dengan bentuk ringkas. Misalnya, (x² − 1)/(x − 1) = (x − 1)(x + 1)/(x − 1) = x + 1 untuk x ≠ 1.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² − 1)/(x − 1), faktorisasi memberi f(x) = x + 1 saat x ≠ 1. Karena itu, lim x→1 f(x) = 1 + 1 = 2. Verifikasi: pada x = 1,1, bentuk asal bernilai (1,21 − 1)/0,1 = 0,21/0,1 = 2,1, sama dengan bentuk ringkas 1,1 + 1 = 2,1; pada x = 1 bentuk asal tetap tidak terdefinisi. Latihan: tentukan lim x→3 (x² − 9)/(x − 3) dengan menyusun ulang bentuknya.</p>
-<h4>Batas Cakupan</h4><p>Penyusunan ulang dibatasi pada bentuk aljabar dengan pembilang dan penyebut polinomial. Bentuk trigonometri dan logaritma dibahas pada Bab 15 sampai Bab 17.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² − 1)/(x − 1), faktorisasi memberi f(x) = x + 1 saat x ≠ 1. Karena itu, lim x→1 f(x) = 1 + 1 = 2. Verifikasi: pada x = 1,1, bentuk asal bernilai (1,21 − 1)/0,1 = 0,21/0,1 = 2,1, sama dengan bentuk ringkas 1,1 + 1 = 2,1; pada x = 1 bentuk asal tetap tidak terdefinisi. Latihan: tentukan lim x→8 (x² − 64)/(x − 8) dengan menyusun ulang bentuknya dan catat syarat x ≠ 8.</p>
+<h4>Batas Cakupan</h4><p>Penyusunan ulang dibatasi pada bentuk aljabar dengan pembilang dan penyebut polinomial. Bentuk trigonometri dibahas pada Bab 5D dan Bab 7, sedangkan bentuk aljabar rasional dan akar dibahas pada Bab 5.</p>
 <h4>Keterkaitan</h4><p>Subbab ini menggunakan pemfaktoran aljabar dan menghubungkan penyederhanaan bentuk dengan perhitungan limit. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.3 limit satu sisi dan syarat keberadaan limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2 limit satu sisi.</p>
 </details>
 </details>
@@ -229,7 +229,7 @@
 
 <details>
 <summary><h3>A. Klaim yang didukung tabel dan kewajiban pembuktian dua arah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada klaim yang didukung tabel dan kewajiban pembuktian dua arah; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Bukti lengkap dibatasi pada fungsi linear dan kuadratik elementer; dasar kelengkapan bilangan real yang mendasari definisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menegaskan bahwa tabel dapat membantu membentuk atau memeriksa dugaan, tetapi klaim limit hanya terbukti jika memenuhi definisi untuk setiap epsilon positif.</p>
 <h4>Poin bahasan</h4><p>Struktur bukti dari definisi; pemilihan delta untuk epsilon sebarang; perbedaan antara dukungan numerik dan pembuktian.</p>
@@ -242,7 +242,7 @@
 
 <details>
 <summary><h3>B. Penaksiran berjenjang dengan pembatasan delta lebih dulu</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada penaksiran berjenjang dengan pembatasan delta lebih dulu; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Metode diperagakan pada polinomial kuadrat di selang terbatas; teori perambatan galat pembulatan dan pembulatan numerik tidak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun bukti tanpa penalaran melingkar dengan mengendalikan faktor yang bergantung pada x terlebih dahulu, lalu menyesuaikan delta terhadap epsilon.</p>
 <h4>Poin bahasan</h4><p>Pembatasan awal pada delta; pengendalian faktor yang berubah terhadap x; pemilihan delta yang tidak merusak ketaksamaan akhir.</p>
@@ -255,7 +255,7 @@
 
 <details>
 <summary><h3>C. Penolakan limit melalui dua himpunan pendekatan bernilai berbeda</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada penolakan limit melalui dua himpunan pendekatan bernilai berbeda; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh dibatasi pada fungsi sinus dari kebalikan x, dengan sudut dalam radian; penolakan limit dua peubah melalui kurva dan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menolak klaim limit dengan menunjukkan dua himpunan nilai x yang menuju titik sama, tetapi nilai fungsinya menuju hasil berbeda.</p>
 <h4>Poin bahasan</h4><p>Pemilihan dua himpunan pendekatan; penghitungan nilai fungsi pada masing-masing himpunan; penarikan kesimpulan bahwa limit tidak ada.</p>
@@ -268,7 +268,7 @@
 
 <details>
 <summary><h3>D. Pengujian dugaan pada masukan yang ekstrem</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada pengujian dugaan pada masukan yang ekstrem; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Dua fungsi elementer diuji dengan angka, tetapi tabel tidak diperlakukan sebagai bukti formal; pembahasan formal perilaku tak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melatih pengujian dugaan dengan masukan ekstrem agar kecenderungan fungsi, termasuk perilaku yang tidak mendekati bilangan berhingga, tidak terlewat.</p>
 <h4>Poin bahasan</h4><p>Pemilihan masukan ekstrem dari arah yang relevan; pembacaan perubahan nilai fungsi; pembedaan kecenderungan tak hingga dari limit berhingga.</p>
@@ -280,12 +280,12 @@
 </details>
 
 <details>
-<summary><h3>E. Kasus batas: fungsi Dirichlet pemisah rasional dan irasional</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi Dirichlet pemisah rasional dan irasional; perluasan lanjutan dibahas pada bab terkait.</p>
+<summary><h3>E. Kasus batas: fungsi modifikasi Dirichlet pemisah rasional dan irasional</h3></summary>
+<p><strong>Catatan:</strong> Contoh membahas dua titik dan menerima kerapatan bilangan rasional serta irasional sebagai fakta; konstruksi fungsi yang lebih.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan fungsi yang memiliki limit di titik asal, tetapi tidak memiliki limit di titik mana pun selain asal.</p>
 <h4>Poin bahasan</h4><p>Definisi fungsi berdasarkan kerasionalan masukan; pembuktian limit di asal; penolakan limit di titik selain asal dengan pendekatan rasional dan irasional.</p>
-<h4>Definisi &amp; notasi</h4><p>Tetapkan f(x) = x jika x ∈ ℚ dan f(x) = −x jika x ∉ ℚ. Bilangan rasional dan irasional sama-sama dapat mendekati setiap bilangan real. Karena itu, kedua aturan harus diuji terpisah pada titik yang sedang diperiksa.</p>
+<h4>Definisi &amp; notasi</h4><p>Tetapkan fungsi modifikasi Dirichlet f(x) = x jika x ∈ ℚ dan f(x) = −x jika x ∉ ℚ (berbeda dari fungsi Dirichlet baku D(x) = 1/0 pada Bab 17D–17E). Bilangan rasional dan irasional sama-sama dapat mendekati setiap bilangan real. Karena itu, kedua aturan harus diuji terpisah pada titik yang sedang diperiksa.</p>
 <h4>Rumus &amp; prosedur</h4><p>Di a = 0, untuk kedua jenis masukan berlaku |f(x)| = |x|. Jadi, untuk setiap ε &gt; 0, pilih δ = ε; jika 0 &lt; |x| &lt; δ, maka |f(x) − 0| = |x| &lt; ε, sehingga limitnya 0. Di a ≠ 0, ambil rasional x yang menuju a dan irasional x yang menuju a. Nilai fungsi masing-masing menuju a dan −a; karena a ≠ −a, limit tidak ada.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Di a = 0, masukan rasional x = 0,1 memberi f(x) = 0,1, sedangkan irasional x = √0,02 ≈ 0,141421 memberi f(x) ≈ −0,141421; kedua nilai mutlaknya masing-masing 0,1 dan 0,141421, sama dengan jarak masukan ke 0. Untuk ε = 0,15, keduanya kurang dari ε. Di a = 1, masukan rasional 1,01 memberi f = 1,01, sedangkan irasional 1 + √0,02 ≈ 1,141421 memberi f ≈ −1,141421; pendekatan lebih dekat dari kedua jenis tetap menuju 1 dan −1, jadi limit tidak ada. Latihan: jelaskan mengapa δ = 0 tidak sah dalam definisi limit.</p>
 <h4>Batas Cakupan</h4><p>Contoh membahas dua titik dan menerima kerapatan bilangan rasional serta irasional sebagai fakta; konstruksi fungsi yang lebih patologis dan pembuktian kerapatan tidak dibahas.</p>
@@ -299,20 +299,20 @@
 
 <details>
 <summary><h3>A. Pembatalan faktor sekutu dan syarat yang wajib menyertainya</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada pembatalan faktor sekutu dan syarat yang wajib menyertainya; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh dibatasi pada pecahan polinomial yang dapat difaktorkan atas bilangan real; aturan hasil bagi limit dan pembahasan lubang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung limit 0/0 melalui pembatalan faktor sekutu tanpa menyamakan fungsi asal dengan bentuk sederhananya di titik yang dikecualikan.</p>
 <h4>Poin bahasan</h4><p>Faktorisasi pembilang dan penyebut; pembatalan faktor bersama beserta syaratnya; pencatatan domain sebelum dan sesudah penyederhanaan.</p>
 <h4>Definisi &amp; notasi</h4><p>Bentuk 0/0 terjadi saat pembilang dan penyebut sama-sama menuju nol, sehingga nilai limit belum dapat ditentukan dari substitusi langsung. Untuk f(x) = (x² − 4)/(x − 2), domainnya x ≠ 2; untuk g(x) = (x² − x − 6)/(x − 3), domainnya x ≠ 3.</p>
 <h4>Rumus &amp; prosedur</h4><p>Faktorkan pembilang dan batalkan faktor yang sama hanya ketika faktor tersebut tidak nol. Maka f(x) = x + 2 untuk x ≠ 2 dan lim x→2 f(x) = 4; g(x) = x + 2 untuk x ≠ 3 dan lim x→3 g(x) = 5.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: lim x→2 (x² − 4)/(x − 2) = lim x→2 [(x − 2)(x + 2)]/(x − 2) = lim x→2 (x + 2) = 4, dengan syarat pembatalan x ≠ 2; verifikasi, f(1,999) = 3,999 dan f(2,001) = 4,001, keduanya mendekati 4. Latihan: tentukan lim x→3 (x² − 9)/(x − 3) dan catat syarat pembatalannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lim x→6 (x² − 36)/(x − 6) = lim x→6 [(x − 6)(x + 6)]/(x − 6) = lim x→6 (x + 6) = 12, dengan syarat pembatalan x ≠ 6; verifikasi, f(5,999) = 11,999 dan f(6,001) = 12,001, keduanya mendekati 12. Latihan: tentukan lim x→7 (x² − 49)/(x − 7) dan catat syarat pembatalannya.</p>
 <h4>Batas Cakupan</h4><p>Contoh dibatasi pada pecahan polinomial yang dapat difaktorkan atas bilangan real; aturan hasil bagi limit dan pembahasan lubang sebagai objek geometris tidak diturunkan.</p>
 <h4>Keterkaitan</h4><p>Subbab ini menerapkan faktorisasi dan syarat domain pada limit, sejalan dengan pengantar fungsi yang tidak terdefinisi di titik tertentu. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.3 bentuk tak tentu dan faktor sekutu; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.3 hukum limit dan penyederhanaan 0/0.</p>
 </details>
 
 <details>
 <summary><h3>B. Rasionalisasi konjugat pada selisih akar kuadrat</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada rasionalisasi konjugat pada selisih akar kuadrat; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan terbatas pada akar kuadrat dengan radikan nonnegatif; rasionalisasi akar pangkat tiga ditangani pada subbab berikutnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengubah selisih akar kuadrat menjadi bentuk aljabar yang dapat disederhanakan dengan mengalikan pembilang dan penyebut dengan konjugat.</p>
 <h4>Poin bahasan</h4><p>Konjugat selisih akar; identitas selisih kuadrat; pembatalan faktor dengan syarat domain.</p>
@@ -325,7 +325,7 @@
 
 <details>
 <summary><h3>C. Faktor sekawan pangkat tiga dan identitas jumlah pangkat</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada faktor sekawan pangkat tiga dan identitas jumlah pangkat; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh mencakup akar pangkat tiga dan identitas selisih kubus; faktorisasi selisih atau jumlah pangkat yang lebih tinggi tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung limit yang memuat selisih akar pangkat tiga menggunakan identitas selisih kubus dan faktor pengalinya.</p>
 <h4>Poin bahasan</h4><p>Identitas selisih kubus; faktor pengali untuk selisih akar pangkat tiga; pembatalan dan evaluasi limit.</p>
@@ -338,7 +338,7 @@
 
 <details>
 <summary><h3>D. Bentuk 0/0 trigonometri tanpa aturan turunan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada bentuk 0/0 trigonometri tanpa aturan turunan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Argumen sudut harus dalam radian; limit baku digunakan, tetapi pembuktian geometrisnya tidak diturunkan di sini.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung bentuk 0/0 trigonometri dengan limit baku dan identitas, tanpa menggunakan aturan turunan.</p>
 <h4>Poin bahasan</h4><p>Limit baku sinus; penyesuaian koefisien pada argumen; identitas sudut rangkap untuk kosinus.</p>
@@ -346,12 +346,12 @@
 <h4>Rumus &amp; prosedur</h4><p>Tulis sin 3x/x = 3(sin 3x)/(3x), sehingga limitnya 3. Selain itu, 2 sin²(x/2)/x² = 1/2 [sin(x/2)/(x/2)]², sehingga lim x→0 (1 − cos x)/x² = 1/2.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: lim x→0 sin 3x/x = 3 lim x→0 sin(3x)/(3x) = 3; verifikasi dalam radian, saat x = 0,01 nilai bentuk sekitar 2,999550 dan saat x = 0,001 sekitar 2,999996, mendekati 3. Latihan: hitung lim x→0 (1 − cos x)/x² dengan identitas sudut rangkap dan limit baku.</p>
 <h4>Batas Cakupan</h4><p>Argumen sudut harus dalam radian; limit baku digunakan, tetapi pembuktian geometrisnya tidak diturunkan di sini.</p>
-<h4>Keterkaitan</h4><p>Manipulasi limit trigonometri menerapkan penyederhanaan aljabar yang dibahas sebelumnya dan menjadi dasar untuk limit trigonometri khusus. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.3 bentuk tak tentu dan faktor sekutu; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.3 hukum limit dan penyederhanaan 0/0.</p>
+<h4>Keterkaitan</h4><p>Manipulasi limit trigonometri menerapkan penyederhanaan aljabar yang dibahas sebelumnya dan menjadi dasar untuk limit trigonometri khusus. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.3 &amp; §3.3 bentuk tak tentu dan faktor sekutu; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.3 hukum limit dan penyederhanaan 0/0.</p>
 </details>
 
 <details>
 <summary><h3>E. Kasus batas: pembatalan faktor yang menyingkirkan dua titik</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: pembatalan faktor yang menyingkirkan dua titik; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Perbandingan domain berfokus pada dua titik yang terhapus oleh faktor sekutu; titik x = 3 tetap dikecualikan karena penyebut bentuk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa pembatalan satu faktor dapat menghapus lebih dari satu titik dari domain fungsi asal, sehingga domain perlu diperiksa pada setiap titik.</p>
 <h4>Poin bahasan</h4><p>Faktorisasi faktor sekutu; perbandingan domain fungsi asal dan hasil sederhana; evaluasi limit di titik terhapus.</p>
@@ -369,7 +369,7 @@
 
 <details>
 <summary><h3>A. Bunyi teorema apit dan kelonggaran syaratnya pada selang berlubang</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada bunyi teorema apit dan kelonggaran syaratnya pada selang berlubang; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Teorema dinyatakan dan diterapkan pada satu fungsi berosilasi; pembuktiannya dari sifat kelengkapan bilangan real tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyatakan syarat teorema apit dan menunjukkan bahwa ketaksamaan penjepit cukup berlaku di sekitar titik, kecuali mungkin tepat di titik tersebut.</p>
 <h4>Poin bahasan</h4><p>Bunyi teorema untuk tiga fungsi; ketaksamaan pada selang berlubang; kesimpulan limit fungsi tengah dari limit kedua penjepit.</p>
@@ -382,7 +382,7 @@
 
 <details>
 <summary><h3>B. Memilih dua fungsi penjepit yang limitnya sudah diketahui</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada memilih dua fungsi penjepit yang limitnya sudah diketahui; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan membandingkan penjepit polinomial dan trigonometri pada fungsi yang dibatasi; perilaku fungsi rasional di tak hingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melatih pemilihan penjepit yang benar dan memastikan kedua fungsi batas memiliki limit sama sebelum teorema apit diterapkan.</p>
 <h4>Poin bahasan</h4><p>Keterbatasan fungsi trigonometri sebagai sumber penjepit; penjepit polinomial; pemeriksaan ketaksamaan dan kesamaan limit kedua batas.</p>
@@ -395,11 +395,11 @@
 
 <details>
 <summary><h3>C. Rantai luas pada lingkaran satuan sebagai sumber ketaksamaan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada rantai luas pada lingkaran satuan sebagai sumber ketaksamaan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Penurunan memakai sudut radian dan 0 &lt; x &lt; π/2; perlu penyesuaian atau simetri untuk sudut negatif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menurunkan ketaksamaan trigonometri dari perbandingan luas pada lingkaran satuan dan menghubungkannya dengan penjepit bagi limit trigonometri.</p>
 <h4>Poin bahasan</h4><p>Luas segitiga dalam, juring, dan segitiga luar; hubungan sudut radian dengan luas juring; bentuk ketaksamaan sinus, sudut, dan tangen.</p>
-<h4>Definisi &amp; notasi</h4><p>Pada lingkaran satuan, luas juring bersudut x radian adalah x/2. Untuk 0 &lt; x &lt; π/2, perbandingan luas memberi sin x/2 ≤ x/2 ≤ tan x/2, sehingga sin x ≤ x ≤ tan x. Bentuk lanjutannya ialah cos x ≤ sin x/x ≤ 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada lingkaran satuan, luas juring bersudut x radian adalah x/2. Untuk 0 &lt; x &lt; π/2, perbandingan luas memberi (sin x)/2 ≤ x/2 ≤ (tan x)/2, sehingga sin x ≤ x ≤ tan x. Bentuk lanjutannya ialah cos x ≤ sin x/x ≤ 1.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kalikan perbandingan luas dengan 2 untuk memperoleh sin x ≤ x ≤ tan x. Bagi dengan sin x &gt; 0, lalu susun ulang: 1 ≤ x/sin x ≤ 1/cos x, yang setara dengan cos x ≤ sin x/x ≤ 1. Karena kedua batas menuju 1 saat x→0, teorema apit memberi lim x→0 sin x/x = 1; simetri memperluas kesimpulan ke sisi negatif.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada x = 0,1 radian, sin x ≈ 0,09983342, x = 0,1, dan tan x ≈ 0,10033467, sehingga 0,09983342 ≤ 0,1 ≤ 0,10033467. Bentuk penjepitnya memberi cos(0,1) ≈ 0,99500417 ≤ sin(0,1)/0,1 ≈ 0,99833417 ≤ 1. Kedua ketaksamaan terverifikasi. Latihan: verifikasi ketaksamaan sin x &lt; x &lt; tan x pada x = π/6 radian dan jelaskan peran rantai luas lingkaran satuan.</p>
 <h4>Batas Cakupan</h4><p>Penurunan memakai sudut radian dan 0 &lt; x &lt; π/2; perlu penyesuaian atau simetri untuk sudut negatif. Identitas trigonometri yang lebih luas tidak diturunkan di sini.</p>
@@ -408,7 +408,7 @@
 
 <details>
 <summary><h3>D. Penolakan usulan penjepit dengan mencari tempat ketaksamaan berbalik</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada penolakan usulan penjepit dengan mencari tempat ketaksamaan berbalik; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pengujian memakai dua masukan simetris dan sifat ganjil sinus; penggolongan lengkap fungsi genap dan ganjil tidak diulang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melatih pemeriksaan arah ketaksamaan pada seluruh selang yang diperlukan agar penjepit yang gagal tidak dipakai untuk menarik kesimpulan limit.</p>
 <h4>Poin bahasan</h4><p>Pengujian pada masukan positif dan negatif; sifat ganjil sinus; penyusunan alasan penolakan penjepit.</p>
@@ -421,7 +421,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: osilasi teredam pada x sin(1/x)</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: osilasi teredam pada x sin(1/x); perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan menunjukkan peredaman oleh faktor x; osilasi tanpa faktor peredam dan pembuktian ketiadaan limitnya tidak dikembangkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan teorema apit pada fungsi yang terus berosilasi tetapi amplitudonya mengecil, lalu menyimpulkan limitnya.</p>
 <h4>Poin bahasan</h4><p>Penjepit untuk x sin(1/x); verifikasi numerik pada masukan yang mengecil; peran faktor yang menuju nol dalam meredam osilasi.</p>
@@ -439,7 +439,7 @@
 
 <details>
 <summary><h3>A. Limit sinus x per x dari rantai luas dan teorema apit</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada limit sinus x per x dari rantai luas dan teorema apit; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Penurunan berhenti pada nilai limit; pembuktian penjepit dari perbandingan luas tidak diulang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menurunkan limit sin x/x di titik nol menggunakan rantai luas dan teorema apit, lalu memperluas hasilnya ke dua sisi dengan kegenapan fungsi.</p>
 <h4>Poin bahasan</h4><p>Penjepit cos x &lt; sin x/x &lt; 1; limit kedua ujung dan penerapan teorema apit; perluasan hasil ke x negatif.</p>
@@ -452,7 +452,7 @@
 
 <details>
 <summary><h3>B. Limit kosinus dan bentuk selisih satu kurang kosinus</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada limit kosinus dan bentuk selisih satu kurang kosinus; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kedua bentuk selisih diturunkan sampai nilai limitnya; taksiran orde lebih tinggi tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menetapkan limit kosinus di titik nol dan menurunkan limit (1 − cos x)/x serta (1 − cos x)/x² yang kerap muncul dalam bentuk pembilang.</p>
 <h4>Poin bahasan</h4><p>Limit kosinus dari penjepit; identitas sudut paruh; pembagian selisih dengan x dan x²; perilaku selisih pada orde dua.</p>
@@ -465,7 +465,7 @@
 
 <details>
 <summary><h3>C. Limit tangen dan batas tempatnya terdefinisi</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada limit tangen dan batas tempatnya terdefinisi; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Limit diturunkan di sekitar nol dan domainnya ditandai; perilaku tangen dekat titik yang tidak terdefinisi tidak ditelaah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menurunkan limit tan x/x di titik nol dari limit sinus dan kosinus serta membatasi penggunaannya pada daerah fungsi tangen terdefinisi.</p>
 <h4>Poin bahasan</h4><p>Penguraian tangen menjadi sinus per kosinus; penggunaan dua limit baku; domain tangen dan titik yang dikecualikan.</p>
@@ -478,7 +478,7 @@
 
 <details>
 <summary><h3>D. Penyesuaian argumen dan koefisien pada ketiga bentuk baku</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada penyesuaian argumen dan koefisien pada ketiga bentuk baku; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Ketiga keluarga bentuk berkelipatan dihitung dengan penggantian peubah; syarat formal penggantian peubah tidak diturunkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyetel argumen dan koefisien agar bentuk yang diberikan dapat dikembalikan ke bentuk baku, serta mengenali perubahan hasil bila sudut dinyatakan dalam derajat.</p>
 <h4>Poin bahasan</h4><p>Penggantian u = kx; penyesuaian faktor k pada sinus dan tangen; faktor k² pada selisih kosinus; perbedaan radian dan derajat.</p>
@@ -491,7 +491,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi sinc dan nilai yang harus didefinisikan ulang</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi sinc dan nilai yang harus didefinisikan ulang; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan terbatas pada penetapan nilai di titik nol; klasifikasi diskontinuitas tidak diuraikan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menelaah fungsi sinc yang tidak terdefinisi di nol meskipun limitnya ada, lalu menetapkan nilai di titik itu agar lubang pada grafik tertutup.</p>
 <h4>Poin bahasan</h4><p>Bentuk tak tentu di nol; nilai limit sebagai nilai pengganti; galat untuk masukan kecil; nol fungsi sinc selain titik nol.</p>
@@ -509,7 +509,7 @@
 
 <details>
 <summary><h3>A. Bunyi teorema nilai antara dan syarat selang tertutup</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada bunyi teorema nilai antara dan syarat selang tertutup; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Teorema dipakai sebagai pernyataan yang diterima, bukan diturunkan dari sifat kelengkapan bilangan real.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyatakan syarat teorema nilai antara dan memakai pergantian tanda untuk memastikan keberadaan akar tanpa mengklaim bahwa akarnya tunggal.</p>
 <h4>Poin bahasan</h4><p>Syarat kekontinuan pada seluruh selang tertutup; tanda berlawanan pada kedua ujung; keberadaan akar di bagian dalam selang; batas kesimpulan teorema.</p>
@@ -522,7 +522,7 @@
 
 <details>
 <summary><h3>B. Pemisahan letak akar melalui tabel tanda pada ujung subselang</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada pemisahan letak akar melalui tabel tanda pada ujung subselang; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Prosedur dijalankan hingga lebar selang memenuhi toleransi; pembuktian konvergensi proses tak berhingga tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mempersempit perkiraan letak akar dengan membagi selang menjadi dua dan mempertahankan bagian yang ujung-ujungnya masih berganti tanda.</p>
 <h4>Poin bahasan</h4><p>Titik tengah sebagai pembagi; pencatatan nilai dan tanda fungsi; pemilihan subselang yang tetap mengurung akar; penghentian berdasarkan toleransi lebar.</p>
@@ -535,7 +535,7 @@
 
 <details>
 <summary><h3>C. Keberadaan akar real bagi polinomial berderajat ganjil</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada keberadaan akar real bagi polinomial berderajat ganjil; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kesimpulan hanya menjamin sedikitnya satu akar real; penghitungan seluruh akar, faktorisasi, dan pembahasan akar kompleks tidak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membuktikan bahwa polinomial berkoefisien real dengan derajat ganjil memiliki sekurang-kurangnya satu akar real melalui perubahan tanda pada nilai-nilai yang cukup jauh.</p>
 <h4>Poin bahasan</h4><p>Peran suku utama pada perilaku ujung; tanda berlawanan untuk nilai x yang cukup besar positif dan negatif; penerapan teorema pada selang tertutup; perbedaan antara keberadaan dan jumlah akar.</p>
@@ -548,7 +548,7 @@
 
 <details>
 <summary><h3>D. Kegagalan teorema ketika kekontinuan terputus di tengah selang</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kegagalan teorema ketika kekontinuan terputus di tengah selang; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh dibatasi pada fungsi yang tidak terdefinisi atau meloncat; klasifikasi lengkap jenis ketakkontinuan tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa pergantian tanda di ujung tidak cukup untuk menjamin akar jika fungsi tidak kontinu pada seluruh selang.</p>
 <h4>Poin bahasan</h4><p>Fungsi yang tidak terdefinisi di dalam selang; fungsi yang meloncat; pemeriksaan syarat yang gagal; perbedaan antara perubahan tanda dan keberadaan akar.</p>
@@ -561,7 +561,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: akar ganda dan tabel tanda yang tidak berubah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: akar ganda dan tabel tanda yang tidak berubah; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh menunjukkan batas uji tanda pada akar bermultiplisitas genap; penurunan rumus umum multiplisitas dan metode lain untuk.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan bahwa teorema nilai antara memberi jaminan ketika syarat tanda terpenuhi, tetapi tidak menyimpulkan ketiadaan akar jika tanda ujung sama.</p>
 <h4>Poin bahasan</h4><p>Akar bermultiplisitas genap; kurva yang menyentuh sumbu tanpa memotongnya; tanda ujung yang tetap sama; keterbatasan metode bagi dua berbasis tanda.</p>
@@ -579,33 +579,33 @@
 
 <details>
 <summary><h3>A. Tiga syarat kekontinuan di satu titik dan cara mengujinya</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada tiga syarat kekontinuan di satu titik dan cara mengujinya; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pengujian berakhir pada keputusan kontinu atau tidak kontinu beserta syarat yang gagal; pembuktian epsilon-delta dan penentuan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan kekontinuan di titik a dengan memeriksa domain, keberadaan limit dua sisi, dan kesamaan limit dengan nilai fungsi.</p>
 <h4>Poin bahasan</h4><p>Tiga syarat kekontinuan; urutan pengujian yang efisien; contoh kegagalan syarat; sifat setempat dari kekontinuan.</p>
 <h4>Definisi &amp; notasi</h4><p>Fungsi f kontinu di a jika f(a) terdefinisi, limit f(x) saat x mendekati a ada, dan limit tersebut sama dengan f(a). Kecacatan terjadi jika sekurang-kurangnya satu syarat gagal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa f(a), hitung limit kiri dan kanan, pastikan keduanya menghasilkan limit dua sisi L, lalu bandingkan L dengan f(a). Catat syarat yang gagal; jika limit kiri dan kanan berbeda, limit dua sisi tidak ada.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² − 1)/(x − 1) di a = 1, fungsi tidak terdefinisi karena penyebutnya 0. Untuk x ≠ 1, f(x) = x + 1, sehingga limitnya 2; syarat pertama gagal dan f tidak kontinu. Verifikasi: f(0,9) = 1,9 dan f(1,1) = 2,1, keduanya mendekati 2. Sebaliknya, untuk g(x) = x² di a = 2, g(2) = 4 dan limitnya 4, maka ketiga syarat terpenuhi. Latihan: tentukan titik ketakkontinuan f(x) = (x² − 1)/(x − 1) dan jenisnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² − 6x + 5)/(x − 5) di a = 5, fungsi tidak terdefinisi karena penyebutnya 0. Untuk x ≠ 5, f(x) = x − 1, sehingga limitnya 4; syarat pertama gagal dan f tidak kontinu. Verifikasi: f(4,9) = 3,9 dan f(5,1) = 4,1, keduanya mendekati 4. Sebaliknya, untuk g(x) = x² di a = 2, g(2) = 4 dan limitnya 4, maka ketiga syarat terpenuhi. Latihan: tentukan titik ketakkontinuan f(x) = (x² − 6x + 5)/(x − 5) dan jenisnya.</p>
 <h4>Batas Cakupan</h4><p>Pengujian berakhir pada keputusan kontinu atau tidak kontinu beserta syarat yang gagal; pembuktian epsilon-delta dan penentuan domain alami tidak dibahas. Penentuan domain dirujuk ke Buku 01 Bab 7.</p>
 <h4>Keterkaitan</h4><p>Limit dua sisi ditentukan melalui limit kiri dan kanan sebagaimana dibahas pada Bab 3 buku ini. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 kekontinuan dan jenis diskontinuitas; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.4 klasifikasi diskontinuitas.</p>
 </details>
 
 <details>
 <summary><h3>B. Diskontinuitas terhapuskan dan pengisian lubang pada kurva</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada diskontinuitas terhapuskan dan pengisian lubang pada kurva; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pengisian hanya menjamin kekontinuan di titik tersebut dan tidak mengubah domain fungsi asal di titik itu secara otomatis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali lubang yang dapat dihapus dengan menetapkan nilai fungsi pada titik yang hilang agar fungsi menjadi kontinu.</p>
 <h4>Poin bahasan</h4><p>Faktor sekutu pada fungsi pecahan; koordinat lubang; penetapan nilai berdasarkan limit; perubahan kurva setelah lubang diisi.</p>
 <h4>Definisi &amp; notasi</h4><p>Diskontinuitas terhapuskan terjadi ketika limit di a ada, tetapi nilai fungsi tidak terdefinisi atau tidak sama dengan limit. Jika limitnya L, lubang berada di (a; L), dan pengisian dilakukan dengan menetapkan f(a) = L.</p>
 <h4>Rumus &amp; prosedur</h4><p>Sederhanakan fungsi dengan membatalkan faktor sekutu untuk x ≠ a, hitung limit bentuk sederhana saat x mendekati a, tetapkan f(a) sama dengan limit tersebut, lalu verifikasi ketiga syarat kekontinuan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: f(x) = (x² − 1)/(x − 1), untuk x ≠ 1, dapat ditulis x + 1. Limitnya di 1 adalah 2, jadi tetapkan f(1) = 2. Verifikasi: untuk x ≠ 1 berlaku f(x) = x + 1, sedangkan f(1) = 2; maka limit di 1 dan nilai fungsi sama-sama 2, sehingga fungsi baru kontinu. Nilai di dekat titik juga sesuai: f(0,9) = 1,9 dan f(1,01) = 2,01. Latihan: tentukan k agar f(x) = (x² − 4)/(x − 2) untuk x ≠ 2 dan f(2) = k kontinu di x = 2.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: f(x) = (x² − 7x + 12)/(x − 4), untuk x ≠ 4, dapat ditulis x − 3. Limitnya di 4 adalah 1, jadi tetapkan f(4) = 1. Verifikasi: untuk x ≠ 4 berlaku f(x) = x − 3, sedangkan f(4) = 1; maka limit di 4 dan nilai fungsi sama-sama 1, sehingga fungsi baru kontinu. Nilai di dekat titik juga sesuai: f(3,9) = 0,9 dan f(4,01) = 1,01. Latihan: tentukan k agar f(x) = (x² − 4)/(x − 2) untuk x ≠ 2 dan f(2) = k kontinu di x = 2.</p>
 <h4>Batas Cakupan</h4><p>Pengisian hanya menjamin kekontinuan di titik tersebut dan tidak mengubah domain fungsi asal di titik itu secara otomatis. Pembatalan faktor berlaku untuk x ≠ a; teknik faktorisasi dirujuk ke Buku 01 Bab 6.</p>
 <h4>Keterkaitan</h4><p>Bentuk 0/0 dapat ditangani dengan teknik limit pada Bab 5 buku ini, sedangkan lubang pada fungsi rasional dibahas di Buku 01 Bab 21. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 kekontinuan dan jenis diskontinuitas; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.4 klasifikasi diskontinuitas.</p>
 </details>
 
 <details>
 <summary><h3>C. Kekontinuan dari kiri dan dari kanan sebagai syarat terpisah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kekontinuan dari kiri dan dari kanan sebagai syarat terpisah; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pengujian dilakukan pada satu titik, bukan untuk menentukan seluruh domain kekontinuan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji kekontinuan satu sisi secara terpisah, khususnya di titik percabangan dan ujung domain.</p>
 <h4>Poin bahasan</h4><p>Kontinu kiri dan kontinu kanan; hubungan keduanya dengan kekontinuan dua sisi; arah yang tersedia di ujung domain; contoh fungsi yang kontinu dari satu sisi saja.</p>
@@ -618,7 +618,7 @@
 
 <details>
 <summary><h3>D. Klasifikasi kecacatan pada fungsi yang aturannya berubah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada klasifikasi kecacatan pada fungsi yang aturannya berubah; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Klasifikasi dibatasi pada kecacatan di titik perubahan aturan, bukan inventaris semua jenis kecacatan fungsi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggolongkan kecacatan fungsi yang berubah aturan di satu titik berdasarkan limit satu sisi dan nilai fungsinya.</p>
 <h4>Poin bahasan</h4><p>Kecacatan terhapuskan dan tidak terhapuskan; perbandingan limit satu sisi; contoh lubang dan loncatan; cara melaporkan hasil klasifikasi.</p>
@@ -631,7 +631,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi Thomae dan kekontinuan di titik irasional</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi Thomae dan kekontinuan di titik irasional; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kasus ini menjelaskan perilaku melalui lingkungan dan nilai epsilon, tanpa bukti epsilon-delta lengkap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menganalisis fungsi Thomae sebagai contoh yang kontinu di setiap titik irasional dan tidak kontinu di setiap titik rasional.</p>
 <h4>Poin bahasan</h4><p>Aturan nilai pada pecahan paling sederhana; nilai pada titik irasional; kekontinuan di titik irasional; kegagalan kekontinuan di titik rasional.</p>
@@ -649,7 +649,7 @@
 
 <details>
 <summary><h3>A. Besar loncatan dan cara menghitungnya dari dua limit satu sisi</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada besar loncatan dan cara menghitungnya dari dua limit satu sisi; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Perhitungan dibatasi pada limit satu sisi yang berhingga dan menghasilkan ukuran loncatan berupa bilangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan besar dan arah kecacatan loncat dengan menghitung selisih limit kanan dan limit kiri di suatu titik.</p>
 <h4>Poin bahasan</h4><p>Definisi besar loncatan sebagai selisih dua limit satu sisi; arti tanda selisih untuk arah loncatan; perbedaan antara loncatan dan selisih nol.</p>
@@ -662,7 +662,7 @@
 
 <details>
 <summary><h3>B. Fungsi sepotong dua aturan pada titik pergantian</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada fungsi sepotong dua aturan pada titik pergantian; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh dibatasi pada fungsi dengan dua aturan dan satu titik pergantian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji kekontinuan fungsi dengan dua aturan pada titik pergantian, sekaligus menentukan ketidakcocokan limit kedua sisinya.</p>
 <h4>Poin bahasan</h4><p>Arti aturan beserta syarat wilayahnya; penentuan nilai fungsi tepat di titik pergantian; perhitungan limit kiri dan kanan dari aturan yang berlainan.</p>
@@ -675,7 +675,7 @@
 
 <details>
 <summary><h3>C. Nilai mutlak sebagai sumber sudut dan loncatan kemiringan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada nilai mutlak sebagai sumber sudut dan loncatan kemiringan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan berhenti pada kesimpulan bahwa titik sudut dapat kontinu tetapi tidak mulus; definisi turunan sebagai limit tidak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan kekontinuan fungsi pada titik sudut dari keberadaan kemiringan yang sama di kedua sisi titik tersebut.</p>
 <h4>Poin bahasan</h4><p>Representasi nilai mutlak sebagai fungsi sepotong; sudut pada grafik; kekontinuan di titik sudut; perbedaan kemiringan kiri dan kanan.</p>
@@ -688,7 +688,7 @@
 
 <details>
 <summary><h3>D. Fungsi tangga dan keluarga loncatan yang berulang</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada fungsi tangga dan keluarga loncatan yang berulang; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Analisis dibatasi pada keluarga tangga dengan jarak titik loncatan tetap, terutama fungsi lantai dari 2x.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan letak dan ukuran loncatan pada fungsi tangga yang berulang, serta membedakannya dari wilayah tempat fungsi tetap kontinu.</p>
 <h4>Poin bahasan</h4><p>Nilai konstan pada tiap anak wilayah; titik pergantian yang berulang dengan jarak teratur; ukuran loncatan dan kekontinuan di luar titik pergantian.</p>
@@ -701,7 +701,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi signum di titik nol</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi signum di titik nol; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan hanya menentukan loncatan fungsi signum di nol dan kekontinuannya pada setiap sisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa nilai yang ditetapkan tepat di titik nol tidak dapat menyamakan dua limit satu sisi fungsi signum.</p>
 <h4>Poin bahasan</h4><p>Aturan signum pada bilangan negatif, nol, dan positif; nilai limit kiri dan kanan di nol; besar loncatan; perbedaan antara loncatan dan kecacatan yang dapat dihapus.</p>
@@ -712,7 +712,6 @@
 <h4>Keterkaitan</h4><p>Kasus ini menerapkan perhitungan besar loncatan pada Subbab A dan menguji penggolongan kecacatan yang diperkenalkan pada Bab 9 buku ini. Sifat fungsi signum sebagai fungsi ganjil dibahas dalam Buku 01 Bab 14. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 kekontinuan fungsi sepotong; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.4 diskontinuitas loncat.</p>
 </details>
 </details>
-</details>
 
 <details>
 <summary><h2>Bab 11: Hukum aljabar limit dan limit komposisi</h2></summary>
@@ -720,7 +719,7 @@
 
 <details>
 <summary><h3>A. Hukum jumlah dan hasil kali beserta syarat keberadaannya</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada hukum jumlah dan hasil kali beserta syarat keberadaannya; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Hukum dipakai sebagai pernyataan jadi; bukti epsilon-delta untuk tiap hukum dan landasan sifat aljabar bilangan real tidak diulang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan hukum jumlah, selisih, dan hasil kali untuk menghitung limit dengan memastikan terlebih dahulu bahwa limit setiap bagian ada dan bernilai hingga.</p>
 <h4>Poin bahasan</h4><p>Bunyi hukum jumlah, selisih, dan hasil kali; syarat keberadaan limit setiap bagian; alasan hukum tidak dapat dipakai jika suatu limit bagian tidak ada; penerapan berulang pada ekspresi yang terdiri atas beberapa suku.</p>
@@ -733,7 +732,7 @@
 
 <details>
 <summary><h3>B. Hukum hasil bagi dan larangan membagi pada limit nol</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada hukum hasil bagi dan larangan membagi pada limit nol; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan mencakup keputusan boleh atau tidaknya hukum hasil bagi digunakan dan langkah awal penyederhanaan saat syaratnya gagal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menetapkan syarat penggunaan hukum hasil bagi dan mengenali bahwa limit penyebut yang nol membuat penerapan langsung hukum tersebut tidak sah.</p>
 <h4>Poin bahasan</h4><p>Rumus hukum hasil bagi dan syarat penyebut; pemeriksaan limit pembilang serta penyebut secara terpisah; bentuk nol dibagi nol sebagai bentuk tak tentu; penyederhanaan yang diperlukan ketika syarat hukum gagal.</p>
@@ -746,7 +745,7 @@
 
 <details>
 <summary><h3>C. Limit fungsi komposisi dan syarat pada fungsi luar</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada limit fungsi komposisi dan syarat pada fungsi luar; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Subbab ini memeriksa syarat fungsi luar dan menerapkan aturan komposisi, tanpa membuktikan teorema limit komposisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan kapan limit fungsi dalam dapat disubstitusikan ke fungsi luar, dengan memeriksa kekontinuan fungsi luar pada nilai yang didekati fungsi dalam.</p>
 <h4>Poin bahasan</h4><p>Bentuk limit fungsi komposisi; peran fungsi dalam dan fungsi luar; syarat kekontinuan pada nilai limit fungsi dalam; perbedaan antara substitusi yang sah dan limit yang memerlukan pemeriksaan lain.</p>
@@ -759,7 +758,7 @@
 
 <details>
 <summary><h3>D. Pemecahan bentuk rumit sebelum substitusi langsung</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada pemecahan bentuk rumit sebelum substitusi langsung; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Alur dibatasi pada penyederhanaan bentuk pecahan dan bentuk tak tentu yang muncul di dalamnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengembangkan alur untuk menangani substitusi langsung yang gagal: mengenali bentuknya, menyederhanakan ekspresi, lalu menghitung limit dan memeriksa syarat kembali.</p>
 <h4>Poin bahasan</h4><p>Tanda kegagalan substitusi langsung, terutama bentuk 0/0; pemilihan faktorisasi, perkalian sekawan, atau penataan pecahan; pembatalan faktor dengan memperhatikan domain; pengujian ulang setelah penyederhanaan.</p>
@@ -772,7 +771,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: komposisi dengan fungsi lantai yang menolak substitusi</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: komposisi dengan fungsi lantai yang menolak substitusi; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kasus ini menunjukkan satu kegagalan substitusi akibat loncatan fungsi lantai; pembahasan tidak mencakup klasifikasi seluruh fungsi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memperlihatkan bahwa limit komposisi dapat berbeda dari hasil substitusi ketika fungsi luar tidak kontinu pada limit fungsi dalam.</p>
 <h4>Poin bahasan</h4><p>Fungsi lantai sebagai fungsi luar; pendekatan masukan ke bilangan bulat dari bawah; perbandingan nilai limit dengan hasil substitusi; pemeriksaan arah pendekatan dan kekontinuan.</p>
@@ -790,7 +789,7 @@
 
 <details>
 <summary><h3>A. Limit tak hingga sebagai pola penyebut yang menuju nol</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada limit tak hingga sebagai pola penyebut yang menuju nol; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Fokusnya pengenalan pola dan notasi, bukan definisi epsilon untuk limit tak hingga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyatakan limit tak hingga dengan notasi yang tepat dan mengenali peran penyebut yang menuju nol.</p>
 <h4>Poin bahasan</h4><p>Makna limit tak hingga; penyebut yang menuju nol; pembilang tetap atau ikut lenyap; pemeriksaan melalui nilai numerik.</p>
@@ -803,7 +802,7 @@
 
 <details>
 <summary><h3>B. Tanda pada tiap sisi dan keharusan memisahkan arah</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada tanda pada tiap sisi dan keharusan memisahkan arah; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan berhenti setelah kedua limit satu sisi dinyatakan dengan benar, tanpa mengembangkan kasus titik ujung domain yang hanya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan perilaku tak hingga dari kiri dan kanan secara terpisah karena kedua sisi dapat menghasilkan tanda berbeda.</p>
 <h4>Poin bahasan</h4><p>Limit satu sisi; tanda penyebut pada tiap sisi; perilaku dua sisi yang berbeda; perilaku dua sisi yang sama.</p>
@@ -816,7 +815,7 @@
 
 <details>
 <summary><h3>C. Limit di tak hingga melalui pembagian suku dominan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada limit di tak hingga melalui pembagian suku dominan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Teknik ini digunakan sampai diperoleh bilangan hingga atau perilaku tak hingga; pembuktian bahwa selisih fungsi dan limit menuju.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung nilai yang didekati fungsi saat masukannya membesar tanpa batas dengan membagi setiap suku oleh pangkat tertinggi penyebut.</p>
 <h4>Poin bahasan</h4><p>Limit masukan di tak hingga; pembagian oleh suku dominan; hasil menurut derajat pembilang dan penyebut.</p>
@@ -829,7 +828,7 @@
 
 <details>
 <summary><h3>D. Bentuk tak hingga selisih akar yang menuntut perkalian sekawan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada bentuk tak hingga selisih akar yang menuntut perkalian sekawan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh berfokus pada limit yang menjadi bilangan hingga setelah rasionalisasi; bentuk tak tentu lain tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung limit selisih dua suku yang masing-masing membesar tanpa batas dengan mengubah bentuknya menggunakan sekawan.</p>
 <h4>Poin bahasan</h4><p>Bentuk selisih akar; sekawan dan selisih kuadrat; penyederhanaan pecahan; penerapan pembagian suku dominan.</p>
@@ -842,14 +841,14 @@
 
 <details>
 <summary><h3>E. Kasus batas: kosinus satu per x tanpa redaman di titik nol</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: sinus satu per x tanpa redaman di titik nol; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Penolakan limit cukup ditunjukkan melalui dua kelompok masukan dengan nilai berbeda; fungsi osilasi lain tidak dibahas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa fungsi dapat berosilasi tanpa mendekati satu nilai saat masukannya mendekati titik tertentu.</p>
-<h4>Poin bahasan</h4><p>Sinus dengan argumen membesar; dua kelompok masukan; bukti limit tidak ada; perbedaan osilasi tanpa redaman dan osilasi teredam.</p>
-<h4>Definisi &amp; notasi</h4><p>Osilasi tanpa redaman terjadi ketika nilai fungsi terus berayun tanpa amplitudo yang menuju nol. Untuk f(x) = sin(1/x), x ≠ 0, nilai fungsi terus berosilasi saat x→0. Limit tidak ada jika dapat ditemukan dua kelompok masukan yang sama-sama mendekati titik, tetapi nilai fungsinya mendekati nilai berbeda.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih masukan agar 1/x menjadi π/2 atau 3π/2 beserta kelipatan yang sesuai; bentuk dua barisan masukan yang menuju 0; hitung nilai sinus pada tiap barisan. Jika satu barisan memberi 1 dan yang lain memberi −1, limit tidak ada karena kedua perilaku tidak menuju nilai yang sama.</p>
+<h4>Poin bahasan</h4><p>Kosinus dengan argumen membesar; dua kelompok masukan; bukti limit tidak ada; perbedaan osilasi tanpa redaman dan osilasi teredam.</p>
+<h4>Definisi &amp; notasi</h4><p>Osilasi tanpa redaman terjadi ketika nilai fungsi terus berayun tanpa amplitudo menuju nol. Untuk f(x) = cos(1/x), x ≠ 0, nilai fungsi terus berosilasi saat x→0. Limit tidak ada jika ditemukan dua kelompok masukan yang menuju titik sama, tetapi nilai fungsinya menuju nilai berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih masukan agar 1/x menjadi 2πn atau π + 2πn; bentuk dua barisan masukan yang menuju 0; hitung nilai kosinus pada tiap barisan. Jika satu barisan memberi 1 dan yang lain memberi −1, limit tidak ada karena kedua perilaku tidak menuju nilai yang sama.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Ambil xₙ = 1/(2πn); saat n membesar, xₙ→0 dan cos(1/xₙ) = 1. Ambil yₙ = 1/(π + 2πn); yₙ→0, tetapi cos(1/yₙ) = −1. Verifikasi: kedua penyebut membesar tanpa batas sehingga kedua masukan menuju 0, sementara nilai fungsi tetap berbeda; maka lim x→0 cos(1/x) tidak ada. Misalnya, untuk n = 1, kedua masukan sekitar 0,159155 dan 0,106103, dengan nilai fungsi 1 dan −1. Latihan: jelaskan mengapa lim x→0 1/x bukan limit bernilai ∞ dua sisi.</p>
-<h4>Batas Cakupan</h4><p>Penolakan limit cukup ditunjukkan melalui dua kelompok masukan dengan nilai berbeda; fungsi osilasi lain tidak dibahas. Periodisitas sinus dan sudut istimewa diterima sebagai prasyarat dari Buku 01 Bab 14 dan Bab 15.</p>
+<h4>Batas Cakupan</h4><p>Penolakan limit cukup ditunjukkan melalui dua kelompok masukan dengan nilai berbeda; fungsi osilasi lain tidak dibahas. Periodisitas kosinus dan sudut istimewa diterima sebagai prasyarat dari Buku 01 Bab 14 dan Bab 15.</p>
 <h4>Keterkaitan</h4><p>Osilasi teredam sebagai pembanding dibahas melalui teorema penjepit pada Bab 6 buku ini. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2 &amp; §2.6 limit tak hingga dan asimtot; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2 &amp; §4.6 limit tak hingga dan perilaku di tak hingga.</p>
 </details>
 </details>
@@ -860,7 +859,7 @@
 
 <details>
 <summary><h3>A. Kekontinuan jumlah dan hasil kali dari fungsi-fungsi kontinu</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kekontinuan jumlah dan hasil kali dari fungsi-fungsi kontinu; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Sifat penularan digunakan tanpa pembuktian epsilon-delta; kekontinuan penyusun harus diketahui terlebih dahulu dan kesimpulan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan kekontinuan jumlah dan hasil kali dari kekontinuan fungsi penyusunnya tanpa menguji definisi setiap kali.</p>
 <h4>Poin bahasan</h4><p>Sifat penularan pada jumlah; sifat penularan pada hasil kali; penerapan pada polinomial dan syarat kekontinuan tiap penyusun.</p>
@@ -873,20 +872,20 @@
 
 <details>
 <summary><h3>B. Kekontinuan hasil bagi dan syarat penyebut tidak lenyap</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kekontinuan hasil bagi dan syarat penyebut tidak lenyap; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Penentuan domain kekontinuan dibatasi pada pengecualian titik yang membuat penyebut nol; jenis kecacatan pada titik tersebut tidak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan kekontinuan hasil bagi dengan memperhatikan titik tempat penyebut bernilai nol.</p>
 <h4>Poin bahasan</h4><p>Syarat kekontinuan hasil bagi; penentuan titik yang dikecualikan; domain kekontinuan fungsi rasional.</p>
 <h4>Definisi &amp; notasi</h4><p>Jika f dan g kontinu di a serta g(a) ≠ 0, maka f/g kontinu di a. Fungsi rasional adalah hasil bagi dua polinomial; domain kekontinuannya terdiri dari titik-titik dengan penyebut tak nol.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tulis fungsi sebagai hasil bagi fungsi kontinu; selesaikan g(x) = 0 untuk menemukan titik terlarang; keluarkan titik tersebut dari domain, lalu nyatakan selang atau gabungan selang yang tersisa sebagai domain kekontinuan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² + 1)/(x − 3), pembilang dan penyebut adalah polinomial kontinu, tetapi penyebut nol saat x = 3. Jadi f kontinu pada (−∞, 3) ∪ (3, ∞). Verifikasi: f(2) = (4 + 1)/(2 − 3) = −5 dan f(4) = (16 + 1)/(4 − 3) = 17; pada x = 3, penyebut bernilai 0 dan pembilang bernilai 10, sehingga fungsi tidak terdefinisi. Latihan: tentukan selang kekontinuan f(x) = √(x − 3).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² + 1)/(x − 3), pembilang dan penyebut adalah polinomial kontinu, tetapi penyebut nol saat x = 3. Jadi f kontinu pada (−∞; 3) ∪ (3; ∞). Verifikasi: f(2) = (4 + 1)/(2 − 3) = −5 dan f(4) = (16 + 1)/(4 − 3) = 17; pada x = 3, penyebut bernilai 0 dan pembilang bernilai 10, sehingga fungsi tidak terdefinisi. Latihan: tentukan selang kekontinuan f(x) = √(x − 3).</p>
 <h4>Batas Cakupan</h4><p>Penentuan domain kekontinuan dibatasi pada pengecualian titik yang membuat penyebut nol; jenis kecacatan pada titik tersebut tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4><p>Syarat hasil bagi melengkapi tiga syarat kekontinuan di suatu titik, sementara domain pecahan ditentukan dengan memastikan penyebut tidak nol. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 kekontinuan hasil operasi dan fungsi elementer; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.4 kekontinuan fungsi gabungan.</p>
 </details>
 
 <details>
 <summary><h3>C. Kekontinuan komposisi dan batasnya pada fungsi luar</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kekontinuan komposisi dan batasnya pada fungsi luar; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Sifat komposisi digunakan tanpa pembuktian umum epsilon-delta; domain fungsi luar tetap harus memuat nilai keluaran fungsi dalam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan kekontinuan fungsi dalam dan fungsi luar untuk menyimpulkan kekontinuan komposisi, dengan menguji fungsi luar pada nilai keluaran fungsi dalam.</p>
 <h4>Poin bahasan</h4><p>Sifat kekontinuan komposisi; nilai perantara fungsi dalam; syarat kekontinuan fungsi luar dan domain komposisi.</p>
@@ -899,26 +898,26 @@
 
 <details>
 <summary><h3>D. Domain kekontinuan keluarga fungsi elementer</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada domain kekontinuan keluarga fungsi elementer; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Domain ditentukan dari syarat fungsi dasar dan operasi, tanpa menurunkan kekontinuan fungsi trigonometri dari definisinya atau.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan domain kekontinuan fungsi elementer majemuk dari domain fungsi dasar dan syarat operasi yang digunakan.</p>
 <h4>Poin bahasan</h4><p>Domain kekontinuan fungsi dasar; irisan domain penyusun; syarat akar, logaritma, dan penyebut; kekontinuan satu sisi di ujung domain.</p>
 <h4>Definisi &amp; notasi</h4><p>Fungsi elementer dibentuk dari fungsi polinomial, rasional, akar, eksponensial, logaritma, dan trigonometri melalui sejumlah hingga operasi. Domain kekontinuan adalah himpunan titik tempat fungsi terdefinisi dan kontinu. Untuk akar kuadrat, radikannya harus memenuhi x ≥ 0; di ujung domain, kekontinuan dinilai dari sisi yang termasuk domain.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uraikan fungsi menjadi fungsi dasar; tentukan domain masing-masing; ambil irisan domain; keluarkan titik yang membuat penyebut nol atau melanggar syarat akar dan logaritma; periksa ujung domain dengan kekontinuan satu sisi, lalu nyatakan hasilnya sebagai selang atau gabungan selang.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √(4 − x²), syarat radikan adalah 4 − x² ≥ 0, setara dengan x² ≤ 4 dan −2 ≤ x ≤ 2. Fungsi kontinu pada [−2, 2]. Verifikasi: f(0) = √4 = 2, sedangkan f(−2) = f(2) = √0 = 0; pada x = 2,1 radikannya 4 − 4,41 = −0,41, sehingga fungsi tidak terdefinisi. Latihan: tentukan selang kekontinuan f(x) = √(x + 2)/(x − 1).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √(4 − x²), syarat radikan adalah 4 − x² ≥ 0, setara dengan x² ≤ 4 dan −2 ≤ x ≤ 2. Fungsi kontinu pada [−2; 2]. Verifikasi: f(0) = √4 = 2, sedangkan f(−2) = f(2) = √0 = 0; pada x = 2,1 radikannya 4 − 4,41 = −0,41, sehingga fungsi tidak terdefinisi. Latihan: tentukan selang kekontinuan f(x) = √(x + 2)/(x − 1).</p>
 <h4>Batas Cakupan</h4><p>Domain ditentukan dari syarat fungsi dasar dan operasi, tanpa menurunkan kekontinuan fungsi trigonometri dari definisinya atau mengembangkan sifat fungsi eksponensial dan logaritma.</p>
 <h4>Keterkaitan</h4><p>Domain fungsi majemuk diperoleh dengan menggabungkan syarat fungsi penyusunnya; khususnya, penyebut harus tak nol dan radikan akar kuadrat harus tak negatif. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 kekontinuan hasil operasi dan fungsi elementer; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.4 kekontinuan fungsi gabungan.</p>
 </details>
 
 <details>
 <summary><h3>E. Kasus batas: fungsi rasional di titik penyebutnya lenyap</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi rasional di titik penyebutnya lenyap; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembedaan didasarkan pada nilai pembilang dan penyebut serta perilaku limit; analisis grafik dan penamaan asimtot tidak dibahas di.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan lubang yang dapat dihapus dari perilaku tanpa batas pada titik tempat penyebut fungsi rasional lenyap.</p>
 <h4>Poin bahasan</h4><p>Nilai pembilang di titik terlarang; pembatalan faktor sekutu; limit bentuk sederhana; tanda dan perilaku pada kedua sisi.</p>
 <h4>Definisi &amp; notasi</h4><p>Jika pembilang dan penyebut sama-sama nol, faktor sekutu mungkin dapat dibatalkan dan limitnya dapat bernilai hingga, meskipun fungsi asal tetap tidak terdefinisi di titik itu. Jika hanya penyebut yang nol, fungsi dapat membesar tanpa batas. Titik lubang dinyatakan (a, L), dengan L nilai limit bentuk sederhana.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusikan titik terlarang ke pembilang dan penyebut; jika keduanya nol, faktorkan dan sederhanakan tanpa mengubah domain fungsi asal; hitung limit bentuk sederhana. Jika hanya penyebut yang nol, periksa tanda dari kedua sisi untuk menentukan perilaku menuju ∞ atau −∞.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² − 9)/(x − 3), di x = 3 pembilang dan penyebut sama-sama nol. Faktorkan x² − 9 = (x − 3)(x + 3), sehingga f(x) = x + 3 untuk x ≠ 3 dan limitnya saat x mendekati 3 adalah 6. Verifikasi: f(3,1) = (9,61 − 9)/0,1 = 6,1 dan f(2,9) = (8,41 − 9)/(−0,1) = 5,9; kedua nilai mendekati 6, tetapi f(3) tetap tidak terdefinisi. Latihan: jelaskan mengapa f(x) = √(x² − 1) tidak terdefinisi untuk −1 &lt; x &lt; 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (x² + x − 6)/(x − 2), di x = 2 pembilang dan penyebut sama-sama nol. Faktorkan x² + x − 6 = (x − 2)(x + 3), sehingga f(x) = x + 3 untuk x ≠ 2 dan limitnya saat x mendekati 2 adalah 5. Verifikasi: f(2,1) = (4,41 + 2,1 − 6)/0,1 = 5,1 dan f(1,9) = (3,61 + 1,9 − 6)/(−0,1) = 4,9; kedua nilai mendekati 5, tetapi f(2) tetap tidak terdefinisi. Latihan: jelaskan mengapa f(x) = √(x² − 1) tidak terdefinisi untuk −1 &lt; x &lt; 1.</p>
 <h4>Batas Cakupan</h4><p>Pembedaan didasarkan pada nilai pembilang dan penyebut serta perilaku limit; analisis grafik dan penamaan asimtot tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4><p>Kasus ini memperjelas bahwa titik yang dikeluarkan dari domain hasil bagi dapat memiliki jenis perilaku berbeda; pembatalan faktor tidak mengembalikan titik tersebut ke domain fungsi asal. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 kekontinuan hasil operasi dan fungsi elementer; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.4 kekontinuan fungsi gabungan.</p>
 </details>
@@ -930,7 +929,7 @@
 
 <details>
 <summary><h3>A. Fungsi naik dan turun pada selang sebagai keteraturan nilai</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada fungsi naik dan turun pada selang sebagai keteraturan nilai; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kemonotonan ditentukan melalui tanda selisih nilai, bukan turunan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan apakah fungsi naik atau turun pada suatu selang dengan membandingkan nilainya di setiap pasangan titik, tanpa bergantung pada grafik.</p>
 <h4>Poin bahasan</h4><p>Syarat naik dan turun untuk dua titik sembarang; selang tempat syarat diuji; tanda selisih nilai; prosedur untuk menetapkan kemonotonan.</p>
@@ -943,7 +942,7 @@
 
 <details>
 <summary><h3>B. Jaminan keberadaan limit satu sisi pada fungsi monoton terbatas</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada jaminan keberadaan limit satu sisi pada fungsi monoton terbatas; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Kriteria digunakan sebagai teorema untuk menjamin keberadaan limit satu sisi; pembuktian berdasarkan kelengkapan bilangan real dan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan bahwa fungsi monoton dan terbatas memiliki limit kiri serta limit kanan di setiap titik yang sesuai, meskipun nilai limitnya belum tentu mudah dituliskan.</p>
 <h4>Poin bahasan</h4><p>Kriteria keberadaan limit satu sisi; peran keterbatasan dalam menjamin nilai limit; kemungkinan limit kiri dan kanan berbeda; perbedaan antara keberadaan limit dan penentuan nilainya.</p>
@@ -956,7 +955,7 @@
 
 <details>
 <summary><h3>C. Batas atas dan batas bawah sebagai syarat yang tidak boleh dilewatkan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada batas atas dan batas bawah sebagai syarat yang tidak boleh dilewatkan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pemeriksaan keterbatasan berhenti setelah batas atas dan batas bawah ditemukan, atau setelah diperlihatkan bahwa batas semacam itu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memastikan keterbatasan diperiksa terpisah dari kemonotonan, sebab fungsi monoton belum tentu terbatas dan kedua syarat diperlukan untuk memakai kriteria keberadaan limit.</p>
 <h4>Poin bahasan</h4><p>Arti batas atas dan batas bawah; fungsi monoton yang tidak terbatas; fungsi terbatas yang tidak monoton; pemeriksaan syarat pada selang yang sama.</p>
@@ -969,7 +968,7 @@
 
 <details>
 <summary><h3>D. Kegagalan kriteria ketika kemonotonan atau keterbatasan hilang</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kegagalan kriteria ketika kemonotonan atau keterbatasan hilang; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh nilai digunakan untuk mengenali syarat yang gagal, bukan untuk membuktikan bahwa limit tidak ada.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan kegagalan suatu kriteria dari ketiadaan limit: jika salah satu syarat gagal, teorema tidak memberi jaminan, tetapi limit mungkin tetap ada.</p>
 <h4>Poin bahasan</h4><p>Fungsi terbatas yang tidak monoton; fungsi monoton yang tidak terbatas; makna kegagalan syarat; perlunya memakai cara lain untuk menyelidiki limit.</p>
@@ -982,7 +981,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi lantai dengan loncatan sebanyak bilangan bulat</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi lantai dengan loncatan sebanyak bilangan bulat; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Perhitungan titik loncat menunjukkan nilai kedua limit satu sisi, tetapi tidak menggantikan teorema umum.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan kriteria pada fungsi lantai yang memiliki banyak titik loncat, untuk melihat bahwa fungsi monoton terbatas tetap mempunyai limit satu sisi di setiap titik yang sesuai.</p>
 <h4>Poin bahasan</h4><p>Nilai fungsi lantai pada [0; 5]; titik loncat bilangan bulat; limit kiri dan kanan pada tiap loncatan; keterbatasan pada selang; keberadaan limit satu sisi meskipun fungsi tidak kontinu.</p>
@@ -1000,7 +999,7 @@
 
 <details>
 <summary><h3>A. Mengenal bentuk yang mendefinisikan dirinya sendiri</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada mengenal bentuk yang mendefinisikan dirinya sendiri; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Subbab ini membatasi diri pada pengenalan bentuk, penulisan aturan, dan hitungan hingga tingkat terhingga; belum diputuskan apakah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali bentuk yang memuat salinan dirinya sendiri dan menafsirkannya sebagai aturan pengulangan yang dapat dihitung bertahap, bukan sebagai ungkapan tak berhingga yang langsung selesai.</p>
 <h4>Poin bahasan</h4><p>Tiga wujud utama ialah akar bersarang, pecahan bersusun, dan relasi berulang ordo pertama; masing-masing dapat dinyatakan sebagai aturan untuk menghasilkan suku berikutnya; bentuk dengan tingkat terhingga memberikan hampiran yang dapat dibandingkan saat satu tingkat ditambahkan.</p>
@@ -1013,7 +1012,7 @@
 
 <details>
 <summary><h3>B. Titik tetap sebagai calon nilai dan cara mengujinya</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada titik tetap sebagai calon nilai dan cara mengujinya; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Persamaan diselesaikan, akarnya disaring, dan hasilnya diuji balik, tetapi tidak dibuktikan bahwa relasi berulang menuju akar tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengubah dugaan nilai bentuk berulang menjadi persamaan titik tetap, menyelesaikannya, lalu menyaring dan memeriksa akar yang sesuai dengan syarat bentuk semula.</p>
 <h4>Poin bahasan</h4><p>Titik tetap memenuhi f(x) = x; mengganti bentuk berulang dengan x menghasilkan persamaan calon nilai; syarat tanda dan selang menyingkirkan akar yang tidak mungkin; substitusi balik memeriksa calon yang tersisa; persamaan titik tetap saja tidak membuktikan konvergensi.</p>
@@ -1026,7 +1025,7 @@
 
 <details>
 <summary><h3>C. Penjagaan nilai melalui selang yang mengecil</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada penjagaan nilai melalui selang yang mengecil; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Subbab ini menghitung batas galat dari selang yang sudah terbukti memuat nilai sebenarnya; tidak menurunkan laju konvergensi atau.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengapit nilai yang dicari dengan selang yang panjangnya mengecil agar ketelitian hampiran dapat dinyatakan dan penghentian pengulangan memiliki dasar terukur.</p>
 <h4>Poin bahasan</h4><p>Dua perkiraan berurutan dapat menjadi ujung selang penjagaan bila nilai sebenarnya diketahui berada di antaranya; panjang selang membatasi galat; ketelitian menentukan kapan berhenti; kemonotonan membantu memastikan urutan dan pengecilan selang.</p>
@@ -1039,7 +1038,7 @@
 
 <details>
 <summary><h3>D. Siklus dan pelarian nilai sebagai dua bentuk kegagalan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada siklus dan pelarian nilai sebagai dua bentuk kegagalan; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pola terhingga digunakan untuk mengenali kemungkinan siklus atau pelarian, tetapi tidak menggantikan pembuktian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan pengulangan yang berputar dalam siklus dari pengulangan yang nilainya tak terbatas, serta menghindari penyebutan keduanya sebagai konvergensi menuju satu bilangan.</p>
 <h4>Poin bahasan</h4><p>Siklus mengulang nilai dengan periode tertentu; pelarian berarti besar nilai melampaui setiap batas yang ditetapkan; pemeriksaan beberapa suku dapat memberi petunjuk, tetapi tidak selalu membuktikan kegagalan; nilai awal merupakan bagian dari relasi yang diuji.</p>
@@ -1052,7 +1051,7 @@
 
 <details>
 <summary><h3>E. Kasus batas: akar bersarang yang nilainya bilangan bulat</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: akar bersarang yang nilainya bilangan bulat; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh membuktikan nilai calon melalui substitusi dan menunjukkan hampiran serta batas numeriknya; perhitungan beberapa suku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan persamaan titik tetap, penyaringan akar, substitusi balik, pengulangan, dan selang penjagaan pada akar bersarang yang nilai tepatnya bilangan bulat.</p>
 <h4>Poin bahasan</h4><p>Aturan akar bersarang menghasilkan persamaan titik tetap; persamaan kuadrat memiliki dua akar yang harus disaring; hitungan rekursif memberi hampiran; batas atas dan kemonotonan dapat mengapit nilai bulat yang tepat.</p>
@@ -1070,7 +1069,7 @@
 
 <details>
 <summary><h3>A. Beda batas atas dan nilai yang benar-benar dicapai</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada beda batas atas dan nilai yang benar-benar dicapai; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh menekankan bahwa pencapaian bergantung pada domain yang dinyatakan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan batas atas dari nilai terbesar yang benar-benar dicapai, yang mensyaratkan adanya titik dalam domain tempat nilai itu terjadi.</p>
 <h4>Poin bahasan</h4><p>Batas atas dan nilai terbesar; pencapaian pada selang buka dan selang tutup; pemeriksaan titik pencapaian.</p>
@@ -1083,7 +1082,7 @@
 
 <details>
 <summary><h3>B. Bunyi teorema nilai ekstrem dan syarat selang tertutup</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada bunyi teorema nilai ekstrem dan syarat selang tertutup; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Teorema diterima tanpa pembuktian dari kelengkapan bilangan real.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyatakan teorema nilai ekstrem dan memeriksa syarat kekontinuan serta selang tertutup dan terbatas sebelum menerapkannya.</p>
 <h4>Poin bahasan</h4><p>Bunyi teorema; syarat domain dan fungsi; contoh penerapan sah; contoh ketika syarat hilang; kesimpulan tentang nilai maksimum dan minimum.</p>
@@ -1096,7 +1095,7 @@
 
 <details>
 <summary><h3>C. Kekontinuan seragam dan satu delta untuk seluruh titik</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kekontinuan seragam dan satu delta untuk seluruh titik; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Definisi dan contoh menjelaskan peran urutan kuantor serta domain yang diuji.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan kekontinuan titik demi titik dari kekontinuan seragam, yang menggunakan satu delta untuk seluruh titik pada domain.</p>
 <h4>Poin bahasan</h4><p>Urutan epsilon dan delta; ketergantungan delta pada titik; contoh fungsi seragam kontinu; contoh fungsi kontinu tetapi tidak seragam pada selang buka.</p>
@@ -1109,20 +1108,20 @@
 
 <details>
 <summary><h3>D. Kegagalan pada selang buka dan pada fungsi yang terputus</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kegagalan pada selang buka dan pada fungsi yang terputus; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh menunjukkan dua jenis syarat yang dapat gagal, tetapi tidak menggantikan pembuktian umum tentang semua fungsi terputus atau.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali kegagalan pencapaian nilai ekstrem ketika domain tidak tertutup atau fungsi tidak kontinu, tanpa menyalahkan teorema.</p>
 <h4>Poin bahasan</h4><p>Ujung selang yang tidak diikutkan; keterputusan berupa loncatan; pemeriksaan nilai pada contoh; perbaikan syarat teorema.</p>
 <h4>Definisi &amp; notasi</h4><p>Selang buka tidak memuat ujungnya, sehingga nilai batas yang hanya terjadi di ujung mungkin tidak dicapai. Fungsi terputus di c jika kontinuitas gagal di titik itu; salah satu bentuknya adalah limit kiri dan kanan yang berbeda. Untuk memakai teorema nilai ekstrem, domain harus tertutup dan terbatas serta fungsi kontinu di seluruhnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Identifikasi syarat yang tidak terpenuhi. Periksa nilai fungsi pada titik-titik mendekati ujung atau titik loncatan, lalu bandingkan dengan calon ekstrem dan tentukan apakah ada titik pencapaiannya. Jangan simpulkan teorema berlaku sebelum kedua syarat dipastikan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada [0; 2], definisikan g(x) = x untuk x &lt; 1 dan g(x) = 0,5 untuk x ≥ 1. Fungsi ini terputus di x = 1: nilai di kiri mendekati 1, sedangkan g(1) = 0,5. Untuk x &lt; 1, g(x) &lt; 1, dan untuk x ≥ 1, g(x) = 0,5; jadi supremumnya 1 tetapi tidak ada nilai maksimum. Verifikasi: g(0,9) = 0,9 dan g(1) = 0,5. Sebagai pembanding, f(x) = x pada (0; 1) kontinu, tetapi tidak mencapai batas atas 1 karena domain tidak memuat x = 1. Latihan: tentukan nilai maksimum dan minimum f(x) = 1/(x + 1) pada [0; 2].</p>
-<h4>Batas Cakupan</h4><p>Contoh menunjukkan dua jenis syarat yang dapat gagal, tetapi tidak menggantikan pembuktian umum tentang semua fungsi terputus atau semua selang buka. Fungsi sepotong dibahas di Buku 02 Bab 5.</p>
-<h4>Keterkaitan</h4><p>Jenis keterputusan dibahas pada Bab 10, sedangkan fungsi sepotong dibahas di Buku 02 Bab 5. Sumber: Abbott, <em>Understanding Analysis</em> 2e, Springer (2015), §4.4 teorema nilai ekstrem dan kekontinuan seragam; Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.1 teorema nilai ekstrem.</p>
+<h4>Batas Cakupan</h4><p>Contoh menunjukkan dua jenis syarat yang dapat gagal, tetapi tidak menggantikan pembuktian umum tentang semua fungsi terputus atau semua selang buka. Fungsi sepotong dibahas di Buku 01 Bab 18.</p>
+<h4>Keterkaitan</h4><p>Jenis keterputusan dibahas pada Bab 10, sedangkan fungsi sepotong dibahas di Buku 01 Bab 18. Sumber: Abbott, <em>Understanding Analysis</em> 2e, Springer (2015), §4.4 teorema nilai ekstrem dan kekontinuan seragam; Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.1 teorema nilai ekstrem.</p>
 </details>
 
 <details>
 <summary><h3>E. Kasus batas: fungsi satu per x pada selang buka</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi satu per x pada selang buka; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Argumen aljabar menunjukkan ketakterbatasan tanpa mengandalkan grafik atau perilaku tak hingga sebagai bukti.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji fungsi 1/x pada (0; 1] untuk membedakan nilai ekstrem yang dicapai dari fungsi yang tidak terbatas di atas.</p>
 <h4>Poin bahasan</h4><p>Ketakterbatasan dekat nol; minimum yang dicapai di ujung kanan; kegagalan syarat domain; perbandingan dengan selang tertutup di kedua ujung.</p>
@@ -1139,47 +1138,47 @@
 <p><strong>Catatan:</strong> Bab ini menyatukan cara mengenali bentuk soal, memilih alat, memutuskan keberadaan limit, dan menulis kesimpulan beserta syaratnya, tanpa memperkenalkan konsep baru atau mengulang pembuktian.</p>
 
 <details>
-<summary><h3>A. Peta keputusan memilih alat dari bentuk yang tampak pada soal</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada peta keputusan memilih alat dari bentuk yang tampak pada soal; perluasan lanjutan dibahas pada bab terkait.</p>
+<summary><h3>A. Mengaudit klaim limit dan mendiagnosis salah pilih alat</h3></summary>
+<p><strong>Catatan:</strong> Peta ini memilih alat untuk limit fungsi satu peubah di titik tertentu atau di tak hingga; peta tidak mengulang penurunan teknik.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghubungkan bentuk soal dengan teknik yang tepat melalui urutan pemeriksaan yang jelas, bukan dengan mencoba-coba.</p>
-<h4>Poin bahasan</h4><p>Periksa nilai fungsi di titik tujuan; perilaku penyebut; osilasi; dan apakah definisi fungsi terpecah. Cocokkan setiap ciri dengan alat yang sesuai; dahulukan pemeriksaan yang menghindari hitungan tak perlu.</p>
+<h4>Tujuan</h4><p>Menguji kebenaran langkah penyelesaian limit yang sudah diajukan serta mendiagnosis kesalahan pemilihan alat atau pelanggaran syarat teorema.</p>
+<h4>Poin bahasan</h4><p>Memeriksa apakah alat yang dipilih sah pada syarat soal; mendeteksi pemakaian substitusi langsung pada bentuk 0/0; menguji syarat penyebut tak nol pada hukum hasil bagi; memverifikasi apakah fungsi berosilasi memerlukan apit.</p>
 <h4>Definisi &amp; notasi</h4><p>Peta keputusan ialah urutan pertanyaan yang menentukan teknik. Bentuk tak tentu belum menetapkan hasil melalui substitusi langsung. Cabang peta mencatat apakah f(c) terdefinisi, penyebut bernilai nol, nilai berosilasi atau menetap, dan definisi tunggal atau terpecah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusikan c terlebih dahulu. Jika penyebut nol dan pembilang bukan nol, telaah perilaku tak hingga. Jika keduanya nol, faktorkan dan sederhanakan untuk x ≠ c. Jika fungsi berosilasi, cari dua fungsi pengapit. Untuk jumlah, hasil kali, atau hasil bagi, gunakan hukum aljabar limit; untuk fungsi bersusun, gunakan limit komposisi. Jika aturan berulang atau bersarang, periksa kemonotonan dan keterbatasan sebelum menyimpulkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Mengaudit klaim bahwa lim x→3 (x² − 9)/(x − 3) = 6: substitusi awal memberi 0/0 (belum cukup menyimpulkan), faktorisasi menghasilkan x + 3 dengan syarat x ≠ 3, sehingga evaluasi limit memberi 6. Verifikasi dua sisi pada x = 2,9 memberi 5,9 dan x = 3,1 memberi 6,1, keduanya menguatkan sahnya klaim. Latihan: tentukan a dan b agar limit f(x) saat x menuju 1 ada dan f kontinu di 1, jika f(x) = x² + a untuk x &lt; 1 dan f(x) = bx + 2 untuk x ≥ 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Mengaudit klaim bahwa lim x→3 (x² + 2x − 15)/(x − 3) = 0 karena penyebut nol: diagnosis menunjukkan alat substitusi gagal pada bentuk 0/0; faktorisasi memberi (x − 3)(x + 5)/(x − 3) = x + 5 (x ≠ 3), sehingga limit sahnya 8. Verifikasi dua sisi: x = 2,9 memberi 7,9 dan x = 3,1 memberi 8,1. Latihan: tentukan a dan b agar limit f(x) saat x menuju 1 ada dan f kontinu di 1, jika f(x) = x² + a untuk x &lt; 1 dan f(x) = bx + 2 untuk x ≥ 1.</p>
 <h4>Batas Cakupan</h4><p>Peta ini memilih alat untuk limit fungsi satu peubah di titik tertentu atau di tak hingga; peta tidak mengulang penurunan teknik. Cabangnya merujuk alat yang telah dibahas pada Bab 1 sampai Bab 16.</p>
 <h4>Keterkaitan</h4><p>Peta merangkum teknik penyederhanaan dan pembuktian sebelumnya, termasuk pemeriksaan osilasi dan limit komposisi. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.5 sintesis alat dan verifikasi limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 pemilihan strategi limit.</p>
 </details>
 
 <details>
 <summary><h3>B. Menulis klaim limit yang sah beserta syaratnya</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada menulis klaim limit yang sah beserta syaratnya; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Latihan berfokus pada kelengkapan penulisan klaim setelah teknik dipilih, bukan pembuktian ulang dari definisi epsilon-delta.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menulis klaim limit yang dapat diuji dengan menyebut titik tujuan, arah pendekatan, nilai limit, dan syarat keberlakuannya.</p>
 <h4>Poin bahasan</h4><p>Unsur wajib klaim limit; arah pendekatan untuk fungsi yang terpecah; pengecualian di titik tujuan; dan pemeriksaan klaim melalui nilai dekat titik tersebut.</p>
 <h4>Definisi &amp; notasi</h4><p>Klaim limit menyatakan nilai yang didekati fungsi. Syarat keberlakuan menjelaskan arah pendekatan dan titik yang dikecualikan. Notasi lim f(x) = L saat x menuju c menyatakan nilai pendekatan, bukan harus nilai f(c); arah dapat berasal dari bawah atau dari atas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Sebut c dan arah pendekatan, tulis nilai L yang diklaim, lalu cantumkan x ≠ c bila titik itu dikecualikan atau penyebut hasil bagi lenyap di sana. Periksa nilai fungsi dari arah yang dinyatakan. Hitungan dekat titik dapat mendukung atau menggugurkan klaim, tetapi pembuktiannya tetap memerlukan alat yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (5x² − x)/(2x² + 7), bagi pembilang dan penyebut dengan x². Saat x menuju tak hingga, diperoleh (5 − 1/x)/(2 + 7/x²) menuju 5/2 = 2,5. Verifikasi: pada x = 10 nilainya 490/207 ≈ 2,3671; pada x = 100 nilainya 49 900/20 007 ≈ 2,4941; pada x = 1000 nilainya 4 999 000/2 000 007 ≈ 2,4995. Latihan: tentukan limit (√(1 + x) − 1)/x saat x menuju 0 dengan dua cara.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = (5x² − x)/(2x² + 7), bagi pembilang dan penyebut dengan x². Saat x menuju tak hingga, diperoleh (5 − 1/x)/(2 + 7/x²) menuju 5/2 = 2,5. Verifikasi: pada x = 10 nilainya 490/207 ≈ 2,3671; pada x = 100 nilainya 49 900/20 007 ≈ 2,4941; pada x = 1000 nilainya 4 999 000/2 000 007 ≈ 2,4995. Latihan: tentukan limit (√(x + 9) − 3)/x saat x menuju 0 dengan dua cara.</p>
 <h4>Batas Cakupan</h4><p>Latihan berfokus pada kelengkapan penulisan klaim setelah teknik dipilih, bukan pembuktian ulang dari definisi epsilon-delta. Untuk fungsi yang terpecah, periksa limit dari tiap arah sebelum menyatakan limit dua sisi.</p>
 <h4>Keterkaitan</h4><p>Klaim limit memakai syarat arah pendekatan dan pengecualian titik yang telah dibahas sebelumnya; untuk limit di tak hingga, tak hingga menyatakan arah pertumbuhan, bukan bilangan. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.5 sintesis alat dan verifikasi limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 pemilihan strategi limit.</p>
 </details>
 
 <details>
 <summary><h3>C. Satu fungsi ditelaah menyeluruh dari sekan sampai kekontinuan seragam</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada satu fungsi ditelaah menyeluruh dari sekan sampai kekontinuan seragam; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh memakai satu polinom pada selang tertutup dan menghasilkan keputusan di setiap tahap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menelaah satu fungsi secara berurutan, dari nilai sekan hingga limit, kekontinuan, nilai ekstrem, dan kekontinuan seragam pada selang tertentu.</p>
 <h4>Poin bahasan</h4><p>Hitung nilai fungsi dan sekan; periksa limit serta kekontinuan di titik dalam; tentukan ekstrem pada selang tertutup; lalu uji kekontinuan seragam pada selang tersebut.</p>
 <h4>Definisi &amp; notasi</h4><p>Sekan antara a dan b ialah (f(b) − f(a))/(b − a), dengan a ≠ b. Kekontinuan di c berarti limit f(x) saat x menuju c sama dengan f(c). Kekontinuan seragam menuntut satu δ yang sesuai untuk setiap pasangan titik pada selang, bagi setiap ε &gt; 0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tetapkan selang, hitung beberapa nilai fungsi dan sekan, lalu periksa limit serta nilai fungsi di titik yang ditinjau. Pada selang tertutup, cari nilai terkecil dan terbesar. Untuk kekontinuan seragam, berikan δ yang bergantung pada ε, tetapi tidak bergantung pada titik yang dipilih.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Ambil f(x) = x² pada [0, 2]. f(1) = 1 dan f(2) = 4, sehingga sekan keduanya ialah (4 − 1)/(2 − 1) = 3. Di x = 1, limit x² = 1 = f(1). Nilai terkecil pada selang ialah 0 di x = 0, sedangkan nilai terbesar ialah 4 di x = 2. Untuk x,y dalam [0, 2], |x² − y²| = |x − y||x + y| ≤ 4|x − y|; maka δ = ε/4 menjamin |x − y| &lt; δ memberi |f(x) − f(y)| &lt; ε. Jika ε = 0,1, δ = 0,025 dan 4δ = 0,1. Latihan: tentukan limit (x³ − 8)/(x² − 4) saat x menuju 2 dan jelaskan penyederhanaannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Ambil f(x) = x² pada [0; 2]. f(1) = 1 dan f(2) = 4, sehingga sekan keduanya ialah (4 − 1)/(2 − 1) = 3. Di x = 1, limit x² = 1 = f(1). Nilai terkecil pada selang ialah 0 di x = 0, sedangkan nilai terbesar ialah 4 di x = 2. Untuk x,y dalam [0; 2], |x² − y²| = |x − y||x + y| ≤ 4|x − y|; maka δ = ε/4 menjamin |x − y| &lt; δ memberi |f(x) − f(y)| &lt; ε. Jika ε = 0,1, δ = 0,025 dan 4δ = 0,1. Latihan: tentukan limit (x³ − 8)/(x² − 4) saat x menuju 2 dan jelaskan penyederhanaannya.</p>
 <h4>Batas Cakupan</h4><p>Contoh memakai satu polinom pada selang tertutup dan menghasilkan keputusan di setiap tahap. Kekontinuan polinom diterima sebagai fakta; pembahasan tidak menggantikan syarat selang dengan kesimpulan umum untuk fungsi lain.</p>
 <h4>Keterkaitan</h4><p>Penelaahan ini menggabungkan sekan, limit, kekontinuan, teorema nilai ekstrem, dan kekontinuan seragam. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.5 sintesis alat dan verifikasi limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 pemilihan strategi limit.</p>
 </details>
 
 <details>
 <summary><h3>D. Sembilan klaim keliru dan titik kegagalan masing-masing</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada sembilan klaim keliru dan titik kegagalan masing-masing; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Setiap penolakan memakai hitungan atau contoh penyanggah, bukan pembuktian umum untuk semua kemungkinan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengenali klaim keliru tentang limit dan kekontinuan dengan menunjukkan syarat yang dilanggar serta contoh penyanggah yang tepat.</p>
 <h4>Poin bahasan</h4><p>Kenali sembilan klaim keliru; tandai syarat yang dilanggar; bangun contoh penyanggah yang memenuhi anggapan klaim; dan periksa kembali bentuk klaim setelah diperbaiki.</p>
@@ -1192,13 +1191,13 @@
 
 <details>
 <summary><h3>E. Kasus batas: fungsi Dirichlet berskala x sebagai ujian akhir buku ini</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: fungsi Dirichlet berskala x sebagai ujian akhir buku ini; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan memakai kerapatan bilangan rasional dan irasional sebagai fakta, tanpa mengembangkan teori himpunan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menunjukkan bahwa fungsi Dirichlet tidak memiliki limit di titik mana pun, tetapi hasil kalinya dengan x memiliki limit nol di x = 0 melalui teorema apit.</p>
 <h4>Poin bahasan</h4><p>Definisikan fungsi Dirichlet dan versi berskalanya; jelaskan osilasi fungsi asal; apit hasil kali dengan dua fungsi yang menuju nilai sama; verifikasi kesimpulan dengan nilai rasional dan irasional.</p>
 <h4>Definisi &amp; notasi</h4><p>D(x) = 1 jika x rasional dan D(x) = 0 jika x irasional. Versi berskala ialah xD(x). Untuk setiap x berlaku −|x| ≤ xD(x) ≤ |x|; kedua pengapit menuju 0 saat x menuju 0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Di setiap lingkungan titik terdapat bilangan rasional dan irasional, sehingga D(x) berulang kali bernilai 1 dan 0, dan tidak memiliki limit. Untuk versi berskala, gunakan −|x| ≤ xD(x) ≤ |x|. Karena kedua pengapit menuju 0 di x = 0, teorema apit memberi lim x→0 xD(x) = 0.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada x = 0,5, yang rasional, xD(x) = 0,5. Pada x = √2/4 ≈ 0,353553, yang irasional, xD(x) = 0. Keduanya memenuhi |xD(x)| ≤ |x|; saat x menuju 0, batas atas |x| menuju 0, sehingga limitnya 0. Sebaliknya, D(x) tetap bernilai 0 atau 1 sedekat apa pun x dengan 0,5. Latihan: tentukan limit x² sin(1/x) saat x menuju 0 dengan teorema apit, dan jelaskan mengapa bentuk ini bukan 0/0.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada x = 0,5, yang rasional, xD(x) = 0,5. Pada x = √2/4 ≈ 0,353553, yang irasional, xD(x) = 0. Keduanya memenuhi |xD(x)| ≤ |x|; saat x menuju 0, batas atas |x| menuju 0, sehingga limitnya 0. Sebaliknya, D(x) tetap bernilai 0 atau 1 sedekat apa pun x dengan 0,5. Latihan: tentukan limit x² cos(2/x) saat x menuju 0 dengan teorema apit, dan jelaskan mengapa bentuk ini bukan 0/0.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan memakai kerapatan bilangan rasional dan irasional sebagai fakta, tanpa mengembangkan teori himpunan. Fokusnya adalah osilasi, pengapitan, dan kesimpulan limit.</p>
 <h4>Keterkaitan</h4><p>Kasus ini merangkum cara menilai limit osilatif dan memakai teorema apit untuk memperoleh nilai limit yang pasti. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.5 sintesis alat dan verifikasi limit; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 pemilihan strategi limit.</p>
 </details>
@@ -1210,20 +1209,20 @@
 
 <details>
 <summary><h3>A. Peta pemilihan alat limit</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada peta pemilihan alat limit; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Peta ini mencakup substitusi langsung, pemfaktoran, sekawan, dan teorema apit.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat memilih alat limit berdasarkan bentuk soal dan menjelaskan alasan pemilihannya secara terarah.</p>
 <h4>Poin bahasan</h4><p>Substitusi langsung untuk bentuk yang menghasilkan nilai terdefinisi; pemfaktoran untuk bentuk tak tentu dengan faktor sekutu; sekawan untuk ekspresi yang memuat selisih akar; teorema apit untuk fungsi berosilasi yang dapat dibatasi; pemeriksaan bentuk sebelum memilih alat.</p>
 <h4>Definisi &amp; notasi</h4><p>Peta alat limit menghubungkan ciri bentuk soal dengan prosedur yang sesuai. Pemilihan dilakukan setelah substitusi awal dan pemeriksaan bentuk, bukan dengan mencoba semua teknik secara acak. Bentuk 0/0 menandakan perlunya penyederhanaan, tetapi bukan nilai limit itu sendiri.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusikan nilai pendekatan terlebih dahulu. Jika hasilnya terdefinisi, gunakan sifat limit langsung. Jika muncul 0/0, faktorkan dan coret faktor yang sama untuk nilai di sekitar titik, atau kalikan dengan sekawan jika terdapat selisih akar. Jika faktor osilasi tidak memiliki limit tetapi seluruh ekspresi dapat dijepit oleh dua fungsi yang menuju nilai sama, gunakan teorema apit. Setelah menyederhanakan, hitung limit dan pastikan langkah berlaku di sekitar titik yang dituju.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: tentukan lim x→2 (x³ − 8)/(x − 2). Substitusi menghasilkan 0/0, sehingga peta alat memilih faktorisasi selisih kubus: x³ − 8 = (x − 2)(x² + 2x + 4). Untuk x ≠ 2, hasil bagi sama dengan x² + 2x + 4, maka lim x→2 (x² + 2x + 4) = 12. Verifikasi: x = 1,99 memberi 11,9401 dan x = 2,01 memberi 12,0601, keduanya mendekati 12. Latihan: pilih alat dan hitung lim x→3 (x − 3)/(x² − 9); jelaskan mengapa substitusi langsung belum memberi nilai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tentukan lim x→3 (x³ − 27)/(x − 3). Substitusi menghasilkan 0/0, sehingga peta alat memilih faktorisasi selisih kubus: x³ − 27 = (x − 3)(x² + 3x + 9). Untuk x ≠ 3, hasil bagi sama dengan x² + 3x + 9, maka lim x→3 (x² + 3x + 9) = 27. Verifikasi: x = 2,99 memberi 26,9101 dan x = 3,01 memberi 27,0901, keduanya mendekati 27. Latihan: pilih alat dan hitung lim x→3 (x − 3)/(x² − 9); jelaskan mengapa substitusi langsung belum memberi nilai.</p>
 <h4>Batas Cakupan</h4><p>Peta ini mencakup substitusi langsung, pemfaktoran, sekawan, dan teorema apit. Aturan turunan sebagai alat menghitung limit berada di luar cakupan bab ini dan tidak diperlukan untuk contoh maupun latihan.</p>
 <h4>Keterkaitan</h4><p>Subbab ini merangkum alat dari bab-bab sebelumnya dan menjadi dasar pemilihan strategi pada latihan terpadu. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.6 peta alat limit dan kekontinuan; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 latihan terpadu limit dan kekontinuan.</p>
 </details>
 
 <details>
 <summary><h3>B. Menetapkan konstanta agar fungsi kontinu: satu titik sambung</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada menetapkan konstanta agar fungsi kontinu: satu titik sambung; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan terbatas pada satu titik sambung dan satu konstanta yang belum diketahui.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat menentukan satu konstanta pada fungsi sepotong agar fungsi kontinu di titik sambung, lalu memeriksa limit kedua sisi dan nilai fungsi di titik tersebut.</p>
 <h4>Poin bahasan</h4><p>Syarat limit kiri sama dengan limit kanan; kecocokan limit bersama nilai fungsi di titik sambung; penetapan konstanta dari persamaan kesamaan; pemeriksaan bahwa cabang yang memuat titik benar-benar memberikan nilai yang sama.</p>
@@ -1236,7 +1235,7 @@
 
 <details>
 <summary><h3>C. Menetapkan dua konstanta pada dua titik sambung</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada menetapkan dua konstanta pada dua titik sambung; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Contoh berfokus pada sistem linear yang mempunyai satu pasangan penyelesaian.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat membentuk dua syarat kekontinuan pada dua titik sambung, menyelesaikan sistem persamaan yang dihasilkan, dan memeriksa hasil di kedua titik.</p>
 <h4>Poin bahasan</h4><p>Setiap titik sambung memberi persamaan dari kesamaan limit dan nilai fungsi; dua titik menghasilkan sistem dua persamaan; penyelesaian dapat dilakukan dengan substitusi; kedua syarat harus diverifikasi secara terpisah.</p>
@@ -1249,7 +1248,7 @@
 
 <details>
 <summary><h3>D. Latihan terpadu: limit, kekontinuan, dan asimtot dalam satu soal</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada latihan terpadu: limit, kekontinuan, dan asimtot dalam satu soal; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan mencakup fungsi rasional dengan asimtot datar yang dapat ditentukan dari derajat dan koefisien utama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat menganalisis fungsi rasional secara terpadu untuk menentukan limit yang relevan, titik ketakkontinuan, lubang, titik potong, serta asimtot tegak dan datar.</p>
 <h4>Poin bahasan</h4><p>Faktorisasi pembilang dan penyebut; pembedaan faktor penyebut yang tersisa dari faktor sekutu; penentuan lubang dan asimtot tegak; penggunaan derajat atau perbandingan koefisien utama untuk asimtot datar; pemeriksaan titik potong.</p>
@@ -1257,18 +1256,19 @@
 <h4>Rumus &amp; prosedur</h4><p>Faktorkan pembilang dan penyebut, lalu catat faktor yang sama sebelum menyederhanakan. Nilai yang membuat faktor penyebut tercoret nol menjadi lubang; nilai yang membuat faktor penyebut tersisa nol menjadi kandidat asimtot tegak. Tentukan titik potong sumbu x dari pembilang yang tersisa dan titik potong sumbu y dengan menghitung f(0), jika terdefinisi. Untuk derajat pembilang dan penyebut yang sama, asimtot datar adalah perbandingan koefisien utama. Verifikasi asimtot tegak dengan melihat bahwa penyebut tersisa nol sementara pembilang tidak nol di titik itu.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: f(x) = (x² − 1)/(x² − 4) = (x − 1)(x + 1)/((x − 2)(x + 2)). Tidak ada faktor sekutu, sehingga x = 2 dan x = −2 menjadi asimtot tegak: pembilang bernilai 3 dan 3 pada kedua titik, sedangkan penyebut menuju nol. Titik potong sumbu x diperoleh dari x² − 1 = 0, yaitu x = −1 dan x = 1, sehingga titiknya (−1, 0) dan (1, 0). Nilai f(0) = (−1)/(−4) = 1/4, sehingga titik potong sumbu y adalah (0, 1/4). Karena derajat pembilang dan penyebut sama dan koefisien utamanya sama-sama 1, asimtot datarnya y = 1. Verifikasi: rasio suku utama x²/x² = 1 saat |x| membesar, sesuai dengan asimtot datar tersebut. Latihan: tentukan asimtot, titik potong, dan lubang f(x) = (x² − 4)/(x² − x − 2), dengan menunjukkan faktorisasi dan faktor yang tercoret.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan mencakup fungsi rasional dengan asimtot datar yang dapat ditentukan dari derajat dan koefisien utama. Asimtot miring yang memerlukan pembagian polinom atau perangkat lain tidak dikembangkan di sini.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggabungkan pemfaktoran, limit, kekontinuan, dan pembacaan grafik fungsi rasional; hasilnya menjadi latihan penerapan beberapa alat dalam satu rangkaian. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.6 peta alat limit dan kekontinuan; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 latihan terpadu limit dan kekontinuan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menggabungkan pemfaktoran, limit, kekontinuan, dan pembacaan grafik fungsi rasional; hasilnya menjadi latihan penerapan beberapa alat dalam satu rangkaian. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.6 peta alat limit dan kekontinuan; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 &amp; §4.6 latihan terpadu limit dan kekontinuan.</p>
 </details>
 
 <details>
 <summary><h3>E. Kasus batas: kekontinuan yang tidak dapat dipaksakan dengan satu nilai</h3></summary>
-<p><strong>Catatan:</strong> Fokus pada kasus batas: kekontinuan yang tidak dapat dipaksakan dengan satu nilai; perluasan lanjutan dibahas pada bab terkait.</p>
+<p><strong>Catatan:</strong> Pembahasan hanya menentukan apakah satu nilai di titik dapat membuat fungsi kontinu.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat membedakan ketakkontinuan yang dapat diperbaiki dengan menetapkan satu nilai dari ketakkontinuan loncat atau tak hingga yang tidak dapat diperbaiki dengan cara tersebut.</p>
 <h4>Poin bahasan</h4><p>Keberadaan limit dua sisi sebagai syarat perbaikan; ketakkontinuan yang dapat dihilangkan dengan mendefinisikan ulang nilai fungsi; limit kiri dan kanan yang berbeda pada ketakkontinuan loncat; perilaku tak terbatas pada ketakkontinuan tak hingga.</p>
 <h4>Definisi &amp; notasi</h4><p>Ketakkontinuan di x = a dapat diperbaiki dengan satu nilai jika limit dua sisi saat x mendekati a ada dan berhingga; nilai f(a) dapat ditetapkan sama dengan limit itu. Jika limit kiri dan kanan berbeda, limit dua sisi tidak ada. Jika fungsi membesar tanpa batas di dekat titik, tidak ada nilai berhingga yang dapat menjadikannya kontinu di titik tersebut.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung limit kiri dan kanan secara terpisah, lalu bandingkan. Jika keduanya sama dengan L yang berhingga, ketakkontinuan dapat diperbaiki dengan menetapkan f(a) = L. Jika keduanya berbeda atau salah satunya tidak berhingga, satu nilai f(a) tidak dapat menghasilkan kontinuitas. Untuk fungsi rasional, faktorkan dan sederhanakan hanya untuk menghitung limit di sekitar titik, tanpa menganggap pencoretan mengubah nilai fungsi asal tepat di titik itu.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: g(x) = (x² − 1)/(x − 1) untuk x ≠ 1. Faktorisasi memberi g(x) = x + 1 ketika x ≠ 1, sehingga limit kiri dan kanan di 1 sama-sama 2. Menetapkan g(1) = 2 menghilangkan lubang dan membuat fungsi kontinu di 1. Verifikasi: limit kiri = 1 + 1 = 2, limit kanan = 2, dan nilai baru g(1) = 2. Sebaliknya, h(x) = |x|/x untuk x ≠ 0 memiliki limit kiri −1 dan limit kanan 1 di 0; karena keduanya berbeda, tidak ada satu nilai h(0) yang menyamakan kedua limit. Latihan: tentukan apakah ketakkontinuan (x² − 9)/(x − 3) di x = 3 dapat diperbaiki; hitung limit kiri, limit kanan, dan nilai yang perlu ditetapkan jika memungkinkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: g(x) = (x² + 3x − 10)/(x − 2) untuk x ≠ 2. Faktorisasi memberi g(x) = x + 5 ketika x ≠ 2, sehingga limit kiri dan kanan di 2 sama-sama 7. Menetapkan g(2) = 7 menghilangkan lubang dan membuat fungsi kontinu di 2. Verifikasi: limit kiri = 2 + 5 = 7, limit kanan = 7, dan nilai baru g(2) = 7. Sebaliknya, h(x) = |x|/x untuk x ≠ 0 memiliki limit kiri −1 dan limit kanan 1 di 0; karena keduanya berbeda, tidak ada satu nilai h(0) yang menyamakan kedua limit. Latihan: tentukan apakah ketakkontinuan (x² − 2x − 8)/(x − 4) di x = 4 dapat diperbaiki; hitung limit kiri, limit kanan, dan nilai yang perlu ditetapkan jika memungkinkan.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan hanya menentukan apakah satu nilai di titik dapat membuat fungsi kontinu. Perubahan rumus pada selang atau penyambungan dengan fungsi baru tidak dibahas, dan kasus limit tak berhingga cukup dikenali sebagai tidak dapat diperbaiki dengan nilai berhingga.</p>
 <h4>Keterkaitan</h4><p>Subbab ini menerapkan limit satu sisi dan definisi kekontinuan untuk mengklasifikasikan ketakkontinuan, serta menghubungkan lubang fungsi rasional dengan penetapan nilai pada titik. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.2–2.6 peta alat limit dan kekontinuan; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §2.2–2.4 latihan terpadu limit dan kekontinuan.</p>
+</details>
 </details>
