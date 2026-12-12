@@ -1102,7 +1102,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Uji ketaktereduksian dan tambahkan akar α₁, sehingga [F(α₁) : F] = 3. (2) Bagi f dengan (x − α₁), menghasilkan kuadratik g. (3) Periksa apakah Δ ∈ F². (4) Jika Δ ∉ F², [E : F] = 6; jika Δ ∈ F², akar lain di F(α₁) dan [E : F] = 3.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: (1) Untuk x³ − 2, Δ = −108 = −3⋅6² dan √Δ = 6i√3 ∉ ℚ(∛2) ⊆ ℝ. Medan pemecahnya ℚ(∛2, i√3) = ℚ(∛2, ω), berderajat 6. (2) x³ − 3x − 1 taktereduksi karena f(±1) ≠ 0; Δ = 81 = 9². Akar lainnya α₁² − 2 dan −α₁² − α₁ + 2 di ℚ(α₁), jadi [E : ℚ] = 3. Latihan: Tentukan derajat medan pemecah x³ − x − 1 atas ℚ.</p>
+<p>Contoh: (1) Untuk x³ − 2, Δ = −108 = −3⋅6² dan √Δ = 6i√3 ∉ ℚ(∛2) ⊆ ℝ. Medan pemecahnya ℚ(∛2, i√3) = ℚ(∛2, ω), berderajat 6. (2) x³ − 3x − 1 taktereduksi karena f(±1) ≠ 0; Δ = 81 = 9². Akar lainnya 2 − α₁² dan α₁² − α₁ − 2 di ℚ(α₁), jadi [E : ℚ] = 3. Latihan: Tentukan derajat medan pemecah x³ − x − 1 atas ℚ.</p>
 <h4>Batas Cakupan</h4>
 <p>Menyelesaikan konstruksi konkret medan pemecah kubik atas ℚ; teori umum diskriminan dan grup Galois S₃ vs A₃ dibahas pada Buku 21.</p>
 <h4>Keterkaitan</h4>
@@ -1190,7 +1190,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Bangun φ₁, φ₂: E₁ → E₂ dengan α₁ dikirim ke akar berbeda β₁ ≠ β₂ dari p. (2) Maka φ₂⁻¹ ∘ φ₁ adalah F-automorfisme tak-trivial E₁. (3) Jadi pemetaan kanonik tunggal tidak ada, kecuali, misalnya, [E : F] = 1 atau hanya ada satu automorfisme.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: ℚ[x]/(x² + 1) dan ℂ sebagai medan pemecah x² + 1 atas ℝ punya dua ℝ-isomorfisme: [x] ↦ i atau [x] ↦ −i. Untuk x³ − 2 atas ℚ ada 6 isomorfisme. Latihan: Temukan seluruh 4 isomorfisme ℚ(√2, √3) ke dirinya yang mengawetkan ℚ.</p>
+<p>Contoh: ℝ[x]/(x² + 1) dan ℂ sebagai medan pemecah x² + 1 atas ℝ punya dua ℝ-isomorfisme: [x] ↦ i atau [x] ↦ −i. Untuk x³ − 2 atas ℚ ada 6 isomorfisme. Latihan: Temukan seluruh 4 isomorfisme ℚ(√2, √3) ke dirinya yang mengawetkan ℚ.</p>
 <h4>Batas Cakupan</h4>
 <p>Meluruskan arti 'keunikan' medan pemecah agar tidak disalahpahami sebagai ketunggalan peta; studi grup automorfisme Aut_F(E) dibahas penuh di Buku 21.</p>
 <h4>Keterkaitan</h4>
@@ -1909,7 +1909,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Penutupan normal N memenuhi E ⊆ N, N/F normal, dan tiap L ⊆ F̄ yang normal atas F serta memuat E berlaku N ⊆ L.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>(1) Ambil L ⊆ F̄ normal atas F yang memuat E. (2) Untuk tiap α ∈ E, m_{α,F}(x) berakar di L; normalitas membuatnya terpecah di L[x]. (3) Semua konjugat α di L, sehingga σ(E) ⊆ L untuk tiap σ ∈ Hom_F(E, F̄). (4) Maka N = F(⋃ σ(E)) ⊆ L. (5) Jika [E : F] = n &lt; ∞, E = F(α), sehingga [N : F] ≤ n! &lt; ∞.</p>
+<p>(1) Ambil L ⊆ F̄ normal atas F yang memuat E. (2) Untuk tiap α ∈ E, m_{α,F}(x) berakar di L; normalitas membuatnya terpecah di L[x]. (3) Semua konjugat α di L, sehingga σ(E) ⊆ L untuk tiap σ ∈ Hom_F(E, F̄). (4) Maka N = F(⋃ σ(E)) ⊆ L. (5) Jika [E : F] &lt; ∞, tulis E = F(α₁, …, α_k) dengan k berhingga; maka N adalah medan pemecah f(x) = ∏_{i=1}^k m_{α_i,F}(x) yang berderajat hingga menurut Bab 10D (khususnya [N : F] ≤ n! bila E = F(α) sederhana berderajat n).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Untuk E = ℚ(∛2), [E : ℚ] = 3 dan N = ℚ(∛2, ω) berderajat 6 = 3!. Setiap medan normal L/ℚ yang memuat ∛2 harus memuat semua akar x³ − 2, sehingga N ⊆ L. Latihan: Buktikan bahwa dua penutupan normal N₁ dan N₂ dari E/F unik hingga E-isomorfisme, yakni isomorfisme yang mengawetkan setiap elemen E.</p>
 <h4>Batas Cakupan</h4>
@@ -2079,7 +2079,7 @@
 <h4>Poin bahasan</h4>
 <p>• Membandingkan F(S), N(E/F), Ā_E(F), dan F̄; • menjelaskan minimalitas atau universalitasnya; • menunjukkan penutupan relatif di ℝ, yaitu ℚ̄ ∩ ℝ, bukan penutup aljabar mutlak.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Empat objek: (1) F(S), submedan terkecil yang memuat F ∪ S; N(E/F), perluasan normal terkecil atas F di F̄ yang memuat E; (3) Ā_E(F), submedan terbesar E yang aljabar atas F; (4) F̄, perluasan aljabar atas F yang tertutup aljabar.</p>
+<p>Empat objek: (1) F(S), submedan terkecil yang memuat F ∪ S; (2) N(E/F), perluasan normal terkecil atas F di F̄ yang memuat E; (3) Ā_E(F), submedan terbesar E yang aljabar atas F; (4) F̄, perluasan aljabar atas F yang tertutup aljabar.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Audit konsep: (1) Tentukan apakah ingin menutup atas operasi medan (F(S)), semua konjugat akar atas F (N(E/F)), semua elemen aljabar di E (Ā_E(F)), atau semua polinomial di F̄[x] (F̄). (2) Untuk pembangkit berhingga, F(α) dan N(F(α)/F) berhingga (derajat penutupan normal ≤ deg(m)!), sedangkan Ā_ℂ(ℚ) = ℚ̄ dan F̄ tak hingga, kecuali F sudah tertutup aljabar. (3) Perluasan berhingga yang normal dan terpisahkan, seperti N(E/F) di char 0 atau atas medan hingga, disebut perluasan Galois.</p>
 <h4>Contoh &amp; latihan</h4>
