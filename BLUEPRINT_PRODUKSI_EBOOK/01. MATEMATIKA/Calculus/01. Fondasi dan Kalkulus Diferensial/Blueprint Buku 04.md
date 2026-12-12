@@ -1544,7 +1544,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Garis singgung tegak: limit hasil bagi menuju tak hingga dari kedua sisi</li>
-<li>Titik balik tajam: kedua limit berhingga tetapi berbeda</li>
+<li>Sudut tajam: kedua limit berhingga tetapi berbeda</li>
 <li>Contoh f(x) = x^{1/3} dan f(x) = |x|</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1558,7 +1558,7 @@
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai Subbab B dan menjadi bahan Bab 11. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.8 keterdiferensialan dan kekontinuan; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §1.7 kekontinuan dan keterdiferensialan.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyebut garis singgung tegak sebagai titik balik tajam, padahal yang pertama limitnya tak hingga.</p>
+<p>Menyebut garis singgung tegak sebagai sudut tajam, padahal yang pertama limitnya tak hingga.</p>
 
   </details>
 
@@ -2417,7 +2417,7 @@
 <ul>
 <li>Penyederhanaan yang menghilangkan kebutuhan aturan hasil bagi</li>
 <li>Kasus ketika penurunan langsung lebih singkat</li>
-<li>Contoh y = (x² − 1)/(x − 1) dan y = x²/x³</li>
+<li>Contoh y = (x³ + x)/x dan y = x²/x³</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Penyederhanaan sebelum penurunan mengubah bentuk fungsi menjadi lebih sederhana tanpa mengubah nilainya di titik yang sah. Keuntungannya berupa lebih sedikit aturan yang harus dipakai.</p>
@@ -2517,14 +2517,14 @@
 <ul>
 <li>Pemfaktoran sebagai cara menghindari aturan hasil bagi yang panjang</li>
 <li>Pencatatan titik yang hilang setelah pembatalan</li>
-<li>Contoh y = (x² − 4)/(x − 2)</li>
+<li>Contoh y = (x² − 16)/(x − 4)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pembatalan faktor sekutu mengubah hasil bagi menjadi bentuk yang lebih sederhana. Titik yang hilang akibat pembatalan tetap harus dicatat karena domain aslinya tidak berubah.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama faktorkan kedua bagian, lalu batalkan faktor yang sama, kemudian catat titik yang hilang, misalnya (x² − 4)/(x − 2) menjadi x + 2 dengan catatan x ≠ 2.</p>
+<p>Pertama faktorkan kedua bagian, lalu batalkan faktor yang sama, kemudian catat titik yang hilang, misalnya (x² − 16)/(x − 4) menjadi x + 4 dengan catatan x ≠ 4.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (x² − 4)/(x − 2) sama dengan x + 2 untuk x ≠ 2 sehingga turunannya 1 di semua titik itu. Latihan: sederhanakan lebih dahulu y = (x² − 9)/(x + 3).</p>
+<p>Contoh: y = (x² − 16)/(x − 4) sama dengan x + 4 untuk x ≠ 4 sehingga turunannya 1 di semua titik itu. Latihan: sederhanakan lebih dahulu y = (x² − 9)/(x + 3).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak mengulang penggolongan titik lubang yang sudah dibahas pada Bab 5 Subbab E dan Buku 06 Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -3132,7 +3132,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Sebagian fungsi hanya dikenal melalui persamaan yang mengaitkan x dan y. Menurunkan kedua ruas persamaan memungkinkan kemiringan dicari tanpa menulis y secara eksplisit.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama turunkan kedua ruas terhadap x dengan memperlakukan y sebagai fungsi x, lalu selesaikan untuk y′, kemudian periksa hasilnya pada satu titik, misalnya x² + y² = 25 memberi 2x + 2yy′ = 0.</p>
+<p>Pertama turunkan kedua ruas terhadap x dengan memperlakukan y sebagai fungsi x, lalu selesaikan untuk y′, kemudian periksa hasilnya pada satu titik, misalnya x² + y² = r² memberi 2x + 2yy′ = 0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: pada hubungan implisit seperti kurva tertutup x² + y² = r², kemiringan garis singgung lokal di setiap titik tetap terdefinisi lewat aturan rantai tanpa mengisolasi y(x) secara eksplisit (teknik aljabar lengkapnya dibahas di Buku 07). Untuk fungsi invers y = arcsin x, hubungan sin y = x memberi pratinjau y′ = 1/√(1 − x²) untuk |x| &lt; 1 (di x = 0 nilainya y′(0) = 1; penurunan lengkap dibahas di Buku 07). Latihan: jelaskan mengapa persamaan lingkaran tidak dapat ditulis sebagai satu fungsi y = f(x) tunggal.</p>
 <h4>Batas Cakupan</h4>
@@ -3140,7 +3140,7 @@
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai Bab 3 Subbab C dan Bab 13 Subbab B dan membuka jalan ke Buku 07 Bab 1 sampai Bab 7. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5, §3.9, &amp; §3.10 implisit, laju, dan hampiran linear; Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8 &amp; §4.2–4.3 pratinjau implisit, hampiran, dan ekstrem.</p>
 <h4>Kesalahan umum</h4>
-<p>Menurunkan y sebagai konstanta, sehingga persamaan x² + y² = 25 hanya menghasilkan 2x = 0.</p>
+<p>Menurunkan y sebagai konstanta, sehingga persamaan x² + y² = r² hanya menghasilkan 2x = 0.</p>
 
   </details>
 
@@ -3189,12 +3189,12 @@
 <ul>
 <li>Laju berkaitan sebagai penerapan aturan rantai pada waktu</li>
 <li>Peran model geometri dalam pemodelan</li>
-<li>Contoh balon yang mengembang</li>
+<li>Contoh persegi panjang A = p · l dengan dua ukuran yang berubah</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Laju berkaitan menghubungkan laju perubahan satu besaran dengan laju besaran lain melalui aturan rantai. Pola ini menjadi kerangka pemodelan pada banyak soal terapan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama tuliskan hubungan antar besaran, lalu turunkan terhadap waktu, kemudian masukkan nilai yang diketahui, misalnya V = (4/3)πr³ memberi dV/dt = 4πr² dr/dt.</p>
+<p>Pertama tuliskan hubungan antar besaran, lalu turunkan terhadap waktu, kemudian masukkan nilai yang diketahui, misalnya A = p · l memberi dA/dt = p(dl/dt) + l(dp/dt).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: pada persegi panjang dengan luas A = p · l yang panjang dan lebarnya berubah terhadap waktu t, aturan hasil kali dan rantai menghubungkan dA/dt = p(dl/dt) + l(dp/dt); pemodelan penuh lintas-domain dilanjutkan di Buku 05. Latihan: tuliskan hubungan laju perubahan keliling K = 2(p + l) terhadap t.</p>
 <h4>Batas Cakupan</h4>
