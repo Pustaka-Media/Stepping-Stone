@@ -14,6 +14,8 @@
   <details>
   <summary><h3>A. Galat absolut dan galat relatif</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkaji galat absolut dan galat relatif dengan batas syarat dan verifikasi numerik.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -33,7 +35,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai kedua ukuran galat itu; ukuran lain seperti galat baku tidak dibahas karena termasuk wilayah statistika dan tidak dipakai pada buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai nilai mutlak Buku 01 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 galat absolut dan galat relatif.</p>
+  <p>Subbab ini memakai nilai mutlak Buku 01 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat absolut dan galat relatif.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai kualitas pendekatan hanya dari galat absolut, sehingga pendekatan untuk bilangan kecil dianggap lebih buruk padahal galat relatifnya sama.</p>
 
@@ -41,6 +43,8 @@
 
   <details>
   <summary><h3>B. Toleransi hitung dan kriteria berhenti</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji toleransi hitung dan kriteria berhenti dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -61,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan toleransi berdasarkan analisis galat yang rumit; pemilihan itu diserahkan pada keperluan pemakainya dan tidak dinilai di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta Bab 14. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 toleransi dan kriteria berhenti.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta Bab 14. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 toleransi dan kriteria berhenti.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih toleransi lebih kecil daripada ketelitian alat yang dipakai, sehingga pekerjaan tidak pernah mencapai kriteria berhentinya.</p>
 
@@ -69,6 +73,8 @@
 
   <details>
   <summary><h3>C. Tiga sumber galat dalam hitungan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji tiga sumber galat dalam hitungan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -89,7 +95,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada klasifikasi; penghitungan galat pemotongan secara rinci dibahas pada Bab 4 dan Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi kerangka seluruh buku ini. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 sumber galat pada hampiran.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi kerangka seluruh buku ini. Sumber: Strang dan Herman,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat pembulatan dan aritmetika komputer.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 sumber galat pada hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan pembulatan atas galat yang sebenarnya berasal dari pemotongan rumus, sehingga usahanya diarahkan ke tempat yang salah.</p>
 
@@ -97,6 +103,8 @@
 
   <details>
   <summary><h3>D. Membaca notasi galat dan tanda hampiran</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membaca notasi galat dan tanda hampiran dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -117,7 +125,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut definisi formal notasi O; pengertiannya dipakai sebatas menyatakan laju penyusutan galat, dan definisi formalnya menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan Bab 4. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 notasi orde galat.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan Bab 4. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 notasi orde galat.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca O(x²) sebagai galat yang besarnya tepat x², padahal notasi itu hanya menyatakan laju, bukan besaran.</p>
 
@@ -125,6 +133,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: hampiran yang lebih buruk daripada tebakan sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: hampiran yang lebih buruk daripada tebakan sederhana dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -145,7 +155,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu contoh pembanding; analisis radius pemakaian hampiran secara rinci dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 1 dan menjadi peringatan bagi seluruh buku ini. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 batas keberlakuan hampiran linear.</p>
+  <p>Subbab ini menutup Bab 1 dan menjadi peringatan bagi seluruh buku ini. Sumber: Strang dan Herman,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat pembulatan dan aritmetika komputer.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 batas keberlakuan hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran linear untuk selisih besar tanpa memeriksa galatnya, sehingga hasilnya lebih buruk daripada tebakan kasar.</p>
 
@@ -160,6 +170,8 @@
 
   <details>
   <summary><h3>A. Garis singgung sebagai hampiran terbaik di sekitar titik sentuh</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji garis singgung sebagai hampiran terbaik di sekitar titik sentuh dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -180,7 +192,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai hampiran orde satu; hampiran kuadrat dan kubik menjadi isi Bab 11, dan deret umum beserta sisanya menjadi milik Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai garis singgung Buku 04 Bab 4 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 hampiran linear.</p>
+  <p>Subbab ini memakai garis singgung Buku 04 Bab 4 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai titik sentuh yang jauh dari titik hitung, sehingga selisihnya besar dan hampirannya tidak lagi memadai.</p>
 
@@ -188,6 +200,8 @@
 
   <details>
   <summary><h3>B. Diferensial sebagai perubahan kecil nilai fungsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji diferensial sebagai perubahan kecil nilai fungsi dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -208,7 +222,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas diferensial sebagai bentuk dalam integral; pemakaiannya di sini hanya sebagai taksiran perubahan, dan penerapan pada integral menjadi bahan buku lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai notasi turunan Buku 04 Bab 1 dan menjadi bahan Subbab C sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 diferensial dan taksiran perubahan.</p>
+  <p>Subbab ini memakai notasi turunan Buku 04 Bab 1 dan menjadi bahan Subbab C sampai E. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 diferensial dan taksiran perubahan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan dy dengan Δy, sehingga galat hampirannya tidak pernah diperhitungkan.</p>
 
@@ -216,6 +230,8 @@
 
   <details>
   <summary><h3>C. Hampiran perubahan dan penerapannya pada pengukuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji hampiran perubahan dan penerapannya pada pengukuran dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -236,7 +252,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketidakpastian pengukuran secara statistika; yang dipakai hanya satu nilai perubahan kecil seperti pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi contoh penerapan Bab 14. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 taksiran perubahan dengan diferensial.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi contoh penerapan Bab 14. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 taksiran perubahan dengan diferensial.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil tanpa satuan, sehingga angkanya tidak dapat dibaca sebagai perubahan besaran nyata.</p>
 
@@ -244,6 +260,8 @@
 
   <details>
   <summary><h3>D. Pemeriksaan hampiran melalui nilai galat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pemeriksaan hampiran melalui nilai galat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -264,7 +282,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menunjukkan pola galat melalui hitungan; jaminan formal atas pola itu memakai teorema nilai rata-rata pada Bab 7 dan bentuk sisa Taylor pada Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 4 serta Bab 3. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pemeriksaan galat hampiran linear.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Bab 4 serta Bab 3. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 pemeriksaan galat hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hampiran salah karena galatnya tidak nol, padahal setiap hampiran mempunyai galat dan yang dinilai adalah besarnya.</p>
 
@@ -272,6 +290,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: hampiran linear di titik dengan kemiringan nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: hampiran linear di titik dengan kemiringan nol dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -292,7 +312,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu keadaan; kegagalan yang berasal dari jarak yang terlalu jauh dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 2 dan menjadi peringatan agar ketelitian tidak disamakan dengan keabsahan. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §3.1 hampiran di titik stasioner.</p>
+  <p>Subbab ini menutup Bab 2 dan menjadi peringatan agar ketelitian tidak disamakan dengan keabsahan. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 hampiran di titik stasioner.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hampiran tidak sah karena kemiringannya nol, padahal yang kurang hanyalah ketelitiannya.</p>
 
@@ -307,6 +327,8 @@
 
   <details>
   <summary><h3>A. Ketaksamaan nilai mutlak yang dipakai berulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji ketaksamaan nilai mutlak yang dipakai berulang dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -327,7 +349,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian ketaksamaan segitiga; sifat itu dipakai sebagai alat, dan pembuktiannya menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai nilai mutlak Buku 01 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §1.2 ketaksamaan nilai mutlak.</p>
+  <p>Subbab ini memakai nilai mutlak Buku 01 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §1.2 ketaksamaan nilai mutlak.</p>
   <h4>Kesalahan umum</h4>
   <p>Membatasi setiap suku dengan nilai terbesar pada titik ujung yang berbeda, sehingga batas yang diperoleh terlalu ketat dan tidak sah.</p>
 
@@ -335,6 +357,8 @@
 
   <details>
   <summary><h3>B. Batas galat hampiran linear pada satu selang</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji batas galat hampiran linear pada satu selang dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -355,7 +379,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memakai batas turunan kedua sebagai jalan pintas; justifikasinya berasal dari teorema nilai rata-rata umum yang dibahas pada Bab 11 dan bentuk sisa Taylor pada Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi hasil utama bab ini. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 batas galat hampiran linear.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi hasil utama bab ini. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 batas galat hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai turunan kedua di titik sentuh saja sebagai M, padahal M harus batas pada seluruh selang yang dibahas.</p>
 
@@ -363,6 +387,8 @@
 
   <details>
   <summary><h3>C. Memilih titik sentuh yang memperkecil batas galat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji memilih titik sentuh yang memperkecil batas galat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -383,7 +409,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan titik sentuh untuk fungsi yang tidak dapat dihitung tepat di titik mana pun; keadaan itu diserahkan pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pemilihan titik sentuh hampiran.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 pemilihan titik sentuh hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih titik sentuh yang jauh hanya karena bilangannya bulat, sehingga batas galatnya membesar tanpa disadari.</p>
 
@@ -391,6 +417,8 @@
 
   <details>
   <summary><h3>D. Membaca batas galat sebagai jaminan, bukan perkiraan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membaca batas galat sebagai jaminan, bukan perkiraan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -411,7 +439,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut batas terketat; yang dituntut hanya batas yang sah dan cukup kecil untuk keperluan yang dinyatakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi bahan Bab 11. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 batas galat dan galat sebenarnya.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Bab 11. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 batas galat dan galat sebenarnya.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap batas galat sebagai galat yang benar-benar terjadi, sehingga hasilnya dilaporkan terlalu pesimistis.</p>
 
@@ -419,6 +447,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: selang yang memuat titik dengan turunan kedua tak terbatas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: selang yang memuat titik dengan turunan kedua tak terbatas dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -439,7 +469,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penyempitan selang; penanganan titik singular secara umum sudah dibahas pada Buku 06 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 3 dan menjadi peringatan bagi Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 keterbatasan batas galat di dekat titik singular.</p>
+  <p>Subbab ini menutup Bab 3 dan menjadi peringatan bagi Bab 11. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 keterbatasan batas galat di dekat titik singular.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas galat yang memuat M tak berhingga, sehingga batasnya tidak memberi jaminan apa pun.</p>
 
@@ -454,6 +484,8 @@
 
   <details>
   <summary><h3>A. Pola penyusutan galat pada pangkat dua dan tiga</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pola penyusutan galat pada pangkat dua dan tiga dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -474,7 +506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menunjukkan pola melalui hitungan; jaminan formalnya berasal dari teorema nilai rata-rata umum dan bentuk sisa, yang dibahas pada Bab 11 dan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab D dan menjadi dasar Subbab B sampai E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 orde galat hampiran linear.</p>
+  <p>Subbab ini memakai Bab 2 Subbab D dan menjadi dasar Subbab B sampai E. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 orde galat hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan galat berbanding lurus dengan jarak, sehingga taksiran galatnya terlalu besar.</p>
 
@@ -482,6 +514,8 @@
 
   <details>
   <summary><h3>B. Membaca orde galat dari bentuk hampirannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membaca orde galat dari bentuk hampirannya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -502,7 +536,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan uraian itu dari teorema Taylor; uraian dipakai sebagai pola yang diperiksa melalui hitungan, dan penurunannya menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 orde galat.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 orde galat.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil pangkat tertinggi pada bentuk hampiran sebagai orde galat, padahal yang menentukan adalah suku pertama yang dihilangkan.</p>
 
@@ -510,6 +544,8 @@
 
   <details>
   <summary><h3>C. Menaksir galat melalui satu pengukuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menaksir galat melalui satu pengukuran dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -530,7 +566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penaksiran ini hanya memberi perkiraan; jaminan tetap memakai batas galat Bab 3, dan keduanya dipakai bersama pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi bahan pemeriksaan Bab 11. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 penaksiran galat melalui orde.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan pemeriksaan Bab 11. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 penaksiran galat melalui orde.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nisbah jarak tanpa pangkat, sehingga taksiran galatnya terlalu besar.</p>
 
@@ -538,6 +574,8 @@
 
   <details>
   <summary><h3>D. Galat orde tinggi pada hampiran kuadrat dan kubik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji galat orde tinggi pada hampiran kuadrat dan kubik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -558,7 +596,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai tingkat tiga; teorema Taylor beserta bentuk sisa yang umum menjadi milik Buku 32 dan tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi landasan Bab 11. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 galat orde tinggi pada hampiran bertingkat.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi landasan Bab 11. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 galat orde tinggi pada hampiran bertingkat.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan penambahan suku selalu memperbaiki hasil, padahal pada jarak besar penambahannya dapat memperburuk hampiran.</p>
 
@@ -566,6 +604,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: jarak yang cukup besar sehingga orde galat tidak lagi berlaku</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: jarak yang cukup besar sehingga orde galat tidak lagi berlaku dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -586,7 +626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu contoh; pemilihan radius pemakaian hampiran secara menyeluruh dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 11 serta Bab 16. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 batas keberlakuan taksiran galat.</p>
+  <p>Subbab ini menutup Bab 4 dan menjadi peringatan bagi Bab 11 serta Bab 16. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 batas keberlakuan taksiran galat.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai taksiran orde galat untuk jarak yang jauh, sehingga hasilnya menyesatkan ke arah yang tidak dapat dipastikan.</p>
 
@@ -601,6 +641,8 @@
 
   <details>
   <summary><h3>A. Pernyataan teorema Rolle dan ketiga syaratnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pernyataan teorema rolle dan ketiga syaratnya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -621,7 +663,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut pembuktian teorema; pembuktiannya bersandar pada teorema nilai ekstrem dan menjadi bahan Buku 39, sedangkan di sini teorema dipakai sebagai alat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 teorema Rolle.</p>
+  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai teorema Rolle hanya dengan syarat f(a) = f(b), padahal kekontinuan dan keterturunan juga diperlukan.</p>
 
@@ -629,6 +671,8 @@
 
   <details>
   <summary><h3>B. Menunjukkan syarat yang gagal dan akibatnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menunjukkan syarat yang gagal dan akibatnya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -649,7 +693,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penunjukan syarat; pembahasan tuntas titik tak terturunkan sudah ada pada Buku 04 Bab 12 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 syarat teorema Rolle.</p>
+  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi bahan Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 syarat teorema Rolle.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan teorema Rolle salah karena satu contoh gagal, padahal yang gagal adalah syaratnya, bukan teoremanya.</p>
 
@@ -657,6 +701,8 @@
 
   <details>
   <summary><h3>C. Menemukan seluruh titik c yang mungkin</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menemukan seluruh titik c yang mungkin dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -677,7 +723,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi dengan tak hingga titik c; keadaan itu jarang dipakai dan tidak menambah pemahaman baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 penentuan titik c pada teorema Rolle.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 penentuan titik c pada teorema Rolle.</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti pada satu titik c yang ditemukan, sehingga kemungkinan titik lain tidak pernah dilaporkan.</p>
 
@@ -685,6 +731,8 @@
 
   <details>
   <summary><h3>D. Membaca teorema Rolle melalui gambar</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membaca teorema rolle melalui gambar dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -705,7 +753,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memakai gambar sebagai penjelas, bukan bukti; kesimpulan tetap dinyatakan dari hitungan turunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 tafsiran gambar teorema Rolle.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi jembatan ke Bab 6. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 tafsiran gambar teorema Rolle.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan titik Rolle berada di titik tertinggi gambar walaupun ujungnya tidak sama tinggi, padahal syarat f(a) = f(b) tidak terpenuhi.</p>
 
@@ -713,6 +761,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: fungsi yang mempunyai titik Rolle tetapi tidak memenuhi syarat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: fungsi yang mempunyai titik rolle tetapi tidak memenuhi syarat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -733,7 +783,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pembedaan syarat cukup dan syarat perlu; pembahasan formalnya menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 syarat cukup pada teorema Rolle.</p>
+  <p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 syarat cukup pada teorema Rolle.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan tidak ada titik datar karena syarat Rolle gagal, padahal titik itu mungkin tetap ada.</p>
 
@@ -748,6 +798,8 @@
 
   <details>
   <summary><h3>A. Laju rata-rata dan laju sesaat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji laju rata-rata dan laju sesaat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -768,7 +820,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan teorema; pembuktiannya memakai teorema Rolle dan menjadi bahan Buku 39, sedangkan di sini teorema dipakai sebagai alat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai teorema Rolle Bab 5 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai teorema Rolle Bab 5 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan laju rata-rata dengan nilai fungsi rata-rata, padahal yang pertama adalah kemiringan dan yang kedua adalah tinggi.</p>
 
@@ -776,6 +828,8 @@
 
   <details>
   <summary><h3>B. Pernyataan teorema dan ketiga syaratnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pernyataan teorema dan ketiga syaratnya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -796,7 +850,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas teorema pada selang tak terbatas; seluruh pemakaian di buku ini dibatasi pada selang tertutup terbatas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 pernyataan teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi dasar Subbab C sampai E. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 pernyataan teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyelesaikan f′(c) tanpa memeriksa apakah c yang diperoleh benar-benar berada di dalam selang.</p>
 
@@ -804,6 +858,8 @@
 
   <details>
   <summary><h3>C. Teorema nilai rata-rata sebagai jaminan, bukan rumus titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji teorema nilai rata-rata sebagai jaminan, bukan rumus titik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -824,7 +880,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memakai jaminan ini sebagai dasar Bab 7 dan Bab 10; penurunan batas galat orde dua yang memerlukan teorema yang lebih umum dilakukan pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi kunci seluruh buku ini. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 jaminan keberadaan pada teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi kunci seluruh buku ini. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 jaminan keberadaan pada teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Berusaha menghitung c untuk setiap pemakaian teorema, padahal banyak kesimpulan tidak menuntut nilainya.</p>
 
@@ -832,6 +888,8 @@
 
   <details>
   <summary><h3>D. Menafsirkan teorema pada gerak dan laju</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menafsirkan teorema pada gerak dan laju dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -852,7 +910,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak dengan laju yang tidak kontinu, misalnya loncatan kecepatan mendadak; syarat kontinu tetap dipegang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi contoh penerapan Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 tafsiran teorema nilai rata-rata pada gerak.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi contoh penerapan Bab 18. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 tafsiran teorema nilai rata-rata pada gerak.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan kendaraan selalu bergerak 60 km/jam, padahal yang dijamin hanya adanya satu saat dengan laju itu.</p>
 
@@ -860,6 +918,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: teorema yang tidak menjamin ketunggalan titik c</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: teorema yang tidak menjamin ketunggalan titik c dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -880,7 +940,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada contoh dua titik; fungsi dengan tak hingga titik c tidak dibahas karena tidak menambah pemahaman baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menyiapkan Bab 7. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 ketunggalan titik c pada teorema nilai rata-rata.</p>
+  <p>Subbab ini menutup Bab 6 dan menyiapkan Bab 7. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 ketunggalan titik c pada teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan teorema salah karena ada dua titik c, padahal teoremanya hanya menjamin paling sedikit satu.</p>
 
@@ -895,6 +955,8 @@
 
   <details>
   <summary><h3>A. Bentuk dasar ketaksamaan dari MVT</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji bentuk dasar ketaksamaan dari mvt dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -915,7 +977,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai ketaksamaan orde satu; bentuk berorde lebih tinggi yang memuat turunan kedua dibahas pada Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai teorema nilai rata-rata Bab 6 Subbab C dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 ketaksamaan dari teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai teorema nilai rata-rata Bab 6 Subbab C dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 ketaksamaan dari teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai turunan di satu titik sebagai M, padahal M harus batas pada seluruh selang.</p>
 
@@ -923,6 +985,8 @@
 
   <details>
   <summary><h3>B. Menetapkan batas M pada selang yang dibahas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menetapkan batas m pada selang yang dibahas dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -943,7 +1007,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang turunannya tak terbatas pada selang; keadaan itu sudah disinggung pada Bab 3 Subbab E dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai pemeriksaan nilai ekstrem Buku 06 Bab 16 dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 batas turunan pada selang.</p>
+  <p>Subbab ini memakai pemeriksaan nilai ekstrem Buku 06 Bab 16 dan menjadi bahan Subbab C. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 batas turunan pada selang.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil nilai |f′| di titik sentuh sebagai M, sehingga batasnya terlalu kecil dan ketaksamaannya tidak sah.</p>
 
@@ -952,13 +1016,15 @@
   <details>
   <summary><h3>C. Ketaksamaan untuk fungsi yang naik dan turun</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkaji ketaksamaan untuk fungsi yang naik dan turun dengan batas syarat dan verifikasi numerik.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun ketaksamaan satu sisi untuk fungsi yang diketahui naik atau turun pada selang, lalu memakainya untuk membandingkan nilai fungsi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketaksamaan f(b) ≥ f(a) untuk fungsi naik dan b > a</li>
+    <li>Ketaksamaan f(b) ≥ f(a) untuk fungsi naik dan b &gt; a</li>
     <li>Pemakaian batas turunan untuk memperkuat ketaksamaan</li>
     <li>Contoh ln(1 + x) ≤ x untuk x ≥ 0</li>
   </ul>
@@ -971,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menyusun ketaksamaan dari batas turunan; pembuktian ketaksamaan yang lebih rumit dilakukan pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B serta kemonotonan Buku 06 Bab 3. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 ketaksamaan dari teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai Subbab A dan B serta kemonotonan Buku 06 Bab 3. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 ketaksamaan dari teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik arah ketaksamaan ketika mengalikan dengan bilangan negatif, sehingga hasilnya tidak lagi sah.</p>
 
@@ -979,6 +1045,8 @@
 
   <details>
   <summary><h3>D. Membaca ketaksamaan sebagai jaminan ketelitian</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membaca ketaksamaan sebagai jaminan ketelitian dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -999,7 +1067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai batas orde satu; batas yang lebih tajam untuk hampiran bertingkat memakai Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi bahan Bab 18. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 jaminan ketelitian melalui ketaksamaan.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi bahan Bab 18. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 jaminan ketelitian melalui ketaksamaan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut jaminan tanpa angka, sehingga ketelitiannya tidak dapat diperiksa.</p>
 
@@ -1007,6 +1075,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: ketaksamaan yang gagal karena selang terlalu lebar</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: ketaksamaan yang gagal karena selang terlalu lebar dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1027,7 +1097,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu contoh; pemilihan lebar selang yang wajar menjadi bahan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 7 dan menegaskan bahwa ketaksamaan yang sah belum tentu berguna. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 ketaksamaan yang longgar pada selang lebar.</p>
+  <p>Subbab ini menutup Bab 7 dan menegaskan bahwa ketaksamaan yang sah belum tentu berguna. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 ketaksamaan yang longgar pada selang lebar.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan ketaksamaan salah karena batasnya jauh dari kenyataan, padahal kesalahannya hanya pada kegunaan, bukan pada kebenaran.</p>
 
@@ -1042,6 +1112,8 @@
 
   <details>
   <summary><h3>A. Pola pembuktian ketaksamaan dengan fungsi bantu</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pola pembuktian ketaksamaan dengan fungsi bantu dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1062,7 +1134,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas ketaksamaan yang menuntut lebih dari satu fungsi bantu; pola dasarnya sama dan tidak ditambah di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 pembuktian ketaksamaan dengan turunan.</p>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 pembuktian ketaksamaan dengan turunan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyusun fungsi bantu dengan urutan terbalik, sehingga tanda turunannya menjadi berlawanan dan kesimpulannya terbalik.</p>
 
@@ -1070,6 +1142,8 @@
 
   <details>
   <summary><h3>B. Pembuktian ketaksamaan melalui nilai rata-rata</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pembuktian ketaksamaan melalui nilai rata-rata dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1090,7 +1164,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai MVT sekali; ketaksamaan yang menuntut penerapan berulang tidak dibahas karena jarang dipakai pada tingkat ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 pembuktian ketaksamaan melalui nilai rata-rata.</p>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 pembuktian ketaksamaan melalui nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai f′ di titik ujung sebagai batas, padahal c berada di dalam selang dan batas harus berlaku untuk semua kemungkinan c.</p>
 
@@ -1098,6 +1172,8 @@
 
   <details>
   <summary><h3>C. Ketaksamaan yang membandingkan dua fungsi berbeda</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji ketaksamaan yang membandingkan dua fungsi berbeda dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1118,7 +1194,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berbatas pada dua fungsi yang berpapasan di satu titik; perbandingan yang berpapasan di beberapa titik diperiksa per penggal dan tidak dirinci di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 perbandingan dua fungsi dengan turunan.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi bahan Subbab D. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 perbandingan dua fungsi dengan turunan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan satu fungsi selalu lebih besar setelah memeriksa satu titik, padahal urutannya dapat berbalik di tempat lain.</p>
 
@@ -1126,6 +1202,8 @@
 
   <details>
   <summary><h3>D. Kemonotonan sebagai akibat langsung teorema nilai rata-rata</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kemonotonan sebagai akibat langsung teorema nilai rata-rata dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1138,7 +1216,7 @@
     <li>Contoh f(x) = x + sin x yang naik tegas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kemonotonan sebagai akibat MVT adalah hubungan langsung antara tanda turunan dan arah fungsi. Bila f′ > 0 di seluruh selang, maka f(b) − f(a) selalu positif untuk b > a.</p>
+  <p>Kemonotonan sebagai akibat MVT adalah hubungan langsung antara tanda turunan dan arah fungsi. Bila f′ &gt; 0 di seluruh selang, maka f(b) − f(a) selalu positif untuk b &gt; a.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa tanda f′ pada selang, lalu pakai MVT untuk menyimpulkan arah fungsi, kemudian periksa kasus khusus ketika f′ nol di beberapa titik, misalnya x + sin x naik tegas walaupun f′ nol di titik tertentu.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1146,7 +1224,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembuktian monoton secara menyeluruh sudah ditetapkan pada Bab 10; di sini teorema nilai rata-rata hanya dipakai sebagai alasan singkat, dan pembahasan tuntasnya tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menyerahkan pembahasan tuntasnya kepada Bab 10. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 kemonotonan melalui teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai kemonotonan Buku 06 Bab 3 dan menyerahkan pembahasan tuntasnya kepada Bab 10. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 kemonotonan melalui teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi tidak naik karena turunannya nol di satu titik, padahal fungsi dapat tetap naik tegas.</p>
 
@@ -1155,6 +1233,8 @@
   <details>
   <summary><h3>E. Kasus batas: ketaksamaan yang hanya berlaku pada satu sisi titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: ketaksamaan yang hanya berlaku pada satu sisi titik dengan batas syarat dan verifikasi numerik.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1162,19 +1242,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Contoh e^x ≥ 1 + x yang berlaku di semua x tetapi pembuktiannya berbeda per sisi</li>
-    <li>Contoh ln(1 + x) ≤ x yang hanya berlaku untuk x > −1</li>
+    <li>Contoh ln(1 + x) ≤ x yang hanya berlaku untuk x &gt; −1</li>
     <li>Peran titik awal selang pada arah ketaksamaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ketaksamaan satu sisi adalah ketaksamaan yang arah dan keberlakuannya bergantung pada sisi titik awal. Sebabnya, fungsi bantu hanya bernilai nol di satu titik dan arah naiknya berbeda di kedua sisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama tentukan titik awal yang menjadi tempat kesamaan, lalu periksa tanda turunan di setiap sisi, kemudian nyatakan keberlakuan ketaksamaannya per sisi, misalnya ln(1 + x) ≤ x hanya untuk x > −1 karena domainnya.</p>
+  <p>Pertama tentukan titik awal yang menjadi tempat kesamaan, lalu periksa tanda turunan di setiap sisi, kemudian nyatakan keberlakuan ketaksamaannya per sisi, misalnya ln(1 + x) ≤ x hanya untuk x &gt; −1 karena domainnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ln(1 + x) ≤ x berlaku untuk x > −1 dan kesamaannya hanya di x = 0, sedangkan e^x ≥ 1 + x berlaku untuk semua x. Latihan: tentukan selang keberlakuan sin x ≤ x dan jelaskan.</p>
+  <p>Contoh: ln(1 + x) ≤ x berlaku untuk x &gt; −1 dan kesamaannya hanya di x = 0, sedangkan e^x ≥ 1 + x berlaku untuk semua x. Latihan: tentukan selang keberlakuan sin x ≤ x dan jelaskan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penentuan selang; penggambaran daerah keberlakuannya memakai kaidah Buku 06 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 8 dan menyiapkan Bab 9. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 keberlakuan ketaksamaan per sisi.</p>
+  <p>Subbab ini menutup Bab 8 dan menyiapkan Bab 9. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 keberlakuan ketaksamaan per sisi.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan ketaksamaan tanpa selang keberlakuannya, sehingga pernyataannya menjadi salah di luar selang itu.</p>
 
@@ -1189,6 +1269,8 @@
 
   <details>
   <summary><h3>A. Pernyataan teorema nilai rata-rata Cauchy</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pernyataan teorema nilai rata-rata cauchy dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1209,7 +1291,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut pembuktian teorema; pembuktiannya memakai fungsi bantu dan menjadi bahan Buku 39, sedangkan di sini teorema dipakai sebagai alat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.4 teorema nilai rata-rata umum.</p>
+  <p>Subbab ini memakai Bab 6 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.8 aturan L'Hôpital.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4 teorema nilai rata-rata umum.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi dengan g(b) − g(a) yang mungkin nol, sehingga bentuk perbandingannya tidak terdefinisi.</p>
 
@@ -1217,6 +1299,8 @@
 
   <details>
   <summary><h3>B. Peran g′ yang tidak nol pada teorema</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji peran g′ yang tidak nol pada teorema dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1237,7 +1321,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membahas syarat itu sebagai keperluan pembagian; pembahasan formal tentang titik singular tidak diulang dari Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 syarat pada teorema nilai rata-rata umum.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4 bentuk tak tentu dan teorema nilai rata-rata umum.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 syarat pada teorema nilai rata-rata umum.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan syarat g′ tidak nol, sehingga hasil perbandingannya berupa pembagian oleh nol.</p>
 
@@ -1245,6 +1329,8 @@
 
   <details>
   <summary><h3>C. Hubungan dengan aturan bentuk tak tentu</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji hubungan dengan aturan bentuk tak tentu dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1265,7 +1351,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai aturan itu pada bentuk 0/0 dan tidak membahas bentuk ∞/∞ secara rinci; aturan L'Hôpital secara menyeluruh sudah dibahas pada Buku 03 Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bukti asal aturan yang sudah dipakai pada Buku 03. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 dasar aturan bentuk tak tentu.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bukti asal aturan yang sudah dipakai pada Buku 03. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4 bentuk tak tentu dan teorema nilai rata-rata umum.<em>Active Calculus</em> 2e (2025), §2.8 dasar aturan bentuk tak tentu.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai aturan bentuk tak tentu pada perbandingan yang bukan 0/0 atau ∞/∞, sehingga hasilnya tidak sah.</p>
 
@@ -1273,6 +1359,8 @@
 
   <details>
   <summary><h3>D. Membandingkan dua laju perubahan dengan teorema Cauchy</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membandingkan dua laju perubahan dengan teorema cauchy dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1293,7 +1381,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan laju pada besaran yang tidak sepeubah; keadaan itu memerlukan bahan buku lanjutan dan tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan tafsiran Bab 18. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.4 perbandingan laju melalui teorema Cauchy.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan tafsiran Bab 18. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.8 aturan L'Hôpital.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4 perbandingan laju melalui teorema Cauchy.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik perbandingan turunan, sehingga kesimpulan tentang besaran mana yang lebih cepat menjadi terbalik.</p>
 
@@ -1301,6 +1389,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: teorema Cauchy yang tidak dapat dipakai karena selangnya memuat titik stasioner g</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: teorema cauchy yang tidak dapat dipakai karena selangnya memuat titik stasioner g dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1321,7 +1411,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemecahan selang; pemakaian teorema pada selang tak terbatas tidak dibahas karena di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menyiapkan Bab 10. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 titik stasioner pada teorema Cauchy.</p>
+  <p>Subbab ini menutup Bab 9 dan menyiapkan Bab 10. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.4 bentuk tak tentu dan teorema nilai rata-rata umum.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 titik stasioner pada teorema Cauchy.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai teorema pada selang yang memuat titik stasioner, sehingga hasilnya bergantung pada pembagian oleh nol.</p>
 
@@ -1336,6 +1426,8 @@
 
   <details>
   <summary><h3>A. Turunan nol berarti fungsi konstan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji turunan nol berarti fungsi konstan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1356,7 +1448,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas selang yang tidak terhubung; pada selang semacam itu fungsi hanya konstan per penggal, dan keadaan itu dibahas pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai teorema nilai rata-rata Bab 6 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.2 konsekuensi teorema nilai rata-rata.</p>
+  <p>Subbab ini memakai teorema nilai rata-rata Bab 6 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 konsekuensi teorema nilai rata-rata.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi konstan pada seluruh garis bilangan dari turunan nol pada satu selang saja.</p>
 
@@ -1364,6 +1456,8 @@
 
   <details>
   <summary><h3>B. Dua fungsi dengan turunan sama berbeda oleh tetapan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji dua fungsi dengan turunan sama berbeda oleh tetapan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1384,7 +1478,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penetapan tetapan melalui dua titik yang saling bertentangan; keadaan itu hanya berarti datanya tidak konsisten dan tidak dibahas lebih jauh.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 dua antiturunan berbeda tetapan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 dua antiturunan berbeda tetapan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan dua fungsi sama karena turunannya sama, padahal keduanya masih dapat berbeda tetapan.</p>
 
@@ -1393,26 +1487,28 @@
   <details>
   <summary><h3>C. Sifat monoton dari tanda turunan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkaji sifat monoton dari tanda turunan dengan batas syarat dan verifikasi numerik.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan bahwa turunan positif pada selang menjamin fungsi naik tegas pada selang itu, lalu memakai hasilnya untuk membandingkan nilai.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bukti melalui f(b) − f(a) = f′(c)(b − a) > 0</li>
+    <li>Bukti melalui f(b) − f(a) = f′(c)(b − a) &gt; 0</li>
     <li>Kasus turunan tidak negatif dengan titik nol terpisah</li>
     <li>Contoh f(x) = x³ + x yang naik tegas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Naik tegas berarti f(b) > f(a) untuk setiap b > a pada selang. Sifat itu dijamin oleh turunan positif, dan juga oleh turunan tidak negatif yang hanya nol di titik terpisah.</p>
+  <p>Naik tegas berarti f(b) &gt; f(a) untuk setiap b &gt; a pada selang. Sifat itu dijamin oleh turunan positif, dan juga oleh turunan tidak negatif yang hanya nol di titik terpisah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa tanda turunan pada selang, lalu terapkan teorema nilai rata-rata, kemudian simpulkan arah fungsinya, misalnya f(x) = x³ + x memberi f′ = 3x² + 1 > 0 sehingga naik tegas.</p>
+  <p>Pertama periksa tanda turunan pada selang, lalu terapkan teorema nilai rata-rata, kemudian simpulkan arah fungsinya, misalnya f(x) = x³ + x memberi f′ = 3x² + 1 &gt; 0 sehingga naik tegas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: f(x) = x³ naik tegas pada seluruh garis bilangan walaupun f′(0) = 0, karena turunannya positif di semua titik lain. Latihan: buktikan x + sin x naik tegas.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang pemeriksaan kemonotonan melalui tabel tanda yang sudah dibahas pada Buku 06 Bab 3; di sini yang ditambahkan adalah pembuktiannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D serta E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §4.3 uji kemonotonan dengan turunan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D serta E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.4 teorema nilai rata-rata dan konsekuensinya.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.3 uji kemonotonan dengan turunan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi tidak naik karena turunannya nol di satu titik, padahal fungsi dapat naik tegas.</p>
 
@@ -1420,6 +1516,8 @@
 
   <details>
   <summary><h3>D. Selang yang tidak terhubung dan kesimpulan per penggal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji selang yang tidak terhubung dan kesimpulan per penggal dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1436,11 +1534,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pecah selang pada titik terlarangnya, lalu simpulkan sifat per penggal, kemudian bandingkan nilai antar penggal secara terpisah, misalnya 1/x turun pada (−∞, 0) dan pada (0, ∞) secara terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(x) = 1/x mempunyai f′ = −1/x² < 0 di kedua penggalnya, tetapi f(−1) = −1 < f(1) = 1 sehingga tidak turun pada seluruh domainnya. Latihan: periksa kesimpulan monoton untuk f(x) = 1/x².</p>
+  <p>Contoh: f(x) = 1/x mempunyai f′ = −1/x² &lt; 0 di kedua penggalnya, tetapi f(−1) = −1 &lt; f(1) = 1 sehingga tidak turun pada seluruh domainnya. Latihan: periksa kesimpulan monoton untuk f(x) = 1/x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang penggolongan titik terlarang yang sudah dibahas pada Buku 06 Bab 8; di sini penekanannya pada bentuk kesimpulan yang sah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi bahan Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.1 kesimpulan monoton per penggal.</p>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi bahan Subbab E. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.3 kemonotonan dan bentuk grafik.<em>Active Calculus</em> 2e (2025), §3.1 kesimpulan monoton per penggal.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan kesimpulan dua penggal, sehingga fungsi seperti 1/x disebut turun pada seluruh domainnya.</p>
 
@@ -1448,6 +1546,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: fungsi yang turunannya nol di tak hingga banyak titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: fungsi yang turunannya nol di tak hingga banyak titik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1468,7 +1568,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan titik nol terpisah; fungsi yang turunannya nol pada satu selang penuh justru konstan di selang itu dan tidak naik tegas.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 10 dan menegaskan bahwa titik nol turunan tidak selalu membatalkan kemonotonan. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.4 turunan nol pada titik terpisah.</p>
+  <p>Subbab ini menutup Bab 10 dan menegaskan bahwa titik nol turunan tidak selalu membatalkan kemonotonan. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.2 teorema Rolle dan nilai rata-rata.<em>Calculus Volume 1</em>, OpenStax (2016), §4.4 turunan nol pada titik terpisah.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi tidak monoton karena turunannya nol di banyak titik, padahal titik-titik itu hanya terpisah dan tidak membentuk selang.</p>
 
@@ -1483,6 +1583,8 @@
 
   <details>
   <summary><h3>A. Menyusun pendekatan kuadrat di titik sentuh</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menyusun pendekatan kuadrat di titik sentuh dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1503,7 +1605,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai orde dua; pembangunan deret umum beserta pembuktian bentuknya menjadi milik Buku 32 dan tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai turunan kedua Buku 04 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 pendekatan kuadrat.</p>
+  <p>Subbab ini memakai turunan kedua Buku 04 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 tinjauan kalkulus dan sisa Taylor.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 pendekatan kuadrat.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan pembagi 2 pada suku kuadrat, sehingga kecekungan hamirannya tidak lagi sama dengan fungsi aslinya.</p>
 
@@ -1511,6 +1613,8 @@
 
   <details>
   <summary><h3>B. Menyusun pendekatan kubik dan memeriksa keempat kesamaannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menyusun pendekatan kubik dan memeriksa keempat kesamaannya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1531,7 +1635,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai orde tiga; penambahan suku lebih tinggi menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 pendekatan kubik pada titik sentuh.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 pendekatan kubik pada titik sentuh.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan pembagi 6 pada suku kubik, sehingga turunan ketiganya tidak lagi sama di titik sentuh.</p>
 
@@ -1539,6 +1643,8 @@
 
   <details>
   <summary><h3>C. Membatasi galat pendekatan kuadrat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membatasi galat pendekatan kuadrat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1559,7 +1665,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan memakai bentuk batas ini sebagai jalan pintas; justifikasinya berasal dari teorema nilai rata-rata berulang dan bentuk sisa Taylor pada Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 batas galat pendekatan kuadrat.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab D. Sumber: Strang dan Herman,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 tinjauan kalkulus dan sisa Taylor.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 batas galat pendekatan kuadrat.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai turunan ketiga di titik sentuh sebagai M, padahal M harus batas pada seluruh selang.</p>
 
@@ -1567,6 +1673,8 @@
 
   <details>
   <summary><h3>D. Membatasi galat pendekatan kubik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membatasi galat pendekatan kubik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1587,7 +1695,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai orde tiga; bentuk sisa umum untuk sembarang orde menjadi milik Buku 32 dan tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C sebagai pembanding dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 batas galat pendekatan kubik.</p>
+  <p>Subbab ini memakai Subbab C sebagai pembanding dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 tinjauan kalkulus dan sisa Taylor.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 batas galat pendekatan kubik.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai pembagi 6 pada batas galat kubik, padahal pembaginya 24 karena turunan keempat dari (x − a)⁴ adalah 24.</p>
 
@@ -1595,6 +1703,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: batas galat yang dilampaui karena M ditetapkan terlalu kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: batas galat yang dilampaui karena m ditetapkan terlalu kecil dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1615,7 +1725,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pemeriksaan M; pemilihan selang yang lebih sempit sebagai jalan lain dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 11 dan menegaskan bahwa batas galat hanya sah bila M benar-benar batas. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 penetapan batas M pada selang.</p>
+  <p>Subbab ini menutup Bab 11 dan menegaskan bahwa batas galat hanya sah bila M benar-benar batas. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 penetapan batas M pada selang.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil M dari titik sentuh, sehingga batas galatnya terlalu kecil dan jaminannya tidak sah.</p>
 
@@ -1630,6 +1740,8 @@
 
   <details>
   <summary><h3>A. Hampiran e^x ≈ 1 + x dan batas galatnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji hampiran e^x ≈ 1 + x dan batas galatnya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1650,7 +1762,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai hampiran orde satu; hampiran kuadrat dan kubik untuk fungsi yang sama dibahas sebagai contoh pada Bab 11 dan tidak diulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 hampiran fungsi eksponensial.</p>
+  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi pola Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 hampiran fungsi eksponensial.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran e^x ≈ 1 + x untuk x besar, sehingga hasilnya menyimpang sangat jauh.</p>
 
@@ -1658,6 +1770,8 @@
 
   <details>
   <summary><h3>B. Hampiran ln(1 + x) ≈ x dan batas galatnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji hampiran ln(1 + x) ≈ x dan batas galatnya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1670,7 +1784,7 @@
     <li>Contoh ln(1,1) dengan hampiran 0,1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hampiran logaritma di sekitar nol adalah ln(1 + x) ≈ x, karena turunan ln(1 + x) di nol sama dengan 1. Hampiran ini selalu melebihkan nilai sebenarnya untuk x > 0.</p>
+  <p>Hampiran logaritma di sekitar nol adalah ln(1 + x) ≈ x, karena turunan ln(1 + x) di nol sama dengan 1. Hampiran ini selalu melebihkan nilai sebenarnya untuk x &gt; 0.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tulis hampirannya, lalu periksa tanda galat melalui fungsi bantu, kemudian batasi besarnya, misalnya |ln(1 + x) − x| ≤ x²/2 pada selang kecil.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1678,7 +1792,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai hampiran orde satu; ketaksamaan ln(1 + x) ≤ x sudah dibuktikan pada Bab 8 Subbab C dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sebagai pembanding dan menjadi pola Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 hampiran fungsi logaritma.</p>
+  <p>Subbab ini memakai Subbab A sebagai pembanding dan menjadi pola Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 hampiran fungsi logaritma.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan tanda negatif pada ln(1 + x) ketika x negatif, sehingga arah penyimpangannya terbalik.</p>
 
@@ -1686,6 +1800,8 @@
 
   <details>
   <summary><h3>C. Hampiran sin x ≈ x dan tan x ≈ x</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji hampiran sin x ≈ x dan tan x ≈ x dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1706,7 +1822,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas hampiran untuk sudut yang tidak kecil; di luar selang kecil hampiran itu tidak lagi memadai, seperti dijelaskan pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 hampiran sudut kecil.</p>
+  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 hampiran sudut kecil.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran sin x ≈ x dan tan x ≈ x secara bertukar, padahal arah penyimpangan keduanya berlawanan.</p>
 
@@ -1714,6 +1830,8 @@
 
   <details>
   <summary><h3>D. Memilih titik sentuh yang lazim untuk tiap fungsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji memilih titik sentuh yang lazim untuk tiap fungsi dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1734,7 +1852,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang tidak mempunyai titik sentuh mudah sama sekali; keadaan itu diselesaikan dengan pendekatan bertingkat dan tidak termasuk cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 pemilihan titik sentuh.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 pemilihan titik sentuh.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih titik sentuh nol untuk ln x, sehingga hampirannya tidak dapat disusun karena fungsinya tidak terdefinisi di sana.</p>
 
@@ -1742,6 +1860,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: hampiran sudut kecil yang dipakai di luar selangnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: hampiran sudut kecil yang dipakai di luar selangnya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1762,7 +1882,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penetapan batas melalui hitungan; jaminan formalnya memakai batas galat Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 12 dan menyiapkan Bab 13. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 batas pemakaian hampiran sudut kecil.</p>
+  <p>Subbab ini menutup Bab 12 dan menyiapkan Bab 13. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 batas pemakaian hampiran sudut kecil.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran sudut kecil pada sudut satu radian penuh, sehingga hasilnya menyimpang lebih dari 15%.</p>
 
@@ -1777,6 +1897,8 @@
 
   <details>
   <summary><h3>A. Menetapkan keberadaan akar melalui perubahan tanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menetapkan keberadaan akar melalui perubahan tanda dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1797,7 +1919,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas teorema nilai antara secara formal; penggunaannya di sini hanya sebagai alasan keberadaan akar, dan pembuktiannya menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.5 keberadaan akar melalui perubahan tanda.</p>
+  <p>Subbab ini memakai kekontinuan Buku 03 Bab 9 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §2.1 metode bagi dua.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 keberadaan akar melalui perubahan tanda.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan akar hanya ada satu karena tandanya berubah sekali, padahal perubahan tanda hanya menjamin paling sedikit satu akar.</p>
 
@@ -1805,6 +1927,8 @@
 
   <details>
   <summary><h3>B. Menaksir akar melalui hampiran linear</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menaksir akar melalui hampiran linear dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1825,7 +1949,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai satu dan dua langkah perbaikan; metode Newton secara menyeluruh sudah dibahas pada Buku 05 Bab 17 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 penaksiran akar dengan hampiran linear.</p>
+  <p>Subbab ini memakai hampiran linear Bab 2 dan menjadi bahan Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.8 metode Newton.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 penaksiran akar dengan hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran linear di titik yang jauh dari akar, sehingga taksirannya tidak membaik.</p>
 
@@ -1833,6 +1957,8 @@
 
   <details>
   <summary><h3>C. Membatasi galat taksiran akar</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membatasi galat taksiran akar dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1853,7 +1979,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai perbandingan sederhana; analisis galat yang lebih teliti memakai teorema nilai rata-rata pada Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §2.3 batas galat taksiran akar.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi bahan Subbab D. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.9 metode Newton.<em>Numerical Analysis</em> 10e, Cengage (2016), §2.3 batas galat taksiran akar.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi galat nilai dengan kemiringan di titik awal, padahal yang dipakai adalah kemiringan di sekitar akar.</p>
 
@@ -1861,6 +1987,8 @@
 
   <details>
   <summary><h3>D. Menyempitkan selang sampai ketelitian yang diminta</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menyempitkan selang sampai ketelitian yang diminta dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1881,7 +2009,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai pembagian dua sederhana; metode lain sudah dibahas pada Buku 05 Bab 17 dan tidak diulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan C dan menjadi bahan Subbab E. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 penyempitan selang akar.</p>
+  <p>Subbab ini memakai Subbab A dan C dan menjadi bahan Subbab E. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.9 metode Newton.<em>Numerical Analysis</em> 10e, Cengage (2016), §2.1 penyempitan selang akar.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan akar dengan enam angka setelah penyempitan hanya sampai lebar 0,1, sehingga angkanya melebihi ketelitian yang dicapai.</p>
 
@@ -1889,6 +2017,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: akar ganda yang tidak mengubah tanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: akar ganda yang tidak mengubah tanda dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1909,7 +2039,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pengenalan keadaan itu; penggolongan multiplisitas secara umum sudah dibahas pada Buku 06 Bab 2 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menjadi peringatan agar keberadaan akar tidak hanya diperiksa dari tanda. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §2.5 akar ganda dan perubahan tanda.</p>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan agar keberadaan akar tidak hanya diperiksa dari tanda. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §2.1 metode bagi dua.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §2.5 akar ganda dan perubahan tanda.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan tidak ada akar karena tandanya tidak berubah, padahal akar ganda tetap ada di titik sentuh sumbu.</p>
 
@@ -1924,6 +2054,8 @@
 
   <details>
   <summary><h3>A. Galat pembulatan pada satu operasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji galat pembulatan pada satu operasi dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1944,7 +2076,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas representasi bilangan di dalam komputer; yang dibahas hanya pembulatan pada hitungan tangan dan lembar hitung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A Bab 1 dan menjadi dasar Subbab B sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 galat pembulatan.</p>
+  <p>Subbab ini memakai Subbab A Bab 1 dan menjadi dasar Subbab B sampai E. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat pembulatan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap pembulatan tidak menimbulkan galat karena angkanya tampak rapi, padahal setiap pembulatan menyimpan selisih.</p>
 
@@ -1952,6 +2084,8 @@
 
   <details>
   <summary><h3>B. Propagasi galat pada penjumlahan dan pengurangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji propagasi galat pada penjumlahan dan pengurangan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1972,7 +2106,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai aturan jumlah batas; pembahasan galat dalam arti statistika tidak dipakai karena di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 propagasi galat pada penjumlahan.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C serta D. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 propagasi galat pada penjumlahan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap pengurangan tidak menambah galat karena angkanya lebih kecil, padahal galat relatifnya justru membesar.</p>
 
@@ -1980,6 +2114,8 @@
 
   <details>
   <summary><h3>C. Propagasi galat pada perkalian dan pembagian</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji propagasi galat pada perkalian dan pembagian dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2000,7 +2136,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas korelasi antar-masukan; seluruh masukan dianggap bebas sehingga batasnya dijumlahkan langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B sebagai pembanding dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 galat relatif pada perkalian.</p>
+  <p>Subbab ini memakai Subbab B sebagai pembanding dan menjadi bahan Subbab D. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat pembulatan dan aritmetika komputer.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 galat relatif pada perkalian.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan galat absolut pada perkalian, sehingga batas galat hasilnya terlalu kecil.</p>
 
@@ -2008,6 +2144,8 @@
 
   <details>
   <summary><h3>D. Propagasi galat melalui fungsi: diferensial sebagai alat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji propagasi galat melalui fungsi: diferensial sebagai alat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2028,7 +2166,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai turunan pertama; galat orde lebih tinggi diabaikan dan pengabaian itu sah selama galat masukannya kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai diferensial Bab 2 Subbab B dan menjadi bahan Subbab E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 propagasi galat melalui diferensial.</p>
+  <p>Subbab ini memakai diferensial Bab 2 Subbab B dan menjadi bahan Subbab E. Sumber: Strang dan Herman,  Pembanding: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat pembulatan dan aritmetika komputer.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 propagasi galat melalui diferensial.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan galat masukan dengan fungsi itu sendiri, bukan dengan turunannya, sehingga taksiran galatnya salah besar.</p>
 
@@ -2036,6 +2174,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: galat yang saling membatalkan dan galat yang saling memperkuat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: galat yang saling membatalkan dan galat yang saling memperkuat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2056,7 +2196,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pembedaan batas dan galat sebenarnya; penanganan galat secara statistika tidak dibahas karena di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menegaskan bahwa batas galat selalu bersifat konservatif. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 pembatalan galat dan batas terburuk.</p>
+  <p>Subbab ini menutup Bab 14 dan menegaskan bahwa batas galat selalu bersifat konservatif. Sumber: Burden, Faires, dan Burden,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 pembatalan galat dan batas terburuk.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan batas galat salah karena hasil sebenarnya lebih teliti, padahal batas itu memang disusun untuk kasus terburuk.</p>
 
@@ -2071,6 +2211,8 @@
 
   <details>
   <summary><h3>A. Pola suku demi suku dari linear ke orde tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji pola suku demi suku dari linear ke orde tinggi dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2091,7 +2233,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membangun teorema Taylor beserta syarat kekonvergenannya; kedua hal itu menjadi milik Buku 32 Bab 7 dan tidak diulang di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai pendekatan kuadrat dan kubik Bab 11 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 pendahuluan deret Taylor.</p>
+  <p>Subbab ini memakai pendekatan kuadrat dan kubik Bab 11 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §6.3 deret Taylor dan sisa.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §11.10 pendahuluan deret Taylor.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan pembagi faktorial pada suku orde tinggi, sehingga penjumlahannya menyimpang jauh.</p>
 
@@ -2099,6 +2241,8 @@
 
   <details>
   <summary><h3>B. Membaca pola deret dari fungsi yang sudah dikenal</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membaca pola deret dari fungsi yang sudah dikenal dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2119,7 +2263,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membaca pola, tidak membuktikan bahwa penjumlahannya sama dengan fungsinya; pembuktian itu menjadi milik Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §6.3 pola deret fungsi dasar.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §11.10 deret Taylor dan Maclaurin.<em>Calculus Volume 2</em>, OpenStax (2016), §6.3 pola deret fungsi dasar.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap pola yang terlihat pada empat suku berlaku selamanya tanpa memeriksa turunan berikutnya, sehingga tanda atau pangkatnya keliru.</p>
 
@@ -2127,6 +2271,8 @@
 
   <details>
   <summary><h3>C. Membandingkan hampiran linear, kuadrat, dan deret pada satu titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membandingkan hampiran linear, kuadrat, dan deret pada satu titik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2147,7 +2293,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan banyak suku yang diperlukan untuk mencapai ketelitian tertentu; penentuan itu memakai bentuk sisa Taylor yang menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 11 Subbab A dan B serta Subbab A bab ini, lalu menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 perbandingan tingkat hampiran.</p>
+  <p>Subbab ini memakai Bab 11 Subbab A dan B serta Subbab A bab ini, lalu menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §11.10 deret Taylor dan Maclaurin.<em>Active Calculus</em> 2e (2025), §1.8 perbandingan tingkat hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan penambahan suku tidak berguna karena perbaikan pada suku akhir kecil, padahal justru perbaikan itulah yang menurunkan galat.</p>
 
@@ -2155,6 +2301,8 @@
 
   <details>
   <summary><h3>D. Menyatakan arah pengembangan tanpa mengklaim teoremanya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menyatakan arah pengembangan tanpa mengklaim teoremanya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2175,7 +2323,7 @@
   <h4>Batas Cakupan</h4>
   <p>Teorema Taylor beserta bentuk sisanya, syarat kekonvergenan, dan deret pangkat secara umum menjadi milik Buku 32 Bab 7, sedangkan operasi pada deret menjadi milik Buku 31; keduanya tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup isi bab ini. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 batas antara hampiran dan deret.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi penutup isi bab ini. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §6.3 deret Taylor dan sisa.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §11.10 batas antara hampiran dan deret.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan deret tak hingga sama dengan fungsinya hanya dari beberapa suku yang cocok, padahal kesamaan itu menuntut pembuktian kekonvergenan.</p>
 
@@ -2183,6 +2331,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: pola deret yang berhenti karena turunan menjadi nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: pola deret yang berhenti karena turunan menjadi nol dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2203,7 +2353,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada polinomial; fungsi yang deretnya berhenti karena sebab lain tidak dibahas karena memerlukan alat Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 15 dan menegaskan bahwa deret Taylor adalah kelanjutan pola, bukan rumus baru. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §6.3 deret berhingga pada polinomial.</p>
+  <p>Subbab ini menutup Bab 15 dan menegaskan bahwa deret Taylor adalah kelanjutan pola, bukan rumus baru. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §11.10 deret Taylor dan Maclaurin.<em>Calculus Volume 2</em>, OpenStax (2016), §6.3 deret berhingga pada polinomial.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan deret polinomial salah karena banyak sukunya nol, padahal nol itu memang bagian dari polanya.</p>
 
@@ -2218,6 +2368,8 @@
 
   <details>
   <summary><h3>A. Membedakan keabsahan hampiran dari ketelitiannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membedakan keabsahan hampiran dari ketelitiannya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2238,7 +2390,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membedakan kedua penilaian itu; pembahasan bentuk kurva di titik belok sudah ada pada Buku 06 Bab 4 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi kerangka Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 keterbatasan hampiran linear.</p>
+  <p>Subbab ini memakai Bab 2 Subbab E dan menjadi kerangka Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 keterbatasan hampiran linear.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan hampiran tidak sah karena galatnya besar, padahal yang gagal hanyalah target ketelitiannya.</p>
 
@@ -2246,6 +2398,8 @@
 
   <details>
   <summary><h3>B. Titik datar: hampiran linear tidak memberi arah perubahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji titik datar: hampiran linear tidak memberi arah perubahan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2260,13 +2414,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik datar adalah titik dengan f′ = 0, sehingga hampiran linearnya berupa tetapan. Pada keadaan itu arah perubahan tidak terbaca dari hampiran linear, tetapi dapat dibaca dari turunan kedua atau dari bentuk kurvanya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung f′, lalu periksa apakah nol di titik sentuh, kemudian periksa f″ untuk menetapkan arah, misalnya x² di 0 memberi L(x) = 0 dengan f″ = 2 > 0 sehingga kurvanya naik di kedua sisi.</p>
+  <p>Pertama hitung f′, lalu periksa apakah nol di titik sentuh, kemudian periksa f″ untuk menetapkan arah, misalnya x² di 0 memberi L(x) = 0 dengan f″ = 2 &gt; 0 sehingga kurvanya naik di kedua sisi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: x² di a = 0 memberi hampiran 0 dan galat x², sedangkan x³ di a = 0 memberi hampiran 0 dan fungsi yang naik di kedua sisi dengan titik belok. Latihan: tentukan hampiran linear x⁴ di a = 0 dan jelaskan bentuk galatnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntun pembaca ke hampiran kuadrat secara rinci; hampiran itu sudah dibahas pada Bab 11 dan hanya disebut sebagai jalan keluar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §2.7 hampiran linear di titik stasioner.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi bahan Subbab C. Sumber: Boelkins, Austin, dan Schlicker,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Active Calculus</em> 2e (2025), §1.8 hampiran linear di titik stasioner.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi tidak berubah karena hampirannya tetapan, padahal fungsinya berubah dengan orde lebih tinggi.</p>
 
@@ -2274,6 +2428,8 @@
 
   <details>
   <summary><h3>C. Radius pemakaian hampiran dan cara menetapkannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji radius pemakaian hampiran dan cara menetapkannya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2294,7 +2450,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai batas galat orde dua; penentuan radius untuk hampiran orde tinggi memakai Bab 11 dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai batas galat Bab 3 Subbab B dan menjadi hasil utama bab ini. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 radius pemakaian hampiran.</p>
+  <p>Subbab ini memakai batas galat Bab 3 Subbab B dan menjadi hasil utama bab ini. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 radius pemakaian hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan radius dari selisih yang tampak kecil pada gambar, padahal radius harus berasal dari target akurasi yang dinyatakan.</p>
 
@@ -2302,6 +2458,8 @@
 
   <details>
   <summary><h3>D. Target akurasi, galat relatif, dan pemilihan ukuran galat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji target akurasi, galat relatif, dan pemilihan ukuran galat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2322,7 +2480,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas target akurasi statistika; yang dipakai hanya ukuran galat absolut dan relatif seperti pada Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 ukuran galat pada hampiran.</p>
+  <p>Subbab ini memakai Bab 1 Subbab A dan menjadi bahan Subbab E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 ukuran galat pada hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai galat absolut untuk besaran kecil, sehingga hampiran yang sebenarnya sangat teliti dinilai buruk.</p>
 
@@ -2330,6 +2488,8 @@
 
   <details>
   <summary><h3>E. Kasus batas: hampiran linear pada fungsi dengan turunan tak terbatas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: hampiran linear pada fungsi dengan turunan tak terbatas dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2350,7 +2510,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penggeseran titik sentuh; hampiran berorde pecahan tidak dibahas karena berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 16 dan menegaskan bahwa keabsahan hampiran menuntut keberadaan turunan yang berhingga. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 hampiran di titik dengan turunan tak terbatas.</p>
+  <p>Subbab ini menutup Bab 16 dan menegaskan bahwa keabsahan hampiran menuntut keberadaan turunan yang berhingga. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 hampiran di titik dengan turunan tak terbatas.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa menyusun hampiran linear di titik dengan turunan tak terbatas, sehingga kemiringannya ditulis sebagai bilangan besar yang tidak bermakna.</p>
 
@@ -2365,6 +2525,8 @@
 
   <details>
   <summary><h3>A. Menulis batas galat sebagai galat yang pasti terjadi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menulis batas galat sebagai galat yang pasti terjadi dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2385,7 +2547,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menyangkut penulisan; perhitungan batas dan galatnya sendiri sudah dibahas pada Bab 3 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi butir pertama daftar periksa Subbab E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.2 penulisan batas galat.</p>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi butir pertama daftar periksa Subbab E. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 penulisan batas galat.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan batas sebagai galat yang pasti terjadi, sehingga laporan tampak memberi jaminan yang sebenarnya tidak ada.</p>
 
@@ -2393,6 +2555,8 @@
 
   <details>
   <summary><h3>B. Mencampur dx dengan Δx dan dy dengan Δy</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji mencampur dx dengan δx dan dy dengan δy dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2413,7 +2577,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas dx sebagai bentuk diferensial dalam integral; pemakaian itu berada di buku lanjutan dan tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab B dan menjadi butir kedua daftar periksa Subbab E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 perbedaan diferensial dan selisih terhingga.</p>
+  <p>Subbab ini memakai Bab 2 Subbab B dan menjadi butir kedua daftar periksa Subbab E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 perbedaan diferensial dan selisih terhingga.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan Δy sebagai dy pada hasil pengukuran, sehingga selisih hampiran dan kenyataan tidak pernah terlihat.</p>
 
@@ -2421,6 +2585,8 @@
 
   <details>
   <summary><h3>C. Kesalahan tanda pada galat dan pada batas galat</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kesalahan tanda pada galat dan pada batas galat dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2441,7 +2607,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang sifat nilai mutlak yang sudah dibahas pada Buku 01 Bab 3; yang ditekankan hanya pemakaiannya pada penulisan galat.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi butir ketiga daftar periksa Subbab E. Sumber: Strang dan Herman, *Calculus Volume 1*, OpenStax (2016), §4.2 penulisan galat bertanda dan tak bertanda.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi butir ketiga daftar periksa Subbab E. Sumber: Strang dan Herman,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Calculus Volume 1</em>, OpenStax (2016), §4.2 penulisan galat bertanda dan tak bertanda.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan batas galat negatif, sehingga pernyataannya tidak lagi menyatakan jaminan apa pun.</p>
 
@@ -2449,6 +2615,8 @@
 
   <details>
   <summary><h3>D. Menulis notasi orde galat secara berlebihan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menulis notasi orde galat secara berlebihan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2469,7 +2637,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menyangkut ketepatan penulisan; penurunan orde galat sudah dibahas pada Bab 4 dan tidak diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab D dan Bab 4 Subbab B, lalu menjadi butir keempat daftar periksa Subbab E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 pemakaian notasi orde.</p>
+  <p>Subbab ini memakai Bab 1 Subbab D dan Bab 4 Subbab B, lalu menjadi butir keempat daftar periksa Subbab E. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 pemakaian notasi orde.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai notasi orde sebagai pengganti angka, sehingga laporan tidak memuat jaminan yang dapat diperiksa.</p>
 
@@ -2477,6 +2645,8 @@
 
   <details>
   <summary><h3>E. Daftar periksa dan latihan memperbaiki laporan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji daftar periksa dan latihan memperbaiki laporan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2497,7 +2667,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berbatas pada penulisan laporan hampiran; kesalahan hitungan itu sendiri diperiksa melalui langkah-langkah pada Bab 3 sampai Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menjadi bekal pemeriksaan Bab 18 serta Bab 19. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 pemeriksaan penulisan hasil hampiran.</p>
+  <p>Subbab ini menutup Bab 17 dan menjadi bekal pemeriksaan Bab 18 serta Bab 19. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 pemeriksaan penulisan hasil hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan daftar periksa secara lisan tanpa menuliskannya, sehingga butir yang terlewat tidak pernah ketahuan.</p>
 
@@ -2512,6 +2682,8 @@
 
   <details>
   <summary><h3>A. Peta alat: hampiran, batas galat, ketaksamaan, dan teorema</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji peta alat: hampiran, batas galat, ketaksamaan, dan teorema dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2532,7 +2704,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang rincian setiap alat; peta ini hanya menunjukkan tempatnya, dan rinciannya tetap berada pada bab masing-masing.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 2 sampai Bab 11 dan menjadi kerangka Subbab B sampai E. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), Bab 1 peta alat aproksimasi dan analisis galat.</p>
+  <p>Subbab ini merangkum Bab 2 sampai Bab 11 dan menjadi kerangka Subbab B sampai E. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), Bab 1 peta alat aproksimasi dan analisis galat.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hampiran untuk menjawab pertanyaan tentang jaminan, sehingga hasilnya berupa angka tanpa batas kesalahan.</p>
 
@@ -2540,6 +2712,8 @@
 
   <details>
   <summary><h3>B. Alur kerja lengkap satu soal hampiran</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji alur kerja lengkap satu soal hampiran dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2560,7 +2734,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah langkah lain; alur ini sudah mencakup kelima langkah yang dituntut buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi contoh baku Subbab C sampai E. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 alur kerja hampiran.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi contoh baku Subbab C sampai E. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 alur kerja hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti pada langkah kedua, sehingga hasilnya berupa angka tanpa keterangan ketelitian maupun batasnya.</p>
 
@@ -2568,6 +2742,8 @@
 
   <details>
   <summary><h3>C. Alur kerja lengkap satu soal pembuktian</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji alur kerja lengkap satu soal pembuktian dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2588,7 +2764,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berbatas pada ketaksamaan satu fungsi bantu; soal yang menuntut lebih dari satu fungsi bantu dikerjakan bertahap dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi contoh baku Subbab D. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 alur pembuktian ketaksamaan.</p>
+  <p>Subbab ini memakai Bab 8 Subbab A dan menjadi contoh baku Subbab D. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 alur pembuktian ketaksamaan.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan ketaksamaan tanpa menyebut selangnya, sehingga pernyataannya salah di luar selang itu.</p>
 
@@ -2596,6 +2772,8 @@
 
   <details>
   <summary><h3>D. Memilih antara menghampiri, menjamin, dan membuktikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji memilih antara menghampiri, menjamin, dan membuktikan dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2616,7 +2794,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas soal yang menuntut ketiga sikap sekaligus; soal semacam itu dikerjakan bertahap dan tidak ditambah di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan daftar keputusan Subbab E. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 1 perbedaan taksiran, jaminan, dan bukti.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi bahan daftar keputusan Subbab E. Sumber: Nocedal dan Wright,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Optimization</em> 2e, Springer (2006), Bab 1 perbedaan taksiran, jaminan, dan bukti.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjawab soal pembuktian dengan satu contoh angka, sehingga pernyataannya tidak berlaku umum.</p>
 
@@ -2624,6 +2802,8 @@
 
   <details>
   <summary><h3>E. Daftar keputusan dan pemeriksaan akhir</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji daftar keputusan dan pemeriksaan akhir dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2644,7 +2824,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah butir lain; keenam butir itu sudah mencakup seluruh keputusan yang dibahas pada buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 18 dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, *Active Calculus* 2e (2025), §3.4 pemeriksaan akhir pekerjaan analisis.</p>
+  <p>Subbab ini menutup Bab 18 dan menjadi bekal Bab 19. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.1 pemeriksaan akhir pekerjaan analisis.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewati butir target akurasi, sehingga hasil akhirnya tidak dapat dinilai memadai atau tidak.</p>
 
@@ -2652,6 +2832,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: soal yang tidak dapat dijawab oleh alat mana pun dalam buku ini</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: soal yang tidak dapat dijawab oleh alat mana pun dalam buku ini dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2672,7 +2854,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pengarahan; isi buku tujuan tidak dijelaskan di sini karena menjadi cakupan buku itu sendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 18 dan menegaskan batas cakupan yang sudah dinyatakan pada awal buku. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §11.10 batas antara hampiran bertingkat dan teorema Taylor.</p>
+  <p>Subbab ini menutup Bab 18 dan menegaskan batas cakupan yang sudah dinyatakan pada awal buku. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §11.10 batas antara hampiran bertingkat dan teorema Taylor.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan alat dari buku ini pada soal yang menuntutnya lebih, sehingga hasilnya berupa bukti yang tidak lengkap.</p>
 
@@ -2687,6 +2869,8 @@
 
   <details>
   <summary><h3>A. Spesifikasi kasus dan acuan analitik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji spesifikasi kasus dan acuan analitik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2707,7 +2891,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menetapkan spesifikasi; perhitungan acuan dengan perangkat tidak dibahas karena bukan inti persoalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai daftar keputusan Bab 18 Subbab E dan menjadi dasar Subbab B sampai F. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 acuan analitik dan verifikasi.</p>
+  <p>Subbab ini memakai daftar keputusan Bab 18 Subbab E dan menjadi dasar Subbab B sampai F. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 acuan analitik dan verifikasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih acuan dari hampiran yang sedang diuji, sehingga pemeriksaan menjadi berputar.</p>
 
@@ -2715,6 +2899,8 @@
 
   <details>
   <summary><h3>B. Membandingkan tingkat aproksimasi pada satu titik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji membandingkan tingkat aproksimasi pada satu titik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2735,7 +2921,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membandingkan tingkat satu sampai tiga; tingkat lebih tinggi menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 11 Subbab A dan B serta Subbab A bab ini, lalu menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 perbandingan tingkat hampiran.</p>
+  <p>Subbab ini memakai Bab 11 Subbab A dan B serta Subbab A bab ini, lalu menjadi bahan Subbab C. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 perbandingan tingkat hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih tingkat tertinggi tanpa alasan, padahal tingkat yang lebih rendah sudah memenuhi target.</p>
 
@@ -2743,6 +2929,8 @@
 
   <details>
   <summary><h3>C. Menetapkan radius pemakaian untuk target yang dipilih</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji menetapkan radius pemakaian untuk target yang dipilih dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2763,7 +2951,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai batas galat tingkat tiga; penetapan radius untuk orde lebih tinggi memakai pola yang sama dengan bentuk sisa Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 16 Subbab C dan menjadi bahan keputusan Subbab D. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 radius pemakaian pada target akurasi.</p>
+  <p>Subbab ini memakai Bab 16 Subbab C dan menjadi bahan keputusan Subbab D. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 radius pemakaian pada target akurasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan radius dari galat sebenarnya di satu titik, sehingga radiusnya terlalu kecil atau terlalu besar.</p>
 
@@ -2771,6 +2959,8 @@
 
   <details>
   <summary><h3>D. Memilih pilihan paling efisien beserta alasannya</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji memilih pilihan paling efisien beserta alasannya dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2791,7 +2981,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas biaya hitung perangkat secara rinci; biaya diukur dari banyaknya turunan yang harus dihitung, bukan dari waktu komputasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan C dan menjadi keputusan akhir kasus. Sumber: Nocedal dan Wright, *Numerical Optimization* 2e, Springer (2006), Bab 1 pertimbangan efisiensi pada aproksimasi.</p>
+  <p>Subbab ini memakai Subbab B dan C dan menjadi keputusan akhir kasus. Sumber: Nocedal dan Wright,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Numerical Optimization</em> 2e, Springer (2006), Bab 1 pertimbangan efisiensi pada aproksimasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih tingkat tertinggi karena dianggap selalu lebih akurat, padahal targetnya sudah terpenuhi pada tingkat lebih rendah.</p>
 
@@ -2799,6 +2989,8 @@
 
   <details>
   <summary><h3>E. Memverifikasi hasil terhadap acuan analitik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji memverifikasi hasil terhadap acuan analitik dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2819,7 +3011,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya memakai perbandingan langsung dengan acuan; analisis galat yang lebih rinci sudah dibahas pada Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab D dan menjadi bahan Subbab F. Sumber: Stewart, Clegg, dan Watson, *Calculus: Early Transcendentals* 9e, Cengage (2021), §3.10 verifikasi hasil hampiran.</p>
+  <p>Subbab ini memakai Subbab D dan menjadi bahan Subbab F. Sumber: Stewart, Clegg, dan Watson,  Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2 aproksimasi linear dan diferensial.<em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 verifikasi hasil hampiran.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyatakan batas galat lebih kecil daripada galat sebenarnya, sehingga jaminannya tidak sah.</p>
 
@@ -2827,6 +3019,8 @@
 
   <details>
   <summary><h3>F. Kasus batas: target yang tidak dapat dicapai dengan tingkat tiga</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengkaji kasus batas: target yang tidak dapat dicapai dengan tingkat tiga dengan batas syarat dan verifikasi numerik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2847,7 +3041,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada pengarahan; penambahan tingkat secara umum menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup buku dengan keputusan yang jujur tentang batas alat yang dibangun. Sumber: Burden, Faires, dan Burden, *Numerical Analysis* 10e, Cengage (2016), §1.3 batas ketelitian metode aproksimasi.</p>
+  <p>Subbab ini menutup buku dengan keputusan yang jujur tentang batas alat yang dibangun. Sumber: Burden, Faires, dan Burden,  Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 aproksimasi linear dan diferensial.<em>Numerical Analysis</em> 10e, Cengage (2016), §1.3 batas ketelitian metode aproksimasi.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan tingkat tiga untuk target yang jauh lebih kecil, sehingga laporan menjanjikan ketelitian yang tidak dicapai.</p>
 
