@@ -1085,7 +1085,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Syarat antiturunan kontinu pada selang tertutup</li>
-    <li>Contoh 1/x² pada [−1, 1]</li>
+    <li>Contoh 1/(x − 1)² pada [0, 2]</li>
     <li>Tindakan: pecah selang atau tandai sebagai tak wajar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1437,7 +1437,7 @@
   <ul>
     <li>Rute satu: ganti batas, selesai dalam peubah baru</li>
     <li>Rute dua: kembali ke peubah asal, pakai batas asli</li>
-    <li>Contoh ∫₀¹ 3x²(x³ + 1)² dx</li>
+    <li>Contoh ∫₀¹ 2x(x² + 1)³ dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kedua rute sah karena keduanya menghitung bilangan yang sama. Yang tidak sah adalah campuran keduanya, yaitu integran dalam peubah baru dengan batas dalam peubah asal.</p>
@@ -1448,7 +1448,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memerlukan penyesuaian faktor; bentuk itu menjadi bahan Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Buku 09 Bab 15 dan menjadi inti bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 substitusi pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
+  <p>Subbab ini memakai Buku 09 Bab 15 dan menjadi inti bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 substitusi pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur kedua rute, sehingga lambang integral tidak lagi konsisten dan hasilnya salah.</p>
 
@@ -1532,13 +1532,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pemilihan rute bergantung pada bentuk soal. Rute ganti batas lebih cepat bila batas barunya sederhana, sedangkan rute kembali ke x lebih jelas bila antiturunannya mudah dinyatakan dalam peubah asal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama perkirakan bentuk batas baru, lalu perkirakan bentuk antiturunannya, kemudian pilih rute yang lebih sedikit langkahnya, misalnya batas menjadi 1 dan 2.</p>
+  <p>Pertama perkirakan bentuk batas baru, lalu perkirakan bentuk antiturunannya, kemudian pilih rute yang lebih sedikit langkahnya, misalnya batas menjadi 0 dan 1 pada u = sin x.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk ∫₀^{π/2} cos x · sin² x dx, substitusi u = sin x mengubah batas x = 0, π/2 menjadi u = 0, 1 sehingga langsung diperoleh ∫₀¹ u² du = [u³/3]₀¹ = 1/3 tanpa kembali ke peubah x. Latihan: pilih rute ganti batas untuk menghitung ∫₁² 2x√(x² − 1) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi patokan mutlak; pilihan bergantung pada kebiasaan pengerjanya juga.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan keputusan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pemilihan rute. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan keputusan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pemilihan rute. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih rute yang lebih panjang pada soal dengan batas sederhana, sehingga pekerjaan bertambah tanpa manfaat.</p>
 
@@ -1635,7 +1635,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang bukan ganjil maupun genap; fungsi semacam itu dihitung langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pola penghematan kerja. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 integran genap. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pola penghematan kerja. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 integran genap. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggandakan integral pada selang sembarang, padahal sifat itu hanya berlaku pada selang simetris.</p>
 
@@ -1665,7 +1665,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai mutlak yang membungkus fungsi bertanda campuran; fungsi semacam itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 12. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.3 nilai mutlak pada integral tentu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 12. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.3 nilai mutlak pada integral tentu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan integral nol karena integrannya ganjil, padahal nilai mutlaknya membuatnya genap.</p>
 
@@ -1695,7 +1695,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan pada integran yang tidak simetris; integran semacam itu diperiksa melalui apitan pada Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan cepat. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2 pemeriksaan melalui simetri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan cepat. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2 pemeriksaan melalui simetri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan pemeriksaan tanda, sehingga hasil yang mustahil tetap dilaporkan.</p>
 
@@ -2106,7 +2106,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak pada dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pasangan pembandingnya. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 jarak dan perpindahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pasangan pembandingnya. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 jarak dan perpindahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap jarak tempuh sama dengan perpindahan, sehingga gerak yang berbalik arah tidak terhitung.</p>
 
@@ -2758,7 +2758,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penilaian langsung pada selang yang memuat titik tak kontinu memberi hasil menyesatkan. Pemecahan selang atau penanganan sebagai integral tak wajar adalah perbaikannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama cari titik tak kontinu, lalu periksa apakah titik itu di dalam selang, kemudian pecah atau tandai tak wajar, misalnya 1/x² di nol.</p>
+  <p>Pertama cari titik tak kontinu, lalu periksa apakah titik itu di dalam selang, kemudian pecah atau tandai tak wajar, misalnya 1/(x − 1)² di x = 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: penilaian ∫₀² 1/(x − 1)² dx secara langsung menghasilkan [−1/(x − 1)]₀² = −1 − 1 = −2, padahal integrannya selalu positif dan tak terbatas di x = 1 sehingga hasil negatif itu pasti salah. Latihan: periksa mengapa ∫₋₁¹ (1/x³) dx tidak boleh dinilai langsung dengan [−1/(2x²)]₋₁¹.</p>
   <h4>Batas Cakupan</h4>
@@ -2783,7 +2783,7 @@
   <ul>
     <li>Gejala: integran dalam u dengan batas dalam x</li>
     <li>Dua perbaikan yang sah</li>
-    <li>Contoh ∫₀¹ 2x(x² + 1)³ dx</li>
+    <li>Contoh ∫₀¹ 3x²(x³ + 1)² dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mencampur batas lama dengan peubah baru menghasilkan bilangan yang salah walaupun antiturunannya benar. Perbaikannya adalah memilih satu rute dan menyelesaikannya.</p>
@@ -3254,11 +3254,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa daftar kemampuan, lalu tandai yang belum mantap, kemudian kerjakan latihan tambahan pada topik itu, misalnya menilai integral dengan substitusi tanpa bantuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji kesiapan dengan menilai ∫₀¹ 2xe^{x²} dx melalui u = x² menjadi [eᵘ]₀¹ = e − 1 ≈ 1,7183, lalu membandingkannya dengan aturan trapesium T₂ = 0,5·(0/2 + e^{0,25} + e) ≈ 2,0012. Latihan: nilai ∫₀¹ 3x²e^{x³} dx dan bandingkan dengan T₂.</p>
+  <p>Contoh: uji kesiapan dengan menilai ∫₀¹ 2xe^{x²} dx melalui u = x² menjadi [eᵘ]₀¹ = e − 1 ≈ 1,7183, lalu membandingkannya dengan aturan trapesium T₂ = 0,5·(0/2 + e^{0,25} + (2e)/2) ≈ 2,0012. Latihan: nilai ∫₀¹ 3x²e^{x³} dx dan bandingkan dengan T₂.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi ujian akhir; penilaian dilakukan melalui latihan mandiri dan pemeriksaan diri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Buku 10 dan menyerahkan pembaca ke Buku 11 sampai Buku 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), penutup Bab 5. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2.</p>
+  <p>Subbab ini menutup Buku 10 dan menyerahkan pembaca ke Buku 11 sampai Buku 14. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), penutup Bab 5. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5 dan §3.6.</p>
   <h4>Kesalahan umum</h4>
   <p>Merasa siap karena pernah membaca, padahal belum pernah menilai integral dengan substitusi tanpa contoh.</p>
 
