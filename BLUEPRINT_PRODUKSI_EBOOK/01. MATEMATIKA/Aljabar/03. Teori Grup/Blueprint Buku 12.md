@@ -63,7 +63,7 @@
   <p>Kamus notasi ini tidak membuktikan bahwa suatu himpunan dengan operasi tertentu merupakan grup. Invers perkalian hanya dibahas untuk unsur yang memiliki invers dalam himpunan dan terhadap operasi perkalian yang dimaksud.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penetapan operasi dan domain pada subbab A diperlukan sebelum identitas dan invers ditentukan. Pembedaan notasi ini menyiapkan pembahasan identitas dan invers pada Bab 3 serta aksioma grup pada Bab 5; aritmetika bilangan tidak dikembangkan sebagai teori baru. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Penetapan operasi dan domain pada subbab A diperlukan sebelum identitas dan invers ditentukan. Pembedaan notasi ini menyiapkan pembahasan identitas dan invers pada Bab 3 serta aksioma grup pada Bab 5; aritmetika bilangan tidak dikembangkan sebagai teori baru. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -153,11 +153,12 @@
   <p>Contoh menggunakan tiga kelas residu dan pemeriksaan ketertutupan atas sembilan pasangan. Pencacahan lengkap pada himpunan berhingga tidak dengan sendirinya membuktikan sifat yang sama untuk himpunan tak berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pemeriksaan tabel menerapkan pengertian operasi total dan ketertutupan dari subbab A. Metode ini menyiapkan pemeriksaan hukum operasi pada himpunan berhingga di Bab 2 dan evaluasi struktur pada Bab 9; teori kongruensi bilangan tetap menjadi prasyarat dari teori bilangan. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0.</p>
+  <p>Pemeriksaan tabel menerapkan pengertian operasi total dan ketertutupan dari subbab A. Metode ini menyiapkan pemeriksaan hukum operasi pada himpunan berhingga di Bab 2 dan evaluasi struktur pada Bab 9; teori kongruensi bilangan tetap menjadi prasyarat dari teori bilangan. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3 dan §1.1.</p>
 
   </details>
 
 </details>
+
 
 
 <details>
@@ -191,7 +192,7 @@
   <p>Operasi yang dibahas harus terdefinisi untuk setiap pasangan unsur di G. Satu triple yang gagal cukup untuk menolak asosiativitas, sedangkan satu triple yang berhasil tidak cukup untuk membuktikannya. Contoh pengurangan ini tidak menyatakan bahwa ℤ dengan operasi tersebut merupakan grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Gagasan membandingkan dua pengelompokan menjadi dasar penggunaan produk dengan banyak faktor pada subbab D. Pemeriksaan satu triple sebagai sanggahan juga mengingatkan bahwa hukum grup harus berlaku untuk semua unsur, bukan hanya contoh tertentu. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Gagasan membandingkan dua pengelompokan menjadi dasar penggunaan produk dengan banyak faktor pada subbab D. Pemeriksaan satu triple sebagai sanggahan juga mengingatkan bahwa hukum grup harus berlaku untuk semua unsur, bukan hanya contoh tertentu. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -281,7 +282,7 @@
   <p>Pembahasan ini hanya mencakup produk berhingga. Tidak ada klaim mengenai produk dengan faktor tak berhingga, dan asosiativitas tidak membenarkan pertukaran faktor dalam operasi yang tidak komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Produk panjang digunakan ketika unsur-unsur grup digabungkan tanpa harus menuliskan semua kurung. Sifat ini mendukung penggunaan notasi pangkat dan perhitungan unsur grup, tetapi tidak mengubah urutan dalam produk nonabelian. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Produk panjang digunakan ketika unsur-unsur grup digabungkan tanpa harus menuliskan semua kurung. Sifat ini mendukung penggunaan notasi pangkat dan perhitungan unsur grup, tetapi tidak mengubah urutan dalam produk nonabelian. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -316,6 +317,7 @@
   </details>
 
 </details>
+
 
 
 <details>
@@ -476,6 +478,7 @@
 </details>
 
 
+
 <details>
 <summary><h2>Bab 4: Invers dan pembalikan urutan</h2></summary>
 
@@ -632,6 +635,7 @@
   </details>
 
 </details>
+
 
 
 
@@ -824,6 +828,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 6: Pembatalan dan persamaan linear grup</h2></summary>
 
@@ -981,6 +986,7 @@
 
 </details>
 
+
 <details>
 <summary><h2>Bab 7: Pangkat unsur dan hukum yang sah</h2></summary>
 
@@ -1137,6 +1143,7 @@
   </details>
 
 </details>
+
 
 
 
@@ -1301,6 +1308,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 9: Grup residu aditif</h2></summary>
 
@@ -1458,6 +1466,7 @@
 
 </details>
 
+
 <details>
 <summary><h2>Bab 10: Grup unit dan operasi perkalian</h2></summary>
 
@@ -1614,6 +1623,7 @@
   </details>
 
 </details>
+
 
 
 
@@ -1778,6 +1788,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 12: Uji subgrup dan syarat tak kosong</h2></summary>
 
@@ -1809,7 +1820,7 @@
   <p>Asosiativitas diwarisi dari grup induk, tetapi ketertutupan serta keberadaan identitas dan invers di dalam H tetap harus dibuktikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep ini memakai kembali operasi dan identitas grup dari Bab 5 serta menyiapkan uji dua unsur pada subbab B. Normalitas dibahas pada bab lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Konsep ini memakai kembali operasi dan identitas grup dari Bab 5 serta menyiapkan uji dua unsur pada subbab B. Normalitas dibahas pada bab lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1839,7 +1850,7 @@
   <p>Syarat tidak kosong tidak boleh dihilangkan. Uji ini berlaku untuk grup, sedangkan ketertutupan terhadap operasi saja tidak cukup untuk menyimpulkan bahwa himpunan merupakan subgrup, khususnya pada himpunan tak berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Uji ini menggunakan invers dan identitas grup dari Bab 4 serta kriteria subgrup pada subbab A. Penerapannya mencakup irisan subgrup pada bab lanjutan dan kernel homomorfisme. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Uji ini menggunakan invers dan identitas grup dari Bab 4 serta kriteria subgrup pada subbab A. Penerapannya mencakup irisan subgrup pada bab lanjutan dan kernel homomorfisme. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1869,7 +1880,7 @@
   <p>Grup induk tidak kosong, dan himpunan kosong tidak diperlakukan sebagai grup trivial. Grup trivial memiliki tepat satu unsur, yaitu identitasnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembahasan ini menegaskan syarat tidak kosong dalam uji dua unsur pada subbab B dan menggunakan logika kuantor dasar. Pembedaan antara kebenaran vakum dan keberadaan unsur diperlukan saat menerapkan uji irisan pada bab lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Pembahasan ini menegaskan syarat tidak kosong dalam uji dua unsur pada subbab B dan menggunakan logika kuantor dasar. Pembedaan antara kebenaran vakum dan keberadaan unsur diperlukan saat menerapkan uji irisan pada bab lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1899,7 +1910,7 @@
   <p>Keberhinggaan dan syarat tidak kosong diperlukan dalam argumen ini. Ketertutupan terhadap operasi saja tidak menjamin bahwa himpunan tak berhingga merupakan subgrup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Argumen ini memakai pangkat unsur dan sifat grup dari Bab 5 serta melengkapi definisi pada subbab A. Perbedaan antara kasus berhingga dan tak berhingga menjadi dasar contoh tandingan pada subbab E. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Argumen ini memakai pangkat unsur dan sifat grup dari Bab 5 serta melengkapi definisi pada subbab A. Perbedaan antara kasus berhingga dan tak berhingga menjadi dasar contoh tandingan pada subbab E. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1929,11 +1940,12 @@
   <p>Grup induk (ℤ,+) adalah grup, tetapi ℤ₊ tidak berhingga dan tidak memuat identitas atau invers aditifnya. Karena itu, kriteria untuk himpunan berhingga pada subbab D tidak berlaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini mengingatkan pembaca agar memeriksa semua syarat subgrup pada Bab 3 dan membandingkannya dengan hasil untuk himpunan berhingga pada subbab D. Kajian struktur yang hanya memiliki operasi tertutup, tanpa seluruh syarat grup, berada di luar cakupan bab ini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Contoh ini mengingatkan pembaca agar memeriksa semua syarat subgrup pada Bab 3 dan membandingkannya dengan hasil untuk himpunan berhingga pada subbab D. Kajian struktur yang hanya memiliki operasi tertutup, tanpa seluruh syarat grup, berada di luar cakupan bab ini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
 </details>
+
 
 <details>
 <summary><h2>Bab 13: Irisan dan subgrup yang dibangkitkan</h2></summary>
@@ -1966,7 +1978,7 @@
   <p>Kedua subgrup harus berasal dari grup induk yang sama. Tidak diperlukan syarat bahwa salah satunya normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep subgrup pada Bab 12 menjadi alat pembuktian; irisan keluarga pada subbab B memperluas hasil ini. Pembahasan ini juga menyiapkan penggunaan irisan kernel pada bab berikutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Konsep subgrup pada Bab 12 menjadi alat pembuktian; irisan keluarga pada subbab B memperluas hasil ini. Pembahasan ini juga menyiapkan penggunaan irisan kernel pada bab berikutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1996,7 +2008,7 @@
   <p>Keluarga boleh memiliki tak berhingga banyak anggota, tetapi setiap Hᵢ harus merupakan subgrup dari G yang sama. Keluarga indeks harus tak kosong agar argumen identitas bersama berlaku secara langsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Irisan dua subgrup pada subbab A menjadi kasus khusus, sedangkan definisi pembangkitan pada subbab D memakai irisan keluarga subgrup. Pembahasan ini tidak mengembangkan teori kisi subgrup secara umum. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Irisan dua subgrup pada subbab A menjadi kasus khusus, sedangkan definisi pembangkitan pada subbab D memakai irisan keluarga subgrup. Pembahasan ini tidak mengembangkan teori kisi subgrup secara umum. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -2026,7 +2038,7 @@
   <p>Contoh ini memakai grup aditif ℤ. Kesimpulannya bukan bahwa setiap gabungan dua subgrup gagal menjadi subgrup; gabungan dapat menjadi subgrup apabila salah satu subgrup termuat dalam yang lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Uji subgrup pada Bab 12 digunakan untuk memeriksa ketertutupan, sedangkan irisan pada subbab A memberi operasi himpunan yang selalu menghasilkan subgrup. Hasil ini menyiapkan pembahasan subgrup yang dibangkitkan pada subbab D. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 3.</p>
+  <p>Uji subgrup pada Bab 12 digunakan untuk memeriksa ketertutupan, sedangkan irisan pada subbab A memberi operasi himpunan yang selalu menghasilkan subgrup. Hasil ini menyiapkan pembahasan subgrup yang dibangkitkan pada subbab D. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 3.</p>
 
   </details>
 
@@ -2056,7 +2068,7 @@
   <p>“Terkecil” berarti terkecil terhadap inklusi, bukan berdasarkan besar nilai unsur. Himpunan S boleh kosong; dalam hal itu, ⟨S⟩ adalah subgrup trivial {e}.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Irisan keluarga pada subbab B menjamin bahwa ⟨S⟩ merupakan subgrup, sementara uraian kata dalam generator pada subbab E memberi bentuk unsur-unsurnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Irisan keluarga pada subbab B menjamin bahwa ⟨S⟩ merupakan subgrup, sementara uraian kata dalam generator pada subbab E memberi bentuk unsur-unsurnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -2086,11 +2098,12 @@
   <p>Grup tidak diasumsikan komutatif; urutan faktor harus dipertahankan. Kata yang digunakan selalu berhingga, dan kata kosong menyatakan identitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi subgrup yang dibangkitkan pada subbab D memberi sifat minimal, sedangkan aturan operasi dan invers pada Bab 12 menjamin kata-kata membentuk subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Definisi subgrup yang dibangkitkan pada subbab D memberi sifat minimal, sedangkan aturan operasi dan invers pada Bab 12 menjamin kata-kata membentuk subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -2255,6 +2268,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 15: Partisi koset dan bijeksi ukuran</h2></summary>
 
@@ -2388,22 +2402,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun empat koset H = {0, 4, 8} di ℤ₁₂ serta memastikan bahwa semua unsur tercakup tepat satu kali.</p>
+  <p>Pembaca mampu menyusun lima koset H = {0, 5, 10} di ℤ₁₅ serta memastikan bahwa semua unsur tercakup tepat satu kali.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mulailah dengan memilih wakil yang belum tercakup, lalu hitung kosetnya dan gunakan koset yang berbeda untuk menambahkan unsur baru. Kesamaan ukuran koset, sifat saling lepas, dan kecocokan gabungan dengan seluruh grup memastikan bahwa daftar tersebut merupakan partisi lengkap.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ambil G = ℤ₁₂ dengan operasi penjumlahan dan H = {0, 4, 8}. Empat koset 0 + H, 1 + H, 2 + H, dan 3 + H merupakan semua koset berbeda dalam G.</p>
+  <p>Ambil G = ℤ₁₅ dengan operasi penjumlahan dan H = {0, 5, 10}. Lima koset 0 + H, 1 + H, 2 + H, 3 + H, dan 4 + H merupakan semua koset berbeda dalam G.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih wakil terkecil yang belum tercakup, bentuk kosetnya dengan menjumlahkan setiap anggota H modulo 12, kemudian periksa bahwa koset baru tidak beririsan dengan koset sebelumnya dan gabungan akhirnya adalah G.</p>
+  <p>Pilih wakil terkecil yang belum tercakup, bentuk kosetnya dengan menjumlahkan setiap anggota H modulo 15, kemudian periksa bahwa koset baru tidak beririsan dengan koset sebelumnya dan gabungan akhirnya adalah G.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: Dalam ℤ₁₅ dengan H = {0, 5, 10}, susun semua koset berbeda. Langkah 1: Hitung 0+H = {0,5,10}, 1+H = {1,6,11}, 2+H = {2,7,12}, 3+H = {3,8,13}, dan 4+H = {4,9,14}. Langkah 2: Periksa bahwa kelima himpunan saling lepas dan memuat 5 × 3 = 15 unsur. Hasil akhir: Kelima koset tersebut membentuk partisi ℤ₁₅. Verifikasi: Gabungannya mencakup seluruh {0, 1, …, 14} dan setiap unsur muncul tepat satu kali. Latihan: Dalam ℤ₁₀ dengan H = {0, 5}, susun semua koset berbeda dan verifikasi bahwa gabungannya adalah ℤ₁₀.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Contoh ini menggunakan grup berhingga ℤ₁₂ dan menghitung koset secara langsung. Banyaknya wakil yang dipilih sebelum pemeriksaan bukan dengan sendirinya banyaknya koset berbeda, dan operasi pada himpunan kelas belum dibahas.</p>
+  <p>Contoh ini menggunakan grup berhingga ℤ₁₅ dan menghitung koset secara langsung. Banyaknya wakil yang dipilih sebelum pemeriksaan bukan dengan sendirinya banyaknya koset berbeda, dan operasi pada himpunan kelas belum dibahas.</p>
 
   <h4>Keterkaitan</h4>
   <p>Subbab ini menggabungkan hasil cakupan dan ketaksalinglepasan dari subbab A dan B dengan kesamaan ukuran dari subbab D. Partisi yang diperoleh menyiapkan pembahasan indeks pada Bab 16 dan penerapan teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
@@ -2411,6 +2425,7 @@
   </details>
 
 </details>
+
 
 <details>
 <summary><h2>Bab 16: Indeks dan rantai subgrup</h2></summary>
@@ -2425,7 +2440,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memperoleh indeks 4 dari empat kelas Z₁₂/H dan menjelaskan mengapa penggantian wakil tidak mengubah indeks.</p>
+  <p>Pembaca mampu memperoleh indeks 4 dari empat kelas ℤ₁₂/H dan menjelaskan mengapa penggantian wakil tidak mengubah indeks.</p>
 
   <h4>Poin bahasan</h4>
   <p>Indeks subgrup adalah banyaknya koset berbeda dalam grup induk. Karena beberapa unsur dapat mewakili koset yang sama, pencacahan harus menghapus duplikasi wakil. Indeks dan ukuran subgrup adalah dua besaran berbeda.</p>
@@ -2437,7 +2452,7 @@
   <p>Daftarkan koset, bandingkan untuk mengenali kesamaan, lalu hitung kelas yang berbeda. Jangan menghitung banyaknya unsur G sebagai banyaknya koset tanpa memeriksa pengelompokan tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: G = S₃ dan H = {e, (123), (132)}. Langkah 1: Koset kiri eH = {e, (123), (132)} dan (12)H = {(12), (23), (13)}. Langkah 2: Seluruh 6 unsur S₃ habis terbagi menjadi dua koset berbeda yang saling lepas. Hasil akhir: [S₃:H] = 2. Verifikasi: Kedua kelas berukuran 3 dan 2 × 3 = 6 = |S₃|. Latihan: Tentukan [Z₁₀:{0,5}] dengan mendaftarkan semua koset berbeda.</p>
+  <p>Contoh terhitung: G = S₃ dan H = {e, (123), (132)}. Langkah 1: Koset kiri eH = {e, (123), (132)} dan (12)H = {(12), (23), (13)}. Langkah 2: Seluruh 6 unsur S₃ habis terbagi menjadi dua koset berbeda yang saling lepas. Hasil akhir: [S₃:H] = 2. Verifikasi: Kedua kelas berukuran 3 dan 2 × 3 = 6 = |S₃|. Latihan: Tentukan [ℤ₁₀:{0,5}] dengan mendaftarkan semua koset berbeda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus rasio bilangan bulat belum digunakan sebelum kehinggaan dibuktikan. Simbol G/H di sini berarti himpunan koset, bukan grup hasil bagi.</p>
@@ -2485,7 +2500,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan [G:K]=[G:H][H:K] pada rantai dengan indeks berhingga dan menghitung indeks 4, 3, dan 12 pada contoh Z₂₄.</p>
+  <p>Pembaca mampu menurunkan [G:K]=[G:H][H:K] pada rantai dengan indeks berhingga dan menghitung indeks 4, 3, dan 12 pada contoh ℤ₂₄.</p>
 
   <h4>Poin bahasan</h4>
   <p>Hubungan K≤H≤G memastikan setiap koset H dapat dipartisi lebih lanjut menjadi koset K. Banyaknya bagian pada setiap koset H adalah [H:K]. Mengalikan banyaknya koset H di G dengan jumlah bagian tersebut menghasilkan indeks K di G.</p>
@@ -2497,10 +2512,10 @@
   <p>Pastikan dahulu K≤H≤G. Hitung [G:H] dan [H:K], lalu kalikan. Pemeriksaan containment mencegah penggunaan rumus dengan rantai yang arahnya keliru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: G=Z₂₄, H=⟨4⟩={0,4,8,12,16,20}, dan K=⟨12⟩={0,12}. Langkah 1: |G|=24, |H|=6, dan |K|=2, sehingga [G:H]=24÷6=4. Langkah 2: [H:K]=6÷2=3 dan [G:K]=24÷2=12. Hasil akhir: [G:K]=[G:H][H:K]=4×3=12. Verifikasi: 4×3=12, sama dengan indeks yang dihitung langsung. Latihan: Dalam Z₃₀, ambil H=⟨5⟩ dan K=⟨15⟩; tentukan [Z₃₀:H], [H:K], dan [Z₃₀:K].</p>
+  <p>Contoh terhitung: G=ℤ₂₄, H=⟨4⟩={0,4,8,12,16,20}, dan K=⟨12⟩={0,12}. Langkah 1: |G|=24, |H|=6, dan |K|=2, sehingga [G:H]=24÷6=4. Langkah 2: [H:K]=6÷2=3 dan [G:K]=24÷2=12. Hasil akhir: [G:K]=[G:H][H:K]=4×3=12. Verifikasi: 4×3=12, sama dengan indeks yang dihitung langsung. Latihan: Dalam ℤ₃₀, ambil H=⟨5⟩ dan K=⟨15⟩; tentukan [ℤ₃₀:H], [H:K], dan [ℤ₃₀:K].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Rantai containment wajib dipenuhi. Pada contoh, K≤H≤G dan grup induknya Z₂₄ berhingga.</p>
+  <p>Rantai containment wajib dipenuhi. Pada contoh, K≤H≤G dan grup induknya ℤ₂₄ berhingga.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: Bab 15, subbab B–D, dan Bab 16, subbab A. Menyiapkan perbandingan ukuran pada Bab 16, subbab E, dan pembahasan grup hasil bagi bertingkat pada Buku 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
@@ -2515,22 +2530,22 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan [Z:{0}] tak berhingga melalui koset singleton sambil membedakannya dari [Z:2Z]=2.</p>
+  <p>Pembaca mampu membuktikan [ℤ:{0}] tak berhingga melalui koset singleton sambil membedakannya dari [ℤ:2Z]=2.</p>
 
   <h4>Poin bahasan</h4>
   <p>Koset dari subgrup {0} masing-masing sama dengan singleton yang diwakili. Karena terdapat tak berhingga banyak bilangan bulat, terdapat tak berhingga banyak koset berbeda. Subgrup 2Z, sebaliknya, menghasilkan kelas genap dan ganjil saja.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam grup aditif Z, g+{0}={g} untuk setiap g∈Z. Untuk subgrup 2Z, dua kosetnya adalah 2Z dan 1+2Z.</p>
+  <p>Dalam grup aditif ℤ, g+{0}={g} untuk setiap g∈ℤ. Untuk subgrup 2Z, dua kosetnya adalah 2Z dan 1+2Z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Tunjukkan bahwa koset-koset singleton berbeda untuk bilangan bulat yang berbeda. Untuk indeks 2Z, periksa bahwa setiap bilangan bulat genap berada di 2Z dan setiap bilangan ganjil berada di 1+2Z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Bandingkan subgrup {0} dan 2Z dalam Z. Langkah 1: Untuk setiap n∈Z, n+{0}={n}; maka koset 0+{0}, 1+{0}, 2+{0}, dan seterusnya semuanya berbeda. Langkah 2: Untuk 2Z, setiap bilangan bulat genap berada di 2Z dan setiap bilangan ganjil berada di 1+2Z, sehingga hanya ada dua koset. Hasil akhir: [Z:{0}] tak berhingga, sedangkan [Z:2Z]=2. Verifikasi: 0 dan 2 mewakili koset yang sama modulo 2Z, sedangkan 0 dan 1 mewakili dua koset berbeda. Latihan: Tentukan [Z:3Z] dengan menyebutkan semua kelas residu yang berbeda.</p>
+  <p>Contoh terhitung: Bandingkan subgrup {0} dan 2Z dalam ℤ. Langkah 1: Untuk setiap n∈ℤ, n+{0}={n}; maka koset 0+{0}, 1+{0}, 2+{0}, dan seterusnya semuanya berbeda. Langkah 2: Untuk 2Z, setiap bilangan bulat genap berada di 2Z dan setiap bilangan ganjil berada di 1+2Z, sehingga hanya ada dua koset. Hasil akhir: [ℤ:{0}] tak berhingga, sedangkan [ℤ:2Z]=2. Verifikasi: 0 dan 2 mewakili koset yang sama modulo 2Z, sedangkan 0 dan 1 mewakili dua koset berbeda. Latihan: Tentukan [ℤ:3Z] dengan menyebutkan semua kelas residu yang berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Z tak berhingga. Simbol ∞ tidak dibagi atau dibatalkan seperti bilangan bulat dalam rumus Lagrange.</p>
+  <p>ℤ tak berhingga. Simbol ∞ tidak dibagi atau dibatalkan seperti bilangan bulat dalam rumus Lagrange.</p>
 
   <h4>Keterkaitan</h4>
   <p>Alat: Bab 12, subbab F, dan Bab 14, subbab A, serta Bab 16, subbab A. Menyiapkan pembahasan grup berhingga pada Bab 17, subbab A; teori kardinal tak berhingga tidak dibahas di sini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
@@ -2572,6 +2587,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 17: Teorema Lagrange dan akibat langsung</h2></summary>
 
@@ -2597,7 +2613,7 @@
   <p>Buktikan koset membentuk partisi G dan setiap koset berukuran |H|. Hitung ukuran gabungan koset-koset tersebut, lalu simpulkan keterbagian dari persamaan yang diperoleh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: G=Z₁₂ dan H={0,4,8}. Langkah 1: Koset H adalah {0,4,8}, {1,5,9}, {2,6,10}, dan {3,7,11}; semuanya saling lepas dan menutupi G. Langkah 2: Setiap koset berukuran 3 dan ada 4 koset, sehingga |G|=4×3=12. Hasil akhir: |H|=3 membagi |G|=12. Verifikasi: 12÷3=4, tepat sama dengan indeks [G:H]. Latihan: Untuk H={0,3} di Z₆, tentukan indeksnya dan verifikasi rumus Lagrange.</p>
+  <p>Contoh terhitung: G=ℤ₁₂ dan H={0,4,8}. Langkah 1: Koset H adalah {0,4,8}, {1,5,9}, {2,6,10}, dan {3,7,11}; semuanya saling lepas dan menutupi G. Langkah 2: Setiap koset berukuran 3 dan ada 4 koset, sehingga |G|=4×3=12. Hasil akhir: |H|=3 membagi |G|=12. Verifikasi: 12÷3=4, tepat sama dengan indeks [G:H]. Latihan: Untuk H={0,3} di ℤ₆, tentukan indeksnya dan verifikasi rumus Lagrange.</p>
 
   <h4>Batas Cakupan</h4>
   <p>G harus berhingga dan H subgrup. Normalitas tidak diperlukan.</p>
@@ -2621,7 +2637,7 @@
   <p>Subgrup yang dibangkitkan oleh suatu unsur terdiri atas pangkat-pangkat unsur tersebut. Orde unsur adalah ukuran subgrup siklik yang dibangkitkannya. Teorema Lagrange membatasi orde itu pada pembagi-pembagi orde grup.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika G berhingga dan a∈G, maka ord(a)=|⟨a⟩| dan ord(a) membagi |G|. Subgrup siklik ⟨a⟩={aᵏ:k∈Z}.</p>
+  <p>Jika G berhingga dan a∈G, maka ord(a)=|⟨a⟩| dan ord(a) membagi |G|. Subgrup siklik ⟨a⟩={aᵏ:k∈ℤ}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Kenali subgrup ⟨a⟩, tentukan bahwa ukurannya sama dengan ord(a), lalu terapkan teorema Lagrange. Jangan menyimpulkan bahwa setiap pembagi |G| pasti menjadi orde suatu unsur.</p>
@@ -2732,6 +2748,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 18: Penyelesaian masalah struktur dasar</h2></summary>
 
@@ -2763,7 +2780,7 @@
   <p>Contoh menggunakan matriks agar ketidakkomutatifan terlihat secara nyata. Pada grup komutatif, kedua urutan faktor invers dapat sama, sehingga contoh semacam itu tidak dapat menunjukkan kekeliruan pertukaran urutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 2 tentang operasi grup dan subbab D tentang peran urutan dalam perkalian. Pembahasan ini menyiapkan kecermatan dalam komposisi pada materi lanjutan, bukan mengulang bukti invers sebagai tujuan baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
+  <p>Persiapan: Bab 2 tentang operasi grup dan subbab D tentang peran urutan dalam perkalian. Pembahasan ini menyiapkan kecermatan dalam komposisi pada materi lanjutan, bukan mengulang bukti invers sebagai tujuan baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1</p>
 
   </details>
 
@@ -2817,13 +2834,13 @@
   <p>Nyatakan bahwa H tidak kosong, kemudian ambil sembarang x,y ∈ H dan buktikan x − y ∈ H. Untuk membuktikan suatu kandidat gagal, cukup temukan x,y di dalamnya dengan x − y tidak termasuk kandidat tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Uji H = {0,3,6,9} dalam ℤ₁₂ dan kandidat K = {0,3,6}. Langkah 1: H tidak kosong, dan setiap unsurnya berbentuk 3i modulo 12; selisih 3i − 3j = 3(i − j) modulo 12 tetap berada dalam {0,3,6,9}. Langkah 2: Untuk K, pilih x = 0 dan y = 3; maka x − y = −3 ≡ 9 (mod 12), sedangkan 9 ∉ K. Hasil akhir: H adalah subgrup ℤ₁₂, sedangkan K bukan subgrup ℤ₁₂. Verifikasi: Selisih 9 − 6 = 3 berada di H, dan saksi 0 − 3 ≡ 9 tidak berada di K. Latihan: Tentukan apakah {0,4,8} merupakan subgrup ℤ₁₂ dengan menggunakan uji selisih, lalu berikan pemeriksaan yang mendukung kesimpulanmu.</p>
+  <p>Contoh terhitung: Uji H = {0,3,6,9} dalam ℤ₁₂ dan kandidat K = {0,3,6}. Langkah 1: H tidak kosong, dan setiap unsurnya berbentuk 3i modulo 12; selisih 3i − 3j = 3(i − j) modulo 12 tetap berada dalam {0,3,6,9}. Langkah 2: Untuk K, pilih x = 0 dan y = 3; maka x − y = −3 ≡ 9 (mod 12), sedangkan 9 ∉ K. Hasil akhir: H adalah subgrup ℤ₁₂, sedangkan K bukan subgrup ℤ₁₂. Verifikasi: Selisih 9 − 6 = 3 berada di H, dan saksi 0 − 3 ≡ 9 tidak berada di K. Latihan: Tentukan apakah {0,5,10} merupakan subgrup ℤ₁₅ dengan menggunakan uji selisih, lalu berikan pemeriksaan yang mendukung kesimpulanmu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kriteria selisih yang digunakan berlaku untuk grup aditif dan himpunan tak kosong. Saksi 0 − 3 ≡ 9 (mod 12) menggugurkan K karena hasil tersebut tidak termasuk K.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 9 tentang operasi pada grup aditif dan subbab B tentang penyaringan orde dengan Teorema Lagrange. Uji selisih ini menyiapkan pemeriksaan kernel pada materi lanjutan, tetapi tidak mengklasifikasikan seluruh subgrup ℤ₁₂. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
+  <p>Persiapan: Bab 9 tentang operasi pada grup aditif dan subbab B tentang penyaringan orde dengan Teorema Lagrange. Uji selisih ini menyiapkan pemeriksaan kernel pada materi lanjutan, tetapi tidak mengklasifikasikan seluruh subgrup ℤ₁₂. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1</p>
 
   </details>
 
@@ -2853,7 +2870,7 @@
   <p>Pernyataan ini berlaku ketika H dan K masing-masing sudah merupakan subgrup dari grup yang sama. Hasilnya tidak menyatakan aturan umum untuk gabungan sembarang himpunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 12 tentang subgrup dan subbab C tentang pemeriksaan penutupan. Hasil ini membedakan gabungan dari subgrup yang dibangkitkan dan menyiapkan pembahasan kisi subgrup pada materi lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
+  <p>Persiapan: Bab 12 tentang subgrup dan subbab C tentang pemeriksaan penutupan. Hasil ini membedakan gabungan dari subgrup yang dibangkitkan dan menyiapkan pembahasan kisi subgrup pada materi lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1</p>
 
   </details>
 
@@ -2865,19 +2882,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun rangkaian alasan dari operasi hingga indeks untuk H = {0,4,8} di dalam G = ℤ₁₂. Pembaca juga mampu memberikan sertifikat bahwa setiap tahap mengikuti tahap sebelumnya.</p>
+  <p>Pembaca mampu menyusun rangkaian alasan dari operasi hingga indeks untuk H = {0,6,12} di dalam G = ℤ₁₈. Pembaca juga mampu memberikan sertifikat bahwa setiap tahap mengikuti tahap sebelumnya.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemeriksaan dimulai dari grup induk dan penutupan himpunan terhadap selisih untuk memastikan bahwa H adalah subgrup. Selanjutnya, koset-koset H ditentukan secara eksplisit, dibandingkan untuk memastikan bahwa semuanya membentuk partisi, dan dihitung untuk memperoleh indeks.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada grup aditif G = ℤ₁₂, koset a + H adalah himpunan {a + h : h ∈ H}. Indeks [G:H] adalah banyaknya koset berbeda H di G; dalam contoh ini terdapat empat koset, masing-masing berisi tiga unsur.</p>
+  <p>Pada grup aditif G = ℤ₁₈, koset a + H adalah himpunan {a + h : h ∈ H}. Indeks [G:H] adalah banyaknya koset berbeda H di G; dalam contoh ini terdapat enam koset, masing-masing berisi tiga unsur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan dahulu bahwa operasi pada G memenuhi aksioma grup dan H adalah subgrup. Kemudian tentukan koset-koset berbeda, periksa bahwa koset tersebut saling lepas dan mencakup G, lalu gunakan banyaknya koset untuk menghitung [G:H].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil G = U(8) = {1,3,5,7} dan H = {1,3}. Langkah 1: H tidak kosong dan 3 × 3 = 9 ≡ 1 (mod 8) serta 3⁻¹ = 3 ∈ H, sehingga H ≤ U(8); koset-koset berbeda ialah 1H = {1,3} dan 5H = {5,7}. Langkah 2: Kedua koset saling lepas, mencakup seluruh U(8), dan masing-masing berisi 2 unsur, sehingga [U(8):H] = 2. Hasil akhir: H merupakan subgrup U(8) dan indeksnya adalah 2. Verifikasi: 2 koset × 2 unsur per koset = 4 unsur, tepat sama dengan |U(8)|. Latihan: Untuk K = {0,3,6,9} di ℤ₁₂, tentukan koset-koset berbeda dan hitung [ℤ₁₂:K] dengan memeriksa ukuran serta partisi yang terbentuk.</p>
+  <p>Contoh terhitung: Ambil G = ℤ₁₈ dan H = {0,6,12}. Langkah 1: H tidak kosong dan selisih dua kelipatan 6 modulo 18 tetap berada dalam {0,6,12}, sehingga H ≤ ℤ₁₈; koset-koset berbeda ialah 0+H = {0,6,12}, 1+H = {1,7,13}, 2+H = {2,8,14}, 3+H = {3,9,15}, 4+H = {4,10,16}, dan 5+H = {5,11,17}. Langkah 2: Keenam koset tersebut saling lepas, mencakup seluruh ℤ₁₈, dan masing-masing berisi 3 unsur, sehingga [ℤ₁₈:H] = 6. Hasil akhir: H merupakan subgrup ℤ₁₈ dan indeksnya adalah 6. Verifikasi: 6 koset × 3 unsur per koset = 18 unsur, tepat sama dengan |ℤ₁₈|. Latihan: Untuk K = {1,5} di U(12) = {1,5,7,11}, tentukan koset-koset berbeda dan hitung [U(12):K] dengan memeriksa partisi yang terbentuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Argumen menggunakan operasi aditif, pemeriksaan subgrup, dan koset dalam grup berhingga. Pembuktian tidak menggunakan normalitas, homomorfisme, aksi grup, atau teorema Sylow sebagai jalan pintas.</p>
@@ -2888,4 +2905,5 @@
   </details>
 
 </details>
+
 
