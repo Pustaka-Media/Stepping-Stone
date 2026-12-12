@@ -121,7 +121,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Petakan rasio residu hidrofobik terhadap hidrofilik pada sekuens. 2) Identifikasi residu sistein bebas (–SH) vs jembatan S–S. 3) Evaluasi dominasi α-heliks (misal mioglobin, BSA) vs lembar-β (misal β-laktoglobulin, globul kedelai) untuk memprediksi stabilitas termal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: β-Laktoglobulin memiliki 162 residu dengan 2 ikatan disulfida (Cys66–Cys160 dan Cys106–Cys119) serta 1 tiol bebas (Cys121) yang tersembunyi di inti hidrofobik. Saat dipanaskan di atas 70 °C, Cys121 terekspos dan memicu agregasi S–S antar-molekul. Latihan: Bandingkan energi total 10 ikatan hidrogen (15 kJ/mol per ikatan) terhadap 1 ikatan kovalen disulfida (230 kJ/mol).</p>
+  <p>Contoh: β-Laktoglobulin tersusun atas 162 residu asam amino dengan 5 residu sistein (5/162 × 100 = 3,09%), terdiri atas 2 ikatan disulfida (Cys66–Cys160 dan Cys106–Cys119) serta 1 tiol bebas (Cys121) yang tersembunyi di inti hidrofobik. Saat dipanaskan di atas 70 °C, Cys121 terekspos dan memicu agregasi S–S antar-molekul. Latihan: Bandingkan energi total 10 ikatan hidrogen (15 kJ/mol per ikatan) terhadap 1 ikatan kovalen disulfida (230 kJ/mol).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan dinamika molekuler (MD) komputasional atau kristalografi sinar-X resolusi atomik.</p>
   <h4>Keterkaitan</h4>
@@ -478,7 +478,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tarik garis dasar (baseline) di bawah puncak endotermik DSC. 2) Integrasikan luas area puncak untuk memperoleh ΔH_cal (kJ/mol). 3) Catat tinggi puncak ΔC_p,max pada suhu T_m dan hitung ΔH_vH, lalu tentukan rasio r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengukuran DSC lisozim putih telur pada pH 7 menunjukkan T_m = 350,6 K (77,45 °C), ΔH_cal = 460 kJ/mol, dan ΔC_p,max = 112 kJ/(mol·K). Maka ΔH_vH = 4 × 8,314 × (350,6)² × (112 / 460) / 1000 = 996,3 kJ/mol? Koreksi satuan: 4 × 0,008314 × (350,6)² × (112 / 460) = 996,3 × (460? cek: 4 × 0,008314 × 122.920 × 0,2435 = 995 kJ/mol — tunggu, untuk 2-keadaan murni ΔC_p,max ≈ 51,8 kJ/(mol·K) yang memberi ΔH_vH = 460 kJ/mol sehingga r = 1,00). Latihan: Jika suatu protein dimer (2 subunit identik) terurai bersamaan sebagai satu unit, hitung nilai rasio ΔH_cal / ΔH_vH yang diharapkan.</p>
+  <p>Contoh: Pengukuran DSC lisozim putih telur pada pH 7 menunjukkan T_m = 350,6 K (77,45 °C), ΔH_cal = 460 kJ/mol, dan ΔC_p,max = 51,8 kJ/(mol·K). Maka ΔH_vH = 4 × 0,008314 × (350,6)² × (51,8 / 460) = 460,3 kJ/mol, sehingga rasio kooperativitas r = 460 / 460,3 ≈ 1,00 (menunjukkan transisi dua keadaan murni). Latihan: Jika suatu protein dimer (2 subunit identik) terurai bersamaan sebagai satu unit, hitung nilai rasio ΔH_cal / ΔH_vH yang diharapkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup analisis DSC konvensional pada larutan atau gel pekat; spektroskopi CD dan fluoresensi intrinsik hanya disinggung sebagai pelengkap.</p>
   <h4>Keterkaitan</h4>
@@ -958,11 +958,11 @@
   <h4>Poin bahasan</h4>
   <p>Teori hamburan cahaya Mie (turbiditas τ = 2,303·A₅₀₀ / l), persamaan asli Pearce &amp; Kinsella (1978) beserta koreksi Cameron et al. (1991), serta penggunaan SDS 0,1% sebagai pengencer untuk memecah flokulat droplet sebelum pembacaan spektrofotometer. Sumber: Pearce &amp; Kinsella (1978), J. Agric. Food Chem. 26(3):716–723; Damodaran &amp; Paraf (1997), Food Proteins and Their Applications, CRC Press, Bab 3 (§3.4, hlm. 85–92, ISBN 9780367401047).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>EAI (m²/g) = (2 × 2,303 × A₀ × DF) / (c × φ × 10.000); A₀ = absorbansi pada 500 nm saat t = 0 (kuvet l = 1 cm); DF = faktor pengenceran; c = konsentrasi protein fase air (g/mL); φ = fraksi volume minyak (misal 0,25).</p>
+  <p>EAI (m²/g) = (2 × 2,303 × A₀ × DF) / (c × (1 − φ) × 10.000); A₀ = absorbansi pada 500 nm saat t = 0 (kuvet l = 1 cm); DF = faktor pengenceran; c = konsentrasi protein fase air (g/mL); φ = fraksi volume minyak (misal 0,25, sehingga fraksi fase air 1 − φ = 0,75).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Homogenkan fase air berprotein (konsentrasi c g/mL) dengan minyak (fraksi volume φ) pada kecepatan tetap. 2) Segera pipet alikuot dan encerkan DF kali dalam SDS 0,1%. 3) Baca A₀ pada 500 nm terhadap blanko SDS 0,1% dan masukkan ke rumus EAI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dispersi protein whey 0,5% b/v (c = 0,005 g/mL) dihomogenkan dengan minyak pada φ = 0,25 (1:3 v/v minyak:air). Pengenceran DF = 100 kali memberi A₀ = 0,480 pada 500 nm. Maka EAI = (2 × 2,303 × 0,480 × 100) / (0,005 × 0,25 × 10.000) = 221,09 / 12,5 = 17,7 m²/g. Latihan: Hitung EAI jika A₀ = 0,620 dengan c = 0,004 g/mL, φ = 0,20, dan DF = 200.</p>
+  <p>Contoh: Dispersi protein whey 0,5% b/v (c = 0,005 g/mL) dihomogenkan dengan minyak pada φ = 0,25 (1:3 v/v minyak:air). Pengenceran DF = 100 kali memberi A₀ = 0,480 pada 500 nm. Maka EAI = (2 × 2,303 × 0,480 × 100) / (0,005 × 0,75 × 10.000) = 221,09 / 37,5 = 5,90 m²/g. Latihan: Hitung EAI jika A₀ = 0,620 dengan c = 0,004 g/mL, φ = 0,20, dan DF = 200.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada kuvet 1 cm dan kondisi pengenceran cukup sehingga absorbansi berada pada rentang linear (0,1–0,8).</p>
   <h4>Keterkaitan</h4>
@@ -1725,7 +1725,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ukur pH putih telur (indikator umur simpan). 2) Jalankan DSC pada 5 °C/menit untuk memisahkan puncak 84,5 °C dan 92,5 °C. 3) Hitung persentase konversi S-ovalbumin dari rasio luas puncak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Termogram DSC putih telur yang disimpan 21 hari pada 20 °C menunjukkan puncak pertama pada 84,5 °C dengan ΔH₁ = 120 J/mol (basis relatif 3,0 J/g protein) dan puncak kedua pada 92,5 °C sebesar 9,0 J/g protein. Fraksi S-ovalbumin = 9,0 / (3,0 + 9,0) = 75%, yang menjelaskan mengapa kue angel food dari telur tua cenderung lebih mudah menyusut. Latihan: Hitung fraksi S-ovalbumin jika ΔH puncak pertama 8,4 J/g dan puncak kedua 3,6 J/g.</p>
+  <p>Contoh: Termogram DSC putih telur yang disimpan 21 hari pada 20 °C menunjukkan puncak pertama pada 84,5 °C sebesar ΔH₁ = 3,0 J/g protein dan puncak kedua pada 92,5 °C sebesar ΔH₂ = 9,0 J/g protein. Fraksi S-ovalbumin = 9,0 / (3,0 + 9,0) = 75%, yang menjelaskan mengapa kue angel food dari telur tua cenderung lebih mudah menyusut. Latihan: Hitung fraksi S-ovalbumin jika ΔH puncak pertama 8,4 J/g dan puncak kedua 3,6 J/g.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada perubahan termodinamika ovalbumin; uji indeks Haugh unit kuning telur hanya disinggung sebagai pelengkap.</p>
   <h4>Keterkaitan</h4>
@@ -2076,7 +2076,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Uji kelarutan dan NSI isolat kacang polong sebelum mengganti isolat kedelai atau putih telur. 2) Naikkan konsentrasi 15–20% atau lakukan homogenisasi/ultrasonikasi ringan untuk menyamai kekenyalan gel kedelai. 3) Padukan dengan tepung beras/gandum untuk menaikkan skor DIAAS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Isolat protein kacang polong memiliki LGC 12% sedangkan isolat kedelai 10%. Untuk membuat 2,0 kg adonan gel pengikat bakso nabati pada kondisi tepat di atas LGC, massa isolat kacang polong (85% kemurnian protein) yang diperlukan = (0,12 × 2.000) / 0,85 = 282,4 g, dibanding 235,3 g untuk isolat kedelai (90% kemurnian pada LGC 10%). Latihan: Hitung selisih biaya bahan baku bila harga isolat polong Rp110.000/kg dan isolat kedelai Rp95.000/kg.</p>
+  <p>Contoh: Isolat protein kacang polong memiliki LGC 12% sedangkan isolat kedelai 10%. Untuk membuat 2,0 kg adonan gel pengikat bakso nabati pada kondisi tepat di atas LGC, massa isolat kacang polong (85% kemurnian protein) yang diperlukan = (0,12 × 2.000) / 0,85 = 282,4 g, dibanding (0,10 × 2.000) / 0,90 = 222,2 g untuk isolat kedelai (90% kemurnian pada LGC 10%). Latihan: Hitung selisih biaya bahan baku bila harga isolat polong Rp110.000/kg dan isolat kedelai Rp95.000/kg.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas protein mikroalga atau serangga secara terperinci.</p>
   <h4>Keterkaitan</h4>
