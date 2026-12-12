@@ -1,4 +1,4 @@
-<h1>Karbohidrat Pangan: Pati, Gelatinisasi, dan Gula</h1>
+<h1>Karbohidrat Pangan: Pati, Gelatinisasi, dan Gula </h1>
 
 <h2>Daftar Bab Buku 24</h2>
 
