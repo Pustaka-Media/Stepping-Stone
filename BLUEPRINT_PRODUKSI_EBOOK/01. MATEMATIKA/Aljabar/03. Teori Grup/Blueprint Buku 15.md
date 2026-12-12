@@ -140,7 +140,7 @@
 
 <details>
 <summary><h3>B. Dari homomorfisme ke aksi</h3></summary>
-<p><strong>Catatan:</strong> setiap homomorfisme grup ψ : G → Sym(X) mendefinisikan aksi kiri yang sah melalui rumus g·x = ψ(g)(x).</p>
+<p><strong>Catatan:</strong> Setiap homomorfisme grup ψ : G → Sym(X) mendefinisikan aksi kiri yang sah melalui rumus g·x = ψ(g)(x).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mengonstruksi aksi kiri dari sebarang homomorfisme ψ : G → Sym(X) dan membuktikan korespondensi bijektif antara aksi dan representasi permutasi.</p>
@@ -789,7 +789,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cari m terkecil dengan |G| | m!. 2) Uji apakah ada subgrup atau gabungan subgrup yang memberi aksi faithful pada m titik; untuk grup tunggal, cari subgrup berindeks kecil dengan core trivial.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tentukan derajat permutasi minimal μ(D₄) dan μ(ℤ₆). 1) Untuk D₄ (|D₄| = 8): 3! = 6 tidak habis dibagi 8, sedangkan 4! = 24 habis dibagi 8, sehingga μ(D₄) ≥ 4. Karena D₄ beraksi secara faithful pada 4 sudut persegi (Bab 2D), D₄ ↪ S₄, sehingga μ(D₄) = 4 &lt; 8. 2) Untuk ℤ₆ (|ℤ₆| = 6): 3! = 6, namun satu-satunya subgrup S₃ berorde 6 adalah S₃ sendiri yang non-abelian! Cek S₄ (4! = 24): tidak ada unsur berorde 6 di S₄ (maksimum orde unsur S₄ adalah 4). Cek S₅ (5! = 120): permutasi (1 2)(3 4 5) berorde kpk(2, 3) = 6, memberi subgrup siklik berorde 6 di S₅! Hasil akhir: μ(D₄) = 4 dan μ(ℤ₆) = 5 (keduanya lebih kecil dari batas Cayley tiap 8 dan 6). Verifikasi: Di S₄, partisi 4 adalah 4, 3+1, 2+2, 2+1+1, 1+1+1+1 dengan orde 4, 3, 2, 2, 1—tak satu pun = 6. Latihan: Buktikan bahwa derajat permutasi minimal untuk Q₈ adalah μ(Q₈) = 8 (tidak bisa diperkecil di bawah 8).</p>
+<p>Contoh terhitung: Tentukan derajat permutasi minimal μ(D₄) dan μ(ℤ₆). 1) Untuk D₄ (|D₄| = 8): 3! = 6 tidak habis dibagi 8, sedangkan 4! = 24 habis dibagi 8, sehingga μ(D₄) ≥ 4. Karena D₄ beraksi secara faithful pada 4 sudut persegi (Bab 2A dan 3E), D₄ ↪ S₄, sehingga μ(D₄) = 4 &lt; 8. 2) Untuk ℤ₆ (|ℤ₆| = 6): 3! = 6, namun satu-satunya subgrup S₃ berorde 6 adalah S₃ sendiri yang non-abelian! Cek S₄ (4! = 24): tidak ada unsur berorde 6 di S₄ (maksimum orde unsur S₄ adalah 4). Cek S₅ (5! = 120): permutasi (1 2)(3 4 5) berorde kpk(2, 3) = 6, memberi subgrup siklik berorde 6 di S₅! Hasil akhir: μ(D₄) = 4 dan μ(ℤ₆) = 5 (keduanya lebih kecil dari batas Cayley tiap 8 dan 6). Verifikasi: Di S₄, partisi 4 adalah 4, 3+1, 2+2, 2+1+1, 1+1+1+1 dengan orde 4, 3, 2, 2, 1—tak satu pun = 6. Latihan: Buktikan bahwa derajat permutasi minimal untuk Q₈ adalah μ(Q₈) = 8 (tidak bisa diperkecil di bawah 8).</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 7 dengan analisis efisiensi penyematan; mekanisme umum aksi pada koset kiri H ≤ G dibahas di Bab 8.</p>
 <h4>Keterkaitan</h4>
@@ -877,7 +877,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>H ⊴ G ⇔ Core_G(H) = H ⇔ ker(Φ_{G/H}) = H. Dalam kasus ini, citra Im(Φ_{G/H}) ≅ G/H bertindak secara reguler pada G/H.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Uji dua arah: jika H ⊴ G, maka ∀x ∈ G, xHx⁻¹ = H, sehingga Core_G(H) = ⋂ xHx⁻¹ = H. jika Core_G(H) = H, maka karena Core_G(H) selalu normal di G, otomatis H ⊴ G.</p>
+<p>Uji dua arah: jika H ⊴ G, maka ∀x ∈ G, xHx⁻¹ = H, sehingga Core_G(H) = ⋂ xHx⁻¹ = H. Jika Core_G(H) = H, maka karena Core_G(H) selalu normal di G, otomatis H ⊴ G.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Bandingkan aksi koset kiri S₃ pada S₃/N dengan N = A₃ = {(), (1 2 3), (1 3 2)} ⊴ S₃ terhadap kasus H = {(), (2 3)} di A. 1) Koset kiri A₃ hanya ada dua: c₁ = A₃ dan c₂ = (1 2)A₃. 2) Hitung permutasi oleh generator S₃: Φ((1 2 3)) = id (karena (1 2 3) ∈ A₃), dan Φ((1 2)) = (c₁ c₂). 3) Tentukan kernelnya: ker(Φ) = A₃ = Core_{S₃}(A₃), dan Im(Φ) ≅ S₃/A₃ ≅ ℤ₂. Hasil akhir: Karena A₃ normal, seluruh A₃ masuk ke kernel, berbeda dengan H = {(), (2 3)} yang memiliki core trivial {()}. Verifikasi: Periksa gHg⁻¹ untuk H = {(), (2 3)}: (1 2)H(1 2)⁻¹ = {(), (1 3)}, irisannya {()} ≠ H. Latihan: Tentukan kernel dan citra aksi koset kiri D₄ pada D₄/⟨r²⟩.</p>
 <h4>Batas Cakupan</h4>
@@ -1276,7 +1276,7 @@
 <h4>Poin bahasan</h4>
 <p>Jika kita menjumlahkan ukuran seluruh orbit pada partisi X, kita memperoleh |X| = |X^G| + ∑ |G·x_i| di mana setiap suku pada penjumlahan kedua habis dibagi p. Mengambil modulo p di kedua ruas langsung melenyapkan seluruh orbit tak trivial dan menyisakan |X| ≡ |X^G| (mod p).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Kongruensi Titik Tetap p-group: Jika |G| = p^n dan G beraksi pada himpunan hingga X, maka |X| ≡ |X^G| (mod p). jika p ∤ |X|, maka X^G ≠ ∅.</p>
+<p>Teorema Kongruensi Titik Tetap p-group: Jika |G| = p^n dan G beraksi pada himpunan hingga X, maka |X| ≡ |X^G| (mod p). Jika p ∤ |X|, maka X^G ≠ ∅.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung |X| mod p. 2) Jika |X| ≢ 0 (mod p), langsung simpulkan |X^G| ≥ 1 (ada titik tetap). 3) Jika |X| ≡ 0 (mod p) dan sudah diketahui ada 1 titik tetap (misal e pada konjugasi), maka wajib ada sedikitnya p titik tetap (karena |X^G| ≥ 1 dan p | |X^G| ⇒ |X^G| ≥ p)!</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1544,7 +1544,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menghitung |P_k(A)^g|: 1) tulis panjang-panjang siklus permutasi g pada A sebagai partisi (l₁, l₂, ..., l_m); 2) hitung jumlah cara memilih subhimpunan siklus yang jumlah panjangnya = k (yaitu koefisien x^k pada ∏_{j=1}^m (1 + x^{l_j})).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Hitung jumlah orbit dari aksi D₄ (berorde 8) pada himpunan P₂({1, 2, 3, 4}) (berukuran C(4, 2) = 6) dan cocokkan dengan Rumus Burnside. 1) Tipe panjang siklus D₄ pada 4 sudut {1, 2, 3, 4} adalah: e → (1,1,1,1); r, r³ → (4); r² → (2,2); 2 refleksi diagonal → (1,1,2); 2 refleksi tengah sisi → (2,2). 2) Hitung |P₂^g| (koefisien x² dalam ∏ (1 + x^{l_j})): untuk e: C(4, 2) = 6; untuk r, r³: siklus (4) tidak bisa menyusun 2 ⇒ 0; untuk r²: (1 + x²)² memberi koefisien x² = 2; untuk refleksi diagonal: (1 + x)²(1 + x²) memberi koefisien x² = 1 + 1 = 2; untuk refleksi tengah sisi: (1 + x²)² memberi koefisien x² = 2. 3) Hitung via Burnside: (1/8)[6 + 2(0) + 2 + 2(2) + 2(2)] = 16/8 = 2. Hasil akhir: Terdapat tepat 2 orbit pada 2-subset sudut persegi: sisi persegi (ukuran 4) dan diagonal persegi (ukuran 2). Verifikasi: 4 + 2 = 6 = C(4, 2), cocok sempurna dengan hasil Bab 12A! Latihan: Hitung jumlah orbit pada P₃({1, 2, 3, 4, 5, 6}) di bawah ℤ₆ (rotasi heksagon).</p>
+<p>Contoh terhitung: Hitung jumlah orbit dari aksi D₄ (berorde 8) pada himpunan P₂({1, 2, 3, 4}) (berukuran C(4, 2) = 6) dan cocokkan dengan Rumus Burnside. 1) Tipe panjang siklus D₄ pada 4 sudut {1, 2, 3, 4} adalah: e → (1,1,1,1); r, r³ → (4); r² → (2,2); 2 refleksi diagonal → (1,1,2); 2 refleksi tengah sisi → (2,2). 2) Hitung |P₂^g| (koefisien x² dalam ∏ (1 + x^{l_j})): untuk e: C(4, 2) = 6; untuk r, r³: siklus (4) tidak bisa menyusun 2 ⇒ 0; untuk r²: (1 + x²)² memberi koefisien x² = 2; untuk refleksi diagonal: (1 + x)²(1 + x²) memberi koefisien x² = 1 + 1 = 2; untuk refleksi tengah sisi: (1 + x²)² memberi koefisien x² = 2. 3) Hitung via Burnside: (1/8)[6 + 2(0) + 2 + 2(2) + 2(2)] = 16/8 = 2. Hasil akhir: Terdapat tepat 2 orbit pada 2-subset sudut persegi: sisi persegi (ukuran 4) dan diagonal persegi (ukuran 2). Verifikasi: 4 + 2 = 6 = C(4, 2), yaitu 4 sisi persegi dan 2 diagonal persegi yang tidak saling berpindah oleh rotasi maupun refleksi D₄. Latihan: Hitung jumlah orbit pada P₃({1, 2, 3, 4, 5, 6}) di bawah ℤ₆ (rotasi heksagon).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas himpunan bagian tak terurut P_k(A); aksi pada pasangan dan tupel berurut dibahas di E dan Bab 16.</p>
 <h4>Keterkaitan</h4>
@@ -1849,7 +1849,7 @@
 <h4>Tujuan</h4>
 <p>Mampu membedakan pembalikan tanpa titik tetap (k ganjil pada n genap) dari pembalikan dengan 1 titik tetap (pada n ganjil) serta menghitung kata tetapnya.</p>
 <h4>Poin bahasan</h4>
-<p>Kesalahan klasik dalam soal kalung D_n (n genap) adalah mengira semua n refleksi memiliki jumlah titik tetap yang sama! untuk n genap ada n/2 refleksi sudut dengan (n+2)/2 siklus dan n/2 refleksi sisi dengan n/2 siklus; sementara untuk n ganjil, seluruh n refleksi memiliki tipe (n+1)/2 siklus.</p>
+<p>Kesalahan klasik dalam soal kalung D_n (n genap) adalah mengira semua n refleksi memiliki jumlah titik tetap yang sama! Untuk n genap ada n/2 refleksi sudut dengan (n+2)/2 siklus dan n/2 refleksi sisi dengan n/2 siklus; sementara untuk n ganjil, seluruh n refleksi memiliki tipe (n+1)/2 siklus.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk n genap dan refleksi g = r^k s (k ganjil), c(g) = n/2, sehingga |(A^n)^g| = |A|^{n/2}. (Untuk n ganjil, setiap refleksi memiliki c(g) = (n+1)/2.)</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2008,7 +2008,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jalankan lima pos pemeriksaan berurutan pada setiap masalah kombinasi simetri atau dekomposisi grup; bila satu pos gagal, lacak kembali siklus g yang terlewat atau invers yang tertukar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Susun sertifikat orbit akhir untuk aksi grup rotasi tetrahedron beraturan T ≅ A₄ (|T| = 12) pada pewarnaan 4 sisinya dengan k = 2 warna (|X| = 2⁴ = 16). 1) Aksi T pada 4 sisi sah (identik dengan aksi natural A₄ pada {1, 2, 3, 4}). 2) Tabel |X^g|: e (1 unsur, 4 siklus) ⇒ 2⁴=16; 8 rotasi 120°/240° (tipe (3)(1), 2 siklus) ⇒ 2²=4; 3 rotasi 180° (tipe (2)(2), 2 siklus) ⇒ 2²=4. 3) Hitung Burnside: m = (1/12)[16 + 8(4) + 3(4)] = (16 + 32 + 12)/12 = 60/12 = 5 (bulat!). Langkah 4–5: Daftar 5 wakil (banyak sisi hitam 0, 1, 2, 3, 4): 0 hitam (|Stab|=12, |Orb|=1); 1 hitam (|Stab|=3, |Orb|=4); 2 hitam (|Stab|=2, |Orb|=6); 3 hitam (|Stab|=3, |Orb|=4); 4 hitam (|Stab|=12, |Orb|=1). Hasil akhir: Semua ukuran orbit {1, 4, 6, 4, 1} membagi 12, dan 1 + 4 + 6 + 4 + 1 = 16 = |X| (sertifikat lulus). Verifikasi: Nilai m = 5 cocok dengan jumlah bilangan 0..4 karena setiap bobot warna di tetrahedron membentuk tepat 1 orbit. Latihan: Susun sertifikat orbit akhir lengkap untuk pewarnaan 4 sisi tetrahedron dengan k = 3 warna di bawah T ≅ A₄ (target: m = 15).</p>
+<p>Contoh terhitung: Susun sertifikat orbit akhir untuk aksi grup rotasi tetrahedron beraturan T ≅ A₄ (|T| = 12) pada pewarnaan 4 sisinya dengan k = 2 warna (|X| = 2⁴ = 16). 1) Aksi T pada 4 sisi sah (identik dengan aksi natural A₄ pada {1, 2, 3, 4}). 2) Tabel |X^g|: e (1 unsur, 4 siklus) ⇒ 2⁴=16; 8 rotasi 120°/240° (tipe (3)(1), 2 siklus) ⇒ 2²=4; 3 rotasi 180° (tipe (2)(2), 2 siklus) ⇒ 2²=4. 3) Hitung Burnside: m = (1/12)[16 + 8(4) + 3(4)] = (16 + 32 + 12)/12 = 60/12 = 5 (bulat!). 4–5) Daftar 5 wakil (banyak sisi hitam 0, 1, 2, 3, 4): 0 hitam (|Stab|=12, |Orb|=1); 1 hitam (|Stab|=3, |Orb|=4); 2 hitam (|Stab|=2, |Orb|=6); 3 hitam (|Stab|=3, |Orb|=4); 4 hitam (|Stab|=12, |Orb|=1). Hasil akhir: Semua ukuran orbit {1, 4, 6, 4, 1} membagi 12, dan 1 + 4 + 6 + 4 + 1 = 16 = |X| (sertifikat lulus). Verifikasi: Nilai m = 5 cocok dengan jumlah bilangan 0..4 karena setiap bobot warna di tetrahedron membentuk tepat 1 orbit. Latihan: Susun sertifikat orbit akhir lengkap untuk pewarnaan 4 sisi tetrahedron dengan k = 3 warna di bawah T ≅ A₄ (target: m = 15).</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup seluruh Buku 15 (Aksi Grup dan Kombinatorika Simetri); kajian Teorema Dasar Grup Abelian Hingga, Teorema Sylow, dan pengantar grup sederhana dilanjutkan di Buku 16.</p>
 <h4>Keterkaitan</h4>
