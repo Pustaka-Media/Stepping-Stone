@@ -13,7 +13,7 @@
 <h4>Definisi &amp; notasi</h4><p>Bilangan asli ℕ adalah bilangan cacah positif 1, 2, 3, dan seterusnya; bilangan bulat ℤ menambahkan nol serta lawan negatif.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji berjenjang: bila x dapat ditulis p/q dengan p, q ∈ ℤ dan q ≠ 0 maka x ∈ ℚ; bila tidak dapat, x irasional; kedua jenis itu tetap anggota ℝ.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Klasifikasikan −7, 0, 3/4, 0,3 berulang, √5, dan π: didapat −7, 0 ∈ ℤ (dengan 0 bukan anggota ℕ), sedangkan 3/4 dan 0,3 berulang ∈ ℚ karena 0,3 berulang sama dengan 1/3, sementara √5 dan π ∈ ℝ tetapi bukan ℚ. Latihan: klasifikasikan 0,5; −3; √7; dan 0 ke himpunan terkecil yang memuatnya.</p>
-<h4>Batas Cakupan</h4><p>Klasifikasi berjenjang disertai alasan satu kalimat per tingkat, tanpa bukti formal ketidakrasionalan √2 dibahas di Buku 39.</p>
+<h4>Batas Cakupan</h4><p>Klasifikasi berjenjang disertai alasan satu kalimat per tingkat, tanpa bukti formal ketidakrasionalan √2 yang dibahas di Buku 39.</p>
 <h4>Keterkaitan</h4><p>Bab 2 buku ini memakai garis bilangan untuk menafsirkan jarak dua titik, dan penafsiran pemetaan sebagai kurva bidang dibahas di Buku 02 Bab 1. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.1 bilangan real dan garis bilangan; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.1 bilangan real dan himpunan bagiannya.</p>
 </details>
 <details>
@@ -58,7 +58,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk mengubah desimal berulang dengan k digit periode ke pecahan p/q, misalkan x = 0,2727..., kalikan 10ᵏx = 27,2727..., lalu kurangkan (10ᵏ − 1)x = 27 sehingga x = 27/99 = 3/11.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Bilangan 0,142857142857... berulang dengan periode 6 sehingga sama dengan 1/7 ∈ ℚ, sedangkan 1,4142135... (√2) tak berulang sehingga bukan ℚ; aproksimasi 1,414 hanya hampiran rasional. Latihan: nyatakan 0,272727... sebagai pecahan p/q untuk membuktikan keanggotaannya di ℚ.</p>
 <h4>Batas Cakupan</h4><p>Penyajian contoh salah, penjelasan sebab galat, lalu perbaikan langkah yang benar; tanpa bukti formal ketidakrasionalan bilangan.</p>
-<h4>Keterkaitan</h4><p>Bab 4 buku ini membahas penyederhanaan radikal seperti √2 dan Bab 29 mendalami representasi deret tak hingga bagi desimal berulang. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.1 bilangan real dan garis bilangan; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.1 bilangan real dan himpunan bagiannya.</p>
+<h4>Keterkaitan</h4><p>Bab 4 buku ini membahas penyederhanaan radikal seperti √2 dan Buku 29 mendalami representasi deret tak hingga bagi desimal berulang. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.1 bilangan real dan garis bilangan; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.1 bilangan real dan himpunan bagiannya.</p>
 </details>
 </details>
 <details>
@@ -406,11 +406,11 @@
 <details>
 <summary><h3>E. Kasus batas: menyederhanakan tanpa menuliskan syarat domain</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu menunjukkan bahwa penyederhanaan tanpa syarat domain menghasilkan fungsi yang berbeda dari fungsi asal serta membiasakan penulisan syarat di setiap langkah.</p>
-<h4>Poin bahasan</h4><p>Perbandingan (x² − 1)/(x − 1) dengan x + 1 pada x = 1; Akibat galat pada grafik dan pada evaluasi numerik.</p>
-<h4>Definisi &amp; notasi</h4><p>Dua fungsi disebut sama bila domainnya identik dan nilainya identik pada setiap anggota domain.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tentukan domain ekspresi asal lebih dulu, lakukan pembatalan faktor, lalu tuliskan kembali domain asal pada hasil dan periksa dengan mengevaluasi titik yang dikecualikan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Ekspresi f(x) = (x² − 1)/(x − 1) hanya sama dengan g(x) = x + 1 untuk x ≠ 1 karena f(1) tak terdefinisi (penyebut 0), sedangkan g(1) = 2. Latihan: tuliskan syarat domain untuk penyederhanaan (x² − 25)/(x − 5) = x + 5 dan uji pada x = 5.</p>
+<h4>Tujuan</h4><p>Mampu menjaga syarat domain aljabar dari penyebut asal setiap kali menyederhanakan pecahan rasional berfaktor sekutu.</p>
+<h4>Poin bahasan</h4><p>Syarat penyebut asal pada penyederhanaan (x − 2)/(x² − 4); Pengecualian nilai peubah yang hilang dari penyebut akhir.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesetaraan ekspresi rasional menuntut nilai pembilang-penyebut terdefinisi; faktor (x − a) yang dicoret tetap mewariskan syarat x ≠ a.</p>
+<h4>Rumus &amp; prosedur</h4><p>Faktorkan pembilang dan penyebut asal, catat seluruh pembuat nol penyebut asal, lalu coret faktor sekutu dan pertahankan syarat pengecualiannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Bentuk (x − 2)/(x² − 4) = (x − 2)/((x − 2)(x + 2)) disederhanakan menjadi 1/(x + 2) dengan syarat x ≠ 2 dan x ≠ −2; pada x = 2 ekspresi awal 0/0 sedangkan hasil akhir bernilai 1/4. Latihan: sederhanakan (x + 3)/(x² − 9) dan sebutkan kedua syarat domainnya.</p>
 <h4>Batas Cakupan</h4><p>Satu contoh penuh yang memperlihatkan selisih domain, diikuti prosedur pemeriksaan yang dapat diulang pada bentuk rasional lain.</p>
 <h4>Keterkaitan</h4><p>Bab 3 buku ini menetapkan titik yang dikecualikan lewat analisis tanda dan lubang grafik akibat pembatalan dibahas tuntas pada Bab 21 buku ini, sedangkan diskontinuitas terhapuskan diklasifikasikan di Buku 03 Bab 9. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.4 ekspresi rasional; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.6 pecahan aljabar rasional dan domain.</p>
 </details>
@@ -586,7 +586,7 @@
 <h4>Tujuan</h4><p>Mampu mendeteksi galat tertukarnya peran a² dan b² pada elips maupun hiperbola serta menjaga syarat keduanya positif saat membaca persamaan.</p>
 <h4>Poin bahasan</h4><p>Perbedaan cara menentukan a² pada elips dan pada hiperbola; Akibat galat terhadap letak fokus dan kemiringan garis bantu.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada elips a² adalah penyebut terbesar, sedangkan pada hiperbola a² adalah penyebut suku positif tanpa memandang besarnya.</p>
-<h4>Rumus &amp; prosedur</h4><p>Baca tanda lebih dulu dan bukan besarnya angka: jumlah kuadrat berarti elips dengan a² terbesar, selisih kuadrat berarti hiperbola dengan a² pada suku positif, lalu hitung c sesuai kurbanya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca tanda lebih dulu dan bukan besarnya angka: jumlah kuadrat berarti elips dengan a² terbesar, selisih kuadrat berarti hiperbola dengan a² pada suku positif, lalu hitung c sesuai kurvanya.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Elips x²/9 + y²/25 = 1 bersumbu utama vertikal dengan a = 5, b = 3, dan c = √(25 − 9) = 4 sehingga fokusnya di (0, ±4), bukan di (±4, 0). Latihan: sebutkan sumbu utama elips x²/9 + y²/36 = 1 dan jelaskan kekeliruan bila a² dan b² ditukar.</p>
 <h4>Batas Cakupan</h4><p>Dua contoh diagnosis dengan koreksi penuh, dilengkapi prosedur periksa empat langkah yang membedakan kedua kurva secara tegas.</p>
 <h4>Keterkaitan</h4><p>Bab 3 buku ini melatih pembacaan tanda ekspresi yang menjadi kunci pembeda kedua kurva, dan bentuk standar kurva kuadrat dipakai lagi pada koordinat kutub di Buku 20 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §11.2 elips dan §11.3 hiperbola; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §10.1 elips dan §10.2 hiperbola.</p>
@@ -883,7 +883,7 @@
 <h4>Definisi &amp; notasi</h4><p>Satuan sudut baku kalkulus adalah radian karena hanya pada satuan itu hasil bagi sin h/h mendekati satu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ubah seluruh sudut ke radian sebelum menurunkan; bila soal memaksa derajat, kalikan hasil turunan dengan π/180 dan nyatakan faktor koreksi itu secara eksplisit.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk h = 0,01 radian diperoleh sin h/h ≈ 0,99998, sedangkan untuk h = 0,01 derajat diperoleh sin h/h ≈ 0,01745 yang mendekati π/180 ≈ 0,01745. Latihan: jelaskan mengapa sin h/h ≈ 0,99998 untuk h = 0,01 radian tetapi berbeda jauh bila h dinyatakan dalam derajat.</p>
-<h4>Batas Cakupan</h4><p>Penjelasan intuitif lewat perbandingan nilai sin h/h pada h kecil dalam dua satuan, tanpa pembuktian limit formal dibahas di Buku 03 Bab 6–7.</p>
+<h4>Batas Cakupan</h4><p>Penjelasan intuitif lewat perbandingan nilai sin h/h pada h kecil dalam dua satuan, tanpa pembuktian limit formal yang dibahas di Buku 03 Bab 6–7.</p>
 <h4>Keterkaitan</h4><p>Bab 23 buku ini memperkenalkan hasil bagi beda hingga yang menjadi tempat faktor satuan itu muncul, dan penurunan lengkap turunan trigonometri dalam radian dikerjakan di Buku 04 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §5.1 lingkaran satuan dan §6.1 ukuran radian; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §7.1 ukuran sudut radian dan §7.3 lingkaran satuan.</p>
 </details>
 </details>
@@ -1371,7 +1371,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Definisikan peubah beserta satuannya, tulis besaran sasaran sebagai ungkapan dua peubah, lalu daftar seluruh hubungan yang diberikan soal sebagai bahan eliminasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk pagar persegi panjang dengan kawat 40 m, misalkan x lebarnya sehingga panjangnya 20 − x dan luasnya L(x) = x(20 − x) dalam satuan meter persegi. Latihan: tuliskan relasi awal untuk pagar persegi panjang berkawat 60 m dengan lebar x.</p>
 <h4>Batas Cakupan</h4><p>Prosedur empat langkah pada tiga soal kendala berbeda jenis, masing-masing berhenti pada relasi dua peubah sebelum eliminasi dikerjakan.</p>
-<h4>Keterkaitan</h4><p>Bab 11 buku ini menetapkan domain dan aturan fungsi yang menjadi bentuk akhir model, Bab 23 memakai fungsi model untuk mengukur laju perubahan rata-rata, dan optimasi nilainya dikerjakan di Buku 05 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
+<h4>Keterkaitan</h4><p>Bab 11 buku ini menetapkan domain dan aturan fungsi yang menjadi bentuk akhir model, Bab 23 memakai fungsi model untuk mengukur laju perubahan rata-rata, dan optimasi nilainya dikerjakan di Buku 05 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
 <details>
 <summary><h3>B. Kendala geometri untuk mengeliminasi variabel kedua</h3></summary>
@@ -1382,7 +1382,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan kendala terhadap peubah terikat, substitusikan ke relasi sasaran, lalu sederhanakan sehingga diperoleh fungsi satu peubah berbentuk polinomial atau rasional.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Kotak tanpa tutup bervolume 32 m³ beralas persegi x dan tinggi t; kendala x²t = 32 memberi t = 32/x² sehingga luas permukaannya L(x) = x² + 4x(32/x²) = x² + 128/x. Latihan: eliminasi peubah kedua pada kotak tanpa tutup bervolume 27 m³ beralas persegi.</p>
 <h4>Batas Cakupan</h4><p>Tiga contoh eliminasi lengkap dengan penulisan fungsi satu peubah hasil akhirnya beserta penyederhanaan aljabar yang menyertainya.</p>
-<h4>Keterkaitan</h4><p>Bab 7 buku ini melatih penyederhanaan pecahan yang muncul pada model hasil eliminasi, Bab 8 menyediakan alat geometri koordinat untuk kendala berbentuk jarak, dan optimasi modelnya dikerjakan di Buku 05 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
+<h4>Keterkaitan</h4><p>Bab 7 buku ini melatih penyederhanaan pecahan yang muncul pada model hasil eliminasi, Bab 8 menyediakan alat geometri koordinat untuk kendala berbentuk jarak, dan optimasi modelnya dikerjakan di Buku 05 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
 <details>
 <summary><h3>C. Batas domain fisis dan alasan penetapannya</h3></summary>
@@ -1393,7 +1393,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Daftarkan seluruh syarat fisis dan syarat aljabar, selesaikan masing-masing menjadi interval, lalu ambil irisannya sebagai domain model dan nyatakan alasan setiap ujungnya.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Model L(x) = x(20 − x) untuk pagar berkawat 40 m berdomain 0 &lt; x &lt; 20 karena x = 0 dan x = 20 membuat salah satu sisinya hilang sehingga tidak terbentuk persegi panjang. Latihan: tentukan batas domain fisis model pagar berkawat 60 m.</p>
 <h4>Batas Cakupan</h4><p>Penentuan domain pada tiga model berbeda dengan alasan tiap batas dinyatakan dalam satu kalimat, termasuk kasus interval terbuka di ujung atas.</p>
-<h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan penyelesaian pertidaksamaan yang menghasilkan interval domain, Bab 11 menetapkan domain alami sebagai pembandingnya, dan optimasi pada interval tertutup dikerjakan di Buku 05 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
+<h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan penyelesaian pertidaksamaan yang menghasilkan interval domain, Bab 11 menetapkan domain alami sebagai pembandingnya, dan optimasi pada interval tertutup dikerjakan di Buku 05 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
 <details>
 <summary><h3>D. Uji dimensi serta uji kasus batas model</h3></summary>
@@ -1404,7 +1404,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa satuan setiap suku lebih dulu, lalu hitung nilai model pada dua kasus batas, dan bandingkan hasilnya dengan taksiran yang wajar dari konteks soal.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Model L(x) = x² + 128/x untuk kotak bervolume 32 m³ lolos uji dimensi karena x² bersatuan m² dan 128/x juga m², sedangkan kasus batas x mendekati nol membuat L membesar tanpa batas. Latihan: uji dimensi model volume V(x) = x(30 − 2x)² (dalam m³) untuk kotak dari karton persegi.</p>
 <h4>Batas Cakupan</h4><p>Kedua uji diterapkan pada tiga model lengkap dengan kesimpulan diterima atau ditolak, disertai perbaikan bila ditemukan ketidaksesuaian.</p>
-<h4>Keterkaitan</h4><p>Bab 20 buku ini memakai perilaku ujung untuk menafsirkan model polinomial, Bab 23 mengukur laju perubahan model yang sama, dan verifikasi model terhadap data nyata dibahas di Buku 40 Bab 7. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
+<h4>Keterkaitan</h4><p>Bab 20 buku ini memakai perilaku ujung untuk menafsirkan model polinomial, Bab 23 mengukur laju perubahan model yang sama, dan verifikasi model terhadap data nyata dibahas di Buku 40 Bab 7. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
 <details>
 <summary><h3>E. Kasus batas: memakai domain aljabar penuh untuk besaran fisis</h3></summary>
@@ -1415,7 +1415,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan domain aljabar lebih dulu, lalu saring dengan syarat fisis berupa tanda dan makna besaran, dan tuliskan domain akhir beserta alasan setiap batasnya.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Model L(x) = x(20 − x) terdefinisi untuk semua x secara aljabar, tetapi L(−5) = (−5)(25) = −125 m² tidak bermakna sebagai luas sehingga domain fisisnya (0, 20). Latihan: jelaskan mengapa domain aljabar model luas tidak semuanya bermakna fisis.</p>
 <h4>Batas Cakupan</h4><p>Satu contoh penuh yang membandingkan domain aljabar dengan domain fisis, ditutup prosedur periksa tiga langkah untuk model satu peubah.</p>
-<h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan penyelesaian pertidaksamaan yang menyaring domain, Bab 11 membedakan domain alami dari domain yang ditetapkan, dan optimasi model pada domain fisis dikerjakan di Buku 05 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
+<h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan penyelesaian pertidaksamaan yang menyaring domain, Bab 11 membedakan domain alami dari domain yang ditetapkan, dan optimasi model pada domain fisis dikerjakan di Buku 05 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
 <details>
 <summary><h3>F. Daftar periksa mandiri sebelum masuk kalkulus</h3></summary>
@@ -1426,6 +1426,6 @@
 <h4>Rumus &amp; prosedur</h4><p>Pertama kerjakan satu soal kecil untuk tiap butir tanpa catatan, lalu tandai butir yang gagal, kemudian ulangi bab yang ditunjuk, misalnya butir domain fungsi menunjuk Bab 11.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: butir menyederhanakan akar diuji dengan √(72x⁵) dan menunjuk Bab 4 bila gagal, sedangkan butir menentukan domain diuji dengan (x + 1)/(x² − 4) dan menunjuk Bab 7. Latihan: uji butir jarak antara (1, −2) dan (4, 2), persamaan garis melalui (2, 1) yang tegak lurus y = 2x − 3, serta periksa hasil 3x + 7 = 1 dengan substitusi balik.</p>
 <h4>Batas Cakupan</h4><p>Daftar periksa ini hanya menilai kesiapan memakai Buku 01; kemampuan menurunkan dan mengintegralkan dinilai pada Buku 04 dan Buku 09.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menutup Bab 24 dan seluruh Buku 01, lalu menyerahkan pembaca ke Buku 02. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan §2.5 pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup Bab 24 dan seluruh Buku 01, lalu menyerahkan pembaca ke Buku 02. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
 </details>
