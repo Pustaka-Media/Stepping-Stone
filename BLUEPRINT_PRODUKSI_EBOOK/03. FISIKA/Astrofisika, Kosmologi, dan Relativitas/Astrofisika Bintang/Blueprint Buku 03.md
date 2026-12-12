@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Krisis Energi Bintang dan Kelahiran Astrofisika Nuklir</h2></summary>
 
-<p><em>Konteks bab:</em> Bab pembuka ini menelusuri krisis fisika abad ke-19 ketika energi gravitasi gagal menjelaskan umur Matahari dan Bumi, lalu memperkenalkan kesetaraan massa–energi sebagai fondasi pembangkitan energi bintang.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini menelusuri krisis fisika abad ke-19 ketika energi gravitasi gagal menjelaskan umur Matahari dan Bumi, lalu memperkenalkan kesetaraan massa–energi sebagai fondasi pembangkitan energi bintang.</p>
 
   <details>
   <summary><h3>A. Skala Waktu Kelvin–Helmholtz vs Umur Bumi</h3></summary>
@@ -60,7 +60,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan massa hidrogen yang tersedia di inti: M_H,core = f_core × X × M. 2) Hitung energi nuklir total E_nuc = η M_H,core c². 3) Bagi dengan luminositas: τ_nuc = E_nuc / L.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan f_core ≈ 0,14 dan X = 0,71 (sehingga f_core × X ≈ 0,14 × 0,71 ≈ 0,10, atau 10% massa bintang berupa hidrogen yang terbakar), energi tersedia di Matahari adalah E_nuc = 0,00712 × 0,10 × 1,989×10³⁰ × (2,998×10⁸)² = 1,274 × 10⁴⁴ J. Maka τ_nuc = 1,274×10⁴⁴ / 3,828×10²⁶ = 3,33 × 10¹⁷ s ≈ 10,5 miliar tahun! Angka ini melampaui umur Tata Surya (4,57 miliar tahun) dan menempatkan Matahari di paruh baya. Latihan: Jika fraksi bahan bakar inti hanya 0,071 (X = 0,71 × f_core = 0,10), hitung ulang τ_nuc Matahari.</p>
+  <p>Contoh: Dengan f_core ≈ 0,14 dan X = 0,71 (sehingga f_core × X ≈ 0,14 × 0,71 ≈ 0,10, atau 10% massa bintang berupa hidrogen yang terbakar), energi tersedia di Matahari adalah E_nuc = 0,00712 × 0,10 × 1,989×10³⁰ × (2,998×10⁸)² = 1,274 × 10⁴⁴ J. Maka τ_nuc = 1,274×10⁴⁴ / 3,828×10²⁶ = 3,33 × 10¹⁷ s ≈ 10,5 miliar tahun! Angka ini melampaui umur Tata Surya (4,57 miliar tahun) dan menempatkan Matahari di paruh baya. Latihan: Jika fraksi bahan bakar hidrogen inti total f_core × X hanya 0,071 (dengan f_core = 0,10 dan X = 0,71), hitung ulang τ_nuc Matahari.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: mengasumsikan L konstan; evolusi kenaikan luminositas ~30% selama deret utama dibahas di Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -110,7 +110,7 @@
 <details>
 <summary><h2>Bab 2: Energi Ikat Inti, Defek Massa, dan Nilai Q Reaksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membangun landasan energetika reaksi nuklir: bagaimana defek massa menentukan nilai Q suatu reaksi, mengapa energi ikat per nukleon mencapai puncak di sekitar besi dan nikel, serta perbandingannya dengan energi kimia dan gravitasi.</p>
+<p><strong>Catatan:</strong> Bab ini membangun landasan energetika reaksi nuklir: bagaimana defek massa menentukan nilai Q suatu reaksi, mengapa energi ikat per nukleon mencapai puncak di sekitar besi dan nikel, serta perbandingannya dengan energi kimia dan gravitasi.</p>
 
   <details>
   <summary><h3>A. Defek Massa dan Energi Ikat per Nukleon</h3></summary>
@@ -213,7 +213,7 @@
 <details>
 <summary><h2>Bab 3: Penghalang Coulomb, Penerowongan Kuantum, dan Puncak Gamow</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini memecahkan paradoks klasik mengapa fusi tetap berlangsung pada suhu 15 juta K padahal penghalang elektrostatik antarproton setara miliaran Kelvin, lewat mekanisme penerowongan kuantum dan jendela energi Gamow.</p>
+<p><strong>Catatan:</strong> Bab ini memecahkan paradoks klasik mengapa fusi tetap berlangsung pada suhu 15 juta K padahal penghalang elektrostatik antarproton setara miliaran Kelvin, lewat mekanisme penerowongan kuantum dan jendela energi Gamow.</p>
 
   <details>
   <summary><h3>A. Penghalang Coulomb Klasik vs Energi Termal Inti Bintang</h3></summary>
@@ -335,7 +335,7 @@
 <details>
 <summary><h2>Bab 4: Rantai Proton–Proton (pp-I, pp-II, dan pp-III)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membedah jalur reaksi fusi hidrogen pertama yang menopang bintang bermassa rendah hingga seperti Matahari, termasuk peran interaksi lemah sebagai pengatur umur Matahari serta ketiga cabang pembentuk helium-4.</p>
+<p><strong>Catatan:</strong> Bab ini membedah jalur reaksi fusi hidrogen pertama yang menopang bintang bermassa rendah hingga seperti Matahari, termasuk peran interaksi lemah sebagai pengatur umur Matahari serta ketiga cabang pembentuk helium-4.</p>
 
   <details>
   <summary><h3>A. Langkah Pembuka p + p → ²H + e⁺ + ν_e dan Interaksi Lemah</h3></summary>
@@ -457,7 +457,7 @@
 <details>
 <summary><h2>Bab 5: Siklus Karbon–Nitrogen–Oksigen (CNO-I dan CNO-II)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menguraikan mekanisme kedua pembakaran hidrogen yang dikemukakan Bethe dan von Weizsäcker secara independen, di mana karbon, nitrogen, dan oksigen berperan sebagai katalis nuklir.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme kedua pembakaran hidrogen yang dikemukakan Bethe dan von Weizsäcker secara independen, di mana karbon, nitrogen, dan oksigen berperan sebagai katalis nuklir.</p>
 
   <details>
   <summary><h3>A. Prinsip Katalisis Nuklir pada Siklus CNO</h3></summary>
@@ -579,7 +579,7 @@
 <details>
 <summary><h2>Bab 6: Kapan pp-Chain vs Siklus CNO Dominan?</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjawab secara kuantitatif salah satu pertanyaan sentral Buku 03: di suhu dan massa bintang berapakah peralihan dominasi dari rantai proton–proton ke siklus CNO terjadi, serta bagaimana implikasinya terhadap struktur dalam bintang.</p>
+<p><strong>Catatan:</strong> Bab ini menjawab secara kuantitatif salah satu pertanyaan sentral Buku 03: di suhu dan massa bintang berapakah peralihan dominasi dari rantai proton–proton ke siklus CNO terjadi, serta bagaimana implikasinya terhadap struktur dalam bintang.</p>
 
   <details>
   <summary><h3>A. Titik Persilangan Suhu Kritis (~1,7 × 10⁷ K)</h3></summary>
@@ -682,7 +682,7 @@
 <details>
 <summary><h2>Bab 7: Kelelahan Hidrogen Inti dan Transisi Menuju Pembakaran Cangkang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas apa yang terjadi ketika cadangan hidrogen di pusat bintang menipis: kenaikan berat molekul rata-rata, batas Schönberg–Chandrasekhar untuk inti helium isotermal, serta penyalaan cangkang hidrogen yang mengembangkan selubung bintang.</p>
+<p><strong>Catatan:</strong> Bab ini membahas apa yang terjadi ketika cadangan hidrogen di pusat bintang menipis: kenaikan berat molekul rata-rata, batas Schönberg–Chandrasekhar untuk inti helium isotermal, serta penyalaan cangkang hidrogen yang mengembangkan selubung bintang.</p>
 
   <details>
   <summary><h3>A. Perubahan Berat Molekul Rata-Rata (μ) Selama Fusi Hidrogen</h3></summary>
@@ -785,7 +785,7 @@
 <details>
 <summary><h2>Bab 8: Pembakaran Helium: Proses Tripel-Alfa dan Resonansi Hoyle</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas bagaimana bintang melompati celah ketidakstabilan inti A=5 dan A=8 melalui proses dua tahap tripel-alfa serta peran krusial resonansi nuklir karbon-12 yang diprediksi Fred Hoyle.</p>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana bintang melompati celah ketidakstabilan inti A=5 dan A=8 melalui proses dua tahap tripel-alfa serta peran krusial resonansi nuklir karbon-12 yang diprediksi Fred Hoyle.</p>
 
   <details>
   <summary><h3>A. Celah Massa A = 5 dan A = 8 sebagai Penghalang Alamiah</h3></summary>
@@ -817,9 +817,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kesetimbangan statistik nuklir 2 α ↔ ⁸Be adalah kondisi di mana laju pembentukan ⁸Be dari tumbukan dua partikel alfa tepat sama dengan laju peluruhan spontannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tulis persamaan Saha nuklir (tanpa elektron, dengan massa tereduksi μ_αα = m_α/2): n(⁸Be) = (1/2) n_α² (h² / (2π μ_αα k_B T))^(3/2) exp(−91,8 keV / (k_B T)) (faktor 1/2 untuk dua partikel alfa identik). 2) Substitusikan T = 10⁸ K dan ρ = 10⁸ kg/m³.</p>
+  <p>1) Tulis persamaan Saha nuklir (tanpa elektron, dengan massa tereduksi μ_αα = m_α/2): n(⁸Be) = n_α² (h² / (2π μ_αα k_B T))^(3/2) exp(−91,8 keV / (k_B T)). 2) Substitusikan T = 10⁸ K dan ρ = 10⁸ kg/m³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada T = 1,0 × 10⁸ K (k_B T = 8,617 keV) dan ρ = 1,0 × 10⁸ kg/m³ (n_α = ρ / m_α = 1,50 × 10³¹ m⁻³), faktor eksponensial bernilai exp(−91,8 / 8,617) = 2,36 × 10⁻⁵, dan suku volume kuantum (h² / (2π μ_αα k_B T))^(3/2) = 1,88 × 10⁻³⁹ m³. Dengan faktor statistik 1/2, rasio n(⁸Be)/n_α = 0,5 × 1,50×10³¹ × 1,88×10⁻³⁹ × 2,36×10⁻⁵ ≈ 3,3 × 10⁻¹³ (sekitar 3 inti ⁸Be per 10 triliun partikel alfa—cukup untuk memicu penangkapan alfa ketiga!). Latihan: Hitung kembali rasio n(⁸Be)/n_α jika suhu naik menjadi T = 1,5 × 10⁸ K.</p>
+  <p>Contoh: Pada T = 1,0 × 10⁸ K (k_B T = 8,617 keV) dan ρ = 1,0 × 10⁸ kg/m³ (n_α = ρ / m_α = 1,50 × 10³¹ m⁻³), faktor eksponensial bernilai exp(−91,8 / 8,617) = 2,36 × 10⁻⁵, dan suku volume kuantum (h² / (2π μ_αα k_B T))^(3/2) = 1,88 × 10⁻³⁹ m³. Jadi rasio n(⁸Be)/n_α = 1,50×10³¹ × 1,88×10⁻³⁹ × 2,36×10⁻⁵ ≈ 6,7 × 10⁻¹³ (sekitar 6–7 inti ⁸Be per 10 triliun partikel alfa—cukup untuk memicu penangkapan alfa ketiga!). Latihan: Hitung kembali rasio n(⁸Be)/n_α jika suhu naik menjadi T = 1,5 × 10⁸ K.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: mengabaikan koreksi penyaringan elektron pada kesetimbangan ⁸Be.</p>
   <h4>Keterkaitan</h4>
@@ -907,7 +907,7 @@
 <details>
 <summary><h2>Bab 9: Pembakaran Karbon, Neon, dan Oksigen pada Bintang Masif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini mengikuti nasib bintang bermassa ≥8 M☉ yang intinya cukup berat untuk mengatasi tekanan degenerasi dan menyalakan reaksi fusi ion berat secara berurutan pada suhu 500 juta hingga 2 miliar Kelvin.</p>
+<p><strong>Catatan:</strong> Bab ini mengikuti nasib bintang bermassa ≥8 M☉ yang intinya cukup berat untuk mengatasi tekanan degenerasi dan menyalakan reaksi fusi ion berat secara berurutan pada suhu 500 juta hingga 2 miliar Kelvin.</p>
 
   <details>
   <summary><h3>A. Ambang Massa ~8 M☉ untuk Penyalaan Karbon Non-Degenerat</h3></summary>
@@ -1029,7 +1029,7 @@
 <details>
 <summary><h2>Bab 10: Pembakaran Silikon dan Struktur Bawang Bintang Masif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas fase pembakaran hidrostatik paling ekstrem sebelum inti bintang kehabisan energi eksotermik: pembakaran silikon menjadi grup besi melalui mekanisme penataan ulang alfa dan arsitektur lapisan bawang bintang masif.</p>
+<p><strong>Catatan:</strong> Bab ini membahas fase pembakaran hidrostatik paling ekstrem sebelum inti bintang kehabisan energi eksotermik: pembakaran silikon menjadi grup besi melalui mekanisme penataan ulang alfa dan arsitektur lapisan bawang bintang masif.</p>
 
   <details>
   <summary><h3>A. Mengapa ²⁸Si + ²⁸Si Terlarang dan Mekanisme Penataan Ulang Alfa</h3></summary>
@@ -1132,7 +1132,7 @@
 <details>
 <summary><h2>Bab 11: Mengapa Besi Adalah Akhir Reaksi Eksotermik?</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini mengupas secara khusus pertanyaan konseptual paling krusial dalam astrofisika nuklir: apa yang terjadi secara energi, termodinamika, dan kestabilan inti begitu fusi mencoba melampaui besi-56 dan nikel-62.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas secara khusus pertanyaan konseptual paling krusial dalam astrofisika nuklir: apa yang terjadi secara energi, termodinamika, dan kestabilan inti begitu fusi mencoba melampaui besi-56 dan nikel-62.</p>
 
   <details>
   <summary><h3>A. Bukti Kuantitatif Nilai Q Negatif di Atas Puncak Besi</h3></summary>
@@ -1235,7 +1235,7 @@
 <details>
 <summary><h2>Bab 12: Nukleosintesis di Luar Bintang: Big Bang dan Spalasi Sinar Kosmik</h2></summary>
 
-<p><em>Konteks bab:</em> Sesuai Batas Cakupan Buku 03 mengenai nukleosintesis di bintang dan di luar bintang, bab ini membahas dua pabrik unsur kosmik yang bekerja di luar inti bintang: Nukleosintesis Big Bang (BBN) dan spalasi sinar kosmik di medium antarbintang.</p>
+<p><strong>Catatan:</strong> Sesuai Batas Cakupan Buku 03 mengenai nukleosintesis di bintang dan di luar bintang, bab ini membahas dua pabrik unsur kosmik yang bekerja di luar inti bintang: Nukleosintesis Big Bang (BBN) dan spalasi sinar kosmik di medium antarbintang.</p>
 
   <details>
   <summary><h3>A. Nukleosintesis Big Bang (BBN): Dari Quark–Nukleon ke ⁴He</h3></summary>
@@ -1338,7 +1338,7 @@
 <details>
 <summary><h2>Bab 13: Nukleosintesis Unsur Berat: Proses-s dan Proses-r</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan bagaimana seluruh unsur di atas besi dan nikel (Z &gt; 26 hingga Z = 92) dibentuk melalui penangkapan neutron berulang, baik secara lambat di bintang raksasa asimtotik (AGB) maupun secara cepat di peristiwa ekstrem.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana seluruh unsur di atas besi dan nikel (Z &gt; 26 hingga Z = 92) dibentuk melalui penangkapan neutron berulang, baik secara lambat di bintang raksasa asimtotik (AGB) maupun secara cepat di peristiwa ekstrem.</p>
 
   <details>
   <summary><h3>A. Prinsip Penangkapan Neutron vs Peluruhan Beta (τ_n vs τ_β)</h3></summary>
@@ -1460,7 +1460,7 @@
 <details>
 <summary><h2>Bab 14: Tekanan Degenerasi Elektron dan Mekanika Kuantum Inti Padat</h2></summary>
 
-<p><em>Konteks bab:</em> Sebelum menurunkan batas Chandrasekhar pada Bab 15, bab ini membangun fondasi fisika kuantum yang menopang inti bintang mati maupun inti helium bermassa rendah: tekanan degenerasi elektron yang tidak bergantung pada suhu.</p>
+<p><strong>Catatan:</strong> Sebelum menurunkan batas Chandrasekhar pada Bab 15, bab ini membangun fondasi fisika kuantum yang menopang inti bintang mati maupun inti helium bermassa rendah: tekanan degenerasi elektron yang tidak bergantung pada suhu.</p>
 
   <details>
   <summary><h3>A. Prinsip Eksklusi Pauli dan Ruang Fasa Elektron</h3></summary>
@@ -1563,7 +1563,7 @@
 <details>
 <summary><h2>Bab 15: Batas Chandrasekhar dan Implikasinya bagi Katai Putih</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menurunkan secara terstruktur salah satu batas massa paling terkenal di seluruh fisika—batas Chandrasekhar ~1,44 M☉—dan mengulas implikasinya bagi akhir hidup bintang bermassa rendah, supernova Tipe Ia, serta perbandingan dengan batas Schönberg–Chandrasekhar.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan secara terstruktur salah satu batas massa paling terkenal di seluruh fisika—batas Chandrasekhar ~1,44 M☉—dan mengulas implikasinya bagi akhir hidup bintang bermassa rendah, supernova Tipe Ia, serta perbandingan dengan batas Schönberg–Chandrasekhar.</p>
 
   <details>
   <summary><h3>A. Hubungan Massa–Jari-Jari Katai Putih (R ∝ M^(−1/3))</h3></summary>
@@ -1654,7 +1654,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Saat katai putih C/O menyedot materi dari bintang pasangan, M naik → R menyusut → ρ_c melonjak ke &gt;10¹² kg/m³. 2) Suhu dan penyaringan piknonuklir menyalakan fusi ¹²C + ¹²C dalam kondisi terdegenerasi. 3) Tanpa ekspansi pendingin, gelombang pembakaran menyapu seluruh bintang menjadi ~0,6 M☉ ⁵⁶Ni!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Karena energi ikat gravitasi katai putih C/O bermassa 1,4 M☉ hanya ~5 × 10⁴³ J, sedangkan fusi pembakaran 1,4 M☉ karbon-oksigen menjadi ⁵⁶Ni melepaskan energi nuklir ~1,5 × 10⁴⁴ J (tiga kali lebih besar daripada energi ikat gravitasinya!), begitu fusi karbon menyala di seluruh katai putih dekat M_Ch, bintang tersebut meledak hancur berkeping-keping tanpa menyisakan bintang neutron! Latihan: Mengapa kecerlangan puncak Supernova Tipe Ia begitu seragam sehingga bisa dipakai mengukur jarak galaksi jauh?</p>
+  <p>Contoh: Karena energi ikat total bersih (|U + E_int|) katai putih C/O bermassa 1,4 M☉ hanya ~5 × 10⁴³ J, sedangkan fusi pembakaran 1,4 M☉ karbon-oksigen menjadi ⁵⁶Ni melepaskan energi nuklir ~1,5 × 10⁴⁴ J (tiga kali lebih besar daripada energi ikat gravitasinya!), begitu fusi karbon menyala di seluruh katai putih dekat M_Ch, bintang tersebut meledak hancur berkeping-keping tanpa menyisakan bintang neutron! Latihan: Mengapa kecerlangan puncak Supernova Tipe Ia begitu seragam sehingga bisa dipakai mengukur jarak galaksi jauh?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas pemicu energi nuklir dan peran M_Ch; rincian hidrodinamika deflagrasi-ke-detonasi dan skenario penggabungan ganda milik Objek Kompak.</p>
   <h4>Keterkaitan</h4>
@@ -1685,7 +1685,7 @@
 <details>
 <summary><h2>Bab 16: Implikasi Energi Bintang: Luminositas, Umur, dan Keseimbangan Termal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas implikasi makroskopik fusi termonuklir terhadap perilaku bintang secara keseluruhan: bagaimana fusi menstabilkan bintang seperti termostat, mengatur umur hidup bintang melintasi rentang massa, membuktikan diri lewat neutrino Matahari, dan memperkaya kimia galaksi.</p>
+<p><strong>Catatan:</strong> Bab ini membahas implikasi makroskopik fusi termonuklir terhadap perilaku bintang secara keseluruhan: bagaimana fusi menstabilkan bintang seperti termostat, mengatur umur hidup bintang melintasi rentang massa, membuktikan diri lewat neutrino Matahari, dan memperkaya kimia galaksi.</p>
 
   <details>
   <summary><h3>A. Termostat Nuklir Bintang: Umpan Balik Negatif Tekanan–Suhu</h3></summary>
@@ -1788,7 +1788,7 @@
 <details>
 <summary><h2>Bab 17: Studi Kasus Terintegrasi: Dari Matahari (1 M☉) hingga Bintang Masif (25 M☉)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini mengintegrasikan seluruh hukum, rumus, dan tahapan fusi Buku 03 ke dalam lima studi kasus bintang nyata atau model standar lintas massa, lalu menutupnya dengan audit konsistensi energi total.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh hukum, rumus, dan tahapan fusi Buku 03 ke dalam lima studi kasus bintang nyata atau model standar lintas massa, lalu menutupnya dengan audit konsistensi energi total.</p>
 
   <details>
   <summary><h3>A. Profil Fusi Inti Matahari (1,0 M☉): Rantai pp dan Masa Depan C/O</h3></summary>
@@ -1910,7 +1910,7 @@
 <details>
 <summary><h2>Bab 18: Sintesis Peta Nukleosintesis Kosmik dan Rangkuman Buku 03</h2></summary>
 
-<p><em>Konteks bab:</em> Bab penutup ini menyatukan seluruh alur konseptual Buku 03—dari krisis energi bintang hingga asal-usul setiap kelompok unsur dalam tabel periodik, matriks enam tahap pembakaran, dan jembatan menuju buku-buku lanjutan di rumpun Astrofisika Bintang.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyatukan seluruh alur konseptual Buku 03—dari krisis energi bintang hingga asal-usul setiap kelompok unsur dalam tabel periodik, matriks enam tahap pembakaran, dan jembatan menuju buku-buku lanjutan di rumpun Astrofisika Bintang.</p>
 
   <details>
   <summary><h3>A. Peta Asal-Usul Unsur dalam Tabel Periodik (BBN hingga Kilonova)</h3></summary>
