@@ -33,7 +33,7 @@
   <p>Himpunan G harus ditetapkan lebih dahulu. Pada bagian ini, ketertutupan dan keterdefinisian diperiksa tanpa mengasumsikan asosiativitas, identitas, atau invers.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep fungsi total dan keanggotaan himpunan menjadi alat untuk memeriksa operasi biner. Pembahasan ini menjadi dasar bagi prosedur verifikasi operasi pada Bab 2 dan pemeriksaan awal aksioma grup pada Bab 5; teori semigrup tidak dibahas di sini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
+  <p>Konsep fungsi total dan keanggotaan himpunan menjadi alat untuk memeriksa operasi biner. Pembahasan ini menjadi dasar bagi prosedur verifikasi operasi pada Bab 2 dan pemeriksaan awal aksioma grup pada Bab 5; teori semigrup tidak dibahas di sini. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
 
   </details>
 
@@ -63,7 +63,7 @@
   <p>Kamus notasi ini tidak membuktikan bahwa suatu himpunan dengan operasi tertentu merupakan grup. Invers perkalian hanya dibahas untuk unsur yang memiliki invers dalam himpunan dan terhadap operasi perkalian yang dimaksud.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penetapan operasi dan domain pada subbab A diperlukan sebelum identitas dan invers ditentukan. Pembedaan notasi ini menyiapkan pembahasan identitas dan invers pada Bab 3 serta aksioma grup pada Bab 5; aritmetika bilangan tidak dikembangkan sebagai teori baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Penetapan operasi dan domain pada subbab A diperlukan sebelum identitas dan invers ditentukan. Pembedaan notasi ini menyiapkan pembahasan identitas dan invers pada Bab 3 serta aksioma grup pada Bab 5; aritmetika bilangan tidak dikembangkan sebagai teori baru. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
 
   </details>
 
@@ -93,7 +93,7 @@
   <p>Perbandingan ini menggunakan ℤ dan dua operasi yang lazim, yakni penjumlahan dan perkalian. Bagian ini tidak mengklasifikasikan semua operasi yang mungkin didefinisikan pada ℤ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penetapan domain dan operasi pada subbab A serta pembedaan notasi pada subbab B menjadi dasar perbandingan struktur. Cara berpikir ini digunakan kembali saat menilai aksioma pada Bab 5; pembahasan struktur dengan dua operasi berada di luar cakupan bab ini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Penetapan domain dan operasi pada subbab A serta pembedaan notasi pada subbab B menjadi dasar perbandingan struktur. Cara berpikir ini digunakan kembali saat menilai aksioma pada Bab 5; pembahasan struktur dengan dua operasi berada di luar cakupan bab ini. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -123,7 +123,7 @@
   <p>Pembagian diperiksa sebagai calon operasi biner pada ℤ, bukan diasumsikan sebagai operasi total. Kegagalan keterdefinisian pada penyebut nol berbeda dari kegagalan ketertutupan, seperti 1/2∉ℤ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pengujian keterdefinisian dan ketertutupan mengikuti definisi operasi biner pada subbab A. Hasil pengujian dapat digunakan untuk menolak suatu calon struktur sebelum aksioma grup diperiksa pada Bab 5; teori fungsi parsial tidak dibahas lebih lanjut. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
+  <p>Pengujian keterdefinisian dan ketertutupan mengikuti definisi operasi biner pada subbab A. Hasil pengujian dapat digunakan untuk menolak suatu calon struktur sebelum aksioma grup diperiksa pada Bab 5; teori fungsi parsial tidak dibahas lebih lanjut. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
 
   </details>
 
@@ -153,11 +153,12 @@
   <p>Contoh menggunakan tiga kelas residu dan pemeriksaan ketertutupan atas sembilan pasangan. Pencacahan lengkap pada himpunan berhingga tidak dengan sendirinya membuktikan sifat yang sama untuk himpunan tak berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pemeriksaan tabel menerapkan pengertian operasi total dan ketertutupan dari subbab A. Metode ini menyiapkan pemeriksaan hukum operasi pada himpunan berhingga di Bab 2 dan evaluasi struktur pada Bab 9; teori kongruensi bilangan tetap menjadi prasyarat dari teori bilangan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0.</p>
+  <p>Pemeriksaan tabel menerapkan pengertian operasi total dan ketertutupan dari subbab A. Metode ini menyiapkan pemeriksaan hukum operasi pada himpunan berhingga di Bab 2 dan evaluasi struktur pada Bab 9; teori kongruensi bilangan tetap menjadi prasyarat dari teori bilangan. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0.</p>
 
   </details>
 
 </details>
+
 
 <details>
 <summary><h2>Bab 2: Asosiativitas dan urutan pengelompokan</h2></summary>
@@ -190,7 +191,7 @@
   <p>Operasi yang dibahas harus terdefinisi untuk setiap pasangan unsur di G. Satu triple yang gagal cukup untuk menolak asosiativitas, sedangkan satu triple yang berhasil tidak cukup untuk membuktikannya. Contoh pengurangan ini tidak menyatakan bahwa ℤ dengan operasi tersebut merupakan grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Gagasan membandingkan dua pengelompokan menjadi dasar penggunaan produk dengan banyak faktor pada subbab D. Pemeriksaan satu triple sebagai sanggahan juga mengingatkan bahwa hukum grup harus berlaku untuk semua unsur, bukan hanya contoh tertentu. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Gagasan membandingkan dua pengelompokan menjadi dasar penggunaan produk dengan banyak faktor pada subbab D. Pemeriksaan satu triple sebagai sanggahan juga mengingatkan bahwa hukum grup harus berlaku untuk semua unsur, bukan hanya contoh tertentu. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
 
   </details>
 
@@ -220,7 +221,7 @@
   <p>Contoh menggunakan matriks dua kali dua dengan entri bilangan bulat. Asosiativitas perkalian matriks berlaku bagi matriks berukuran sesuai, sedangkan kegagalan komutativitas ditunjukkan oleh pasangan khusus ini dan tidak berarti setiap pasangan matriks gagal komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembedaan antara asosiativitas dan komutativitas membantu memahami bahwa grup tidak harus abelian. Perkalian matriks menyediakan contoh operasi yang asosiatif, sementara pasangan pada contoh menunjukkan bahwa urutan faktor tetap penting. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
+  <p>Pembedaan antara asosiativitas dan komutativitas membantu memahami bahwa grup tidak harus abelian. Perkalian matriks menyediakan contoh operasi yang asosiatif, sementara pasangan pada contoh menunjukkan bahwa urutan faktor tetap penting. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
 
   </details>
 
@@ -250,7 +251,7 @@
   <p>Domain ℚ memastikan bahwa hasil pembagian dengan 2 tetap rasional. Contoh ini hanya memisahkan sifat komutatif dan asosiatif, bukan membuktikan aksioma lain yang diperlukan untuk menjadi grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini memperjelas bahwa komutativitas saja tidak mencukupi untuk memenuhi syarat grup. Perbandingan dua pengelompokan juga menghubungkan pembahasan ini dengan subbab A dan persyaratan asosiativitas dalam definisi grup. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Contoh ini memperjelas bahwa komutativitas saja tidak mencukupi untuk memenuhi syarat grup. Perbandingan dua pengelompokan juga menghubungkan pembahasan ini dengan subbab A dan persyaratan asosiativitas dalam definisi grup. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -280,7 +281,7 @@
   <p>Pembahasan ini hanya mencakup produk berhingga. Tidak ada klaim mengenai produk dengan faktor tak berhingga, dan asosiativitas tidak membenarkan pertukaran faktor dalam operasi yang tidak komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Produk panjang digunakan ketika unsur-unsur grup digabungkan tanpa harus menuliskan semua kurung. Sifat ini mendukung penggunaan notasi pangkat dan perhitungan unsur grup, tetapi tidak mengubah urutan dalam produk nonabelian. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Produk panjang digunakan ketika unsur-unsur grup digabungkan tanpa harus menuliskan semua kurung. Sifat ini mendukung penggunaan notasi pangkat dan perhitungan unsur grup, tetapi tidak mengubah urutan dalam produk nonabelian. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
 
   </details>
 
@@ -310,11 +311,12 @@
   <p>Domain {0, 1, 2} merupakan contoh berhingga. Operasi minimum pada domain ini tidak selalu memiliki invers, sehingga asosiativitas saja tidak menjadikannya grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembuktian ini menunjukkan cara membuktikan hukum universal dengan mengenali struktur yang sama pada kedua ruas. Asosiativitas merupakan salah satu syarat grup, tetapi sifat tambahan seperti keberadaan unsur identitas dan invers tetap harus diperiksa. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §1.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Pembuktian ini menunjukkan cara membuktikan hukum universal dengan mengenali struktur yang sama pada kedua ruas. Asosiativitas merupakan salah satu syarat grup, tetapi sifat tambahan seperti keberadaan unsur identitas dan invers tetap harus diperiksa. Rujukan: Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 0 dan Bab 2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 
 <details>
 <summary><h2>Bab 3: Identitas dan keberadaannya</h2></summary>
@@ -347,7 +349,7 @@
   <p>Contoh tandingan memakai himpunan yang memiliki dua unsur agar dapat menunjukkan kegagalan syarat pada satu sisi. Contoh ini tidak membahas struktur semigrup secara lengkap dan tidak menganggap bahwa identitas satu sisi sudah cukup untuk menjadi identitas grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan pengertian operasi dan hukum operasi dari bab sebelumnya, lalu menyiapkan pembahasan identitas unik pada subbab B serta struktur grup pada Bab 5. Contoh hanya digunakan untuk membedakan syarat identitas kiri dan kanan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menggunakan pengertian operasi dan hukum operasi dari bab sebelumnya, lalu menyiapkan pembahasan identitas unik pada subbab B serta struktur grup pada Bab 5. Contoh hanya digunakan untuk membedakan syarat identitas kiri dan kanan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -371,13 +373,13 @@
   <p>Ambil dua kandidat identitas e dan f, lalu evaluasi ef dengan menggunakan masing-masing sifat identitas. Samakan kedua hasil tersebut untuk memperoleh e = f.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Pada bilangan bulat dengan operasi penjumlahan, kandidat identitasnya adalah 0. Langkah 1: Dengan 0 sebagai identitas kanan, diperoleh e + 0 = e. Langkah 2: Dengan 0 sebagai identitas kiri, diperoleh e + 0 = 0, sehingga e = 0. Hasil akhir: Identitas penjumlahan pada bilangan bulat hanya satu, yaitu 0. Verifikasi: 0 + 0 = 0 dan 0 + n = n + 0 = n untuk setiap n ∈ ℤ. Latihan: Buktikan bahwa identitas perkalian pada bilangan rasional hanya satu dengan mengevaluasi hasil kali dua kandidat identitas.</p>
+  <p>Contoh terhitung: Misalkan e dan 0 keduanya merupakan identitas dua sisi penjumlahan pada ℤ. Langkah 1: Karena 0 identitas kanan, diperoleh e + 0 = e. Langkah 2: Karena e identitas kiri, diperoleh e + 0 = 0, sehingga e = 0. Hasil akhir: Identitas penjumlahan pada bilangan bulat hanya satu, yaitu 0. Verifikasi: 0 + 0 = 0 dan 0 + n = n + 0 = n untuk setiap n ∈ ℤ. Latihan: Buktikan bahwa identitas perkalian pada bilangan rasional hanya satu dengan mengevaluasi hasil kali dua kandidat identitas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian mengandaikan bahwa kedua kandidat merupakan identitas dua sisi bagi operasi yang sama. Pembuktian tidak membandingkan identitas untuk dua operasi berbeda dan tidak menggunakan invers atau komutativitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan definisi identitas dari subbab A dan menyiapkan penggunaan identitas tunggal dalam pembahasan grup pada Bab 5. Keunikan tidak menyatakan bahwa identitas pasti ada; keberadaannya tetap perlu dibuktikan secara terpisah. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menerapkan definisi identitas dari subbab A dan menyiapkan penggunaan identitas tunggal dalam pembahasan grup pada Bab 5. Keunikan tidak menyatakan bahwa identitas pasti ada; keberadaannya tetap perlu dibuktikan secara terpisah. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -407,7 +409,7 @@
   <p>Contoh dibatasi pada penjumlahan dan perkalian kelas residu modulo 5. Lambang 0 menyatakan identitas penjumlahan dalam konteks ini dan tidak berarti bahwa setiap struktur memiliki operasi bilangan biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan notasi operasi dari bab sebelumnya dan memperkuat pembedaan antara identitas suatu operasi dan identitas operasi lain. Pembahasan kelas residu modulo 5 menyiapkan penggunaan notasi aditif pada Bab 9 tanpa mengulang pembuktian sifat kongruensi. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Subbab ini menggunakan notasi operasi dari bab sebelumnya dan memperkuat pembedaan antara identitas suatu operasi dan identitas operasi lain. Pembahasan kelas residu modulo 5 menyiapkan penggunaan notasi aditif pada Bab 9 tanpa mengulang pembuktian sifat kongruensi. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
 
   </details>
 
@@ -437,7 +439,7 @@
   <p>Ukuran n harus positif dan kedua matriks harus berukuran n × n agar hasil perkalian dapat dibandingkan sebagai operasi pada Mₙ(ℚ). Matriks identitas persegi tidak dipakai sebagai satu identitas untuk seluruh domain matriks dengan ukuran campuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan definisi identitas pada operasi perkalian matriks dan menggunakan pengetahuan perkalian matriks dari Buku 08. Contoh ini menyiapkan pembahasan matriks pada Bab 11 tanpa memperkenalkan teori representasi. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menerapkan definisi identitas pada operasi perkalian matriks dan menggunakan pengetahuan perkalian matriks dari Buku 08. Contoh ini menyiapkan pembahasan matriks pada Bab 11 tanpa memperkenalkan teori representasi. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -467,11 +469,12 @@
   <p>Perbandingan dibatasi pada bilangan bulat positif dan bilangan bulat nonnegatif dengan operasi penjumlahan biasa. Ketiadaan identitas pada bilangan bulat positif ditentukan oleh syarat keanggotaan domain, bukan oleh kegagalan memiliki invers.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan pengertian keanggotaan domain dan identitas dari subbab A untuk membedakan sifat operasi dari pilihan himpunan. Hasilnya menyiapkan pembahasan struktur yang memiliki identitas tetapi belum tentu merupakan grup pada Bab 5, tanpa mengembangkan teori monoid. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menggunakan pengertian keanggotaan domain dan identitas dari subbab A untuk membedakan sifat operasi dari pilihan himpunan. Hasilnya menyiapkan pembahasan struktur yang memiliki identitas tetapi belum tentu merupakan grup pada Bab 5, tanpa mengembangkan teori monoid. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 
 <details>
 <summary><h2>Bab 4: Invers dan pembalikan urutan</h2></summary>
@@ -504,7 +507,7 @@
   <p>Pembahasan mengandaikan operasi asosiatif dan identitas dua sisi tersedia. Keberadaan identitas saja tidak menyatakan bahwa setiap unsur mempunyai invers.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep ini bertumpu pada subbab identitas dan operasi serta menyiapkan pembahasan keunikan invers dan verifikasi aksioma grup pada Bab 5. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Konsep ini bertumpu pada subbab identitas dan operasi serta menyiapkan pembahasan keunikan invers dan verifikasi aksioma grup pada Bab 5. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -528,13 +531,13 @@
   <p>Gunakan b = be, lalu ganti e dengan ac. Kelompokkan ulang menjadi (ba)c dan gunakan ba = e serta ec = c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam ℤ₇ dengan perkalian modulo 7, unsur 3 mempunyai kandidat invers 5. Langkah 1: 3 × 5 = 15 ≡ 1 (mod 7). Langkah 2: 5 × 3 = 15 ≡ 1 (mod 7). Hasil akhir: 5 adalah invers dua sisi 3; karena invers dua sisi unik, tidak ada kandidat lain. Verifikasi: b = b × 1 = b × (3 × 5) = (b × 3) × 5 = 1 × 5 = 5 untuk setiap invers b dari 3. Latihan: Dalam perkalian modulo 11, buktikan keunikan invers dari 4 setelah menemukan satu inversnya.</p>
+  <p>Contoh terhitung: Dalam grup unit U(7) = {[1],[2],[3],[4],[5],[6]} dengan perkalian modulo 7, unsur 3 mempunyai kandidat invers 5. Langkah 1: 3 × 5 = 15 ≡ 1 (mod 7). Langkah 2: 5 × 3 = 15 ≡ 1 (mod 7). Hasil akhir: 5 adalah invers dua sisi 3; karena invers dua sisi unik, tidak ada kandidat lain. Verifikasi: b = b × 1 = b × (3 × 5) = (b × 3) × 5 = 1 × 5 = 5 untuk setiap invers b dari 3. Latihan: Dalam perkalian modulo 11, buktikan keunikan invers dari 4 setelah menemukan satu inversnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti memerlukan asosiativitas dan identitas dua sisi serta persamaan invers dua sisi. Bukti tidak menukar b dengan a atau c dan tidak memakai komutativitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Keunikan ini menggunakan definisi invers dua sisi pada subbab A dan menyiapkan sifat invers pada subbab berikutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Keunikan ini menggunakan definisi invers dua sisi pada subbab A dan menyiapkan sifat invers pada subbab berikutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -564,7 +567,7 @@
   <p>Kesimpulan berlaku dalam grup, tempat setiap unsur mempunyai invers dua sisi. Kesimpulan ini tidak otomatis berlaku bagi kandidat yang hanya memenuhi persamaan invers satu sisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sifat ini mengikuti keunikan invers pada subbab B dan mendukung pembahasan pangkat negatif pada Bab 7. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Sifat ini mengikuti keunikan invers pada subbab B dan mendukung pembahasan pangkat negatif pada Bab 7. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -588,13 +591,13 @@
   <p>Hitung (ab)(b⁻¹a⁻¹) = a(bb⁻¹)a⁻¹ = e dan (b⁻¹a⁻¹)(ab) = b⁻¹(a⁻¹a)b = e. Karena kedua hasil sama dengan identitas, kandidat tersebut adalah invers dua sisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil A = [[1,1],[0,1]] dan B = [[1,0],[1,1]] dalam GL₂(ℚ). Langkah 1: A⁻¹ = [[1,−1],[0,1]] dan B⁻¹ = [[1,0],[−1,1]], sehingga B⁻¹A⁻¹ = [[1,−1],[−1,2]]. Langkah 2: AB = [[2,1],[1,1]] dan (AB)(B⁻¹A⁻¹) = [[1,0],[0,1]]. Hasil akhir: (AB)⁻¹ = B⁻¹A⁻¹ = [[1,−1],[−1,2]]. Verifikasi: (B⁻¹A⁻¹)(AB) = [[1,0],[0,1]]. Latihan: Gunakan matriks A dan B tersebut untuk hitung A⁻¹B⁻¹ dan bandingkan hasilnya dengan (AB)⁻¹.</p>
+  <p>Contoh terhitung: Ambil A = [[2,1],[1,1]] dan B = [[1,2],[0,1]] dalam GL₂(ℚ). Langkah 1: A⁻¹ = [[1,−1],[−1,2]] dan B⁻¹ = [[1,−2],[0,1]], sehingga B⁻¹A⁻¹ = [[3,−5],[−1,2]]. Langkah 2: AB = [[2,5],[1,3]] dan (AB)(B⁻¹A⁻¹) = [[1,0],[0,1]]. Hasil akhir: (AB)⁻¹ = B⁻¹A⁻¹ = [[3,−5],[−1,2]]. Verifikasi: (B⁻¹A⁻¹)(AB) = [[1,0],[0,1]]. Latihan: Hitung A⁻¹B⁻¹ untuk A dan B tersebut lalu bandingkan hasilnya dengan (AB)⁻¹.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian memakai asosiativitas dan invers dua sisi. Urutan a⁻¹b⁻¹ tidak dapat dibenarkan tanpa syarat tambahan, misalnya komutativitas yang sesuai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Rumus ini memakai definisi invers dan asosiativitas serta menyiapkan rumus invers produk panjang pada subbab E. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Rumus ini memakai definisi invers dan asosiativitas serta menyiapkan rumus invers produk panjang pada subbab E. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -624,11 +627,12 @@
   <p>Rumus berlaku untuk produk berhingga dalam grup. Pembalikan urutan bukan komutasi, dan tidak ada faktor yang boleh ditukar tanpa alasan tersendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memperluas rumus dua faktor dari subbab D dan mendukung pembahasan pangkat serta invers permutasi pada bab selanjutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini memperluas rumus dua faktor dari subbab D dan mendukung pembahasan pangkat serta invers permutasi pada bab selanjutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 
 
 <details>
@@ -662,7 +666,7 @@
   <p>Keempat pemeriksaan, termasuk ketertutupan operasi, diperlukan. Komutativitas bukan syarat definisi grup, dan satu contoh numerik tidak menggantikan pembuktian untuk semua unsur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi ini merangkum sifat operasi, identitas, dan invers yang dibahas sebelumnya serta menjadi dasar bagi teorema subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Definisi ini merangkum sifat operasi, identitas, dan invers yang dibahas sebelumnya serta menjadi dasar bagi teorema subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -692,7 +696,7 @@
   <p>Contoh ini membahas penjumlahan pada ℕ₀ sebagai tandingan terhadap anggapan bahwa pembatalan cukup untuk menjamin grup. Pembahasan ini tidak mengklasifikasikan semua struktur yang memiliki sifat pembatalan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini membedakan sifat pembatalan dari aksioma invers pada subbab A dan menegaskan perlunya memeriksa seluruh aksioma grup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Contoh ini membedakan sifat pembatalan dari aksioma invers pada subbab A dan menegaskan perlunya memeriksa seluruh aksioma grup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -722,7 +726,7 @@
   <p>Pembahasan hanya menolak invers perkalian untuk 0. Mengeluarkan 0 dari domain belum dengan sendirinya membuktikan semua aksioma grup tanpa pemeriksaan tambahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini menunjukkan pentingnya pemeriksaan invers pada subbab A dan memperkenalkan domain perkalian bilangan real tak nol. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Contoh ini menunjukkan pentingnya pemeriksaan invers pada subbab A dan memperkenalkan domain perkalian bilangan real tak nol. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -746,13 +750,13 @@
   <p>Buktikan terlebih dahulu aksioma grup. Setelah itu, uji komutativitas untuk semua pasangan jika ingin membuktikan keabelian, atau temukan satu pasangan saksi jika ingin membuktikan bahwa grup tidak abelian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Bandingkan penjumlahan pada ℤ dengan matriks A = [[1,1],[0,1]] dan B = [[1,0],[1,1]] dalam GL₂(ℚ). Langkah 1: 4 + 7 = 7 + 4 = 11, sesuai dengan komutativitas penjumlahan pada ℤ. Langkah 2: AB = [[2,1],[1,1]], sedangkan BA = [[1,1],[1,2]], sehingga AB ≠ BA. Hasil akhir: (ℤ, +) abelian, sedangkan GL₂(ℚ) tidak abelian. Verifikasi: Entri kiri atas AB adalah 2, sedangkan entri kiri atas BA adalah 1. Latihan: Tunjukkan bahwa (ℤ₅, +) abelian dengan memeriksa sifat komutatif penjumlahan modulo 5.</p>
+  <p>Contoh terhitung: Bandingkan penjumlahan pada ℤ dengan matriks A = [[0,−1],[1,0]] dan B = [[1,0],[0,−1]] dalam GL₂(ℚ). Langkah 1: 4 + 7 = 7 + 4 = 11, sesuai dengan komutativitas penjumlahan pada ℤ. Langkah 2: AB = [[0,1],[1,0]], sedangkan BA = [[0,−1],[−1,0]], sehingga AB ≠ BA. Hasil akhir: (ℤ, +) abelian, sedangkan GL₂(ℚ) tidak abelian. Verifikasi: Entri kanan atas AB bernilai 1, sedangkan entri kanan atas BA bernilai −1. Latihan: Tunjukkan bahwa (ℤ₅, +) abelian dengan memeriksa sifat komutatif penjumlahan modulo 5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aksioma grup harus dipenuhi sebelum suatu struktur disebut grup abelian. Satu pasangan yang tidak komutatif cukup untuk membuktikan bahwa grup tidak abelian, tetapi satu pasangan komutatif tidak cukup untuk membuktikan keabelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menambahkan syarat komutativitas pada definisi grup dan menunjukkan bahwa aksioma grup sendiri tidak mewajibkannya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menambahkan syarat komutativitas pada definisi grup dan menunjukkan bahwa aksioma grup sendiri tidak mewajibkannya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -782,7 +786,7 @@
   <p>Grup trivial adalah himpunan satu unsur, bukan himpunan kosong. Kasus trivial tetap termasuk dalam definisi grup dan harus ditangani saat menggunakan teorema.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini memperlihatkan batas ukuran terkecil bagi grup dan menjadi pengingat agar kasus satu unsur tidak terlewat dalam teorema subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Contoh ini memperlihatkan batas ukuran terkecil bagi grup dan menjadi pengingat agar kasus satu unsur tidak terlewat dalam teorema subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -812,11 +816,12 @@
   <p>Pembahasan membedakan ukuran himpunan dan bentuk verifikasi. Tidak digunakan pembagian kardinalitas tak berhingga atau rumus indeks untuk grup tak berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Perbedaan ini membantu memilih metode pembuktian pada subbab grup dan menyiapkan pembahasan grup berhingga serta teorema Lagrange. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Perbedaan ini membantu memilih metode pembuktian pada subbab grup dan menyiapkan pembahasan grup berhingga serta teorema Lagrange. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 
 
 <details>
@@ -844,13 +849,13 @@
   <p>Jika ab = ac, kalikan kedua ruas dari kiri oleh a⁻¹. Gunakan asosiativitas dan a⁻¹a = e untuk memperoleh b = c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam grup perkalian modulo 7, ambil a = 2, b = 3, dan c = 3. Langkah 1: ab ≡ 2 × 3 ≡ 6 (mod 7) dan ac ≡ 2 × 3 ≡ 6 (mod 7). Langkah 2: Invers 2 modulo 7 adalah 4, sehingga 4 × 6 ≡ 3 (mod 7) pada kedua ruas. Hasil akhir: b ≡ c ≡ 3 (mod 7). Verifikasi: 2 × 3 ≡ 6 (mod 7), dan 4 × 6 ≡ 3 (mod 7). Latihan: Dalam grup perkalian modulo 11, tentukan hasil pembatalan kiri dari 3 × 4 ≡ 3 × 4 (mod 11) dengan mengalikan kedua ruas oleh invers 3.</p>
+  <p>Contoh terhitung: Dalam grup unit U(7), selesaikan 2 × x ≡ 2 × 5 (mod 7) untuk x ∈ U(7). Langkah 1: Invers 2 modulo 7 adalah 4 karena 2 × 4 = 8 ≡ 1 (mod 7). Langkah 2: Kalikan kedua ruas dari kiri oleh 4 untuk memperoleh (4 × 2) × x ≡ (4 × 2) × 5 (mod 7). Hasil akhir: x ≡ 5 (mod 7). Verifikasi: 2 × 5 = 10 ≡ 3 (mod 7) dan 4 × 3 = 12 ≡ 5 (mod 7). Latihan: Dalam U(11), selesaikan 3 × x ≡ 3 × 8 (mod 11) dengan pembatalan kiri memakai invers 3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>G harus merupakan grup dan persamaan awal harus terdefinisi. Pembuktian ini tidak menggunakan pembagian skalar ataupun komutativitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: subbab A pada Bab 4 dan subbab A pada Bab 2. Menyiapkan subbab C pada Bab 6 serta pembuktian koset pada Bab 15. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Alat: subbab A pada Bab 4 dan subbab A pada Bab 2. Menyiapkan subbab C pada Bab 6 serta pembuktian koset pada Bab 15. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -874,13 +879,13 @@
   <p>Jika ba = ca, kalikan kedua ruas dari kanan oleh a⁻¹. Gunakan asosiativitas dan aa⁻¹ = e untuk memperoleh b = c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam grup perkalian modulo 7, ambil a = 3, b = 2, dan c = 2. Langkah 1: ba ≡ 2 × 3 ≡ 6 (mod 7) dan ca ≡ 2 × 3 ≡ 6 (mod 7). Langkah 2: Invers 3 modulo 7 adalah 5, sehingga 6 × 5 ≡ 2 (mod 7) pada kedua ruas. Hasil akhir: b ≡ c ≡ 2 (mod 7). Verifikasi: 2 × 3 ≡ 6 (mod 7), dan 6 × 5 ≡ 2 (mod 7). Latihan: Dalam grup perkalian modulo 11, tentukan hasil pembatalan kanan dari 4 × 3 ≡ 4 × 3 (mod 11) dengan mengalikan kedua ruas oleh invers 4.</p>
+  <p>Contoh terhitung: Dalam grup unit U(7), selesaikan x × 3 ≡ 2 × 3 (mod 7) untuk x ∈ U(7). Langkah 1: Invers 3 modulo 7 adalah 5 karena 3 × 5 = 15 ≡ 1 (mod 7). Langkah 2: Kalikan kedua ruas dari kanan oleh 5 untuk memperoleh x × (3 × 5) ≡ 2 × (3 × 5) (mod 7). Hasil akhir: x ≡ 2 (mod 7). Verifikasi: 2 × 3 = 6 ≡ 6 (mod 7) dan 6 × 5 = 30 ≡ 2 (mod 7). Latihan: Dalam U(11), selesaikan x × 4 ≡ 3 × 4 (mod 11) dengan pembatalan kanan memakai invers 4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembatalan kanan tidak membenarkan perkalian a⁻¹ dari sisi sembarang; faktor yang dibatalkan berada di kanan, sehingga inversnya juga harus dikalikan dari kanan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: subbab A pada Bab 4 dan subbab A pada Bab 6. Menyiapkan subbab D pada Bab 6; penggunaan pada matriks berkaitan dengan Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Alat: subbab A pada Bab 4 dan subbab A pada Bab 6. Menyiapkan subbab D pada Bab 6; penggunaan pada matriks berkaitan dengan Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -910,7 +915,7 @@
   <p>G tidak harus abelian. Membalik urutan faktor dalam solusi tidak dibenarkan tanpa syarat tambahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: subbab A pada Bab 6 dan subbab A pada Bab 4. Menyiapkan subbab E pada Bab 6 serta pembahasan serat peta pada Bab 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Alat: subbab A pada Bab 6 dan subbab A pada Bab 4. Menyiapkan subbab E pada Bab 6 serta pembahasan serat peta pada Bab 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -934,13 +939,13 @@
   <p>Kalikan xa = b dari kanan oleh a⁻¹ untuk memperoleh x = ba⁻¹. Substitusikan hasilnya ke persamaan awal, lalu gunakan pembatalan kanan untuk membuktikan keunikannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam grup matriks 2 × 2 yang dapat dibalik, selesaikan XA = B untuk A = [[1, 1], [0, 1]] dan B = [[1, 0], [1, 1]]. Langkah 1: A⁻¹ = [[1, −1], [0, 1]], sehingga X = BA⁻¹ = [[1, −1], [1, 0]]. Langkah 2: XA = [[1, −1], [1, 0]] × [[1, 1], [0, 1]] = [[1, 0], [1, 1]] = B. Hasil akhir: Solusi tunggalnya adalah X = [[1, −1], [1, 0]]. Verifikasi: Perkalian langsung XA menghasilkan [[1, 0], [1, 1]], tepat sama dengan B. Latihan: Selesaikan XA = B untuk A = [[1, 0], [1, 1]] dan B = [[2, 1], [1, 1]] dalam grup matriks 2 × 2 yang dapat dibalik, lalu verifikasi dengan mengalikan X dan A.</p>
+  <p>Contoh terhitung: Dalam GL₂(ℚ), selesaikan XA = B untuk A = [[2, 0], [1, 1]] dan B = [[4, 2], [3, 2]]. Langkah 1: A⁻¹ = (1/2)[[1, 0], [−1, 2]], sehingga X = BA⁻¹ = [[1, 2], [1/2, 2]]. Langkah 2: XA = [[1, 2], [1/2, 2]] × [[2, 0], [1, 1]] = [[4, 2], [3, 2]] = B. Hasil akhir: Solusi tunggalnya adalah X = [[1, 2], [1/2, 2]]. Verifikasi: Perkalian langsung XA menghasilkan [[4, 2], [3, 2]], tepat sama dengan B. Latihan: Selesaikan AY = B untuk A = [[1, 3], [0, 2]] dan B = [[4, 5], [2, 2]] dalam GL₂(ℚ).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada contoh matriks, A harus dapat dibalik dan semua matriks harus berukuran sama agar perkalian terdefinisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: subbab B pada Bab 6 dan subbab B pada Bab 2. Menyiapkan subbab E pada Bab 6; metode invers matriks lebih lanjut berkaitan dengan Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Alat: subbab B pada Bab 6 dan subbab B pada Bab 2. Menyiapkan subbab E pada Bab 6; metode invers matriks lebih lanjut berkaitan dengan Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -970,11 +975,12 @@
   <p>G adalah grup dan semua faktor berada di G. Tidak diasumsikan bahwa G abelian; urutan faktor dan sisi perkalian harus dipertahankan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: subbab C dan subbab D pada Bab 6 serta subbab D pada Bab 4. Menyiapkan diagnosis kesalahan urutan invers pada Bab 18; pembahasan ini bukan manipulasi persamaan yang mengasumsikan komutativitas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Alat: subbab C dan subbab D pada Bab 6 serta subbab D pada Bab 4. Menyiapkan diagnosis kesalahan urutan invers pada Bab 18; pembahasan ini bukan manipulasi persamaan yang mengasumsikan komutativitas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 <details>
 <summary><h2>Bab 7: Pangkat unsur dan hukum yang sah</h2></summary>
 
@@ -1000,13 +1006,13 @@
   <p>Mulai dari a⁰ = e, lalu kalikan setiap pangkat dengan a untuk memperoleh pangkat berikutnya. Asosiativitas memastikan pengelompokan faktor tidak mengubah hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam grup aditif ℤ, ambil a = 3 dan hitung 3³ + 3² sebagai pengulangan penjumlahan. Langkah 1: 3³ = 3 + 3 + 3 = 9 dan 3² = 3 + 3 = 6. Langkah 2: 9 + 6 = 15, yaitu lima salinan 3. Hasil akhir: 3³ + 3² = 15. Verifikasi: 3 + 3 + 3 + 3 + 3 = 15. Latihan: Dalam ℤ aditif, hitung 4³ + 4¹ sebagai pengulangan penjumlahan.</p>
+  <p>Contoh terhitung: Dalam grup multiplikatif ℚ×, ambil a = 2 dan hitung 2³ × 2² (perhatikan bahwa dalam grup aditif pengulangan ditulis n·a, bukan aⁿ). Langkah 1: 2⁰ = 1, 2¹ = 2, 2² = 4, dan 2³ = 8. Langkah 2: Kalikan 2³ × 2² = 8 × 4 = 32 = 2⁵. Hasil akhir: 2³ × 2² = 32. Verifikasi: 2 × 2 × 2 × 2 × 2 = 32. Latihan: Dalam ℚ×, hitung 3⁴ × 3² secara rekursif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Eksponen yang dibahas di sini nonnegatif dan unsur yang diulang tetap sama. Pangkat ini tidak menyatakan perkalian bergantian dua unsur berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep identitas dan asosiativitas dari Bab 2 dan Bab 3 menjadi dasar definisi ini. Pangkat nonnegatif menyiapkan pembahasan pangkat negatif pada subbab B, hukum penjumlahan eksponen pada subbab C, dan orde unsur pada Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Konsep identitas dan asosiativitas dari Bab 2 dan Bab 3 menjadi dasar definisi ini. Pangkat nonnegatif menyiapkan pembahasan pangkat negatif pada subbab B, hukum penjumlahan eksponen pada subbab C, dan orde unsur pada Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1036,7 +1042,7 @@
   <p>Unsur invers harus tersedia, sebagaimana dijamin oleh aksioma grup. Notasi aditif dan multiplikatif tidak dicampur dalam satu persamaan tanpa penjelasan tentang operasi yang digunakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai keberadaan dan keunikan invers dari Bab 4 serta definisi pangkat nonnegatif pada subbab A. Konsepnya menyiapkan hukum pangkat integer pada subbab C dan D. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini memakai keberadaan dan keunikan invers dari Bab 4 serta definisi pangkat nonnegatif pada subbab A. Konsepnya menyiapkan hukum pangkat integer pada subbab C dan D. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1066,7 +1072,7 @@
   <p>Basis harus sama. Hukum ini tidak membenarkan penggabungan pangkat dengan basis berbeda atau pertukaran urutan faktor sembarang dalam grup yang tidak komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggabungkan definisi pada subbab A dan B dengan hukum pembatalan dari Bab 6. Hasilnya digunakan untuk memahami periode dan orde unsur pada Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menggabungkan definisi pada subbab A dan B dengan hukum pembatalan dari Bab 6. Hasilnya digunakan untuk memahami periode dan orde unsur pada Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1096,7 +1102,7 @@
   <p>Basis tunggal tetap digunakan. Hasil ini tidak dengan sendirinya memberikan rumus untuk pangkat suatu hasil kali ab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini bergantung pada pangkat negatif di subbab B dan hukum penjumlahan eksponen di subbab C. Hukum pangkat dari pangkat berguna dalam pembahasan periode unsur pada Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini bergantung pada pangkat negatif di subbab B dan hukum penjumlahan eksponen di subbab C. Hukum pangkat dari pangkat berguna dalam pembahasan periode unsur pada Bab 8. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1120,17 +1126,18 @@
   <p>Kembangkan pangkat produk menurut definisi, lalu bandingkan urutan faktornya dengan bentuk yang diusulkan. Jika urutan berbeda, tentukan apakah pertukaran yang diperlukan memang sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil A = [[1,1],[0,1]] dan B = [[1,0],[1,1]] dalam grup matriks invertibel 2 × 2 atas ℤ. Langkah 1: AB = [[2,1],[1,1]], sehingga (AB)² = [[5,3],[3,2]]. Langkah 2: A² = [[1,2],[0,1]] dan B² = [[1,0],[2,1]], sehingga A²B² = [[5,2],[2,1]]. Hasil akhir: (AB)² ≠ A²B². Verifikasi: Entri kiri atas sama-sama 5, tetapi entri kanan atas masing-masing 3 dan 2. Latihan: Gunakan matriks C = [[1,2],[0,1]] dan D = [[1,0],[1,1]] untuk membandingkan (CD)² dengan C²D².</p>
+  <p>Contoh terhitung: Ambil A = [[1,2],[0,1]] dan B = [[1,0],[2,1]] dalam GL₂(ℚ). Langkah 1: AB = [[5,2],[2,1]], sehingga (AB)² = [[29,12],[12,5]]. Langkah 2: A² = [[1,4],[0,1]] dan B² = [[1,0],[4,1]], sehingga A²B² = [[17,4],[4,1]]. Hasil akhir: (AB)² ≠ A²B². Verifikasi: Entri kiri atas (AB)² bernilai 29, sedangkan pada A²B² bernilai 17. Latihan: Gunakan matriks C = [[0,−1],[1,0]] dan D = [[1,1],[0,1]] untuk membandingkan (CD)² dengan C²D².</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tanpa komutativitas, tidak ada hukum umum (ab)ⁿ = aⁿbⁿ. Contoh matriks ini menunjukkan kegagalan untuk kuadrat, bukan pernyataan bahwa kesamaan mustahil terjadi pada setiap pasangan unsur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan perkalian dan asosiativitas dari Bab 2 serta membedakan grup komutatif dari grup umum. Pembedaan tersebut menjadi penting dalam pembahasan grup abelian pada Bab 18. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini menggunakan perkalian dan asosiativitas dari Bab 2 serta membedakan grup komutatif dari grup umum. Pembedaan tersebut menjadi penting dalam pembahasan grup abelian pada Bab 18. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -1165,7 +1172,7 @@
   <p>Definisi orde hingga berlaku ketika terdapat periode positif. Orde tak hingga dibahas terpisah dan tidak diperlakukan sebagai bilangan bulat biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Orde unsur menggunakan pangkat dari Bab 7 dan menjadi dasar untuk mempelajari siklik serta subgrup yang dibangkitkan oleh unsur. Orde juga berhubungan dengan teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Orde unsur menggunakan pangkat dari Bab 7 dan menjadi dasar untuk mempelajari siklik serta subgrup yang dibangkitkan oleh unsur. Orde juga berhubungan dengan teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1195,7 +1202,7 @@
   <p>Grup induk dapat memiliki orde tak hingga sekaligus memuat unsur berorde hingga. Sifat grup induk dan orde unsur harus dibedakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pangkat negatif dari Bab 7 membantu menjelaskan pangkat unsur berorde tak hingga, sementara perbandingan dengan orde hingga melengkapi definisi pada subbab A. Konsep ini juga berguna ketika membahas subgrup siklik. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Pangkat negatif dari Bab 7 membantu menjelaskan pangkat unsur berorde tak hingga, sementara perbandingan dengan orde hingga melengkapi definisi pada subbab A. Konsep ini juga berguna ketika membahas subgrup siklik. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1225,7 +1232,7 @@
   <p>Orde n harus berhingga dan positif. Pembagian ini tidak diterapkan dengan membagi oleh orde tak hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Hasil ini mengikuti definisi orde pada subbab A dan hukum pangkat Bab 7. Keterbagian eksponen menjadi alat untuk membuktikan bahwa pangkat-pangkat sebelum periode pertama berbeda. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Hasil ini mengikuti definisi orde pada subbab A dan hukum pangkat Bab 7. Keterbagian eksponen menjadi alat untuk membuktikan bahwa pangkat-pangkat sebelum periode pertama berbeda. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1255,7 +1262,7 @@
   <p>Kesimpulan memerlukan orde n yang telah diketahui sebagai orde terkecil. Mengetahui hanya bahwa aⁿ = e tidak cukup untuk menyimpulkan bahwa n pangkat pertama berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Pembuktian ini memakai hukum pembatalan dari Bab 6 dan keterbagian eksponen pada subbab C. Banyaknya pangkat berbeda tersebut menjadi dasar untuk memahami subgrup yang dibangkitkan oleh a. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Pembuktian ini memakai hukum pembatalan dari Bab 6 dan keterbagian eksponen pada subbab C. Banyaknya pangkat berbeda tersebut menjadi dasar untuk memahami subgrup yang dibangkitkan oleh a. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
@@ -1285,11 +1292,12 @@
   <p>Definisi berlaku dalam grup umum. Contoh menggunakan grup perkalian bilangan rasional tak nol, dengan identitas perkalian 1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan definisi orde dari subbab A dan membedakan unsur identitas dari unsur lain berdasarkan orde. Unsur berorde dua juga dapat muncul ketika menelaah struktur grup berhingga melalui teorema Lagrange. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Subbab ini menggunakan definisi orde dari subbab A dan membedakan unsur identitas dari unsur lain berdasarkan orde. Unsur berorde dua juga dapat muncul ketika menelaah struktur grup berhingga melalui teorema Lagrange. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -1449,6 +1457,7 @@
   </details>
 
 </details>
+
 <details>
 <summary><h2>Bab 10: Grup unit dan operasi perkalian</h2></summary>
 
@@ -1608,6 +1617,7 @@
 
 
 
+
 <details>
 <summary><h2>Bab 11: Grup matriks sebagai model nonkomutatif</h2></summary>
 
@@ -1639,7 +1649,7 @@
   <p>Ukuran matriks tetap 2 × 2 dan entri berasal dari ℚ. Kriteria determinan digunakan sebagai pengetahuan prasyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kriteria determinan untuk mengenali matriks invertibel dan menyiapkan pembuktian ketertutupan GL₂(ℚ). Teori representasi grup tidak dibahas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini memakai kriteria determinan untuk mengenali matriks invertibel dan menyiapkan pembuktian ketertutupan GL₂(ℚ). Teori representasi grup tidak dibahas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1663,13 +1673,13 @@
   <p>Gunakan det(AB) = det A det B untuk memeriksa invertibilitas, atau verifikasi bahwa B⁻¹A⁻¹ merupakan invers AB dari kedua sisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil A = [1, 1; 0, 1] dan B = [1, 0; 1, 1]. Langkah 1: det A = det B = 1, sehingga keduanya berada dalam GL₂(ℚ). Langkah 2: AB = [2, 1; 1, 1] dan B⁻¹A⁻¹ = [1, −1; −1, 2]. Hasil akhir: AB invertibel dengan invers B⁻¹A⁻¹. Verifikasi: [2, 1; 1, 1][1, −1; −1, 2] = [1, 0; 0, 1]. Latihan: Untuk C = [1, 2; 0, 1] dan D = [1, 0; 3, 1], hitung CD dan inversnya.</p>
+  <p>Contoh terhitung: Ambil A = [2, 1; 1, 2] dan B = [3, 1; 0, 1]. Langkah 1: det A = 3 ≠ 0 dan det B = 3 ≠ 0, sehingga keduanya di GL₂(ℚ) dan det(AB) = 9 ≠ 0. Langkah 2: AB = [6, 3; 3, 3], sedangkan A⁻¹ = (1/3)[2, −1; −1, 2] dan B⁻¹ = (1/3)[1, −1; 0, 3] memberi B⁻¹A⁻¹ = (1/3)[1, −1; −1, 2]. Hasil akhir: AB invertibel dengan invers B⁻¹A⁻¹. Verifikasi: [6, 3; 3, 3] × (1/3)[1, −1; −1, 2] = [1, 0; 0, 1]. Latihan: Untuk C = [1, 2; 0, 1] dan D = [1, 0; 3, 1], hitung CD dan inversnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Matriks harus persegi, berukuran sama, dan berentri dalam ℚ. Kesimpulan tidak berlaku jika faktor yang digunakan singular.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai kriteria invertibilitas matriks dan menyiapkan verifikasi struktur grup matriks. Sifat determinan yang digunakan tidak dibuktikan ulang. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini memakai kriteria invertibilitas matriks dan menyiapkan verifikasi struktur grup matriks. Sifat determinan yang digunakan tidak dibuktikan ulang. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1699,7 +1709,7 @@
   <p>Determinan harus bukan nol, ukuran matriks tetap 2 × 2, dan semua entri serta hasil operasi berada dalam ℚ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memberikan perhitungan eksplisit yang mendukung pembuktian bahwa matriks invertibel membentuk grup. Metode matriks yang lebih luas tidak dibahas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Subbab ini memberikan perhitungan eksplisit yang mendukung pembuktian bahwa matriks invertibel membentuk grup. Metode matriks yang lebih luas tidak dibahas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1723,13 +1733,13 @@
   <p>Pastikan kedua matriks invertibel, hitung AB dan BA, lalu bandingkan entri-entri yang bersesuaian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil A = [1, 1; 0, 1] dan B = [1, 0; 1, 1]. Langkah 1: det A = det B = 1, sehingga A dan B berada dalam GL₂(ℚ). Langkah 2: AB = [2, 1; 1, 1], sedangkan BA = [1, 1; 1, 2]. Hasil akhir: AB ≠ BA, jadi GL₂(ℚ) bukan abelian. Verifikasi: Entri kiri atas AB bernilai 2, sedangkan entri kiri atas BA bernilai 1. Latihan: Gunakan A = [1, 2; 0, 1] dan B = [1, 0; 1, 1] untuk menguji apakah keduanya komutatif.</p>
+  <p>Contoh terhitung: Ambil A = [1, 2; 0, 3] dan B = [2, 0; 1, 1]. Langkah 1: det A = 3 ≠ 0 dan det B = 2 ≠ 0, sehingga A dan B berada dalam GL₂(ℚ). Langkah 2: AB = [4, 2; 3, 3], sedangkan BA = [2, 4; 1, 5]. Hasil akhir: AB ≠ BA, jadi GL₂(ℚ) bukan abelian. Verifikasi: Entri kiri atas AB bernilai 4, sedangkan entri kiri atas BA bernilai 2. Latihan: Gunakan A = [1, 2; 0, 1] dan B = [1, 0; 1, 1] untuk menguji apakah keduanya komutatif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kedua matriks yang menjadi saksi harus invertibel. Satu pasangan yang komutatif tidak cukup untuk menyimpulkan bahwa seluruh grup abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan definisi grup abelian pada grup matriks dan menyiapkan pemeriksaan urutan faktor dalam perkalian. Klasifikasi GL₂(ℚ) tidak dibahas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Subbab ini menerapkan definisi grup abelian pada grup matriks dan menyiapkan pemeriksaan urutan faktor dalam perkalian. Klasifikasi GL₂(ℚ) tidak dibahas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
 
   </details>
 
@@ -1764,6 +1774,7 @@
   </details>
 
 </details>
+
 
 
 
@@ -1923,6 +1934,7 @@
   </details>
 
 </details>
+
 <details>
 <summary><h2>Bab 13: Irisan dan subgrup yang dibangkitkan</h2></summary>
 
@@ -1954,7 +1966,7 @@
   <p>Kedua subgrup harus berasal dari grup induk yang sama. Tidak diperlukan syarat bahwa salah satunya normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Konsep subgrup pada Bab 12 menjadi alat pembuktian; irisan keluarga pada subbab B memperluas hasil ini. Pembahasan ini juga menyiapkan penggunaan irisan kernel pada bab berikutnya. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Konsep subgrup pada Bab 12 menjadi alat pembuktian; irisan keluarga pada subbab B memperluas hasil ini. Pembahasan ini juga menyiapkan penggunaan irisan kernel pada bab berikutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -1984,7 +1996,7 @@
   <p>Keluarga boleh memiliki tak berhingga banyak anggota, tetapi setiap Hᵢ harus merupakan subgrup dari G yang sama. Keluarga indeks harus tak kosong agar argumen identitas bersama berlaku secara langsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Irisan dua subgrup pada subbab A menjadi kasus khusus, sedangkan definisi pembangkitan pada subbab D memakai irisan keluarga subgrup. Pembahasan ini tidak mengembangkan teori kisi subgrup secara umum. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Irisan dua subgrup pada subbab A menjadi kasus khusus, sedangkan definisi pembangkitan pada subbab D memakai irisan keluarga subgrup. Pembahasan ini tidak mengembangkan teori kisi subgrup secara umum. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -2014,7 +2026,7 @@
   <p>Contoh ini memakai grup aditif ℤ. Kesimpulannya bukan bahwa setiap gabungan dua subgrup gagal menjadi subgrup; gabungan dapat menjadi subgrup apabila salah satu subgrup termuat dalam yang lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Uji subgrup pada Bab 12 digunakan untuk memeriksa ketertutupan, sedangkan irisan pada subbab A memberi operasi himpunan yang selalu menghasilkan subgrup. Hasil ini menyiapkan pembahasan subgrup yang dibangkitkan pada subbab D. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 3.</p>
+  <p>Uji subgrup pada Bab 12 digunakan untuk memeriksa ketertutupan, sedangkan irisan pada subbab A memberi operasi himpunan yang selalu menghasilkan subgrup. Hasil ini menyiapkan pembahasan subgrup yang dibangkitkan pada subbab D. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 3.</p>
 
   </details>
 
@@ -2044,7 +2056,7 @@
   <p>“Terkecil” berarti terkecil terhadap inklusi, bukan berdasarkan besar nilai unsur. Himpunan S boleh kosong; dalam hal itu, ⟨S⟩ adalah subgrup trivial {e}.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Irisan keluarga pada subbab B menjamin bahwa ⟨S⟩ merupakan subgrup, sementara uraian kata dalam generator pada subbab E memberi bentuk unsur-unsurnya. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Irisan keluarga pada subbab B menjamin bahwa ⟨S⟩ merupakan subgrup, sementara uraian kata dalam generator pada subbab E memberi bentuk unsur-unsurnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
@@ -2074,11 +2086,12 @@
   <p>Grup tidak diasumsikan komutatif; urutan faktor harus dipertahankan. Kata yang digunakan selalu berhingga, dan kata kosong menyatakan identitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi subgrup yang dibangkitkan pada subbab D memberi sifat minimal, sedangkan aturan operasi dan invers pada Bab 12 menjamin kata-kata membentuk subgrup. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Definisi subgrup yang dibangkitkan pada subbab D memberi sifat minimal, sedangkan aturan operasi dan invers pada Bab 12 menjamin kata-kata membentuk subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.3; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -2098,7 +2111,7 @@
   <p>Pembaca mampu menghitung gH dengan mengalikan g dari kiri pada setiap anggota H dan membedakan koset dari subgrup.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Koset kiri diperoleh dengan mengalikan setiap unsur subgrup H di sebelah kanan oleh wakil g. Hasilnya adalah himpunan, yang tidak harus menjadi subgrup.</p>
+  <p>Koset kiri diperoleh dengan mengalikan setiap unsur subgrup H dari sebelah kiri oleh wakil g (gh). Hasilnya adalah himpunan, yang tidak harus menjadi subgrup.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk H≤G dan g∈G, koset kiri gH didefinisikan sebagai gH={gh:h∈H}. Dalam notasi aditif, koset itu ditulis g+H.</p>
@@ -2113,7 +2126,7 @@
   <p>H harus merupakan subgrup dan g anggota grup induk. Normalitas tidak diperlukan, dan belum ada operasi yang ditetapkan pada himpunan semua koset.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi subgrup pada Bab 12 menjadi dasar pembentukan koset; koset kanan dibahas pada subbab B. Koset digunakan untuk membangun partisi pada Bab 15. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Definisi subgrup pada Bab 12 menjadi dasar pembentukan koset; koset kanan dibahas pada subbab B. Koset digunakan untuk membangun partisi pada Bab 15. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2143,7 +2156,7 @@
   <p>Grup tidak diasumsikan abelian dan H tidak harus normal. Definisi koset kanan tetap berlaku tanpa kedua syarat tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Koset kiri pada subbab A menjadi pembanding langsung untuk koset kanan; kesamaan kedua jenis koset berkaitan dengan normalitas. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Koset kiri pada subbab A menjadi pembanding langsung untuk koset kanan; kesamaan kedua jenis koset berkaitan dengan normalitas. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2173,7 +2186,7 @@
   <p>H harus merupakan subgrup. Hasil ini tidak menyatakan bahwa setiap koset sama dengan H; hanya wakil yang berada dalam H menghasilkan koset H itu sendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Definisi koset kiri pada subbab A digunakan dalam pembuktian, sedangkan subbab D membahas syarat koset menjadi subgrup. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Definisi koset kiri pada subbab A digunakan dalam pembuktian, sedangkan subbab D membahas syarat koset menjadi subgrup. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2203,7 +2216,7 @@
   <p>Memuat identitas merupakan syarat perlu bagi subgrup. Koset tetap dapat menjadi bagian dari partisi meskipun bukan subgrup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kriteria gH=H pada subbab C menjelaskan mengapa hanya koset identitas yang merupakan H. Partisi oleh koset dibahas pada Bab 15, sedangkan operasi pada grup hasil bagi memerlukan syarat tambahan. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Kriteria gH=H pada subbab C menjelaskan mengapa hanya koset identitas yang merupakan H. Partisi oleh koset dibahas pada Bab 15, sedangkan operasi pada grup hasil bagi memerlukan syarat tambahan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2233,11 +2246,12 @@
   <p>Urutan faktor dalam kriteria grup harus dijaga; secara umum g⁻¹k tidak sama dengan kg⁻¹. Hanya pada notasi aditif komutatif kriteria ditulis sebagai selisih biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kriteria ini menghubungkan wakil koset dengan relasi ekuivalensi pada Bab 15. Kesamaan tersebut juga membantu memahami serat homomorfisme pada pembahasan berikutnya. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Kriteria ini menghubungkan wakil koset dengan relasi ekuivalensi pada Bab 15. Kesamaan tersebut juga membantu memahami serat homomorfisme pada pembahasan berikutnya. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -2272,7 +2286,7 @@
   <p>Argumen ini hanya membuktikan bahwa gabungan koset mencakup G dan tidak memerlukan G berhingga atau H normal. Kesamaan gabungan dengan G belum membuktikan bahwa koset-koset tersebut saling lepas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan konsep subgrup dan identitas yang dibahas pada Bab 3 dan subbab A. Hasilnya menjadi langkah awal untuk membuktikan partisi koset pada subbab B serta teorema Lagrange pada Bab 17. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Subbab ini menggunakan konsep subgrup dan identitas yang dibahas pada Bab 3 dan subbab A. Hasilnya menjadi langkah awal untuk membuktikan partisi koset pada subbab B serta teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2302,7 +2316,7 @@
   <p>H tidak perlu normal; satu anggota pada irisan cukup untuk membuktikan kesamaan seluruh koset. Hasil ini bersama cakupan pada subbab A menunjukkan bahwa koset-koset membentuk partisi G.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan subgrup dan invers yang dibahas pada Bab 4 dan subbab A. Kesimpulan bahwa koset yang berbeda saling lepas melengkapi daftar partisi pada subbab E dan mendukung pembuktian teorema Lagrange pada Bab 17. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Subbab ini menggunakan subgrup dan invers yang dibahas pada Bab 4 dan subbab A. Kesimpulan bahwa koset yang berbeda saling lepas melengkapi daftar partisi pada subbab E dan mendukung pembuktian teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2332,7 +2346,7 @@
   <p>Keberadaan subgrup H diperlukan untuk menjamin bahwa relasi tersebut refleksif, simetris, dan transitif. Relasi ekuivalensi ini tidak dengan sendirinya mendefinisikan operasi perkalian pada himpunan kelas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menghubungkan konsep relasi ekuivalensi pada Bab 12 dengan koset pada subbab B dan D. Kelas-kelas ekuivalensinya memberi cara lain untuk melihat partisi G dan menyiapkan pembahasan indeks pada Bab 16. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §0.3.</p>
+  <p>Subbab ini menghubungkan konsep relasi ekuivalensi pada Bab 12 dengan koset pada subbab B dan D. Kelas-kelas ekuivalensinya memberi cara lain untuk melihat partisi G dan menyiapkan pembahasan indeks pada Bab 16. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2362,7 +2376,7 @@
   <p>Bijeksi ini berlaku tanpa syarat bahwa G berhingga dan tanpa syarat bahwa H normal. Pemetaan tersebut menjamin kesamaan banyak anggota, tetapi bukan pernyataan bahwa pemetaan itu merupakan homomorfisme grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan konsep bijeksi pada Bab 6 untuk membuktikan bahwa setiap koset memiliki banyak anggota yang sama dengan H. Kesamaan ukuran tersebut menjadi bahan utama dalam pembuktian teorema Lagrange pada Bab 17. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Subbab ini menerapkan konsep bijeksi pada Bab 6 untuk membuktikan bahwa setiap koset memiliki banyak anggota yang sama dengan H. Kesamaan ukuran tersebut menjadi bahan utama dalam pembuktian teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2386,17 +2400,18 @@
   <p>Pilih wakil terkecil yang belum tercakup, bentuk kosetnya dengan menjumlahkan setiap anggota H modulo 12, kemudian periksa bahwa koset baru tidak beririsan dengan koset sebelumnya dan gabungan akhirnya adalah G.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam ℤ₁₂ dengan H = {0, 4, 8}, susun semua koset berbeda. Langkah 1: Hitung 0 + H = {0, 4, 8}, 1 + H = {1, 5, 9}, 2 + H = {2, 6, 10}, dan 3 + H = {3, 7, 11}. Langkah 2: Periksa bahwa keempat himpunan tidak beririsan dan memuat 4 × 3 = 12 unsur. Hasil akhir: Keempat koset tersebut membentuk partisi ℤ₁₂. Verifikasi: Gabungannya adalah {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}, yaitu seluruh ℤ₁₂, dan setiap unsur muncul tepat satu kali. Latihan: Dalam ℤ₁₀ dengan H = {0, 5}, susun semua koset berbeda dan verifikasi bahwa gabungannya adalah ℤ₁₀.</p>
+  <p>Contoh terhitung: Dalam ℤ₁₅ dengan H = {0, 5, 10}, susun semua koset berbeda. Langkah 1: Hitung 0+H = {0,5,10}, 1+H = {1,6,11}, 2+H = {2,7,12}, 3+H = {3,8,13}, dan 4+H = {4,9,14}. Langkah 2: Periksa bahwa kelima himpunan saling lepas dan memuat 5 × 3 = 15 unsur. Hasil akhir: Kelima koset tersebut membentuk partisi ℤ₁₅. Verifikasi: Gabungannya mencakup seluruh {0, 1, …, 14} dan setiap unsur muncul tepat satu kali. Latihan: Dalam ℤ₁₀ dengan H = {0, 5}, susun semua koset berbeda dan verifikasi bahwa gabungannya adalah ℤ₁₀.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh ini menggunakan grup berhingga ℤ₁₂ dan menghitung koset secara langsung. Banyaknya wakil yang dipilih sebelum pemeriksaan bukan dengan sendirinya banyaknya koset berbeda, dan operasi pada himpunan kelas belum dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menggabungkan hasil cakupan dan ketaksalinglepasan dari subbab A dan B dengan kesamaan ukuran dari subbab D. Partisi yang diperoleh menyiapkan pembahasan indeks pada Bab 16 dan penerapan teorema Lagrange pada Bab 17. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Subbab ini menggabungkan hasil cakupan dan ketaksalinglepasan dari subbab A dan B dengan kesamaan ukuran dari subbab D. Partisi yang diperoleh menyiapkan pembahasan indeks pada Bab 16 dan penerapan teorema Lagrange pada Bab 17. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
 </details>
+
 <details>
 <summary><h2>Bab 16: Indeks dan rantai subgrup</h2></summary>
 
@@ -2407,7 +2422,7 @@
 
   <p><strong>Catatan:</strong> Satu koset dapat mempunyai banyak wakil.</p>
 
-  <p><strong>Brief:</strong> Indeks mencatat banyaknya koset berbeda, bukan banyaknya wakil yang dapat dipakai untuk menuliskan koset. Penghitungan koset perlu membedakan anggota yang sama-sama mewakili satu kelas dari kelas-kelas yang benar-benar berbeda.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu memperoleh indeks 4 dari empat kelas Z₁₂/H dan menjelaskan mengapa penggantian wakil tidak mengubah indeks.</p>
@@ -2422,13 +2437,13 @@
   <p>Daftarkan koset, bandingkan untuk mengenali kesamaan, lalu hitung kelas yang berbeda. Jangan menghitung banyaknya unsur G sebagai banyaknya koset tanpa memeriksa pengelompokan tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: G=Z₁₂ dan H={0,4,8}. Langkah 1: Koset 0+H={0,4,8}, 1+H={1,5,9}, 2+H={2,6,10}, dan 3+H={3,7,11}. Langkah 2: Koset berikutnya berulang, sebab 4+H=0+H dan penambahan 4 tidak menghasilkan kelas baru; diperoleh empat koset berbeda. Hasil akhir: [Z₁₂:H]=4. Verifikasi: Keempat kelas berukuran 3, saling lepas, dan 4×3=12. Latihan: Tentukan [Z₁₀:{0,5}] dengan mendaftarkan semua koset berbeda.</p>
+  <p>Contoh terhitung: G = S₃ dan H = {e, (123), (132)}. Langkah 1: Koset kiri eH = {e, (123), (132)} dan (12)H = {(12), (23), (13)}. Langkah 2: Seluruh 6 unsur S₃ habis terbagi menjadi dua koset berbeda yang saling lepas. Hasil akhir: [S₃:H] = 2. Verifikasi: Kedua kelas berukuran 3 dan 2 × 3 = 6 = |S₃|. Latihan: Tentukan [Z₁₀:{0,5}] dengan mendaftarkan semua koset berbeda.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus rasio bilangan bulat belum digunakan sebelum kehinggaan dibuktikan. Simbol G/H di sini berarti himpunan koset, bukan grup hasil bagi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 15, subbab C–E. Menyiapkan Bab 17, subbab A, dan pembahasan orbit–stabilizer pada Buku 15. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Alat: Bab 15, subbab C–E. Menyiapkan Bab 17, subbab A, dan pembahasan orbit–stabilizer pada Buku 15. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2437,7 +2452,7 @@
 
   <p><strong>Catatan:</strong> Kesamaan banyaknya koset tidak berarti koset-koset yang bersesuaian identik sebagai himpunan.</p>
 
-  <p><strong>Brief:</strong> Pemetaan yang mengambil invers setiap unsur koset kiri menghasilkan koset kanan. Agar pemetaan ini sah, perlu dibuktikan bahwa hasilnya tidak bergantung pada wakil yang dipilih. Pemetaan inversnya menunjukkan bahwa korespondensi tersebut merupakan bijeksi.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan koset kiri dan kanan sama banyak melalui gH↦Hg⁻¹ serta memeriksa bahwa pemetaan itu bebas dari pilihan wakil.</p>
@@ -2452,13 +2467,13 @@
   <p>Ambil koset gH dan petakan ke Hg⁻¹. Buktikan pemetaan bebas wakil, lalu gunakan aturan yang sama untuk memperoleh pemetaan balik dari koset kanan ke koset kiri. Kedua komposisi mengembalikan koset semula.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Dalam grup simetri S₃, ambil H={e,(12)} dan g=(13). Langkah 1: Koset kiri gH={(13),(13)(12)}={(13),(123)}. Langkah 2: Invers unsur-unsurnya membentuk Hg⁻¹={(13),(12)(13)}={(13),(132)}, sehingga koset kanan itu memiliki dua unsur. Hasil akhir: Pemetaan invers memasangkan koset kiri tersebut dengan satu koset kanan, dan keseluruhan himpunan koset kiri dan kanan sama banyak. Verifikasi: Mengambil invers lagi dari {(13),(132)} menghasilkan {(13),(123)}, yaitu koset kiri semula. Latihan: Untuk H={e,(12)} di S₃, tentukan koset kiri dan kanan yang diperoleh dari g=(12), lalu periksa hubungan melalui invers.</p>
+  <p>Contoh terhitung: Dalam grup simetri S₃, ambil H={e,(23)} dan g=(12). Langkah 1: Koset kiri gH = {(12), (12)(23)} = {(12), (123)}. Langkah 2: Invers unsur-unsurnya membentuk Hg⁻¹ = {(12), (23)(12)} = {(12), (132)}, sehingga koset kanan itu juga memiliki dua unsur. Hasil akhir: Pemetaan invers memasangkan koset kiri tersebut dengan satu koset kanan, dan banyaknya koset kiri sama dengan banyaknya koset kanan. Verifikasi: Mengambil invers lagi dari {(12),(132)} menghasilkan {(12),(123)}, tepat sama dengan koset kiri semula. Latihan: Untuk H={e,(12)} di S₃, tentukan koset kiri dan kanan yang diperoleh dari g=(12), lalu periksa hubungan melalui invers.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kesamaan banyaknya koset tidak menyatakan bahwa pasangan koset yang bersesuaian identik sebagai himpunan. H tidak perlu normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 12, subbab D, dan Bab 14, subbab E. Menyiapkan penggunaan indeks tanpa memilih sisi koset; grup hasil bagi tetap dibahas pada Buku 14. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Alat: Bab 12, subbab D, dan Bab 14, subbab E. Menyiapkan penggunaan indeks tanpa memilih sisi koset; grup hasil bagi tetap dibahas pada Buku 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2467,7 +2482,7 @@
 
   <p><strong>Catatan:</strong> Rumus indeks memerlukan urutan rantai yang benar.</p>
 
-  <p><strong>Brief:</strong> Setiap koset H dapat dipecah menjadi koset-koset K karena K≤H. Jumlah keseluruhan koset K diperoleh dengan menghitung banyaknya koset H lalu banyaknya koset K di dalam setiap koset H. Penguraian ini memberi rumus perkalian indeks.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu menurunkan [G:K]=[G:H][H:K] pada rantai dengan indeks berhingga dan menghitung indeks 4, 3, dan 12 pada contoh Z₂₄.</p>
@@ -2488,7 +2503,7 @@
   <p>Rantai containment wajib dipenuhi. Pada contoh, K≤H≤G dan grup induknya Z₂₄ berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 15, subbab B–D, dan Bab 16, subbab A. Menyiapkan perbandingan ukuran pada Bab 16, subbab E, dan pembahasan grup hasil bagi bertingkat pada Buku 14. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Alat: Bab 15, subbab B–D, dan Bab 16, subbab A. Menyiapkan perbandingan ukuran pada Bab 16, subbab E, dan pembahasan grup hasil bagi bertingkat pada Buku 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2497,7 +2512,7 @@
 
   <p><strong>Catatan:</strong> Jangan membagi simbol tak hingga secara informal.</p>
 
-  <p><strong>Brief:</strong> Indeks dapat tak berhingga, tetapi penalaran tentang indeks tak berhingga bukan pembagian bilangan bulat biasa. Untuk subgrup nol dalam grup aditif bilangan bulat, setiap koset hanya berisi satu unsur. Sebaliknya, subgrup 2Z hanya menghasilkan dua kelas koset.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan [Z:{0}] tak berhingga melalui koset singleton sambil membedakannya dari [Z:2Z]=2.</p>
@@ -2518,7 +2533,7 @@
   <p>Z tak berhingga. Simbol ∞ tidak dibagi atau dibatalkan seperti bilangan bulat dalam rumus Lagrange.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 12, subbab F, dan Bab 14, subbab A, serta Bab 16, subbab A. Menyiapkan pembahasan grup berhingga pada Bab 17, subbab A; teori kardinal tak berhingga tidak dibahas di sini. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Alat: Bab 12, subbab F, dan Bab 14, subbab A, serta Bab 16, subbab A. Menyiapkan pembahasan grup berhingga pada Bab 17, subbab A; teori kardinal tak berhingga tidak dibahas di sini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2527,7 +2542,7 @@
 
   <p><strong>Catatan:</strong> Data ukuran hanya sah jika subgrup yang dimaksud memang ada.</p>
 
-  <p><strong>Brief:</strong> Jika subgrup dan indeksnya berhingga, setiap koset memiliki ukuran yang sama dengan subgrup. Koset-koset itu saling lepas dan bersama-sama menutupi grup induk. Karena itu, ukuran grup dapat diperoleh dengan mengalikan ukuran subgrup dengan indeksnya.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyimpulkan |G|=30 dari subgrup berhingga berukuran 6 dan lima koset, dengan menyebutkan alasan keseragaman ukuran dan partisi koset.</p>
@@ -2548,11 +2563,12 @@
   <p>Keberadaan H dan data indeks diasumsikan sah. Dua angka tersebut saja tidak membangun grup atau menjamin keberadaan subgrup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 15, subbab B–D, dan Bab 16, subbab A. Menyiapkan teorema pada Bab 17, subbab A; klasifikasi grup berorde 30 tidak dibahas di sini. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
+  <p>Alat: Bab 15, subbab B–D, dan Bab 16, subbab A. Menyiapkan teorema pada Bab 17, subbab A; klasifikasi grup berorde 30 tidak dibahas di sini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -2566,7 +2582,7 @@
 
   <p><strong>Catatan:</strong> Kesimpulan pembagian bergantung pada dua fakta tentang koset: partisi dan kesamaan ukuran.</p>
 
-  <p><strong>Brief:</strong> Bukti Lagrange menggabungkan pemisahan koset dan bijeksi antara subgrup dengan setiap kosetnya. Karena grup berhingga dipartisi menjadi koset-koset yang sama ukuran, ukuran grup merupakan kelipatan ukuran subgrup. Indeks yang dihasilkan adalah bilangan bulat positif.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan teorema Lagrange dengan menggabungkan partisi koset dan kesamaan ukuran, sehingga |H| membagi |G|.</p>
@@ -2587,7 +2603,7 @@
   <p>G harus berhingga dan H subgrup. Normalitas tidak diperlukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 15, subbab A–D, dan Bab 16, subbab A. Menyiapkan Bab 17, subbab B–D; kebalikan umum teorema tidak dijamin dan dibahas pada Bab 17, subbab E. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Alat: Bab 15, subbab A–D, dan Bab 16, subbab A. Menyiapkan Bab 17, subbab B–D; kebalikan umum teorema tidak dijamin dan dibahas pada Bab 17, subbab E. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
@@ -2596,7 +2612,7 @@
 
   <p><strong>Catatan:</strong> Implikasi pembagian tidak boleh dibalik tanpa syarat tambahan.</p>
 
-  <p><strong>Brief:</strong> Pangkat-pangkat suatu unsur membentuk subgrup siklik. Banyaknya unsur dalam subgrup tersebut sama dengan orde unsur. Teorema Lagrange lalu menyatakan bahwa orde unsur membagi orde grup berhingga.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan teorema Lagrange pada ⟨a⟩ dan menolak kemungkinan adanya unsur berorde 4 dalam grup berorde 15.</p>
@@ -2617,7 +2633,7 @@
   <p>Ukuran subgrup siklik ditentukan oleh periode terkecil unsur tersebut. Tidak diasumsikan bahwa setiap pembagi |G| terwujud sebagai orde unsur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 8, subbab C–D, Bab 13, subbab E, dan Bab 17, subbab A. Menyiapkan Bab 17, subbab C, serta penggunaan FPB dalam Buku 13. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Alat: Bab 8, subbab C–D, Bab 13, subbab E, dan Bab 17, subbab A. Menyiapkan Bab 17, subbab C, serta penggunaan FPB dalam Buku 13. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
@@ -2626,7 +2642,7 @@
 
   <p><strong>Catatan:</strong> Pangkat ini tidak selalu merupakan orde terkecil.</p>
 
-  <p><strong>Brief:</strong> Orde setiap unsur membagi orde grup berhingga. Karena itu, pangkat grup terhadap unsur mana pun dapat ditulis sebagai kelipatan orde unsur. Setelah pangkat dikelompokkan demikian, hasilnya adalah identitas.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu menurunkan a^|G|=e untuk setiap a dalam grup berhingga tanpa menganggap |G| sebagai orde terkecil.</p>
@@ -2647,7 +2663,7 @@
   <p>Pernyataan ini memakai |G| sebagai bilangan bulat untuk grup berhingga. Pangkat |G| dapat jauh lebih besar daripada ord(a), dan hasil ini tidak menjadi klaim tentang grup tak berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 7, subbab D, Bab 8, subbab C, dan Bab 17, subbab B. Menyiapkan pembahasan eksponen pada Buku 16; teorema aritmetika Fermat tidak dibuktikan di sini. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Alat: Bab 7, subbab D, Bab 8, subbab C, dan Bab 17, subbab B. Menyiapkan pembahasan eksponen pada Buku 16; teorema aritmetika Fermat tidak dibuktikan di sini. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
@@ -2656,7 +2672,7 @@
 
   <p><strong>Catatan:</strong> Argumen ini tidak mengklasifikasikan grup berorde komposit.</p>
 
-  <p><strong>Brief:</strong> Pada grup berorde prima p, teorema Lagrange membatasi orde subgrup siklik yang dibangkitkan unsur pada 1 atau p. Unsur nonidentitas tidak mungkin berorde 1. Akibatnya, subgrup yang dibangkitkan unsur tersebut memiliki ukuran sama dengan grup.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan bahwa setiap unsur nonidentitas dalam grup berorde prima p membangkitkan seluruh grup.</p>
@@ -2677,7 +2693,7 @@
   <p>p harus prima dan G harus berhingga. Hasil ini tidak diperluas ke grup berorde komposit dan bukan kebalikan umum teorema Lagrange.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 5, subbab E, Bab 8, subbab A, dan Bab 17, subbab B. Menyiapkan pembahasan grup siklik pada Buku 13; klasifikasi grup abelian sederhana dibahas pada Buku 16. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Alat: Bab 5, subbab E, Bab 8, subbab A, dan Bab 17, subbab B. Menyiapkan pembahasan grup siklik pada Buku 13; klasifikasi grup abelian sederhana dibahas pada Buku 16. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
@@ -2686,7 +2702,7 @@
 
   <p><strong>Catatan:</strong> Jangan menutup celah logis dengan mencontohkan grup siklik saja.</p>
 
-  <p><strong>Brief:</strong> Teorema Lagrange memberikan syarat perlu bagi ukuran subgrup, bukan jaminan bahwa semua pembagi orde grup muncul sebagai ukuran subgrup. Perbedaan antara pernyataan dan kebalikannya harus dinyatakan dengan jelas. Grup A₄ dapat digunakan untuk menguji klaim kebalikan tersebut.</p>
+  <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan kesimpulan keterbagian dari klaim keberadaan subgrup dan mengenali A₄ sebagai contoh untuk menguji kebalikan teorema.</p>
@@ -2701,17 +2717,18 @@
   <p>Tuliskan dahulu implikasi teorema, lalu rumuskan kebalikannya secara terpisah. Periksa apakah teorema menyediakan alasan untuk menyimpulkan keberadaan subgrup; jika tidak, jangan menyatakan kebalikan sebagai akibatnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Pertimbangkan grup A₄ yang berorde 12 dan kandidat ukuran subgrup 6. Langkah 1: 6 membagi 12 karena 12=2×6, sehingga pembagian ini memenuhi syarat perlu dari teorema Lagrange. Langkah 2: Di A₄ tidak terdapat subgrup berorde 6; pembuktian fakta ini memerlukan teori permutasi dan ditempatkan pada Bab 16, subbab A. Hasil akhir: Keterbagian 6|12 tidak cukup untuk menyimpulkan keberadaan subgrup berorde 6. Verifikasi: Contoh tersebut memenuhi pembagian yang diwajibkan teorema, tetapi tidak memenuhi kesimpulan kebalikannya. Latihan: Jelaskan mengapa dari 4|12 saja belum dapat disimpulkan bahwa suatu grup berorde 12 memiliki subgrup berorde 4.</p>
+  <p>Contoh terhitung: Pertimbangkan grup A₄ yang berorde 12 dan kandidat ukuran subgrup 6. Langkah 1: 6 membagi 12 karena 12=2×6, sehingga pembagian ini memenuhi syarat perlu dari teorema Lagrange. Langkah 2: Di A₄ tidak terdapat subgrup berorde 6; pembuktian fakta ini memerlukan teori permutasi dan ditempatkan pada Buku 16 tentang grup permutasi dan teorema Cauchy. Hasil akhir: Keterbagian 6|12 tidak cukup untuk menyimpulkan keberadaan subgrup berorde 6. Verifikasi: Contoh tersebut memenuhi pembagian yang diwajibkan teorema, tetapi tidak memenuhi kesimpulan kebalikannya. Latihan: Jelaskan mengapa dari 4|12 saja belum dapat disimpulkan bahwa suatu grup berorde 12 memiliki subgrup berorde 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini belum menggunakan permutasi dan normalitas. Bukti bahwa A₄ tidak memiliki subgrup berorde 6 ditempatkan pada Bab 16, subbab A.</p>
+  <p>Pembahasan ini belum menggunakan permutasi dan normalitas. Bukti bahwa A₄ tidak memiliki subgrup berorde 6 ditempatkan pada Buku 16 tentang grup permutasi dan teorema Cauchy.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 17, subbab A, bagian Rumus &amp; prosedur. Menyiapkan teorema Cauchy pada Buku 16, subbab A, sebagai hasil keberadaan yang berbeda, bukan sebagai pembuktian ulang batas Lagrange. Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 2.</p>
+  <p>Alat: Bab 17, subbab A, bagian Rumus &amp; prosedur. Menyiapkan teorema Cauchy pada Buku 16, subbab A, sebagai hasil keberadaan yang berbeda, bukan sebagai pembuktian ulang batas Lagrange. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
 </details>
+
 
 
 
@@ -2740,13 +2757,13 @@
   <p>Untuk menguji kandidat invers hasil kali ab, kalikan ab dengan kandidat dari kanan dan dari kiri. Gunakan sifat asosiatif dan pembatalan faktor bersebelahan; jangan menukar faktor kecuali komutativitasnya telah dibuktikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil A = [[1,1],[0,1]] dan B = [[1,0],[1,1]] dalam grup matriks yang dapat dibalik. Langkah 1: AB = [[2,1],[1,1]], sedangkan A⁻¹ = [[1,−1],[0,1]] dan B⁻¹ = [[1,0],[−1,1]]. Langkah 2: A⁻¹B⁻¹ = [[2,−1],[−1,1]], tetapi (AB)(A⁻¹B⁻¹) = [[3,−1],[1,0]] ≠ I; sebaliknya B⁻¹A⁻¹ = [[1,−1],[−1,2]]. Hasil akhir: (AB)⁻¹ = B⁻¹A⁻¹, bukan A⁻¹B⁻¹. Verifikasi: (AB)(B⁻¹A⁻¹) = [[1,0],[0,1]] = I. Latihan: Untuk C = [[1,2],[0,1]] dan D = [[1,0],[2,1]], hitung C⁻¹, D⁻¹, dan (CD)⁻¹, lalu uji apakah C⁻¹D⁻¹ merupakan invers CD.</p>
+  <p>Contoh terhitung: Ambil A = [[3,2],[1,1]] dan B = [[1,1],[2,3]] dalam GL₂(ℚ). Langkah 1: AB = [[7,9],[3,4]], sedangkan A⁻¹ = [[1,−2],[−1,3]] dan B⁻¹ = [[3,−1],[−2,1]]. Langkah 2: A⁻¹B⁻¹ = [[7,−3],[−9,4]], tetapi (AB)(A⁻¹B⁻¹) = [[−32,15],[−15,7]] ≠ I; sebaliknya B⁻¹A⁻¹ = [[4,−9],[−3,7]]. Hasil akhir: (AB)⁻¹ = B⁻¹A⁻¹, bukan A⁻¹B⁻¹. Verifikasi: (AB)(B⁻¹A⁻¹) = [[1,0],[0,1]] = I. Latihan: Untuk C = [[1,2],[0,1]] dan D = [[1,0],[2,1]], hitung C⁻¹, D⁻¹, dan (CD)⁻¹, lalu uji apakah C⁻¹D⁻¹ merupakan invers CD.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh menggunakan matriks agar ketidakkomutatifan terlihat secara nyata. Pada grup komutatif, kedua urutan faktor invers dapat sama, sehingga contoh semacam itu tidak dapat menunjukkan kekeliruan pertukaran urutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 2 tentang operasi grup dan subbab D tentang peran urutan dalam perkalian. Pembahasan ini menyiapkan kecermatan dalam komposisi pada materi lanjutan, bukan mengulang bukti invers sebagai tujuan baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §1.1.</p>
+  <p>Persiapan: Bab 2 tentang operasi grup dan subbab D tentang peran urutan dalam perkalian. Pembahasan ini menyiapkan kecermatan dalam komposisi pada materi lanjutan, bukan mengulang bukti invers sebagai tujuan baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2776,7 +2793,7 @@
   <p>Teorema Lagrange memberikan syarat perlu bagi orde subgrup, bukan jaminan bahwa setiap pembagi |G| merupakan orde suatu subgrup. Karena itu, orde yang membagi |G| masih perlu ditangani dengan argumen tambahan untuk membuktikan keberadaan subgrup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 17 tentang koset dan indeks, yang menyediakan dasar bagi Teorema Lagrange. Penyaringan ini menyiapkan pembahasan teorema Sylow pada materi lanjutan tanpa menggunakan teorema tersebut lebih awal. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
+  <p>Persiapan: Bab 17 tentang koset dan indeks, yang menyediakan dasar bagi Teorema Lagrange. Penyaringan ini menyiapkan pembahasan teorema Sylow pada materi lanjutan tanpa menggunakan teorema tersebut lebih awal. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
@@ -2806,7 +2823,7 @@
   <p>Kriteria selisih yang digunakan berlaku untuk grup aditif dan himpunan tak kosong. Saksi 0 − 3 ≡ 9 (mod 12) menggugurkan K karena hasil tersebut tidak termasuk K.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 9 tentang operasi pada grup aditif dan subbab B tentang penyaringan orde dengan Teorema Lagrange. Uji selisih ini menyiapkan pemeriksaan kernel pada materi lanjutan, tetapi tidak mengklasifikasikan seluruh subgrup ℤ₁₂. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Persiapan: Bab 9 tentang operasi pada grup aditif dan subbab B tentang penyaringan orde dengan Teorema Lagrange. Uji selisih ini menyiapkan pemeriksaan kernel pada materi lanjutan, tetapi tidak mengklasifikasikan seluruh subgrup ℤ₁₂. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2830,13 +2847,13 @@
   <p>Untuk arah langsung, andaikan kedua subgrup tidak saling terkandung, lalu pilih h ∈ H\K dan k ∈ K\H. Jika H ∪ K subgrup, h − k harus berada di H atau K; masing-masing kemungkinan mengakibatkan k ∈ H atau h ∈ K, suatu kontradiksi. Untuk arah sebaliknya, jika salah satu subgrup terkandung dalam yang lain, gabungannya sama dengan subgrup yang memuat keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Bandingkan 2ℤ dan 3ℤ di dalam grup aditif ℤ. Langkah 1: 2 ∈ 2ℤ dan 2 ∉ 3ℤ, sedangkan 3 ∈ 3ℤ dan 3 ∉ 2ℤ, sehingga kedua subgrup tidak saling terkandung. Langkah 2: 2 − 3 = −1 tidak berada di 2ℤ ∪ 3ℤ karena −1 bukan kelipatan 2 maupun kelipatan 3. Hasil akhir: 2ℤ ∪ 3ℤ bukan subgrup ℤ. Verifikasi: −1 ∉ 2ℤ dan −1 ∉ 3ℤ, sehingga gabungan tidak tertutup terhadap selisih. Latihan: Tentukan apakah 4ℤ ∪ 8ℤ merupakan subgrup ℤ dan buktikan jawabanmu dengan memeriksa keterkandungan.</p>
+  <p>Contoh terhitung: Bandingkan 3ℤ dan 5ℤ di dalam grup aditif ℤ. Langkah 1: 3 ∈ 3ℤ dan 3 ∉ 5ℤ, sedangkan 5 ∈ 5ℤ dan 5 ∉ 3ℤ, sehingga kedua subgrup tidak saling terkandung. Langkah 2: 3 − 5 = −2 tidak berada di 3ℤ ∪ 5ℤ karena −2 bukan kelipatan 3 maupun kelipatan 5. Hasil akhir: 3ℤ ∪ 5ℤ bukan subgrup ℤ. Verifikasi: −2 ∉ 3ℤ dan −2 ∉ 5ℤ, sehingga gabungan tidak tertutup terhadap selisih. Latihan: Tentukan apakah 4ℤ ∪ 8ℤ merupakan subgrup ℤ dan buktikan jawabanmu dengan memeriksa keterkandungan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pernyataan ini berlaku ketika H dan K masing-masing sudah merupakan subgrup dari grup yang sama. Hasilnya tidak menyatakan aturan umum untuk gabungan sembarang himpunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 12 tentang subgrup dan subbab C tentang pemeriksaan penutupan. Hasil ini membedakan gabungan dari subgrup yang dibangkitkan dan menyiapkan pembahasan kisi subgrup pada materi lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §3.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.1.</p>
+  <p>Persiapan: Bab 12 tentang subgrup dan subbab C tentang pemeriksaan penutupan. Hasil ini membedakan gabungan dari subgrup yang dibangkitkan dan menyiapkan pembahasan kisi subgrup pada materi lanjutan. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
@@ -2860,14 +2877,15 @@
   <p>Pastikan dahulu bahwa operasi pada G memenuhi aksioma grup dan H adalah subgrup. Kemudian tentukan koset-koset berbeda, periksa bahwa koset tersebut saling lepas dan mencakup G, lalu gunakan banyaknya koset untuk menghitung [G:H].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Ambil G = ℤ₁₂ dan H = {0,4,8}. Langkah 1: H tidak kosong dan selisih dua kelipatan 4 modulo 12 tetap salah satu dari 0, 4, atau 8, sehingga H ≤ G; koset-koset berbeda ialah 0 + H = {0,4,8}, 1 + H = {1,5,9}, 2 + H = {2,6,10}, dan 3 + H = {3,7,11}. Langkah 2: Keempat koset itu saling lepas, mencakup seluruh ℤ₁₂, dan masing-masing berisi 3 unsur, sehingga [G:H] = 4. Hasil akhir: H merupakan subgrup ℤ₁₂ dan indeksnya adalah 4. Verifikasi: 4 koset × 3 unsur per koset = 12 unsur, tepat sama dengan |G|. Latihan: Untuk K = {0,3,6,9} di ℤ₁₂, tentukan koset-koset berbeda dan hitung [ℤ₁₂:K] dengan memeriksa ukuran serta partisi yang terbentuk.</p>
+  <p>Contoh terhitung: Ambil G = U(8) = {1,3,5,7} dan H = {1,3}. Langkah 1: H tidak kosong dan 3 × 3 = 9 ≡ 1 (mod 8) serta 3⁻¹ = 3 ∈ H, sehingga H ≤ U(8); koset-koset berbeda ialah 1H = {1,3} dan 5H = {5,7}. Langkah 2: Kedua koset saling lepas, mencakup seluruh U(8), dan masing-masing berisi 2 unsur, sehingga [U(8):H] = 2. Hasil akhir: H merupakan subgrup U(8) dan indeksnya adalah 2. Verifikasi: 2 koset × 2 unsur per koset = 4 unsur, tepat sama dengan |U(8)|. Latihan: Untuk K = {0,3,6,9} di ℤ₁₂, tentukan koset-koset berbeda dan hitung [ℤ₁₂:K] dengan memeriksa ukuran serta partisi yang terbentuk.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Argumen menggunakan operasi aditif, pemeriksaan subgrup, dan koset dalam grup berhingga. Pembuktian tidak menggunakan normalitas, homomorfisme, aksi grup, atau teorema Sylow sebagai jalan pintas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Persiapan: Bab 12 tentang subgrup, Bab 15 tentang koset, dan Bab 17 tentang indeks serta Teorema Lagrange. Rangkaian ini mengevaluasi sertifikat alasan dari fondasi hingga indeks, bukan memperkenalkan teorema baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.1; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
+  <p>Persiapan: Bab 12 tentang subgrup, Bab 15 tentang koset, dan Bab 17 tentang indeks serta Teorema Lagrange. Rangkaian ini mengevaluasi sertifikat alasan dari fondasi hingga indeks, bukan memperkenalkan teorema baru. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 7.</p>
 
   </details>
 
 </details>
+
