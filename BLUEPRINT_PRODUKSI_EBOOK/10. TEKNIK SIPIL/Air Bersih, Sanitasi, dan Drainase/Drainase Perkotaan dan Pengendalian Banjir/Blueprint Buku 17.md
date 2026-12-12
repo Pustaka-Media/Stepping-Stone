@@ -1083,7 +1083,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>SNI 2415:2016 mengarahkan pemilihan metode berdasarkan ketersediaan data dan karakter DAS, bukan satu rumus universal untuk seluruh DAS tak terukur. Tetapkan kala ulang, uji kesesuaian metode, lalu dokumentasikan data, asumsi, dan pembandingnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>DAS 12 km² tanpa pencatatan debit dikategorikan tak terukur, sehingga metode empiris dapat disaring bersama metode hujan-aliran; latihan: sebutkan dua data yang tetap diperlukan.</p>
+<p>DAS 12 km² (1.200 ha) melampaui batas praktis Metode Rasional 0,80 km² sebesar 1.200 ÷ 80 = 15 kali, sehingga disaring memakai metode empiris atau HSS/HSPW; jika Haspers memberi 90,8 m³/s dan Der Weduwen 104,4 m³/s, selisih relatifnya (104,4 − 90,8) ÷ 90,8 = 15,0%. Latihan: hitung rasio luas DAS 6 km² terhadap batas 80 ha dan selisih relatif dua debit taksiran 42,0 m³/s serta 48,3 m³/s.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemilihan metode tidak menggantikan pemeriksaan hidrologi dan hidraulika; bagian ini tidak membahas Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -1102,11 +1102,11 @@
 <li>Intensitas hujan harus konsisten dengan waktu konsentrasi</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam bentuk praktis, Q = (α × β × q × A) ÷ 3,6; Q bersatuan m³/s, q mm/jam, A km², sedangkan α dan β tanpa satuan.</p>
+<p>Haspers merumuskan Q = α × β × q × A, dengan Q dalam m³/s, q modul banjir maksimum dalam m³/s/km², A dalam km², koefisien aliran α dan koefisien reduksi β tanpa satuan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung α dan β memakai persamaan atau tabel Haspers yang ditetapkan dalam rujukan perencanaan, lalu tentukan q untuk durasi terkait waktu konsentrasi. Jangan mencampur koefisien dari versi atau satuan berbeda.</p>
+<p>Hitung tc = 0,1 L⁰·⁸ i⁻⁰·³ (jam), α = (1 + 0,012 A⁰·⁷) ÷ (1 + 0,075 A⁰·⁷), dan 1/β = 1 + [(tc + 3,7 × 10⁻⁰·⁴ᵗᶜ) ÷ (tc² + 15)] × (A⁰·⁷⁵ ÷ 12); untuk tc &lt; 2 jam, Rt = tc R₂₄ ÷ [tc + 1 − 0,0008(260 − R₂₄)(2 − tc)²] dan q = Rt ÷ (3,6 tc).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk A = 10 km², α = 0,60, β = 0,80, dan q = 40 mm/jam, Q = (0,60 × 0,80 × 40 × 10) ÷ 3,6 = 53,33 m³/s; latihan: hitung Q jika β = 0,70.</p>
+<p>Untuk A = 10 km², L = 6 km, i = 0,01, dan R₂₄ = 120 mm, diperoleh tc = 1,669 jam, α = 0,7705, β = 0,9390, Rt = 75,39 mm, dan q = 12,545 m³/s/km², sehingga Q = 0,7705 × 0,9390 × 12,545 × 10 = 90,77 m³/s. Latihan: hitung ulang α Haspers jika A = 25 km².</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh memakai α dan β yang diberikan, bukan hasil kurva universal; validitas bergantung pada rumus versi rujukan dan tidak membahas Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -1125,11 +1125,11 @@
 <li>Pemeriksaan satuan debit hasil perhitungan</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bentuk debit praktis dapat ditulis Q = (α × β × q × A) ÷ 3,6, dengan Q dalam m³/s, q mm/jam, A km², serta faktor α dan β tanpa satuan.</p>
+<p>Melchior merumuskan Q = α × β × q × F × (R ÷ 200), dengan Q dalam m³/s, F luas DAS elips dalam km², q hujan maksimum acuan 200 mm dalam m³/s/km², R hujan harian rencana (mm), α koefisien pengaliran (anjuran 0,52), dan β koefisien reduksi areal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Nilai faktor dan batas penerapan harus diambil dari formulasi Melchior yang dipilih, sebab penyajian empiris dapat berbeda antaracuan. Tetapkan hujan rancangan, luas efektif, dan faktor reduksi sebelum mengalikan besaran.</p>
+<p>Tetapkan F dan R rencana, taksir awal Q untuk menghitung kecepatan v = 1,31 (Q i²)⁰·² m/s dan waktu konsentrasi tc = 0,186 L Q⁻⁰·² i⁻⁰·⁴ jam secara iteratif, ambil β dan q dari grafik/tabel hubungan F–tc Melchior, lalu kalikan seluruh suku hingga konvergen.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk A = 80 km², α = 0,55, β = 0,75, dan q = 25 mm/jam, Q = (0,55 × 0,75 × 25 × 80) ÷ 3,6 = 229,17 m³/s; latihan: hitung ulang jika α = 0,50.</p>
+<p>Untuk F = 80 km², α = 0,52, β = 0,72, q = 3,20 m³/s/km² (acuan 200 mm), dan R = 150 mm, diperoleh Q = 0,52 × 0,72 × 3,20 × 80 × (150 ÷ 200) = 71,88 m³/s. Latihan: hitung ulang Q Melchior bila R = 180 mm dengan parameter lain tetap.</p>
 <h4>Batas Cakupan</h4>
 <p>Nilai faktor contoh bersifat ilustratif dan tidak menetapkan batas luas universal; pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -1148,11 +1148,11 @@
 <li>Penelusuran faktor empiris dari acuan terpilih</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Bentuk praktis Q = (α × β × q × A) ÷ 3,6 menyatakan debit puncak Q dalam m³/s dari intensitas q mm/jam dan luas A km².</p>
+<p>Der Weduwen merumuskan Q = α × β × qₙ × A untuk A &le; 100 km², dengan Q dalam m³/s, A dalam km², qₙ curah hujan rencana dalam m³/s/km², serta α dan β koefisien pengaliran dan reduksi tanpa satuan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gunakan persamaan Der Weduwen beserta faktor empiris sesuai sumber yang dipilih; bentuk ringkas tersebut hanya menunjukkan konversi debit dan bukan pengganti persamaan faktor. Periksa luas, durasi, dan satuan sebelum menghitung.</p>
+<p>Taksir t (jam), hitung β = [120 + ((t + 1) ÷ (t + 9)) × A] ÷ (120 + A), qₙ = (Rₙ ÷ 240) × [67,65 ÷ (t + 1,45)], dan α = 1 − 4,1 ÷ (β × qₙ + 7); hitung Q lalu periksa ulang t = 0,25 L Q⁻⁰·¹²⁵ i⁻⁰·²⁵ secara iteratif hingga selisih t kecil.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk A = 50 km², α = 0,65, β = 0,85, dan q = 30 mm/jam, Q = (0,65 × 0,85 × 30 × 50) ÷ 3,6 = 230,21 m³/s; latihan: hitung Q untuk q = 28 mm/jam.</p>
+<p>Untuk A = 50 km², t = 3,0 jam, dan Rₙ = 160 mm, diperoleh β = [120 + (4 ÷ 12) × 50] ÷ 170 = 0,8039, qₙ = (160 ÷ 240) × (67,65 ÷ 4,45) = 10,135 m³/s/km², α = 1 − 4,1 ÷ (0,8039 × 10,135 + 7) = 0,7293, sehingga Q = 0,7293 × 0,8039 × 10,135 × 50 = 297,11 m³/s. Latihan: hitung β Der Weduwen untuk A = 40 km² dan t = 2,0 jam.</p>
 <h4>Batas Cakupan</h4>
 <p>Batas 100 km² berlaku hanya bila sesuai acuan yang dipakai, sedangkan contoh faktor bersifat ilustratif; bagian ini tidak membahas Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -1377,7 +1377,7 @@
 <p>Ukur L sepanjang alur utama dan Lc sepanjang alur dari outlet menuju proyeksi pusat DAS; tetapkan Ct dan Cp melalui kalibrasi lokal atau rujukan yang sepadan satuannya.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>DAS contoh memiliki L = 12 km dan Lc = 7 km; untuk ilustrasi, Ct = 0,75 jam/km⁰·⁶ dan Cp = 0,60 dipakai sebagai nilai kalibrasi, bukan nilai baku. Latihan: tentukan L dan Lc dari peta DAS berskala 1:25.000.</p>
+<p>Pada peta rupabumi skala 1:25.000, panjang alur utama terukur 48 cm dan jarak outlet ke proyeksi titik berat DAS 28 cm, sehingga L = 48 × 25.000 cm = 12 km dan Lc = 28 × 25.000 cm = 7 km (dengan nilai kalibrasi ilustrasi Ct = 0,75 jam/km⁰·⁶ dan Cp = 0,60). Latihan: hitung L dan Lc jika panjang pada peta 1:50.000 adalah 18 cm dan 11 cm.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Koefisien empiris tidak boleh dipindahkan antardaerah tanpa pemeriksaan satuan dan kalibrasi; subbab ini tidak membahas drainase umum Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1473,7 +1473,7 @@
 <p>Gunakan W50 = 2,14 ÷ q¹·⁰⁸ dan W75 = 1,22 ÷ q¹·⁰⁸; bentuk Alexeyev dapat ditulis y = 10^[−a(1 − x)² ÷ x], dengan a ditetapkan melalui parameter bentuk dan pemeriksaan volume.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Qp = 14,73 m³/s dan A = 25 km², q = 0,589 m³/s/km², sehingga W50 = 3,78 jam dan W75 = 2,16 jam; bila a = 1, x = 0,5 menghasilkan y = 0,316. Latihan: hitung W50 dan W75 untuk q = 0,80 m³/s/km².</p>
+<p>Untuk Qp = 14,73 m³/s dan A = 25 km², q = 0,589 m³/s/km², sehingga W50 = 3,79 jam dan W75 = 2,16 jam; bila a = 1, x = 0,5 menghasilkan y = 0,316. Latihan: hitung W50 dan W75 untuk q = 0,80 m³/s/km².</p>
 
 <h4>Batas Cakupan</h4>
 <p>Rumus lebar dan kurva Alexeyev adalah pendekatan empiris yang perlu diuji terhadap bentuk DAS dan volume; tidak membahas Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1505,7 +1505,7 @@
 <p>Susun HSS Snyder terkoreksi, bentuk ordinat Alexeyev, lalu konvolusikan dengan hujan efektif bertahap; periksa kesetaraan volume dan kewajaran debit puncak terhadap kondisi DAS.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk hujan efektif 2 cm yang terpusat dalam satu interval, ordinat hasil skala HSS dengan QpR = 12,98 m³/s per cm menjadi puncak 25,96 m³/s, sebelum penyesuaian bentuk dan waktu interval. Latihan: jelaskan data lapangan minimum untuk mengalibrasi Ct dan Cp di DAS peri-urban.</p>
+<p>Untuk hujan efektif 2 cm yang terpusat dalam satu interval, ordinat hasil skala HSS dengan QpR = 13,03 m³/s per cm menjadi puncak 26,06 m³/s, sebelum penyesuaian bentuk dan waktu interval. Latihan: jelaskan data lapangan minimum untuk mengalibrasi Ct dan Cp di DAS peri-urban.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Keandalan menurun pada DAS sangat kecil, bercabang kompleks, atau mengalami perubahan cepat tanpa kalibrasi; subbab ini tidak membahas drainase umum Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1988,7 +1988,7 @@
 <li>Penyelesaian matriks konvolusi dengan pemeriksaan residu.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Uⱼ ialah ordinat hidrograf satuan pada waktu j dalam m³/s/mm, sedangkan Pₑ,ᵢ ialah hujan efektif interval i dalam mm. Qₖ adalah debit langsung pada waktu k dalam m³/s.</p>
+<p>Uⱼ ialah ordinat hidrograf satuan pada waktu j dalam m³/s/mm, sedangkan Pₑ,ᵢ ialah hujan efektif interval i dalam mm. Qₖ adalah debit langsung pada waktu k dalam m³/s, dengan konvensi indeks berbasis nol (k, i, j = 0, 1, 2, ...).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Konvolusi diskret dinyatakan Qₖ = ΣPₑ,ᵢUₖ₋ᵢ; susun sistem linear berurutan, selesaikan U, lalu periksa volume dan residu. Untuk hujan tunggal, bagi tiap ordinat debit langsung dengan kedalaman hujan efektif.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2642,7 +2642,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Debit rancangan memakai hujan untuk T yang ditetapkan dan hidrograf satuan berdurasi Tr yang sesuai dengan transformasi hujan efektif. Periksa metadata hujan, pembagian blok durasi, satuan ordinat, serta kesesuaian Tr sebelum melakukan konvolusi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Hujan efektif 30 mm berdurasi 2 jam dibagi menjadi dua blok 1 jam; gunakan hidrograf satuan Tr = 1 jam dan hujan dengan T = 25 tahun pada seluruh blok. Latihan: identifikasi masalah saat hujan T = 50 tahun dipasangkan dengan hidrograf Tr = 2 jam untuk blok 1 jam.</p>
+<p>Hujan efektif 30 mm berdurasi 2 jam dibagi menjadi dua blok 1 jam masing-masing 15 mm untuk T = 25 tahun; dengan ordinat hidrograf satuan Tr = 1 jam sebesar [0; 0,5; 0,25; 0] m³/s/mm, konvolusi menghasilkan debit [0; 7,5; 11,25; 3,75; 0] m³/s dengan puncak 11,25 m³/s. Latihan: identifikasi masalah saat hujan T = 50 tahun dipasangkan dengan hidrograf Tr = 2 jam untuk blok 1 jam.</p>
 <h4>Batas Cakupan</h4>
 <p>Kesesuaian bergantung pada metode transformasi dan resolusi data hujan; pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
