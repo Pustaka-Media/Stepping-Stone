@@ -332,7 +332,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>HHV kering ≈ 0,338C% + 1,428(H% − O%/8) + 0,095S%; HHV ar ≈ (1 − M)HHV kering; LHV ar ≈ HHV ar − 2,442(9H ar + M). Tetapkan basis, hitung HHV, lalu kurangi kalor penguapan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sekam: C 38%, H 5%, O 36%, S 0,2%; HHV kering ≈ 13,58 MJ·kg⁻¹. Pada M = 0,10, HHV ar ≈ 12,22 dan LHV ar ≈ 10,98 MJ·kg⁻¹. Verifikasi: LHV lebih rendah daripada HHV. Latihan: HHV kering 16,0, M 0,15, H kering 0,06; cari LHV ar (Jwb: 12,11 MJ·kg⁻¹).</p>
+<p>Sekam: C 38%, H 5%, O 36%, S 0,2%; HHV kering ≈ 13,58 MJ·kg⁻¹. Pada M = 0,10, HHV ar ≈ 12,22 dan LHV ar ≈ 10,99 MJ·kg⁻¹. Verifikasi: LHV lebih rendah daripada HHV. Latihan: HHV kering 16,0, M 0,15, H kering 0,06; cari LHV ar (Jwb: 12,11 MJ·kg⁻¹).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup biomassa padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -658,7 +658,7 @@
 <p>Kadar air keluaran memengaruhi penyimpanan pada Subbab D dan aliran bahan pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Pencampuran basis basah dan kering mengacaukan neraca; panas laten saja meremehkan energi aktual.</p>
-<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
+<p><strong>Sumber:</strong> Mujumdar, A. S. (Ed.) (2014), <em>Handbook of Industrial Drying</em> (Ed. 4); Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
@@ -712,7 +712,7 @@
 <p>Desain mengintegrasikan ukuran, kadar air, dan risiko simpan dari Subbab B-D.</p>
 <h4>Kesalahan umum</h4>
 <p>Densitas partikel bukan densitas curah; dinding curam saja tidak menjamin aliran stabil.</p>
-<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
+<p><strong>Sumber:</strong> Schulze, D. (2021), <em>Powders and Bulk Solids: Behavior, Characterization, Storage and Flow</em> (Ed. 2); Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 </details>
@@ -816,11 +816,11 @@
 <li>Sampling dan metode uji mengikuti standar terkait.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kadar air basis basah Xwb dan abu basis kering Ad dinyatakan dalam persen. Nilai kalor, densitas, dimensi, dan ketahanan dilaporkan dengan basis serta satuan sesuai metode.</p>
+<p>Kadar air M<sub>ar</sub> (%) dan abu A<sub>d</sub> (%) dinyatakan pada basis standar; ρ<sub>b</sub> ialah densitas curah (kg/m³), LHV<sub>ar</sub> nilai kalor bersih (MJ/kg), dan E<sub>v</sub> densitas energi volumetrik (GJ/m³).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Xdb = 100 × Xwb ÷ (100 − Xwb). Pastikan edisi standar, ambil sampel representatif, lakukan metode uji yang ditetapkan, lalu bandingkan hasil dan basisnya dengan tabel resmi.</p>
+<p>E<sub>v</sub> = ρ<sub>b</sub> × LHV<sub>ar</sub> ÷ 1.000; syarat kelas mutu terpenuhi bila M<sub>ar</sub> ≤ M<sub>maks</sub>, A<sub>d</sub> ≤ A<sub>maks</sub>, dan LHV<sub>ar</sub> ≥ LHV<sub>min</sub>. Ambil sampel representatif, jalankan uji SNI, lalu verifikasi seluruh parameter terhadap ambang batas kelas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Xwb = 8%; Xdb = 100 × 8 ÷ 92 = 8,70%. Verifikasi: 8 kg air ÷ 92 kg bahan kering × 100 = 8,70%. Latihan: Xwb = 10%; hitung Xdb. (Jwb: 11,11%.)</p>
+<p>Contoh: Pelet kayu dengan ρ<sub>b</sub> = 650 kg/m³ dan LHV<sub>ar</sub> = 17,2 MJ/kg memberi E<sub>v</sub> = 650 × 17,2 ÷ 1.000 = 11,18 GJ/m³; dengan M<sub>ar</sub> = 8,5% (≤ 10%) dan A<sub>d</sub> = 1,2% (≤ 1,5%), pelet lolos kelas standar. Verifikasi: 650 × 17,2 = 11.180 MJ/m³ = 11,18 GJ/m³. Latihan: Biopelet sekam memiliki ρ<sub>b</sub> = 600 kg/m³ dan LHV<sub>ar</sub> = 15,5 MJ/kg; hitung E<sub>v</sub>. (Jwb: 9,30 GJ/m³.)</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada mutu pelet menurut dua SNI, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -888,7 +888,7 @@
 <p>Kimia proses ini menjadi dasar neraca massa, energi, dan penilaian mutu produk.</p>
 <h4>Kesalahan umum</h4>
 <p>Suhu reaktor tidak selalu mewakili suhu partikel, dan torefaksi bukan karbonisasi penuh.</p>
-<p><strong>Sumber:</strong> Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (Ed. 4); Funke &amp; Ziegler (2010), <em>Hydrothermal carbonization of biomass</em>, <em>Biofuels, Bioproducts and Biorefining</em>, 4(2), 160-177.</p>
+<p><strong>Sumber:</strong> Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (Ed. 4); Prins, M. J., Ptasinski, K. J., &amp; Janssen, F. J. J. G. (2006), "Torrefaction of wood", <em>Journal of Analytical and Applied Pyrolysis</em>, 77(1), 28-34.</p>
 </details>
 
 <details>
@@ -996,7 +996,7 @@
 <p>Evaluasi ini menggabungkan kimia, neraca, mutu produk, dan pilihan HTC pada Subbab A-D.</p>
 <h4>Kesalahan umum</h4>
 <p>Persentase massa bukan substitusi energi, dan standar pelet tidak menjamin kompatibilitas boiler.</p>
-<p><strong>Sumber:</strong> <em>Permen ESDM No. 12 Tahun 2023</em>; <em>Permen LHK No. P.15/MENLHK/2019</em>.</p>
+<p><strong>Sumber:</strong> <em>Permen ESDM No. 12 Tahun 2023</em>; <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 
 </details>
@@ -1084,7 +1084,7 @@
 <p>Pembakaran pada B menjadi dasar neraca energi; kendali proses memengaruhi mutu abu pada D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan listrik bruto dan bersih atau mengabaikan jam operasi serta variasi rendemen menyebabkan estimasi keliru.</p>
-<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Ditjen EBTKE Kementerian ESDM &amp; PLN EPI (2024), <em>Implementasi Co-firing Biomassa pada PLTU PLN</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Quaak, P., Knoef, H., &amp; Stassen, H. (1999), <em>Energy from Biomass: A Review of Combustion and Gasification Technologies</em> (World Bank Technical Paper No. 422).</p>
 </details>
 
 <details>
@@ -1204,9 +1204,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p><em>p</em> ialah tekanan (bar), <em>T</em> temperatur (°C), <em>m</em><sub>s</sub> laju uap (kg/s), Δ<em>h</em> penurunan entalpi (kJ/kg), dan η<sub>t</sub> efisiensi turbin-generator.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p><em>P</em> = <em>m</em><sub>s</sub> × Δ<em>h</em> × η<sub>t</sub> (kW). Tentukan kondisi masuk-keluar dari data uap, lalu evaluasi tekanan bersama temperatur, material, turbin, dan kebutuhan proses.</p>
+<p>Konsumsi uap spesifik SSC = 3.600 ÷ (Δ<em>h</em> × η<sub>t</sub>) (kg uap/kWh); daya terbangkitkan per ton uap = 1.000 ÷ SSC (kWh/t uap). Bandingkan SSC antara boiler 20 bar dan 80 bar untuk menentukan lonjakan ekspor listrik per ton uap proses.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Uap 20 kg/s, Δh 800 kJ/kg, η 0,85 memberi daya 13,6 MW. Verifikasi: 20 × 800 × 0,85 = 13.600 kW. Latihan: 15 kg/s, Δh 750, η 0,80; hitung daya. (Jwb: 9 MW.)</p>
+<p>Contoh: Pada η<sub>t</sub> = 0,80, boiler 20 bar (Δh = 450 kJ/kg) memiliki SSC = 3.600 ÷ 360 = 10,0 kg/kWh (100 kWh/t uap), sedangkan boiler 80 bar (Δh = 750 kJ/kg) memiliki SSC = 3.600 ÷ 600 = 6,0 kg/kWh (166,7 kWh/t uap). Verifikasi: kenaikan surplus daya sebesar +66,7%. Latihan: Hitung SSC boiler 100 bar dengan Δh = 800 kJ/kg dan η<sub>t</sub> = 0,75. (Jwb: 6,0 kg uap/kWh.)</p>
 <h4>Batas Cakupan</h4>
 <p>Cakupan prinsip siklus uap, bukan desain bejana; dikecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1225,11 +1225,11 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jenis pengering dan sumber panas tersedia.</li><li>Panas gas buang dan batas temperatur cerobong.</li><li>Risiko debu, penyalaan, dan kebakaran.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p><em>M</em><sub>i</sub> dan <em>M</em><sub>f</sub> ialah kadar air awal dan akhir sebagai fraksi basis basah; <em>m</em><sub>ev</sub> air diuapkan; <em>q</em><sub>ev</sub> panas spesifik penguapan.</p>
+<p><em>M</em><sub>i</sub> dan <em>M</em><sub>f</sub> ialah kadar air awal dan akhir (fraksi basah); LHV<sub>d</sub> nilai kalor kering (MJ/kg); λ<sub>air</sub> = 2,442 MJ/kg panas laten penguapan air.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p><em>m</em><sub>d</sub> = massa awal × (1 − <em>M</em><sub>i</sub>); massa akhir = <em>m</em><sub>d</sub> ÷ (1 − <em>M</em><sub>f</sub>); <em>Q</em> = <em>m</em><sub>ev</sub> × <em>q</em><sub>ev</sub>. Pertahankan neraca padatan dan masukkan rugi panas.</p>
+<p>LHV<sub>ar</sub>(M) = LHV<sub>d</sub> × (1 − M) − λ<sub>air</sub> × M; peningkatan energi spesifik per kg padatan kering Δe<sub>d</sub> = [LHV<sub>ar</sub>(M<sub>f</sub>) ÷ (1 − M<sub>f</sub>)] − [LHV<sub>ar</sub>(M<sub>i</sub>) ÷ (1 − M<sub>i</sub>)]. Evaluasi kenaikan LHV efektif dan penurunan laju umpan ampas ke boiler.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Ampas 10 t/jam dikeringkan dari 50% ke 40%; air diuapkan 1,667 t/jam. Verifikasi: 10 − 5 ÷ 0,60 = 1,667. Latihan: 8 t/jam dari 50% ke 40%; hitung air diuapkan. (Jwb: 1,333 t/jam.)</p>
+<p>Contoh: Ampas dengan LHV<sub>d</sub> = 18,0 MJ/kg dikeringkan dari M<sub>i</sub> = 0,50 (LHV<sub>ar</sub> = 7,78 MJ/kg) ke M<sub>f</sub> = 0,40 (LHV<sub>ar</sub> = 9,82 MJ/kg), naik 26,3% per kg umpan dan hemat 0,81 MJ/kg padatan kering. Verifikasi: 18(0,6) − 2,442(0,4) = 9,82 MJ/kg. Latihan: Hitung LHV<sub>ar</sub> ampas (LHV<sub>d</sub> = 18,0 MJ/kg) bila dikeringkan ke M<sub>f</sub> = 0,35. (Jwb: 10,85 MJ/kg.)</p>
 <h4>Batas Cakupan</h4>
 <p>Cakupan pengeringan ampas, bukan desain proteksi; dikecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1389,11 +1389,11 @@
 <li>Peletisasi memadatkan bahan yang sesuai untuk umpan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><i>m</i><sub>0</sub> ialah massa awal; <i>X</i><sub>0</sub> kadar air awal; <i>X</i><sub>1</sub> kadar air setelah pressing; <i>m</i><sub>1</sub> massa setelah pressing; <i>m</i><sub>padatan</sub> massa kering; dan <i>R</i> rendemen massa.</p>
+<p><i>e</i><sub>listrik</sub> ialah konsumsi listrik total pencacahan-pressing-peletisasi (kWh/t produk); <i>LHV</i><sub>p</sub> nilai kalor bersih pelet EFB (MJ/kg); dan <i>EROI</i><sub>proses</sub> rasio energi produk terhadap listrik proses.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p><i>m</i><sub>padatan</sub> = <i>m</i><sub>0</sub> × (1 − <i>X</i><sub>0</sub>); <i>m</i><sub>1</sub> = <i>m</i><sub>padatan</sub> ÷ (1 − <i>X</i><sub>1</sub>); air terpisah = <i>m</i><sub>0</sub> − <i>m</i><sub>1</sub>; <i>R</i> = 100 × <i>m</i><sub>1</sub> ÷ <i>m</i><sub>0</sub>. Urutan umum: sortir, cacah, press, keringkan bila perlu, kondisikan, peletisasi, dinginkan, ayak, lalu simpan kering.</p>
+<p><i>E</i><sub>listrik</sub> = <i>e</i><sub>listrik</sub> × 3,6 (MJ/t produk); <i>EROI</i><sub>proses</sub> = (1.000 × <i>LHV</i><sub>p</sub>) ÷ <i>E</i><sub>listrik</sub>. Urutan proses meliputi sortir, cacah, press mekanis, pengeringan, dan peletisasi agar rasio energi produk jauh melampaui beban listrik internal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>1.000 kg EFB pada air 60% dipres hingga 45% menghasilkan 400 kg padatan, massa akhir 727,3 kg, air terpisah 272,7 kg, dan rendemen 72,7%. Verifikasi: padatan tetap 400 kg. Latihan: 600 kg pada air 50% dipres hingga 40%? (Jwb: 500 kg).</p>
+<p>Contoh: Produksi 1 ton pelet EFB (LHV<sub>p</sub> = 16,2 MJ/kg, energi 16.200 MJ/t) membutuhkan total listrik 150 kWh/t (540 MJ/t), memberi EROI<sub>proses</sub> = 16.200 ÷ 540 = 30,0. Verifikasi: 150 × 3,6 = 540 MJ/t. Latihan: Bila konsumsi listrik naik menjadi 180 kWh/t untuk pelet LHV<sub>p</sub> = 16,2 MJ/kg, hitung EROI<sub>proses</sub>. (Jwb: 25,0).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengolahan EFB sebagai bahan bakar padat, bukan desain mesin; dikecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1589,11 +1589,11 @@
 <li>Udara primer dan sekunder mendukung pembakaran serta pencampuran.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>ṁ<sub>f</sub> ialah laju bahan bakar; ṁ<sub>a,st</sub> udara stoikiometri; λ rasio udara aktual terhadap stoikiometri; ṁ<sub>a</sub> udara aktual, semuanya dalam kg/s kecuali λ. C, H, O, S ialah fraksi massa unsur pada basis sama.</p>
+<p>ṁ<sub>f</sub> ialah laju bahan bakar (kg/s), LHV<sub>ar</sub> nilai kalor bersih (MW/kg·s⁻¹ atau MJ/kg), A<sub>grate</sub> luas grate (m²), q<sub>grate</sub> beban kalor grate (MW/m²), dan f<sub>OFA</sub> fraksi udara sekunder (overfire air).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>m<sub>O₂,st</sub> = 2,667C + 8H + S − O; ṁ<sub>a,st</sub> = ṁ<sub>f</sub> × m<sub>O₂,st</sub> ÷ 0,232; ṁ<sub>a</sub> = λ × ṁ<sub>a,st</sub>. Samakan basis analisis, lalu kendalikan udara primer dan sekunder dengan pemantauan O₂, CO, suhu, dan nyala.</p>
+<p>q<sub>grate</sub> = (ṁ<sub>f</sub> × LHV<sub>ar</sub>) ÷ A<sub>grate</sub>; f<sub>OFA</sub> = ṁ<sub>OFA</sub> ÷ (ṁ<sub>UGA</sub> + ṁ<sub>OFA</sub>). Jaga q<sub>grate</sub> dalam batas desain serta atur proporsi udara bawah grate (UGA) dan OFA untuk mencegah slagging dan CO tinggi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk ṁ<sub>f</sub> 1 kg/s, C 0,40, H 0,05, O 0,35, S 0,01, O₂ teoritis = 1,127 kg/kg; udara teoritis = 4,86 kg/s. Pada λ 1,25, udara aktual ≈ 6,07 kg/s. Verifikasi: λ di atas satu menambah udara. Latihan: udara teoritis 5 kg/s, λ 1,20. (Jwb: 6 kg/s).</p>
+<p>Contoh: Umpan ampas 3,0 kg/s (LHV<sub>ar</sub> = 8,0 MJ/kg, total 24 MW) di atas grate 12 m² memberi q<sub>grate</sub> = 2,0 MW/m²; dengan ṁ<sub>UGA</sub> = 12 kg/s dan ṁ<sub>OFA</sub> = 8 kg/s, f<sub>OFA</sub> = 40%. Verifikasi: 8 ÷ 20 = 40%. Latihan: Grate 15 m² menerima masukan termal 27 MW; hitung q<sub>grate</sub>. (Jwb: 1,8 MW/m²).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup ampas tebu dan sabut sawit padat, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1709,7 +1709,7 @@
 <p>Neraca turbin mendukung penilaian CHP pada B dan pengaturan beban pada D.</p>
 <h4>Kesalahan umum</h4>
 <p>Daya turbin bukan daya netto sebelum beban pompa dan alat bantu dikurangi.</p>
-<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
+<p><strong>Sumber:</strong> Moran, M. J., Shapiro, H. N., Boettner, D. D., &amp; Bailey, M. B. (2018), <em>Fundamentals of Engineering Thermodynamics</em> (Ed. 9); Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
@@ -1723,9 +1723,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Q̇<sub>f</sub> ialah masukan bahan bakar, Ẇ<sub>net</sub> daya listrik netto, Q̇<sub>u</sub> panas berguna, η<sub>CHP</sub> efisiensi total, dan R<sub>el/h</sub> rasio listrik-panas. Ex menandai laju eksergi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Q̇<sub>f</sub> = ṁ<sub>f</sub> × LHV; η<sub>CHP</sub> = (Ẇ<sub>net</sub> + Q̇<sub>u</sub>) ÷ Q̇<sub>f</sub>; R<sub>el/h</sub> = Ẇ<sub>net</sub> ÷ Q̇<sub>u</sub>. Tetapkan batas dan basis kalor, ukur keluaran berguna, lalu hitung indikator secara konsisten.</p>
+<p>Q̇<sub>f</sub> = ṁ<sub>f</sub> × LHV; η<sub>CHP</sub> = (Ẇ<sub>net</sub> + Q̇<sub>u</sub>) ÷ Q̇<sub>f</sub>; R<sub>el/h</sub> = Ẇ<sub>net</sub> ÷ Q̇<sub>u</sub>; η<sub>ex</sub> = (Ẇ<sub>net</sub> + Q̇<sub>u</sub> × (1 − T<sub>0</sub> ÷ T<sub>p</sub>)) ÷ (φ × Q̇<sub>f</sub>). Tetapkan T<sub>0</sub> = 298 K, suhu panas proses T<sub>p</sub> (K), dan faktor kualitas bahan bakar φ ≈ 1,04, lalu hitung efisiensi energi dan eksergi secara konsisten.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: masukan 15.000 kW, listrik 3.000 kW, panas 8.000 kW memberi η 73,3% dan rasio 0,375. Verifikasi: keluaran berguna 11.000 kW di bawah masukan. Latihan: listrik 2.400 kW, panas 6.000 kW, masukan 12.000 kW; hitung keduanya. (Jwb: 70%; 0,40).</p>
+<p>Contoh: masukan 15.000 kW (φ = 1,04), listrik 3.000 kW, panas 8.000 kW pada T<sub>p</sub> = 420 K (T<sub>0</sub> = 298 K) memberi η<sub>CHP</sub> = 73,3%, R<sub>el/h</sub> = 0,375, eksergi panas 2.323,8 kW, dan η<sub>ex</sub> = (3.000 + 2.323,8) ÷ 15.600 = 34,1%. Verifikasi: 1 − 298/420 = 0,2905. Latihan: listrik 2.400 kW, panas 6.000 kW pada T<sub>p</sub> = 447 K (T<sub>0</sub> = 298 K), masukan 12.000 kW (φ = 1,04); hitung η<sub>CHP</sub>, R<sub>el/h</sub>, dan η<sub>ex</sub>. (Jwb: 70%; 0,40; 35,3%).</p>
 <h4>Batas Cakupan</h4>
 <p>Indikator mencakup CHP residu padat agroindustri, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1915,7 +1915,7 @@
 <p>Subbab ini menerjemahkan karakter bahan bakar A–C menjadi respons operasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Satu pembacaan O<sub>2</sub> tidak mewakili seluruh zona pembakaran.</p>
-<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; KLHK (2019), <em>Permen LHK P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; KLHK (2019), <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 
 <details>
@@ -1942,7 +1942,7 @@
 <p>Subbab ini menggabungkan konfigurasi, batas boiler, pembakaran, dan operasi A–D.</p>
 <h4>Kesalahan umum</h4>
 <p>Target program bukan hasil aktual; tonase tanpa nilai kalor menyesatkan.</p>
-<p><strong>Sumber:</strong> Kementerian ESDM (2023), <em>Permen ESDM No. 12 Tahun 2023</em>; KLHK (2019), <em>Permen LHK P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
+<p><strong>Sumber:</strong> Kementerian ESDM (2023), <em>Permen ESDM No. 12 Tahun 2023</em>; KLHK (2019), <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 </details>
 
@@ -2082,7 +2082,7 @@
 <p>Pengendalian debu area kerja melengkapi pengendalian partikulat cerobong pada subbab A.</p>
 <h4>Kesalahan umum</h4>
 <p>Penyapuan kering dan udara bertekanan dapat mengangkat kembali debu berbahaya.</p>
-<p><strong>Sumber:</strong> Van Loo &amp; Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); BSN, <em>SNI 8951:2020</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); NFPA (2019), <em>NFPA 652: Standard on the Fundamentals of Combustible Dust</em>; Kementerian Ketenagakerjaan RI (2018), <em>Permenaker No. 5 Tahun 2018</em>.</p>
 </details>
 </details>
 
