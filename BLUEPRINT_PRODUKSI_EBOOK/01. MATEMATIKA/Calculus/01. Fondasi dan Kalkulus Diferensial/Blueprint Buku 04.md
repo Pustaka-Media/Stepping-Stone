@@ -1421,7 +1421,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa letak peubah dan banyaknya faktor, lalu pilih caranya, kemudian periksa hasilnya pada satu titik, misalnya x³ cukup dengan aturan pangkat sedangkan x^x memerlukan logaritma.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = x³ diturunkan dengan aturan pangkat memberi y′ = 3x² (y′(2) = 12), sedangkan y = (x² + 1)^x hanya dapat diturunkan dengan diferensiasi logaritmik memberi y′ = (x² + 1)^x [ln(x² + 1) + 2x²/(x² + 1)], sehingga y′(1) = 2(ln 2 + 1) ≈ 3,3863. Latihan: pilih cara untuk y = (x² + 1)^{x} dan jelaskan alasannya.</p>
+<p>Contoh: y = x³ diturunkan dengan aturan pangkat memberi y′ = 3x² (y′(2) = 12), sedangkan y = (x² + 1)^x hanya dapat diturunkan dengan diferensiasi logaritmik memberi y′ = (x² + 1)^x [ln(x² + 1) + 2x²/(x² + 1)], sehingga y′(1) = 2(ln 2 + 1) ≈ 3,3863. Latihan: pilih cara untuk y = (x² + 1)⁵ dan y = (sin x)^{x²} (sin x &gt; 0) lalu jelaskan alasannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membandingkan panjang pekerjaan secara rinci; kriterianya dinyatakan secara kualitatif.</p>
 <h4>Keterkaitan</h4>
@@ -2404,7 +2404,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Menyederhanakan bentuk sebelum menurunkan</h3></summary>
+  <summary><h3>D. Memilih antara aturan hasil bagi dan penyederhanaan awal</h3></summary>
 
   
 <p><strong>Catatan:</strong> Pembahasan tidak membahas penyederhanaan yang mengubah domain; titik yang hilang tetap dicatat seperti pada Bab 5 Subbab E.</p>
@@ -2426,7 +2426,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: y = x²/x³ disederhanakan menjadi 1/x sehingga turunannya −1/x² tanpa aturan hasil bagi. Latihan: sederhanakan lebih dahulu y = (x³ + x)/x lalu turunkan.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; titik yang hilang tetap dicatat seperti pada Bab 5 Subbab E.</p>
+<p>Subbab ini berfokus pada keputusan strategis memilih jalur singkat sebelum menurunkan; rincian teknik penyederhanaan aljabar dibahas pada Bab 16.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai Subbab C dan menjadi bahan pemeriksaan Bab 17. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.4 aturan rantai berlapis; Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.5–2.6 aturan rantai dan fungsi logaritma.</p>
 <h4>Kesalahan umum</h4>
@@ -2493,7 +2493,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa apakah hasil kalinya dapat diuraikan dengan mudah, lalu bandingkan dengan penggunaan aturan hasil kali, kemudian pilih yang lebih singkat, misalnya (x + 1)(x² + 2) menjadi x³ + x² + 2x + 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (x + 1)(x² + 2) lebih singkat diuraikan menjadi x³ + x² + 2x + 2 dengan turunan 3x² + 2x + 2. Latihan: pilih cara tercepat untuk y = (x + 2)(x − 3).</p>
+<p>Contoh: y = (x + 1)(x² + 2) lebih singkat diuraikan menjadi x³ + x² + 2x + 2 dengan turunan 3x² + 2x + 2. Untuk pembagian suku per suku, y = (x³ + 1)/√x = x^{5/2} + x^{−1/2} (x &gt; 0) memberi y′ = (5/2)x^{3/2} − ½ x^{−3/2}, sehingga di x = 1 nilainya y′(1) = 2. Latihan: pilih cara tercepat untuk y = (x + 2)(x − 3).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas penguraian pangkat tinggi; untuk (x + 1)^20 aturan rantai jelas lebih singkat dan hal itu sudah dibahas pada Bab 15.</p>
 <h4>Keterkaitan</h4>
