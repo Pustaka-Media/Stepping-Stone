@@ -132,7 +132,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Lebar pasak standar b &approx; d/4; tinggi pasak h = b (persegi, umumnya d &le; 165 mm di ASME atau &le; 22 mm di DIN 6885-1) atau h &lt; b (persegi panjang untuk membatasi kedalaman alur).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Periksa diameter d d (mm). 2) Pilih penampang persegi untuk poros kecil agar luas bidang tumpu seimbang. 3) Gunakan penampang persegi panjang di poros berdiameter menengah-besar agar alur hub tidak terlalu dalam menipiskan dinding hub.</p>
+<p>1) Periksa diameter poros d (mm). 2) Pilih penampang persegi untuk poros kecil agar luas bidang tumpu seimbang. 3) Gunakan penampang persegi panjang di poros berdiameter menengah-besar agar alur hub tidak terlalu dalam menipiskan dinding hub.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk poros d = 40 mm, aturan d/4 memberi perkiraan b &approx; 10 mm; standar DIN 6885-1 menetapkan b = 12 mm dan h = 8 mm (pasak persegi panjang). Untuk d = 20 mm, standar DIN 6885-1 memberi b = 6 mm, h = 6 mm (persegi). Latihan: Mengapa poros &Oslash;100 mm memakai pasak 28&times;16 mm alih-alih 28&times;28 mm?</p>
 <h4>Batas Cakupan</h4>
@@ -170,13 +170,13 @@
 <p><strong>Catatan:</strong> Mengajarkan cara membaca tabel standar DIN 6885-1 dan ASME B17.1 untuk menetapkan ukuran pasak serta kedalaman alur poros (t<sub>1</sub>) dan hub (t<sub>2</sub>).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu menetapkan b, h, t<sub>1</sub>, dan t<sub>2</sub> dari diameter d d.</p>
+<p>Mampu menetapkan b, h, t<sub>1</sub>, dan t<sub>2</sub> dari diameter poros d.</p>
 <h4>Poin bahasan</h4>
 <p>Tabel rentang diameter DIN 6885-1; kedalaman alur poros t<sub>1</sub>; kedalaman alur hub t<sub>2</sub>; panjang standar seri DIN.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada DIN 6885-1: t<sub>1</sub> + t<sub>2</sub> = h + celah puncak c (umumnya 0,2&ndash;0,5 mm agar punggung pasak tidak menyentuh dasar alur hub). Contoh DIN 6885-1: d &gt; 30&ndash;38 mm &rarr; 10&times;8 mm (t<sub>1</sub> = 5,0 mm, t<sub>2</sub> = 3,3 mm); d &gt; 38&ndash;44 mm &rarr; 12&times;8 mm (t<sub>1</sub> = 5,0 mm, t<sub>2</sub> = 3,3 mm).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Cari rentang diameter d d pada tabel standar. 2) Catat b, h, t<sub>1</sub>, dan t<sub>2</sub>. 3) Verifikasi t<sub>1</sub> + t<sub>2</sub> &gt; h untuk menjamin kelonggaran puncak (top clearance) hingga beban tetap berada di sisi samping pasak.</p>
+<p>1) Cari rentang diameter poros d pada tabel standar. 2) Catat b, h, t<sub>1</sub>, dan t<sub>2</sub>. 3) Verifikasi t<sub>1</sub> + t<sub>2</sub> &gt; h untuk menjamin kelonggaran puncak (top clearance) hingga beban tetap berada di sisi samping pasak.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk poros d = 40 mm (rentang &gt; 38&ndash;44 mm), DIN 6885-1 menetapkan pasak 12&times;8 mm, t<sub>1</sub> = 5,0 mm, t<sub>2</sub> = 3,3 mm. Total tinggi alur t<sub>1</sub> + t<sub>2</sub> = 8,3 mm &gt; h = 8,0 mm, memberi celah puncak 0,3 mm. Latihan: Tentukan ukuran pasak DIN 6885-1 dan celah puncaknya untuk poros d = 35 mm.</p>
 <h4>Batas Cakupan</h4>
@@ -248,7 +248,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung torsi desain T<sub>d</sub> (N&middot;mm). 2) Bagi dengan jari-jari poros (d/2) untuk memperoleh gaya geser F. 3) Asumsikan gaya F tersebar merata sepanjang panjang efektif pasak L<sub>ef</sub>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah poros berdiameter d = 50 mm mentransmisikan torsi desain T<sub>d</sub> = 650 N&middot;m = 650.000 N&middot;mm. Gaya tangensial pada pasak adalah F = 2&times;650.000/50 = 26.000 N = 26,0 kN. Latihan: Berapa persentase perubahan gaya F jika diameter d diperbesar dari 50 mm menjadi 60 mm pada torsi tetap?</p>
+<p>Sebuah poros berdiameter d = 50 mm mentransmisikan torsi desain T<sub>d</sub> = 650 N&middot;m = 650.000 N&middot;mm. Gaya tangensial pada pasak adalah F = 2&times;650.000/50 = 26.000 N = 26,0 kN. Latihan: Berapa persentase perubahan gaya F jika diameter poros diperbesar dari 50 mm menjadi 60 mm pada torsi tetap?</p>
 <h4>Batas Cakupan</h4>
 <p>Model gaya statis-ekuivalen dua dimensi; efek punter elastis poros dibahas di Subbab 3.D.</p>
 <h4>Keterkaitan</h4>
@@ -336,7 +336,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek apakah satu pasak tidak mencukupi (L<sub>tot</sub> &gt; L<sub>hub</sub> atau L<sub>tot</sub> &gt; 1,5d). 2) Pertimbangkan dua pasak pada sudut 90&deg; (menjaga simetri kekakuan lebih baik dan memudahkan pengecekan daripada 180&deg; bila ada beban lentur). 3) Hitung kapasitas dengan faktor 1,5&times; pasak tunggal atau ganti ke splines.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Poros d = 50 mm dengan hub pendek L<sub>hub</sub> = 45 mm hanya dapat menampung satu pasak Tipe A panjang 40 mm (L<sub>ef</sub> = 26 mm, kapasitas geser-tumpu tunggal = 14.590 N &rarr; T<sub>1</sub> = 364,8 N&middot;m). Dengan dua pasak identik dipasang pada posisi 90&deg; (faktor 1,5), kapasitas gabungan aman menjadi 1,5&times;364,8 = 547,2 N&middot;m. Latihan: Mengapa splines lebih dianjurkan daripada dua pasak bila torsi besar dan berbalik arah?</p>
+<p>Poros d = 50 mm dengan hub pendek L<sub>hub</sub> = 45 mm hanya dapat menampung satu pasak Tipe A panjang 40 mm (L<sub>ef</sub> = 26 mm, kapasitas geser-tumpu tunggal = 14.622 N &rarr; T<sub>1</sub> = 365,6 N&middot;m). Dengan dua pasak identik dipasang pada posisi 90&deg; (faktor 1,5), kapasitas gabungan aman menjadi 1,5&times;365,6 = 548,4 N&middot;m. Latihan: Mengapa splines lebih dianjurkan daripada dua pasak bila torsi besar dan berbalik arah?</p>
 <h4>Batas Cakupan</h4>
 <p>Penutup analisis pasak paralel; pasak tirus dibahas di Bab 4.</p>
 <h4>Keterkaitan</h4>
@@ -496,7 +496,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Penetrasi alur Woodruff jauh lebih dalam ke inti poros (t<sub>1</sub> bisa mencapai 0,3d&ndash;0,4d), hingga menurunkan kapasitas lentur-torsi poros di potongan tersebut. Namun karena profilnya menanjak landai ke permukaan, ia tidak memotong tajam ke area bahu.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kedalaman alur t<sub>1</sub> terhadap diameter d d. 2) Hindari pemasangan di lokasi puncak momen lentur M(x) tinggi. 3) Manfaatkan pada ujung poros tirus (misal poros engkol kecil/pompa) yang momen lenturnya kecil.</p>
+<p>1) Hitung kedalaman alur t<sub>1</sub> terhadap diameter poros d. 2) Hindari pemasangan di lokasi puncak momen lentur M(x) tinggi. 3) Manfaatkan pada ujung poros tirus (misal poros engkol kecil/pompa) yang momen lenturnya kecil.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Poros &Oslash;20 mm dipotong alur Woodruff DIN 6888 ukuran 5&times;7,5 mm (t<sub>1</sub> = 5,5 mm, t<sub>2</sub> = 2,3 mm). Kedalaman alur mencapai 5,5/20 = 27,5% diameter d, sedangkan pasak paralel DIN 6885-1 (6&times;6 mm) hanya sedalam t<sub>1</sub> = 3,5 mm (17,5%). Namun jarak aman dari bahu menjadi lebih fleksibel. Latihan: Mengapa pasak Woodruff jarang dipakai di poros transmisi utama berdaya besar?</p>
 <h4>Batas Cakupan</h4>
@@ -832,7 +832,7 @@
 <p><strong>Catatan:</strong> Menurunkan kapasitas torsi pin melintang yang menembus diameter d hingga bekerja pada dua bidang geser.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu menghitung diameter pin d<sub>p</sub> dari torsi desain T<sub>d</sub>, diameter d d, dan geser izin pin.</p>
+<p>Mampu menghitung diameter pin d<sub>p</sub> dari torsi desain T<sub>d</sub>, diameter poros d, dan geser izin pin.</p>
 <h4>Poin bahasan</h4>
 <p>Dua bidang geser di antarmuka (A<sub>tot</sub> = 2&middot;&pi;d<sub>p</sub>&sup2;/4); geser &tau; = 4T / (&pi;&middot;d&middot;d<sub>p</sub>&sup2;); batas rasio d<sub>p</sub>/d.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1134,7 +1134,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pilih splines involute (DIN 5480 / ISO 4156) untuk produksi massal, gearbox daya tinggi, poros kendaraan/mesin berat, dan ruang kompak. 2) Pilih splines lurus (DIN ISO 14) untuk mesin perkakas/bengkel satuan yang memusatkan hub presisi pada diameter dalam saat tanpa beban. 3) Pastikan ketersediaan pisau broach internal di vendor sebelum mengunci desain.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk poros keluaran gearbox planetary 80 kW produksi 500 unit/tahun, pilih DIN 5480 involute karena K<sub>t</sub> akar rendah dan siklus hobbing cepat. Untuk 2 unit poros mesin bubut khusus yang membutuhkan pergeseran carriage presisi saat tanpa torsi, pilih DIN ISO 14 minor-diameter-centered. Latihan: Mengapa perubahan desain dari splines lurus ke involute dapat memperkecil diameter d hingga ~10&ndash;15% pada torsi sama?</p>
+<p>Untuk poros keluaran gearbox planetary 80 kW produksi 500 unit/tahun, pilih DIN 5480 involute karena K<sub>t</sub> akar rendah dan siklus hobbing cepat. Untuk 2 unit poros mesin bubut khusus yang membutuhkan pergeseran carriage presisi saat tanpa torsi, pilih DIN ISO 14 minor-diameter-centered. Latihan: Mengapa perubahan desain dari splines lurus ke involute dapat memperkecil diameter poros d hingga ~10&ndash;15% pada torsi sama?</p>
 <h4>Batas Cakupan</h4>
 <p>Penutup Bab 10; interferensi dibahas mulai Bab 11.</p>
 <h4>Keterkaitan</h4>
@@ -1313,9 +1313,9 @@
 <h4>Poin bahasan</h4>
 <p>Pemuaian radial cincin berputar; massa jenis &rho;; kecepatan sudut &omega; (rad/s); persamaan Shigley &sect;3-15 &amp; &sect;3-16; tegangan hoop sentrifugal tambahan pada hub.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada putaran tinggi &omega; (rad/s), pemuaian radial lubang dalam hub akibat gaya sentrifugal lebih besar daripada pemuaian permukaan luar poros (karena jari-jari luar hub R<sub>o</sub> &gt; R). Untuk material sama (&rho;, E, &nu;), pengurangan interferensi diametralnya mendekati: &Delta;&delta;<sub>&omega;</sub> = (&rho;&omega;&sup2;d / 4E)&middot;[(3 + &nu;)(R<sub>o</sub>&sup2; &minus; R&sup2;) + ...]; pendekatan standar membandingkan u<sub>r,hub</sub>(R) &minus; u<sub>r,poros</sub>(R) dari Pers. Lamé rotasi.</p>
+<p>Pada putaran tinggi &omega; (rad/s), pemuaian radial lubang hub adalah u<sub>h</sub> = (&rho;&omega;&sup2;R / 4E)[(3+&nu;)R<sub>o</sub>&sup2; + (1&minus;&nu;)R&sup2;] dan pemuaian jari-jari luar poros pejal adalah u<sub>s</sub> = (&rho;&omega;&sup2;R / 4E)(1&minus;&nu;)R&sup2;, sehingga selisih pemuaian diametral yang mengurangi interferensi adalah &Delta;&delta;<sub>&omega;</sub> = 2(u<sub>h</sub> &minus; u<sub>s</sub>) = (&rho;&omega;&sup2;d / 4E)&middot;(3 + &nu;)&middot;R<sub>o</sub>&sup2;.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung pemuaian radial lubang hub u<sub>h</sub> = (&rho;&omega;&sup2;R / 4E)[(3+&nu;)R<sub>o</sub>&sup2; + (1&minus;&nu;)R&sup2;]&times;(2/2) ... cek tepatnya: u<sub>r</sub>(R) pada cakram berlubang = (&rho;&omega;&sup2;R / 4E)[(3+&nu;)R<sub>o</sub>&sup2; + (1&minus;&nu;)R&sup2;] dan di poros pejal u<sub>s</sub>(R) = (&rho;&omega;&sup2;R / 4E)[(1&minus;&nu;)R&sup2;], hingga selisih pemuaian diametral &Delta;&delta;<sub>&omega;</sub> = 2(u<sub>h</sub> &minus; u<sub>s</sub>) = (&rho;&omega;&sup2;d / 4E)&middot;(3 + &nu;)&middot;R<sub>o</sub>&sup2;.</p>
+<p>1) Hitung kehilangan interferensi diametral sentrifugal &Delta;&delta;<sub>&omega;</sub> = (&rho;&omega;&sup2;d / 4E)&middot;(3 + &nu;)&middot;R<sub>o</sub>&sup2; (dengan d dan R<sub>o</sub> dalam meter, &rho; dalam kg/m&sup3;, E dalam Pa, dan &omega; dalam rad/s). 2) Kurangkan &Delta;&delta;<sub>&omega;</sub> dari &delta;<sub>min</sub> sebelum menghitung tekanan kontak efektif p<sub>ef</sub> dan kapasitas torsi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hub baja (&rho; = 7.850 kg/m&sup3;, E = 207.000 MPa, &nu; = 0,29) dengan d = 50 mm (R = 25 mm) dan D<sub>o</sub> = 160 mm (R<sub>o</sub> = 80 mm = 0,080 m) berputar pada n = 10.000 rpm (&omega; = 1.047,2 rad/s). Kehilangan interferensi diametral: &Delta;&delta;<sub>&omega;</sub> = [7.850&times;1.047,2&sup2;&times;0,050 / (4&times;207&times;10<sup>9</sup>)] &times; (3,29)&times;0,080&sup2; = 5,199&times;10<sup>&minus;4</sup> &times; 0,02106 = 1,095&times;10<sup>&minus;5</sup> m = 0,0110 mm (11 &mu;m). Jika &delta;<sub>min</sub> awal = 0,040 mm, sisa interferensi efektif tinggal 0,029 mm (-27,5% kapasitas torsi!). Latihan: Berapa rpm saat seluruh &delta; = 0,040 mm habis terlepas (lift-off)?</p>
 <h4>Batas Cakupan</h4>
@@ -1545,7 +1545,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ambil &delta;<sub>maks</sub> dan tambahkan kelonggaran perakitan c<sub>rakit</sub> &approx; 0,03&ndash;0,05 mm. 2) Hitung T<sub>target</sub> = T<sub>ruang</sub> + (&delta;<sub>maks</sub> + c<sub>rakit</sub>)/(&alpha;<sub>hub</sub>&middot;d). 3) Verifikasi T<sub>target</sub> di bawah batas aman tempering baja (umumnya &le; 250&deg;C untuk hub baja, &le; 120&deg;C untuk bantalan).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Hub baja (&alpha; = 11,5&times;10<sup>&minus;6</sup> /&deg;C) dengan d = 50 mm dan &delta;<sub>maks</sub> = 0,059 mm (50H7/s6) dipasang pada T<sub>ruang</sub> = 25&deg;C dengan kelonggaran perakitan c<sub>rakit</sub> = 0,040 mm. Total muai yang dibutuhkan: 0,059 + 0,040 = 0,099 mm. Kenaikan suhu: &Delta;T = 0,099 / (11,5&times;10<sup>&minus;6</sup>&times;50) = 172,2&deg;C &rarr; T<sub>target</sub> = 25 + 172,2 = 197,2&deg;C (&le; 250&deg;C, AMAN). Latihan: Berapa T<sub>target</sub> jika hub terbuat dari aluminium (&alpha; = 23&times;10<sup>&minus;6</sup> /&deg;C) saat sama?</p>
+<p>Hub baja (&alpha; = 11,5&times;10<sup>&minus;6</sup> /&deg;C) dengan d = 60 mm dan &delta;<sub>maks</sub> = 0,072 mm (60H7/s6) dipasang pada T<sub>ruang</sub> = 25&deg;C dengan kelonggaran perakitan c<sub>rakit</sub> = 0,045 mm. Total muai yang dibutuhkan: 0,072 + 0,045 = 0,117 mm. Kenaikan suhu: &Delta;T = 0,117 / (11,5&times;10<sup>&minus;6</sup>&times;60) = 169,6&deg;C &rarr; T<sub>target</sub> = 25 + 169,6 = 194,6&deg;C (&le; 250&deg;C, AMAN). Latihan: Berapa T<sub>target</sub> jika hub terbuat dari aluminium (&alpha; = 23&times;10<sup>&minus;6</sup> /&deg;C) pada kondisi diameter dan interferensi yang sama?</p>
 <h4>Batas Cakupan</h4>
 <p>Perhitungan termal shrink-fit hub; pemanasan bantalan gelinding dibahas khusus di Bab 15.</p>
 <h4>Keterkaitan</h4>
@@ -1563,11 +1563,11 @@
 <h4>Poin bahasan</h4>
 <p>Es kering CO<sub>2</sub> (&minus;78,5&deg;C, &Delta;T &approx; &minus;103&deg;C); nitrogen cair LN<sub>2</sub> (&minus;196&deg;C, &Delta;T &approx; &minus;221&deg;C); penyusutan &Delta;d = &alpha;<sub>s</sub>&middot;d&middot;&Delta;T; risiko embun es (frost) dan kerapuhan sementara.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Dengan pendinginan poros sebesar &Delta;T<sub>s</sub> (negatif), penyusutan diameter d adalah |&Delta;d<sub>s</sub>| = &alpha;<sub>s</sub>&middot;d&middot;|&Delta;T<sub>s</sub>|. Bila dikombinasikan dengan pemanasan hub &Delta;T<sub>h</sub>, total kelonggaran perakitan adalah &alpha;<sub>h</sub>&middot;d&middot;&Delta;T<sub>h</sub> + &alpha;<sub>s</sub>&middot;d&middot;|&Delta;T<sub>s</sub>|.</p>
+<p>Dengan pendinginan poros sebesar &Delta;T<sub>s</sub> (negatif), penyusutan diameter poros d adalah |&Delta;d<sub>s</sub>| = &alpha;<sub>s</sub>&middot;d&middot;|&Delta;T<sub>s</sub>|. Bila dikombinasikan dengan pemanasan hub &Delta;T<sub>h</sub>, total kelonggaran perakitan adalah &alpha;<sub>h</sub>&middot;d&middot;&Delta;T<sub>h</sub> + &alpha;<sub>s</sub>&middot;d&middot;|&Delta;T<sub>s</sub>|.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Gunakan pendinginan poros bila hub ialah rangka mesin raksasa yang sulit dimasukkan ke oven, atau hub peka panas (seperti perunggu/plastik teknik). 2) Hitung penyusutan poros di es kering (&minus;78&deg;C) atau LN<sub>2</sub> (&minus;196&deg;C). 3) Pastikan poros langsung dipasang cepat sebelum embun beku menebal di permukaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Poros baja (&alpha; = 11,5&times;10<sup>&minus;6</sup> /&deg;C) berdiameter d = 80 mm didinginkan dari 25&deg;C ke suhu nitrogen cair &minus;196&deg;C (&Delta;T = &minus;221&deg;C). Penyusutan diameter d adalah |&Delta;d<sub>s</sub>| = 11,5&times;10<sup>&minus;6</sup>&times;80&times;221 = 0,203 mm (203 &mu;m), cukup untuk memasukkan suaian berat 80H7/u6 (&delta;<sub>maks</sub> = 0,132 mm) dengan kelonggaran perakitan 71 &mu;m tanpa perlu memanaskan hub rangka besar. Latihan: Hitung penyusutan poros yang sama jika hanya memakai es kering (&minus;78,5&deg;C).</p>
+<p>Poros baja (&alpha; = 11,5&times;10<sup>&minus;6</sup> /&deg;C) berdiameter d = 80 mm didinginkan dari 25&deg;C ke suhu nitrogen cair &minus;196&deg;C (&Delta;T = &minus;221&deg;C). Penyusutan diameter d adalah |&Delta;d<sub>s</sub>| = 11,5&times;10<sup>&minus;6</sup>&times;80&times;221 = 0,203 mm (203 &mu;m), cukup untuk memasukkan suaian berat 80H7/u6 (&delta;<sub>maks</sub> = 0,121 mm) dengan kelonggaran perakitan 203 &minus; 121 = 82 &mu;m tanpa perlu memanaskan hub rangka besar. Latihan: Hitung penyusutan poros yang sama jika hanya memakai es kering (&minus;78,5&deg;C).</p>
 <h4>Batas Cakupan</h4>
 <p>Aplikasi perakitan kriogenik; aspek keamanan kriogenik K3 lapangan di luar buku ini.</p>
 <h4>Keterkaitan</h4>
