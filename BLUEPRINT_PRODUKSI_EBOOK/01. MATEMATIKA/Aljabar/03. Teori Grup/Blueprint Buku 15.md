@@ -13,7 +13,7 @@
 <h4>Tujuan</h4>
 <p>Mampu merumuskan definisi aksi kiri grup G pada himpunan X serta menguji kedua aksiomanya pada pemetaan konkret.</p>
 <h4>Poin bahasan</h4>
-<p>Berbeda dari operasi biner pada himpunan tunggal, aksi kiri mengambil satu unsur grup g ∈ G dan satu titik x ∈ X lalu memberi titik baru g·x ∈ X. Dua syarat mutlak harus terpenuhi bagi semua g, h ∈ G dan x ∈ X: unsur identitas grup e tidak mengubah titik apa pun, dan penerapan berurutan h lalu g = penerapan produk gh.</p>
+<p>Berbeda dari operasi biner pada himpunan tunggal, aksi kiri mengambil satu unsur grup g ∈ G dan satu titik x ∈ X lalu memberi titik baru g·x ∈ X. Dua syarat mutlak harus terpenuhi bagi semua g, h ∈ G dan x ∈ X: unsur identitas grup e tidak mengubah titik apa pun, dan penerapan berurutan h lalu g sama dengan penerapan produk gh.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Aksi kiri grup G pada himpunan X (dinamai G-himpunan) adalah pemetaan · : G × X → X, (g, x) ↦ g·x yang memenuhi: (1) e·x = x ∀x ∈ X; dan (2) (gh)·x = g·(h·x) ∀g, h ∈ G dan x ∈ X.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -23,18 +23,18 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada syarat aksioma aksi kiri secara abstrak; bijektif setiap transformasi dibahas di B dan contoh gagalnya aksi dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Membangun fondasi seluruh Buku 15 dari prasyarat definisi grup (Buku 12) menuju bukti bijektivitas di B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §1.7 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Membangun fondasi seluruh Buku 15 dari prasyarat definisi grup (Buku 12) menuju bukti bijektivitas di B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §1.7 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Setiap unsur memberi bijeksi</h3></summary>
-<p><strong>Catatan:</strong> Dari dua aksioma aksi kiri saja, setiap g ∈ G otomatis mendefinisikan pemetaan bijektif λ_g : X → X dengan invers λ_{g⁻¹}.</p>
+<p><strong>Catatan:</strong> Dari dua aksioma aksi kiri saja, setiap g ∈ G otomatis mendefinisikan pemetaan bijektif σ_g : X → X dengan invers σ_{g⁻¹}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan pemetaan geser σ_g(x) = g·x selalu injektif dan surjektif ∀g ∈ G.</p>
 <h4>Poin bahasan</h4>
-<p>dapat dibalik pada transformasi σ_g tidak perlu diasumsikan terpisah karena muncul langsung dari keberadaan invers g⁻¹ di G. Komposisi σ_{g⁻¹} ∘ σ_g memetakan setiap titik ke (g⁻¹g)·x = e·x = x, demikian pula σ_g ∘ σ_{g⁻¹} = id_X.</p>
+<p>Sifat dapat dibalik pada transformasi σ_g tidak perlu diasumsikan terpisah karena muncul langsung dari keberadaan invers g⁻¹ di G. Komposisi σ_{g⁻¹} ∘ σ_g memetakan setiap titik ke (g⁻¹g)·x = e·x = x, demikian pula σ_g ∘ σ_{g⁻¹} = id_X.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk setiap g ∈ G, pemetaan transformasi yang diinduksi oleh g adalah σ_g : X → X dengan σ_g(x) = g·x, yang adalah anggota grup simetrik Sym(X) karena (σ_g)⁻¹ = σ_{g⁻¹}.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -44,7 +44,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan bijektivitas tiap σ_g; penggabungan seluruh σ_g menjadi homomorfisme G → Sym(X) dibahas di Bab 2A.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan aksioma subbab A dan menjadi jembatan langsung menuju representasi permutasi di Bab 2A. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §1.7 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Melanjutkan aksioma subbab A dan menjadi jembatan langsung menuju representasi permutasi di Bab 2A. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §1.7 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -61,11 +61,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa e·x = x dan (gh)·x = x = g·(h·x); catat bahwa aksi trivial adalah satu-satunya aksi dengan seluruh G menstabilkan setiap titik X.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau G = S₃ (berorde 6) yang beraksi pada X = {a, b, c, d} secara trivial: π·x = x ∀π ∈ S₃ dan x ∈ X. 1) Untuk π = (1 2 3) dan x = b, diperoleh (1 2 3)·b = b. 2) Untuk π = (1 2) dan σ = (2 3), ((1 2)(2 3))·c = (1 2 3)·c = c, = (1 2)·((2 3)·c) = (1 2)·c = c. Hasil akhir: Seluruh 6 permutasi memberi id_X pada X. Verifikasi: Tidak ada dua titik berbeda yang saling terhubung oleh aksi sehingga X terpecah menjadi 4 orbit berukuran 1. Latihan: Tentukan syarat pada |G| agar aksi trivial dari G pada X berfaithful (setia).</p>
+<p>Contoh terhitung: Tinjau G = S₃ (berorde 6) yang beraksi pada X = {a, b, c, d} secara trivial: π·x = x ∀π ∈ S₃ dan x ∈ X. 1) Untuk π = (1 2 3) dan x = b, diperoleh (1 2 3)·b = b. 2) Untuk π = (1 2) dan σ = (2 3), ((1 2)(2 3))·c = (1 2 3)·c = c, sama dengan (1 2)·((2 3)·c) = (1 2)·c = c. Hasil akhir: Seluruh 6 permutasi memberi id_X pada X. Verifikasi: Tidak ada dua titik berbeda yang saling terhubung oleh aksi sehingga X terpecah menjadi 4 orbit berukuran 1. Latihan: Tentukan syarat pada |G| agar aksi trivial dari G pada X bersifat faithful (setia).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya membahas aksi trivial murni sebagai kasus dasar; konsep umum kernel dan faithfulness dibahas terstruktur di Bab 2C–2D.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi subbab B dengan kasus ekstrem saat seluruh σ_g = id_X dan memberi pembanding bagi aksi natural di subbab D. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Melengkapi subbab B dengan kasus ekstrem saat seluruh σ_g = id_X dan memberi pembanding bagi aksi natural di subbab D. Rujukan: Judson (2024), §14.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -86,7 +86,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada aksi natural di himpunan titik {1, ..., n}; aksi S_n pada himpunan bagian berukuran k atau tupel dibahas di Bab 14 dan 16.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan kalkulus permutasi Buku 13 dengan kerangka aksi grup dan menjadi prototipe bagi pemetaan ke Sym(X) di Bab 2. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §1.7 dan §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Mengaitkan kalkulus permutasi Buku 13 dengan kerangka aksi grup dan menjadi prototipe bagi pemetaan ke Sym(X) di Bab 2. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §1.7 dan §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -107,7 +107,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus membahas audit kegagalan aksi kiri (tidak membahas teori umum aksi kanan kecuali sebagai catatan pembalik invers).</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 1 dengan pagar anti-kesalahan sebelum melangkah ke sudut pandang homomorfisme di Bab 2. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §1.7 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menutup Bab 1 dengan pagar anti-kesalahan sebelum melangkah ke sudut pandang homomorfisme di Bab 2. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §1.7 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -128,13 +128,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Representasi permutasi yang diasosiasikan dengan aksi kiri G pada X adalah homomorfisme Φ : G → Sym(X) : Φ(g)(x) = g·x ∀g ∈ G dan x ∈ X.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk membangun Φ pada himpunan hingga X = {x₁, ..., x_m}: 1) daftarkan nilai g·x_i ∀generator g ∈ G; 2) tuliskan tiap Φ(g) sebagai permutasi pada indeks {1, ..., m}; 3) verifikasi Φ(gh) = Φ(g) ∘ Φ(h) pada generator.</p>
+<p>Untuk membangun Φ pada himpunan hingga X = {x₁, ..., x_m}: 1) daftarkan nilai g·x_i untuk setiap generator g ∈ G; 2) tuliskan tiap Φ(g) sebagai permutasi pada indeks {1, ..., m}; 3) verifikasi Φ(gh) = Φ(g) ∘ Φ(h) pada generator.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Tinjau aksi grup dihedral D₄ = ⟨r, s | r⁴ = s² = e, srs = r⁻¹⟩ pada 4 titik sudut bujur sangkar yang diberi label X = {1, 2, 3, 4} berurutan melingkar, dengan r memutar 90° (1→2→3→4→1) dan s mencerminkan terhadap sumbu melalui 1 dan 3 (menukar 2 dan 4). 1) Tentukan Φ(r) = (1 2 3 4) ∈ S₄ dan Φ(s) = (2 4) ∈ S₄. 2) Hitung Φ(sr) = Φ(s)Φ(r) = (2 4)(1 2 3 4) = (1 4)(2 3), dan Φ(r⁻¹s) = (1 4 3 2)(2 4) = (1 4)(2 3). Hasil akhir: Φ : D₄ → S₄ adalah homomorfisme dengan Φ(r) = (1 2 3 4) dan Φ(s) = (2 4). Verifikasi: Cek relasi srs = r⁻¹ lewat Φ: (2 4)(1 2 3 4)(2 4) = (1 4 3 2) = Φ(r)⁻¹. Latihan: Susun representasi permutasi Φ : ℤ₃ → S₃ untuk aksi penjumlahan modulo 3 pada {0, 1, 2}.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas konstruksi Φ dari aksi yang sudah diberikan; konstruksi arah balik dari homomorfisme ke aksi dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan bijeksi Bab 1B dengan teori homomorfisme Buku 14 dan langsung dipadankan dengan arah sebaliknya di subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §1.7 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menggabungkan bijeksi Bab 1B dengan teori homomorfisme Buku 14 dan langsung dipadankan dengan arah sebaliknya di subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §1.7 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -145,17 +145,17 @@
 <h4>Tujuan</h4>
 <p>Mampu mengonstruksi aksi kiri dari sebarang homomorfisme ψ : G → Sym(X) dan membuktikan korespondensi bijektif antara aksi dan representasi permutasi.</p>
 <h4>Poin bahasan</h4>
-<p>Dua sudut pandang—aksi sebagai pemetaan G × X → X dan aksi sebagai homomorfisme G → Sym(X)—adalah hal yang sama secara matematis. Pengetahuan tentang homomorfisme (kernel, citra, teorema isomorfisme) karenanya langsung berlaku ∀aksi grup.</p>
+<p>Dua sudut pandang—aksi sebagai pemetaan G × X → X dan aksi sebagai homomorfisme G → Sym(X)—adalah hal yang sama secara matematis. Pengetahuan tentang homomorfisme (kernel, citra, teorema isomorfisme) karenanya langsung berlaku untuk semua aksi grup.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Diberikan homomorfisme ψ : G → Sym(X), aksi kiri induksi didefinisikan oleh g·x = ψ(g)(x). Karena ψ(e) = id_X dan ψ(gh) = ψ(g) ∘ ψ(h), kedua aksioma aksi kiri terpenuhi otomatis.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menurunkan aksi dari ψ : G → Sym(X): 1) pastikan ψ benar-benar homomorfisme; 2) tetapkan g·x := ψ(g)(x); 3) cek e·x = ψ(e)(x) = x dan (gh)·x = ψ(gh)(x) = (ψ(g) ∘ ψ(h))(x) = g·(h·x).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Diberikan homomorfisme tanda sgn : S₃ → {±1} ≅ Sym({A, B}) dengan sgn(π) = 1 memetakan ke id dan sgn(π) = −1 memetakan ke transposisi (A B). 1) Tentukan aksi S₃ pada X = {A, B}: (1 2)·A = B karena sgn((1 2)) = −1, sedangkan (1 2 3)·A = A karena sgn((1 2 3)) = 1. 2) Hitung ((1 2)(1 2 3))·A = (2 3)·A = B, = (1 2)·((1 2 3)·A) = (1 2)·A = B. Hasil akhir: Homomorfisme ψ = sgn memberi aksi sah S₃ pada 2 titik. Verifikasi: Unsur identitas () memetakan A↦A dan B↦B karena sgn(()) = 1. Latihan: Tentukan aksi grup ℤ₄ pada {1, 2} yang diinduksi oleh homomorfisme ψ(k) = (1 2)^(k mod 2).</p>
+<p>Contoh terhitung: Diberikan homomorfisme tanda sgn : S₃ → {±1} ≅ Sym({A, B}) dengan sgn(π) = 1 memetakan ke id dan sgn(π) = −1 memetakan ke transposisi (A B). 1) Tentukan aksi S₃ pada X = {A, B}: (1 2)·A = B karena sgn((1 2)) = −1, sedangkan (1 2 3)·A = A karena sgn((1 2 3)) = 1. 2) Hitung ((1 2)(1 2 3))·A = (2 3)·A = B, sama dengan (1 2)·((1 2 3)·A) = (1 2)·A = B. Hasil akhir: Homomorfisme ψ = sgn memberi aksi sah S₃ pada 2 titik. Verifikasi: Unsur identitas () memetakan A↦A dan B↦B karena sgn(()) = 1. Latihan: Tentukan aksi grup ℤ₄ pada {1, 2} yang diinduksi oleh homomorfisme ψ(k) = (1 2)^(k mod 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada ekuivalensi dua definisi aksi; analisis kernel homomorfisme Φ dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi korespondensi dua arah dengan subbab A dan membuka analisis kernel di C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §1.7 dan §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Melengkapi korespondensi dua arah dengan subbab A dan membuka analisis kernel di C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §1.7 dan §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -170,13 +170,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kernel dari aksi G pada X didefinisikan sebagai ker(Φ) = {g ∈ G | g·x = x, ∀x ∈ X}. Karena ker(Φ) adalah kernel homomorfisme, selalu berlaku ker(Φ) ⊴ G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menghitung ker(Φ): 1) tulis syarat g·x = x ∀elemen basis atau seluruh x ∈ X; 2) cari irisan solusi g ∈ G memenuhi seluruh persamaan secara serempak; 3) verifikasi hasilnya adalah subgrup normal G.</p>
+<p>Untuk menghitung ker(Φ): 1) tulis syarat g·x = x untuk setiap elemen basis atau seluruh x ∈ X; 2) cari irisan solusi g ∈ G memenuhi seluruh persamaan secara serempak; 3) verifikasi hasilnya adalah subgrup normal G.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi grup quaternion Q₈ = {±1, ±i, ±j, ±k} pada himpunan X = {±i, ±j, ±k} melalui konjugasi q·x = qxq⁻¹. 1) Hitung aksi q = −1: (−1)x(−1)⁻¹ = (−1)x(−1) = x ∀x ∈ X, sehingga −1 ∈ ker(Φ). 2) Hitung aksi q = i pada x = j: iji⁻¹ = iji(−1) = k(−i) = −j ≠ j, sehingga i ∉ ker(Φ); demikian pula −i, ±j, ±k membalik tanda unsur lain. Hasil akhir: ker(Φ) = {1, −1} ⊴ Q₈ berorde 2. Verifikasi: Indeks [Q₈ : ker(Φ)] = 8/2 = 4 dan Q₈/{±1} ≅ V₄ terbenam dalam S₆ melalui aksi pada 6 unsur. Latihan: Tentukan kernel aksi GL₂(ℝ) pada himpunan garis melalui titik asal di ℝ² melalui perkalian matriks.</p>
+<p>Contoh terhitung: Tinjau aksi grup quaternion Q₈ = {±1, ±i, ±j, ±k} pada himpunan X = {±i, ±j, ±k} melalui konjugasi q·x = qxq⁻¹. 1) Hitung aksi q = −1: (−1)x(−1)⁻¹ = (−1)x(−1) = x ∀x ∈ X, sehingga −1 ∈ ker(Φ). 2) Hitung aksi q = i pada x = j: iji⁻¹ = iji(−i) = k(−i) = −j ≠ j, sehingga i ∉ ker(Φ); demikian pula −i, ±j, ±k membalik tanda unsur lain. Hasil akhir: ker(Φ) = {1, −1} ⊴ Q₈ berorde 2. Verifikasi: Indeks [Q₈ : ker(Φ)] = 8/2 = 4 dan Q₈/{±1} ≅ V₄ terbenam dalam S₆ melalui aksi pada 6 unsur. Latihan: Tentukan kernel aksi GL₂(ℝ) pada himpunan garis melalui titik asal di ℝ² melalui perkalian matriks.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi dan perhitungan kernel aksi; kasus saat kernel = {e} dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan teori kernel Buku 14 pada representasi permutasi subbab A–B dan menjadi dasar bagi aksi faithful di subbab D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menerapkan teori kernel Buku 14 pada representasi permutasi subbab A–B dan menjadi dasar bagi aksi faithful di subbab D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -187,17 +187,17 @@
 <h4>Tujuan</h4>
 <p>Mampu membuktikan faithful aksi dan menyimpulkan penyematan (embedding) G ↪ Sym(X).</p>
 <h4>Poin bahasan</h4>
-<p>Apabila ker(Φ) = {e}, maka homomorfisme Φ : G → Sym(X) berinjektif. Jadi, G isomorfik terhadap subgrup citra Φ(G) ≤ Sym(X), yang berarti struktur G dapat direpresentasikan tanpa kehilangan informasi sebagai permutasi atas X.</p>
+<p>Apabila ker(Φ) = {e}, maka homomorfisme Φ : G → Sym(X) bersifat injektif. Jadi, G isomorfik terhadap subgrup citra Φ(G) ≤ Sym(X), yang berarti struktur G dapat direpresentasikan tanpa kehilangan informasi sebagai permutasi atas X.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Aksi G pada X dinamai faithful apabila ker(Φ) = {e}, yakni g·x = x ∀x ∈ X hanya dipenuhi oleh g = e. Ekuivalennya, Φ : G → Sym(X) injektif dan G ≅ Φ(G) ≤ Sym(X).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk membuktikan aksi berfaithful: 1) asumsikan g·x = x berlaku ∀x ∈ X; 2) pilih satu atau beberapa titik uji x₀ ∈ X sehingga g·x₀ = x₀ memaksa g = e (atau hitung |ker(Φ)| = 1).</p>
+<p>Untuk membuktikan aksi bersifat faithful: 1) asumsikan g·x = x berlaku ∀x ∈ X; 2) pilih satu atau beberapa titik uji x₀ ∈ X sehingga g·x₀ = x₀ memaksa g = e (atau hitung |ker(Φ)| = 1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Buktikan aksi D₃ (grup simetri segitiga beraturan, orde 6) pada himpunan 3 titik sudut {1, 2, 3} berfaithful, sedangkan aksi D₄ pada himpunan 2 diagonalnya tidak faithful. 1) Pada D₃, setiap unsur g selain e memindahkan sedikitnya satu titik sudut (rotasi r mengirim 1↦2; refleksi s mengirim 2↦3), sehingga ker(Φ) = {e} dan Φ : D₃ → S₃ injektif (bahkan isomorfisme). 2) Pada D₄, rotasi 180° (r²) memetakan tiap diagonal ke dirinya sendiri (diagonal {1, 3} tetap {1, 3}, diagonal {2, 4} tetap {2, 4}), sehingga r² ∈ ker(Φ) ≠ {e}. Hasil akhir: Aksi D₃ pada 3 sudut faithful (G ↪ S₃), sedangkan aksi D₄ pada 2 diagonal tidak faithful (kernel memuat ⟨r²⟩). Verifikasi: |D₄| = 8 &gt; |S₂| = 2, sehingga menurut prinsip rumah merpati Φ : D₄ → S₂ mustahil injektif. Latihan: Tunjukkan bahwa aksi SL₂(ℝ) pada ℝ² melalui perkalian matriks berfaithful.</p>
+<p>Contoh terhitung: Buktikan aksi D₃ (grup simetri segitiga beraturan, orde 6) pada himpunan 3 titik sudut {1, 2, 3} bersifat faithful, sedangkan aksi D₄ pada himpunan 2 diagonalnya tidak faithful. 1) Pada D₃, setiap unsur g selain e memindahkan sedikitnya satu titik sudut (rotasi r mengirim 1↦2; refleksi s mengirim 2↦3), sehingga ker(Φ) = {e} dan Φ : D₃ → S₃ injektif (bahkan isomorfisme). 2) Pada D₄, rotasi 180° (r²) memetakan tiap diagonal ke dirinya sendiri (diagonal {1, 3} tetap {1, 3}, diagonal {2, 4} tetap {2, 4}), sehingga r² ∈ ker(Φ) ≠ {e}. Hasil akhir: Aksi D₃ pada 3 sudut faithful (G ↪ S₃), sedangkan aksi D₄ pada 2 diagonal tidak faithful (kernel memuat ⟨r²⟩). Verifikasi: |D₄| = 8 &gt; |S₂| = 2, sehingga menurut prinsip rumah merpati Φ : D₄ → S₂ mustahil injektif. Latihan: Tunjukkan bahwa aksi SL₂(ℝ) pada ℝ² melalui perkalian matriks bersifat faithful.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas injektivitas Φ; pemfaktoran aksi tidak faithful lewat grup hasil bagi dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan kernel subbab C untuk menetapkan kriteria penyematan dan menyiapkan Teorema Cayley di Bab 7. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memanfaatkan kernel subbab C untuk menetapkan kriteria penyematan dan menyiapkan Teorema Cayley di Bab 7. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -218,7 +218,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pemfaktoran lewat kernel global aksi; kajian penstabil satu titik tertentu dimulai di Bab 3.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan Teorema Isomorfisme Pertama (Buku 14) ke representasi permutasi subbab A–D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Mengaplikasikan Teorema Isomorfisme Pertama (Buku 14) ke representasi permutasi subbab A–D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -245,7 +245,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi dan enumerasi G_x; bukti bahwa G_x selalu membentuk subgrup dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Memindahkan fokus dari kernel global (Bab 2C) ke ketetapan lokal satu titik dan menjadi fondasi bagi subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memindahkan fokus dari kernel global (Bab 2C) ke ketetapan lokal satu titik dan menjadi fondasi bagi subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -254,9 +254,9 @@
 <p><strong>Catatan:</strong> Himpunan penstabil G_x selalu tertutup terhadap identitas, perkalian, dan invers sehingga membentuk subgrup G_x ≤ G.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu membuktikan G_x ≤ G ∀titik x ∈ X menggunakan uji subgrup baku.</p>
+<p>Mampu membuktikan G_x ≤ G untuk setiap titik x ∈ X menggunakan uji subgrup baku.</p>
 <h4>Poin bahasan</h4>
-<p>Berbeda dengan himpunan unsur yang sekadar menggerakkan titik x ke y (yang bukan subgrup bila x ≠ y), kondisi g·x = x terjaga di bawah komposisi maupun invers. inilah yang memungkinkan penggunaan koset dari G_x dalam Teorema Orbit–Stabilizer di Bab 5.</p>
+<p>Berbeda dengan himpunan unsur yang sekadar menggerakkan titik x ke y (yang bukan subgrup bila x ≠ y), kondisi g·x = x terjaga di bawah komposisi maupun invers. Inilah yang memungkinkan penggunaan koset dari G_x dalam Teorema Orbit–Stabilizer di Bab 5.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk setiap x ∈ X, G_x ≤ G. e ∈ G_x; jika g, h ∈ G_x maka gh ∈ G_x; dan jika g ∈ G_x maka g⁻¹ ∈ G_x.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -266,7 +266,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan G_x ≤ G (tidak selalu normal); hubungan antara stabilizer titik-titik dalam satu orbit dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan uji subgrup Buku 12 pada definisi subbab A dan menjadi prasyarat langsung pembentukan koset G/G_x di Bab 5. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memanfaatkan uji subgrup Buku 12 pada definisi subbab A dan menjadi prasyarat langsung pembentukan koset G/G_x di Bab 5. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -287,7 +287,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas hubungan stabilizer antar-titik dalam satu orbit; irisan stabilizer beberapa titik dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas subbab B dan menjelaskan mengapa ukuran orbit di Bab 5 hanya bergantung pada satu titik wakil. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1 (Latihan 4.1.1); Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Memperluas subbab B dan menjelaskan mengapa ukuran orbit di Bab 5 hanya bergantung pada satu titik wakil. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1 (Latihan 4.1.1); Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -308,28 +308,28 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada perbandingan stabilizer titik demi titik dan himpunan; kasus saat S = X mengarah langsung ke kernel aksi di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menjembatani stabilizer lokal subbab A–C dengan kernel global di E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menjembatani stabilizer lokal subbab A–C dengan kernel global di E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Kernel versus stabilizer</h3></summary>
-<p><strong>Catatan:</strong> Kernel aksi = irisan seluruh stabilizer titik di X: ker(Φ) = ⋂_{x ∈ X} G_x.</p>
+<p><strong>Catatan:</strong> Kernel aksi sama dengan irisan seluruh stabilizer titik di X: ker(Φ) = ⋂_{x ∈ X} G_x.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu merumuskan hubungan ker(Φ) = ⋂_{x ∈ X} G_x serta menjelaskan mengapa kernel selalu normal di G sedangkan G_x tidak harus normal.</p>
 <h4>Poin bahasan</h4>
-<p>Satu unsur g berada di kernel iff ia menetapkan setiap x ∈ X, yaitu g ∈ G_x ∀x ∈ X. Bila aksi bertransitif, seluruh G_x saling konjugat, sehingga irisan ⋂_{g ∈ G} gG_{x₀}g⁻¹ adalah subgrup normal terbesar dari G yang termuat di G_{x₀} (core subgrup).</p>
+<p>Satu unsur g berada di kernel iff ia menetapkan setiap x ∈ X, yaitu g ∈ G_x ∀x ∈ X. Bila aksi bersifat transitif, seluruh G_x saling konjugat, sehingga irisan ⋂_{g ∈ G} gG_{x₀}g⁻¹ adalah subgrup normal terbesar dari G yang termuat di G_{x₀} (core subgrup).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>ker(Φ) = ⋂_{x ∈ X} G_x. Selalu berlaku ker(Φ) ≤ G_x ≤ G ∀x ∈ X, dengan ker(Φ) ⊴ G.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menghitung kernel lewat stabilizer: 1) pilih titik uji x₁ dan tentukan G_{x₁}; 2) iris dengan G_{x₂} dari titik lain (jika transitif, cukup iris konjugat gG_{x₁}g⁻¹); 3) berhenti begitu irisan tinggal {e} (aksi faithful) atau stabil.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi D₄ = ⟨r, s⟩ pada 4 sudut {1, 2, 3, 4} (r = (1 2 3 4), s = (2 4)). 1) Dari subbab C, G₁ = {e, s} dan G₂ = {e, r²s}. 2) Hitung irisannya: G₁ ∩ G₂ = {e, s} ∩ {e, r²s} = {e}. 3) Karena ker(Φ) = G₁ ∩ G₂ ∩ G₃ ∩ G₄ ⊆ G₁ ∩ G₂ = {e}, maka ker(Φ) = {e}. Hasil akhir: Aksi D₄ pada 4 sudut memiliki kernel trivial (faithful) meskipun tiap G_i berorde 2 dan tidak normal di D₄. Verifikasi: Cek normalitas G₁: r·s·r⁻¹ = r²s ∉ G₁, membuktikan G₁ tidak normal, sementara irisannya {e} normal. Latihan: Untuk aksi S₃ pada dirinya sendiri lewat konjugasi, hitung tiap stabilizer (centralizer) dan verifikasi irisannya = pusat Z(S₃) = {()}.</p>
+<p>Contoh terhitung: Tinjau aksi D₄ = ⟨r, s⟩ pada 4 sudut {1, 2, 3, 4} (r = (1 2 3 4), s = (2 4)). 1) Dari subbab C, G₁ = {e, s} dan G₂ = {e, r²s}. 2) Hitung irisannya: G₁ ∩ G₂ = {e, s} ∩ {e, r²s} = {e}. 3) Karena ker(Φ) = G₁ ∩ G₂ ∩ G₃ ∩ G₄ ⊆ G₁ ∩ G₂ = {e}, maka ker(Φ) = {e}. Hasil akhir: Aksi D₄ pada 4 sudut memiliki kernel trivial (faithful) meskipun tiap G_i berorde 2 dan tidak normal di D₄. Verifikasi: Cek normalitas G₁: r·s·r⁻¹ = r²s ∉ G₁, membuktikan G₁ tidak normal, sementara irisannya {e} normal. Latihan: Untuk aksi S₃ pada dirinya sendiri lewat konjugasi, hitung tiap stabilizer (centralizer) dan verifikasi irisannya sama dengan pusat Z(S₃) = {()}.</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup perbandingan kernel dan stabilizer secara umum; analisis khusus core subgrup pada aksi koset dibahas di Bab 8C.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 2C dengan Bab 3A–3D dan menjadi pijakan bagi konsep core di Bab 8C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menyatukan Bab 2C dengan Bab 3A–3D dan menjadi pijakan bagi konsep core di Bab 8C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -356,20 +356,20 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi dan komputasi orbit tunggal; struktur relasi ekuivalensi antar-titik dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Berpasangan dengan stabilizer (Bab 3) untuk membentuk dua pilar Teorema Orbit–Stabilizer di Bab 5. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Berpasangan dengan stabilizer (Bab 3) untuk membentuk dua pilar Teorema Orbit–Stabilizer di Bab 5. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Relasi satu orbit</h3></summary>
-<p><strong>Catatan:</strong> Relasi "y berada pada orbit yang = x" (y = g·x untuk g ∈ G) adalah relasi ekuivalensi pada himpunan X.</p>
+<p><strong>Catatan:</strong> Relasi "y berada pada orbit yang sama dengan x" (y = g·x untuk g ∈ G) adalah relasi ekuivalensi pada himpunan X.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan refleksif, simetris, dan transitif dari relasi satu orbit menggunakan kedua aksioma aksi kiri beserta invers grup.</p>
 <h4>Poin bahasan</h4>
 <p>Ketiga relasi ekuivalensi berkorespondensi tepat satu-satu dengan ketiga aksioma grup dan aksi: refleksivitas dari unsur identitas e, simetri dari invers g⁻¹, dan transitivitas dari ketertutupan perkalian hg. Kelas ekuivalensi dari relasi ini tepat adalah orbit-orbit aksi.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Definisikan relasi ~ pada X dengan x ~ y iff terdapat g ∈ G sehingga y = g·x. Kelas ekuivalensi [x] = orbit G·x.</p>
+<p>Definisikan relasi ~ pada X dengan x ~ y iff terdapat g ∈ G sehingga y = g·x. Kelas ekuivalensi [x] adalah orbit G·x.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bukti tiga sifat: (1) Refleksif: x = e·x ⇒ x ~ x; (2) Simetris: jika y = g·x, maka g⁻¹·y = g⁻¹·(g·x) = (g⁻¹g)·x = x ⇒ y ~ x; (3) Transitif: jika y = g·x dan z = h·y, maka z = h·(g·x) = (hg)·x ⇒ x ~ z.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -377,7 +377,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan relasi ekuivalensi; konsekuensi partisinya pada himpunan X dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan aksioma aksi dengan teori relasi ekuivalensi dan langsung memberi partisi di C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menghubungkan aksioma aksi dengan teori relasi ekuivalensi dan langsung memberi partisi di C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -388,7 +388,7 @@
 <h4>Tujuan</h4>
 <p>Mampu membuktikan partisi orbit dan menyusun persamaan penjumlahan kardinalitas himpunan berhingga dari ukuran orbit-orbitnya.</p>
 <h4>Poin bahasan</h4>
-<p>Karena orbit adalah kelas-kelas ekuivalensi, himpunan X terpartisi sempurna menjadi gabungan saling lepas dari orbit-orbitnya. Ketika X berhingga, |X| = jumlah ukuran seluruh orbit yang berbeda—dasar dari persamaan kelas (Bab 11) dan rumus Burnside (Bab 13).</p>
+<p>Karena orbit adalah kelas-kelas ekuivalensi, himpunan X terpartisi sempurna menjadi gabungan saling lepas dari orbit-orbitnya. Ketika X berhingga, |X| sama dengan jumlah ukuran seluruh orbit yang berbeda—dasar dari persamaan kelas (Bab 11) dan rumus Burnside (Bab 13).</p>
 <h4>Definisi &amp; notasi</h4>
 <p>X = ⊔_{i ∈ I} G·x_i (gabungan saling lepas atas himpunan wakil orbit {x_i}). Jika X berhingga, |X| = ∑_{i ∈ I} |G·x_i|.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -398,7 +398,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pemartisian X menjadi orbit; kasus khusus ketika seluruh X hanya terdiri atas satu orbit dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Mengubah bukti relasi ekuivalensi subbab B menjadi dekomposisi kardinalitas yang kelak melahirkan persamaan kelas di Bab 11C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Mengubah bukti relasi ekuivalensi subbab B menjadi dekomposisi kardinalitas yang kelak melahirkan persamaan kelas di Bab 11C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -409,17 +409,17 @@
 <h4>Tujuan</h4>
 <p>Mampu menguji ketransitifan aksi grup dan membedakan aksi transitif dari aksi tak transitif meskipun kernelnya trivial.</p>
 <h4>Poin bahasan</h4>
-<p>Pada aksi transitif, seluruh X berhomogen di mata grup G: tidak ada titik yang istimewa karena setiap stabilizer saling konjugat dan berukuran sama. Banyak hasil kuat—seperti pemodelan aksi oleh koset di Bab 8E—berlaku khusus untuk aksi transitif.</p>
+<p>Pada aksi transitif, seluruh X bersifat homogen di mata grup G: tidak ada titik yang istimewa karena setiap stabilizer saling konjugat dan berukuran sama. Banyak hasil kuat—seperti pemodelan aksi oleh koset di Bab 8E—berlaku khusus untuk aksi transitif.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Aksi G pada X tak kosong dinamai transitif jika ∀x, y ∈ X terdapat g ∈ G dengan g·x = y (ekuivalen: G·x = X untuk suatu/semua x ∈ X).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji ketransitifan pada X: pilih satu titik pangkal x₀ ∈ X dan buktikan setiap y ∈ X dapat ditulis sebagai g·x₀; atau hitung |G·x₀| dan periksa apakah = |X|. Untuk menyangkal ketransitifan, tunjukkan satu invarian (misal panjang vektor atau orde unsur) berbeda antara dua titik.</p>
+<p>Untuk menguji ketransitifan pada X: pilih satu titik pangkal x₀ ∈ X dan buktikan setiap y ∈ X dapat ditulis sebagai g·x₀; atau hitung |G·x₀| dan periksa apakah sama dengan |X|. Untuk menyangkal ketransitifan, tunjukkan satu invarian (misal panjang vektor atau orde unsur) berbeda antara dua titik.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Bandingkan aksi A₄ (berorde 12) pada X = {1, 2, 3, 4} dengan aksi A₄ pada Y = {pasangan berurut (i, j) dengan i ≠ j} (|Y| = 12) dan Z = ℝ² \ {(0, 0)} oleh SO₂(ℝ). 1) Pada X, (1 2)(3 4)·1 = 2, (1 2 3)·1 = 2, (1 3 2)·1 = 3, dan (1 4)(2 3)·1 = 4, sehingga A₄·1 = {1, 2, 3, 4} = X (transitif). 2) Pada Y, ambil (1, 2). Apakah (2, 1) dapat dicapai. Unsur A₄ yang mengirim 1↦2 dan 2↦1 harus memuat transposisi (1 2), sehingga sisa {3, 4} harus berupa (3 4) agar genap: (1 2)(3 4) ∈ A₄! Cek juga ke (1, 3): (2 3 4)·(1, 2) = (1, 3). A₄ transitif pada seluruh 12 pasangan (i, j) karena G_{(1, 2)} = {e} dan 12/1 = 12. 3) aksi SO₂(ℝ) pada ℝ² \ {(0, 0)} tidak transitif karena rotasi menjaga norma √(u² + v²), sehingga (1, 0) dan (2, 0) tidak pernah seorbit. Hasil akhir: Aksi A₄ pada {1, 2, 3, 4} dan pada pasangan terurut bertransitif; aksi SO₂(ℝ) pada ℝ² \ {(0, 0)} tidak transitif. Verifikasi: Pada aksi SO₂(ℝ), orbit titik (r, 0) adalah lingkaran berjari-jari r &gt; 0. Latihan: Tentukan apakah aksi konjugasi S₄ pada dirinya sendiri bertransitif.</p>
+<p>Contoh terhitung: Bandingkan aksi A₄ (berorde 12) pada X = {1, 2, 3, 4} dengan aksi A₄ pada Y = {pasangan berurut (i, j) dengan i ≠ j} (|Y| = 12) dan Z = ℝ² \ {(0, 0)} oleh SO₂(ℝ). 1) Pada X, (1 2)(3 4)·1 = 2, (1 2 3)·1 = 2, (1 3 2)·1 = 3, dan (1 4)(2 3)·1 = 4, sehingga A₄·1 = {1, 2, 3, 4} = X (transitif). 2) Pada Y, ambil (1, 2). Apakah (2, 1) dapat dicapai? Unsur A₄ yang mengirim 1↦2 dan 2↦1 harus memuat transposisi (1 2), sehingga sisa {3, 4} harus berupa (3 4) agar genap: (1 2)(3 4) ∈ A₄! Cek juga ke (1, 3): (2 3 4)·(1, 2) = (1, 3). A₄ transitif pada seluruh 12 pasangan (i, j) karena G_{(1, 2)} = {e} dan 12/1 = 12. 3) Aksi SO₂(ℝ) pada ℝ² \ {(0, 0)} tidak transitif karena rotasi menjaga norma √(u² + v²), sehingga (1, 0) dan (2, 0) tidak pernah seorbit. Hasil akhir: Aksi A₄ pada {1, 2, 3, 4} dan pada pasangan terurut bersifat transitif; aksi SO₂(ℝ) pada ℝ² \ {(0, 0)} tidak transitif. Verifikasi: Pada aksi SO₂(ℝ), orbit titik (r, 0) adalah lingkaran berjari-jari r &gt; 0. Latihan: Tentukan apakah aksi konjugasi S₄ pada dirinya sendiri bersifat transitif.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas transitivitas tunggal (1-transitivitas); aksi dua-transitif dibahas di Bab 16B.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan konsep orbit subbab A–C dan menyiapkan penguraian aksi umum menjadi blok-blok transitif di E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menggunakan konsep orbit subbab A–C dan menyiapkan penguraian aksi umum menjadi blok-blok transitif di E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -436,11 +436,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Partisikan X menjadi orbit-orbit O₁, O₂, ..., O_k. 2) Pada tiap O_i, hitung representasi permutasi Φ_i : G → Sym(O_i) dan stabilizer wakil x_i. 3) Gabungkan kernel aksi global sebagai ker(Φ) = ⋂_{i=1}^k ker(Φ_i).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi ℤ₄ = {0, 1, 2, 3} pada himpunan 6 titik X = {a, b, c, d, p, q} di mana generator 1 bertindak sebagai permutasi (a b c d)(p q). 1) Temukan dua orbit tak saling lepas: O₁ = {a, b, c, d} berukuran 4 dan O₂ = {p, q} berukuran 2. 2) Pada O₁, aksi ℤ₄ transitif dengan Φ₁(1) = (a b c d) dan ker(Φ₁) = {0}. Pada O₂, aksi ℤ₄ transitif dengan Φ₂(1) = (p q) dan ker(Φ₂) = {0, 2}. Hasil akhir: Aksi terurai menjadi gabungan aksi transitif pada O₁ dan O₂, dengan kernel global ker(Φ) = {0} ∩ {0, 2} = {0} (faithful). Verifikasi: (a b c d)(p q) memiliki orde kpk(4, 2) = 4, cocok dengan orde ℤ₄. Latihan: Uraikan aksi grup D₃ pada himpunan 6 sisi dan sudut segitiga menjadi komponen-komponen orbit transitifnya.</p>
+<p>Contoh terhitung: Tinjau aksi ℤ₄ = {0, 1, 2, 3} pada himpunan 6 titik X = {a, b, c, d, p, q} di mana generator 1 bertindak sebagai permutasi (a b c d)(p q). 1) Temukan dua orbit yang saling lepas: O₁ = {a, b, c, d} berukuran 4 dan O₂ = {p, q} berukuran 2. 2) Pada O₁, aksi ℤ₄ transitif dengan Φ₁(1) = (a b c d) dan ker(Φ₁) = {0}. Pada O₂, aksi ℤ₄ transitif dengan Φ₂(1) = (p q) dan ker(Φ₂) = {0, 2}. Hasil akhir: Aksi terurai menjadi gabungan aksi transitif pada O₁ dan O₂, dengan kernel global ker(Φ) = {0} ∩ {0, 2} = {0} (faithful). Verifikasi: (a b c d)(p q) memiliki orde kpk(4, 2) = 4, cocok dengan orde ℤ₄. Latihan: Uraikan aksi grup D₃ pada himpunan 6 sisi dan sudut segitiga menjadi komponen-komponen orbit transitifnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas dekomposisi orbit hingga tingkat transitif; penghitungan ukuran tiap orbit melalui koset dibahas di Bab 5.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 4 dengan mereduksi aksi umum menjadi aksi transitif dan langsung memotivasi rumus ukuran orbit di Bab 5. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menutup Bab 4 dengan mereduksi aksi umum menjadi aksi transitif dan langsung memotivasi rumus ukuran orbit di Bab 5. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -461,13 +461,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk G-himpunan X dan x ∈ X, pemetaan orbit kanonik adalah Ψ : G/G_x → G·x : Ψ(gG_x) = g·x, dengan G/G_x menyatakan himpunan koset kiri G_x dalam G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung G_x. 2) Daftarkan seluruh koset kiri g₁G_x, g₂G_x, ... 3) Evaluasi g_i·x ∀wakil koset g_i untuk memperoleh titik-titik di G·x.</p>
+<p>1) Hitung G_x. 2) Daftarkan seluruh koset kiri g₁G_x, g₂G_x, ... 3) Evaluasi g_i·x untuk setiap wakil koset g_i untuk memperoleh titik-titik di G·x.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Tinjau aksi S₃ pada X = {1, 2, 3} dengan titik pangkal x = 1. 1) Stabilizer G₁ = {(), (2 3)}. 2) Koset kiri G₁ di S₃ adalah eG₁ = {(), (2 3)}, (1 2)G₁ = {(1 2), (1 2 3)}, dan (1 3)G₁ = {(1 3), (1 3 2)}. 3) Evaluasi Ψ pada tiap koset: Ψ(eG₁) = ()·1 = 1 (juga (2 3)·1 = 1); Ψ((1 2)G₁) = (1 2)·1 = 2 (juga (1 2 3)·1 = 2); Ψ((1 3)G₁) = (1 3)·1 = 3 (juga (1 3 2)·1 = 3). Hasil akhir: Ketiga koset kiri terpetakan ke tiga titik orbit {1, 2, 3}. Verifikasi: Setiap koset berukuran 2 dan kedua unsurnya mengirim 1 ke titik identik. Latihan: Susun pemetaan Ψ untuk aksi D₄ pada sudut {1, 2, 3, 4} dengan x = 1 dan G₁ = {e, s}.</p>
 <h4>Batas Cakupan</h4>
 <p>Memperkenalkan definisi Ψ; bukti formal bahwa Ψ bebas dari pemilihan wakil koset dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan koset kiri (Buku 12) dengan orbit (Bab 4) dan stabilizer (Bab 3) serta menyiapkan bukti well-definedness di subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menggabungkan koset kiri (Buku 12) dengan orbit (Bab 4) dan stabilizer (Bab 3) serta menyiapkan bukti well-definedness di subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -488,7 +488,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus membuktikan kebebasan wakil (well-definedness) pemetaan Ψ; onto dan injektif dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menindaklanjuti definisi subbab A dan membuka bukti bijektivitas di C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menindaklanjuti definisi subbab A dan membuka bukti bijektivitas di C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -497,7 +497,7 @@
 <p><strong>Catatan:</strong> Pemetaan kanonik Ψ : G/G_x → G·x selalu surjektif (onto) dan injektif (satu-satu), sehingga adalah bijeksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu membuktikan surjektif dan injektif dari Ψ serta menegaskan bahwa Ψ bahkan berG-ekuivarian.</p>
+<p>Mampu membuktikan surjektif dan injektif dari Ψ serta menegaskan bahwa Ψ bahkan bersifat G-ekuivarian.</p>
 <h4>Poin bahasan</h4>
 <p>Surjektivitas Ψ langsung mengikuti definisi orbit karena setiap unsur di G·x berbentuk g·x = Ψ(gG_x). Injektivitasnya adalah kebalikan langkah well-definedness: g₁·x = g₂·x memaksa (g₁⁻¹g₂)·x = x, sehingga g₁⁻¹g₂ ∈ G_x dan g₁G_x = g₂G_x.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -505,17 +505,17 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bukti surjektif: Ambil y ∈ G·x, maka ∃g ∈ G dengan y = g·x = Ψ(gG_x). Bukti injektif: Jika Ψ(g₁G_x) = Ψ(g₂G_x), maka g₁·x = g₂·x ⇒ (g₁⁻¹g₂)·x = e·x = x ⇒ g₁⁻¹g₂ ∈ G_x ⇒ g₁G_x = g₂G_x.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Pada aksi G = ℤ pada ℝ melalui translasi n·r = r + 2n, ambil x = 0,5. Tentukan Ψ dan tunjukkan bijektifnya meskipun G dan X tak hingga. 1) Hitung stabilizer G_{0,5} = {n ∈ ℤ | 0,5 + 2n = 0,5} = {0}. 2) Koset kiri G/G_{0,5} adalah {{n} | n ∈ ℤ}, dan orbit G·0,5 = {0,5 + 2n | n ∈ ℤ}. 3) Ψ({n}) = 0,5 + 2n jelas surjektif ke seluruh orbit dan injektif karena 0,5 + 2n₁ = 0,5 + 2n₂ ⇒ n₁ = n₂. Hasil akhir: Ψ adalah bijeksi eksak antara ℤ/{0} dan {..., −1,5, 0,5, 2,5, ...}. Verifikasi: Cek ekuivariansi untuk m = 3 dan n = −1: m + Ψ({n}). 3·Ψ({−1}) = 3·(−1,5) = 4,5, = Ψ({3 + (−1)}) = Ψ({2}) = 0,5 + 4 = 4,5. Latihan: Buktikan injektivitas Ψ untuk aksi D₆ pada himpunan 6 sudut heksagon beraturan.</p>
+<p>Contoh terhitung: Pada aksi G = ℤ pada ℝ melalui translasi n·r = r + 2n, ambil x = 0,5. Tentukan Ψ dan tunjukkan bijektifnya meskipun G dan X tak hingga. 1) Hitung stabilizer G_{0,5} = {n ∈ ℤ | 0,5 + 2n = 0,5} = {0}. 2) Koset kiri G/G_{0,5} adalah {{n} | n ∈ ℤ}, dan orbit G·0,5 = {0,5 + 2n | n ∈ ℤ}. 3) Ψ({n}) = 0,5 + 2n jelas surjektif ke seluruh orbit dan injektif karena 0,5 + 2n₁ = 0,5 + 2n₂ ⇒ n₁ = n₂. Hasil akhir: Ψ adalah bijeksi eksak antara ℤ/{0} dan {..., −1,5, 0,5, 2,5, ...}. Verifikasi: Cek ekuivariansi untuk m = 3 dan n = −1: 3·Ψ({−1}) = 3·(−1,5) = −1,5 + 2(3) = 4,5 = Ψ({3 + (−1)}) = Ψ({2}) = 0,5 + 2(2) = 4,5. Latihan: Buktikan injektivitas Ψ untuk aksi D₆ pada himpunan 6 sudut heksagon beraturan.</p>
 <h4>Batas Cakupan</h4>
 <p>Membuktikan bijektivitas Ψ bagi grup berhingga maupun tak hingga; rumus hitung kardinalitas untuk grup berhingga dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Menyempurnakan subbab B dan langsung memberi Teorema Orbit–Stabilizer numerik di subbab D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menyempurnakan subbab B dan langsung memberi Teorema Orbit–Stabilizer numerik di subbab D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Rumus ukuran orbit</h3></summary>
-<p><strong>Catatan:</strong> Karena Ψ : G/G_x → G·x adalah bijeksi, ukuran orbit titik = indeks penstabilnya: |G·x| = [G : G_x] = |G| / |G_x|.</p>
+<p><strong>Catatan:</strong> Karena Ψ : G/G_x → G·x adalah bijeksi, ukuran orbit titik sama dengan indeks penstabilnya: |G·x| = [G : G_x] = |G| / |G_x|.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menerapkan Teorema Orbit–Stabilizer |G| = |G·x| · |G_x| untuk menghitung ukuran grup simetri, ukuran orbit, maupun orde stabilizer.</p>
@@ -530,7 +530,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas penerapan rumus hitung Orbit–Stabilizer; implikasi keterbagian pada klasifikasi aksi dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Mengubah bijeksi subbab C menjadi alat komputasi utama yang kelak dipakai di seluruh Bab 6–18. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Mengubah bijeksi subbab C menjadi alat komputasi utama yang kelak dipakai di seluruh Bab 6–18. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -543,15 +543,15 @@
 <h4>Poin bahasan</h4>
 <p>Karena |G| = |G·x| · |G_x| dengan keduanya bilangan bulat positif, tidak mungkin ada orbit berukuran 4 pada aksi grup berorde 10. Kendala aritmetika inilah yang menjadi kunci di balik pembuktian pusat p-group (Bab 12) dan analisis kelas konjugasi (Bab 11).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk grup berhingga G yang beraksi pada X, berlaku |G·x| | |G| ∀x ∈ X. Akibatnya, jika aksi bertransitif pada X berhingga, maka |X| | |G|.</p>
+<p>Untuk grup berhingga G yang beraksi pada X, berlaku |G·x| | |G| ∀x ∈ X. Akibatnya, jika aksi bersifat transitif pada X berhingga, maka |X| | |G|.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk mengaudit kemungkinan ukuran orbit aksi G pada X: 1) daftarkan semua pembagi positif dari |G|; 2) periksa apakah setiap ukuran orbit yang diklaim termasuk dalam daftar pembagi tersebut; 3) periksa apakah jumlah seluruh ukuran orbit = |X|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Misalkan grup G berorde 15 beraksi pada himpunan X berukuran 11. Tentukan seluruh kemungkinan ukuran orbit dan buktikan pasti ada minimal satu titik tetap. 1) Pembagi positif dari 15 adalah 1, 3, 5, dan 15. 2) Karena |X| = 11 &lt; 15, tidak mungkin ada orbit berukuran 15, sehingga tiap orbit hanya boleh berukuran 1, 3, atau 5. 3) Jika tidak ada orbit berukuran 1 (titik tetap), maka setiap orbit berukuran 3 atau 5. Persamaan 3a + 5b = 11 memiliki solusi bulat tak negatif a = 2, b = 1 (partisi 3 + 3 + 5 = 11 tanpa titik tetap). jika |X| = 7, persamaan 3a + 5b = 7 tidak punya solusi bulat tak negatif (b=0 memberi 3a=7; b=1 memberi 3a=2). Hasil akhir: Untuk |G| = 15 dan |X| = 11, ukuran orbit yang mungkin adalah kombinasi dari {1, 3, 5} berjumlah 11 (termasuk 3+3+5 tanpa titik tetap); sedangkan untuk |X| = 7, wajib ada minimal 1 titik tetap (misal 1+1+5 atau 1+3+3). Verifikasi: Cek 15 | 15 tidak dilanggar: 3 | 15, 5 | 15, 1 | 15, dan 3+3+5 = 11. Latihan: Buktikan bahwa setiap aksi grup berorde 21 pada himpunan berukuran 8 wajib memiliki sedikitnya satu titik tetap.</p>
+<p>Contoh terhitung: Misalkan grup G berorde 15 beraksi pada himpunan X berukuran 11. Tentukan seluruh kemungkinan ukuran orbit dan buktikan pasti ada minimal satu titik tetap. 1) Pembagi positif dari 15 adalah 1, 3, 5, dan 15. 2) Karena |X| = 11 &lt; 15, tidak mungkin ada orbit berukuran 15, sehingga tiap orbit hanya boleh berukuran 1, 3, atau 5. 3) Jika tidak ada orbit berukuran 1 (titik tetap), maka setiap orbit berukuran 3 atau 5. Persamaan 3a + 5b = 11 memiliki solusi bulat tak negatif a = 2, b = 1 (partisi 3 + 3 + 5 = 11 tanpa titik tetap). Jika |X| = 7, persamaan 3a + 5b = 7 tidak punya solusi bulat tak negatif (b=0 memberi 3a=7; b=1 memberi 3a=2). Hasil akhir: Untuk |G| = 15 dan |X| = 11, ukuran orbit yang mungkin adalah kombinasi dari {1, 3, 5} berjumlah 11 (termasuk 3+3+5 tanpa titik tetap); sedangkan untuk |X| = 7, wajib ada minimal 1 titik tetap (misal 1+1+5 atau 1+3+3). Verifikasi: Cek 15 | 15 tidak dilanggar: 3 | 15, 5 | 15, 1 | 15, dan 3+3+5 = 11. Latihan: Buktikan bahwa setiap aksi grup berorde 21 pada himpunan berukuran 8 wajib memiliki sedikitnya satu titik tetap.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kendala keterbagian dasar dari Orbit–Stabilizer; aturan kongruensi khusus p-group dibahas di Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 5 dengan konsekuensi aritmetika Teorema Orbit–Stabilizer yang langsung dipakai untuk analisis titik tetap di Bab 6 dan 12. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menutup Bab 5 dengan konsekuensi aritmetika Teorema Orbit–Stabilizer yang langsung dipakai untuk analisis titik tetap di Bab 6 dan 12. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -573,11 +573,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menguji kebebasan: 1) tulis g·x = x ∀x ∈ X; 2) buktikan g = e. Jika ditemukan satu g ≠ e dan satu x₀ ∈ X dengan g·x₀ = x₀, aksi tidak bebas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi grup ℤ₃ = {0, 1, 2} pada himpunan 6 titik X = {0, 1, 2, 3, 4, 5} lewat k·x = (x + 2k) mod 6. 1) Uji k·x = x, yakni x + 2k ≡ x (mod 6) ⇔ 2k ≡ 0 (mod 6). 2) Untuk k ∈ {0, 1, 2}, nilai 2k adalah 0, 2, 4 mod 6, sehingga hanya k = 0 memenuhi 2k ≡ 0 (mod 6). Hasil akhir: G_x = {0} ∀x ∈ X, jadi aksi bebas dengan 2 orbit berukuran 3: {0, 2, 4} dan {1, 3, 5}. Verifikasi: Cek k = 1 pada x = 0 memberi 2 ≠ 0, dan k = 2 memberi 4 ≠ 0; jumlah ukuran orbit 3 + 3 = 6 = |X|. Latihan: Tentukan apakah aksi rotasi grup siklik ℤ₄ pada himpunan 4 titik sudut bujur sangkar berbebas.</p>
+<p>Contoh terhitung: Tinjau aksi grup ℤ₃ = {0, 1, 2} pada himpunan 6 titik X = {0, 1, 2, 3, 4, 5} lewat k·x = (x + 2k) mod 6. 1) Uji k·x = x, yakni x + 2k ≡ x (mod 6) ⇔ 2k ≡ 0 (mod 6). 2) Untuk k ∈ {0, 1, 2}, nilai 2k adalah 0, 2, 4 mod 6, sehingga hanya k = 0 memenuhi 2k ≡ 0 (mod 6). Hasil akhir: G_x = {0} ∀x ∈ X, jadi aksi bebas dengan 2 orbit berukuran 3: {0, 2, 4} dan {1, 3, 5}. Verifikasi: Cek k = 1 pada x = 0 memberi 2 ≠ 0, dan k = 2 memberi 4 ≠ 0; jumlah ukuran orbit 3 + 3 = 6 = |X|. Latihan: Tentukan apakah aksi rotasi grup siklik ℤ₄ pada himpunan 4 titik sudut bujur sangkar bersifat bebas.</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada syarat bebas tanpa mewajibkan aksi bertransitif; penggabungan bebas dan transitif dibahas di B.</p>
+<p>Fokus pada syarat bebas tanpa mewajibkan aksi bersifat transitif; penggabungan bebas dan transitif dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan stabilizer Bab 3 dan Orbit–Stabilizer Bab 5 untuk mendefinisikan aksi bebas sebelum memadukannya dengan transitivitas di subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memanfaatkan stabilizer Bab 3 dan Orbit–Stabilizer Bab 5 untuk mendefinisikan aksi bebas sebelum memadukannya dengan transitivitas di subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -594,11 +594,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Buktikan transitivitas (satu orbit penuh G·x₀ = X). 2) Buktikan kebebasan (G_{x₀} = {e}). 3) Simpulkan |X| = |G·x₀| = |G| / |G_{x₀}| = |G|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi grup Klein V₄ = {e, a, b, c} pada himpunan 4 sudut persegi panjang X = {1, 2, 3, 4} (dengan a = (1 2)(3 4), b = (1 3)(2 4), c = (1 4)(2 3)). 1) Dari titik 1, V₄·1 = {e·1, a·1, b·1, c·1} = {1, 2, 3, 4} = X (transitif). 2) Hanya e yang memetakan 1↦1, sehingga G₁ = {e} (bebas, karena seluruh titik seorbit). Hasil akhir: Aksi V₄ pada 4 sudut persegi panjang adalah aksi reguler, dengan |X| = 4 = |V₄|. Verifikasi: Untuk pasangan x = 2 ke y = 3, satu-satunya unsur yang memetakan 2↦3 adalah c = (1 4)(2 3). Latihan: Buktikan bahwa aksi S₃ pada dirinya sendiri lewat translasi kiri berreguler, sedangkan aksinya pada {1, 2, 3} tidak reguler.</p>
+<p>Contoh terhitung: Tinjau aksi grup Klein V₄ = {e, a, b, c} pada himpunan 4 sudut persegi panjang X = {1, 2, 3, 4} (dengan a = (1 2)(3 4), b = (1 3)(2 4), c = (1 4)(2 3)). 1) Dari titik 1, V₄·1 = {e·1, a·1, b·1, c·1} = {1, 2, 3, 4} = X (transitif). 2) Hanya e yang memetakan 1↦1, sehingga G₁ = {e} (bebas, karena seluruh titik seorbit). Hasil akhir: Aksi V₄ pada 4 sudut persegi panjang adalah aksi reguler, dengan |X| = 4 = |V₄|. Verifikasi: Untuk pasangan x = 2 ke y = 3, satu-satunya unsur yang memetakan 2↦3 adalah c = (1 4)(2 3). Latihan: Buktikan bahwa aksi S₃ pada dirinya sendiri lewat translasi kiri bersifat reguler, sedangkan aksinya pada {1, 2, 3} tidak reguler.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas aksi reguler secara umum; contoh kanonik translasi kiri pada G sendiri dibahas mendalam di Bab 7.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan transitivitas Bab 4D dengan kebebasan subbab A dan menjadi fondasi Teorema Cayley di Bab 7. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1–4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menggabungkan transitivitas Bab 4D dengan kebebasan subbab A dan menjadi fondasi Teorema Cayley di Bab 7. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1–4.2; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -619,7 +619,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada titik tetap serempak oleh seluruh grup X^G; titik tetap oleh satu unsur tunggal g dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Mempersiapkan pemisahan suku |X^G| dalam persamaan kelas Bab 11C dan kongruensi p-group Bab 12B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Mempersiapkan pemisahan suku |X^G| dalam persamaan kelas Bab 11C dan kongruensi p-group Bab 12B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -636,11 +636,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada aksi permutasi: |X^g| adalah jumlah siklus berpanjang 1 (titik diam) dalam dekomposisi siklus lengkap permutasi Φ(g). Untuk matriks linear A: X^A adalah ruang eigen λ = 1 (kernel dari A − I).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Pada aksi D₄ pada himpunan X = {4 sudut, 4 sisi} (|X| = 8) persegi, hitung |X^g| untuk g = r (rotasi 90°), g = r² (rotasi 180°), dan g = s (refleksi sumbu melalui dua sudut berseberangan). 1) Rotasi 90° r memutar ke-4 sudut dalam satu siklus-4 dan ke-4 sisi dalam satu siklus-4, jadi |X^r| = 0. 2) Rotasi 180° r² menukar sudut berseberangan dan menukar sisi berseberangan, jadi |X^{r²}| = 0. 3) Refleksi s melalui sudut 1 dan 3 menetapkan sudut 1 dan 3 (2 titik tetap), menukar sudut 2↔4, dan menukar sisi {1,2}↔{3,2} serta {1,4}↔{3,4}, jadi |X^s| = 2. Hasil akhir: |X^r| = 0, |X^{r²}| = 0, dan |X^s| = 2. Verifikasi: Jika refleksi s' adalah sumbu melalui titik tengah dua sisi berseberangan, |X^{s'}| = 2 (dua sisi diam, semua sudut tertukar). Latihan: Hitung |X^g| untuk aksi S₄ pada himpunan 6 pasang tak terurut {i, j} saat g = (1 2)(3 4) dan g = (1 2 3).</p>
+<p>Contoh terhitung: Pada aksi D₃ pada himpunan X = {3 sudut, 3 sisi} (|X| = 6) segitiga sama sisi, hitung |X^g| untuk g = e, g = r (rotasi 120°), dan g = s (refleksi melalui sudut 1 dan titik tengah sisi {2, 3}). 1) Identitas e menetapkan semua 6 unsur, jadi |X^e| = 6. 2) Rotasi 120° r memutar ketiga sudut dalam satu siklus-3 dan ketiga sisi dalam satu siklus-3, jadi |X^r| = 0. 3) Refleksi s menetapkan sudut 1 dan sisi {2, 3} (2 titik tetap), serta menukar sudut 2↔3 dan sisi {1, 2}↔{1, 3}, jadi |X^s| = 2. Hasil akhir: |X^e| = 6, |X^r| = 0, dan |X^s| = 2. Verifikasi: Jumlah titik tetap di seluruh 6 unsur D₃ (e, r, r², s, rs, r²s) adalah 6 + 0 + 0 + 2 + 2 + 2 = 12. Latihan: Hitung |X^g| untuk aksi S₄ pada himpunan 6 pasang tak terurut {i, j} saat g = (1 2)(3 4) dan g = (1 2 3).</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penghitungan X^g per unsur; rata-rata |X^g| atas seluruh grup menjadi inti Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Menyediakan kuantitas utama |X^g| untuk argumen hitung ganda Rumus Burnside di Bab 13. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menyediakan kuantitas utama |X^g| untuk argumen hitung ganda Rumus Burnside di Bab 13. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -657,11 +657,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk membuktikan aksi faithful tetapi tidak bebas: 1) tunjukkan satu unsur g ≠ e dan satu titik x₀ ∈ X sehingga g·x₀ = x₀ (jadi tidak bebas); 2) tunjukkan bahwa ∀g ≠ e terdapat y ∈ X dengan g·y ≠ y (jadi kernel {e}).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi natural S₃ pada X = {1, 2, 3}. 1) Uji kebebasan: untuk x₀ = 1, stabilizer G₁ = {(), (2 3)} ≠ {()}, sebab (2 3)·1 = 1. Jadi aksi tidak bebas. 2) Uji faithfulness: ker(Φ) = G₁ ∩ G₂ ∩ G₃ = {(), (2 3)} ∩ {(), (1 3)} ∩ {(), (1 2)} = {()}. Hasil akhir: Aksi natural S₃ pada {1, 2, 3} berfaithful tetapi tidak bebas. Verifikasi: |S₃| = 6 ≠ 3 = |X| sehingga mustahil reguler maupun bebas (pada X berukuran 3, aksi bebas berorde 6 mustahil karena 6 ∤ 3). Latihan: Berikan contoh aksi grup ℤ₄ yang berfaithful tetapi tidak bebas pada himpunan berukuran 6.</p>
+<p>Contoh terhitung: Tinjau aksi natural S₃ pada X = {1, 2, 3}. 1) Uji kebebasan: untuk x₀ = 1, stabilizer G₁ = {(), (2 3)} ≠ {()}, sebab (2 3)·1 = 1. Jadi aksi tidak bebas. 2) Uji faithfulness: ker(Φ) = G₁ ∩ G₂ ∩ G₃ = {(), (2 3)} ∩ {(), (1 3)} ∩ {(), (1 2)} = {()}. Hasil akhir: Aksi natural S₃ pada {1, 2, 3} bersifat faithful tetapi tidak bebas. Verifikasi: |S₃| = 6 ≠ 3 = |X| sehingga mustahil reguler maupun bebas (pada X berukuran 3, aksi bebas berorde 6 mustahil karena 6 ∤ 3). Latihan: Berikan contoh aksi grup ℤ₄ yang bersifat faithful tetapi tidak bebas pada himpunan berukuran 6.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas pemisahan konsep faithful vs bebas; kasus ekstrem saat G_x = G (titik tetap) dibahas di F.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Bab 2D, 3E, dan 6A untuk mencegah kekeliruan logika antara kernel dan stabilizer. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menghubungkan Bab 2D, 3E, dan 6A untuk mencegah kekeliruan logika antara kernel dan stabilizer. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -678,11 +678,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rantai ekuivalensi: x ∈ X^G ⇔ (∀g ∈ G, g·x = x) ⇔ G·x = {x} (dan karena G·x ⊆ X tak kosong, ini setara |G·x| = 1) ⇔ [G : G_x] = 1 ⇔ G_x = G.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi konjugasi grup D₄ = ⟨r, s⟩ pada dirinya sendiri: g·x = gxg⁻¹. Identifikasi seluruh unsur dengan orbit singleton. 1) Hitung pusat Z(D₄) = {x ∈ D₄ | gx = xg, ∀g ∈ D₄}. Cek r dan s: sr = r³s ≠ rs, sehingga r, s ∉ Z(D₄), namun sr² = r²s dan rr² = r²r. Jadi X^{D₄} = Z(D₄) = {e, r²}. 2) Periksa stabilizer (centralizer) dan orbit untuk x = r²: C_{D₄}(r²) = D₄ (berorde 8) dan |D₄·r²| = 8/8 = 1, sehingga orbitnya {r²}. Hasil akhir: Unsur e dan r² tepat memiliki orbit singleton, stabilizer penuh D₄, dan termasuk X^{D₄}. Verifikasi: Enam unsur lain terpecah menjadi tiga orbit berukuran 2: {r, r³}, {s, r²s}, dan {rs, r³s}, dengan 1 + 1 + 2 + 2 + 2 = 8 = |D₄|. Latihan: Buktikan bahwa subgrup H ≤ G bernormal di G iff orbit H di bawah konjugasi pada himpunan subgrup adalah singleton {H}.</p>
+<p>Contoh terhitung: Tinjau aksi konjugasi grup D₄ = ⟨r, s⟩ pada dirinya sendiri: g·x = gxg⁻¹. Identifikasi seluruh unsur dengan orbit singleton. 1) Hitung pusat Z(D₄) = {x ∈ D₄ | gx = xg, ∀g ∈ D₄}. Cek r dan s: sr = r³s ≠ rs, sehingga r, s ∉ Z(D₄), namun sr² = r²s dan rr² = r²r. Jadi X^{D₄} = Z(D₄) = {e, r²}. 2) Periksa stabilizer (centralizer) dan orbit untuk x = r²: C_{D₄}(r²) = D₄ (berorde 8) dan |D₄·r²| = 8/8 = 1, sehingga orbitnya {r²}. Hasil akhir: Unsur e dan r² tepat memiliki orbit singleton, stabilizer penuh D₄, dan termasuk X^{D₄}. Verifikasi: Enam unsur lain terpecah menjadi tiga orbit berukuran 2: {r, r³}, {s, r²s}, dan {rs, r³s}, dengan 1 + 1 + 2 + 2 + 2 = 8 = |D₄|. Latihan: Buktikan bahwa subgrup H ≤ G normal di G iff orbit H di bawah konjugasi pada himpunan subgrup adalah singleton {H}.</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup klasifikasi dasar tipe aksi dan titik tetap sebelum masuk ke konstruksi besar Teorema Cayley di Bab 7.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum Bab 3–6 dan menjadi batu loncatan menuju aplikasi aksi konjugasi di Bab 9–12. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1 dan §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Merangkum Bab 3–6 dan menjadi batu loncatan menuju aplikasi aksi konjugasi di Bab 9–12. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1 dan §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -697,7 +697,7 @@
 <p><strong>Catatan:</strong> Pemetaan g·x = gx pada X = G dinamai aksi translasi kiri dan selalu memenuhi aksioma aksi grup berkat asosiatif G.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu mendefinisikan aksi translasi kiri grup pada dirinya sendiri serta membuktikan ia berreguler.</p>
+<p>Mampu mendefinisikan aksi translasi kiri grup pada dirinya sendiri serta membuktikan ia bersifat reguler.</p>
 <h4>Poin bahasan</h4>
 <p>Saat G bertindak pada X = G dengan g·x = gx, unsur identitas e·x = x dan asosiatif (gh)·x = (gh)x = g(hx) = g·(h·x) langsung terpenuhi. Bahkan aksi ini selalu transitif (karena untuk y mana pun, y = (yx⁻¹)·x) dan bebas (gx = x ⇒ g = e).</p>
 <h4>Definisi &amp; notasi</h4>
@@ -709,7 +709,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus membahas konstruksi aksi translasi kiri pada G; bukti penyematan injektif ke Sym(G) dibahas di B dan C.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan kerangka aksi reguler Bab 6B untuk membangun aksi kanonik pada grup itu sendiri. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 6.</p>
+<p>Menggunakan kerangka aksi reguler Bab 6B untuk membangun aksi kanonik pada grup itu sendiri. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Gallian (ed. 10, 2021), Bab 6.</p>
 
 </details>
 
@@ -730,7 +730,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada faithful dan struktur siklus λ_g; pernyataan lengkap Teorema Cayley dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan aksi translasi subbab A dengan Teorema Cayley di C dan teorema paritas grup berorde 2m. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 6.</p>
+<p>Menghubungkan aksi translasi subbab A dengan Teorema Cayley di C dan teorema paritas grup berorde 2m. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Gallian (ed. 10, 2021), Bab 6.</p>
 
 </details>
 
@@ -743,7 +743,7 @@
 <h4>Poin bahasan</h4>
 <p>Karena λ : G → Sym(G) adalah homomorfisme injektif, Teorema Isomorfisme Pertama memberi G ≅ λ(G) ≤ Sym(G). Secara historis, hasil ini menunjukkan teori grup abstrak dan teori grup permutasi memiliki cakupan objek identik.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Teorema Cayley: Setiap grup G isomorfik terhadap subgrup dari Sym(G). jika |G| = n, maka G isomorfik terhadap subgrup dari S_n.</p>
+<p>Teorema Cayley: Setiap grup G isomorfik terhadap subgrup dari Sym(G). Jika |G| = n, maka G isomorfik terhadap subgrup dari S_n.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Alur bukti: (1) Definisikan λ : G → Sym(G) dengan λ(g)(x) = gx; (2) Buktikan λ(g) bijektif (inversnya λ(g⁻¹)); (3) Buktikan λ homomorfisme (λ(gh) = λ(g) ∘ λ(h)); (4) Buktikan λ injektif (λ(g) = id ⇒ g = λ(g)(e) = e); (5) Simpulkan G ≅ Im(λ) ≤ Sym(G).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -751,7 +751,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pembuktian dan konstruksi baku Teorema Cayley; contoh khusus V₄ ↪ S₄ dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum subbab A–B menjadi salah satu teorema paling terkenal di aljabar abstrak dan menyiapkan studi kasus subbab D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 6.</p>
+<p>Merangkum subbab A–B menjadi salah satu teorema paling terkenal di aljabar abstrak dan menyiapkan studi kasus subbab D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Gallian (ed. 10, 2021), Bab 6.</p>
 
 </details>
 
@@ -772,7 +772,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada studi kasus C₂ × C₂ di S₄; pertanyaan apakah n = |G| adalah derajat permutasi terkecil dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Memberikan contoh konkret Teorema Cayley subbab C sekaligus memperlihatkan efisiensi vs pemborosan derajat yang dikaji di subbab E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 6.</p>
+<p>Memberikan contoh konkret Teorema Cayley subbab C sekaligus memperlihatkan efisiensi vs pemborosan derajat yang dikaji di subbab E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Gallian (ed. 10, 2021), Bab 6.</p>
 
 </details>
 
@@ -783,7 +783,7 @@
 <h4>Tujuan</h4>
 <p>Mampu mencari penyematan minimal G ↪ S_m dengan m &lt; |G| dan menentukan batas bawah m menggunakan keterbagian |G| | m!.</p>
 <h4>Poin bahasan</h4>
-<p>Meskipun S₃ berorde 6, ia sudah terbenam secara identik di S₃ (m = 3), tidak perlu ke S₆ (berorde 720). jika G punya subgrup H dengan core(H) = {e} berindeks m = [G : H], maka G terbenam di S_m. Syarat perlu dasar agar G ↪ S_m adalah |G| membagi m!.</p>
+<p>Meskipun S₃ berorde 6, ia sudah terbenam secara identik di S₃ (m = 3), tidak perlu ke S₆ (berorde 720). Jika G punya subgrup H dengan core(H) = {e} berindeks m = [G : H], maka G terbenam di S_m. Syarat perlu dasar agar G ↪ S_m adalah |G| membagi m!.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Derajat permutasi minimal μ(G) adalah bilangan asli m terkecil sehingga terdapat injeksi G ↪ S_m. Menurut Teorema Cayley, μ(G) ≤ |G|, sedangkan teorema Lagrange pada S_m memberi syarat perlu |G| | m!.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -793,7 +793,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 7 dengan analisis efisiensi penyematan; mekanisme umum aksi pada koset kiri H ≤ G dibahas di Bab 8.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi motivasi langsung bagi aksi koset dan core subgrup di Bab 8 yang menyempurnakan penyematan Cayley. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menjadi motivasi langsung bagi aksi koset dan core subgrup di Bab 8 yang menyempurnakan penyematan Cayley. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -820,13 +820,13 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konstruksi dan well-definedness aksi koset kiri; transitif dan stabilizer-nya dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Memperumum aksi translasi Bab 7 (kasus H = {e}) ke sebarang subgrup H ≤ G dan menjadi dasar analisis core di subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memperumum aksi translasi Bab 7 (kasus H = {e}) ke sebarang subgrup H ≤ G dan menjadi dasar analisis core di subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Transitivitas aksi koset</h3></summary>
-<p><strong>Catatan:</strong> Aksi G pada G/H selalu transitif, dengan stabilizer dari koset pangkal eH = subgrup H sendiri.</p>
+<p><strong>Catatan:</strong> Aksi G pada G/H selalu transitif, dengan stabilizer dari koset pangkal eH adalah subgrup H sendiri.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan ketransitifan aksi koset kiri dan menentukan stabilizer sebarang koset gH sebagai gHg⁻¹.</p>
@@ -837,11 +837,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bukti transitif: untuk c₁ = xH dan c₂ = yH, unsur g = yx⁻¹ memenuhi g·(xH) = (yx⁻¹x)H = yH. Bukti stabilizer H: g·H = H ⇔ gH = H ⇔ g ∈ H.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Pada aksi S₄ pada S₄/H dengan H = D₄ = ⟨(1 2 3 4), (2 4)⟩ (berorde 8, indeks [S₄ : H] = 3), tentukan stabilizer ketiga koset kiri dan verifikasi ketransitifannya. 1) Koset kiri H di S₄ ada 3 buah: c₁ = H, c₂ = (1 2)H, dan c₃ = (2 3)H (karena (1 3) = (1 2 3 4)(2 4)(1 4 3 2) ∈ H, sedangkan (2 3) ∉ H). 2) Stabilizer c₁ = H adalah H sendiri; stabilizer c₂ = (1 2)H adalah (1 2)H(1 2)⁻¹; dan stabilizer c₃ = (2 3)H adalah (2 3)H(2 3)⁻¹. 3) Untuk berpindah dari c₂ ke c₃, ambil g = (2 3)(1 2)⁻¹ = (2 3)(1 2) = (1 3 2), maka g·c₂ = (2 3)H = c₃. Hasil akhir: Aksi S₄ pada 3 koset H bertransitif dengan stabilizer tiap konjugat dari D₄. Verifikasi: Ketiga stabilizer (ketiga subgrup Sylow-2 di S₄) tiap berorde 8, cocok dengan 24/3 = 8. Latihan: Tunjukkan bahwa pada aksi G pada G/H, unsur g menstabilkan seluruh koset xH iff g ∈ ⋂_{x ∈ G} xHx⁻¹.</p>
+<p>Contoh terhitung: Pada aksi S₄ pada S₄/H dengan H = D₄ = ⟨(1 2 3 4), (2 4)⟩ (berorde 8, indeks [S₄ : H] = 3), tentukan stabilizer ketiga koset kiri dan verifikasi ketransitifannya. 1) Koset kiri H di S₄ ada 3 buah: c₁ = H, c₂ = (1 2)H, dan c₃ = (2 3)H (karena (1 3) = (1 2 3 4)(2 4)(1 4 3 2) ∈ H, sedangkan (2 3) ∉ H). 2) Stabilizer c₁ = H adalah H sendiri; stabilizer c₂ = (1 2)H adalah (1 2)H(1 2)⁻¹; dan stabilizer c₃ = (2 3)H adalah (2 3)H(2 3)⁻¹. 3) Untuk berpindah dari c₂ ke c₃, ambil g = (2 3)(1 2)⁻¹ = (2 3)(1 2) = (1 3 2), maka g·c₂ = (2 3)H = c₃. Hasil akhir: Aksi S₄ pada 3 koset H bersifat transitif dengan stabilizer tiap konjugat dari D₄. Verifikasi: Ketiga stabilizer (ketiga subgrup Sylow-2 di S₄) tiap berorde 8, cocok dengan 24/3 = 8. Latihan: Tunjukkan bahwa pada aksi G pada G/H, unsur g menstabilkan seluruh koset xH iff g ∈ ⋂_{x ∈ G} xHx⁻¹.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas transitivitas dan stabilizer individu tiap koset; irisan semua stabilizer koset menjadi fokus subbab C.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan subbab A dengan rumus stabilizer konjugat Bab 3C dan memunculkan definisi core subgrup di C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Mengaitkan subbab A dengan rumus stabilizer konjugat Bab 3C dan memunculkan definisi core subgrup di C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -858,11 +858,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menghitung Core_G(H): 1) bentuk representasi Φ : G → S_{[G:H]}; 2) tentukan ker(Φ) lewat pembagi [G : ker(Φ)] | [G : H]! atau dengan mengiris konjugat-konjugat H; 3) jika |G| tidak membagi [G : H]!, maka Core_G(H) wajib tak trivial (sehingga G tidak sederhana).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Gunakan aksi koset kiri dan Core_G(H) untuk membuktikan setiap grup G berorde 28 memiliki subgrup normal sejati tak trivial (tidak sederhana), bahkan bila hanya diketahui punya subgrup berindeks 4 atau 7. Misal H ≤ G berindeks 4 ([G : H] = 4, sehingga |H| = 7). 1) Aksi G pada G/H memberi homomorfisme Φ : G → S₄ dengan K = Core_G(H) = ker(Φ) ≤ H. 2) Menurut Teorema Isomorfisme Pertama, G/K ≅ Im(Φ) ≤ S₄, sehingga [G : K] | 24. Di sisi lain, [G : K] | |G| = 28. 3) Pembagi persekutuan terbesar fpb(24, 28) = 4, sehingga [G : K] membagi 4. Karena K ≤ H dan [G : H] = 4, kita peroleh [G : K] ≥ 4, yang memaksa [G : K] = 4 = [G : H]. Hasil akhir: K = H, sehingga subgrup H berorde 7 wajib normal di G! Verifikasi: Di sini H berindeks 4 di berorde 28, dan tidak ada unsur berorde 7 di S₄ (28 ∤ 24), sehingga kernel Φ tidak mungkin trivial. Latihan: Hitung Core_{S₄}(H) untuk H = D₄ (berorde 8) di S₄.</p>
+<p>Contoh terhitung: Gunakan aksi koset kiri dan Core_G(H) untuk membuktikan setiap grup G berorde 28 memiliki subgrup normal sejati tak trivial (tidak sederhana), bahkan bila hanya diketahui punya subgrup berindeks 4 atau 7. Misal H ≤ G berindeks 4 ([G : H] = 4, sehingga |H| = 7). 1) Aksi G pada G/H memberi homomorfisme Φ : G → S₄ dengan K = Core_G(H) = ker(Φ) ≤ H. 2) Menurut Teorema Isomorfisme Pertama, G/K ≅ Im(Φ) ≤ S₄, sehingga [G : K] | 24. Di sisi lain, [G : K] | |G| = 28. 3) Pembagi persekutuan terbesar fpb(24, 28) = 4, sehingga [G : K] membagi 4. Karena K ≤ H dan [G : H] = 4, kita peroleh [G : K] ≥ 4, yang memaksa [G : K] = 4 = [G : H]. Hasil akhir: K = H, sehingga subgrup H berorde 7 wajib normal di G! Verifikasi: Di sini H berindeks 4 di grup berorde 28, dan tidak ada unsur berorde 7 di S₄ (28 ∤ 24), sehingga kernel Φ tidak mungkin trivial. Latihan: Hitung Core_{S₄}(H) untuk H = D₄ (berorde 8) di S₄.</p>
 <h4>Batas Cakupan</h4>
-<p>Membahas dan aplikasi Core_G(H) untuk pembuktian non-kesederhanaan; kasus khusus saat H sendiri normal dibahas di D.</p>
+<p>Membahas perhitungan dan aplikasi Core_G(H) untuk pembuktian non-kesederhanaan; kasus khusus saat H sendiri normal dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 3E dan 8A–B menjadi salah satu alat paling tajam untuk membuktikan keberadaan subgrup normal sebelum mempelajari Teorema Sylow di Buku 16. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menyatukan Bab 3E dan 8A–B menjadi salah satu alat paling tajam untuk membuktikan keberadaan subgrup normal sebelum mempelajari Teorema Sylow di Buku 16. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -879,22 +879,22 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji dua arah: jika H ⊴ G, maka ∀x ∈ G, xHx⁻¹ = H, sehingga Core_G(H) = ⋂ xHx⁻¹ = H. jika Core_G(H) = H, maka karena Core_G(H) selalu normal di G, otomatis H ⊴ G.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Bandingkan aksi koset kiri S₃ pada S₃/N dengan N = A₃ = {(), (1 2 3), (1 3 2)} ⊴ S₃ terhadap kasus H = {(), (2 3)} di A. 1) Koset kiri A₃ hanya ada dua: c₁ = A₃ dan c₂ = (1 2)A₃. 2) Hitung permutasi oleh generator S₃: Φ((1 2 3)) = id (karena (1 2 3) ∈ A₃), dan Φ((1 2)) = (c₁ c₂). 3) Tentukan kernelnya: ker(Φ) = A₃ = Core_{S₃}(A₃), dan Im(Φ) ≅ S₃/A₃ ≅ ℤ₂. Hasil akhir: Karena A₃ normal, seluruh A₃ masuk ke kernel, berbeda dengan H = {(), (2 3)} yang ber-core trivial {()}. Verifikasi: Periksa gHg⁻¹ untuk H = {(), (2 3)}: (1 2)H(1 2)⁻¹ = {(), (1 3)}, irisannya {()} ≠ H. Latihan: Tentukan kernel dan citra aksi koset kiri D₄ pada D₄/⟨r²⟩.</p>
+<p>Contoh terhitung: Bandingkan aksi koset kiri S₃ pada S₃/N dengan N = A₃ = {(), (1 2 3), (1 3 2)} ⊴ S₃ terhadap kasus H = {(), (2 3)} di A. 1) Koset kiri A₃ hanya ada dua: c₁ = A₃ dan c₂ = (1 2)A₃. 2) Hitung permutasi oleh generator S₃: Φ((1 2 3)) = id (karena (1 2 3) ∈ A₃), dan Φ((1 2)) = (c₁ c₂). 3) Tentukan kernelnya: ker(Φ) = A₃ = Core_{S₃}(A₃), dan Im(Φ) ≅ S₃/A₃ ≅ ℤ₂. Hasil akhir: Karena A₃ normal, seluruh A₃ masuk ke kernel, berbeda dengan H = {(), (2 3)} yang memiliki core trivial {()}. Verifikasi: Periksa gHg⁻¹ untuk H = {(), (2 3)}: (1 2)H(1 2)⁻¹ = {(), (1 3)}, irisannya {()} ≠ H. Latihan: Tentukan kernel dan citra aksi koset kiri D₄ pada D₄/⟨r²⟩.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penyederhanaan aksi koset saat H normal; teorema klasifikasi aksi transitif umum dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan aksi koset umum subbab C kembali ke teori grup hasil bagi (Buku 14) dan menyiapkan teorema karakterisasi aksi transitif di subbab E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menghubungkan aksi koset umum subbab C kembali ke teori grup hasil bagi (Buku 14) dan menyiapkan teorema karakterisasi aksi transitif di subbab E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.2; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Model aksi transitif</h3></summary>
-<p><strong>Catatan:</strong> Setiap aksi transitif grup G pada himpunan X isomorfik (G-ekuivarian) dengan aksi koset kiri G pada G/G_{x₀} ∀titik pangkal x₀ ∈ X.</p>
+<p><strong>Catatan:</strong> Setiap aksi transitif grup G pada himpunan X isomorfik (G-ekuivarian) dengan aksi koset kiri G pada G/G_{x₀} untuk setiap titik pangkal x₀ ∈ X.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan semua aksi transitif G pada X dapat dimodelkan secara persis oleh G/H dengan H = G_{x₀}.</p>
 <h4>Poin bahasan</h4>
-<p>Pada Bab 5C kita melihat Ψ : G/G_{x₀} → X (karena X = G·x₀) adalah bijeksi. Lebih kuat lagi, ∀h ∈ G berlaku h·Ψ(gG_{x₀}) = h·(g·x₀) = (hg)·x₀ = Ψ((hg)G_{x₀}) = Ψ(h·(gG_{x₀})). Jadi Ψ melestarikan aksi G sepenuhnya! Inilah alasan mengapa klasifikasi aksi transitif G = klasifikasi kelas konjugasi subgrup H ≤ G.</p>
+<p>Pada Bab 5C kita melihat Ψ : G/G_{x₀} → X (karena X = G·x₀) adalah bijeksi. Lebih kuat lagi, ∀h ∈ G berlaku h·Ψ(gG_{x₀}) = h·(g·x₀) = (hg)·x₀ = Ψ((hg)G_{x₀}) = Ψ(h·(gG_{x₀})). Jadi Ψ melestarikan aksi G sepenuhnya! Inilah alasan mengapa klasifikasi aksi transitif G setara dengan klasifikasi kelas konjugasi subgrup H ≤ G.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Dua G-himpunan X dan Y dinamai isomorfik (G-ekuivarian) jika ada bijeksi f : X → Y dengan f(g·x) = g·f(x) ∀g ∈ G, x ∈ X. Untuk setiap aksi transitif G pada X dan x₀ ∈ X, berlaku X ≅ G/G_{x₀} sebagai G-himpunan.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -904,7 +904,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup kajian aksi pada himpunan luar/koset; Bab 9–12 beralih ke aksi paling fundamental di teori grup itu sendiri: aksi konjugasi.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 5 dan 8 dalam satu teorema klasifikasi dan mengantar ke studi kelas konjugasi subgrup serta unsur di Bab 9–10. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1–4.2; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menyatukan Bab 5 dan 8 dalam satu teorema klasifikasi dan mengantar ke studi kelas konjugasi subgrup serta unsur di Bab 9–10. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1–4.2; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -931,7 +931,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada aksi konjugasi pada unsur G; orbit dari aksi ini dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Memulai kajian aksi konjugasi (Bab 9–11) menggunakan aturan aksi kiri Bab 1 dan kalkulus siklus Buku 13. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Memulai kajian aksi konjugasi (Bab 9–11) menggunakan aturan aksi kiri Bab 1 dan kalkulus siklus Buku 13. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -940,19 +940,19 @@
 <p><strong>Catatan:</strong> Orbit unsur x ∈ G di bawah konjugasi dinamai kelas konjugasi dari x, yang mempartisi G menjadi himpunan unsur-unsur "sejenis".</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu menghitung kelas konjugasi seluruh unsur di berhingga (S_n dan D_n) serta memahami arti partisi kelas konjugasi.</p>
+<p>Mampu menghitung kelas konjugasi seluruh unsur di grup berhingga (S_n dan D_n) serta memahami arti partisi kelas konjugasi.</p>
 <h4>Poin bahasan</h4>
 <p>Di grup abelian, setiap kelas konjugasi hanyalah singleton {x} karena gxg⁻¹ = x. Di grup non-abelian, unsur-unsur non-pusat berkelompok ke kelas konjugasi berukuran ≥ 2. Khusus di S_n, dua permutasi saling konjugat iff keduanya memiliki tipe siklus yang sama.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Kelas konjugasi dari x ∈ G adalah Cl_G(x) = {gxg⁻¹ | g ∈ G}. Karena adalah orbit dari aksi konjugasi, kelas-kelas konjugasi berbeda saling lepas dan mempartisi G.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk mendaftarkan kelas konjugasi di grup kecil G: 1) masukkan e ke {e} (dan setiap unsur pusat ke singleton-nya); 2) ambil unsur x berikutnya dan hitung gxg⁻¹ untuk pembangkit G hingga orbitnya tertutup; 3) ulangi hingga jumlah ukuran seluruh kelas = |G|.</p>
+<p>Untuk mendaftarkan kelas konjugasi di grup kecil G: 1) masukkan e ke {e} (dan setiap unsur pusat ke singleton-nya); 2) ambil unsur x berikutnya dan hitung gxg⁻¹ untuk pembangkit G hingga orbitnya tertutup; 3) ulangi hingga jumlah ukuran seluruh kelas sama dengan |G|.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh terhitung: Tentukan seluruh kelas konjugasi di grup quaternion Q₈ = {±1, ±i, ±j, ±k}. 1) 1 dan −1 komutatif dengan semua unsur, sehingga Cl(1) = {1} dan Cl(−1) = {−1}. 2) Konjugasi i oleh j memberi jij⁻¹ = ji(−j) = (−k)(−j) = kj = −i, dan konjugasi oleh i atau −1 menjaga i tetap, jadi Cl(i) = {i, −i}. 3) Dengan simetri siklik i → j → k, diperoleh Cl(j) = {j, −j} dan Cl(k) = {k, −k}. Hasil akhir: Q₈ terpartisi menjadi 5 kelas konjugasi dengan ukuran 1, 1, 2, 2, 2 (jumlah = 8). Verifikasi: Cek k(j)k⁻¹ = kj(−k) = (−i)(−k) = ik = −j, memastikan −j ∈ Cl(j). Latihan: Tentukan partisi kelas konjugasi di S₄ beserta ukuran tiap kelas menurut tipe siklusnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas definisi dan enumerasi kelas konjugasi; rumus ukuran kelas melalui centralizer dibahas di C dan D.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan partisi orbit Bab 4C pada aksi konjugasi subbab A dan menyiapkan definisi centralizer di subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 23.</p>
+<p>Menerapkan partisi orbit Bab 4C pada aksi konjugasi subbab A dan menyiapkan definisi centralizer di subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Gallian (ed. 10, 2021), Bab 23.</p>
 
 </details>
 
@@ -969,17 +969,17 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung orde x untuk mendapat batas bawah ⟨x⟩ ≤ C_G(x). 2) Uji unsur-unsur di luar ⟨x⟩ menggunakan syarat gx = xg (atau pada S_n, gunakan permutasi yang menjaga struktur siklus x). 3) Verifikasi hasil adalah subgrup G.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Hitung centralizer C_{S₄}(σ) untuk σ = (1 2)(3 4) ∈ S₄. 1) Unsur τ ∈ S₄ komutatif dengan σ iff τστ⁻¹ = σ. Dengan aturan konjugasi siklus, τ harus memetakan himpunan pasangan {{1, 2}, {3, 4}} ke dirinya sendiri. 2) Setiap pasangan dapat dibalik di tempatnya (memberi (1 2) dan (3 4)), atau kedua pasangan dapat ditukar sekaligus (misal (1 3)(2 4)). Jumlah cara adalah 2 × 2 × 2 = 8. 3) Daftarkan ke-8 unsurnya: (), (1 2), (3 4), (1 2)(3 4), (1 3)(2 4), (1 4)(2 3), (1 3 2 4), (1 4 2 3). Hasil akhir: C_{S₄}((1 2)(3 4)) adalah subgrup berorde 8 (isomorfik D₄). Verifikasi: Cek τ = (1 3 2 4): τ(1 2)(3 4)τ⁻¹ = (3 4)(2 1) = (1 2)(3 4) = σ! Dan [S₄ : C_{S₄}(σ)] = 24/8 = 3, = jumlah permutasi bertipe (2, 2) di S₄. Latihan: Hitung C_{D₅}(r) dan C_{D₅}(s) pada grup dihedral D₅ berorde 10.</p>
+<p>Contoh terhitung: Hitung centralizer C_{S₄}(σ) untuk σ = (1 2)(3 4) ∈ S₄. 1) Unsur τ ∈ S₄ komutatif dengan σ iff τστ⁻¹ = σ. Dengan aturan konjugasi siklus, τ harus memetakan himpunan pasangan {{1, 2}, {3, 4}} ke dirinya sendiri. 2) Setiap pasangan dapat dibalik di tempatnya (memberi (1 2) dan (3 4)), atau kedua pasangan dapat ditukar sekaligus (misal (1 3)(2 4)). Jumlah cara adalah 2 × 2 × 2 = 8. 3) Daftarkan ke-8 unsurnya: (), (1 2), (3 4), (1 2)(3 4), (1 3)(2 4), (1 4)(2 3), (1 3 2 4), (1 4 2 3). Hasil akhir: C_{S₄}((1 2)(3 4)) adalah subgrup berorde 8 (isomorfik D₄). Verifikasi: Cek τ = (1 3 2 4): τ(1 2)(3 4)τ⁻¹ = (3 4)(2 1) = (1 2)(3 4) = σ! Dan [S₄ : C_{S₄}(σ)] = 24/8 = 3, yaitu jumlah permutasi bertipe (2, 2) di S₄. Latihan: Hitung C_{D₅}(r) dan C_{D₅}(s) pada grup dihedral D₅ berorde 10.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada centralizer satu unsur; penggunaan |C_G(x)| untuk menghitung ukuran kelas konjugasi dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Mengidentifikasi stabilizer aksi konjugasi dan langsung dipasangkan dengan Teorema Orbit–Stabilizer di D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Mengidentifikasi stabilizer aksi konjugasi dan langsung dipasangkan dengan Teorema Orbit–Stabilizer di D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Ukuran kelas</h3></summary>
-<p><strong>Catatan:</strong> Teorema Orbit–Stabilizer pada aksi konjugasi menyatakan ukuran kelas konjugasi x = indeks centralizer-nya: |Cl_G(x)| = [G : C_G(x)].</p>
+<p><strong>Catatan:</strong> Teorema Orbit–Stabilizer pada aksi konjugasi menyatakan ukuran kelas konjugasi x sama dengan indeks centralizer-nya: |Cl_G(x)| = [G : C_G(x)].</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menggunakan rumus |Cl_G(x)| = |G| / |C_G(x)| untuk menghitung ukuran kelas konjugasi maupun mendeteksi ukuran centralizer.</p>
@@ -994,7 +994,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas rumus indeks centralizer dan pemecahan kelas pada subgrup seperti A_n; invarian orde di bawah konjugasi dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Bab 5D ke aksi konjugasi dan langsung menyuplai suku-suku ukuran kelas untuk persamaan kelas di Bab 11C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menerapkan Bab 5D ke aksi konjugasi dan langsung menyuplai suku-suku ukuran kelas untuk persamaan kelas di Bab 11C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1007,7 +1007,7 @@
 <h4>Poin bahasan</h4>
 <p>Karena konjugasi i_g(x) = gxg⁻¹ adalah automorfisme grup, berlaku (gxg⁻¹)^k = g(x^k)g⁻¹ ∀k ∈ ℤ. Jadi (gxg⁻¹)^k = e ⇔ x^k = e, yang memaksa ord(gxg⁻¹) = ord(x). Trik cepat: ab dan ba selalu saling konjugat karena ba = b(ab)b⁻¹, sehingga ord(ab) = ord(ba)!</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika y ∈ Cl_G(x), maka ord(y) = ord(x). ab dan ba = b(ab)b⁻¹ selalu sekelas konjugasi dan berorde sama.</p>
+<p>Jika y ∈ Cl_G(x), maka ord(y) = ord(x). Unsur ab dan ba = b(ab)b⁻¹ selalu sekelas konjugasi dan berorde sama.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bukti cepat: (gxg⁻¹)^k = gx^kg⁻¹ = e ⇔ x^k = g⁻¹eg = e. Aplikasi cepat: untuk memisahkan kelas konjugasi, kelompokkan dahulu unsur-unsur berdasarkan ordenya; unsur berbeda orde tak pernah sekelas konjugat.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1015,7 +1015,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 9 dengan invarian orde pada konjugasi unsur; Bab 10 beralih ke aksi konjugasi pada himpunan subgrup.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi analisis kelas konjugasi unsur sebelum memindahkan aksi konjugasi ke tingkat subgrup di Bab 10. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 23.</p>
+<p>Melengkapi analisis kelas konjugasi unsur sebelum memindahkan aksi konjugasi ke tingkat subgrup di Bab 10. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Gallian (ed. 10, 2021), Bab 23.</p>
 
 </details>
 
@@ -1042,7 +1042,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi aksi konjugasi subgrup dan contoh konjugat; stabilizer dari aksi ini dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Mengangkat aksi konjugasi Bab 9 dari unsur ke himpunan bagian Sub(G) dan menyiapkan definisi normalizer di subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Mengangkat aksi konjugasi Bab 9 dari unsur ke himpunan bagian Sub(G) dan menyiapkan definisi normalizer di subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1059,22 +1059,22 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk mencari N_G(H): 1) catat bahwa H ≤ N_G(H) sehingga |H| | |N_G(H)| | |G|; 2) uji unsur g di luar H (atau pembangkit koset) dengan memeriksa apakah setiap pembangkit H tetap berada di H saat dikonjugasi oleh g.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Hitung normalizer N_{D₄}(H) untuk H = ⟨s⟩ = {e, s} ≤ D₄ (berorde 8). 1) Karena H ≤ N_{D₄}(H), orde N_{D₄}(H) harus kelipatan 2 pembagi 8, yaitu 2, 4, atau 8. 2) Uji konjugasi s oleh r, r², dan rs: rsr⁻¹ = r²s ∉ H, sehingga r ∉ N_{D₄}(H); r²sr⁻² = s ∈ H, sehingga r² ∈ N_{D₄}(H); dan (rs)s(rs)⁻¹ = rsr⁻¹ = r²s ∉ H. 3) Karena r² ∈ N_{D₄}(H) dan s ∈ H, subgrup ⟨r², s⟩ = {e, r², s, r²s} berorde 4 termuat di N_{D₄}(H); dan karena N_{D₄}(H) ≠ D₄ (sebab r ∉ N_{D₄}(H)), ordenya tepat 4. Hasil akhir: N_{D₄}(⟨s⟩) = {e, r², s, r²s} ≅ V₄ berorde 4. Verifikasi: Cek (r²s)s(r²s)⁻¹ = r²s ∈ H (tepatnya, (r²s)s(r²s)⁻¹ = r²sss r² = r²s r² = r⁴s = s ∈ H!). Latihan: Hitung N_{S₄}(H) untuk H = ⟨(1 2 3 4)⟩ ≤ S₄.</p>
+<p>Contoh terhitung: Hitung normalizer N_{D₄}(H) untuk H = ⟨s⟩ = {e, s} ≤ D₄ (berorde 8). 1) Karena H ≤ N_{D₄}(H), orde N_{D₄}(H) harus kelipatan 2 pembagi 8, yaitu 2, 4, atau 8. 2) Uji konjugasi s oleh r, r², dan rs: rsr⁻¹ = r²s ∉ H, sehingga r ∉ N_{D₄}(H); r²sr⁻² = s ∈ H, sehingga r² ∈ N_{D₄}(H); dan (rs)s(rs)⁻¹ = rsr⁻¹ = r²s ∉ H. 3) Karena r² ∈ N_{D₄}(H) dan s ∈ H, subgrup ⟨r², s⟩ = {e, r², s, r²s} berorde 4 termuat di N_{D₄}(H); dan karena N_{D₄}(H) ≠ D₄ (sebab r ∉ N_{D₄}(H)), ordenya tepat 4. Hasil akhir: N_{D₄}(⟨s⟩) = {e, r², s, r²s} ≅ V₄ berorde 4. Verifikasi: Cek (r²s)s(r²s)⁻¹ = r²s³r² = r²sr² = r⁴s = s ∈ H. Latihan: Hitung N_{S₄}(H) untuk H = ⟨(1 2 3 4)⟩ ≤ S₄.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas definisi dan perhitungan N_G(H); penghitungan jumlah konjugat H lewat indeks N_G(H) dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan aksi konjugasi subbab A dengan konsep stabilizer Bab 3 dan membuka rumus jumlah konjugat di subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menghubungkan aksi konjugasi subbab A dengan konsep stabilizer Bab 3 dan membuka rumus jumlah konjugat di subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Ukuran orbit subgroup</h3></summary>
-<p><strong>Catatan:</strong> Jumlah subgrup berbeda di G yang konjugat dengan H = indeks normalizer-nya: |{gHg⁻¹ | g ∈ G}| = [G : N_G(H)].</p>
+<p><strong>Catatan:</strong> Jumlah subgrup berbeda di G yang konjugat dengan H sama dengan indeks normalizer-nya: |{gHg⁻¹ | g ∈ G}| = [G : N_G(H)].</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menerapkan Teorema Orbit–Stabilizer pada aksi konjugasi subgrup untuk menghitung jumlah konjugat H serta membatasi jumlah subgrup Sylow.</p>
 <h4>Poin bahasan</h4>
-<p>Karena N_G(H) adalah stabilizer H pada aksi Sub(G), jumlah subgrup yang konjugat dengan H = [G : N_G(H)], yang wajib membagi [G : H] karena H ≤ N_G(H) ≤ G. Fakta bahwa jumlah subgrup konjugat selalu membagi [G : H] menjadi tulang punggung pembuktian Teorema Sylow di Buku 16.</p>
+<p>Karena N_G(H) adalah stabilizer H pada aksi Sub(G), jumlah subgrup yang konjugat dengan H adalah [G : N_G(H)], yang wajib membagi [G : H] karena H ≤ N_G(H) ≤ G. Fakta bahwa jumlah subgrup konjugat selalu membagi [G : H] menjadi tulang punggung pembuktian Teorema Sylow di Buku 16.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Jumlah subgrup konjugat dari H dalam G adalah |Orb_G(H)| = [G : N_G(H)], yang membagi [G : H] = |G| / |H|.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1084,7 +1084,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas jumlah konjugat subgrup secara umum; kondisi khusus saat jumlah konjugatnya tepat 1 dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Bab 5D ke aksi subbab A–B dan langsung menyiapkan jembatan menuju Teorema Sylow (Buku 16). Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menerapkan Bab 5D ke aksi subbab A–B dan langsung menyiapkan jembatan menuju Teorema Sylow (Buku 16). Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1105,7 +1105,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada ekuivalensi normalitas dengan normalizer penuh; perbandingan dengan centralizer subgrup dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 6F dengan subbab B–C dan menjadi alat pembuktian normalitas langsung di luar Teorema Indeks 2. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menggabungkan Bab 6F dengan subbab B–C dan menjadi alat pembuktian normalitas langsung di luar Teorema Indeks 2. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1122,11 +1122,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung N_G(H) dan C_G(H). 2) Hitung |Aut(H)| dan gunakan fakta bahwa [N_G(H) : C_G(H)] membagi |Aut(H)|. 3) Jika |G| dan |Aut(H)| relatif prima, simpulkan N_G(H) = C_G(H).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Terapkan Teorema N/C pada H = ⟨(1 2 3)⟩ ≤ S₃. 1) Karena H ⊴ S₃, diperoleh N_{S₃}(H) = S₃ (berorde 6). 2) Hitung C_{S₃}(H): unsur yang komutatif dengan (1 2 3) hanyalah H sendiri (berorde 3), sebab (1 2)(1 2 3)(1 2) = (1 3 2) ≠ (1 2 3). Jadi C_{S₃}(H) = H berorde 3. 3) Hitung hasil bagi N_{S₃}(H)/C_{S₃}(H) = S₃/H berorde 6/3 = 2. Di sisi lain, Aut(ℤ₃) ≅ ℤ₃× ≅ ℤ₂ berorde 2. Hasil akhir: N_{S₃}(H)/C_{S₃}(H) ≅ Aut(H) ≅ ℤ₂, memperlihatkan C_G(H) sejati lebih kecil daripada N_G(H) meskipun keduanya subgrup normal dari N_G(H). Verifikasi: Aksi (1 2) memetakan (1 2 3) ↦ (1 3 2) = (1 2 3)⁻¹, yaitu automorfisme inversi di Aut(ℤ₃). Latihan: Gunakan Teorema N/C untuk membuktikan setiap grup berorde 15 (memuat subgrup normal berorde 5 dan 3) bersiklik, karena fpb(15, |Aut(ℤ₅)|) = fpb(15, 4) = 1 dan fpb(15, |Aut(ℤ₃)|) = 1.</p>
+<p>Contoh terhitung: Terapkan Teorema N/C pada H = ⟨(1 2 3)⟩ ≤ S₃. 1) Karena H ⊴ S₃, diperoleh N_{S₃}(H) = S₃ (berorde 6). 2) Hitung C_{S₃}(H): unsur yang komutatif dengan (1 2 3) hanyalah H sendiri (berorde 3), sebab (1 2)(1 2 3)(1 2) = (1 3 2) ≠ (1 2 3). Jadi C_{S₃}(H) = H berorde 3. 3) Hitung hasil bagi N_{S₃}(H)/C_{S₃}(H) = S₃/H berorde 6/3 = 2. Di sisi lain, Aut(ℤ₃) ≅ ℤ₃× ≅ ℤ₂ berorde 2. Hasil akhir: N_{S₃}(H)/C_{S₃}(H) ≅ Aut(H) ≅ ℤ₂, memperlihatkan C_G(H) sejati lebih kecil daripada N_G(H) meskipun keduanya subgrup normal dari N_G(H). Verifikasi: Aksi (1 2) memetakan (1 2 3) ↦ (1 3 2) = (1 2 3)⁻¹, yaitu automorfisme inversi di Aut(ℤ₃). Latihan: Gunakan Teorema N/C untuk membuktikan setiap grup berorde 15 (memuat subgrup normal berorde 5 dan 3) bersifat siklik, karena fpb(15, |Aut(ℤ₅)|) = fpb(15, 4) = 1 dan fpb(15, |Aut(ℤ₃)|) = 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 10 dengan Teorema N/C; implikasinya pada pusat dan persamaan kelas dibahas di Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Menggeneralisasi perbedaan stabilizer titik demi titik vs himpunan (Bab 3D) ke tingkat subgrup dan menyiapkan alat ampuh klasifikasi grup. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.4 (Teorema N/C pada §4.4); Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menggeneralisasi perbedaan stabilizer titik demi titik vs himpunan (Bab 3D) ke tingkat subgrup dan menyiapkan alat ampuh klasifikasi grup. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.4 (Teorema N/C pada §4.4); Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1137,7 +1137,7 @@
 
 <details>
 <summary><h3>A. Pusat grup</h3></summary>
-<p><strong>Catatan:</strong> Pusat grup Z(G) adalah himpunan unsur yang komutatif dengan setiap unsur G, yang = himpunan titik tetap aksi konjugasi.</p>
+<p><strong>Catatan:</strong> Pusat grup Z(G) adalah himpunan unsur yang komutatif dengan setiap unsur G, yang merupakan himpunan titik tetap aksi konjugasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mendefinisikan pusat Z(G), menghubungkannya dengan centralizer dan kelas konjugasi singleton, serta menghitung Z(G) pada grup konkret.</p>
@@ -1152,7 +1152,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi dan perhitungan Z(G); pembuktian normalitas Z(G) serta hasil baginya dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan titik tetap global Bab 6C dengan aksi konjugasi Bab 9 dan menyiapkan normalitas Z(G) di subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.2 dan §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menghubungkan titik tetap global Bab 6C dengan aksi konjugasi Bab 9 dan menyiapkan normalitas Z(G) di subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.2 dan §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1163,7 +1163,7 @@
 <h4>Tujuan</h4>
 <p>Mampu membuktikan Z(G) ⊴ G lewat kernel aksi konjugasi serta menerapkan kriteria G/Z(G) siklik ⇒ G abelian.</p>
 <h4>Poin bahasan</h4>
-<p>Aksi konjugasi Φ : G → Aut(G) mengirimkan g ke automorfisme dalam i_g(x) = gxg⁻¹. Kernelnya adalah {g ∈ G | gxg⁻¹ = x, ∀x ∈ G} = Z(G), sehingga Z(G) ⊴ G dan G/Z(G) ≅ Inn(G). jika G/Z(G) siklik, maka setiap unsur berbentuk g_0^k z saling komutatif sehingga G wajib abelian!</p>
+<p>Aksi konjugasi Φ : G → Aut(G) mengirimkan g ke automorfisme dalam i_g(x) = gxg⁻¹. Kernelnya adalah {g ∈ G | gxg⁻¹ = x, ∀x ∈ G} = Z(G), sehingga Z(G) ⊴ G dan G/Z(G) ≅ Inn(G). Jika G/Z(G) siklik, maka setiap unsur berbentuk g_0^k z saling komutatif sehingga G wajib abelian!</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Z(G) ⊴ G, dengan G/Z(G) ≅ Inn(G) ≤ Aut(G). Jika G/Z(G) siklik, maka G abelian (sehingga Z(G) = G dan G/Z(G) trivial).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1173,7 +1173,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas normalitas Z(G) dan G/Z(G); persamaan partisi ukuran seluruh kelas konjugasi dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan kernel aksi Bab 2C pada aksi konjugasi Bab 9A dan menjadi batu loncatan menuju persamaan kelas di subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menggunakan kernel aksi Bab 2C pada aksi konjugasi Bab 9A dan menjadi batu loncatan menuju persamaan kelas di subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1194,7 +1194,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas formulasi dan penyusunan Persamaan Kelas umum; contoh detail S₃ dibahas di subbab D dan aplikasi p-group di Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 4C (partisi orbit), Bab 9D (ukuran kelas), dan subbab A–B menjadi persamaan paling fundamental untuk grup berhingga. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menggabungkan Bab 4C (partisi orbit), Bab 9D (ukuran kelas), dan subbab A–B menjadi persamaan paling fundamental untuk grup berhingga. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1215,7 +1215,7 @@
 <h4>Batas Cakupan</h4>
 <p>Studi kasus tuntas S₃; pembatasan interpretasi keliru tentang pusat trivial dan kesederhanaan grup dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Memberikan ilustrasi paling transparan dari Persamaan Kelas subbab C dan cara membacanya untuk mendeteksi subgrup normal. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 23.</p>
+<p>Memberikan ilustrasi paling transparan dari Persamaan Kelas subbab C dan cara membacanya untuk mendeteksi subgrup normal. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Gallian (ed. 10, 2021), Bab 23.</p>
 
 </details>
 
@@ -1236,7 +1236,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 11 dengan pagar logika tentang pusat dan kesederhanaan; Bab 12 menerapkan persamaan kelas ke p-group.</p>
 <h4>Keterkaitan</h4>
-<p>Memanfaatkan hasil subbab C–D untuk meluruskan kekeliruan logika sebelum masuk ke teorema-teorema p-group di Bab 12. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Memanfaatkan hasil subbab C–D untuk meluruskan kekeliruan logika sebelum masuk ke teorema-teorema p-group di Bab 12. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1259,11 +1259,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pastikan |G| = p^n. 2) Bagi semua orbit X menjadi dua kelompok: orbit berukuran 1 (yang membentuk X^G) dan orbit berukuran p^{k_i} dengan k_i ≥ 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi 2-group D₄ (orde 2³ = 8) pada himpunan 6 sisi kubus atau lebih sederhana pada himpunan X = {6 subhimpunan berisi 2 dari {1, 2, 3, 4}} lewat aksi D₄ ≤ S₄ (r = (1 2 3 4), s = (2 4)). 1) Hitung orbit {1, 2}: r mengirim {1, 2}→{2, 3}→{3, 4}→{4, 1}, dan s mempertahankan himpunan 4 sisi persegi ini, sehingga Orb({1, 2}) berukuran 4 = 2². 2) Hitung orbit {1, 3} (diagonal): r mengirim {1, 3}→{2, 4}→{1, 3}, dan s menjaga {1, 3} tetap, sehingga Orb({1, 3}) = {{1, 3}, {2, 4}} berukuran 2 = 2¹. Hasil akhir: Ukuran orbitnya adalah 4 dan 2 (keduanya kelipatan p = 2; jumlah = 6). Verifikasi: Masing-masing pembagi 8, dan |X| = 6 ≡ 0 (mod 2) sehingga titik tetap global memang 0 ≡ 0 (mod 2). Latihan: Untuk aksi ℤ₉ (orde 3²) pada himpunan berukuran 10, buktikan mengapa aksi tersebut wajib memiliki sedikitnya satu titik tetap.</p>
+<p>Contoh terhitung: Tinjau aksi 3-group ℤ₉ (orde 3² = 9) pada himpunan 12 unsur X = {0, 1, ..., 8, a, b, c}, di mana pembangkit 1 ∈ ℤ₉ bertindak sebagai permutasi (0 1 2 3 4 5 6 7 8)(a b c). 1) Untuk x = 0, iterasi 1·0 = 1, 2·0 = 2, ..., 8·0 = 8 menghasilkan orbit pertama berukuran 9 = 3² (stabilizer {0}). 2) Untuk x = a, iterasi 1·a = b, 2·a = c, 3·a = a menghasilkan orbit kedua {a, b, c} berukuran 3 = 3¹ (stabilizer 3ℤ₉ = {0, 3, 6}). Hasil akhir: Ukuran orbitnya adalah 9 dan 3 (keduanya kelipatan p = 3; jumlah = 12). Verifikasi: Masing-masing membagi 9, dan |X| = 12 ≡ 0 (mod 3) cocok dengan |X^G| = 0 ≡ 0 (mod 3). Latihan: Untuk aksi ℤ₉ (orde 3²) pada himpunan berukuran 10, buktikan mengapa aksi tersebut wajib memiliki sedikitnya satu titik tetap.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada ukuran tiap orbit p-group; rumus kongruensi global |X| ≡ |X^G| (mod p) dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan keterbagian orbit Bab 5E khusus untuk |G| = p^n dan langsung memberi kongruensi titik tetap di subbab B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menerapkan keterbagian orbit Bab 5E khusus untuk |G| = p^n dan langsung memberi kongruensi titik tetap di subbab B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1284,7 +1284,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas teorema kongruensi umum |X^G| ≡ |X| (mod p); penerapannya pada aksi konjugasi p-group dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan subbab A dengan partisi orbit Bab 4C untuk menciptakan alat bukti paling ringkas bagi pusat p-group di subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menggabungkan subbab A dengan partisi orbit Bab 4C untuk menciptakan alat bukti paling ringkas bagi pusat p-group di subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1305,13 +1305,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan Z(G) ≠ {e} untuk p^n; implikasi khusus untuk n = 2 (grup berorde p²) dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Puncak penerapan Persamaan Kelas (Bab 11C) bersama kongruensi titik tetap (subbab B), yang langsung mengklasifikasikan grup orde p² di subbab D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Puncak penerapan Persamaan Kelas (Bab 11C) bersama kongruensi titik tetap (subbab B), yang langsung mengklasifikasikan grup orde p² di subbab D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Grup orde p² abelian</h3></summary>
-<p><strong>Catatan:</strong> Setiap grup G berorde p² (p prima) pasti berabelian, dan isomorfik dengan ℤ_{p²} atau ℤ_p × ℤ_p.</p>
+<p><strong>Catatan:</strong> Setiap grup G berorde p² (p prima) pasti bersifat abelian, dan isomorfik dengan ℤ_{p²} atau ℤ_p × ℤ_p.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan setiap grup berorde p² adalah abelian dengan memadukan Teorema Pusat p-group dan kriteria G/Z(G) siklik.</p>
@@ -1326,7 +1326,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan abelian bagi orde p²; keterbatasan metode aksi saja untuk orde p³ dan klasifikasi penuh dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menyelesaikan klasifikasi p² sebagai kulminasi Bab 11–12 sebelum memperjelas batas kekuatan metode aksi grup di subbab E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 23.</p>
+<p>Menyelesaikan klasifikasi p² sebagai kulminasi Bab 11–12 sebelum memperjelas batas kekuatan metode aksi grup di subbab E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Gallian (ed. 10, 2021), Bab 23.</p>
 
 </details>
 
@@ -1335,7 +1335,7 @@
 <p><strong>Catatan:</strong> Meski aksi p-group menjamin Z(G) ≠ {e} dan keabelianan orde p², aksi semata tidak memadai untuk mengklasifikasikan semua grup orde p³ atau orde komposit tanpa Teorema Sylow dan produk semilangsung.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu mengenali batas informasi diberikan persamaan kelas dan aksi grup dibandingkan klasifikasi struktural lengkap di Buku 16.</p>
+<p>Mampu mengenali batas informasi yang diberikan persamaan kelas dan aksi grup dibandingkan klasifikasi struktural lengkap di Buku 16.</p>
 <h4>Poin bahasan</h4>
 <p>Dua grup non-isomorfik dapat memiliki persamaan kelas identik! Contoh klasiknya adalah D₄ dan Q₈: keduanya berorde 8, non-abelian, pusat berorde 2, dan memiliki persamaan kelas identik 8 = 1 + 1 + 2 + 2 + 2. Untuk membedakan keduanya atau mengklasifikasikan orde p³ (ada 5 grup: 3 abelian + 2 non-abelian), kita memerlukan orde unsur, subgrup Sylow, dan konstruksi ekstensi/produk semilangsung.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1347,7 +1347,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup kajian konjugasi dan p-group (Bab 9–12); klasifikasi grup abelian hingga dan Teorema Sylow dibahas tuntas di Buku 16.</p>
 <h4>Keterkaitan</h4>
-<p>Menetapkan batas tegas terhadap Buku 16 sekaligus menutup paruh pertama buku sebelum beralih ke kombinatorika pencacahan orbit (Rumus Burnside) di Bab 13–18. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.2.</p>
+<p>Menetapkan batas tegas terhadap Buku 16 sekaligus menutup paruh pertama buku sebelum beralih ke kombinatorika pencacahan orbit (Rumus Burnside) di Bab 13–18. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.3; Judson (2024), §14.2.</p>
 
 </details>
 
@@ -1374,7 +1374,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pendefinisian himpunan pasangan S; penjumlahan menurut baris G dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Membuka rangkaian bukti Rumus Burnside (subbab A–E) dengan menggabungkan konsep X^g (Bab 6D) dan G_x (Bab 3A). Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Membuka rangkaian bukti Rumus Burnside (subbab A–E) dengan menggabungkan konsep X^g (Bab 6D) dan G_x (Bab 3A). Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1385,7 +1385,7 @@
 <h4>Tujuan</h4>
 <p>Mampu merumuskan |S| = ∑_{g ∈ G} |X^g| dan menghitungnya secara efisien dengan mengelompokkan unsur G berdasarkan kelas konjugasi atau tipe simetri.</p>
 <h4>Poin bahasan</h4>
-<p>Pada tabel tetap, jumlah entri 1 di baris g = jumlah titik di X yang ditetapkan oleh g, yaitu |X^g| = |Fix(g)|. Karena dua unsur yang saling konjugat memiliki jumlah titik tetap yang sama (Bab 6D), kita cukup menghitung |X^g| satu kali ∀kelas konjugasi lalu mengalikan dengan ukuran kelasnya.</p>
+<p>Pada tabel tetap, jumlah entri 1 di baris g sama dengan jumlah titik di X yang ditetapkan oleh g, yaitu |X^g| = |Fix(g)|. Karena dua unsur yang saling konjugat memiliki jumlah titik tetap yang sama (Bab 6D), kita cukup menghitung |X^g| satu kali untuk setiap kelas konjugasi lalu mengalikan dengan ukuran kelasnya.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>|S| = ∑_{g ∈ G} |X^g|, dengan X^g = {x ∈ X | g·x = x}.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1395,7 +1395,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas sisi pertama hitung ganda (penjumlahan atas g ∈ G); sisi kedua (penjumlahan atas x ∈ X) dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan |X^g| dari Bab 6D untuk menyusun ruas kanan Rumus Burnside dan dipasangkan dengan subbab C. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menggunakan |X^g| dari Bab 6D untuk menyusun ruas kanan Rumus Burnside dan dipasangkan dengan subbab C. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1412,11 +1412,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk mengevaluasi ∑_{x ∈ X} |G_x|: hitung |G_x| tiap titik x ∈ X (atau kelompokkan titik-titik yang seorbit karena |G_x| konstan pada setiap orbit) lalu jumlahkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Hitung ∑_{x ∈ X} |G_x| untuk aksi D₄ pada X = {4 sudut, 4 sisi} persegi dari subbab B, dan cocokkan dengan hasil |S| = 16. 1) Untuk setiap dari ke-4 sudut persegi, penstabilnya di D₄ terdiri dari e dan 1 refleksi diagonal yang melewatinya, jadi |G_{sudut}| = 2. 2) Untuk setiap dari ke-4 sisi persegi, penstabilnya di D₄ terdiri dari e dan 1 refleksi sumbu tengah sisi yang memotongnya tegak lurus, jadi |G_{sisi}| = 2. 3) Jumlahkan atas ke-8 elemen X: 4(2) + 4(2) = 8 + 8 = 16. Hasil akhir: ∑_{x ∈ X} |G_x| = 16, = ∑_{g ∈ D₄} |X^g| = 16 dari subbab B. Verifikasi: Setiap sudut punya orbit 4 dan stabilizer 2 (4 × 2 = 8 = |D₄|), dan setiap sisi punya orbit 4 dan stabilizer 2. Latihan: Hitung ∑_{x ∈ X} |G_x| untuk aksi ℤ₄ pada {0, 1, 2, 3} × {0, 1} dengan k·(a, b) = ((a + k) mod 4, b).</p>
+<p>Contoh terhitung: Hitung ∑_{x ∈ X} |G_x| untuk aksi D₄ pada X = {4 sudut, 4 sisi} persegi dari subbab B, dan cocokkan dengan hasil |S| = 16. 1) Untuk setiap dari ke-4 sudut persegi, penstabilnya di D₄ terdiri dari e dan 1 refleksi diagonal yang melewatinya, jadi |G_{sudut}| = 2. 2) Untuk setiap dari ke-4 sisi persegi, penstabilnya di D₄ terdiri dari e dan 1 refleksi sumbu tengah sisi yang memotongnya tegak lurus, jadi |G_{sisi}| = 2. 3) Jumlahkan atas ke-8 elemen X: 4(2) + 4(2) = 8 + 8 = 16. Hasil akhir: ∑_{x ∈ X} |G_x| = 16, sama dengan ∑_{g ∈ D₄} |X^g| = 16 dari subbab B. Verifikasi: Setiap sudut punya orbit 4 dan stabilizer 2 (4 × 2 = 8 = |D₄|), dan setiap sisi punya orbit 4 dan stabilizer 2. Latihan: Hitung ∑_{x ∈ X} |G_x| untuk aksi ℤ₄ pada {0, 1, 2, 3} × {0, 1} dengan k·(a, b) = ((a + k) mod 4, b).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas sisi kedua hitung ganda (penjumlahan atas x ∈ X); penyederhanaan penjumlahan atas tiap orbit dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi subbab B dan menyiapkan langkah krusial pengelompokan per orbit di subbab D. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Melengkapi subbab B dan menyiapkan langkah krusial pengelompokan per orbit di subbab D. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1425,7 +1425,7 @@
 <p><strong>Catatan:</strong> Pada penjumlahan ∑_{x ∈ X} |G_x|, setiap orbit O = G·x₀ menyumbang total konstanta yang selalu = |G|, tidak peduli seberapa besar atau kecil orbit tersebut.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mampu membuktikan ∑_{x ∈ O} |G_x| = |G| ∀orbit O dan menjelaskan mengapa orbit besar maupun kecil berbobot sama.</p>
+<p>Mampu membuktikan ∑_{x ∈ O} |G_x| = |G| untuk setiap orbit O dan menjelaskan mengapa orbit besar maupun kecil berbobot sama.</p>
 <h4>Poin bahasan</h4>
 <p>Inilah keajaiban Teorema Orbit–Stabilizer: dalam satu orbit O, setiap titik x ∈ O memiliki stabilizer berorde sama |G_x| = |G| / |O|. Karena ada |O| titik di O, jumlahnya adalah ∑_{x ∈ O} |G_x| = |O| · (|G| / |O|) = |G|! Jadi, ∑_{x ∈ X} |G_x| = (jumlah orbit) · |G|.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1437,7 +1437,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan invarian bobot |G| per orbit; penyusunan rumus final Burnside dan aplikasinya dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menggunakan Teorema Orbit–Stabilizer (Bab 5D) untuk menjembatani subbab C langsung ke Rumus Burnside di E. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menggunakan Teorema Orbit–Stabilizer (Bab 5D) untuk menjembatani subbab C langsung ke Rumus Burnside di E. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1458,7 +1458,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup pembuktian dan aplikasi dasar Rumus Burnside; generalisasi sistematis ke aksi pada fungsi dan pewarnaan dibahas di Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Puncak Bab 13 dan mesin utama pencacahan kombinatorika simetri di Bab 14–18. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Puncak Bab 13 dan mesin utama pencacahan kombinatorika simetri di Bab 14–18. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1481,32 +1481,32 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Identifikasi titik asal g⁻¹·a. 2) Ambil nilai warna f(g⁻¹·a) untuk menentukan warna titik a setelah transformasi g. 3) Verifikasi pada dua unsur tak komutatif bahwa (gh)·f = g·(h·f).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Misalkan G = S₃ beraksi natural pada A = {1, 2, 3} dan C = {M, B, H} (Merah, Biru, Hijau). Ambil fungsi pewarnaan f dengan f(1)=M, f(2)=B, f(3)=H, serta g = (1 2) dan h = (1 2 3). Hitung ((gh)·f) dan bandingkan dengan g·(h·f). 1) Hitung gh = (1 2)(1 2 3) = (2 3), sehingga (gh)⁻¹ = (2 3). Maka ((gh)·f)(1) = f(1) = M, ((gh)·f)(2) = f(3) = H, ((gh)·f)(3) = f(2) = B. 2) Hitung dahulu h·f (dengan h⁻¹ = (1 3 2)): (h·f)(1) = f(3) = H, (h·f)(2) = f(1) = M, (h·f)(3) = f(2) = B. 3) Terapkan g = (1 2) (g⁻¹ = (1 2)) pada h·f: (g·(h·f))(1) = (h·f)(2) = M; (g·(h·f))(2) = (h·f)(1) = H; (g·(h·f))(3) = (h·f)(3) = B. Hasil akhir: ((gh)·f) = (M, H, B) = g·(h·f). Verifikasi: Jika keliru memakai f(g·a), untuk h = (1 2 3) dan g = (1 2), evaluasi di a = 1 memberi f((gh)·1) = f(1) = M, sedangkan (h·f)(g·1) = (h·f)(2) = f(h·2) = f(3) = H ≠ M! Latihan: Buktikan bahwa jika G abelian, maka f(g·a) kebetulan memenuhi aksioma aksi kiri tetapi membalik arah rotasi fisik.</p>
+<p>Contoh terhitung: Misalkan G = S₃ beraksi natural pada A = {1, 2, 3} dan C = {M, B, H} (Merah, Biru, Hijau). Ambil fungsi pewarnaan f dengan f(1)=M, f(2)=B, f(3)=H, serta g = (1 2) dan h = (1 2 3). Hitung ((gh)·f) dan bandingkan dengan g·(h·f). 1) Hitung gh = (1 2)(1 2 3) = (2 3), sehingga (gh)⁻¹ = (2 3). Maka ((gh)·f)(1) = f(1) = M, ((gh)·f)(2) = f(3) = H, ((gh)·f)(3) = f(2) = B. 2) Hitung dahulu h·f (dengan h⁻¹ = (1 3 2)): (h·f)(1) = f(3) = H, (h·f)(2) = f(1) = M, (h·f)(3) = f(2) = B. 3) Terapkan g = (1 2) (g⁻¹ = (1 2)) pada h·f: (g·(h·f))(1) = (h·f)(2) = M; (g·(h·f))(2) = (h·f)(1) = H; (g·(h·f))(3) = (h·f)(3) = B. Hasil akhir: ((gh)·f) = (M, H, B) = g·(h·f). Verifikasi: Jika keliru memakai rumus (g ★ f)(a) = f(g·a), untuk g = (1 2) dan h = (1 2 3), evaluasi di a = 1 memberi ((gh) ★ f)(1) = f((gh)·1) = f(1) = M, sedangkan (g ★ (h ★ f))(1) = (h ★ f)(g·1) = (h ★ f)(2) = f(h·2) = f(3) = H ≠ M! Latihan: Buktikan bahwa jika G abelian, maka f(g·a) kebetulan memenuhi aksioma aksi kiri tetapi membalik arah rotasi fisik.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi aksi pullback pada fungsi C^A; syarat agar fungsi f ditetapkan oleh g dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan aksioma aksi kiri (Bab 1) dengan pemodelan pewarnaan simetri dan langsung dipakai di B–C. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menghubungkan aksioma aksi kiri (Bab 1) dengan pemodelan pewarnaan simetri dan langsung dipakai di B–C. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Fungsi fixed oleh permutasi</h3></summary>
-<p><strong>Catatan:</strong> Suatu fungsi pewarnaan f ∈ C^A tetap di bawah g (g·f = f) iff f = konstan pada setiap orbit subgrup ⟨g⟩ di A (setiap siklus permutasi g pada A).</p>
+<p><strong>Catatan:</strong> Suatu fungsi pewarnaan f ∈ C^A tetap di bawah g (g·f = f) iff f bernilai konstan pada setiap orbit subgrup ⟨g⟩ di A (setiap siklus permutasi g pada A).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan karakterisasi g·f = f ⇔ (f konstan pada setiap siklus g) dan menghitung |(C^A)^g| langsung dari jumlah siklus g.</p>
 <h4>Poin bahasan</h4>
-<p>Persamaan (g·f)(a) = f(a) ∀a ∈ A setara dengan f(g⁻¹·a) = f(a), yang berarti f(a) = f(g·a) = f(g²·a) = ... ∀titik dalam satu siklus yang dibentuk g pada A. Karena warna pada siklus berbeda dapat dipilih secara bebas dan independen dari C, jumlah fungsi tetap langsung berbentuk |C|^{c(g)}.</p>
+<p>Persamaan (g·f)(a) = f(a) ∀a ∈ A setara dengan f(g⁻¹·a) = f(a), yang berarti f(a) = f(g·a) = f(g²·a) = ... untuk setiap titik dalam satu siklus yang dibentuk g pada A. Karena warna pada siklus berbeda dapat dipilih secara bebas dan independen dari C, jumlah fungsi tetap langsung berbentuk |C|^{c(g)}.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk g ∈ G yang beraksi pada A berhingga, misalkan c(g) menyatakan jumlah orbit dari ⟨g⟩ pada A (yakni jumlah siklus lepas termasuk siklus panjang-1 dalam permutasi g pada A). Maka g·f = f ⇔ f konstan pada setiap siklus g.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tuliskan aksi g pada domain A sebagai produk siklus lepas lengkap (sertakan semua titik tetap sebagai siklus berpanjang 1!). 2) Hitung total siklus c(g). 3) Setiap fungsi tetap bebas memilih 1 warna dari C untuk tiap siklus.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau kubus yang ke-6 sisinya diwarnai dengan C = {Putih, Hitam, Emas} (|C| = 3). Hitung jumlah pewarnaan yang tetap di bawah rotasi g = rotasi 120° terhadap diagonal ruang yang menghubungkan dua sudut berseberangan. 1) Amati aksi rotasi 120° pada 6 sisi kubus: tiga sisi yang bertemu di satu sudut ujung diagonal berputar dalam satu siklus-3, dan tiga sisi yang bertemu di sudut ujung berlawanan berputar dalam satu siklus-3 kedua. 2) Total siklus pada A = {6 sisi} adalah c(g) = 2 (tidak ada sisi yang diam!). 3) Agar g·f = f, ketiga sisi di siklus pertama harus sama warna (3 pilihan) dan ketiga sisi di siklus kedua harus sama warna (3 pilihan). Hasil akhir: Jumlah pewarnaan sisi kubus yang ditetapkan oleh rotasi 120° adalah 3² = 9. Verifikasi: Jika rotasi g' adalah rotasi 180° terhadap sumbu yang menembus pusat dua sisi berseberangan, ke-2 sisi tersebut diam (2 siklus-1) dan ke-4 sisi lainnya berpasangan (2 siklus-2), sehingga c(g') = 2 + 2 = 4 dan |(C^A)^{g'}| = 3⁴ = 81. Latihan: Hitung c(g) dan jumlah pewarnaan tetap untuk aksi refleksi sudut persegi pada 4 sisi dan 4 sudutnya dengan k warna.</p>
+<p>Contoh terhitung: Tinjau kubus yang ke-6 sisinya diwarnai dengan C = {Putih, Hitam, Emas} (|C| = 3). Hitung jumlah pewarnaan yang tetap di bawah rotasi g berupa rotasi 120° terhadap diagonal ruang yang menghubungkan dua sudut berseberangan. 1) Amati aksi rotasi 120° pada 6 sisi kubus: tiga sisi yang bertemu di satu sudut ujung diagonal berputar dalam satu siklus-3, dan tiga sisi yang bertemu di sudut ujung berlawanan berputar dalam satu siklus-3 kedua. 2) Total siklus pada A = {6 sisi} adalah c(g) = 2 (tidak ada sisi yang diam!). 3) Agar g·f = f, ketiga sisi di siklus pertama harus sama warna (3 pilihan) dan ketiga sisi di siklus kedua harus sama warna (3 pilihan). Hasil akhir: Jumlah pewarnaan sisi kubus yang ditetapkan oleh rotasi 120° adalah 3² = 9. Verifikasi: Jika rotasi g' adalah rotasi 180° terhadap sumbu yang menembus pusat dua sisi berseberangan, ke-2 sisi tersebut diam (2 siklus-1) dan ke-4 sisi lainnya berpasangan (2 siklus-2), sehingga c(g') = 2 + 2 = 4 dan |(C^A)^{g'}| = 3⁴ = 81. Latihan: Hitung c(g) dan jumlah pewarnaan tetap untuk aksi refleksi sudut persegi pada 4 sisi dan 4 sudutnya dengan k warna.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas penentuan |(C^A)^g| untuk satu unsur g; integrasi ke rumus hitung penuh warna bebas dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menurunkan rumus kunci |C|^{c(g)} yang langsung digabungkan dengan Rumus Burnside di C. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menurunkan rumus kunci |C|^{c(g)} yang langsung digabungkan dengan Rumus Burnside di C. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1527,7 +1527,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pewarnaan bebas tanpa pembatasan bobot/jumlah tiap warna; aksi pada k-subset (bobot tetap) dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 13E dan 14B menjadi rumus kombinatorika paling sering dipakai, dan menyiapkan perbandingan dengan pewarnaan berbobot di subbab D dan Bab 15E. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menyatukan Bab 13E dan 14B menjadi rumus kombinatorika paling sering dipakai, dan menyiapkan perbandingan dengan pewarnaan berbobot di subbab D dan Bab 15E. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1548,7 +1548,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas himpunan bagian tak terurut P_k(A); aksi pada pasangan dan tupel berurut dibahas di E dan Bab 16.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaitkan pewarnaan berbobot tetap (subbab C) dengan aksi himpunan dan menyiapkan aksi diagonal pada tupel di subbab E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Mengaitkan pewarnaan berbobot tetap (subbab C) dengan aksi himpunan dan menyiapkan aksi diagonal pada tupel di subbab E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1569,7 +1569,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 14 dengan dasar aksi diagonal; studi mendalam tentang 2-transitivitas dan tupel 3 koordinat dilanjutkan di Bab 16.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan stabilizer irisan Bab 3D dengan Rumus Burnside Bab 13E serta mengantar langsung ke Bab 15 dan 16. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3.</p>
+<p>Menggabungkan stabilizer irisan Bab 3D dengan Rumus Burnside Bab 13E serta mengantar langsung ke Bab 15 dan 16. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.3.</p>
 
 </details>
 
@@ -1585,7 +1585,7 @@
 <h4>Tujuan</h4>
 <p>Mampu merumuskan aksi shift siklik ℤ_n pada himpunan kata A^n dan memverifikasi kedua aksiomanya.</p>
 <h4>Poin bahasan</h4>
-<p>Jika kata w = (a₀, a₁, ..., a_{n−1}) dipandang sebagai fungsi dari ℤ_n ke alfabet A, aksi pullback (k·w)(i) = w((i − k) mod n) menggeser huruf posisi i − k ke posisi i. Kedua aksioma aksi kiri langsung terpenuhi karena penjumlahan modulo n asosiatif dan beridentitas 0.</p>
+<p>Jika kata w = (a₀, a₁, ..., a_{n−1}) dipandang sebagai fungsi dari ℤ_n ke alfabet A, aksi pullback (k·w)(i) = w((i − k) mod n) menggeser huruf posisi i − k ke posisi i. Kedua aksioma aksi kiri langsung terpenuhi karena penjumlahan modulo n asosiatif dan memiliki identitas 0.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk alfabet A dan panjang n ≥ 1, aksi shift kiri ℤ_n pada A^n didefinisikan oleh (k·w)_i = w_{(i − k) mod n} ∀k, i ∈ ℤ_n.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1595,7 +1595,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada aksi shift ℤ_n; identifikasi kata yang tetap di bawah shift r dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan aksi pullback Bab 14A ke domain siklik ℤ_n dan menyiapkan analisis periodisitas di B. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menerapkan aksi pullback Bab 14A ke domain siklik ℤ_n dan menyiapkan analisis periodisitas di B. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1616,7 +1616,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas titik tetap shift tunggal r; pencacahan seluruh orbit kata panjang 6 dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Mengkhususkan rumus siklus Bab 14B ke struktur subgrup siklik ℤ_n dan langsung dipakai di C. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Mengkhususkan rumus siklus Bab 14B ke struktur subgrup siklik ℤ_n dan langsung dipakai di C. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1637,7 +1637,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pencacahan kelas rotasi; identifikasi periode minimal setiap wakil orbit dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan subbab B dan Bab 13E dan menyiapkan analisis periode minimal di subbab D. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Mengaplikasikan subbab B dan Bab 13E dan menyiapkan analisis periode minimal di subbab D. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1658,13 +1658,13 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas periode minimal dan dekomposisi orbit menurut pembagi n; pembatasan jumlah huruf tiap warna (bobot tetap) dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Teorema Orbit–Stabilizer (Bab 5D) pada aksi shift ℤ_n dan mengklarifikasi komposisi 14 orbit dari subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §2.3 dan §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menerapkan Teorema Orbit–Stabilizer (Bab 5D) pada aksi shift ℤ_n dan mengklarifikasi komposisi 14 orbit dari subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §2.3 dan §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Kata dengan bobot tetap</h3></summary>
-<p><strong>Catatan:</strong> Himpunan kata biner panjang n berbobot w (tepat memuat w angka 1) berinvarian di bawah shift maupun permutasi indeks.</p>
+<p><strong>Catatan:</strong> Himpunan kata biner panjang n berbobot w (tepat memuat w angka 1) bersifat invarian di bawah shift maupun permutasi indeks.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu menghitung jumlah orbit kata biner berbobot tetap w di bawah ℤ_n memakai koefisien binomial siklus dan Rumus Burnside.</p>
@@ -1679,7 +1679,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 15 dengan kata siklik berbobot tetap; perluasan ke aksi pasangan/tupel berindeks dan 2-transitivitas dibahas di Bab 16.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan aksi pada k-subset (Bab 14D) dengan kata siklik (subbab A–D) dan menjadi dasar studi bobot tiga dengan reversal di Bab 17E. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menghubungkan aksi pada k-subset (Bab 14D) dengan kata siklik (subbab A–D) dan menjadi dasar studi bobot tiga dengan reversal di Bab 17E. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1706,7 +1706,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas dekomposisi Δ dan X² \ Δ; kasus khusus saat X² \ Δ menjadi tepat 1 orbit dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Memperdalam aksi diagonal Bab 14E dan langsung mendefinisikan aksi dua-transitif di B. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3.</p>
+<p>Memperdalam aksi diagonal Bab 14E dan langsung mendefinisikan aksi dua-transitif di B. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.3.</p>
 
 </details>
 
@@ -1717,23 +1717,23 @@
 <h4>Tujuan</h4>
 <p>Mampu membuktikan ekuivalensi antara 2-transitivitas, jumlah orbit = 2 pada X², dan kriteria Burnside (1/|G|) ∑ |X^g|² = 2.</p>
 <h4>Poin bahasan</h4>
-<p>Jika G transitif pada X² \ Δ, maka G otomatis transitif pada X (sehingga Δ menjadi 1 orbit) dan X² \ Δ menjadi 1 orbit kedua. Dengan Rumus Burnside pada X², aksi G ber2-transitif iff rata-rata kuadrat titik tetapnya = 2!</p>
+<p>Jika G transitif pada X² \ Δ, maka G otomatis transitif pada X (sehingga Δ menjadi 1 orbit) dan X² \ Δ menjadi 1 orbit kedua. Dengan Rumus Burnside pada X², aksi G bersifat 2-transitif iff rata-rata kuadrat titik tetapnya = 2!</p>
 <h4>Definisi &amp; notasi</h4>
 <p>G beraksi 2-transitif pada X (|X| ≥ 2) jika ∀x₁ ≠ x₂ dan y₁ ≠ y₂ di X terdapat g ∈ G dengan g·x₁ = y₁ dan g·x₂ = y₂. Ekuivalen: |(X²)/G| = 2 ⇔ (1/|G|) ∑_{g ∈ G} |X^g|² = 2.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji 2-transitivitas: (1) pastikan |X| ≥ 2 dan |G| kelipatan |X|(|X| − 1); (2) hitung (1/|G|) ∑ |X^g|² atau tunjukkan langsung transitivitas G_x pada X \ {x}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Uji 2-transitivitas aksi natural A₄ (berorde 12) dan D₄ (berorde 8) pada X = {1, 2, 3, 4}. 1) Untuk A₄: identitas (1 unsur) memberi 4²=16; tiga unsur tipe (2,2) memberi 0²=0; delapan siklus-3 memberi 1²=1. Rata-rata: (1/12)[16 + 0 + 8(1)] = 24/12 = 2. Jadi A₄ ber2-transitif! 2) Untuk D₄: dari subbab A, rata-rata kuadrat titik tetapnya adalah 3 ≠ 2 (dan |D₄| = 8 tidak membagi 4 × 3 = 12). Hasil akhir: A₄ beraksi 2-transitif pada 4 titik, sedangkan D₄ tidak 2-transitif. Verifikasi: Pada A₄, |X² \ Δ| = 4 × 3 = 12 = |A₄|, sehingga aksi A₄ pada pasangan berbeda bahkan berreguler! Latihan: Buktikan memakai rumus rata-rata kuadrat bahwa S_n (n ≥ 2) dan A_n (n ≥ 4) selalu 2-transitif pada {1, ..., n}.</p>
+<p>Contoh terhitung: Uji 2-transitivitas aksi natural A₄ (berorde 12) dan D₄ (berorde 8) pada X = {1, 2, 3, 4}. 1) Untuk A₄: identitas (1 unsur) memberi 4²=16; tiga unsur tipe (2,2) memberi 0²=0; delapan siklus-3 memberi 1²=1. Rata-rata: (1/12)[16 + 0 + 8(1)] = 24/12 = 2. Jadi A₄ bersifat 2-transitif! 2) Untuk D₄: dari subbab A, rata-rata kuadrat titik tetapnya adalah 3 ≠ 2 (dan |D₄| = 8 tidak membagi 4 × 3 = 12). Hasil akhir: A₄ beraksi 2-transitif pada 4 titik, sedangkan D₄ tidak 2-transitif. Verifikasi: Pada A₄, |X² \ Δ| = 4 × 3 = 12 = |A₄|, sehingga aksi A₄ pada pasangan berbeda bahkan bersifat reguler! Latihan: Buktikan memakai rumus rata-rata kuadrat bahwa S_n (n ≥ 2) dan A_n (n ≥ 4) selalu 2-transitif pada {1, ..., n}.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada definisi dan uji Burnside 2-transitivitas; kasus reguler pada pasangan dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan subbab A dengan Rumus Burnside (Bab 13E) dan menyiapkan kajian reguler serta stabilizer pasangan di subbab C–D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3.</p>
+<p>Menghubungkan subbab A dengan Rumus Burnside (Bab 13E) dan menyiapkan kajian reguler serta stabilizer pasangan di subbab C–D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.3.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Aksi reguler pada pasangan</h3></summary>
-<p><strong>Catatan:</strong> Jika aksi G pada pasangan berbeda X² \ Δ berreguler (transitif tajam), maka |G| = |X|(|X| − 1) dan penstabil setiap dua titik berbeda trivial.</p>
+<p><strong>Catatan:</strong> Jika aksi G pada pasangan berbeda X² \ Δ bersifat reguler (transitif tajam), maka |G| = |X|(|X| − 1) dan penstabil setiap dua titik berbeda trivial.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mengenali aksi 2-transitif tajam (reguler pada X² \ Δ), seperti grup afin AGL₁(𝔽_p) dan A₄, serta menghitung |G| = n(n − 1).</p>
@@ -1742,19 +1742,19 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Aksi G pada X (|X| = n ≥ 2) dinamai 2-transitif tajam jika G beraksi reguler pada X² \ Δ, yang memaksa |G| = n(n − 1) dan G_x ∩ G_y = {e} ∀x ≠ y.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Verifikasi |G| = n(n − 1). 2) Buktikan transitivitas pada X² \ Δ (cukup tunjukkan ∀pasangan x ≠ y terdapat g ∈ G yang memetakan (x₀, y₀) ↦ (x, y), atau buktikan G_{x₀} ∩ G_{y₀} = {e}).</p>
+<p>1) Verifikasi |G| = n(n − 1). 2) Buktikan transitivitas pada X² \ Δ (cukup tunjukkan untuk setiap pasangan x ≠ y terdapat g ∈ G yang memetakan (x₀, y₀) ↦ (x, y), atau buktikan G_{x₀} ∩ G_{y₀} = {e}).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tunjukkan bahwa grup afin G = {f_{a,b}(x) = (ax + b) mod 5 | a ∈ {1, 2, 3, 4}, b ∈ {0..4}} berorde 20 beraksi reguler pada pasangan berbeda dari ℤ₅. 1) Hitung |G| = 4 × 5 = 20 = 5 × 4 = |ℤ₅ × ℤ₅ \ Δ|. 2) Uji apakah sebarang pasangan (0, 1) dapat dikirim ke (y₁, y₂) dengan y₁ ≠ y₂ secara tunggal: syarat f_{a,b}(0) = y₁ memberi b = y₁, dan syarat f_{a,b}(1) = y₂ memberi a + y₁ ≡ y₂ (mod 5) ⇒ a = (y₂ − y₁) mod 5 ≠ 0. Hasil akhir: Karena (a, b) ditentukan secara tunggal untuk tiap y₁ ≠ y₂, aksi G pada pasangan berbeda di ℤ₅ berreguler (2-transitif tajam). Verifikasi: Untuk (y₁, y₂) = (3, 1), b = 3 dan a = (1 − 3) mod 5 = 3; cek f_{3,3}(0) = 3 dan f_{3,3}(1) = 6 mod 5 = 1. Latihan: Tunjukkan bahwa untuk S₃ pada {1, 2, 3}, aksinya pada pasangan berbeda juga reguler dengan |S₃| = 3 × 2 = 6.</p>
+<p>Contoh terhitung: Tunjukkan bahwa grup afin G = {f_{a,b}(x) = (ax + b) mod 5 | a ∈ {1, 2, 3, 4}, b ∈ {0..4}} berorde 20 beraksi reguler pada pasangan berbeda dari ℤ₅. 1) Hitung |G| = 4 × 5 = 20 = 5 × 4 = |ℤ₅ × ℤ₅ \ Δ|. 2) Uji apakah sebarang pasangan (0, 1) dapat dikirim ke (y₁, y₂) dengan y₁ ≠ y₂ secara tunggal: syarat f_{a,b}(0) = y₁ memberi b = y₁, dan syarat f_{a,b}(1) = y₂ memberi a + y₁ ≡ y₂ (mod 5) ⇒ a = (y₂ − y₁) mod 5 ≠ 0. Hasil akhir: Karena (a, b) ditentukan secara tunggal untuk tiap y₁ ≠ y₂, aksi G pada pasangan berbeda di ℤ₅ bersifat reguler (2-transitif tajam). Verifikasi: Untuk (y₁, y₂) = (3, 1), b = 3 dan a = (1 − 3) mod 5 = 3; cek f_{3,3}(0) = 3 dan f_{3,3}(1) = 6 mod 5 = 1. Latihan: Tunjukkan bahwa untuk S₃ pada {1, 2, 3}, aksinya pada pasangan berbeda juga reguler dengan |S₃| = 3 × 2 = 6.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas reguler pada X² \ Δ; hubungan antara 2-transitivitas dan penstabil titik tunggal dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan aksi reguler Bab 6B dengan subbab B dan menyiapkan karakterisasi penstabil di D. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Menggabungkan aksi reguler Bab 6B dengan subbab B dan menyiapkan karakterisasi penstabil di D. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Stabilizer pasangan dan dua-transitivitas</h3></summary>
-<p><strong>Catatan:</strong> Aksi transitif G pada X ber2-transitif iff stabilizer satu titik G_{x₀} beraksi secara transitif pada himpunan sisa X \ {x₀}.</p>
+<p><strong>Catatan:</strong> Aksi transitif G pada X bersifat 2-transitif iff stabilizer satu titik G_{x₀} beraksi secara transitif pada himpunan sisa X \ {x₀}.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu membuktikan karakterisasi rekursif G 2-transitif pada X ⇔ (G transitif pada X dan G_{x₀} transitif pada X \ {x₀}) dan menggunakannya secara praktis.</p>
@@ -1765,11 +1765,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pastikan G transitif pada X. 2) Pilih titik pangkal x₀ dan tentukan G_{x₀}. 3) Uji apakah G_{x₀} menggerakkan salah satu titik y₀ ≠ x₀ ke seluruh X \ {x₀}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Gunakan kriteria ini untuk membuktikan A₅ (berorde 60) ber2-transitif pada X = {1, 2, 3, 4, 5}, sedangkan V₄ pada {1, 2, 3, 4} tidak. 1) A₅ jelas transitif pada {1..5} (siklus-5 (1 2 3 4 5) ∈ A₅). 2) Stabilizer titik 5 di A₅ adalah (A₅)₅ = A₄ (berorde 12), yang beraksi pada X \ {5} = {1, 2, 3, 4}. Karena A₄ transitif pada {1, 2, 3, 4} (Bab 4D), A₅ wajib 2-transitif! 3) Pada V₄ di {1..4}, meskipun V₄ transitif, (V₄)₁ = {()} tidak transitif pada {2, 3, 4}. Hasil akhir: A₅ 2-transitif (orbit X² ada 2: Δ berukuran 5 dan X² \ Δ berukuran 20), sedangkan V₄ tidak 2-transitif. Verifikasi: Pada A₅, |G_{(1, 5)}| = |A₃| = 3 dan 60/3 = 20 = |X² \ Δ|. Latihan: Tunjukkan bahwa jika G 2-transitif pada himpunan hingga X berukuran n, maka |G| habis dibagi n(n − 1).</p>
+<p>Contoh terhitung: Gunakan kriteria ini untuk membuktikan A₅ (berorde 60) bersifat 2-transitif pada X = {1, 2, 3, 4, 5}, sedangkan V₄ pada {1, 2, 3, 4} tidak. 1) A₅ jelas transitif pada {1..5} (siklus-5 (1 2 3 4 5) ∈ A₅). 2) Stabilizer titik 5 di A₅ adalah (A₅)₅ = A₄ (berorde 12), yang beraksi pada X \ {5} = {1, 2, 3, 4}. Karena A₄ transitif pada {1, 2, 3, 4} (Bab 4D), A₅ wajib 2-transitif! 3) Pada V₄ di {1..4}, meskipun V₄ transitif, (V₄)₁ = {()} tidak transitif pada {2, 3, 4}. Hasil akhir: A₅ 2-transitif (orbit X² ada 2: Δ berukuran 5 dan X² \ Δ berukuran 20), sedangkan V₄ tidak 2-transitif. Verifikasi: Pada A₅, |G_{(1, 5)}| = |A₃| = 3 dan 60/3 = 20 = |X² \ Δ|. Latihan: Tunjukkan bahwa jika G 2-transitif pada himpunan hingga X berukuran n, maka |G| habis dibagi n(n − 1).</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas karakterisasi stabilizer untuk pasangan; perluasan ke tupel tiga koordinat dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Memperdalam subbab B–C melalui penstabil Bab 3 dan membuka jalan menuju analisis tupel 3 koordinat di E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memperdalam subbab B–C melalui penstabil Bab 3 dan membuka jalan menuju analisis tupel 3 koordinat di E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
@@ -1780,7 +1780,7 @@
 <h4>Tujuan</h4>
 <p>Mampu mengklasifikasikan orbit aksi diagonal pada X³ berdasarkan 5 pola kesamaan (partisi 3, yakni bilangan Bell B₃ = 5) dan menghitung jumlah orbitnya via Burnside.</p>
 <h4>Poin bahasan</h4>
-<p>Untuk |X| ≥ 3, kesamaan koordinat (x₁, x₂, x₃) membagi X³ menjadi 5 blok G-invarian: x₁=x₂=x₃; x₁=x₂≠x₃; x₁=x₃≠x₂; x₂=x₃≠x₁; dan x₁, x₂, x₃ saling berbeda. Jadi, aksi pada X³ memiliki sedikitnya 5 orbit, dan tepat 5 iff G ber3-transitif!</p>
+<p>Untuk |X| ≥ 3, kesamaan koordinat (x₁, x₂, x₃) membagi X³ menjadi 5 blok G-invarian: x₁=x₂=x₃; x₁=x₂≠x₃; x₁=x₃≠x₂; x₂=x₃≠x₁; dan x₁, x₂, x₃ saling berbeda. Jadi, aksi pada X³ memiliki sedikitnya 5 orbit, dan tepat 5 iff G bersifat 3-transitif!</p>
 <h4>Definisi &amp; notasi</h4>
 <p>G beraksi 3-transitif pada X (|X| ≥ 3) jika G transitif pada tupel 3 koordinat berbeda, yang setara dengan |(X³)/G| = 5 (dihitung via (1/|G|) ∑ |X^g|³ = 5).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1790,7 +1790,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 16 dengan struktur orbit tupel; Bab 17 menggabungkan pergeseran siklik dengan pembalikan indeks (grup dihedral) pada kata.</p>
 <h4>Keterkaitan</h4>
-<p>Menggenapkan generalisasi Bab 14E dan 16A–D ke tupel tiga koordinat sebelum memadukan simetri refleksi di Bab 17. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3.</p>
+<p>Menggenapkan generalisasi Bab 14E dan 16A–D ke tupel tiga koordinat sebelum memadukan simetri refleksi di Bab 17. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.3.</p>
 
 </details>
 
@@ -1813,11 +1813,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menentukan tipe refleksi r^k s pada ℤ_n: uji persamaan (k − i) ≡ i (mod n) ⇔ 2i ≡ k (mod n); jumlah solusi memberi jumlah titik tetap indeks!</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Daftarkan dekomposisi siklus seluruh 6 refleksi r^k s (k = 0..5) pada indeks ℤ₆ = {0, 1, 2, 3, 4, 5}. 1) Untuk k genap (k = 0, 2, 4): pada k = 0, (0 − i) mod 6 memberi (0)(3)(1 5)(2 4) [4 siklus]; pada k = 2, (2 − i) mod 6 memberi (1)(4)(0 2)(3 5) [4 siklus]; pada k = 4, (4 − i) mod 6 memberi (2)(5)(0 4)(1 3) [4 siklus]. 2) Untuk k ganjil (k = 1, 3, 5): pada k = 1, (1 − i) mod 6 memberi (0 1)(2 5)(3 4) [3 siklus]; pada k = 3, (3 − i) mod 6 memberi (0 3)(1 2)(4 5) [3 siklus]; pada k = 5, (5 − i) mod 6 memberi (0 5)(1 4)(2 3) [3 siklus]. Hasil akhir: D₆ pada ℤ₆ memiliki 3 refleksi ber-4 siklus (k genap) dan 3 refleksi ber-3 siklus (k ganjil). Verifikasi: 2i ≡ k (mod 6) punya 2 solusi bila k genap dan 0 solusi bila k ganjil. Latihan: Tentukan dekomposisi siklus seluruh 5 refleksi D₅ pada ℤ₅.</p>
+<p>Contoh terhitung: Daftarkan dekomposisi siklus seluruh 6 refleksi r^k s (k = 0..5) pada indeks ℤ₆ = {0, 1, 2, 3, 4, 5}. 1) Untuk k genap (k = 0, 2, 4): pada k = 0, (0 − i) mod 6 memberi (0)(3)(1 5)(2 4) [4 siklus]; pada k = 2, (2 − i) mod 6 memberi (1)(4)(0 2)(3 5) [4 siklus]; pada k = 4, (4 − i) mod 6 memberi (2)(5)(0 4)(1 3) [4 siklus]. 2) Untuk k ganjil (k = 1, 3, 5): pada k = 1, (1 − i) mod 6 memberi (0 1)(2 5)(3 4) [3 siklus]; pada k = 3, (3 − i) mod 6 memberi (0 3)(1 2)(4 5) [3 siklus]; pada k = 5, (5 − i) mod 6 memberi (0 5)(1 4)(2 3) [3 siklus]. Hasil akhir: D₆ pada ℤ₆ memiliki 3 refleksi memiliki 4 siklus (k genap) dan 3 refleksi memiliki 3 siklus (k ganjil). Verifikasi: 2i ≡ k (mod 6) punya 2 solusi bila k genap dan 0 solusi bila k ganjil. Latihan: Tentukan dekomposisi siklus seluruh 5 refleksi D₅ pada ℤ₅.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pemetaan indeks D₆; penghitungan kata tetap pada refleksi k genap dan k ganjil dibahas di subbab B dan C.</p>
 <h4>Keterkaitan</h4>
-<p>Memperluas aksi ℤ₆ Bab 15 menjadi D₆ dan memisahkan dua kelas refleksi untuk hitungan Burnside di B–D. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Memperluas aksi ℤ₆ Bab 15 menjadi D₆ dan memisahkan dua kelas refleksi untuk hitungan Burnside di B–D. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1838,7 +1838,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus refleksi tipe sudut (k genap pada n genap); refleksi tipe sisi (k ganjil pada n genap) dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan hasil siklus subbab A untuk menghitung kontribusi kelas refleksi pertama sebelum melanjutkannya ke subbab C. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menerapkan hasil siklus subbab A untuk menghitung kontribusi kelas refleksi pertama sebelum melanjutkannya ke subbab C. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1849,7 +1849,7 @@
 <h4>Tujuan</h4>
 <p>Mampu membedakan pembalikan tanpa titik tetap (k ganjil pada n genap) dari pembalikan dengan 1 titik tetap (pada n ganjil) serta menghitung kata tetapnya.</p>
 <h4>Poin bahasan</h4>
-<p>Kesalahan klasik dalam soal kalung D_n (n genap) adalah mengira semua n refleksi memiliki jumlah titik tetap yang sama! untuk n genap ada n/2 refleksi sudut dengan (n+2)/2 siklus dan n/2 refleksi sisi dengan n/2 siklus; sementara untuk n ganjil, seluruh n refleksi bertipe = (n+1)/2 siklus.</p>
+<p>Kesalahan klasik dalam soal kalung D_n (n genap) adalah mengira semua n refleksi memiliki jumlah titik tetap yang sama! untuk n genap ada n/2 refleksi sudut dengan (n+2)/2 siklus dan n/2 refleksi sisi dengan n/2 siklus; sementara untuk n ganjil, seluruh n refleksi memiliki tipe (n+1)/2 siklus.</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk n genap dan refleksi g = r^k s (k ganjil), c(g) = n/2, sehingga |(A^n)^g| = |A|^{n/2}. (Untuk n ganjil, setiap refleksi memiliki c(g) = (n+1)/2.)</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1859,7 +1859,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menyelesaikan perhitungan titik tetap refleksi; penggabungan lengkap ke Rumus Burnside D₆ dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi subbab B dan langsung digabungkan dengan hasil ℤ₆ Bab 15C di D. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Melengkapi subbab B dan langsung digabungkan dengan hasil ℤ₆ Bab 15C di D. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1870,7 +1870,7 @@
 <h4>Tujuan</h4>
 <p>Mampu menerapkan Rumus Burnside dengan grup D_n pada kata/gelang panjang n genap maupun ganjil serta mengidentifikasi pasangan kiral.</p>
 <h4>Poin bahasan</h4>
-<p>Ketika refleksi ditambahkan, dua orbit rotasi yang adalah bayangan cermin satu sama lain (kiral) melebur menjadi satu orbit D_n, sedangkan orbit yang simetris terhadap cermin (akiral) tetap satu. Selisih jumlah orbit |X/ℤ_n| − |X/D_n| = jumlah pasangan kiral!</p>
+<p>Ketika refleksi ditambahkan, dua orbit rotasi yang adalah bayangan cermin satu sama lain (kiral) melebur menjadi satu orbit D_n, sedangkan orbit yang simetris terhadap cermin (akiral) tetap satu. Selisih jumlah orbit |X/ℤ_n| − |X/D_n| adalah jumlah pasangan kiral!</p>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk kata panjang n (genap) atas k warna di bawah D_n (orde 2n): N_{D_n}(k) = (1/2) N_{ℤ_n}(k) + (1/4)(k^{(n+2)/2} + k^{n/2}).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1880,7 +1880,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas pewarnaan bebas di bawah D_n; pembatasan pada kata berbobot 3 dengan reversal dibahas di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan subbab A–C dengan Bab 15C dan langsung menjelaskan peleburan pasangan kiral berbobot 3 di E. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menyatukan subbab A–C dengan Bab 15C dan langsung menjelaskan peleburan pasangan kiral berbobot 3 di E. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1901,7 +1901,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup Bab 17 dengan studi lengkap kata simetris D_n; Bab 18 merangkum teknik audit dan sertifikasi hasil hitungan orbit.</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan Bab 15E dan 17A–D sebagai contoh tuntas simetri berbobot tetap sebelum masuk ke protokol audit di Bab 18. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Memadukan Bab 15E dan 17A–D sebagai contoh tuntas simetri berbobot tetap sebelum masuk ke protokol audit di Bab 18. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1928,7 +1928,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada verifikasi silang kasus kecil; perbandingan hasil antar-grup berbeda dibahas di B.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 5D dan Bab 13E sebagai standar audit hitungan sebelum membandingkan efek pemilihan grup di subbab B. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menyatukan Bab 5D dan Bab 13E sebagai standar audit hitungan sebelum membandingkan efek pemilihan grup di subbab B. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1949,7 +1949,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas perbandingan grup pada X yang sama; pemetaan yang mempertahankan aksi antar-himpunan berbeda dibahas di C.</p>
 <h4>Keterkaitan</h4>
-<p>Memperdalam kepekaan pemodelan grup simetri sebelum mengenalkan peta ekuivarian di subbab C. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Memperdalam kepekaan pemodelan grup simetri sebelum mengenalkan peta ekuivarian di subbab C. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -1966,24 +1966,24 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Uji syarat f(g·x) = g·f(x) pada pembangkit G. 2) Gunakan G_x ≤ G_{f(x)} untuk menyimpulkan |G·f(x)| membagi |G·x|.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tinjau aksi D₄ pada X = {4 sudut persegi: 1, 2, 3, 4} dan Y = {2 diagonal persegi: d₁={1,3}, d₂={2,4}}. Definisikan f : X → Y dengan mengirim tiap sudut ke diagonal yang memuatnya (f(1) = f(3) = d₁, f(2) = f(4) = d₂). 1) Cek ekuivariansi untuk r = (1 2 3 4) dan s = (2 4): f(r·1) = f(2) = d₂ = r·d₁ = r·f(1), dan f(s·2) = f(4) = d₂ = s·d₂ = s·f(2). 2) Cek inklusi stabilizer pada x = 1: (D₄)₁ = {e, s} ≤ (D₄)_{d₁} = {e, r², s, r²s}, dengan |D₄·d₁| = 2 membagi |D₄·1| = 4. Hasil akhir: f adalah peta D₄-ekuivarian surjektif dari 4 sudut ke 2 diagonal. Verifikasi: Peta terinduksi f̄ mengirim satu-satunya orbit X ke satu-satunya orbit Y. Latihan: Buktikan bahwa pemetaan trace tr : M_n(ℝ) → ℝ berGL_n(ℝ)-ekuivarian jika GL_n(ℝ) beraksi melalui konjugasi di M_n(ℝ) dan secara trivial di ℝ.</p>
+<p>Contoh terhitung: Tinjau aksi D₄ pada X = {4 sudut persegi: 1, 2, 3, 4} dan Y = {2 diagonal persegi: d₁={1,3}, d₂={2,4}}. Definisikan f : X → Y dengan mengirim tiap sudut ke diagonal yang memuatnya (f(1) = f(3) = d₁, f(2) = f(4) = d₂). 1) Cek ekuivariansi untuk r = (1 2 3 4) dan s = (2 4): f(r·1) = f(2) = d₂ = r·d₁ = r·f(1), dan f(s·2) = f(4) = d₂ = s·d₂ = s·f(2). 2) Cek inklusi stabilizer pada x = 1: (D₄)₁ = {e, s} ≤ (D₄)_{d₁} = {e, r², s, r²s}, dengan |D₄·d₁| = 2 membagi |D₄·1| = 4. Hasil akhir: f adalah peta D₄-ekuivarian surjektif dari 4 sudut ke 2 diagonal. Verifikasi: Peta terinduksi f̄ mengirim satu-satunya orbit X ke satu-satunya orbit Y. Latihan: Buktikan bahwa pemetaan trace tr : M_n(ℝ) → ℝ bersifat GL_n(ℝ)-ekuivarian jika GL_n(ℝ) beraksi melalui konjugasi di M_n(ℝ) dan secara trivial di ℝ.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas morfisma G-himpunan; kesalahan klasik membagi |X| langsung dengan |G| dibahas di D.</p>
 <h4>Keterkaitan</h4>
-<p>Memperumum isomorfisme koset Bab 8E ke sebarang peta antar G-himpunan sebelum menutup dengan audit kesalahan klasik di subbab D–E. Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1.</p>
+<p>Memperumum isomorfisme koset Bab 8E ke sebarang peta antar G-himpunan sebelum menutup dengan audit kesalahan klasik di subbab D–E. Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1; Judson (2024), §14.1.</p>
 
 </details>
 
 <details>
 <summary><h3>D. Mendeteksi naive division</h3></summary>
-<p><strong>Catatan:</strong> Kesalahan paling umum dalam kombinatorika simetri adalah "pembagian naif" |X|/|G| yang hanya berlaku bila aksi berbebas.</p>
+<p><strong>Catatan:</strong> Kesalahan paling umum dalam kombinatorika simetri adalah "pembagian naif" |X|/|G| yang hanya berlaku bila aksi bersifat bebas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mampu mendeteksi kekeliruan rumus |X|/|G| dan menjelaskan secara tepat suku koreksi titik tetap pada Rumus Burnside.</p>
 <h4>Poin bahasan</h4>
 <p>Rumus Burnside dapat ditulis ulang sebagai |X/G| = |X|/|G| + (1/|G|) ∑_{g ≠ e} |X^g|. Karena |X^g| ≥ 0, pembagian naif |X|/|G| selalu terlalu kecil (atau bahkan bukan bilangan bulat!) setiap kali ada unsur g ≠ e memiliki titik tetap di X.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pembagian naif |X|/|G| = |X/G| berlaku iff |X^g| = 0 ∀g ≠ e (yakni aksi G pada X berbebas). Dalam kasus umum, |X/G| = |X|/|G| + (1/|G|) ∑_{g ≠ e} |X^g| ≥ |X|/|G|.</p>
+<p>Pembagian naif |X|/|G| = |X/G| berlaku iff |X^g| = 0 ∀g ≠ e (yakni aksi G pada X bersifat bebas). Dalam kasus umum, |X/G| = |X|/|G| + (1/|G|) ∑_{g ≠ e} |X^g| ≥ |X|/|G|.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Cek apakah |X|/|G| bulat; jika tidak bulat, aksi pasti tidak bebas dan pembagian naif pasti salah. 2) Meskipun |X|/|G| kebetulan bulat, periksa apakah ada unsur g ≠ e dengan |X^g| &gt; 0 (jika ada, nilai sebenarnya selalu lebih besar dari |X|/|G|).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1991,7 +1991,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus membahas audit pembagian naif; daftar periksa akhir sertifikasi hasil orbit dirangkum di E.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup celah kesalahan paling fatal dari Bab 6A dan 13E sebelum memberikan sertifikat audit akhir di subbab E. Rujukan: Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.3; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10, 2021), Bab 27.</p>
+<p>Menutup celah kesalahan paling fatal dari Bab 6A dan 13E sebelum memberikan sertifikat audit akhir di subbab E. Rujukan: Judson (2024), §14.3; Gallian (ed. 10, 2021), Bab 27.</p>
 
 </details>
 
@@ -2012,7 +2012,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup seluruh Buku 15 (Aksi Grup dan Kombinatorika Simetri); kajian Teorema Dasar Grup Abelian Hingga, Teorema Sylow, dan pengantar grup sederhana dilanjutkan di Buku 16.</p>
 <h4>Keterkaitan</h4>
-<p>Mengintegrasikan seluruh Bab 1–18 Buku 15 dan menjadi jembatan akhir menuju Buku 16 (Grup Abelian dan Pengantar Klasifikasi Grup Sederhana). Rujukan: Dummit &amp; Foote, <em>Abstract Algebra</em> (ed. 3, 2004), §4.1–4.3; Judson, <em>Abstract Algebra: Theory and Applications</em> (2024), §14.1–14.3.</p>
+<p>Mengintegrasikan seluruh Bab 1–18 Buku 15 dan menjadi jembatan akhir menuju Buku 16 (Grup Abelian dan Pengantar Klasifikasi Grup Sederhana). Rujukan: Dummit &amp; Foote (ed. 3, 2004), §4.1–4.3; Judson (2024), §14.1–14.3.</p>
 
 </details>
 
