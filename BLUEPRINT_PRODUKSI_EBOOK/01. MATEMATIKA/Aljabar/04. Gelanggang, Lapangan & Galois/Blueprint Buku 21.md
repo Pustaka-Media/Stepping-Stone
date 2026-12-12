@@ -297,7 +297,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Karena [E : F] &lt; ∞, E dibangkitkan oleh sejumlah berhingga elemen (misal basisnya), E = F(α₁, …, α_k). (2) Basis k = 1 jelas sederhana. (3) Untuk k ≥ 2, gabungkan dua pembangkit pertama F(α₁, α₂) = F(γ) memakai Bab 3C (untuk F tak-hingga; lihat subbab E untuk F hingga). (4) Maka E = F(γ, α₃, …, α_k) punya k − 1 pembangkit yang semuanya terpisahkan atas F. (5) Induksi pada k menghasilkan E = F(θ).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Medan E = ℚ(√2, √3, √5) berderajat 8 atas ℚ. Tahap 1: ℚ(√2, √3) = ℚ(√2 + √3). Tahap 2: gabungkan √2 + √3 dan √5 menjadi θ = √2 + √3 + √5 (cek kedelapan kombinasi ±√2 ± √3 ± √5 berpasangan berbeda, karena selisihnya ±2√2 ± 2√3 ± 2√5 tak pernah nol akibat kemerdekaan linear {1, √2, √3, √5, √6, √10, √15, √30}). Jadi ℚ(√2, √3, √5) = ℚ(√2 + √3 + √5). Latihan: Buktikan bahwa syarat 'terpisahkan' mutlak diperlukan dengan memberi contoh perluasan berhingga tak-sederhana berderajat p² (misal 𝔽_p(s, t)(s^{1/p}, t^{1/p}) atas 𝔽_p(s, t)).</p>
+<p>Contoh: Medan E = ℚ(√2, √3, √5) berderajat 8 atas ℚ. Tahap 1: ℚ(√2, √3) = ℚ(√2 + √3). Tahap 2: gabungkan √2 + √3 dan √5 menjadi θ = √2 + √3 + √5 (cek kedelapan kombinasi ±√2 ± √3 ± √5 berpasangan berbeda, karena selisih dua kombinasi berbeda berbentuk 2ε₁√2 + 2ε₂√3 + 2ε₃√5 (εᵢ ∈ {−1, 0, 1} tak semuanya nol) tidak pernah nol akibat kebebasan linear {√2, √3, √5} atas ℚ). Jadi ℚ(√2, √3, √5) = ℚ(√2 + √3 + √5). Latihan: Buktikan bahwa syarat 'terpisahkan' mutlak diperlukan dengan memberi contoh perluasan berhingga tak-sederhana berderajat p² (misal 𝔽_p(s, t)(s^{1/p}, t^{1/p}) atas 𝔽_p(s, t)).</p>
 <h4>Batas Cakupan</h4>
 <p>Menuntaskan Teorema Elemen Primitif pada medan tak-hingga; kasus medan dasar berhingga dibahas pada subbab E.</p>
 <h4>Keterkaitan</h4>
@@ -754,7 +754,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Ambil sembarang submedan antara F ⊆ K ⊆ E. (2) Menurut Bab 7A, perluasan E/K adalah perluasan Galois berhingga. (3) Terapkan Bab 6C pada perluasan Galois E/K: medan tetap grup Galoisnya adalah medan dasarnya sendiri, yakni E^{Gal(E/K)} = K. (4) Jadi (Ψ ∘ Φ)(K) = K untuk semua K, membuktikan Φ dan Ψ adalah bijeksi yang saling invers.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Jika kita punya submedan K = ℚ(√2) di dalam E = ℚ(√2, √3), maka Φ(K) = Gal(E/K) = {id, τ} (di mana τ(√3) = −√3). Medan tetap dari {id, τ} tepat kembali ke K = ℚ(√2) (tidak mengecil ke ℚ dan tidak membesar ke E). Sebaliknya, pada perluasan NON-Galois E' = ℚ(∛2, √3)? Tidak: jika E' bukan Galois atas ℚ, misal E' = ℚ(∛2), Ψ(Φ(ℚ)) = (E')^{{id}} = E' ≠ ℚ! Latihan: Berikan contoh submedan K di dalam E' = ℚ(∜2) di mana E'^{Aut_K(E')} ≠ K.</p>
+<p>Contoh: Jika kita punya submedan K = ℚ(√2) di dalam E = ℚ(√2, √3), maka Φ(K) = Gal(E/K) = {id, τ} (di mana τ(√3) = −√3). Medan tetap dari {id, τ} tepat kembali ke K = ℚ(√2) (tidak mengecil ke ℚ dan tidak membesar ke E). Sebaliknya, pada perluasan non-Galois E' = ℚ(∛2), diperoleh Ψ(Φ(ℚ)) = (E')^{{id}} = E' ≠ ℚ. Latihan: Berikan contoh submedan K di dalam E' = ℚ(∜2) di mana E'^{Aut_K(E')} ≠ K.</p>
 <h4>Batas Cakupan</h4>
 <p>Menuntaskan bijeksi antara himpunan submedan antara dan himpunan subgrup Gal(E/F); sifat pembalikan inklusi dan kisi dibahas pada subbab E.</p>
 <h4>Keterkaitan</h4>
@@ -978,7 +978,7 @@
 <h4>Keterkaitan</h4>
 <p>Menggunakan Bab 6B, Bab 8B, dan Bab 9C; langsung menghasilkan Bab 9E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap bahwa setiap automorfisme K pada perluasan NON-normal K/F juga bisa diperluas ke E (sebetulnya: setiap pembenaman K ↪ E bisa diperluas, tetapi untuk automorfisme K menjadi automorfisme E, citranya tetap bisa menyangkut di luar K jika K/F tidak normal—sebenarnya pada perluasan Galois E/F, Aut_F(K) selalu terangkat ke Gal(E/F) jika K/F normal!).</p>
+<p>Mengira bahwa perluasan non-normal K/F berarti τ ∈ Aut_F(K) tidak bisa diperluas ke Gal(E/F) (padahal τ selalu terangkat ke N_G(H) ≤ Gal(E/F)); yang tidak mungkin pada kasus non-normal hanyalah membatasi sebarang σ ∈ Gal(E/F) ke Aut_F(K) atau mengharapkan Gal(E/F) → Aut_F(K).</p>
 </details>
 <details>
 <summary><h3>E. Isomorfisme grup kuosien terhadap grup Galois submedan</h3></summary>
@@ -1131,7 +1131,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada polinomial kubik terpisahkan taktereduksi atas medan berkarakteristik ≠ 2, 3.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan medan pemecah Bab 4 dan mendasari Bab 11B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.1; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.4.</p>
+<p>Melanjutkan medan pemecah Bab 6E dan mendasari Bab 11B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.1; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira pengadjoinan satu akar real ∛2 sudah menghasilkan medan pemecah.</p>
 </details>
@@ -1152,7 +1152,7 @@
 <h4>Batas Cakupan</h4>
 <p>Konjugasi kompleks dipakai bila f punya tepat 1 akar real; kasus 3 akar real tetap punya τ via perluasan aljabar.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai lema perluasan Bab 3 dan menghasilkan relasi grup di Bab 11C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Memakai lema perluasan Bab 2B (dan Buku 20 Bab 11A) dan menghasilkan relasi grup di Bab 11C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menetapkan nilai σ pada dua akar secara bebas tanpa mengecek konsistensinya dengan relasi akar.</p>
 </details>
@@ -1173,7 +1173,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus kubik berderajat medan pemecah 6; kasus diskriminan kuadrat (A₃ ≅ Z₃) tidak menjadi fokus.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan pembangkit Bab 11B dan mendasari medan tetap Bab 11D–11E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 32.</p>
+<p>Menerapkan pembangkit Bab 11B dan mendasari medan tetap Bab 11D–11E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 32.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap τσ = στ berlaku seperti pada V₄, padahal S₃ non-abelian.</p>
 </details>
@@ -1194,7 +1194,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus subgrup berorde 3 di S₃; diskriminan derajat n ≥ 4 dibahas di Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Korespondensi Galois Bab 9–10 dan melengkapi kisi S₃ bersama Bab 11E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Menerapkan Korespondensi Galois Bab 9–10 dan melengkapi kisi S₃ bersama Bab 11E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira medan tetap A₃ adalah Q(∛2), padahal Q(∛2) berderajat 3 dan tidak normal.</p>
 </details>
@@ -1215,7 +1215,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada kisi kubik S₃; kisi kuartik dibahas pada Bab 19C.</p>
 <h4>Keterkaitan</h4>
-<p>Menyempurnakan kisi S₃ dari Bab 11D dan menjadi prototipe aksi akar Bab 12. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §53.</p>
+<p>Menyempurnakan kisi S₃ dari Bab 11D dan menjadi prototipe aksi akar Bab 12. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §53.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan submedan tetap transposisi sebagai perluasan Galois.</p>
 </details>
@@ -1240,7 +1240,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembenaman unik hingga konjugasi di Sₙ; kasus tak-terpisahkan dikecualikan.</p>
 <h4>Keterkaitan</h4>
-<p>Menggeneralisasi aksi kubik Bab 11 dan mendasari transitivitas Bab 12B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.6.</p>
+<p>Menggeneralisasi aksi kubik Bab 11 dan mendasari transitivitas Bab 12B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira pembenaman ke Sₙ selalu surjektif atau melupakan syarat R membangkitkan E.</p>
 </details>
@@ -1261,7 +1261,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk sembarang polinomial terpisahkan di atas medan F.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 12A dan menjadi syarat munculnya siklus prima di Bab 12C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; S. Lang, Algebra Ed. 3 (2002), Bab VI §2.</p>
+<p>Melanjutkan Bab 12A dan menjadi syarat munculnya siklus prima di Bab 12C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; S. Lang, Algebra Ed. 3 (2002), Bab VI §2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap aksi transitif menjamin Gal(E/F) = Sₙ, padahal V₄ dan Z₄ pun transitif pada 4 akar.</p>
 </details>
@@ -1282,7 +1282,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khas derajat prima p; tidak otomatis menghasilkan n-siklus pada derajat komposit.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai transitivitas Bab 12B dan digabung dengan Bab 12D untuk membuktikan Gal = S₅ di Bab 18. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Memakai transitivitas Bab 12B dan digabung dengan Bab 12D untuk membuktikan Gal = S₅ di Bab 18. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira elemen berorde 4 di S₄ selalu 4-siklus (bisa saja di S₆ elemen berorde 3 adalah produk dua 3-siklus).</p>
 </details>
@@ -1303,7 +1303,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus polinomial berkoefisien real dengan medan pemecah di C.</p>
 <h4>Keterkaitan</h4>
-<p>Bersama Bab 12C membentuk metode identifikasi S_p untuk Bab 18. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §54.</p>
+<p>Bersama Bab 12C membentuk metode identifikasi S_p untuk Bab 18. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §54.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap konjugasi kompleks berupa transposisi tunggal bila ada 4 akar tak-real (menghasilkan produk dua transposisi).</p>
 </details>
@@ -1324,7 +1324,7 @@
 <h4>Batas Cakupan</h4>
 <p>Peringatan metodologis; identifikasi penuh memakai diskriminan, resolven, atau reduksi mod p.</p>
 <h4>Keterkaitan</h4>
-<p>Memberi pagar atas Bab 12A–12D sebelum masuk teori grup terpecahkan Bab 13. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
+<p>Memberi pagar atas Bab 12A–12D sebelum masuk teori grup terpecahkan Bab 13. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan Gal(E/Q) = S₄ hanya dari fakta f kuartik taktereduksi berakar 2 tak-real tanpa cek resolven.</p>
 </details>
@@ -1349,7 +1349,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk grup berhingga maupun tak-berhingga; fokus buku pada grup berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Fondasi ketertutupan bersama Bab 13B–13C dan langsung dipakai di Bab 15D serta Bab 17A. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §55.</p>
+<p>Fondasi ketertutupan bersama Bab 13B–13C dan langsung dipakai di Bab 15D serta Bab 17A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira subgrup H harus menjadi salah satu anggota deret asli Gᵢ tanpa mengiriskan Hᵢ = Gᵢ ∩ H.</p>
 </details>
@@ -1370,7 +1370,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kuosien subgrup normal; penyaringan ke faktor prima dibahas di Bab 13D.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 13A dan dipakai saat menurunkan keterpecahan ke E pada Bab 15E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
+<p>Melengkapi Bab 13A dan dipakai saat menurunkan keterpecahan ke E pada Bab 15E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa memverifikasi Ḡᵢ ⊴ Ḡᵢ₊₁ sebelum membentuk grup faktor Ḡᵢ₊₁/Ḡᵢ.</p>
 </details>
@@ -1391,7 +1391,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jembatan dari sifat N dan G/N ke struktur global G.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi paket sifat Bab 13A–13B dan langsung dipakai pada induksi menara Bab 15D dan Bab 17B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.6.</p>
+<p>Melengkapi paket sifat Bab 13A–13B dan langsung dipakai pada induksi menara Bab 15D dan Bab 17B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan Hⱼ₊₁/Hⱼ dengan Qⱼ langsung tanpa membagi dengan Qⱼ lewat Teorema Isomorfisme Ketiga.</p>
 </details>
@@ -1412,7 +1412,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khusus grup berhingga; grup tak-berhingga seperti Z tidak punya deret komposisi berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan definisi grup terpecahkan dengan menara medan tetap berderajat prima di Bab 17B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Menghubungkan definisi grup terpecahkan dengan menara medan tetap berderajat prima di Bab 17B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira penyaringan mengubah-ubah himpunan faktor prima; Teorema Jordan-Hölder menjamin multihimpunan faktor prima tetap unik.</p>
 </details>
@@ -1433,7 +1433,7 @@
 <h4>Batas Cakupan</h4>
 <p>Batas tegas n ≤ 4 (terpecahkan) versus n ≥ 5 (tidak terpecahkan).</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 13A dan menjadi mesin utama pembuktian kuintik S₅ di Bab 18E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §55.</p>
+<p>Memakai Bab 13A dan menjadi mesin utama pembuktian kuintik S₅ di Bab 18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira S₅ tak-terpecahkan karena S₅ sederhana; S₅ memiliki subgrup normal A₅, yang sederhana adalah A₅.</p>
 </details>
@@ -1458,7 +1458,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada medan berkarakteristik 0 (atau karakteristik tidak membagi nᵢ).</p>
 <h4>Keterkaitan</h4>
-<p>Menginisiasi bahasa formal kriteria Galois Bab 15–17. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Menginisiasi bahasa formal kriteria Galois Bab 15–17. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mensyaratkan E = Fᵣ; definisi cukup E ⊆ Fᵣ karena menara sering diperbesar demi akar satuan.</p>
 </details>
@@ -1479,7 +1479,7 @@
 <h4>Batas Cakupan</h4>
 <p>Diasumsikan karakteristik F tidak membagi n.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 7 dan menjadi sisipan pertama pada bukti arah perlu Bab 15A. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.5; S. Lang, Algebra Ed. 3 (2002), Bab VI §3.</p>
+<p>Memakai Bab 7 dan menjadi sisipan pertama pada bukti arah perlu Bab 15A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.5; S. Lang, Algebra Ed. 3 (2002), Bab VI §3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira pengadjoinan ζₙ melanggar aturan menara radikal; ζₙ sendiri adalah radikal dari 1.</p>
 </details>
@@ -1500,7 +1500,7 @@
 <h4>Batas Cakupan</h4>
 <p>Syarat mutlak: ζₙ harus sudah ada di medan dasar F sebelum mengadjoin ⁿ√a.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 14B dan dipakai pada Bab 15C serta Bab 16. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Memakai Bab 14B dan dipakai pada Bab 15C serta Bab 16. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa bahwa σ(ω_τ) = ω_τ hanya sah karena ω_τ ∈ F.</p>
 </details>
@@ -1521,7 +1521,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membedakan perluasan radikal dari penutup normalnya.</p>
 <h4>Keterkaitan</h4>
-<p>Memotivasi pengadjoinan konjugat secara induktif di Bab 15B dan audit di Bab 20C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
+<p>Memotivasi pengadjoinan konjugat secara induktif di Bab 15B dan audit di Bab 20C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira setiap menara radikal atau setiap menara langkah kuadratik otomatis normal atas Q.</p>
 </details>
@@ -1542,7 +1542,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menjelaskan aspek notasi sebelum masuk pembuktian formal Bab 15–16.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 14A–14D sebelum penutupan normal Bab 15. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Melengkapi Bab 14A–14D sebelum penutupan normal Bab 15. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai aturan √(ab) = √a √b pada bilangan negatif atau kompleks hingga muncul kontradiksi 1 = √((-1)(-1)) = i·i = -1.</p>
 </details>
@@ -1567,7 +1567,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada karakteristik 0 (atau char(F) ∤ m).</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan Bab 14B–14C sebagai dasar penutupan normal Bab 15B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
+<p>Mengaplikasikan Bab 14B–14C sebagai dasar penutupan normal Bab 15B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyisipkan ζ_{nᵢ} hanya di tengah menara; pengadjoinan ζₘ di dasar sekaligus menjaga struktur menara tetap seragam.</p>
 </details>
@@ -1588,7 +1588,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berhenti dalam hingga langkah karena |Gal(Kᵢ₋₁/F)| berhingga.</p>
 <h4>Keterkaitan</h4>
-<p>Menjawab kendala Bab 14D dan menyiapkan analisis Gal(Kᵢ/Kᵢ₋₁) pada Bab 15C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
+<p>Menjawab kendala Bab 14D dan menyiapkan analisis Gal(Kᵢ/Kᵢ₋₁) pada Bab 15C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya mengadjoin akar x^(nᵢ) - aᵢ tanpa konjugat σ(aᵢ), sehingga perluasan gagal normal atas F.</p>
 </details>
@@ -1609,7 +1609,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada setiap tingkat menara penutup normal K₀ ⊆ ... ⊆ Kᵣ.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 14C dan Bab 15B untuk menyusun deret normal Gal(Kᵣ/F) di Bab 15D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Memakai Bab 14C dan Bab 15B untuk menyusun deret normal Gal(Kᵣ/F) di Bab 15D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba membuktikan Gal(Kᵢ/Kᵢ₋₁) siklik; sifat abelian saja sudah cukup untuk grup terpecahkan.</p>
 </details>
@@ -1630,7 +1630,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan keterpecahan untuk Kᵣ; penurunan ke medan pemecah E dilakukan di Bab 15E.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 15C dengan sifat grup terpecahkan Bab 13 dan diselesaikan di Bab 15E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Menggabungkan Bab 15C dengan sifat grup terpecahkan Bab 13 dan diselesaikan di Bab 15E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Melupakan bahwa kenormalan Gᵢ di G bergantung pada konstruksi Kᵢ/F agar Galois pada Bab 15B.</p>
 </details>
@@ -1651,7 +1651,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menutup arah perlu Teorema Galois; arah cukup dibahas di Bab 16–17.</p>
 <h4>Keterkaitan</h4>
-<p>Menggabungkan Bab 13B dan Bab 15D serta melandasi aplikasi Bab 18E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
+<p>Menggabungkan Bab 13B dan Bab 15D serta melandasi aplikasi Bab 18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira E ⊆ Kᵣ memberi pembenaman Gal(E/F) ≤ Gal(Kᵣ/F) sebagai subgrup, padahal ia menjadi grup kuosien.</p>
 </details>
@@ -1676,7 +1676,7 @@
 <h4>Batas Cakupan</h4>
 <p>Syarat mutlak: ζₚ ∈ F dan karakteristik F ≠ p.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Kebebasan Linear Bab 3 dan menghasilkan vektor eigen di Bab 16B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §6.</p>
+<p>Memakai Kebebasan Linear Bab 4A–4C dan menghasilkan vektor eigen di Bab 16B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §6.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira sembarang α ∈ E memberi (α, ζₚ) ≠ 0; jika α ∈ F, maka (α, ζₚ) = 0.</p>
 </details>
@@ -1697,7 +1697,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk seluruh ω ∈ F dengan ω^p = 1.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 16A dan langsung dipakai di Bab 16C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Melanjutkan Bab 16A dan langsung dipakai di Bab 16C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa membalik ω menjadi ω⁻¹ saat mengeluarkan faktor skalar dari penjumlahan.</p>
 </details>
@@ -1718,7 +1718,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya menjamin θ^p ∈ F; keberadaan θ ∉ F dipastikan di Bab 16D.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan sifat eigen Bab 16B dengan pembangkitan radikal Bab 16D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §6.</p>
+<p>Menghubungkan sifat eigen Bab 16B dengan pembangkitan radikal Bab 16D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §6.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira θ sendiri berada di F, padahal hanya θ^p yang masuk ke F.</p>
 </details>
@@ -1739,7 +1739,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bergantung pada syarat p prima; derajat komposit dipecah dulu ke faktor prima (Bab 17B).</p>
 <h4>Keterkaitan</h4>
-<p>Menyelesaikan teorema struktur siklik prima dan menjadi mesin Bab 17D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
+<p>Menyelesaikan teorema struktur siklik prima dan menjadi mesin Bab 17D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa memeriksa θ ≠ 0 sebelum menyimpulkan σ(θ) ≠ θ.</p>
 </details>
@@ -1760,7 +1760,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menjelaskan fenomena casus irreducibilis lewat teori Galois.</p>
 <h4>Keterkaitan</h4>
-<p>Memicu strategi pengadjoinan ζₘ di awal bukti arah cukup pada Bab 17A. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Memicu strategi pengadjoinan ζₘ di awal bukti arah cukup pada Bab 17A. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap setiap perluasan siklik berderajat 3 atas Q berbentuk Q(∛a) dengan a ∈ Q.</p>
 </details>
@@ -1785,7 +1785,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada karakteristik 0 (atau char(F) ∤ n).</p>
 <h4>Keterkaitan</h4>
-<p>Memakai Bab 13A dan Bab 14B sebelum menyaring deret di Bab 17B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
+<p>Memakai Bab 13A dan Bab 14B sebelum menyaring deret di Bab 17B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira [E' : F'] harus sama dengan [E : F]; pengadjoinan ζₙ sering memperkecil derajat.</p>
 </details>
@@ -1806,7 +1806,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konstruksi deret grup; pembalikan ke medan dilakukan di Bab 17C.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai penyaringan Bab 13D pada G' dari Bab 17A menuju Bab 17C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
+<p>Memakai penyaringan Bab 13D pada G' dari Bab 17A menuju Bab 17C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira tiap G'ᵢ harus normal di G'; cukup G'ᵢ ⊴ G'ᵢ₋₁.</p>
 </details>
@@ -1827,7 +1827,7 @@
 <h4>Batas Cakupan</h4>
 <p>Langkah menara bersifat Galois lokal (Kᵢ/Kᵢ₋₁ Galois), sudah cukup untuk resolven.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Korespondensi Galois Bab 9–10 pada Bab 17B menuju resolven di Bab 17D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Menerapkan Korespondensi Galois Bab 9–10 pada Bab 17B menuju resolven di Bab 17D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Khawatir Kᵢ tidak normal atas F'; kenormalan atas Kᵢ₋₁ saja sudah memadai.</p>
 </details>
@@ -1848,7 +1848,7 @@
 <h4>Batas Cakupan</h4>
 <p>Memberi konstruksi radikal eksplisit secara prinsip.</p>
 <h4>Keterkaitan</h4>
-<p>Mengawinkan menara Bab 17C dengan Bab 16D menuju kesimpulan di Bab 17E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Mengawinkan menara Bab 17C dengan Bab 16D menuju kesimpulan di Bab 17E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira resolven gagal bila F' ≠ F; pengadjoinan ζₙ di K₀ sah menurut definisi menara radikal.</p>
 </details>
@@ -1869,7 +1869,7 @@
 <h4>Batas Cakupan</h4>
 <p>Syarat char(F) = 0 (atau tidak membagi |Gal|).</p>
 <h4>Keterkaitan</h4>
-<p>Puncak teori Bab 13–17 dan jembatan ke contoh S₅ Bab 18 serta kasus terpecahkan Bab 19. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
+<p>Puncak teori Bab 13–17 dan jembatan ke contoh S₅ Bab 18 serta kasus terpecahkan Bab 19. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira semua persamaan derajat ≥ 5 tidak terpecahkan; yang mustahil hanyalah rumus radikal universal.</p>
 </details>
@@ -1894,7 +1894,7 @@
 <h4>Batas Cakupan</h4>
 <p>Langkah 1 dari 4 dalam pembuktian Gal(E/Q) ≅ S₅.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan faktorisasi polinomial dengan aksi transitif Bab 12B menuju analisis akar di Bab 18B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 13 §13.5; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Menghubungkan faktorisasi polinomial dengan aksi transitif Bab 12B menuju analisis akar di Bab 18B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 9 §9.4; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai p = 4 pada koefisien -4; Eisenstein mensyaratkan bilangan prima.</p>
 </details>
@@ -1915,7 +1915,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kalkulus hanya dipakai menghitung jumlah akar real, bukan mencari nilai akar.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 18A untuk mengekstrak dua pembangkit permutasi di Bab 18C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Melengkapi Bab 18A untuk mengekstrak dua pembangkit permutasi di Bab 18C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Tidak memakai Teorema Rolle untuk membatasi jumlah maksimum akar real.</p>
 </details>
@@ -1936,7 +1936,7 @@
 <h4>Batas Cakupan</h4>
 <p>Khas derajat prima 5; tidak langsung berlaku untuk derajat komposit.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan Bab 12C–12D pada hasil Bab 18A–18B menuju pembangkitan S₅ di Bab 18D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Menerapkan Bab 12C–12D pada hasil Bab 18A–18B menuju pembangkitan S₅ di Bab 18D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap 5-siklus selalu berurutan (1 2 3 4 5) sebelum menomori akar.</p>
 </details>
@@ -1957,7 +1957,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membutuhkan syarat p prima agar setiap jarak a ke b membangkitkan orbit penuh.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup bukti Gal(E/Q) ≅ S₅ dan langsung dipakai di Bab 18E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §55.</p>
+<p>Menutup bukti Gal(E/Q) ≅ S₅ dan langsung dipakai di Bab 18E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengganti σ dengan σ^k saat τ memetakan elemen tak-berdekatan pada σ.</p>
 </details>
@@ -1978,7 +1978,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membuktikan ketiadaan ekspresi radikal, bukan ketiadaan akar.</p>
 <h4>Keterkaitan</h4>
-<p>Menyatukan Bab 13E, 15E, dan 18D sebelum meninjau kasus terpecahkan di Bab 19. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
+<p>Menyatukan Bab 13E, 15E, dan 18D sebelum meninjau kasus terpecahkan di Bab 19. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
 <h4>Kesalahan umum</h4>
 <p>Menafsirkan hasil ini sebagai 'x⁵ - 4x + 2 = 0 tidak memiliki penyelesaian', padahal ia punya 5 akar di C.</p>
 </details>
@@ -2003,7 +2003,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada medan berkarakteristik ≠ 2.</p>
 <h4>Keterkaitan</h4>
-<p>Mengawali spektrum rumus eksplisit sebelum kubik di Bab 19B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.1; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.2.</p>
+<p>Mengawali spektrum rumus eksplisit sebelum kubik di Bab 19B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.1; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira grup Galois kuadratik selalu Z₂ meski Δ merupakan kuadrat di F.</p>
 </details>
@@ -2024,7 +2024,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menghubungkan rumus Cardano langsung dengan resolven Lagrange.</p>
 <h4>Keterkaitan</h4>
-<p>Mengaplikasikan Bab 11 dan Bab 16 sebelum kuartik di Bab 19C. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7.</p>
+<p>Mengaplikasikan Bab 11 dan Bab 16 sebelum kuartik di Bab 19C. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira kubik dengan 3 akar real (Δ &gt; 0) bisa dipecahkan tanpa bilangan kompleks di radikalnya (casus irreducibilis).</p>
 </details>
@@ -2045,7 +2045,7 @@
 <h4>Batas Cakupan</h4>
 <p>Derajat 4 merupakan batas atas eksistensi rumus radikal universal.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 19B dan berbanding lurus dengan batas Bab 18 serta pengecualian Bab 19D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7.</p>
+<p>Melanjutkan Bab 19B dan berbanding lurus dengan batas Bab 18 serta pengecualian Bab 19D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.6; Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira resolven kubik selalu taktereduksi; jika grup Galois D₄, V₄, atau Z₄, resolvennya tereduksi.</p>
 </details>
@@ -2066,7 +2066,7 @@
 <h4>Batas Cakupan</h4>
 <p>Mengoreksi salah kaprah populer tentang Teorema Abel-Ruffini.</p>
 <h4>Keterkaitan</h4>
-<p>Menyeimbangkan Bab 18E memakai Teorema Galois Bab 17E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
+<p>Menyeimbangkan Bab 18E memakai Teorema Galois Bab 17E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 33.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyatakan bahwa tidak ada persamaan berderajat 5 yang bisa dipecahkan dengan radikal.</p>
 </details>
@@ -2087,7 +2087,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada keterpecahan radikal dan rantai submedan siklotomik.</p>
 <h4>Keterkaitan</h4>
-<p>Merangkum Bab 7 dan Bab 14B dalam kerangka Bab 17E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.5; S. Lang, Algebra Ed. 3 (2002), Bab VI §3.</p>
+<p>Merangkum Bab 7 dan Bab 14B dalam kerangka Bab 17E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.5; S. Lang, Algebra Ed. 3 (2002), Bab VI §3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap ekspresi ⁿ√1 sudah menjelaskan struktur radikal submedan Q(ζₙ).</p>
 </details>
@@ -2097,45 +2097,45 @@
 <p><strong>Catatan:</strong> Batas: dossier lengkap V₄ dan S₃, audit normalitas menara dan kriteria radikal, serta batas generalisasi ke karakteristik p atau ekstensi tak-berhingga.</p>
 <details>
 <summary><h3>A. Dossier V₄</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: audit lengkap Q(√2, √3)/Q memetakan 5 subgrup V₄ ke 5 submedan yang seluruhnya normal.</p>
+<p><strong>Catatan:</strong> Titik penentu: audit lengkap Q(√5, √7)/Q memetakan 5 subgrup V₄ ke 5 submedan yang seluruhnya normal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyusun dossier lengkap korespondensi Galois bagi perluasan bikuadratik Q(√2, √3)/Q.</p>
+<p>Menyusun dossier lengkap korespondensi Galois bagi perluasan bikuadratik Q(√5, √7)/Q.</p>
 <h4>Poin bahasan</h4>
-<p>• Empat elemen V₄ = {id, σ, τ, στ} pada Q(√2, √3); • Lima subgrup dan lima medan tetap (termasuk Q(√6)); • Kenormalan seluruh submedan karena V₄ abelian</p>
+<p>• Empat elemen V₄ = {id, σ, τ, στ} pada Q(√5, √7); • Lima subgrup dan lima medan tetap (termasuk Q(√35)); • Kenormalan seluruh submedan karena V₄ abelian</p>
 <h4>Definisi &amp; notasi</h4>
-<p>E = Q(√2, √3) medan pemecah (x² - 2)(x² - 3) dengan σ(√2 ↦ -√2, √3 ↦ √3) dan τ(√2 ↦ √2, √3 ↦ -√3) membentuk V₄.</p>
+<p>E = Q(√5, √7) medan pemecah (x² - 5)(x² - 7) dengan σ(√5 ↦ -√5, √7 ↦ √7) dan τ(√5 ↦ √5, √7 ↦ -√7) membentuk V₄.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Subgrup berorde 2: ⟨σ⟩, ⟨τ⟩, ⟨στ⟩. 2) Medan tetap bersesuaian: Q(√3), Q(√2), dan Q(√6), semuanya berderajat 2 dan normal atas Q dengan kuosien Z₂.</p>
+<p>1) Subgrup berorde 2: ⟨σ⟩, ⟨τ⟩, ⟨στ⟩. 2) Medan tetap bersesuaian: Q(√7), Q(√5), dan Q(√35), semuanya berderajat 2 dan normal atas Q dengan kuosien Z₂.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pembangkit primitif √2 + √3 memenuhi x⁴ - 10x² + 1 = 0; (στ)(√6) = (-√2)(-√3) = √6 memastikan E^(⟨στ⟩) = Q(√6). Latihan: cek aksi στ pada Q(√2 + √3)/Q(√6).</p>
+<p>Contoh: Pembangkit primitif √5 + √7 memenuhi x⁴ - 24x² + 4 = 0; (στ)(√35) = (-√5)(-√7) = √35 memastikan E^(⟨στ⟩) = Q(√35). Latihan: cek aksi στ pada Q(√5 + √7)/Q(√35).</p>
 <h4>Batas Cakupan</h4>
 <p>Dossier grup abelian orde 4; kasus non-abelian disintesis di Bab 20B.</p>
 <h4>Keterkaitan</h4>
-<p>Mensintesis Bab 1, 9, 10, dan 12 sebelum Dossier S₃ di Bab 20B. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
+<p>Mensintesis Bab 1, 9, 10, dan 12 sebelum Dossier S₃ di Bab 20B. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; M. Artin, Algebra Ed. 2 (2011), Bab 16 §16.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Melupakan submedan ketiga Q(√6) saat mendaftar submedan Q(√2, √3).</p>
+<p>Melupakan submedan ketiga Q(√35) saat mendaftar submedan Q(√5, √7).</p>
 </details>
 <details>
 <summary><h3>B. Dossier S₃</h3></summary>
-<p><strong>Catatan:</strong> Titik penentu: audit Q(∛2, ω)/Q menyoroti kontras antara satu subgrup normal A₃ (medan tetap Q(ω)) dan tiga subgrup non-normal berorde 2.</p>
+<p><strong>Catatan:</strong> Titik penentu: audit Q(∛5, ω)/Q (medan pemecah x³ - 5) menyoroti satu subgrup normal A₃ dan tiga subgrup non-normal berorde 2.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menyusun dossier lengkap korespondensi Galois untuk medan pemecah kubik Q(∛2, ω)/Q.</p>
+<p>Menyusun dossier lengkap korespondensi Galois untuk medan pemecah kubik Q(∛5, ω)/Q.</p>
 <h4>Poin bahasan</h4>
 <p>• Enam elemen dan enam subgrup S₃; • Satu submedan kuadratik normal Q(ω) untuk A₃; • Tiga submedan kubik konjugat tak-normal</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk E = Q(∛2, ω), Gal(E/Q) = ⟨σ, τ⟩ ≅ S₃ dengan σ(∛2) = ∛2·ω, σ(ω) = ω dan τ(∛2) = ∛2, τ(ω) = ω².</p>
+<p>Untuk medan pemecah x³ - 5 atas Q, yaitu E = Q(∛5, ω), Gal(E/Q) = ⟨σ, τ⟩ ≅ S₃ dengan σ(∛5) = ∛5·ω, σ(ω) = ω dan τ(∛5) = ∛5, τ(ω) = ω².</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) E^(A₃) = Q(ω) berderajat 2, normal atas Q. 2) Medan tetap ⟨τ⟩, ⟨σ²τ⟩, ⟨στ⟩ berturut-turut Q(∛2), Q(∛2·ω), Q(∛2·ω²), berderajat 3, saling konjugat, dan tak-normal atas Q.</p>
+<p>1) E^(A₃) = Q(ω) berderajat 2, normal atas Q (Δ = -675). 2) Medan tetap ⟨τ⟩, ⟨σ²τ⟩, ⟨στ⟩ berturut-turut Q(∛5), Q(∛5·ω), Q(∛5·ω²), berderajat 3, saling konjugat, dan tak-normal atas Q.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Q(∛2) ∩ Q(ω) = Q dan kompositnya adalah E; rantai S₃ ⊵ A₃ ⊵ {1} memandu rumus Cardano. Latihan: tuliskan aksi ke-6 elemen S₃ pada basis {1, ∛2, ∛4, ω, ∛2·ω, ∛4·ω}.</p>
+<p>Contoh: Q(∛5) ∩ Q(ω) = Q dan kompositnya adalah E; rantai S₃ ⊵ A₃ ⊵ {1} memandu pemecahan x³ - 5 = 0. Latihan: tuliskan aksi ke-6 elemen S₃ pada basis {1, ∛5, ∛25, ω, ∛5·ω, ∛25·ω}.</p>
 <h4>Batas Cakupan</h4>
 <p>Dossier prototipe non-abelian terkecil; melengkapi Bab 20A.</p>
 <h4>Keterkaitan</h4>
-<p>Mengintegrasikan Bab 11 dan 19B sebelum audit kesalahan di Bab 20C–20D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 32.</p>
+<p>Mengintegrasikan Bab 11 dan 19B sebelum audit kesalahan di Bab 20C–20D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.2; Gallian, Contemporary Abstract Algebra Ed. 9 (2016), Bab 32.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira hanya ada 4 submedan di Q(∛2, ω) karena melupakan subgrup konjugat ⟨στ⟩ dan ⟨σ²τ⟩.</p>
+<p>Mengira hanya ada 4 submedan di Q(∛5, ω) karena melupakan subgrup konjugat ⟨στ⟩ dan ⟨σ²τ⟩.</p>
 </details>
 <details>
 <summary><h3>C. Audit normalitas menara</h3></summary>
@@ -2154,7 +2154,7 @@
 <h4>Batas Cakupan</h4>
 <p>Audit metodologis pada pembuktian menara radikal.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan Bab 14D dan Bab 15B sebelum audit kriteria di Bab 20D. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
+<p>Menghubungkan Bab 14D dan Bab 15B sebelum audit kriteria di Bab 20D. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; J. B. Fraleigh, A First Course in Abstract Algebra Ed. 7 (2003), §56.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap rantai perluasan berderajat 2 beruntun otomatis normal atas medan dasar Q.</p>
 </details>
@@ -2171,11 +2171,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) x⁵ - 2 terpecahkan (Gal ≅ F₂₀), sedangkan x⁵ - 4x + 2 tidak (Gal ≅ S₅). 2) Pada casus irreducibilis kubik, E ⊂ R namun Fᵣ wajib memuat ω ∈ C ∖ R, jadi E ⊊ Fᵣ. 3) Di char(F) = p, x^p - x - a = 0 siklik berderajat p namun bukan radikal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: x³ - 3x + 1 (semua akar real, Gal ≅ Z₃) memiliki E ⊂ R ∩ Q(ω) = Q? Tidak, E ⊂ R sehingga Fᵣ = E(ω) lebih besar dari E. Latihan: cek apakah x⁶ - 2 = 0 terpecahkan oleh radikal atas Q.</p>
+<p>Contoh: x³ - 3x + 1 (semua akar real, Gal ≅ Z₃) memiliki E ⊂ R, sedangkan ω ∉ R, sehingga menara radikalnya memenuhi E ⊊ Fᵣ = E(ω). Latihan: cek apakah x⁶ - 2 = 0 terpecahkan oleh radikal atas Q.</p>
 <h4>Batas Cakupan</h4>
 <p>Daftar periksa akhir sebelum menyimpulkan keterpecahan sembarang polinomial.</p>
 <h4>Keterkaitan</h4>
-<p>Mensintesis Bab 14–19 menuju batas generalisasi Bab 20E. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
+<p>Mensintesis Bab 14–19 menuju batas generalisasi Bab 20E. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.7; T. W. Judson, Abstract Algebra: Theory &amp; Applications (2024), Bab 23.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan polinomial tak-terpecahkan hanya karena taktereduksi berderajat 5 tanpa memeriksa grup Galoisnya.</p>
 </details>
@@ -2196,7 +2196,7 @@
 <h4>Batas Cakupan</h4>
 <p>Batas akhir buku: peta jalan ke topik lanjutan tanpa bukti teknisnya.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup keseluruhan Buku 21 dari Bab 1 hingga Bab 20 dan menunjuk ke Aljabar Lanjut serta Teori Bilangan Aljabar. Sumber: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.8; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
+<p>Menutup keseluruhan Buku 21 dari Bab 1 hingga Bab 20 dan menunjuk ke Aljabar Lanjut serta Teori Bilangan Aljabar. Rujukan: Dummit &amp; Foote, Abstract Algebra Ed. 3 (2004), Bab 14 §14.8; S. Lang, Algebra Ed. 3 (2002), Bab VI §7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerapkan Teorema Fundamental klasik secara langsung pada perluasan tak-berhingga tanpa topologi Krull.</p>
 </details>
