@@ -36,7 +36,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Call Stack Space adalah memori sementara yang dipakai oleh frame pemanggilan fungsi aktif sepanjang jalur dari akar hingga simpul terdalam saat ini.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tinggi pohon H: `⌊log2 N⌋ ≤ H ≤ N - 1`; ruang rekursi Tree DFS = O(H).</p>
+<p>Tinggi pohon H: `⌊log2 N⌋ + 1 ≤ H ≤ N` (konvensi 1-indexed berbasis jumlah level simpul seperti `maxDepth`); ruang rekursi Tree DFS = O(H).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hitung kedalaman maksimum fungsi `maxDepth(root)` pada pohon miring kanan 1→2→3→4 (N=4, H=4). Frame yang aktif serentak di puncak rekursi adalah `[maxDepth(1), maxDepth(2), maxDepth(3), maxDepth(4), maxDepth(None)]` → butuh 5 frame = O(N). Sebaliknya pada pohon biner penuh 15 simpul (H=4), hanya 4–5 frame yang aktif bersamaan! Latihan: Mengapa kompleksitas waktu fungsi rekursif bercabang dua `f(n-1) + f(n-1)` adalah O(2^n) sedangkan ruangnya tetap O(n)?</p>
 <h4>Batas Cakupan</h4>
@@ -432,7 +432,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus: heuristik pemilihan metode kueri pohon di wawancara.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 4 dengan jembatan pemilihan antara solusi wawancara (Buku 23) dan algoritma kompetitif (Buku 11 Bab 14). Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4; Laaksonen, Guide to Competitive Programming (2018) §10.2.</p>
+<p>Menutup Bab 4 dengan jembatan pemilihan antara solusi wawancara (Buku 23) dan algoritma kompetitif (Buku 11 Bab 14). Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4; Laaksonen, Competitive Programmer's Handbook (2018) §18.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Langsung mengimplementasikan Binary Lifting atau HLD yang rumit padahal soal hanya memanggil fungsi satu kali.</p>
 </details>
@@ -671,11 +671,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Loop tetangga standar: untuk setiap (dr, dc) dalam dirs, hitung nr = r + dr, nc = c + dc; lanjutkan hanya jika 0 ≤ nr &lt; R, 0 ≤ nc &lt; C, dan sel (nr, nc) belum dikunjungi serta valid.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada grid 3×3 dengan sel awal (1, 1), vektor 4-arah menghasilkan tetangga (0,1), (2,1), (1,0), dan (1,2). Dari pojok (0,0), tetangga (-1,0) dan (0,-1) tersaring oleh in_bounds sehingga tersisa (1,0) dan (0,1). Kompleksitas iterasi tetangga O(1) per sel, total O(R·C).</p>
+<p>Pada grid 3×3 dengan sel awal (1, 1), vektor 4-arah menghasilkan tetangga (0,1), (2,1), (1,0), dan (1,2). Dari pojok (0,0), tetangga (-1,0) dan (0,-1) tersaring oleh in_bounds sehingga tersisa (1,0) dan (0,1). Kompleksitas iterasi tetangga O(1) per sel, total O(R·C). Latihan: Jika bergerak 8-arah dari pojok (0, 2) pada grid 3×3, sel tetangga mana saja yang lolos fungsi in_bounds?</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas pemodelan arah dan validasi batas pada grid statis 2D; tidak membahas graf eksplisit dengan daftar sisi acak (Bab 8) maupun grid berbobot (Bab 10).</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §18.1; Laaksonen, Competitive Programmer's Handbook (2018) §12.1.</p>
+<p>Membuka Bab 7 sebagai fondasi pemodelan grid 2D sebelum masuk ke penghitungan komponen pada 7.B dan Multi-Source BFS pada 7.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §18.1; Laaksonen, Competitive Programmer's Handbook (2018) §12.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menukar indeks baris dan kolom (grid[c][r]), lupa mengecek R == 0 sebelum akses grid[0], atau menulis 4 blok if terpisah yang rawan typo.</p>
 </details>
@@ -692,11 +692,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Count Islands: untuk tiap (r, c), jika grid[r][c] == '1', naikkan count += 1 lalu panggil sink(r, c) yang mengubah semua sel terhubung menjadi '0'. Max Area mengembalikan integer luas tiap komponen dan mengambil max.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Grid 3×3 baris: ['1','1','0'], ['1','0','0'], ['0','0','1']. Pemindaian menemukan (0,0), DFS menenggelamkan (0,0),(0,1),(1,0) dengan luas 3 (count=1). Lanjut hingga (2,2), DFS menenggelamkan (2,2) dengan luas 1 (count=2). Total pulau = 2, luas maks = 3 dalam O(R·C) waktu.</p>
+<p>Grid 3×3 baris: ['1','1','0'], ['1','0','0'], ['0','0','1']. Pemindaian menemukan (0,0), DFS menenggelamkan (0,0),(0,1),(1,0) dengan luas 3 (count=1). Lanjut hingga (2,2), DFS menenggelamkan (2,2) dengan luas 1 (count=2). Total pulau = 2, luas maks = 3 dalam O(R·C) waktu. Latihan: Pada grid [['1','0','1'],['1','1','0'],['0','0','1']], tentukan jumlah pulau dan luas pulau maksimum yang dikembalikan.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penelusuran komponen tunggal atau terpisah menggunakan DFS/BFS; penggabungan pulau dinamis per kueri dibahas pada Union-Find (Bab 11).</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §16.19; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.2.</p>
+<p>Menerapkan vektor arah dari 7.A untuk menghitung pulau, dan menjadi prasyarat bagi pola Multi-Source BFS pada 7.C serta Shortest Bridge di 7.E. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §16.19; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Pada Flood Fill, lupa mengembalikan lebih awal jika grid[sr][sc] == newColor sehingga sel ditandai ulang tanpa henti; atau lupa menandai sel sebelum rekursi.</p>
 </details>
@@ -713,11 +713,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Masukkan seluruh s ∈ S ke queue dengan jarak 0. Pada tiap iterasi level, keluarkan sebanyak size = len(queue) simpul, ekspansi tetangga valid yang belum dikunjungi dengan jarak d + 1, lalu naikkan menit jika ada sel baru terinfeksi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Rotting Oranges 3×3: busuk di (0,0), segar di (0,1),(1,0),(2,2), kosong di (1,1),(2,1). Awal: queue=[(0,0)], fresh=3. Menit 1: (0,1) dan (1,0) membusuk, fresh=1. Menit 2: tidak ada tetangga segar baru. Queue kosong namun fresh=1 &gt; 0, hasil = -1. Kompleksitas O(R·C).</p>
+<p>Rotting Oranges 3×3: busuk di (0,0), segar di (0,1),(1,0),(2,2), kosong di (1,1),(2,1). Awal: queue=[(0,0)], fresh=3. Menit 1: (0,1) dan (1,0) membusuk, fresh=1. Menit 2: tidak ada tetangga segar baru. Queue kosong namun fresh=1 &gt; 0, hasil = -1. Kompleksitas O(R·C). Latihan: Jika seluruh jeruk awal di grid sudah busuk (fresh = 0), berapa menit yang harus dikembalikan algoritma?</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk bobot langkah seragam (1 unit per langkah); grid dengan biaya langkah berbeda membutuhkan Dijkstra (Bab 10).</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2; Laaksonen, Competitive Programmer's Handbook (2018) §12.2.</p>
+<p>Memperluas BFS komponen tunggal di 7.B menjadi ekspansi serentak banyak sumber, serta dipakai kembali pada studi kasus zona kurir di 15.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2; Laaksonen, Competitive Programmer's Handbook (2018) §12.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menambah penghitung menit meskipun tidak ada sel segar baru yang terinfeksi pada gelombang terakhir, atau tidak melacak sisa fresh sehingga mengembalikan waktu padahal ada sel terisolasi.</p>
 </details>
@@ -734,11 +734,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Surrounded Regions: jalankan DFS dari seluruh 'O' di baris/kolom batas untuk menandai '#'. Setelah selesai, sel 'O' → 'X' dan '#' → 'O'. Pacific Atlantic: DFS dari tepi kiri/atas ke pac, tepi kanan/bawah ke atl, lalu ambil sel di keduanya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Pacific Atlantic 3×3 dengan tepi atas-kiri menyentuh Pasifik dan bawah-kanan menyentuh Atlantik, air mengalir ke sel lebih tinggi atau sama saat ditelusuri mundur dari laut. Sel (0,2) dan (2,0) sering menjadi titik temu dua lautan dengan total waktu O(R·C).</p>
+<p>Pada Pacific Atlantic 3×3 dengan tepi atas-kiri menyentuh Pasifik dan bawah-kanan menyentuh Atlantik, air mengalir ke sel lebih tinggi atau sama saat ditelusuri mundur dari laut. Sel (0,2) dan (2,0) sering menjadi titik temu dua lautan dengan total waktu O(R·C). Latihan: Pada Pacific Atlantic, mengapa kita memeriksa tinggi[nr][nc] ≥ tinggi[r][c] alih-alih ≤ saat menelusuri dari tepi laut?</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya membahas grid statis 2D dengan syarat keterjangkauan tepi; tidak membahas masalah pulau dinamis atau aliran maksimum (Buku 11).</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §18.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.6.</p>
+<p>Melengkapi pola penelusuran grid 7.B–7.C dengan membalik arah dari tepi, sebelum digabungkan pada masalah dua-fase di 7.E. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §18.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Salah arah pertidaksamaan saat reverse flow (menulis tinggi[nr][nc] ≤ tinggi[r][c] alih-alih ≥), atau menimpa marker '#' terlalu dini sebelum seluruh tepi selesai dipindai.</p>
 </details>
@@ -755,11 +755,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Fase 1: temukan sel '1' pertama, jalankan DFS untuk menandai sel pulau pertama sebagai '2' dan masukkan semua selnya ke queue. Fase 2: BFS 4-arah dari queue; saat menemukan sel '1', kembalikan langkah saat ini.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Grid 3×3: [[0,1,0],[0,0,0],[0,0,1]]. DFS dari (0,1) menandai (0,1)='2' dan queue=[(0,1)]. BFS langkah 0 ekspansi (0,0),(0,2),(1,1) jadi '2'. Langkah 1 dari (1,1) ke (1,2) dan (2,1). Langkah 2 dari (1,2) menyentuh (2,2)=='1', mengembalikan 2 jembatan. Kompleksitas O(R·C).</p>
+<p>Grid 3×3: [[0,1,0],[0,0,0],[0,0,1]]. DFS dari (0,1) menandai (0,1)='2' dan queue=[(0,1)]. BFS langkah 0 ekspansi (0,0),(0,2),(1,1) jadi '2'. Langkah 1 dari (1,1) ke (1,2) dan (2,1). Langkah 2 dari (1,2) menyentuh (2,2)=='1', mengembalikan 2 jembatan. Kompleksitas O(R·C). Latihan: Pada Shortest Path in Binary Matrix 2×2 [[0,0],[1,0]], berapa panjang lintasan terpendek 8-arah dari (0,0) ke (1,1)?</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada tepat dua pulau atau jalur 8-arah tanpa bobot; untuk ≥ 3 pulau dengan biaya koneksi minimum gunakan Kruskal/Prim (Bab 11).</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2–§20.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.1.</p>
+<p>Menggabungkan DFS komponen 7.B dan Multi-Source BFS 7.C dalam satu alur, lalu dioptimasi manajemen memorinya pada 7.F. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2–§20.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengecek kasus N == 1 pada Binary Matrix (panjang jalur 1 jika grid[0][0] == 0), atau menaikkan langkah jembatan setelah menyentuh pulau kedua sehingga off-by-one (+1).</p>
 </details>
@@ -776,11 +776,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada grid diamanatkan semua sel dapat dicapai, jika visited ditandai saat pop, dua tetangga (r-1, c) dan (r, c-1) keduanya memasukkan (r, c) ke queue, menghasilkan hingga 2^d duplikat pada kedalaman d.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada grid 4×4 penuh '0' dari (0,0): menandai visited saat push menjaga panjang maks queue ≤ 4 (diagonal terbesar). Menandai saat pop membuat (1,1) masuk dua kali, (1,2) tiga kali, dan (3,3) masuk 20 kali sebelum diproses. Kompleksitas O(R·C) hanya terjamin bila ditandai saat push.</p>
+<p>Pada grid 4×4 penuh '0' dari (0,0): menandai visited saat push menjaga panjang maks queue ≤ 4 (diagonal terbesar). Menandai saat pop membuat (1,1) masuk dua kali, (1,2) tiga kali, dan (3,3) masuk 20 kali sebelum diproses. Kompleksitas O(R·C) hanya terjamin bila ditandai saat push. Latihan: Mengapa menandai visited saat pop pada BFS grid kosong 500×500 memicu lonjakan ukuran antrean dan TLE?</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk BFS tanpa bobot; pengecualian pada Dijkstra di mana simpul yang sama bisa masuk priority queue berkali-kali dengan jarak lebih pendek (Bab 10).</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §12.2; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.1.</p>
+<p>Menutup Bab 7 dengan aturan penandaan visited saat push agar siap melangkah ke graf eksplisit bersiklus pada Bab 8. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §12.2; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menandai visited setelah popleft() sehingga menyebabkan TLE/MLE pada kasus uji grid kosong berukuran 500×500, atau lupa bahwa Python punya batas rekursi default 1000 untuk DFS grid.</p>
 </details>
@@ -801,11 +801,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>DFS Clone: jika node None kembalikan None; jika node di map kembalikan map[node]; buat copy = Node(node.val), simpan map[node] = copy sebelum loop tetangga, lalu copy.neighbors.append(dfs(nbr)).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Graf siklus 1–2–3–4–1: dfs(1) membuat copy(1) dan menyimpannya di map. Saat mengunjungi 2→3→4→1, panggilan dfs(1) menemukan 1 sudah ada di map dan langsung mengembalikan copy(1) tanpa rekursi ulang. Kompleksitas O(V + E) waktu dan O(V) ruang.</p>
+<p>Graf siklus 1–2–3–4–1: dfs(1) membuat copy(1) dan menyimpannya di map. Saat mengunjungi 2→3→4→1, panggilan dfs(1) menemukan 1 sudah ada di map dan langsung mengembalikan copy(1) tanpa rekursi ulang. Kompleksitas O(V + E) waktu dan O(V) ruang. Latihan: Mengapa pada Clone Graph kita wajib menyimpan old_to_new[node] = copy sebelum memanggil dfs(neighbor)?</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas graf tanpa bobot dalam memori; kloning linked list dengan random pointer dibahas di Bab 6.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §18.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.1.</p>
+<p>Mengalihkan pemodelan dari grid implisit Bab 7 ke graf eksplisit adjacency list sebagai bekal deteksi siklus pada 8.B dan 8.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §18.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Memasukkan copy ke map setelah loop tetangga selesai (menyebabkan stack overflow pada siklus), atau lupa menangani input graf kosong (node is None).</p>
 </details>
@@ -822,11 +822,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>dfs(u, parent): tandai u visited; untuk tiap v ∈ adj[u], jika v belum visited dan dfs(v, u) True maka return True; jika v sudah visited dan v ≠ parent maka return True. Return False.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Graf sisi [(0,1),(1,2),(2,0)]: dfs(0,-1) → dfs(1,0) melihat tetangga 0 (visited tapi 0==parent, abaikan), lanjut dfs(2,1) melihat tetangga 0 (visited dan 0≠1 → SIKLUS!). Kompleksitas O(V + E) waktu, O(V) ruang tumpukan.</p>
+<p>Graf sisi [(0,1),(1,2),(2,0)]: dfs(0,-1) → dfs(1,0) melihat tetangga 0 (visited tapi 0==parent, abaikan), lanjut dfs(2,1) melihat tetangga 0 (visited dan 0≠1 → SIKLUS!). Kompleksitas O(V + E) waktu, O(V) ruang tumpukan. Latihan: Pada graf tak berarah 0–1–2 dengan sisi [(0,1),(1,2)], mengapa dfs(1, 0) tidak menganggap tetangga 0 sebagai siklus?</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk graf tanpa multi-edge; jika graf memiliki self-loop atau parallel edges, tangani secara eksplisit atau gunakan DSU pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.3; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.8.</p>
+<p>Memanfaatkan representasi adjacency list dari 8.A untuk deteksi siklus tak berarah, yang kelak dibandingkan dengan DSU pada 11.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.3; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa meneruskan parameter parent sehingga sisi balik ke induk langsung dianggap siklus palsu, atau hanya memulai DFS dari simpul 0 pada graf terputus.</p>
 </details>
@@ -843,11 +843,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>state[u] = 1; untuk tiap v ∈ adj[u]: jika state[v] == 1 return True (siklus); jika state[v] == 0 dan dfs(v) return True; setelah loop, state[u] = 2 dan return False.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Graf intan 0→1→3, 0→2→3: dari 0(1)→1(1)→3(1→2), lalu 1(2). Cabang 0→2(1) melihat 3 berstatus 2 (aman, bukan 1). Tidak ada siklus. Bandingkan jika ada 3→0: saat di 3(1), tetangga 0 berstatus 1 → SIKLUS terdeteksi. Waktu O(V + E).</p>
+<p>Graf intan 0→1→3, 0→2→3: dari 0(1)→1(1)→3(1→2), lalu 1(2). Cabang 0→2(1) melihat 3 berstatus 2 (aman, bukan 1). Tidak ada siklus. Bandingkan jika ada 3→0: saat di 3(1), tetangga 0 berstatus 1 → SIKLUS terdeteksi. Waktu O(V + E). Latihan: Pada graf berarah 0→1→2 dan 0→2, berapa status simpul 2 saat cabang 0→2 memeriksanya, dan apakah itu siklus?</p>
 <h4>Batas Cakupan</h4>
 <p>Menggunakan DFS 3-warna untuk deteksi siklus; implementasi Kahn's Algorithm (BFS indegree) dibahas penuh di Bab 9.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.3–§20.4; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.4.</p>
+<p>Membedakan aturan siklus graf berarah dari graf tak berarah di 8.B, sekaligus menjadi prasyarat langsung Topological Sort pada Bab 9. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.3–§20.4; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan boolean visited tunggal seperti graf tak berarah sehingga graf intan (DAG) salah terdeteksi memiliki siklus, atau lupa mengubah status ke 2 sebelum return False.</p>
 </details>
@@ -864,11 +864,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk tiap simpul i belum berwarna: set color[i] = 0, jalankan BFS/DFS. Untuk setiap tetangga v dari u: jika color[v] == -1 set color[v] = color[u] ^ 1; jika color[v] == color[u] kembalikan False.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Segitiga 0–1–2–0: color[0]=0 → color[1]=1 → color[2]=0. Saat mengecek sisi (2,0), color[2]==0 == color[0]==0 → konflik, return False. Persegi 0–1–2–3–0 mendapat warna 0,1,0,1 tanpa konflik → True. Kompleksitas O(V + E).</p>
+<p>Segitiga 0–1–2–0: color[0]=0 → color[1]=1 → color[2]=0. Saat mengecek sisi (2,0), color[2]==0 == color[0]==0 → konflik, return False. Persegi 0–1–2–3–0 mendapat warna 0,1,0,1 tanpa konflik → True. Kompleksitas O(V + E). Latihan: Apakah graf siklus berpanjang 4 (0–1–2–3–0) bersifat bipartit? Tunjukkan pembagian warna 0 dan 1 tiap simpul.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya untuk 2-pewarnaan (bipartit); pewarnaan k-warna (NP-complete secara umum) berada di ranah backtracking (Bab 13).</p>
 <h4>Keterkaitan</h4>
-<p>Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2.</p>
+<p>Menggunakan kembali pewarnaan simpul dari 8.C dalam bentuk 2-warna untuk menguji ketiadaan siklus ganjil sebelum membahas safe states di 8.E. Sumber: Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya mengecek komponen dari simpul 0 sehingga komponen kedua yang mengandung segitiga ganjil terlewat, atau menggunakan visited terpisah padahal array color sudah berfungsi sebagai penanda visited.</p>
 </details>
@@ -885,11 +885,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dengan DFS 3-warna pada 8.C: ubah return menjadi Boolean 'apakah simpul ini aman?'. Jika state[v] == 1 atau tidak aman, return False (biarkan state[u] tetap 1). Hanya jika semua tetangga aman, set state[u] = 2 dan return True.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Graf: 0→1, 1→2, 2→0, 1→3 (3 terminal). dfs(3) aman (state=2). dfs(0)→1→2→0(state 1, tidak aman) sehingga 2, 1, dan 0 tetap berstatus 1 (tidak aman). Hanya [3] yang aman. Kompleksitas O(V + E).</p>
+<p>Graf: 0→1, 1→2, 2→0, 1→3 (3 terminal). dfs(3) aman (state=2). dfs(0)→1→2→0(state 1, tidak aman) sehingga 2, 1, dan 0 tetap berstatus 1 (tidak aman). Hanya [3] yang aman. Kompleksitas O(V + E). Latihan: Jika simpul 1 memiliki sisi keluar ke terminal 3 dan ke siklus 2→1, apakah simpul 1 termasuk safe node?</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk Redundant Connection pada graf tak berarah, implementasi efisien menggunakan DSU dibahas di Bab 11; di sini fokus pada intuisi siklus graf berarah.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §16.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.4.</p>
+<p>Menutup Bab 8 dengan memperluas status 3-warna dari 8.C untuk simpul aman dan menjadi jembatan ke ketergantungan DAG di Bab 9. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §16.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap simpul yang punya satu jalur keluar ke terminal pasti aman padahal jalur lainnya mengarah ke siklus, atau lupa mengurutkan daftar simpul aman secara menaik.</p>
 </details>
@@ -910,11 +910,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Inisialisasi queue = [i for i in range(n) if indegree[i] == 0]. Saat pop u: append u ke order; untuk tiap v ∈ adj[u], indegree[v] -= 1, jika indegree[v] == 0 masukkan v ke queue. Hasil valid jika len(order) == n.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>numCourses=4, prereq=[[1,0],[2,0],[3,1],[3,2]]. Indegree: [0,1,1,2]. Queue awal [0]. Pop 0 → order=[0], indegree[1]=0, indegree[2]=0, queue=[1,2]. Pop 1 → order=[0,1], indegree[3]=1. Pop 2 → order=[0,1,2], indegree[3]=0, queue=[3]. Pop 3 → order=[0,1,2,3]. Panjang 4 == 4 (valid). Waktu O(V + E).</p>
+<p>numCourses=4, prereq=[[1,0],[2,0],[3,1],[3,2]]. Indegree: [0,1,1,2]. Queue awal [0]. Pop 0 → order=[0], indegree[1]=0, indegree[2]=0, queue=[1,2]. Pop 1 → order=[0,1], indegree[3]=1. Pop 2 → order=[0,1,2], indegree[3]=0, queue=[3]. Pop 3 → order=[0,1,2,3]. Panjang 4 == 4 (valid). Waktu O(V + E). Latihan: Pada prasyarat [[1,0],[0,1]] untuk 2 kursus, berapa isi array indegree awal dan panjang order yang dihasilkan Kahn?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus DAG atau deteksi siklus ketergantungan; jika graf memiliki bobot lintasan terpanjang pada DAG lihat subbab 9.D.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.4; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.7.</p>
+<p>Mengubah deteksi siklus graf berarah di 8.C menjadi pengurutan topologi BFS indegree sebagai dasar seluruh variasi pada 9.B–9.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.4; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Terbalik membangun arah sisi ([a, b] berarti b → a, bukan a → b), atau lupa mengembalikan array kosong [] saat siklus terdeteksi di Course Schedule II.</p>
 </details>
@@ -931,11 +931,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk i dari 0 ke len(words)-2: ambil w1, w2. Jika len(w1) &gt; len(w2) dan w1[:len(w2)] == w2, return ''. Cari j pertama di mana w1[j] ≠ w2[j]: jika w2[j] ∉ adj[w1[j]], tambah sisi dan naikkan indegree[w2[j]], lalu break.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>words = ['wrt','wrf','er','ett','rftt']. Pasangan (wrt, wrf) → t→f; (wrf, er) → w→e; (er, ett) → r→t; (ett, rftt) → e→r. Graf: w→e→r→t→f. Kahn menghasilkan 'wertf'. Jika ada ['abc','ab'], prefiks ilegal langsung return ''. Waktu O(C) dengan C total karakter.</p>
+<p>words = ['wrt','wrf','er','ett','rftt']. Pasangan (wrt, wrf) → t→f; (wrf, er) → w→e; (er, ett) → r→t; (ett, rftt) → e→r. Graf: w→e→r→t→f. Kahn menghasilkan 'wertf'. Jika ada ['abc','ab'], prefiks ilegal langsung return ''. Waktu O(C) dengan C total karakter. Latihan: Mengapa daftar kata ['abc', 'ab'] pada Alien Dictionary harus langsung mengembalikan string kosong ''?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengembalikan salah satu urutan alfabet valid; jika diminta urutan terkecil secara leksikografis, ganti deque dengan min-heap.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §16.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.4.</p>
+<p>Menerapkan template Kahn dari 9.A pada ekstraksi aturan leksikografis, lalu dibandingkan dengan pengupasan daun tak berarah di 9.C. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §16.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengecek kasus prefiks ['abc', 'ab'], lupa break setelah karakter berbeda pertama ditemukan, atau memasukkan karakter yang sama ke adj berkali-kali.</p>
 </details>
@@ -952,11 +952,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika n ≤ 2, return list(range(n)). Masukkan simpul dengan degree[i] == 1 ke leaves. Selama remaining &gt; 2: remaining -= len(leaves); untuk tiap daun, kurangi degree tetangganya; jika degree tetangga == 1, masukkan ke new_leaves.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>n=6, sisi [[3,0],[3,1],[3,2],[3,4],[5,4]]. Daun awal: [0,1,2,5], remaining=6. Pangkas 4 daun → remaining=2, derajat simpul 3 turun dari 4 ke 1 dan simpul 4 turun dari 2 ke 1. new_leaves=[3,4]. Karena remaining == 2, loop berhenti, hasil [3, 4]. Waktu O(V).</p>
+<p>n=6, sisi [[3,0],[3,1],[3,2],[3,4],[5,4]]. Daun awal: [0,1,2,5], remaining=6. Pangkas 4 daun → remaining=2, derajat simpul 3 turun dari 4 ke 1 dan simpul 4 turun dari 2 ke 1. new_leaves=[3,4]. Karena remaining == 2, loop berhenti, hasil [3, 4]. Waktu O(V). Latihan: Pada pohon garis lurus 0–1–2–3–4 (5 simpul), simpul mana yang tersisa sebagai akar Minimum Height Tree?</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya berlaku untuk graf pohon asiklik terhubung; graf umum memerlukan penghitungan jarak All-Pairs atau Rerooting DP.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §14.2; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.1.</p>
+<p>Mengadaptasi ide penghapusan derajat-1 dari Kahn 9.A ke graf pohon tak berarah sebelum kembali ke penjadwalan DAG paralel di 9.D. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §14.2; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan batas remaining &gt; 1 (sehingga membuang salah satu dari 2 pusat valid), atau lupa menangani kasus n == 1 di mana simpul 0 memiliki derajat 0.</p>
 </details>
@@ -973,11 +973,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Parallel Courses III: inisialisasi finish[i] = time[i] untuk simpul ber-indegree 0. Saat memproses u → v: finish[v] = max(finish[v], finish[u] + time[v]); kurangi indegree[v], enqueue jika 0. Jawaban akhir = max(finish).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>3 kursus, time=[3,2,5], relasi 1→3, 2→3. Awal: finish=[3,2,0], queue=[1,2]. Pop 1: finish[3]=max(0, 3+5)=8. Pop 2: finish[3]=max(8, 2+5)=8, indegree[3]=0. Pop 3. Total waktu minimum = max([3,2,8]) = 8 bulan. Kompleksitas O(V + E).</p>
+<p>3 kursus, time=[3,2,5], relasi 1→3, 2→3. Awal: finish=[3,2,0], queue=[1,2]. Pop 1: finish[3]=max(0, 3+5)=8. Pop 2: finish[3]=max(8, 2+5)=8, indegree[3]=0. Pop 3. Total waktu minimum = max([3,2,8]) = 8 bulan. Kompleksitas O(V + E). Latihan: Jika kursus A (3 bulan) dan B (5 bulan) sama-sama prasyarat kursus C (2 bulan), berapa waktu minimum menyelesaikan C?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus penjadwalan tanpa batas jumlah kursus per semester; batasan k kursus per semester (Parallel Courses II) memerlukan Bitmask DP (Buku 24).</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §22.2; Laaksonen, Competitive Programmer's Handbook (2018) §16.2.</p>
+<p>Memperluas Kahn level-by-level dari 9.A untuk menghitung durasi jalur kritis DAG, sebelum menutup Bab 9 dengan lintasan sisi di 9.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §22.2; Laaksonen, Competitive Programmer's Handbook (2018) §16.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan penjumlahan level BFS biasa saat tiap kursus memiliki durasi berbeda, atau lupa menyertakan durasi simpul sumber saat inisialisasi.</p>
 </details>
@@ -994,11 +994,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Urutkan adj[u] secara menurun (atau gunakan min-heap). dfs(u): selama adj[u] tidak kosong, v = adj[u].pop(), dfs(v); route.append(u). Panggil dfs('JFK') lalu kembalikan route[::-1].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Tiket: JFK→KUL, JFK→NRT, NRT→JFK. adj['JFK']=['NRT','KUL'] (pop 'KUL' dulu jika terbalik? Urutkan terbalik: ['NRT','KUL'] → pop 'KUL' dulu!). Dari KUL jalan buntu → route=['KUL'], lalu kembali ke JFK, pop 'NRT' → 'JFK' → buntu, append 'JFK','NRT','JFK'. Dibalik: ['JFK','NRT','JFK','KUL']. Kompleksitas O(E log E).</p>
+<p>Tiket: JFK→KUL, JFK→NRT, NRT→JFK. Urutkan adj['JFK'] secara menurun: ['NRT', 'KUL'], sehingga pop() mengambil 'KUL' (terkecil secara leksikografis) lebih dulu. Dari KUL jalan buntu → route=['KUL'], lalu kembali ke JFK, pop 'NRT' → 'JFK' → buntu, append 'JFK','NRT','JFK'. Dibalik: ['JFK','NRT','JFK','KUL']. Kompleksitas O(E log E). Latihan: Mengapa algoritma Hierholzer menambahkan simpul ke route pada fase post-order lalu membalik hasilnya di akhir?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan minimal satu itinerary valid selalu ada sesuai kontrak soal; tidak membahas Chinese Postman Problem.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §19.1–§19.2; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.2.</p>
+<p>Menutup Bab 9 dengan melengkapi pengurutan simpul (9.A–9.D) melalui pengurutan sisi Eulerian, sebelum masuk ke jalur terpendek Bab 10. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §19.1–§19.2; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan backtracking biasa lalu berhenti di jalan buntu (seperti JFK→KUL pada contoh) tanpa post-order Hierholzer sehingga terkena TLE pada graf dengan banyak siklus.</p>
 </details>
@@ -1019,11 +1019,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada tiap langkah Bidirectional BFS: jika len(beginSet) &gt; len(endSet), tukar keduanya. Bangun nextSet dari semua mutasi 1 huruf yang ada di wordSet; jika kata baru ∈ endSet, kembalikan steps + 1. Hapus kata yang sudah dikunjungi dari wordSet.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>begin='hit', end='cog', wordList=['hot','dot','dog','lot','log','cog']. BFS standar memeriksa hingga semua kata di level 4. Bidirectional: level 1 dari 'hit'→{'hot'}, dari 'cog'→{'dog','log'}. Selanjutnya ekspansi 'hot'→{'dot','lot'}, lalu dari {'dog','log'} bertemu 'dot'/'lot' di langkah 5. Waktu O(M²·N) dengan M panjang kata, N jumlah kata.</p>
+<p>begin='hit', end='cog', wordList=['hot','dot','dog','lot','log','cog']. BFS standar memeriksa hingga semua kata di level 4. Bidirectional: level 1 dari 'hit'→{'hot'}, dari 'cog'→{'dog','log'}. Selanjutnya ekspansi 'hot'→{'dot','lot'}, lalu dari {'dog','log'} bertemu 'dot'/'lot' di langkah 5. Waktu O(M²·N) dengan M panjang kata, N jumlah kata. Latihan: Jika begin='hot', end='dog', dan wordList=['hot','dot'], apa yang harus dikembalikan Word Ladder dan mengapa?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada Word Ladder I & II sebagai state-space BFS; analisis teori graf umum tidak diulang dari Buku 11.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.22; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.7.</p>
+<p>Memperluas BFS tanpa bobot dari Bab 7–8 ke ruang kata implisit dua arah sebagai pengantar state-space BFS pada 10.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.22; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengecek apakah endWord ada di wordList sejak awal, atau membandingkan semua pasangan kata O(N²·M) alih-alih mutasi 26 huruf O(26·M·N).</p>
 </details>
@@ -1040,11 +1040,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk Open the Lock: dari string s, untuk indeks i ∈ {0..3}, hasilkan d = int(s[i]) dan dua cabang ((d+1)%10) serta ((d-1)%10). Masukkan ke queue jika belum ada di visited ∪ deadends.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Target '0202', deadends=['0201','0101','0102','1212','2002']. Dari '0000'→'0100'→'0200'→'0201'(diblokir!) atau '0000'→'1000'→'1100'→'1200'→'1202'→'0202' (6 putaran). Ruang total 10^4 = 10.000 state, waktu O(10^4).</p>
+<p>Target '0202', deadends=['0201','0101','0102','1212','2002']. Dari '0000'→'0100'→'0200'→'0201'(diblokir!) atau '0000'→'1000'→'1100'→'1200'→'1202'→'0202' (6 putaran). Ruang total 10^4 = 10.000 state, waktu O(10^4). Latihan: Pada Open the Lock dengan target '0000' dan deadends=['8888'], berapa jumlah putaran minimum yang dikembalikan?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus biaya transisi seragam (unweighted); bila biaya antar-state berbeda atau ada heuristik, gunakan Dijkstra atau A* (Buku 11).</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §12.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.6.</p>
+<p>Menerapkan pola BFS state-space dari 10.A ke kombinasi kunci/gen dengan deadends sebelum beralih ke graf berbobot Dijkstra di 10.C. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §12.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengembalikan -1 langsung jika start '0000' sendiri ada di deadends, atau lupa mengembalikan 0 jika start == target.</p>
 </details>
@@ -1061,11 +1061,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>dist = {i: inf}, dist[k] = 0, pq = [(0, k)]. Saat pop (d, u): jika d &gt; dist[u] continue; untuk tiap (v, w) ∈ adj[u], jika d + w &lt; dist[v]: dist[v] = d + w, heappush(pq, (dist[v], v)). Hasil = max(dist) jika semua &lt; inf.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>n=4, k=2, times=[[2,1,1],[2,3,1],[3,4,1]]. Awal pq=[(0,2)]. Pop (0,2) → dist[1]=1, dist[3]=1. Pop (1,1). Pop (1,3) → dist[4]=2. Pop (2,4). Total sinyal mencapai semua simpul = max(1,0,1,2) = 2. Kompleksitas O((V + E) log V).</p>
+<p>n=4, k=2, times=[[2,1,1],[2,3,1],[3,4,1]]. Awal pq=[(0,2)]. Pop (0,2) → dist[1]=1, dist[3]=1. Pop (1,1). Pop (1,3) → dist[4]=2. Pop (2,4). Total sinyal mencapai semua simpul = max(1,0,1,2) = 2. Kompleksitas O((V + E) log V). Latihan: Mengapa pada Dijkstra standar kita memakai lazy deletion (d &gt; dist[u]) alih-alih menandai visited saat push ke heap?</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak berlaku bila ada bobot sisi negatif atau batasan tepat K pemberhentian (lihat 10.D).</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §22.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.9.</p>
+<p>Mengganti deque pada BFS 10.A–10.B menjadi min-heap untuk bobot non-negatif, sebagai dasar kendala K-stops di 10.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §22.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.9.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai visited boolean dan memblokir simpul saat push (mengakibatkan jalur lebih pendek gagal masuk heap), atau lupa memeriksa apakah semua N simpul sudah tercapai.</p>
 </details>
@@ -1082,11 +1082,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bellman-Ford: dist = [inf]*n, dist[src] = 0. Ulangi K + 1 kali: tmp = dist[:]; untuk tiap (u, v, w) ∈ flights, jika dist[u] ≠ inf dan dist[u] + w &lt; tmp[v], set tmp[v] = dist[u] + w; lalu dist = tmp.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>flights=[[0,1,100],[1,2,100],[0,2,500]], src=0, dst=2, K=0 (maks 1 sisi). Iterasi 1 (K+1=1): tmp[1]=100, tmp[2]=500. Karena hanya 1 iterasi, rute 0→1→2 (biaya 200, 1 stop) tidak terpakai; hasil = 500. Kompleksitas O(K · E).</p>
+<p>flights=[[0,1,100],[1,2,100],[0,2,500]], src=0, dst=2, K=0 (maks 1 sisi). Iterasi 1 (K+1=1): tmp[1]=100, tmp[2]=500. Karena hanya 1 iterasi, rute 0→1→2 (biaya 200, 1 stop) tidak terpakai; hasil = 500. Kompleksitas O(K · E). Latihan: Pada Cheapest Flights Within K Stops, apa akibatnya jika relaksasi dilakukan langsung ke array dist tanpa salinan tmp?</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk kendala jumlah hop/stop kecil; untuk batasan waktu atau bahan bakar kontinu diperlukan DP pada graf atau SPFA.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §22.1; Laaksonen, Competitive Programmer's Handbook (2018) §13.1.</p>
+<p>Menunjukkan batas algoritma serakah Dijkstra 10.C saat ada kendala hop K, lalu melengkapinya dengan minimax grid di 10.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §22.1; Laaksonen, Competitive Programmer's Handbook (2018) §13.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan relaksasi langsung pada array dist (tanpa salinan tmp) sehingga satu iterasi dapat merambat beberapa sisi sekaligus dan melanggar batas K stops.</p>
 </details>
@@ -1103,11 +1103,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dijkstra Grid: pq = [(0, 0, 0)] untuk (effort, r, c). Tetangga (nr, nc) memiliki new_effort = max(effort, abs(H[r][c] - H[nr][nc])). Perbarui jika new_effort &lt; dist[nr][nc]. Hentikan segera saat (r, c) == (R-1, C-1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Effort 3×3: [[1,2,2],[3,8,2],[5,3,5]]. Jalur 1→2→2→2→5 memiliki selisih maksimum |2-5|=3? Lebih baik 1→3→5→3→5 dengan selisih maks |1-3|=2, |3-5|=2, |5-3|=2, |3-5|=2 → hasil 2. Kompleksitas Dijkstra O(R·C log(R·C)).</p>
+<p>Effort 3×3: [[1,2,2],[3,8,2],[5,3,5]]. Jalur 1→2→2→2→5 memiliki effort maksimum |2-5| = 3. Sebaliknya, jalur 1→3→5→3→5 memiliki selisih berurutan |1-3|=2, |3-5|=2, |5-3|=2, |3-5|=2 sehingga effort maksimumnya hanya 2. Kompleksitas Dijkstra O(R·C log(R·C)). Latihan: Pada Path With Minimum Effort grid 2×2 [[1,3],[2,5]], tentukan jalur dengan effort maksimum terkecil.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada biaya jalur yang bersifat monoton naik (seperti sum atau max); tidak berlaku untuk fungsi non-monoton.</p>
 <h4>Keterkaitan</h4>
-<p>Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.4; Laaksonen, Competitive Programmer's Handbook (2018) §13.2.</p>
+<p>Menutup Bab 10 dengan memadukan Dijkstra 10.C pada grid Bab 7, sebelum beralih ke konektivitas dinamis DSU pada Bab 11. Sumber: Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.4; Laaksonen, Competitive Programmer's Handbook (2018) §13.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjumlahkan selisih ketinggian alih-alih mengambil max, atau menghentikan algoritma saat sel tujuan pertama kali di-push ke heap (harus berhenti saat di-pop).</p>
 </details>
@@ -1128,11 +1128,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>find(x): jika p[x] ≠ x, set p[x] = find(p[x]); return p[x]. union(x, y): rx, ry = find(x), find(y); jika rx == ry return False; gabungkan pohon ber-rank lebih kecil ke yang lebih besar; naikkan rank jika sama; return True.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>n=4: p=[0,1,2,3]. union(0,1)→p[1]=0; union(2,3)→p[3]=2; union(1,3)→find(1)=0, find(3)=2, p[2]=0. Panggilan find(3) memampatkan p[3]=0 langsung ke akar. Kompleksitas O(α(N)) ≈ O(1) per operasi.</p>
+<p>n=4: p=[0,1,2,3]. union(0,1)→p[1]=0; union(2,3)→p[3]=2; union(1,3)→find(1)=0, find(3)=2, p[2]=0. Panggilan find(3) memampatkan p[3]=0 langsung ke akar. Kompleksitas O(α(N)) ≈ O(1) per operasi. Latihan: Jika union(2, 3) sudah pernah dilakukan sebelumnya, apa nilai Boolean yang dikembalikan panggilan union(2, 3) kedua?</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya mendukung penggabungan dinamis (incremental); tidak mendukung penghapusan sisi (dynamic connectivity deletion) secara langsung.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §19.1–§19.3; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5.</p>
+<p>Membuka Bab 11 dengan struktur DSU ringkas yang langsung diaplikasikan untuk deteksi siklus dan validasi pohon pada 11.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §19.1–§19.3; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan p[x] langsung tanpa memanggil find(x) saat membandingkan dua simpul, atau lupa mengembalikan nilai Boolean di union() padahal dibutuhkan untuk deteksi siklus.</p>
 </details>
@@ -1149,11 +1149,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Valid Tree: jika len(edges) ≠ n - 1 langsung return False. Lakukan union(u, v) untuk semua sisi; jika ada yang return False (siklus), return False. Akhirnya return True.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Redundant Connection pada [[1,2],[1,3],[2,3]]: union(1,2)→True, union(1,3)→True, union(2,3)→find(2)==find(3)==1 sehingga return False → jawaban [2, 3]. Kompleksitas O(N · α(N)).</p>
+<p>Redundant Connection pada [[1,2],[1,3],[2,3]]: union(1,2)→True, union(1,3)→True, union(2,3)→find(2)==find(3)==1 sehingga return False → jawaban [2, 3]. Kompleksitas O(N · α(N)). Latihan: Diberikan n=4 dan edges=[[0,1],[2,3]], apakah graf ini merupakan pohon yang sah? Jelaskan alasannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk graf tak berarah; Redundant Connection II (graf berarah) memerlukan pengecekan indegree=2 dan DFS/DSU terpisah (lihat Bab 8).</p>
 <h4>Keterkaitan</h4>
-<p>Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5; Laaksonen, Competitive Programmer's Handbook (2018) §15.2.</p>
+<p>Mengaplikasikan template 11.A sebagai alternatif ringkas DFS parent pada 8.B sebelum memperluasnya ke pemetaan Hash Map di 11.C. Sumber: Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5; Laaksonen, Competitive Programmer's Handbook (2018) §15.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Pada Graph Valid Tree, lupa mengecek len(edges) == n - 1 sehingga graf ber-komponen ganda tanpa siklus lolos sebagai pohon.</p>
 </details>
@@ -1170,11 +1170,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk setiap akun i dan email e ∈ accounts[i][1:]: jika e ∈ email_to_id, panggil dsu.union(i, email_to_id[e]); else email_to_id[e] = i. Kemudian kelompokkan tiap e ke root = dsu.find(email_to_id[e]).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Akun 0: [John, a@m, b@m], Akun 1: [John, b@m, c@m], Akun 2: [Mary, d@m]. Email b@m menyatukan akun 0 dan 1 via union(1, 0). Hasil pengelompokan akar 0: [John, a@m, b@m, c@m]; akar 2: [Mary, d@m]. Waktu O(N·K log(N·K)) karena sorting.</p>
+<p>Akun 0: [John, a@m, b@m], Akun 1: [John, b@m, c@m], Akun 2: [Mary, d@m]. Email b@m menyatukan akun 0 dan 1 via union(1, 0). Hasil pengelompokan akar 0: [John, a@m, b@m, c@m]; akar 2: [Mary, d@m]. Waktu O(N·K log(N·K)) karena sorting. Latihan: Mengapa Accounts Merge menyatukan indeks akun berdasarkan email, bukan berdasarkan kesamaan nama pemilik akun?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan nama pemilik pada email yang beririsan konsisten; jika nama berbeda tetapi email sama, tetap diperlakukan sebagai satu pengguna.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.7; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.5.</p>
+<p>Memadukan DSU 11.A–11.B dengan pemetaan entitas Hash Map (mirip studi kasus fraud 15.C) menuju Weighted DSU di 11.D. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.7; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan union berdasarkan nama pengguna (banyak orang bernama sama), atau lupa melakukan find(id) lagi setelah semua union selesai sehingga grup terpecah.</p>
 </details>
@@ -1191,11 +1191,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada find(x): jika p[x] ≠ x, simpan orig = p[x], p[x] = find(orig), w[x] *= w[orig]. Pada union(x, y, val): rx, ry = find(x), find(y); jika rx ≠ ry: p[rx] = ry, w[rx] = val · w[y] / w[x].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Diketahui a/b = 2.0 dan b/c = 3.0. Setelah union(a,b,2) dan union(b,c,3): p[a]=b, w[a]=2; p[b]=c, w[b]=3. Kueri a/c: find(a) memampatkan p[a]=c dan w[a] = 2·3 = 6; find(c)=c, w[c]=1 → a/c = 6.0. Kompleksitas O((E+Q) α(V)).</p>
+<p>Diketahui a/b = 2.0 dan b/c = 3.0. Setelah union(a,b,2) dan union(b,c,3): p[a]=b, w[a]=2; p[b]=c, w[b]=3. Kueri a/c: find(a) memampatkan p[a]=c dan w[a] = 2·3 = 6; find(c)=c, w[c]=1 → a/c = 6.0. Kompleksitas O((E+Q) α(V)). Latihan: Diketahui a/b = 2.0 dan b/c = 4.0. Dengan Weighted DSU menuju akar c, berapa nilai weight[a] setelah find(a)?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan persamaan konsisten tanpa pembagian nol; untuk jumlah kueri sedikit, DFS graf juga dapat diterima di wawancara.</p>
 <h4>Keterkaitan</h4>
-<p>Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §19.3.</p>
+<p>Memperluas DSU dasar 11.A dengan penyimpanan bobot rasio sebelum menutup Bab 11 dengan pemilihan MST Prim vs Kruskal pada 11.E. Sumber: Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §19.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Terbalik arah rasio saat mengompresi jalur atau menghitung w[rx] pada union, serta lupa mengembalikan -1.0 bila salah satu variabel tidak pernah muncul di persamaan.</p>
 </details>
@@ -1212,11 +1212,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prim O(N²): min_d = [inf]*n, min_d[0] = 0, in_mst = [False]*n. Ulangi N kali: pilih u belum di MST dengan min_d[u] terkecil; tambahkan min_d[u] ke total; perbarui min_d[v] = min(min_d[v], dist(u,v)) untuk semua v.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Titik [(0,0),(2,2),(3,10),(5,2),(7,0)]. Dari (0,0) jarak ke lain [4,13,7,7]. Pilih (2,2) biaya 4. Perbarui jarak ke sisa dari (2,2): (3,10)→9, (5,2)→3, (7,0)→7. Pilih (5,2) biaya 3, lalu (7,0) biaya 4, lalu (3,10) biaya 9. Total MST = 4+3+4+9 = 20. Waktu O(N²).</p>
+<p>Titik [(0,0),(2,2),(3,10),(5,2),(7,0)]. Dari (0,0) jarak ke lain [4,13,7,7]. Pilih (2,2) biaya 4. Perbarui jarak ke sisa dari (2,2): (3,10)→9, (5,2)→3, (7,0)→7. Pilih (5,2) biaya 3, lalu (7,0) biaya 4, lalu (3,10) biaya 9. Total MST = 4+3+4+9 = 20. Waktu O(N²). Latihan: Untuk menghubungkan 1.000 titik koordinat 2D, mengapa Prim O(N²) lebih hemat memori daripada Kruskal O(E log E)?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pola implementasi wawancara; pembuktian teoretis Cut Property dan Matroid dibahas di Buku 11.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §21.1–§21.2; Laaksonen, Competitive Programmer's Handbook (2018) §15.1–§15.3.</p>
+<p>Menutup Bab 11 dengan merangkum peran DSU dalam Kruskal vs Prim untuk graf padat, sebelum memasuki eksplorasi Backtracking di Bab 12. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §21.1–§21.2; Laaksonen, Competitive Programmer's Handbook (2018) §15.1–§15.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai Kruskal pada N=1000 sehingga mengalokasikan 500.000 tuple sisi yang lambat dan boros memori, padahal Prim O(N²) cukup memakai array berukuran 1000.</p>
 </details>
@@ -1237,11 +1237,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pola standar: def backtrack(start, path): if is_goal(path): res.append(path[:]); return; for choice in choices(start): path.append(choice); backtrack(next_start, path); path.pop().</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada [1, 2], pohon keputusan mencatat path=[]: pilih 1 → [1], pilih 2 → [1,2], pop 2 → [1], pop 1 → [], pilih 2 → [2], pop 2 → []. Jika menulis res.append(path) tanpa salinan, seluruh isi res menjadi [[]] di akhir. Kompleksitas O(N · 2^N).</p>
+<p>Pada [1, 2], pohon keputusan mencatat path=[]: pilih 1 → [1], pilih 2 → [1,2], pop 2 → [1], pop 1 → [], pilih 2 → [2], pop 2 → []. Jika menulis res.append(path) tanpa salinan, seluruh isi res menjadi [[]] di akhir. Kompleksitas O(N · 2^N). Latihan: Apa yang terjadi pada isi array hasil jika kita menulis res.append(path) alih-alih res.append(path[:]) di akhir rekursi?</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya untuk enumerasi kombinasi/permutasi dasar; pemangkasan kendala dan trie dibahas di Bab 13.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §5.3; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.4.</p>
+<p>Membuka Bab 12 dengan kerangka umum Choose–Explore–Unchoose yang menjadi tulang punggung Subsets (12.B) dan Permutations (12.C). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §5.3; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa menyalin path (res.append(path) menghasilkan list kosong semua) atau lupa memanggil path.pop() setelah rekursi kembali.</p>
 </details>
@@ -1258,11 +1258,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Urutkan nums. backtrack(start, path): res.append(path[:]); untuk i dari start ke N-1: jika i &gt; start dan nums[i] == nums[i-1]: continue; path.append(nums[i]); backtrack(i + 1, path); path.pop().</p>
 <h4>Contoh &amp; latihan</h4>
-<p>nums = [1, 2, 2]. Pada start=0: i=0 pilih 1 → start=1: i=1 pilih 2 ([1,2]) → start=2: i=2 pilih 2 ([1,2,2]). Saat kembali ke start=1 dan mencoba i=2 (nilai 2), kondisi i &gt; start (2 &gt; 1) dan nums[2]==nums[1] membuangnya agar [1,2] tidak terulang. Total 6 subset unik.</p>
+<p>nums = [1, 2, 2]. Pada start=0: i=0 pilih 1 → start=1: i=1 pilih 2 ([1,2]) → start=2: i=2 pilih 2 ([1,2,2]). Saat kembali ke start=1 dan mencoba i=2 (nilai 2), kondisi i &gt; start (2 &gt; 1) dan nums[2]==nums[1] membuangnya agar [1,2] tidak terulang. Total 6 subset unik. Latihan: Pada Subsets II untuk [1, 2, 2], mengapa kondisi skip i &gt; start wajib dipakai menggantikan i &gt; 0?</p>
 <h4>Batas Cakupan</h4>
 <p>Menghasilkan semua himpunan bagian dalam memori; untuk sekadar menghitung jumlah subset yang memenuhi target jumlah gunakan DP (Buku 24).</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15.4; Laaksonen, Competitive Programmer's Handbook (2018) §5.1.</p>
+<p>Menerapkan kerangka 12.A dengan indeks start dan deduplikasi untuk himpunan bagian sebelum beralih ke aturan urutan di 12.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15.4; Laaksonen, Competitive Programmer's Handbook (2018) §5.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis kondisi i &gt; 0 alih-alih i &gt; start (akibatnya [1, 2, 2] tidak pernah terbentuk), atau lupa memanggil nums.sort() sebelum backtracking.</p>
 </details>
@@ -1279,11 +1279,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pendekatan Counter: jika len(path) == N, simpan path[:]. Untuk setiap kunci x di counter: jika counter[x] &gt; 0: counter[x] -= 1, path.append(x), backtrack(path), path.pop(), counter[x] += 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>nums = [1, 1, 2], Counter={1:2, 2:1}. Level 0 memilih 1 (sisa {1:1, 2:1}) atau 2 (sisa {1:2, 2:0}). Dari cabang 1: pilih 1→2 ([1,1,2]) atau 2→1 ([1,2,1]). Dari cabang 2: pilih 1→1 ([2,1,1]). Total tepat 3!/2! = 3 permutasi unik tanpa duplikat.</p>
+<p>nums = [1, 1, 2], Counter={1:2, 2:1}. Level 0 memilih 1 (sisa {1:1, 2:1}) atau 2 (sisa {1:2, 2:0}). Dari cabang 1: pilih 1→2 ([1,1,2]) atau 2→1 ([1,2,1]). Dari cabang 2: pilih 1→1 ([2,1,1]). Total tepat 3!/2! = 3 permutasi unik tanpa duplikat. Latihan: Berapa jumlah permutasi unik dari array [1, 1, 1, 2] yang dihasilkan pendekatan Counter frekuensi?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus membangkitkan seluruh permutasi; mencari permutasi leksikografis berikutnya (Next Permutation) menggunakan teknik dua pointer in-place pada Buku 22.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15.3; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.7–§8.8.</p>
+<p>Membedakan pola used[]/Counter permutasi dari indeks start pada 12.B sebelum menggabungkan variasi target jumlah di 12.D. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15.3; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.7–§8.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Pada pendekatan sort + used, lupa memeriksa 'and not used[i-1]' sehingga permutasi valid ikut terbuang atau duplikat tetap lolos.</p>
 </details>
@@ -1300,11 +1300,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Setelah candidates.sort(): di dalam loop for i in range(start, n): jika candidates[i] &gt; rem: break (early pruning karena semua elemen berikutnya ≥ candidates[i]). Lanjut backtrack(i, rem - candidates[i]) untuk ulang atau i + 1 untuk sekali pakai.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>candidates=[2,3,6,7], target=7. start=0: 2→2→2→(rem=1, 2&gt;1 break) pop; coba 3→(rem=0, simpan [2,2,3])! Lanjut hingga 7→(rem=0, simpan [7]). Hasil [[2,2,3],[7]]. Kompleksitas terikat O(N^(T/M + 1)) dengan M nilai minimum kandidat.</p>
+<p>candidates=[2,3,6,7], target=7. start=0: 2→2→2→(rem=1, 2&gt;1 break) pop; coba 3→(rem=0, simpan [2,2,3])! Lanjut hingga 7→(rem=0, simpan [7]). Hasil [[2,2,3],[7]]. Kompleksitas terikat O(N^(T/M + 1)) dengan M nilai minimum kandidat. Latihan: Apa satu-satunya perbedaan argumen pemanggilan rekursif antara Combination Sum I (boleh ulang) dan II (sekali pakai)?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan semua kandidat bernilai positif; jika ada bilangan negatif, pruning 'candidates[i] &gt; rem: break' tidak berlaku. Menghitung jumlah cara saja (tanpa daftar kombinasi) dibahas di Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>Skiena, Algorithm Design Manual Ed. 3 (2020) §9.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §15.5.</p>
+<p>Menggabungkan teknik indeks start 12.B dan deduplikasi untuk target jumlah sebelum menutup Bab 12 dengan pola string di 12.E. Sumber: Skiena, Algorithm Design Manual Ed. 3 (2020) §9.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §15.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai start=0 pada Combination Sum I (menghasilkan permutasi seperti [2,2,3] dan [2,3,2] terhitung dua kali), atau lupa mengurutkan array sebelum melakukan break pruning.</p>
 </details>
@@ -1321,11 +1321,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>backtrack(open_c, close_c, path): jika len(path) == 2*n: res.append(''.join(path)); return. Jika open_c &lt; n: coba '('. Jika close_c &lt; open_c: coba ')'.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>n = 2: (0,0,'') → (1,0,'(') → cabang (2,0,'((') → (2,1,'(()') → (2,2,'(())'); cabang (1,1,'()') → (2,1,'()(') → (2,2,'()()'). Menghasilkan C_2 = 2 kombinasi dalam O(4^N / √N) waktu.</p>
+<p>n = 2: (0,0,'') → (1,0,'(') → cabang (2,0,'((') → (2,1,'(()') → (2,2,'(())'); cabang (1,1,'()') → (2,1,'()(') → (2,2,'()()'). Menghasilkan C_2 = 2 kombinasi dalam O(4^N / √N) waktu. Latihan: Pada Generate Parentheses n = 3, mengapa kondisi penambah ')' adalah close_cnt &lt; open_cnt alih-alih close_cnt &lt; n?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pembangkitan semua string valid; memvalidasi atau menghapus kurung tak valid minimum dari string acak dibahas di Bab 13/Buku 22.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.9; Aziz dkk., Elements of Programming Interviews in Python (2016) §15.6.</p>
+<p>Menutup Bab 12 dengan aplikasi backtracking pada string dan kurung seimbang, sebagai bekal teknik pruning lanjutan di Bab 13. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.9; Aziz dkk., Elements of Programming Interviews in Python (2016) §15.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Pada Phone Number, mengembalikan [''] ketika digits kosong; pada Generate Parentheses, mengizinkan close_cnt &lt; n alih-alih close_cnt &lt; open_cnt sehingga menghasilkan ')('.</p>
 </details>
@@ -1346,11 +1346,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>backtrack(start, path): jika start == N, res.append(path[:]); return. Untuk end dari start ke N-1: jika is_pal(start, end): path.append(s[start:end+1]); backtrack(end + 1, path); path.pop().</p>
 <h4>Contoh &amp; latihan</h4>
-<p>s = 'aab'. start=0: end=0 ('a' pal) → start=1: end=1 ('a' pal) → start=2: end=2 ('b' pal) → simpan ['a','a','b']. Kembali ke start=1: end=2 ('ab' bukan pal). Kembali ke start=0: end=1 ('aa' pal) → start=2: ('b' pal) → simpan ['aa','b']. Total 2 partisi dalam O(N · 2^N).</p>
+<p>s = 'aab'. start=0: end=0 ('a' pal) → start=1: end=1 ('a' pal) → start=2: end=2 ('b' pal) → simpan ['a','a','b']. Kembali ke start=1: end=2 ('ab' bukan pal). Kembali ke start=0: end=1 ('aa' pal) → start=2: ('b' pal) → simpan ['aa','b']. Total 2 partisi dalam O(N · 2^N). Latihan: Berapa jumlah partisi palindrom unik yang dihasilkan untuk string 'aaa' dan sebutkan semuanya.</p>
 <h4>Batas Cakupan</h4>
 <p>Menghasilkan semua kemungkinan partisi palindrom; mencari jumlah potongan minimum saja (Palindrome Partitioning II) adalah soal DP murni di Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15.7; Laaksonen, Competitive Programmer's Handbook (2018) §5.3.</p>
+<p>Melanjutkan fondasi pemotongan indeks dari Bab 12 ke partisi palindrom string sebelum masuk ke kombinasi Grid + Trie di 13.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15.7; Laaksonen, Competitive Programmer's Handbook (2018) §5.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Membuat salinan substring baru berulang kali saat mengecek palindrom tanpa dua pointer atau tabel DP, atau salah indeks slice Python s[start:end] (lupa +1).</p>
 </details>
@@ -1367,11 +1367,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Word Search II: dfs(r, c, node): ch = board[r][c]; jika ch ∉ node.children: return; nxt = node.children[ch]; jika nxt.word: res.append(nxt.word), nxt.word = None; tandai '#', eksplor 4 arah, pulihkan ch; jika not nxt.children: del node.children[ch].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Papan 2×2 [['o','a'],['e','t']], words=['oath','eat','oat']. Trie akar→'o'→'a'→'t'(word='oat')→'h'. DFS dari (0,0)='o'→(0,1)='a'→(1,1)='t' menemukan 'oat', men-set word=None agar tidak duplikat, lalu lanjut pruning cabang daun 't' jika tidak punya anak. Waktu O(R·C · 4·3^(L-1)).</p>
+<p>Papan 2×2 [['o','a'],['e','t']], words=['oath','eat','oat']. Trie akar→'o'→'a'→'t'(word='oat')→'h'. DFS dari (0,0)='o'→(0,1)='a'→(1,1)='t' menemukan 'oat', men-set word=None agar tidak duplikat, lalu lanjut pruning cabang daun 't' jika tidak punya anak. Waktu O(R·C · 4·3^(L-1)). Latihan: Mengapa menghapus kata atau simpul daun Trie setelah ditemukan pada Word Search II mencegah duplikasi dan TLE?</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada pencarian kata di grid 2D dengan huruf tak berulang per jalur; implementasi Trie standar dibahas penuh pada Bab 3/Buku 22.</p>
+<p>Fokus pada pencarian kata di grid 2D dengan huruf tak berulang per jalur; implementasi struktur Trie dasar di luar cakupan bab ini dan dibahas pada Buku 03/Buku 22.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §18.2; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §5.2.</p>
+<p>Memadukan penelusuran grid Bab 7 dengan backtracking Bab 12 dan Trie pruning sebelum mengoptimasi kendala papan catur di 13.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §18.1–§18.2 (DFS grid); Sedgewick & Wayne, Algorithms Ed. 4 (2011) §5.2 (Trie).</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa memulihkan board[r][c] setelah cabang gagal, atau lupa menghapus kata/simpul Trie yang sudah ditemukan pada Word Search II sehingga terkena TLE pada ribuan kata.</p>
 </details>
@@ -1388,11 +1388,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>backtrack(r): jika r == N: simpan papan; return. Untuk c dari 0 ke N-1: jika c ∈ cols atau (r - c) ∈ diag1 atau (r + c) ∈ diag2: continue. Tambahkan ke tiga set, letakkan 'Q', panggil backtrack(r + 1), lalu hapus dari tiga set.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>N = 4: r=0 coba c=1 → cols={1}, d1={-1}, d2={1}. r=1: c=0,1,2 bentrok; coba c=3 → cols={1,3}, d1={-1,-2}, d2={1,4}. r=2 coba c=0 → cols={1,3,0}, d1={-1,-2,2}, d2={1,4,2}. r=3 coba c=2 → d1={-1,-2,2,1}, d2={1,4,2,5} → Solusi 1 valid! Kompleksitas O(N!).</p>
+<p>N = 4: r=0 coba c=1 → cols={1}, d1={-1}, d2={1}. r=1: c=0,1,2 bentrok; coba c=3 → cols={1,3}, d1={-1,-2}, d2={1,4}. r=2 coba c=0 → cols={1,3,0}, d1={-1,-2,2}, d2={1,4,2}. r=3 coba c=2 → d1={-1,-2,2,1}, d2={1,4,2,5} → Solusi 1 valid! Kompleksitas O(N!). Latihan: Jika ratu diletakkan di (2, 3) pada papan 8×8, berapa nilai invarian diag1 (r - c) dan diag2 (r + c) miliknya?</p>
 <h4>Batas Cakupan</h4>
 <p>Menghasilkan seluruh konfigurasi papan (N ≤ 12 praktis di wawancara); penghitungan solusi tunggal ukuran raksasa (N &gt; 100) memakai algoritma konstruktif matematis.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §5.2; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.12.</p>
+<p>Mengganti pengecekan papan O(N) menjadi O(1) lewat set diagonal sebagai pengantar bitmask penuh pada Sudoku Solver di 13.D. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §5.2; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.12.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengulang pencarian di seluruh sel (r, c) seperti grid biasa (menghasilkan N² pilihan per langkah → (N²)!) alih-alih satu baris per level rekursi.</p>
 </details>
@@ -1409,11 +1409,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>backtrack(idx): jika idx == len(empties): return True. Ambil (r, c) = empties[idx]. Untuk bit digit d yang tersedia di mask: pasang bit di rows[r], cols[c], boxes[b] dan isi board[r][c]; jika backtrack(idx + 1): return True; batalkan bit dan kembalikan '.'.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada sel (4, 7), box_id = (4//3)*3 + (7//3) = 1*3 + 2 = 5. Jika rows[4] punya {1,3,5}, cols[7] punya {2,5,9}, dan boxes[5] punya {4,6,8}, maka kandidat tersisa hanyalah {7} (1 pilihan). Dengan MRV, sel ini langsung terisi tanpa cabang spekulatif.</p>
+<p>Pada sel (4, 7), box_id = (4//3)*3 + (7//3) = 1*3 + 2 = 5. Jika rows[4] punya {1,3,5}, cols[7] punya {2,5,9}, dan boxes[5] punya {4,6,8}, maka kandidat tersisa hanyalah {7} (1 pilihan). Dengan MRV, sel ini langsung terisi tanpa cabang spekulatif. Latihan: Pada papan Sudoku 9×9, hitung nilai box_id untuk sel pada baris r = 7 dan kolom c = 5.</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan input papan 9×9 valid yang memiliki solusi unik sesuai standar wawancara.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15.9; Skiena, Algorithm Design Manual Ed. 3 (2020) §9.1.</p>
+<p>Memperluas teknik bitmask dari 13.C ke kotak 3×3 dan heuristik MRV sebelum menutup Bab 13 dengan soal Hard di 13.E. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15.9; Skiena, Algorithm Design Manual Ed. 3 (2020) §9.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Salah menghitung indeks kotak (misal r//3 + c//3 tanpa dikali 3), lupa mengembalikan sel ke '.' saat backtrack, atau tidak berhenti (return True) saat solusi pertama sudah ditemukan.</p>
 </details>
@@ -1430,11 +1430,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Add Operators: jika op == '*', panggil dfs(i + 1, path + '*' + cur_str, val - prev + prev * cur, prev * cur). Partition K: jika sum(nums) % k ≠ 0 atau max(nums) &gt; target: return False; backtrack per item atau per bucket dengan pruning bucket[j] == bucket[j-1].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>num='232', target=8. Langkah 0: ambil '2' (val=2, prev=2). Langkah 1: coba '+' '3' → (val=5, prev=3). Langkah 2: coba '*' '2' → val = 5 - 3 + (3×2) = 8! Ekspresi '2+3*2' == 8 valid. Waktu O(4^N) untuk Add Operators, O(k · 2^N) dengan bitmask atau backtracking terurut.</p>
+<p>num='232', target=8. Langkah 0: ambil '2' (val=2, prev=2). Langkah 1: coba '+' '3' → (val=5, prev=3). Langkah 2: coba '*' '2' → val = 5 - 3 + (3×2) = 8! Ekspresi '2+3*2' == 8 valid. Waktu O(4^N) untuk Add Operators, O(k · 2^N) dengan bitmask atau backtracking terurut. Latihan: Pada Expression Add Operators untuk '123', jika val=3, prev=2 (dari '1+2') lalu dikali '3', hitung nilai val baru.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada teknik pruning backtracking; solusi Bitmask DP O(N · 2^N) untuk Partition K Equal Sum Subsets dibahas pada Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §5.3–§5.4; Skiena, Algorithm Design Manual Ed. 3 (2020) §9.2.</p>
+<p>Menutup Bab 13 dengan kombinasi evaluasi operator tertunda dan pruning simetri bucket, lalu beralih ke Divide & Conquer di Bab 14. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §5.3–§5.4; Skiena, Algorithm Design Manual Ed. 3 (2020) §9.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Pada Add Operators, gagal menangani leading zero ('105' → '1+05') atau menyisipkan operator sebelum angka pertama; pada Partition K, tidak mengurutkan menurun sehingga terkena TLE.</p>
 </details>
@@ -1455,11 +1455,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika expr ∈ memo: return memo[expr]. res = []; untuk i, ch ∈ enumerate(expr): jika ch ∈ '+-*': left = ways(expr[:i]), right = ways(expr[i+1:]), gabungkan l ⊕ r ke res. Jika res kosong: res = [int(expr)]. Simpan memo[expr] = res.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>expr = '2*3-4*5'. Pemisahan di '-' menghasilkan kiri '2*3'→[6] dan kanan '4*5'→[20], gabungan [6-20]=[-14]. Pemisahan di '*' pertama menghasilkan '2'→[2] dan '3-4*5'→[-17, -5], gabungan [-34, -10]. Kompleksitas dibatasi bilangan Catalan O(N · C_N).</p>
+<p>expr = '2*3-4*5'. Pemisahan di '-' menghasilkan kiri '2*3'→[6] dan kanan '4*5'→[20], gabungan [6-20]=[-14]. Pemisahan di '*' pertama menghasilkan '2'→[2] dan '3-4*5'→[-17, -5], gabungan [-34, -10]. Kompleksitas dibatasi bilangan Catalan O(N · C_N). Latihan: Hitung semua hasil evaluasi berbeda yang mungkin dari ekspresi '2-1-1' menggunakan Divide & Conquer operator.</p>
 <h4>Batas Cakupan</h4>
 <p>Menghasilkan seluruh daftar nilai hasil evaluasi; menghitung jumlah cara pengelompokan saja atau nilai maksimum saja termasuk ranah Interval DP (Buku 24).</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §15.10.</p>
+<p>Membuka Bab 14 dengan memecah ekspresi secara Divide & Conquer dan memoization sebelum membahas rekursi struktural pohon di 14.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §15.10.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap angka selalu 1 digit (gagal pada '10+2'), atau lupa bahwa jika tidak ada operator di substring maka base case harus mengembalikan [int(expr)].</p>
 </details>
@@ -1476,11 +1476,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Unique BST II: untuk i dari start ke end, setiap (l, r) ∈ build(start, i-1) × build(i+1, end) membentuk TreeNode(i, l, r). K-th Grammar: jika n == 1 return 0; mid = 2^(n-2); jika k ≤ mid return kth(n-1, k) else return 1 - kth(n-1, k - mid).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Unique BST II n=3 menghasilkan C_3 = 5 pohon berbeda. K-th Grammar n=4, k=5: mid=4, k&gt;4 → 1 - kth(3, 1). kth(3,1)→kth(2,1)→kth(1,1)=0, jadi hasil = 1 - 0 = 1. Kompleksitas O(N) waktu dan ruang (atau O(1) ruang secara iteratif).</p>
+<p>Unique BST II n=3 menghasilkan C_3 = 5 pohon berbeda. K-th Grammar n=4, k=5: mid=4, k&gt;4 → 1 - kth(3, 1). kth(3,1)→kth(2,1)→kth(1,1)=0, jadi hasil = 1 - 0 = 1. Kompleksitas O(N) waktu dan ruang (atau O(1) ruang secara iteratif). Latihan: Pada K-th Symbol in Grammar untuk n = 3, k = 4, tentukan nilai bitnya tanpa membangun string baris ke-3.</p>
 <h4>Batas Cakupan</h4>
 <p>Unique BST II membangkitkan semua struktur pohon; menghitung jumlahnya saja (Unique BST I, bilangan Catalan) menggunakan DP O(N²) di Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.1; Laaksonen, Competitive Programmer's Handbook (2018) §5.1.</p>
+<p>Memperluas Divide & Conquer dari ekspresi 14.A ke pembangunan pohon BST dan relasi biner sebelum optimasi pangkat pada 14.C. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.1; Laaksonen, Competitive Programmer's Handbook (2018) §5.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Pada Unique BST II, mengembalikan [] alih-alih [None] saat start &gt; end sehingga cabang dengan salah satu anak kosong tidak pernah masuk loop kombinasi.</p>
 </details>
@@ -1497,11 +1497,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Iteratif: jika n &lt; 0: x = 1/x, n = -n. ans = 1.0; selama n &gt; 0: jika n & 1: ans *= x; x *= x; n &gt;&gt;= 1; return ans.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Hitung 2^10: n=10 (genap)→x=4, n=5; n=5 (ganjil)→ans=4, x=16, n=2; n=2 (genap)→x=256, n=1; n=1 (ganjil)→ans=4×256=1024, n=0. Selesai dalam 4 iterasi (O(log N) waktu, O(1) ruang).</p>
+<p>Hitung 2^10: n=10 (genap)→x=4, n=5; n=5 (ganjil)→ans=4, x=16, n=2; n=2 (genap)→x=256, n=1; n=1 (ganjil)→ans=4×256=1024, n=0. Selesai dalam 4 iterasi (O(log N) waktu, O(1) ruang). Latihan: Telusuri nilai (ans, x, n) per iterasi pada algoritma Pow(3, 5) iteratif hingga loop berhenti.</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk pangkat bilangan bulat terhadap float/int/matriks; tidak membahas logaritma diskret atau pangkat pecahan non-integer.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §31.6; Aziz dkk., Elements of Programming Interviews in Python (2016) §4.7.</p>
+<p>Menyederhanakan pohon rekursi Divide & Conquer menjadi eksponensiasi biner O(log N) sebelum membahas memoization DAG grid di 14.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §31.6; Aziz dkk., Elements of Programming Interviews in Python (2016) §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Melakukan rekursi dua kali pow(x, n//2) * pow(x, n//2) yang mengembalikan kompleksitas ke O(N), atau integer overflow saat menegasi -2^31 pada bahasa bertipe int32.</p>
 </details>
@@ -1518,11 +1518,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>dfs(r, c): jika memo[r][c] ≠ 0: return memo[r][c]. best = 1; untuk tiap (nr, nc) valid dengan M[nr][nc] &gt; M[r][c]: best = max(best, 1 + dfs(nr, nc)); memo[r][c] = best; return best.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Matriks 3×3: [[9,9,4],[6,6,8],[2,1,1]]. Sel (2,1)=1 ke (2,0)=2 → (1,0)=6 → (0,0)=9 memiliki panjang 4. Karena setiap sel dihitung tepat satu kali dan diperiksa oleh maks 4 tetangga, total waktu O(R·C) dan ruang O(R·C).</p>
+<p>Matriks 3×3: [[9,9,4],[6,6,8],[2,1,1]]. Sel (2,1)=1 ke (2,0)=2 → (1,0)=6 → (0,0)=9 memiliki panjang 4. Karena setiap sel dihitung tepat satu kali dan diperiksa oleh maks 4 tetangga, total waktu O(R·C) dan ruang O(R·C). Latihan: Mengapa pada Longest Increasing Path syarat matrix[nr][nc] ≥ matrix[r][c] dapat memicu rekursi tak hingga?</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya berlaku untuk pertidaksamaan ketat (&gt;); jika boleh sama (≥), siklus bisa terjadi sehingga memoization DFS langsung gagal tanpa SCC.</p>
 <h4>Keterkaitan</h4>
-<p>Laaksonen, Competitive Programmer's Handbook (2018) §16.2; Aziz dkk., Elements of Programming Interviews in Python (2016) §16.9.</p>
+<p>Menunjukkan bagaimana DAG implisit pada grid memungkinkan memoization aman tanpa visited set, menuju batas Backtracking vs DP di 14.E. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §16.2; Aziz dkk., Elements of Programming Interviews in Python (2016) §16.9.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai pertidaksamaan ≥ alih-alih &gt; (memicu rekursi tak hingga pada angka kembar bertetangga), atau memakai visited set lokal yang membatalkan manfaat memoization.</p>
 </details>
@@ -1539,11 +1539,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan 3-pertanyaan: (1) Apakah output meminta semua kombinasi konkret? Jika Ya → Backtracking. (2) Apakah ada overlapping subproblems dengan state kecil? Jika Ya → Memoization/DP. (3) Apakah batas N ≤ 15–20? Jika Ya → Backtracking aman.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Combination Sum (N ≤ 30, minta semua list kombinasi) → Backtracking (Bab 12). Combination Sum IV (N ≤ 200, minta jumlah cara saja, angka besar) → DP 1D (Buku 24). Word Break I (Boolean) → DP/BFS; Word Break II (minta semua kalimat) → Backtracking + Memo.</p>
+<p>Combination Sum (N ≤ 30, minta semua list kombinasi) → Backtracking (Bab 12). Combination Sum IV (N ≤ 200, minta jumlah cara saja, angka besar) → DP 1D (Buku 24). Word Break I (Boolean) → DP/BFS; Word Break II (minta semua kalimat) → Backtracking + Memo. Latihan: Tentukan apakah soal 'hitung jumlah cara mencapai jumlah target' lebih tepat diselesaikan dengan Backtracking atau DP.</p>
 <h4>Batas Cakupan</h4>
 <p>Merangkum batas ruang lingkup antara Buku 23 dan Buku 24; teknik optimasi ruang DP (tabulation & rolling array) dibahas tuntas di Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §14.3.</p>
+<p>Menutup Bab 14 dengan menarik garis tegas antara eksplorasi Bab 12–13 dan tabel optimasi Buku 24 sebelum studi kasus di Bab 15. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §14.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba menyimpan seluruh list kombinasi di dalam tabel memoization untuk input besar (memicu Memory Limit Exceeded), atau mencoba menghitung semua jalur grid 100×100 dengan backtracking murni.</p>
 </details>
@@ -1564,11 +1564,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dengan parent map: kumpulkan semua leluhur u ke dalam set ancestors (mulai dari u hingga akar). Kemudian naikkan v = parent[v] berulang kali hingga v ∈ ancestors; kembalikan v.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>CEO→[VP1, VP2]; VP1→[MgrA, MgrB]; MgrA→[Eng1, Eng2]. Kueri LCM(Eng1, MgrB): leluhur Eng1 = {Eng1, MgrA, VP1, CEO}. Naik dari MgrB → VP1 ∈ ancestors → hasil VP1. Kompleksitas O(H) waktu dengan H tinggi hierarki, O(H) ruang.</p>
+<p>CEO→[VP1, VP2]; VP1→[MgrA, MgrB]; MgrA→[Eng1, Eng2]. Kueri LCM(Eng1, MgrB): leluhur Eng1 = {Eng1, MgrA, VP1, CEO}. Naik dari MgrB → VP1 ∈ ancestors → hasil VP1. Kompleksitas O(H) waktu dengan H tinggi hierarki, O(H) ruang. Latihan: Jika manajer A adalah atasan langsung karyawan B, siapa hasil Lowest Common Manager(A, B)?</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk struktur organisasi pohon ketat (satu atasan langsung per karyawan); struktur matriks multi-manajer dimodelkan sebagai DAG.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §9.4; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.8.</p>
+<p>Menerapkan teknik LCA dari Bab 4 pada pohon organisasi N-ary nyata sebelum membahas dependensi layanan pada 15.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §9.4; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengasumsikan pohon organisasi selalu biner (maksimal 2 bawahan), atau lupa memasukkan simpul u itu sendiri ke dalam himpunan ancestors (gagal jika u adalah atasan v).</p>
 </details>
@@ -1585,11 +1585,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk ekstraksi siklus pada DFS 3-warna: simpan array parent[v] saat menelusuri u → v. Saat menemui v berstatus Visiting (1), telusuri mundur dari u melalui parent hingga kembali ke v untuk mencetak lintasan siklus.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dependensi: Auth←Gateway, Payment←Order, Order←Auth, Gateway←Payment. Terbentuk siklus Gateway→Payment→Order→Auth→Gateway. Kahn memproses 0 simpul karena semua indegree ≥ 1; DFS menemukan back-edge ke simpul Visiting dan melaporkan jalur siklusnya. Kompleksitas O(V + E).</p>
+<p>Dependensi: Auth←Gateway, Payment←Order, Order←Auth, Gateway←Payment. Terbentuk siklus Gateway→Payment→Order→Auth→Gateway. Kahn memproses 0 simpul karena semua indegree ≥ 1; DFS menemukan back-edge ke simpul Visiting dan melaporkan jalur siklusnya. Kompleksitas O(V + E). Latihan: Bagaimana memodifikasi DFS 3-warna agar selain mendeteksi siklus dependensi juga mencetak daftar layanan penyebabnya?</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya untuk ketergantungan statis antar-layanan/paket; resolusi versi semantik (SAT solver) di luar cakupan wawancara standar.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.7; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.4.</p>
+<p>Menerapkan Kahn's Algorithm dan DFS 3-warna dari Bab 8–9 pada skenario build system nyata sebelum klasterisasi fraud di 15.C. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.7; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Hanya mengembalikan Boolean False tanpa bisa menjawab follow-up pewawancara tentang cara mencetak paket mana saja yang membentuk siklus.</p>
 </details>
@@ -1606,11 +1606,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk setiap event (acc_id, attrs): untuk tiap attr ∈ attrs, jika attr di seen_attr: dsu.union(acc_id, seen_attr[attr]); else seen_attr[attr] = acc_id. Ukuran jaringan = dsu.size[dsu.find(acc_id)].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Event: (U1, devA, rek1), (U2, devA, rek2), (U3, devB, rek2). devA menyatukan U1–U2; rek2 menyatukan U2–U3. Hasilnya {U1, U2, U3} terdeteksi sebagai 1 cluster berukuran 3 dalam O(M · α(N)) dengan M total atribut.</p>
+<p>Event: (U1, devA, rek1), (U2, devA, rek2), (U3, devB, rek2). devA menyatukan U1–U2; rek2 menyatukan U2–U3. Hasilnya {U1, U2, U3} terdeteksi sebagai 1 cluster berukuran 3 dalam O(M · α(N)) dengan M total atribut. Latihan: Mengapa menghubungkan semua akun pengguna pada IP seluler publik ke dalam satu DSU dapat memicu false positive?</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk pemisahan cluster secara dinamis (misal mencabut kaitan atribut kedaluwarsa), DSU murni tidak cukup dan memerlukan graf dinamis.</p>
 <h4>Keterkaitan</h4>
-<p>Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.5.</p>
+<p>Menerapkan pola Accounts Merge dan DSU dari Bab 11 pada deteksi jaringan penipuan transaksi sebelum rekomendasi sosial di 15.D. Sumber: Sedgewick & Wayne, Algorithms Ed. 4 (2011) §1.5; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Membuat sisi semua-ke-semua antar akun yang berbagi atribut populer (memicu O(N²) sisi) alih-alih menghubungkan ke wakil pertama dalam O(1).</p>
 </details>
@@ -1627,11 +1627,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>friends = set(adj[u]); counts = Counter(). Untuk tiap f ∈ friends: untuk tiap w ∈ adj[f]: jika w ≠ u dan w ∉ friends: counts[w] += 1. Kembalikan counts terurut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>u=0 berteman dengan {1, 2}. Teman 1={0, 3, 4}, teman 2={0, 3, 5}. Iterasi f=1 menambah counts[3]=1, counts[4]=1; f=2 menambah counts[3]=2, counts[5]=1. Hasil rekomendasi teratas: 3 (2 mutual), diikuti 4 dan 5. Waktu O(deg(u) · avg_deg).</p>
+<p>u=0 berteman dengan {1, 2}. Teman 1={0, 3, 4}, teman 2={0, 3, 5}. Iterasi f=1 menambah counts[3]=1, counts[4]=1; f=2 menambah counts[3]=2, counts[5]=1. Hasil rekomendasi teratas: 3 (2 mutual), diikuti 4 dan 5. Waktu O(deg(u) · avg_deg). Latihan: Jika user A berteman dengan B dan C, dan keduanya berteman dengan D, berapa skor mutual friend kandidat D?</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk graf dalam memori satu mesin; kueri graf sosial terdistribusi dibahas konseptual di Bab 16 dan Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §9.2; Laaksonen, Competitive Programmer's Handbook (2018) §12.2.</p>
+<p>Menggunakan BFS jarak-2 dari Bab 7–10 untuk rekomendasi pertemanan sebelum beralih ke Multi-Source BFS logistik di 15.E. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §9.2; Laaksonen, Competitive Programmer's Handbook (2018) §12.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Memasukkan teman langsung (level 1) atau diri sendiri (u) ke dalam daftar rekomendasi, atau memakai BFS tanpa batas kedalaman sehingga menelusuri seluruh graf.</p>
 </details>
@@ -1648,11 +1648,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Queue awal: [(r_s, c_s, s_id, 0) untuk tiap hub]. Pada ekspansi ke (nr, nc) yang valid dan belum terisi: dist[nr][nc] = d + 1, owner[nr][nc] = s_id, masukkan ke queue jika d + 1 &lt; K.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Grid 3×3 dengan Hub A di (0,0) dan Hub B di (2,2), rintangan di (1,1). Langkah 1: A mengklaim (0,1),(1,0); B mengklaim (1,2),(2,1). Langkah 2: A mengklaim (0,2),(2,0). Seluruh sel terjangkau terpetakan dalam O(R·C).</p>
+<p>Grid 3×3 dengan Hub A di (0,0) dan Hub B di (2,2), rintangan di (1,1). Langkah 1: A mengklaim (0,1),(1,0); B mengklaim (1,2),(2,1). Langkah 2: A mengklaim (0,2),(2,0). Seluruh sel terjangkau terpetakan dalam O(R·C). Latihan: Mengapa Multi-Source BFS jauh lebih cepat dibanding menjalankan BFS satu per satu untuk 50 hub kurir di peta kota?</p>
 <h4>Batas Cakupan</h4>
 <p>Mengasumsikan waktu tempuh tiap petak jalan seragam; untuk bobot kemacetan berbeda antar-ruas jalan gunakan Multi-Source Dijkstra.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.6.</p>
+<p>Menutup Bab 15 dengan menerapkan Multi-Source BFS 7.C pada peta zona kurir sebelum membahas teknik debugging di Bab 16. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjalankan BFS terpisah untuk setiap hub (O(K_hubs · R · C) yang melampaui batas waktu jika hub ratusan) alih-alih satu Multi-Source BFS.</p>
 </details>
@@ -1673,11 +1673,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Protokol 30 detik sebelum selesai: uji fungsi secara mental terhadap (1) input kosong/None, (2) ukuran 1 elemen, (3) struktur degenerasi (rantai lurus / graf terputus), dan (4) nilai ekstrem (negatif, 0, duplikat).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Validate BST, inisialisasi batas dengan float('-inf') dan float('inf') mencegah kegagalan jika nilai root adalah -2^31. Pada Number of Connected Components, jika edges = [] dan n = 5, hasil wajib 5 (bukan 0 atau 1).</p>
+<p>Pada Validate BST, inisialisasi batas dengan float('-inf') dan float('inf') mencegah kegagalan jika nilai root adalah -2^31. Pada Number of Connected Components, jika edges = [] dan n = 5, hasil wajib 5 (bukan 0 atau 1). Latihan: Sebutkan dua kasus tepi yang wajib diuji pada fungsi Validate BST selain pohon kosong.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kasus tepi algoritmik di wawancara; validasi tipe/skema API produksi dibahas pada Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §6; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
+<p>Membuka Bab 16 dengan daftar periksa kasus tepi lintas Bab 1–15 sebagai gerbang awal sebelum melacak state rekursi pada 16.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §6; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan nilai sentinel seperti -1 atau 0 untuk menyatakan tidak ada jawaban/batas bawah padahal input soal mengizinkan nilai negatif.</p>
 </details>
@@ -1694,13 +1694,13 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan emas: jika meneruskan list/set sebagai argumen tanpa salinan baru, setiap append/add WAJIB dipasangkan simetris dengan pop/remove tepat setelah pemanggilan rekursif.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Binary Tree Maximum Path Sum, fungsi mengembalikan gain jalur tunggal ke atas: node.val + max(left_gain, right_gain, 0), sementara variabel self.max_sum diperbarui secara global dengan node.val + left_gain + right_gain. Menukar keduanya merusak logika jalur bercabang.</p>
+<p>Pada Path Sum II atau Word Search, jika cabang kiri memanggil path.append(4) lalu kembali tanpa path.pop(), cabang kanan akan mewarisi angka 4 yang salah (state leak). Sebaliknya, meneruskan path + [node.val] membuat salinan baru per cabang sehingga aman dari kebocoran dengan biaya O(H) per salinan. Latihan: Mengapa memanggil path.append(x) tanpa path.pop() pada Path Sum II merusak hasil cabang saudara berikutnya?</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk paradigma rekursi prosedural/OOP (Python, Java, C++); bahasa fungsional murni menggunakan struktur data persisten.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.</p>
+<p>Melengkapi audit kasus tepi 16.A dengan pelacakan mutasi objek referensi agar siap menghitung kompleksitas tepatnya di 16.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengembalikan nilai global (dua cabang belok) ke panggilan induk pada Max Path Sum sehingga terbentuk lintasan bercabang tiga yang ilegal.</p>
+<p>Meneruskan referensi list/set bersama antar-cabang rekursi tanpa mengembalikannya (pop/remove) sebelum cabang berikutnya berjalan.</p>
 </details>
 <details>
 <summary><h3>C. Analisis Kompleksitas Waktu Rekursi: O(N), O(B^D), O(N!) & Ruang Call Stack</h3></summary>
@@ -1715,11 +1715,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Subsets: 2^N daun, panjang rata-rata N/2 → O(N · 2^N). Permutations: ∑_{k=1..N} P(N, k) ≤ e·N! simpul, ditambah N! salinan berukuran N → O(N · N!).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Binary Tree DFS, jika tiap simpul hanya melakukan operasi O(1), kompleksitas waktu O(N). Ruang call stack adalah O(H), yaitu O(log N) untuk pohon seimbang dan O(N) untuk skewed tree.</p>
+<p>Melanjutkan analisis O(H) pohon pada 1.B, pada Backtracking Subsets untuk N=10 jumlah daun adalah 2^10 = 1.024 dengan panjang salinan rata-rata 5 (≈ 5.120 operasi), sedangkan pada Permutations N=10 terdapat 10! = 3.628.800 daun × 10 salinan (≈ 3,6×10^7 operasi) yang menjelaskan batas N ≤ 12 di wawancara. Latihan: Jika batas waktu wawancara 10^7 operasi, berapa perkiraan N maksimum yang aman untuk algoritma Permutations O(N · N!)?</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis asimtotik worst-case standar wawancara; analisis amortisasi lanjutan hanya berlaku untuk DSU (O(α(N))) dan Morris Traversal.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.4–§4.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §6.</p>
+<p>Melanjutkan analisis O(H) dari 1.B ke perhitungan kompleksitas pohon rekursi Backtracking sebelum mencegah stack overflow di 16.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §4.4–§4.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menjawab kompleksitas ruang DFS Tree sebagai O(1) (melupakan call stack O(H)), atau menyebut kompleksitas Subsets sebagai O(2^N) tanpa faktor N dari penyalinan array.</p>
 </details>
@@ -1730,17 +1730,17 @@
 <h4>Tujuan</h4>
 <p>Mengonversi algoritma DFS rekursif (termasuk post-order dan pelacakan state) menjadi iteratif menggunakan explicit stack.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Batas default sys.getrecursionlimit() di Python (~1000) dan risiko segfault di C++/Java pada kedalaman 10^5</li><li>Konversi DFS pre-order sederhana menggunakan stack = [root]</li><li>Konversi DFS post-order/backtracking dengan menyimpan tuple (node, visited_flag) di stack</li><li>Alternatif BFS atau Morris Traversal O(1) ruang untuk menghindari stack sepenuhnya</li></ul>
+<ul><li>Batas default sys.getrecursionlimit() di Python (~1000) dan risiko segfault di C++/Java pada kedalaman 10^5</li><li>Melanjutkan konversi traversal Tree di 1.D ke graf bersiklus dan grid besar 1000×1000</li><li>DFS Graf iteratif memakai stack + penandaan visited saat push/pop untuk menghindari RecursionError</li><li>Backtracking iteratif dengan menyimpan (state, idx_pilihan) serta aksi undo eksplisit saat turun dari stack</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Explicit stack menggantikan tumpukan panggilan sistem (call stack) dengan struktur data stack di heap memori yang kapasitasnya jauh lebih besar.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pola tuple flag pada stack: stack = [(node, False)]. Saat pop (u, done): jika done, proses hasil post-order u; jika belum, push (u, True) lalu push anak-anak (child, False) dalam urutan terbalik.</p>
+<p>Pola Flood Fill / DFS Graf iteratif: stack = [(sr, sc)]; tandai visited saat push; selama stack tidak kosong: (r, c) = stack.pop(), dorong tetangga valid ke stack. Untuk Backtracking iteratif, simpan pasangan (level, next_choice_idx) di stack.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada pohon miring kanan sepanjang 50.000 simpul, maxDepth(root) rekursif memicu RecursionError di Python. Menggantinya dengan stack = [(root, 1)] iteratif memproses semua 50.000 simpul tanpa error dalam memori heap O(N).</p>
+<p>Pada grid kosong 1000×1000 (10^6 sel), Flood Fill DFS rekursif menembus kedalaman &gt; 1000 dan memicu RecursionError di Python. Mengubahnya ke stack = [(sr, sc)] iteratif memproses seluruh 10^6 sel di heap memori dalam O(R·C) tanpa stack overflow. Latihan: Mengapa mengubah Flood Fill rekursif menjadi stack iteratif mencegah RecursionError pada grid 1000×1000 di Python?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada konversi rekursi ke iteratif untuk Tree dan Graph; konversi Tail-Call Optimization di tingkat kompilator tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §9.7; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.1.</p>
+<p>Memperluas konversi stack eksplisit Tree dari 1.D ke graf bersiklus dan grid besar sebelum membahas skala terdistribusi di 16.E. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §9.7; Sedgewick & Wayne, Algorithms Ed. 4 (2011) §4.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan sys.setrecursionlimit(10**6) saja tanpa sadar bahwa memori stack OS tetap terbatas dan bisa crash pada lingkungan produksi/hakim tertentu.</p>
 </details>
@@ -1757,11 +1757,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Strategi optimasi jaringan: minimalkan jumlah superstep (gunakan Bidirectional BFS) dan gunakan batching pesan antar-partisi untuk simpul berderajat sangat tinggi (supernodes).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Follow-up Word Ladder atau Koneksi Sosial untuk 1 miliar pengguna: simpan adjacency list terpartisi dengan hash(user_id) % K, jalankan Bidirectional BFS secara paralel per lapisan, dan simpan cache pasangan populer. Ini menunjukkan pemahaman sistem tanpa keluar dari konteks algoritma.</p>
+<p>Follow-up Word Ladder atau Koneksi Sosial untuk 1 miliar pengguna: simpan adjacency list terpartisi dengan hash(user_id) % K, jalankan Bidirectional BFS secara paralel per lapisan, dan simpan cache pasangan populer. Ini menunjukkan pemahaman sistem tanpa keluar dari konteks algoritma. Latihan: Dalam graf sosial terdistribusi antar-mesin, mengapa Bidirectional BFS lebih unggul daripada BFS satu arah?</p>
 <h4>Batas Cakupan</h4>
 <p>Konseptual tingkat wawancara algoritma senior; desain sistem terdistribusi mendalam (consistent hashing, Paxos/Raft) dibahas pada Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §9.2; Kleppmann, Designing Data-Intensive Applications (2017) §2.</p>
+<p>Menutup Bab 16 dengan menjembatani algoritma satu mesin ke arsitektur graf terdistribusi (Buku 26) sebelum latihan sprint di Bab 17. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §9.2; Kleppmann, Designing Data-Intensive Applications (2017) §2.</p>
 <h4>Kesalahan umum</h4>
 <p>Langsung melompat ke istilah arsitektur tanpa mengaitkannya dengan struktur data inti (misal lupa menyebut mengapa BFS biasa boros round-trip jaringan antar-partisi).</p>
 </details>
@@ -1782,11 +1782,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Alokasi waktu 45 menit: 5 menit klarifikasi & contoh → 10 menit desain & kompleksitas → 15 menit implementasi → 10 menit dry-run & edge cases → 5 menit follow-up.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Follow-Up 2 Kth Smallest, menambahkan atribut left_count pada setiap TreeNode menurunkan kompleksitas kueri dari O(H + k) menjadi O(H) dengan biaya pembaruan O(H) saat insert/delete.</p>
+<p>Pada Follow-Up 2 Kth Smallest, menambahkan atribut left_count pada setiap TreeNode menurunkan kompleksitas kueri dari O(H + k) menjadi O(H) dengan biaya pembaruan O(H) saat insert/delete. Latihan: Dalam simulasi 45 menit, kapan waktu terbaik untuk mengklarifikasi batasan input dan melakukan dry-run manual?</p>
 <h4>Batas Cakupan</h4>
 <p>Soal latihan berfokus pada Tree & BST (Bab 1–5); gunakan pengatur waktu nyata tanpa bantuan autocomplete IDE.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.5, §4.8; Aziz dkk., Elements of Programming Interviews in Python (2016) §9.4, §14.1.</p>
+<p>Menguji penguasaan Tree & BST (Bab 1–5) dalam simulasi berwaktu sebelum melanjutkan ke simulasi Grid & Toposort di 17.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.5, §4.8; Aziz dkk., Elements of Programming Interviews in Python (2016) §9.4, §14.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Langsung menulis kode pada menit ke-1 tanpa menyepakati asumsi (misal apakah nilai simpul unik, atau apakah p dan q dijamin ada di dalam pohon).</p>
 </details>
@@ -1803,11 +1803,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cek cepat Sprint 2: (1) Apakah fresh == 0 langsung return 0? (2) Apakah queue hanya menaikkan menit bila ada sel baru terinfeksi? (3) Apakah len(order) == numCourses diperiksa di akhir Kahn?</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika numCourses=2 dan prerequisites=[[0,1],[1,0]], indegree=[1,1], queue awal kosong, order=[], len(order)≠2 sehingga fungsi mengembalikan [] sesuai kontrak soal.</p>
+<p>Jika numCourses=2 dan prerequisites=[[0,1],[1,0]], indegree=[1,1], queue awal kosong, order=[], len(order)≠2 sehingga fungsi mengembalikan [] sesuai kontrak soal. Latihan: Pada Course Schedule II dengan prasyarat [[1,0],[2,1],[0,2]], berapa panjang order yang dikembalikan Kahn?</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup materi Bab 7 dan Bab 9; soal Shortest Path berbobot disimulasikan terpisah pada Sprint 4.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2, §20.4; Laaksonen, Competitive Programmer's Handbook (2018) §12.2, §16.1.</p>
+<p>Menguji kecepatan implementasi materi Bab 7 dan Bab 9 secara beruntun sebelum masuk ke simulasi Backtracking di 17.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §20.2, §20.4; Laaksonen, Competitive Programmer's Handbook (2018) §12.2, §16.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghabiskan terlalu banyak waktu menulis boilerplate kelas Node atau lupa mengecek kasus fresh == 0 di awal Rotting Oranges (mengembalikan -1 padahal seharusnya 0).</p>
 </details>
@@ -1824,11 +1824,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Invarian Backtracking: sebelum setiap return True/False atau keluar dari loop, pastikan setiap modifikasi in-place (append atau board[r][c] = '#') dikembalikan ke nilai semula.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Combination Sum II dengan candidates=[10,1,2,7,6,1,5], target=8: setelah sort → [1,1,2,5,6,7,10]. Cabang dari indeks 0 (nilai 1) menghasilkan [1,1,6], [1,2,5], [1,7]; cabang indeks 1 (nilai 1) dilewati karena 1 &gt; 0 dan nums[1]==nums[0].</p>
+<p>Pada Combination Sum II dengan candidates=[10,1,2,7,6,1,5], target=8: setelah sort → [1,1,2,5,6,7,10]. Cabang dari indeks 0 (nilai 1) menghasilkan [1,1,6], [1,2,5], [1,7]; cabang indeks 1 (nilai 1) dilewati karena 1 &gt; 0 dan nums[1]==nums[0]. Latihan: Pada Word Search I, mengapa melakukan prapemeriksaan frekuensi karakter di papan dapat memangkas TLE lebih awal?</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup materi Bab 12 dan 13.B; soal N-Queens/Sudoku lebih cocok sebagai latihan pendalaman terpisah.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15.4–§15.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.4.</p>
+<p>Menguji ketelitian pruning dan deduplikasi materi Bab 12–13 sebelum menghadapi paket soal Hard campuran di 17.D. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15.4–§15.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.4.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa mengurutkan candidates di Combination Sum II atau lupa bahwa Word Search bisa dimulai dari sel manapun di papan.</p>
 </details>
@@ -1845,11 +1845,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Strategi soal Hard: pecah solusi menjadi fungsi pembantu modular (misal build_graph() lalu topo_sort()) dan uji tiap modul secara terpisah saat dry-run.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Word Ladder II, Fase 1 BFS membangun graf jarak terpendek parents[word] (berhenti tepat di level endWord ditemukan) agar Fase 2 DFS backtracking dari endWord ke beginWord hanya menelusuri lintasan terpendek tanpa cabang sia-sia.</p>
+<p>Pada Word Ladder II, Fase 1 BFS membangun graf jarak terpendek parents[word] (berhenti tepat di level endWord ditemukan) agar Fase 2 DFS backtracking dari endWord ke beginWord hanya menelusuri lintasan terpendek tanpa cabang sia-sia. Latihan: Mengapa Word Ladder II memisahkan fase BFS pembangunan parent DAG dari fase DFS penyusunan lintasan?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada satu soal Hard per sesi 45 menit; tidak disarankan menggabungkan dua soal Hard dalam satu sesi simulasi.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.22; Laaksonen, Competitive Programmer's Handbook (2018) §16.1, §5.2.</p>
+<p>Menggabungkan pola BFS, Toposort, Tree DFS, dan Backtracking dari seluruh bab untuk dinilai dengan rubrik pada 17.E. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.22; Laaksonen, Competitive Programmer's Handbook (2018) §16.1, §5.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menulis seluruh logika Fase 1 dan Fase 2 dalam satu fungsi monolitik raksasa sehingga sulit di-debug ketika terjadi kegagalan pada satu kasus uji.</p>
 </details>
@@ -1866,11 +1866,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Skor kesiapan mandiri (0–4 per dimensi): target minimal ≥ 3 di semua dimensi (solusi optimal ditemukan dengan maksimal 1 petunjuk kecil, kode bersih tanpa bug fatal, dry-run mandiri menemukan kasus tepi).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saat menghadapi soal graf baru, ucapkan: 'Ini bisa dimodelkan sebagai graf berarah di mana tugas adalah simpul. Pendekatan awal dengan DFS mendeteksi siklus dalam O(V+E), atau kita bisa pakai Kahn's Algorithm agar sekaligus mendapat urutan eksekusi.'</p>
+<p>Saat menghadapi soal graf baru, ucapkan: 'Ini bisa dimodelkan sebagai graf berarah di mana tugas adalah simpul. Pendekatan awal dengan DFS mendeteksi siklus dalam O(V+E), atau kita bisa pakai Kahn's Algorithm agar sekaligus mendapat urutan eksekusi.' Latihan: Apa fungsi utama teknik 'Think Aloud' selama 1 menit pertama sebelum menulis kode pada sesi live coding?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus strategi wawancara teknis algoritma/struktur data; strategi wawancara Behavioral (STAR) dan System Design dibahas di Buku 26.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §7; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
+<p>Menutup Bab 17 dengan rubrik evaluasi simulasi agar siap merangkum seluruh peta pola Buku 23 pada Bab 18. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §7; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghapus kode yang sudah ditulis secara panik saat menemui bug di menit ke-35 alih-alih menelusuri tabel variabel untuk memperbaiki satu baris kondisi.</p>
 </details>
@@ -1891,11 +1891,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Heuristik cepat: 'level/terdekat' → BFS; 'terurut/k-th/BST' → Inorder; 'diameter/seimbang/LCA/subtree' → Postorder; 'jalur dari akar/serialize' → Preorder.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Soal 'cari kedalaman minimum pohon' (Minimum Depth) → BFS lebih cepat berhenti pada daun pertama di level atas dibanding DFS yang menelusuri seluruh pohon. Soal 'apakah pohon seimbang tinggi?' → Postorder mengembalikan -1 jika sub-pohon tidak seimbang.</p>
+<p>Soal 'cari kedalaman minimum pohon' (Minimum Depth) → BFS lebih cepat berhenti pada daun pertama di level atas dibanding DFS yang menelusuri seluruh pohon. Soal 'apakah pohon seimbang tinggi?' → Postorder mengembalikan -1 jika sub-pohon tidak seimbang. Latihan: Untuk mencari kedalaman minimum pohon biner (Minimum Depth), pola traversal mana yang berhenti lebih cepat: BFS atau DFS?</p>
 <h4>Batas Cakupan</h4>
 <p>Merangkum Bab 1–5 untuk pohon biner/N-ary statis; kueri rentang dinamis pada array (Segment Tree/Fenwick) berada di ranah kompetisi pemrograman (Buku 25).</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §9, §14; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.</p>
+<p>Merangkum pemilihan pola Tree & BST (Bab 1–5) ke dalam pohon keputusan cepat sebelum memetakan pola graf pada 18.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §9, §14; McDowell, Cracking the Coding Interview Ed. 6 (2015) §4.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai BFS ketika soal meminta jarak jalur antar dua daun sembarang (Diameter) yang jauh lebih mudah dengan Postorder DFS.</p>
 </details>
@@ -1912,11 +1912,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Alur keputusan: Ada bobot? Jika Tidak → BFS/DFS/Kahn/DSU. Jika Ya & semua w ≥ 0 tanpa batas stop → Dijkstra. Jika ada batas K stops → Bellman-Ford terbatas. Jika butuh semua titik terhubung berbiaya minimum → MST (Prim/Kruskal).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Soal 'Accounts Merge' menanyakan pengelompokan transitif tak berarah → DSU (Bab 11). Soal 'Cheapest Flights Within K Stops' memiliki bobot dan batas hop → Bellman-Ford K+1 iterasi (10.D). Soal 'Rotting Oranges' memiliki banyak sumber tanpa bobot → Multi-Source BFS (7.C).</p>
+<p>Soal 'Accounts Merge' menanyakan pengelompokan transitif tak berarah → DSU (Bab 11). Soal 'Cheapest Flights Within K Stops' memiliki bobot dan batas hop → Bellman-Ford K+1 iterasi (10.D). Soal 'Rotting Oranges' memiliki banyak sumber tanpa bobot → Multi-Source BFS (7.C). Latihan: Jika soal menanyakan rute termurah dengan maksimal 2 transit pada graf berbobot positif, algoritma mana yang tepat?</p>
 <h4>Batas Cakupan</h4>
 <p>Menjangkau graf skala wawancara standar (Bab 7–11); algoritma lanjut seperti Dinic's Max-Flow atau Tarjan's Bridges dibahas di Buku 11 & Buku 25.</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §19–§22; Laaksonen, Competitive Programmer's Handbook (2018) §11–§16.</p>
+<p>Merangkum pemilihan pola graf wawancara (Bab 7–11) sebagai pasangan peta Tree di 18.A dan peta Backtracking di 18.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §19–§22; Laaksonen, Competitive Programmer's Handbook (2018) §11–§16.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan Dijkstra untuk graf tanpa bobot (menambah faktor log V yang tidak perlu dibanding BFS O(V + E)), atau memakai BFS biasa untuk graf berbobot.</p>
 </details>
@@ -1933,11 +1933,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kombinasi unik = start + i + 1; Kombinasi ulang = start + i; Permutasi = loop 0..N-1 + used[]; Pemotongan string = loop end dari start..N-1 + cek valid(s[start:end+1]).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada soal 'Generate Parentheses', tidak ada array input, melainkan dua penghitung invarian (open, close). Pada 'Palindrome Partitioning', tiap langkah memotong prefiks valid dan meneruskan start = end + 1.</p>
+<p>Pada soal 'Generate Parentheses', tidak ada array input, melainkan dua penghitung invarian (open, close). Pada 'Palindrome Partitioning', tiap langkah memotong prefiks valid dan meneruskan start = end + 1. Latihan: Untuk membangkitkan semua subset unik dari array berduplikat, parameter dan kondisi skip apa yang wajib digunakan?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus pembangkitan struktur atau solusi lengkap (Bab 12–14); jika hanya menanyakan jumlah cara atau nilai optimum, beralih ke Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>Aziz dkk., Elements of Programming Interviews in Python (2016) §15; Laaksonen, Competitive Programmer's Handbook (2018) §5.</p>
+<p>Melengkapi pohon keputusan Tree (18.A) dan Graf (18.B) dengan taksonomi Backtracking sebelum tabel kompleksitas di 18.D. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §15; Laaksonen, Competitive Programmer's Handbook (2018) §5.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencampur pola start (kombinasi) dengan array used (permutasi) sehingga menghasilkan sebagian subset yang hilang atau permutasi berduplikat.</p>
 </details>
@@ -1954,11 +1954,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ringkasan kunci: Dijkstra = O((V+E) log V); Bellman-Ford K-stops = O(K·E); Hierholzer = O(E log E); Prim Dense = O(N²); Word Search II = O(R·C · 3^L); Longest Increasing Path = O(R·C).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Memeriksa solusi sebelum wawancara: jika N ≤ 10^5 pada graf, solusi wajib ≤ O((V+E) log V) (misal Dijkstra/Kahn/DSU); jika N ≤ 15, solusi O(2^N) atau O(N!) (Subsets/N-Queens) masih masuk batas waktu.</p>
+<p>Memeriksa solusi sebelum wawancara: jika N ≤ 10^5 pada graf, solusi wajib ≤ O((V+E) log V) (misal Dijkstra/Kahn/DSU); jika N ≤ 15, solusi O(2^N) atau O(N!) (Subsets/N-Queens) masih masuk batas waktu. Latihan: Bandingkan kompleksitas ruang tambahan antara Inorder DFS standar dan Morris Traversal pada pohon N simpul.</p>
 <h4>Batas Cakupan</h4>
 <p>Merangkum kompleksitas algoritma yang dibahas di Bab 1–14; tidak mencakup kompleksitas struktur data lanjut seperti Fenwick/Segment Tree (Buku 25).</p>
 <h4>Keterkaitan</h4>
-<p>Cormen dkk., Intro. Algorithms Ed. 4 (2022) §3; Aziz dkk., Elements of Programming Interviews in Python (2016) §1–§18.</p>
+<p>Menyatukan seluruh kompleksitas pola dari 18.A–18.C ke dalam satu matriks referensi sebelum jembatan ke Buku 24 pada 18.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §3; Aziz dkk., Elements of Programming Interviews in Python (2016) §1–§18.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan faktor panjang salinan (N) pada kompleksitas waktu Subsets/Permutations atau melupakan biaya call stack O(H) pada rekursi Tree.</p>
 </details>
@@ -1973,13 +1973,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Dynamic Programming = Rekursi (pola pikir Buku 23) + Memoization (penyimpanan sub-masalah tumpang tindih) dengan syarat sifat substruktur optimal terpenuhi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Contoh transisi pada Tree DP (House Robber III, Bab 4) menuju Array DP (Buku 24): dfs(node) = (rob, skip) pada pohon identik secara konsep dengan dp[i] = max(dp[i-1], nums[i] + dp[i-2]) pada array.</p>
+<p>Contoh transisi dari Bottom-Up Tree (Diameter / Max Path Sum pada Bab 3.C) menuju Tree DP & Array DP di Buku 24: fungsi dfs(node) yang mengembalikan tupel status ke induk berkembang menjadi relasi dp[i] = max(dp[i-1], nums[i] + dp[i-2]) pada House Robber di Buku 24.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada masalah 'Climbing Stairs' atau 'Coin Change', pohon rekursi tanpa cache bercabang eksponensial O(2^N). Dengan memetakan state sisa langkah/target ke cache memo, jumlah state unik menjadi linear O(N) atau O(N · Amount) yang menjadi inti seluruh pembahasan Buku 24.</p>
+<p>Pada masalah 'Climbing Stairs' atau 'Coin Change', pohon rekursi tanpa cache bercabang eksponensial O(2^N). Dengan memetakan state sisa langkah/target ke cache memo, jumlah state unik menjadi linear O(N) atau O(N · Amount) yang menjadi inti seluruh pembahasan Buku 24. Latihan: Sebutkan dua langkah kunci mengubah fungsi rekursif pohon keputusan (Buku 23) menjadi solusi Dynamic Programming (Buku 24).</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya menjelaskan kerangka transisi konseptual; pembahasan mendalam 1D/2D DP, Knapsack, LIS, LCS, String DP, dan Bitmask DP disajikan lengkap pada Buku 24.</p>
 <h4>Keterkaitan</h4>
-<p>McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.1–§8.2; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §14.1–§14.3.</p>
+<p>Menutup Buku 23 dengan menghubungkan pohon rekursi dan memoization (Bab 12–14) langsung menuju Dynamic Programming di Buku 24. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §8.1–§8.2; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §14.1–§14.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Mencoba langsung menghafal tabel 2D bottom-up DP di Buku 24 tanpa menguasai cara merumuskan pohon rekursi dan base case terlebih dahulu.</p>
 </details>
