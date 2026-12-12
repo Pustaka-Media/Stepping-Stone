@@ -28,7 +28,7 @@
 <h4>Definisi &amp; notasi</h4><p>Produk himpunan AB berarti {ab : a ∈ A, b ∈ B}. Untuk subgrup berhingga A dan B, |AB| = |A||B|/|A ∩ B|. Jika A ∩ B = {e}, maka |AB| = |A||B|; syarat AB = G lalu memberikan |G| = |A||B|. Dalam grup abelian, unsur A dan B saling komutatif, sehingga pemetaan A × B → G yang mengirim (a,b) ke ab merupakan homomorfisme.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan G = AB sebagai produk internal, periksa bahwa A dan B normal, A ∩ B = {e}, dan AB = G. Setelah irisan trivial terbukti, syarat terakhir dapat diperiksa dengan menunjukkan |A||B| = |G|. Jika ab = a′b′, maka a′⁻¹a = b′b⁻¹ berada di A ∩ B. Karena irisan itu {e}, diperoleh a = a′ dan b = b′, sehingga representasi unik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: tulis C₆ = ⟨1⟩ dengan penjumlahan modulo 6. Ambil A = ⟨3⟩ = {0,3} berorde 2 dan B = ⟨2⟩ = {0,2,4} berorde 3. Irisannya {0}, dan A + B memuat 2 · 3 = 6 unsur, sehingga A + B = C₆. Unsur 1 = 3 + 4, dengan 3 ∈ A dan 4 ∈ B. Hasil akhir: C₆ adalah produk internal A dan B, serta C₂ × C₃ ≅ C₆. Verifikasi: setiap unsur mempunyai representasi unik karena irisannya trivial. Latihan: Nyatakan 5 sebagai jumlah unsur A dan B.</p>
-<h4>Batas Cakupan</h4><p>Bagian ini membahas dua subgrup dan grup berhingga. Produk semid langsung, syarat komutativitas umum, dan produk keluarga subgrup yang lebih besar tidak dibahas.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini membahas dua subgrup dan grup berhingga. Produk semilangsung, syarat komutativitas umum, dan produk keluarga subgrup yang lebih besar tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Produk internal menjembatani subgrup konkret dan produk langsung eksternal. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.1; Gallian (ed. 10, 2021), Bab 9.</p>
 </details>
 
@@ -99,7 +99,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Ambil x ∈ Gₚ ∩ G_q. Ada bilangan bulat a,b ≥ 0 sehingga pᵃx = 0 dan qᵇx = 0. Orde x membagi pᵃ dan qᵇ. Karena gcd(pᵃ, qᵇ) = 1, orde x membagi 1, sehingga x = 0. Jika a = 0 atau b = 0, kesimpulan x = 0 langsung diperoleh.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dalam C₁₂, G₂ = {0, 3, 6, 9} dan G₃ = {0, 4, 8}. Hanya 0 terdapat pada kedua himpunan. Jadi, G₂ ∩ G₃ = {0}. Verifikasi: unsur tak nol G₂ berorde 2 atau 4, sedangkan unsur tak nol G₃ berorde 3; ordonya berbeda. Latihan: tentukan irisan komponen dua-primer dan tiga-primer dalam C₃₆.</p>
 <h4>Batas Cakupan</h4><p>Irisan trivial berlaku untuk komponen yang terkait dengan prima berbeda. Komponen terkait dengan prima sama dapat beririsan tak trivial, bahkan sama dengan seluruh grup.</p>
-<h4>Keterkaitan</h4><p>Irisan trivial mendukung ketunggalan penulisan unsur sebagai jumlah komponen setelah keberadaan dekomposisi dibuktikan. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 9, 2017), Bab 9.</p>
+<h4>Keterkaitan</h4><p>Irisan trivial mendukung ketunggalan penulisan unsur sebagai jumlah komponen setelah keberadaan dekomposisi dibuktikan. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.1; Gallian (ed. 10, 2021), Bab 9.</p>
 </details>
 
 <details>
@@ -112,7 +112,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk m = ab dengan gcd(a,b) = 1, identitas Bézout memberi bilangan u,v sehingga ua + vb = 1. Pada kelas x modulo m, tuliskan x = vb x + ua x. Tiap suku dimusnahkan oleh faktor yang sesuai; periksa faktor pemusnah sebelum menentukan suku yang ditempatkan pada tiap komponen. Untuk m = 12, 9 + 4 = 13 ≡ 1 modulo 12 langsung memberikan bagian yang diperlukan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: 1 = 9 + 4 modulo 12 karena 9 + 4 = 13 ≡ 1. Orde 9 adalah 12/gcd(9,12) = 4; orde 4 adalah 12/gcd(4,12) = 3. Jadi, 1 merupakan jumlah unsur dari komponen dua-primer dan tiga-primer. Verifikasi: 4 · 9 ≡ 0 dan 3 · 4 ≡ 0 modulo 12. Latihan: uraikan kelas 5 di C₁₂ dengan kedua komponen tersebut.</p>
 <h4>Batas Cakupan</h4><p>Contoh memakai perhitungan langsung pada grup siklik. Untuk grup abelian berhingga umum, keberadaan dekomposisi mengikuti pemisahan dengan pangkat prima dan identitas Bézout, bukan hanya rumus orde dalam Cₘ.</p>
-<h4>Keterkaitan</h4><p>Pemisahan unsur menjelaskan bagaimana penjumlahan komponen membangun seluruh grup dan mengantar pada hasil kali langsung. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 9, 2017), Bab 8.</p>
+<h4>Keterkaitan</h4><p>Pemisahan unsur menjelaskan bagaimana penjumlahan komponen membangun seluruh grup dan mengantar pada hasil kali langsung. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.1; Gallian (ed. 10, 2021), Bab 8.</p>
 </details>
 
 <details>
@@ -125,7 +125,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk Cₘ, faktorkan m = ∏ₚ pᵃᵖ. Komponen p-primer berorde pᵃᵖ dan dibangkitkan oleh m/pᵃᵖ. Periksa bahwa hasil kali orde faktor sama dengan m, irisan antarkomponen trivial, dan setiap faktor berada dalam Cₘ. Teorema sisa Tiongkok juga memberi isomorfisme Cₘ ≅ ∏ₚ Cₚᵃᵖ jika faktor-faktornya saling koprima.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: 60 = 4 · 3 · 5. Dalam C₆₀, komponen berorde 4, 3, dan 5 dibangkitkan berturut-turut oleh 15, 20, dan 12. Orde pembangkit itu masing-masing 60/gcd(15,60) = 4, 60/gcd(20,60) = 3, dan 60/gcd(12,60) = 5. Jadi, C₆₀ ≅ C₄ × C₃ × C₅. Verifikasi: 4 · 3 · 5 = 60. Latihan: tentukan tiga pembangkit komponen C₉₀.</p>
 <h4>Batas Cakupan</h4><p>Hasil kali langsung ini menggunakan komutativitas grup. Faktor siklik berorde saling koprima menghasilkan grup siklik, tetapi hal itu tidak boleh diterapkan begitu saja pada faktor yang ordonya tidak saling koprima.</p>
-<h4>Keterkaitan</h4><p>Dekomposisi primer merupakan langkah awal klasifikasi grup abelian berhingga, yang kemudian menguraikan tiap komponen berdasarkan pangkat prima. Sumber: Judson (2024), §13.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 9, 2017), Bab 8.</p>
+<h4>Keterkaitan</h4><p>Dekomposisi primer merupakan langkah awal klasifikasi grup abelian berhingga, yang kemudian menguraikan tiap komponen berdasarkan pangkat prima. Sumber: Judson (2024), §13.1; Gallian (ed. 10, 2021), Bab 8.</p>
 </details>
 
 <details>
@@ -379,7 +379,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tuliskan tiap komponen siklik sebagai hasil kali komponen berorde pangkat prima. Tentukan panjang daftar maksimum k. Tambahkan pangkat nol di sebelah kiri daftar yang lebih pendek, urutkan eksponen tak menurun, lalu kalikan pangkat prima pada posisi yang sama. Karena setiap daftar eksponen tak menurun, orde hasil tiap kolom membagi orde kolom berikutnya.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C₄ × C₂ × C₉ memiliki komponen 2-prima berorde 4 dan 2, serta komponen 3-prima berorde 9. Daftar eksponen 2 adalah 1, 2; daftar eksponen 3 yang diselaraskan adalah 0, 2. Perkalian per kolom memberi 2¹3⁰ sama dengan 2 dan 2²3² sama dengan 36. Hasil akhir: C₄ × C₂ × C₉ ≅ C₂ × C₃₆. Verifikasi: 2 membagi 36 dan kedua sisi berorde 72. Latihan: Ulangi prosedur untuk C₄ × C₃ × C₉.</p>
 <h4>Batas Cakupan</h4><p>Prosedur ini berlaku pada hasil kali langsung grup siklik berhingga. Penyelarasan pangkat prima tidak menyatakan bahwa komponen dari prima berbeda memiliki orde sama; komponen itu hanya dikalikan menurut posisi daftar yang diselaraskan.</p>
-<h4>Keterkaitan</h4><p>Penyelarasan menjelaskan hubungan penguraian menurut prima dengan bentuk faktor invarian serta memberi cara komputasional untuk menerapkan teorema klasifikasi. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.2; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10), Bab 11.</p>
+<h4>Keterkaitan</h4><p>Penyelarasan menjelaskan hubungan penguraian menurut prima dengan bentuk faktor invarian serta memberi cara komputasional untuk menerapkan teorema klasifikasi. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.2; Gallian (ed. 10, 2021), Bab 11.</p>
 </details>
 
 <details>
@@ -392,7 +392,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Faktorkan orde setiap Cₙ menjadi pangkat prima, lalu ganti Cₙ dengan hasil kali grup siklik berorde pangkat prima tersebut. Untuk mengekstrak komponen prima dari grup hasil kali, kumpulkan semua faktor yang berorde pangkat prima bersangkutan. Periksa bahwa hasil kali orde komponen sama dengan orde grup awal.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C₆ × C₁₂ memiliki C₆ ≅ C₂ × C₃ dan C₁₂ ≅ C₄ × C₃, sebab 2 dan 3 koprima, demikian pula 4 dan 3. Komponen 2-prima ialah C₂ × C₄; komponen 3-prima ialah C₃ × C₃. Hasil akhir: C₆ × C₁₂ ≅ (C₂ × C₄) × (C₃ × C₃). Verifikasi: orde komponen 2 adalah 8, orde komponen 3 adalah 9, dan 8 × 9 sama dengan 72, yaitu 6 × 12. Latihan: Pecahkan C₄ × C₁₈ menjadi komponen 2-prima dan 3-primanya.</p>
 <h4>Batas Cakupan</h4><p>Bagian ini menguraikan grup abelian berhingga yang sudah dinyatakan sebagai hasil kali grup siklik. Penguraian tersebut tidak mengubah orde grup dan tidak dengan sendirinya menyatakan bahwa setiap komponen prima siklik.</p>
-<h4>Keterkaitan</h4><p>Pemecahan faktor invarian memperlihatkan komponen prima yang tersembunyi dalam bentuk rantai dan menyediakan pemeriksaan silang bagi penyelarasan eksponen. Sumber: Judson (2024), §13.1; Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10), Bab 11.</p>
+<h4>Keterkaitan</h4><p>Pemecahan faktor invarian memperlihatkan komponen prima yang tersembunyi dalam bentuk rantai dan menyediakan pemeriksaan silang bagi penyelarasan eksponen. Sumber: Judson (2024), §13.1; Gallian (ed. 10, 2021), Bab 11.</p>
 </details>
 
 <details>
@@ -418,7 +418,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk Cₙ₁ × ⋯ × Cₙₖ, orde unsur (g₁, …, gₖ) adalah kelipatan persekutuan terkecil dari orde g₁, …, gₖ. Maka eksponen grup adalah kelipatan persekutuan terkecil n₁, …, nₖ. Bandingkan eksponen dengan orde grup: jika eksponen lebih kecil, tidak ada unsur yang dapat membangkitkan seluruh grup.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C₂ × C₃₆ memiliki orde 2 × 36 sama dengan 72. Karena 2 membagi 36, eksponen grup adalah kelipatan persekutuan terkecil 2 dan 36, yaitu 36. Maka orde setiap unsur membagi 36, sehingga tidak ada unsur berorde 72. Hasil akhir: C₂ × C₃₆ tidak siklik meskipun berorde 72. Verifikasi: Bentuk faktor invariannya memiliki dua faktor tak sepele dan tidak ada unsur berorde sama dengan orde grup. Latihan: Tentukan apakah C₃ × C₁₅ siklik; gunakan bentuk faktor invarian atau eksponen.</p>
 <h4>Batas Cakupan</h4><p>Kriteria ini berlaku bagi grup abelian berhingga dalam bentuk faktor invarian. Banyak faktor tak sepele menghalangi kesiklikan; alasannya diberikan oleh rantai keterbagian dan orde unsur, bukan oleh orde grup saja.</p>
-<h4>Keterkaitan</h4><p>Kesiklikan menjadi uji sederhana bagi ketepatan bentuk faktor invarian dan menghubungkan struktur grup dengan orde unsur. Sumber: Gallian, <em>Contemporary Abstract Algebra</em> (ed. 10), Bab 11; Dummit &amp; Foote (ed. 3, 2004), §5.2.</p>
+<h4>Keterkaitan</h4><p>Kesiklikan menjadi uji sederhana bagi ketepatan bentuk faktor invarian dan menghubungkan struktur grup dengan orde unsur. Sumber: Gallian (ed. 10, 2021), Bab 11; Dummit &amp; Foote (ed. 3, 2004), §5.2.</p>
 </details>
 </details>
 
@@ -473,7 +473,7 @@
 <h4>Poin bahasan</h4><p>Pasangkan tiga partisi eksponen 3 bagi prima 2 dengan dua partisi eksponen 2 bagi prima 3. Komponennya ialah C₈, C₄ × C₂, atau C₂³, serta C₉ atau C₃². Setelah dipasangkan, gabungkan faktor dengan Cₘ × Cₙ ≅ Cₘₙ apabila gcd(m,n) = 1. Urutkan faktor agar setiap orde membagi orde berikutnya.</p>
 <h4>Definisi &amp; notasi</h4><p>Bentuk faktor invarian grup abelian berhingga ialah Cₙ₁ × ⋯ × Cₙᵣ dengan n₁ | n₂ | ⋯ | nᵣ. Faktor bernilai 1 boleh dihilangkan. Bentuk ini tunggal hingga isomorfisme, sehingga daftar lengkap tanpa pengulangan mengklasifikasikan semua tipe berorde tersebut.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk menyelaraskan faktor, buat daftar setiap komponen prima dengan jumlah tempat sama, tambahkan faktor 1 di depan bila perlu, lalu kalikan orde pada posisi bersesuaian. Contoh: C₄ × C₂ × C₉ diselaraskan sebagai (1,2,4) dan (1,1,9), sehingga hasilnya C₂ × C₃₆. Periksa bahwa faktor pertama membagi faktor berikutnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C₈ × C₉ ≅ C₇₂ karena gcd(8,9) = 1. Hasil akhir: keenam bentuk ialah C₇₂, C₃ × C₂₄, C₂ × C₃₆, C₆ × C₁₂, C₂ × C₁₈, dan C₆ × C₆. Verifikasi: setiap bentuk berorde 72 dan faktor-faktornya memenuhi syarat pembagian; keenamnya berasal dari pasangan komponen prima berbeda. Latihan: ubah C₄ × C₂ × C₃² ke bentuk faktor invarian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C₈ × C₉ ≅ C₇₂ karena gcd(8,9) = 1. Hasil akhir: keenam bentuk ialah C₇₂, C₃ × C₂₄, C₂ × C₃₆, C₆ × C₁₂, C₂ × C₂ × C₁₈, dan C₂ × C₆ × C₆. Verifikasi: setiap bentuk berorde 72 dan faktor-faktornya memenuhi syarat pembagian; keenamnya berasal dari pasangan komponen prima berbeda. Latihan: ubah C₄ × C₂ × C₃² ke bentuk faktor invarian.</p>
 <h4>Batas Cakupan</h4><p>Daftar ini terbatas pada grup abelian berorde 72. Kesamaan orde tidak cukup untuk menyimpulkan isomorfisme; bandingkan bentuk faktor invariannya.</p>
 <h4>Keterkaitan</h4><p>Bentuk faktor invarian menyajikan hasil klasifikasi secara baku dan memeriksa ketunggalan tipe. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.2; Gallian (ed. 10, 2021), Bab 11.</p>
 </details>
@@ -850,7 +850,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Faktorkan |G| = pᵃm, lalu tuliskan semua pembagi positif m sebagai kandidat awal nₚ. Setelah itu, gunakan syarat tambahan nₚ ≡ 1 (mod p). Kedua syarat perlu dipenuhi serentak; syarat pembagian saja umumnya belum menentukan nilai nₚ.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika |G| = 12 = 3·4, maka subgrup Sylow-3 berorde 3 dan n₃ membagi 4, sehingga kandidat awalnya 1, 2, atau 4. Hasil akhir: n₃ ∈ {1, 2, 4} dari syarat pembagian saja. Verifikasi: Setiap kandidat membagi 4. Syarat kongruensi akan menghapus kandidat 2. Latihan: Tentukan kandidat awal n₂ untuk grup berorde 12.</p>
 <h4>Batas Cakupan</h4><p>Bagian ini belum menentukan apakah setiap kandidat diwujudkan oleh suatu grup, dan belum memakai aksi konjugasi untuk membuktikan syarat kongruensi.</p>
-<h4>Keterkaitan</h4><p>Batas pembagian menyediakan daftar awal, sedangkan subbab berikutnya menjelaskan kongruensi yang mempersempitnya. Sumber: Dummit &amp; Foote, <em>Abstract Algebra</em>, edisi 3, 2004, §4.5; Judson, <em>Abstract Algebra: Theory and Applications</em>, 2024, §15.1.</p>
+<h4>Keterkaitan</h4><p>Batas pembagian menyediakan daftar awal, sedangkan subbab berikutnya menjelaskan kongruensi yang mempersempitnya. Sumber: Dummit &amp; Foote (ed. 3, 2004), §4.5; Judson, <em>Abstract Algebra: Theory and Applications</em>, 2024, §15.1.</p>
 </details>
 
 <details>
@@ -858,12 +858,12 @@
 <p><strong>Catatan:</strong> Kongruensi nₚ ≡ 1 (mod p) berasal dari aksi konjugasi grup pada himpunan subgrup Sylow-p.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjelaskan mengapa banyaknya subgrup Sylow-p kongruen dengan 1 modulo p.</p>
-<h4>Poin bahasan</h4><p>Grup G bertindak pada himpunan subgrup Sylow-p melalui konjugasi. Subgrup yang tetap oleh seluruh aksi adalah satu-satunya subgrup Sylow-p yang normal. Orbit lain berukuran kelipatan p, sehingga jumlah semua unsur himpunan tersebut kongruen dengan banyaknya titik tetap modulo p.</p>
+<h4>Poin bahasan</h4><p>Pembuktian membatasi aksi konjugasi hanya oleh satu subgrup Sylow-p P pada himpunan Syl_p(G). Titik tetap di bawah aksi P hanyalah Q = P sendiri (berukuran 1), sedangkan setiap orbit P lainnya berukuran p^k (k ≥ 1), sehingga n_p ≡ 1 (mod p).</p>
 <h4>Definisi &amp; notasi</h4><p>Aksi konjugasi diberikan oleh g · P = gPg⁻¹. Untuk aksi subgrup Sylow-p P sendiri, titik tetap pada himpunan subgrup Sylow-p adalah subgrup Q yang memenuhi xQx⁻¹ = Q untuk setiap x ∈ P. Titik tetap itu tepat satu, yaitu Q = P.</p>
 <h4>Rumus &amp; prosedur</h4><p>Di bawah aksi P, ukuran setiap orbit membagi |P|, jadi merupakan pangkat p. Orbit yang bukan titik tetap memiliki ukuran lebih dari satu dan karena itu habis dibagi p. Maka nₚ = 1 + kp untuk suatu bilangan bulat k, atau setara dengan nₚ ≡ 1 (mod p).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk |G| = 12 dan p = 3, syarat pembagian memberi n₃ ∈ {1, 2, 4}. Kongruensi modulo 3 menyisakan 1 dan 4. Hasil akhir: n₃ ∈ {1, 4}. Verifikasi: 1 ≡ 1 (mod 3) dan 4 ≡ 1 (mod 3), sedangkan 2 ≠ 1 (mod 3). Latihan: Tentukan nilai yang lolos untuk p = 2 jika kandidat n₂ adalah 1, 2, 3, dan 6.</p>
 <h4>Batas Cakupan</h4><p>Argumen ini menentukan syarat perlu, bukan selalu keberadaan grup dengan setiap nilai yang lolos. Penentuan titik tetap bergantung pada aksi konjugasi pada subgrup Sylow-p.</p>
-<h4>Keterkaitan</h4><p>Orbit menjelaskan sumber kongruensi, yang bersama syarat pembagian menghasilkan daftar kandidat. Sumber: Dummit &amp; Foote, <em>Abstract Algebra</em>, edisi 3, 2004, §4.5; Gallian, <em>Contemporary Abstract Algebra</em>, edisi 10, 2021, Bab 23.</p>
+<h4>Keterkaitan</h4><p>Orbit menjelaskan sumber kongruensi, yang bersama syarat pembagian menghasilkan daftar kandidat. Sumber: Dummit &amp; Foote (ed. 3, 2004), §4.5; Gallian (ed. 10, 2021), Bab 23.</p>
 </details>
 
 <details>
@@ -876,7 +876,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: faktorkan |G| = pᵃm; buat daftar pembagi positif m; buang setiap bilangan yang tidak kongruen dengan 1 modulo p; lalu gunakan informasi struktur grup untuk menguji kandidat yang tersisa. Jangan menyimpulkan keberadaan kandidat hanya dari lolosnya dua syarat numerik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk |G| = 12 dan p = 3, m = 4 memiliki pembagi 1, 2, dan 4; yang kongruen dengan 1 modulo 3 hanya 1 dan 4. Hasil akhir: n₃ = 1 atau n₃ = 4 sebagai kandidat. Verifikasi: Keduanya membagi 4 dan bersisa 1 saat dibagi 3. Latihan: Untuk |G| = 20 dan p = 5, tentukan pembagi 4 yang kongruen dengan 1 modulo 5.</p>
 <h4>Batas Cakupan</h4><p>Daftar kandidat tidak membuktikan bahwa semua nilainya dapat terjadi pada grup yang sedang dikaji. Informasi tambahan, misalnya aksi grup atau struktur subgrup, dapat menyingkirkan kandidat.</p>
-<h4>Keterkaitan</h4><p>Kasus kandidat tunggal menghasilkan normalitas dan dapat langsung memberi kesimpulan tentang kesederhanaan. Sumber: Judson, <em>Abstract Algebra: Theory and Applications</em>, 2024, §15.1; Gallian, <em>Contemporary Abstract Algebra</em>, edisi 10, 2021, Bab 23.</p>
+<h4>Keterkaitan</h4><p>Kasus kandidat tunggal menghasilkan normalitas dan dapat langsung memberi kesimpulan tentang kesederhanaan. Sumber: Judson, <em>Abstract Algebra: Theory and Applications</em>, 2024, §15.1; Gallian (ed. 10, 2021), Bab 23.</p>
 </details>
 
 <details>
@@ -889,7 +889,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan G tidak sederhana, cukup temukan P ⊴ G dengan 1 &lt; |P| &lt; |G|. Salah satu prosedur ialah menghitung kandidat nₚ, membuktikan nₚ = 1, lalu menyimpulkan P ⊴ G. Periksa secara terpisah bahwa orde P berada di antara 1 dan |G|.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika |G| = 20 dan p = 5, maka n₅ membagi 4 serta n₅ ≡ 1 (mod 5). Pembagi 4 ialah 1, 2, dan 4; hanya 1 yang memenuhi kongruensi. Hasil akhir: P normal, berorde 5, dan G tidak sederhana. Verifikasi: 1 &lt; 5 &lt; 20. Latihan: Untuk orde 12, tunjukkan bahwa n₃ = 1 juga memberi subgrup normal proper berorde 3.</p>
 <h4>Batas Cakupan</h4><p>Kesimpulan ini menolak kesederhanaan, tetapi tidak dengan sendirinya menentukan seluruh struktur G ataupun membuktikan bahwa G memiliki subgrup normal lain.</p>
-<h4>Keterkaitan</h4><p>Metode ini memanfaatkan hubungan antara konjugasi, keunikan, dan normalitas. Sumber: Dummit &amp; Foote, <em>Abstract Algebra</em>, edisi 3, 2004, §4.5; Judson, <em>Abstract Algebra: Theory and Applications</em>, 2024, §15.2.</p>
+<h4>Keterkaitan</h4><p>Metode ini memanfaatkan hubungan antara konjugasi, keunikan, dan normalitas. Sumber: Dummit &amp; Foote (ed. 3, 2004), §4.5; Judson, <em>Abstract Algebra: Theory and Applications</em>, 2024, §15.2.</p>
 </details>
 
 <details>
@@ -902,7 +902,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan kesederhanaan, perlu memeriksa ketiadaan semua subgrup normal proper nontrivial, bukan hanya memastikan nₚ ≠ 1 untuk suatu p. Untuk membantah kesederhanaan, satu subgrup normal proper nontrivial sudah cukup. Orde dan banyaknya subgrup Sylow harus diverifikasi terpisah.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: |A₄| = 12. Subgrup Sylow-2 berorde 4 dan jumlahnya n₂ = 3; sebab 3 membagi 3 dan 3 ≡ 1 (mod 2). Namun V₄ ⊴ A₄ dan 1 &lt; 4 &lt; 12. Hasil akhir: A₄ tidak sederhana, meskipun n₂ bukan satu. Verifikasi: V₄ terdiri atas e serta tiga unsur hasil kali dua transposisi, dan konjugasi di A₄ mempertahankan himpunan itu. Latihan: Jelaskan mengapa n₂ = 3 tidak meniadakan keberadaan V₄ normal.</p>
 <h4>Batas Cakupan</h4><p>Contoh ini membantah kesimpulan bahwa kandidat nontrivial menjamin kesederhanaan. Pembuktian kesederhanaan grup lain memerlukan argumen yang menyingkirkan seluruh kemungkinan subgrup normal proper nontrivial.</p>
-<h4>Keterkaitan</h4><p>Contoh A₄ menegaskan batas penggunaan teorema Sylow dalam pengujian kesederhanaan. Sumber: Gallian, <em>Contemporary Abstract Algebra</em>, edisi 10, 2021, Bab 24; Dummit &amp; Foote, <em>Abstract Algebra</em>, edisi 3, 2004, §4.6.</p>
+<h4>Keterkaitan</h4><p>Contoh A₄ menegaskan batas penggunaan teorema Sylow dalam pengujian kesederhanaan. Sumber: Gallian (ed. 10, 2021), Bab 24; Dummit &amp; Foote (ed. 3, 2004), §4.6.</p>
 </details>
 </details>
 
@@ -927,9 +927,9 @@
 <p><strong>Catatan:</strong> Keberadaan Sylow-q normal tidak dengan sendirinya membuat grup berorde pq siklik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan syarat tepat agar grup berorde pq, dengan p &lt; q prima, bersifat siklik.</p>
-<h4>Poin bahasan</h4><p>Kenormalan kedua subgrup Sylow, aksi konjugasi, dan kemungkinan hasil kali semid langsung.</p>
+<h4>Poin bahasan</h4><p>Kenormalan kedua subgrup Sylow, aksi konjugasi, dan kemungkinan hasil kali semilangsung.</p>
 <h4>Definisi &amp; notasi</h4><p>Grup siklik dibangkitkan oleh satu unsur. Aut(C_q) adalah grup automorfisme dari grup siklik C_q dan berorde q − 1. Aksi konjugasi pada subgrup normal C_q menghasilkan homomorfisme G → Aut(C_q).</p>
-<h4>Rumus &amp; prosedur</h4><p>Dari subbab sebelumnya, C_q normal. Banyaknya Sylow-p memenuhi n_p | q serta n_p ≡ 1 modulo p. Jika p ∤ (q − 1), pilihan n_p = q mustahil; maka n_p = 1. Kedua Sylow normal, beririsan trivial, dan G ≅ C_p × C_q ≅ C_pq. Sebaliknya, jika p | (q − 1), Aut(C_q) mempunyai unsur berorde p; hasil kali semid langsung tak trivial C_q ⋊ C_p memberi contoh grup orde pq yang tidak siklik. Jadi semua grup berorde pq siklik tepat ketika p ∤ (q − 1).</p>
+<h4>Rumus &amp; prosedur</h4><p>Dari subbab sebelumnya, C_q normal. Banyaknya Sylow-p memenuhi n_p | q serta n_p ≡ 1 modulo p. Jika p ∤ (q − 1), pilihan n_p = q mustahil; maka n_p = 1. Kedua Sylow normal, beririsan trivial, dan G ≅ C_p × C_q ≅ C_pq. Sebaliknya, jika p | (q − 1), Aut(C_q) mempunyai unsur berorde p; hasil kali semilangsung tak trivial C_q ⋊ C_p memberi contoh grup orde pq yang tidak siklik. Jadi semua grup berorde pq siklik tepat ketika p ∤ (q − 1).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk orde 15, p = 3 dan q = 5, sedangkan 3 ∤ 4. Hasil akhir: setiap grup berorde 15 siklik. Verifikasi: Kedua Sylow normal dan berorde koprima, sehingga hasil kalinya berorde 15. Latihan: Tentukan apakah setiap grup berorde 21 siklik.</p>
 <h4>Batas Cakupan</h4><p>Untuk p | (q − 1), grup siklik tetap ada, tetapi terdapat pula grup tidak siklik; syarat tersebut bukan larangan bagi keberadaan grup siklik.</p>
 <h4>Keterkaitan</h4><p>Kesimpulan memakai produk langsung internal dan aksi konjugasi. Sumber: Gallian (ed. 10, 2021), Bab 9; Dummit &amp; Foote (ed. 3, 2004), §5.1.</p>
@@ -955,9 +955,9 @@
 <h4>Tujuan</h4><p>Memahami cara memperoleh subgrup normal taktrivial dalam grup berorde 56.</p>
 <h4>Poin bahasan</h4><p>Nilai yang mungkin bagi n₇, aksi pada himpunan Sylow-7, kernel aksi, dan batas cakupan argumen.</p>
 <h4>Definisi &amp; notasi</h4><p>Grup sederhana tidak mempunyai subgrup normal selain grup identitas dan dirinya sendiri. Aksi konjugasi pada himpunan subgrup Sylow-7 menghasilkan homomorfisme ke grup permutasi himpunan tersebut.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk |G| = 56 = 2³ · 7, teorema Sylow memberi n₇ | 8 dan n₇ ≡ 1 modulo 7. Jadi n₇ = 1 atau 8. Jika n₇ = 1, Sylow-7 normal dan G tidak sederhana. Jika n₇ = 8, konjugasi memberi homomorfisme G → S₈ dengan aksi transitif. Kernel homomorfisme ini normal di G. Untuk menyimpulkan ketidaksederhanaan pada kasus tersebut diperlukan argumen tambahan: lemma permutasi menyatakan bahwa aksi konjugasi Sylow pada grup berorde 56 tidak dapat setia jika G sederhana. Karena itu kernel taktrivial; kernel juga tidak mungkin seluruh G, sebab aksi transitif pada delapan subgrup. Maka G tidak sederhana. Langkah tambahan ini penting: hitungan n₇ saja tidak menyingkirkan nilai 8.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika n₇ = 8, stabilisator satu Sylow-7 berorde 56/8 = 7. Hasil akhir: aksi konjugasi transitif pada delapan subgrup memiliki stabilisator berorde 7. Verifikasi: Rumus orbit-stabilisator memberi 8 · 7 = 56. Latihan: Tentukan kemungkinan n₇ bagi grup berorde 56.</p>
-<h4>Batas Cakupan</h4><p>Argumen untuk n₇ = 8 memakai lemma permutasi tambahan; tidak tepat menyatakan bahwa n₇ = 8 sendiri menghasilkan subgrup Sylow normal. Pembuktian lemma tersebut berada di luar uraian ringkas ini.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk |G| = 56 = 2³ · 7, teorema Sylow memberi n₇ | 8 dan n₇ ≡ 1 (mod 7), jadi n₇ = 1 atau 8. Jika n₇ = 1, subgrup Sylow-7 tunggal tersebut normal. Jika n₇ = 8, kedelapan subgrup Sylow-7 saling beririsan trivial sehingga menyumbang 8 × (7 − 1) = 48 unsur berorde 7. Sisa unsur berjumlah 56 − 48 = 8, yang hanya cukup memuat satu subgrup Sylow-2 berorde 8; akibatnya n₂ = 1 dan subgrup Sylow-2 tunggal tersebut normal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Pada |G| = 56, jika n₇ = 8, jumlah unsur berorde 7 adalah 8 × 6 = 48. Sisa ruang hanyalah 56 − 48 = 8 unsur untuk menampung seluruh subgrup Sylow-2 berorde 8. Hasil akhir: n₇ = 8 memaksa n₂ = 1, sehingga G selalu punya subgrup Sylow normal (Sylow-7 atau Sylow-2). Verifikasi: 48 + 8 = 56. Latihan: Tentukan kemungkinan pasangan (n₂, n₇) bagi grup berorde 56.</p>
+<h4>Batas Cakupan</h4><p>Argumen ini hanya memakai hitungan unsur dari dua subgrup Sylow berbeda tanpa memerlukan teori representasi ataupun lemma pembenaman permutasi.</p>
 <h4>Keterkaitan</h4><p>Aksi konjugasi mengubah pertanyaan tentang kenormalan menjadi pertanyaan tentang homomorfisme ke grup permutasi. Sumber: Judson (2024), §15.1; Gallian (ed. 10, 2021), Bab 23.</p>
 </details>
 
@@ -968,10 +968,10 @@
 <h4>Tujuan</h4><p>Menjelaskan mengapa grup berorde 30 tidak sederhana dan menilai batas kesimpulan hitungan Sylow langsung.</p>
 <h4>Poin bahasan</h4><p>Kemungkinan banyaknya Sylow-3 dan Sylow-5, hitungan unsur, serta penggunaan teorema umum untuk menutup pembuktian.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk |G| = 30, subgrup Sylow-3 berorde 3 dan Sylow-5 berorde 5. Kesederhanaan berarti tidak ada subgrup normal sejati taktrivial.</p>
-<h4>Rumus &amp; prosedur</h4><p>Teorema Sylow memberi n₃ | 10 dan n₃ ≡ 1 modulo 3, sehingga n₃ = 1 atau 10. Demikian pula n₅ | 6 dan n₅ ≡ 1 modulo 5, sehingga n₅ = 1 atau 6. Jika salah satunya bernilai 1, subgrup Sylow terkait normal. Jika keduanya bukan 1, terdapat 10 subgrup berorde 3 dan 6 subgrup berorde 5. Masing-masing menyumbang 2 dan 4 unsur takidentitas; karena orde unsur berbeda, himpunan unsur tersebut saling lepas. Hitungan menghasilkan 20 + 24 = 44 unsur takidentitas. Hitungan ini belum merupakan kontradiksi, sebab masih ada 15 unsur, termasuk identitas. Ketidaksederhanaan kasus terakhir mengikuti teorema Burnside bahwa setiap grup berorde pᵃqᵇ, untuk prima p dan q, bersifat solvabel; grup sederhana solvabel harus berorde prima.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Jika n₃ = 10 dan n₅ = 6, banyak unsur berorde 3 dan 5 masing-masing 10(3 − 1) = 20 dan 6(5 − 1) = 24. Hasil akhir: Ada 44 unsur berbeda yang terhitung. Verifikasi: Unsur berorde 3 tidak mungkin berorde 5. Latihan: Tentukan semua kemungkinan n₃ dan n₅.</p>
-<h4>Batas Cakupan</h4><p>Perhitungan Sylow saja tidak membuktikan kontradiksi ketika n₃ = 10 dan n₅ = 6. Kesimpulan lengkap pada kasus itu memakai teorema Burnside, bukan hitungan tersebut saja.</p>
-<h4>Keterkaitan</h4><p>Contoh ini membedakan akibat langsung teorema Sylow dari teorema solvabilitas yang lebih kuat. Sumber: Judson (2024), §15.1; Gallian (ed. 10, 2021), Bab 23.</p>
+<h4>Rumus &amp; prosedur</h4><p>Teorema Sylow memberi n₃ | 10 dan n₃ ≡ 1 (mod 3) sehingga n₃ ∈ {1, 10}, serta n₅ | 6 dan n₅ ≡ 1 (mod 5) sehingga n₅ ∈ {1, 6}. Jika n₃ = 10 dan n₅ = 6 secara bersamaan, terdapat 10(3 − 1) = 20 unsur berorde 3 dan 6(5 − 1) = 24 unsur berorde 5 yang seluruhnya saling lepas, menghasilkan 20 + 24 = 44 unsur takidentitas di dalam grup berorde 30—suatu kontradiksi (44 &gt; 30). Oleh karena itu, haruslah n₃ = 1 atau n₅ = 1, sehingga G memiliki subgrup normal sejati taktrivial dan tidak sederhana.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Untuk |G| = 30, andaikan n₃ = 10 dan n₅ = 6. Hitungan unsur berorde 3 dan 5 memberi 10(2) + 6(4) = 44 unsur berbeda. Hasil akhir: Karena 44 &gt; 30 mustahil, minimal satu dari n₃ = 1 atau n₅ = 1 wajib berlaku, sehingga G tidak sederhana. Verifikasi: 20 + 24 = 44 &gt; 30. Latihan: Buktikan lebih lanjut bahwa grup berorde 30 selalu memiliki subgrup normal berorde 15.</p>
+<h4>Batas Cakupan</h4><p>Pembuktian ketidaksederhanaan orde 30 tuntas sepenuhnya memakai hitungan unsur Sylow; struktur produk semilangsung lengkap untuk orde 30 dibahas di kajian klasifikasi lanjut.</p>
+<h4>Keterkaitan</h4><p>Menutup rangkaian aplikasi langsung Teorema Sylow dengan teknik pencacahan unsur sebelum memasuki definisi umum kesederhanaan di Bab 15. Sumber: Judson (2024), §15.1; Gallian (ed. 10, 2021), Bab 23.</p>
 </details>
 </details>
 
@@ -1019,15 +1019,15 @@
 
 <details>
 <summary><h3>D. Subgrup normal sebagai gabungan kelas konjugasi</h3></summary>
-<p><strong>Catatan:</strong> Ukuran kelas konjugasi dalam A₅ membatasi orde subgrup normalnya.</p>
+<p><strong>Catatan:</strong> Setiap subgrup normal N ⊴ G wajib berupa gabungan utuh kelas-kelas konjugasi G yang memuat kelas identitas.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menggunakan dekomposisi kelas konjugasi untuk menunjukkan bahwa A₅ tidak memiliki subgrup normal proper nontrivial.</p>
-<h4>Poin bahasan</h4><p>Subgrup normal merupakan gabungan kelas konjugasi. A₅ memiliki kelas identitas berukuran 1, kelas berukuran 15 untuk hasil kali dua transposisi, kelas berukuran 20 untuk siklus tiga, serta dua kelas berukuran 12 untuk siklus lima. Orde subgrup normal adalah 1 ditambah ukuran sejumlah kelas lain dan harus membagi 60 menurut teorema Lagrange.</p>
-<h4>Definisi &amp; notasi</h4><p>Kelas konjugasi x ∈ G ialah {gxg⁻¹ : g ∈ G}. Pemusat C_G(x) = {g ∈ G : gx = xg}; ukuran kelas x sama dengan [G : C_G(x)]. Jika N ⊴ G dan x ∈ N, seluruh kelas konjugasi x berada dalam N.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jumlahkan 1 dengan pilihan ukuran kelas 15, 20, 12, 12. Hasil selain 1 dan 60 yang mungkin ialah 13, 16, 21, 25, 28, 33, 36, 40, 45, 48, dan 60; nilai proper tersebut tidak membagi 60. Jadi, orde subgrup normal hanya 1 atau 60. Ukuran kelas diperoleh dari pemusat atau penguraian siklus di A₅.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kelas berukuran 12 berasal dari siklus lima seperti (1 2 3 4 5); kelas lain berukuran 15 dan 20. Jika N memuat kelas berukuran 15 bersama identitas, |N| = 16. Hasil akhir: pilihan ini mustahil karena 16 tidak membagi 60. Verifikasi: 60 = 2²·3·5. Latihan: Uji jumlah 1 + 12 + 12 + 15.</p>
-<h4>Batas Cakupan</h4><p>Argumen mengandaikan daftar kelas konjugasi A₅ yang telah dihitung. Pembuktian daftar itu memerlukan analisis tipe siklus dan pemusat.</p>
-<h4>Keterkaitan</h4><p>Kelas konjugasi merupakan alat umum untuk menguji normalitas pada grup berhingga. Sumber: Dummit &amp; Foote (ed. 3, 2004), §4.6; Gallian (ed. 10, 2021), Bab 24.</p>
+<h4>Tujuan</h4><p>Menggunakan partisi kelas konjugasi dan teorema Lagrange untuk mendeteksi atau menyangkal keberadaan subgrup normal sejati taktrivial pada grup berhingga.</p>
+<h4>Poin bahasan</h4><p>Karena x ∈ N dan N ⊴ G memaksa gxg⁻¹ ∈ N untuk setiap g ∈ G, suatu subgrup normal tidak dapat memotong separuh kelas konjugasi. Oleh sebab itu, |N| harus sama dengan 1 ditambah jumlah ukuran sejumlah kelas konjugasi taktrivial sekaligus wajib membagi |G|.</p>
+<h4>Definisi &amp; notasi</h4><p>Kelas konjugasi x ∈ G ialah Cl_G(x) = {gxg⁻¹ : g ∈ G}, dengan |Cl_G(x)| = [G : C_G(x)]. N ⊴ G jika dan hanya jika N ≤ G dan N merupakan gabungan kelas-kelas konjugasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Daftarkan ukuran semua kelas konjugasi G (dimulai dari 1 untuk {e}). 2) Bentuk semua jumlah 1 + ∑ |Cl_G(xᵢ)| yang membagi |G|. 3) Jika hanya 1 dan |G| yang memenuhi, G sederhana; jika ada pembagi lain, periksa apakah gabungannya tertutup terhadap perkalian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Tinjau A₄ (berorde 12) dengan kelas konjugasi berukuran 1 (identitas), 3 (produk dua transposisi lepas), 4 (siklus tiga), dan 4 (siklus tiga lainnya). Kombinasi 1 + 3 = 4 membagi 12, sedangkan 1 + 4 = 5 dan 1 + 3 + 4 = 8 tidak membagi 12. Hasil akhir: satu-satunya calon subgrup normal sejati taktrivial berorde 4, yakni V₄ ⊴ A₄. Verifikasi: 1 + 3 + 4 + 4 = 12 dan V₄ tertutup terhadap perkalian. Latihan: Terapkan metode yang sama pada S₃ dengan kelas berukuran 1, 2, dan 3.</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip umum gabungan kelas konjugasi pada grup berhingga; penerapan khusus pada A₅ dibahas lengkap di Bab 16B–16D.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan aksi konjugasi (Buku 15) dengan uji kesederhanaan A₅ di Bab 16. Sumber: Dummit &amp; Foote (ed. 3, 2004), §4.6; Gallian (ed. 10, 2021), Bab 24.</p>
 </details>
 
 <details>
@@ -1226,7 +1226,7 @@
 
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mahasiswa mengenali empat kelompok besar grup sederhana hingga dan menggolongkan contoh dasar. Mahasiswa juga membedakan nama struktural, deskripsi berbeda bagi grup yang sama, dan bukti matematis dari keluaran perangkat lunak.</p>
+<p>Mengenali empat kelompok besar grup sederhana hingga dan menggolongkan contoh dasar, serta membedakan nama struktural, deskripsi berbeda bagi grup yang sama, dan bukti matematis dari keluaran perangkat lunak.</p>
 <h4>Poin bahasan</h4>
 <p>Empat kelompok itu ialah grup siklik berorde prima, grup alternating Aₙ untuk n ≥ 5, grup sederhana tipe Lie, dan 26 grup sporadik. Ini merupakan peta klasifikasi, bukan daftar nama tanpa tumpang tindih. Satu grup dapat memiliki beberapa deskripsi; karena itu, penghitungan dilakukan berdasarkan kelas isomorfisme, bukan banyaknya nama.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1246,7 +1246,7 @@
 <p><strong>Catatan:</strong> Nama keluarga tipe Lie menunjukkan sumber konstruksi dan parameternya, bukan sekadar orde grup.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mahasiswa membaca nama PSL(2,7) sebagai penanda struktural dan menjelaskan peran medan serta ukuran matriks dalam nama keluarga Lie.</p>
+<p>Membaca nama PSL(2,7) sebagai penanda struktural dan menjelaskan peran medan serta ukuran matriks dalam nama keluarga tipe Lie.</p>
 <h4>Poin bahasan</h4>
 <p>Grup linear khusus dibentuk dari matriks berdeterminan satu. Konstruksi projektif mengidentifikasi unsur pusat tertentu sehingga bertindak efektif pada struktur projektif. Dalam PSL(2,7), angka 2 menunjukkan ukuran matriks dan 7 menunjukkan medan dengan tujuh unsur. Notasi ini memuat informasi konstruksi yang tidak tercermin hanya dalam orde grup.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1266,7 +1266,7 @@
 <p><strong>Catatan:</strong> Beberapa nama bagi satu grup harus diputuskan melalui isomorfisme, bukan dihitung sebagai objek berbeda.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mahasiswa mengenali A₅, PSL(2,4), dan PSL(2,5) sebagai tiga deskripsi bagi satu kelas isomorfisme serta membedakan pemeriksaan perlu dari bukti cukup.</p>
+<p>Mengenali A₅, PSL(2,4), dan PSL(2,5) sebagai tiga deskripsi bagi satu kelas isomorfisme serta membedakan pemeriksaan syarat perlu dari bukti cukup.</p>
 <h4>Poin bahasan</h4>
 <p>Nama alternating menekankan permutasi genap, sedangkan nama PSL menekankan konstruksi matriks atas medan tertentu. Perbedaan asal deskripsi tidak menghalangi grup-grup itu untuk isomorfik. Orde sama merupakan syarat perlu bagi isomorfisme, tetapi grup tak isomorfik dapat memiliki orde sama. Identifikasi memerlukan pemetaan yang mempertahankan operasi atau argumen struktural yang sah.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1286,7 +1286,7 @@
 <p><strong>Catatan:</strong> Grup sporadik melengkapi peta klasifikasi sebagai 26 contoh terpisah, bukan keluarga tak berhingga berparameter.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mahasiswa menjelaskan arti “sporadik” dalam klasifikasi grup sederhana hingga dan membedakannya dari keluarga alternating yang memiliki anggota untuk setiap n ≥ 5.</p>
+<p>Menjelaskan arti “sporadik” dalam klasifikasi grup sederhana hingga dan membedakannya dari keluarga alternating yang memiliki anggota untuk setiap n ≥ 5.</p>
 <h4>Poin bahasan</h4>
 <p>M₁₁, M₁₂, dan J₁ adalah contoh grup sporadik. Secara keseluruhan terdapat 26 grup sederhana sporadik hingga isomorfisme. Berbeda dari Aₙ, yang indeks n-nya menghasilkan keluarga berparameter, grup sporadik tidak membentuk deret tak berhingga dengan parameter berjalan. Nama dan notasi setiap anggota merujuk pada objek tertentu, bukan rumus umum yang menghasilkan anggota baru tanpa batas.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1306,7 +1306,7 @@
 <p><strong>Catatan:</strong> Keluaran perangkat lunak yang menggolongkan grup tidak dengan sendirinya membuktikan hipotesis yang dipakai ataupun teorema klasifikasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Mahasiswa menulis kesimpulan yang tepat dari fungsi GAP IsomorphismTypeInfoFiniteSimpleGroup saat diterapkan pada A₅, dengan membedakan informasi komputasi dari bukti kesederhanaan.</p>
+<p>Menulis kesimpulan yang tepat dari fungsi GAP IsomorphismTypeInfoFiniteSimpleGroup saat diterapkan pada A₅, dengan membedakan informasi komputasi dari bukti kesederhanaan.</p>
 <h4>Poin bahasan</h4>
 <p>Fungsi tersebut mengembalikan informasi tipe isomorfisme untuk grup sederhana hingga yang menjadi masukan, sesuai cakupan fungsi. Penggunaan fungsi mengandaikan bahwa masukan memenuhi prasyarat kesederhanaan; keluaran taksonomi bukan bukti prasyarat itu. Satu hasil komputasi juga tidak membuktikan Teorema Klasifikasi Grup Sederhana Hingga, yaitu pernyataan umum tentang seluruh grup sederhana hingga.</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1314,7 +1314,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pastikan objek masukan dan prasyarat fungsi, jalankan fungsi pada representasi grup yang tepat, lalu laporkan keluaran sebagai klasifikasi komputasional bersyarat. Jika kesederhanaan perlu diklaim, berikan bukti terpisah atau rujuk teorema yang berlaku. Jangan menyimpulkan kelengkapan klasifikasi dari pemeriksaan satu atau beberapa grup.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: A₅ berorde 60 dan dikenal sebagai grup sederhana hingga; fungsi GAP tersebut mengembalikan informasi tipe untuk grup sederhana hingga itu. Hasil akhir: keluaran dapat dilaporkan sebagai identifikasi tipe isomorfisme A₅ menurut fungsi dan versi yang digunakan. Verifikasi: cocokkan nilai keluaran dengan dokumentasi; orde 60 saja tidak membuktikan kesederhanaan. Latihan: tuliskan kalimat status yang sah untuk hasil fungsi pada A₅.</p>
+<p>Contoh terhitung: Ketika IsomorphismTypeInfoFiniteSimpleGroup(AlternatingGroup(5)) dijalankan di GAP pada A₅ (berorde 60), fungsi mengembalikan rekaman bertipe series := "A", parameter := 5, name := "A5". Hasil akhir: keluaran melaporkan identifikasi tipe isomorfisme A₅ dalam keluarga alternating berparameter 5, bukan pembuktian kesederhanaannya. Verifikasi: cocokkan kunci series dan parameter dengan dokumentasi GAP; orde 60 saja tidak membuktikan kesederhanaan. Latihan: tuliskan kalimat status yang sah untuk hasil fungsi pada A₅.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini tidak menetapkan format keluaran untuk setiap versi GAP, menjalankan perangkat lunak, atau membuktikan kesederhanaan A₅ dan teorema klasifikasi. Klaim komputasi harus menyebut prasyarat dan tidak boleh melampaui hasil yang benar-benar diberikan.</p>
 <h4>Keterkaitan</h4>
@@ -1332,7 +1332,7 @@
 <h4>Tujuan</h4><p>Memahami deret subnormal, deret komposisi, faktor sederhana, dan kesimpulan Jordan–Hölder; menyusun contoh grup berhingga; serta membedakan klasifikasi faktor dari klasifikasi grup.</p>
 <h4>Poin bahasan</h4><p>Urutan subgrup normal, keberadaan deret komposisi, keunikan faktor hingga urutan, grup dengan faktor sama tetapi struktur berbeda, dan penerapan pada grup abelian berorde 72.</p>
 <h4>Definisi &amp; notasi</h4><p>Ditulis H ⊴ K jika H subgrup normal di K. Deret subnormal bagi G adalah rantai {e} = G₀ ⊴ G₁ ⊴ ⋯ ⊴ Gₙ = G. Faktornya ialah Gᵢ₊₁/Gᵢ. Faktor sederhana adalah grup taktrivial tanpa subgrup normal sejati taktrivial.</p>
-<h4>Rumus &amp; prosedur</h4><p>Periksa normalitas setiap tingkat berturut-turut, bukan hanya terhadap G, lalu bentuk hasil bagi dua suku berurutan. Deret komposisi adalah deret subnormal dengan setiap faktor sederhana. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa normalitas setiap tingkat berturut-turut, bukan hanya terhadap G, lalu bentuk hasil bagi dua suku berurutan. Deret komposisi adalah deret subnormal dengan setiap faktor sederhana.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dalam C₄ = ⟨a⟩, rantai {e} ⊴ ⟨a²⟩ ⊴ C₄ memiliki indeks 2 dan 2. Hasil akhir: Setiap inklusi normal dan setiap faktor berorde 2. Verifikasi: ⟨a²⟩ memiliki dua unsur dan merupakan subgrup C₄. Latihan: Periksa rantai analog dalam C₈.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan definisi dan pemeriksaan deret; keberadaan serta ketunggalan faktor dibahas berikutnya. Tidak semua tingkat harus normal di G.</p>
 <h4>Keterkaitan</h4><p>Deret subnormal menjadi kerangka deret komposisi dan teorema Jordan–Hölder. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
@@ -1345,7 +1345,7 @@
 <h4>Tujuan</h4><p>Menentukan apakah deret subnormal merupakan deret komposisi dan menafsirkan faktor-faktornya sebagai bagian sederhana penyusun grup.</p>
 <h4>Poin bahasan</h4><p>Kesederhanaan faktor, panjang deret, pemeriksaan hasil bagi, dan perbedaan deret komposisi dari rantai normal sebarang.</p>
 <h4>Definisi &amp; notasi</h4><p>Deret komposisi bagi G ialah deret subnormal {e} = G₀ ⊴ G₁ ⊴ ⋯ ⊴ Gₙ = G dengan setiap faktor Gᵢ₊₁/Gᵢ sederhana. Faktor-faktor itu disebut faktor komposisi; n adalah panjang deret.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk grup berhingga, hitung setiap hasil bagi dan periksa subgrup normalnya. Grup berorde prima sederhana. Untuk orde komposit, ukuran saja tidak cukup: faktor berorde komposit mungkin sederhana, tetapi normalitas harus diperiksa. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk grup berhingga, hitung setiap hasil bagi dan periksa subgrup normalnya. Grup berorde prima sederhana. Untuk orde komposit, ukuran saja tidak cukup: faktor berorde komposit mungkin sederhana, tetapi normalitas harus diperiksa.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Rantai {e} ⊴ C₂ ⊴ C₄ memiliki faktor C₂/{e} ≅ C₂ dan C₄/C₂ ≅ C₂. Hasil akhir: Rantai itu deret komposisi dengan panjang 2. Verifikasi: C₂ berorde prima sehingga sederhana. Latihan: Tunjukkan bahwa faktor-faktor rantai {e} ⊴ C₃ ⊴ C₉ sederhana.</p>
 <h4>Batas Cakupan</h4><p>Deret komposisi tidak menyatakan bahwa G adalah hasil kali langsung faktor-faktornya. Faktor adalah hasil bagi bertingkat; penyatuan faktor dapat memuat informasi tambahan.</p>
 <h4>Keterkaitan</h4><p>Deret komposisi ada untuk grup berhingga melalui pemecahan berulang; teorema Jordan–Hölder mengatur ketunggalan faktornya. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
@@ -1358,7 +1358,7 @@
 <h4>Tujuan</h4><p>Mengonstruksi deret komposisi grup berhingga melalui subgrup normal dan memahami mengapa proses berhenti.</p>
 <h4>Poin bahasan</h4><p>Subgrup normal maksimal, hasil bagi sederhana, pengulangan pada subgrup, dan penurunan orde.</p>
 <h4>Definisi &amp; notasi</h4><p>Subgrup N ⊴ G disebut maksimal normal jika N ≠ G dan tidak ada subgrup normal G di antara N dan G. Jika N maksimal normal, G/N sederhana: subgrup normal G/N berkorespondensi dengan subgrup normal G yang memuat N.</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih N maksimal normal di G, susun deret komposisi N secara rekursif, lalu tambahkan G sebagai tingkat terakhir. Karena |N| &lt; |G|, induksi pada orde memastikan proses berakhir. Untuk grup trivial, deretnya kosong dan panjangnya nol. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih N maksimal normal di G, susun deret komposisi N secara rekursif, lalu tambahkan G sebagai tingkat terakhir. Karena |N| &lt; |G|, induksi pada orde memastikan proses berakhir. Untuk grup trivial, deretnya kosong dan panjangnya nol.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dalam S₃, A₃ = {e, (123), (132)} normal dan berorde 3. Rantai {e} ⊴ A₃ ⊴ S₃ memiliki faktor A₃ ≅ C₃ dan S₃/A₃ ≅ C₂. Hasil akhir: Deret komposisi dengan panjang 2. Verifikasi: Kedua faktor berorde prima sehingga sederhana. Latihan: Buktikan A₃ ⊴ S₃ menggunakan indeks 2.</p>
 <h4>Batas Cakupan</h4><p>Konstruksi ini menjamin keberadaan, bukan keunikan rantai atau urutan faktor. Ketunggalan memerlukan teorema Jordan–Hölder; deret berbeda dapat memiliki subgrup perantara berbeda.</p>
 <h4>Keterkaitan</h4><p>Contoh S₃ memperlihatkan faktor sederhana siklik berorde prima. Teorema Sylow dapat membantu menemukan subgrup pada contoh lain, tetapi tidak diperlukan dalam konstruksi umum. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
@@ -1371,7 +1371,7 @@
 <h4>Tujuan</h4><p>Menjelaskan ketunggalan faktor komposisi dan membedakannya dari ketunggalan deret subgrup.</p>
 <h4>Poin bahasan</h4><p>Kesetaraan multihimpunan faktor, perubahan urutan, isomorfisme faktor, dan batas kesimpulan teorema.</p>
 <h4>Definisi &amp; notasi</h4><p>Dua grup isomorfik jika ada pemetaan bijektif yang mempertahankan operasi. Multihimpunan faktor komposisi mencatat kelas isomorfisme beserta banyak kemunculannya, tanpa mencatat urutan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Jika G berhingga memiliki dua deret komposisi dengan faktor A₁,…,Aₙ dan B₁,…,Bₘ, maka n = m dan ada pengurutan ulang sehingga Aᵢ ≅ Bᵢ untuk setiap i. Rantai subgrupnya tidak harus identik. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika G berhingga memiliki dua deret komposisi dengan faktor A₁,…,Aₙ dan B₁,…,Bₘ, maka n = m dan ada pengurutan ulang sehingga Aᵢ ≅ Bᵢ untuk setiap i. Rantai subgrupnya tidak harus identik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Dalam C₆ = ⟨a⟩, rantai {e} ⊴ ⟨a³⟩ ⊴ C₆ memberi faktor C₂ lalu C₃; rantai {e} ⊴ ⟨a²⟩ ⊴ C₆ memberi faktor C₃ lalu C₂. Hasil akhir: Kedua deret memiliki faktor C₂ dan C₃. Verifikasi: ⟨a³⟩ berorde 2 dan ⟨a²⟩ berorde 3, sehingga indeksnya 2 dan 3 dalam urutan berbeda. Latihan: Tuliskan hasil bagi setiap tingkat secara eksplisit.</p>
 <h4>Batas Cakupan</h4><p>Teorema berlaku bagi deret komposisi dan menjamin faktor sama hingga urutan, bukan bahwa faktor menentukan grup. Teorema tidak mengidentifikasi subgrup perantara.</p>
 <h4>Keterkaitan</h4><p>Multihimpunan faktor komposisi adalah invarian grup, tetapi bukan data klasifikasi lengkap. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Judson (2024), §13.2.</p>
@@ -1384,7 +1384,7 @@
 <h4>Tujuan</h4><p>Membatasi penafsiran faktor komposisi melalui contoh konkret dan menunjukkan bahwa faktor sama belum menentukan struktur grup.</p>
 <h4>Poin bahasan</h4><p>Perbandingan C₄ dengan C₂ × C₂, faktor sederhana yang sama, orde unsur, dan eksponen sebagai invarian pembeda.</p>
 <h4>Definisi &amp; notasi</h4><p>Eksponen grup berhingga adalah bilangan bulat positif terkecil m sehingga xᵐ = e untuk setiap unsur x. Isomorfisme mempertahankan orde unsur dan eksponen; eksponen berbeda membuktikan grup tidak isomorfik.</p>
-<h4>Rumus &amp; prosedur</h4><p>Bangun deret komposisi masing-masing grup, bandingkan faktornya menurut Jordan–Hölder, lalu uji isomorfisme dengan invarian lain. Faktor mencatat lapisan hasil bagi, bukan seluruh hubungan perkalian antarlapisan. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Gallian (ed. 10, 2021), Bab 24.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bangun deret komposisi masing-masing grup, bandingkan faktornya menurut Jordan–Hölder, lalu uji isomorfisme dengan invarian lain. Faktor mencatat lapisan hasil bagi, bukan seluruh hubungan perkalian antarlapisan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: C₄ memiliki rantai {e} ⊴ ⟨a²⟩ ⊴ C₄ dengan dua faktor C₂. C₂ × C₂ memiliki rantai {e} ⊴ C₂ × {e} ⊴ C₂ × C₂, juga dengan dua faktor C₂. Hasil akhir: Kedua grup tidak isomorfik. Verifikasi: C₄ memiliki unsur berorde 4, sedangkan setiap unsur takidentitas C₂ × C₂ berorde 2; eksponennya masing-masing 4 dan 2. Latihan: Hitung banyak unsur berorde 2 pada kedua grup.</p>
 <h4>Batas Cakupan</h4><p>Kesamaan faktor perlu dipenuhi oleh grup berhingga yang isomorfik, tetapi tidak cukup. Klasifikasi memerlukan invarian dan struktur tambahan yang sesuai.</p>
 <h4>Keterkaitan</h4><p>Contoh ini membedakan teorema Jordan–Hölder dari klasifikasi grup. Untuk grup abelian berhingga, teorema struktur memberi deskripsi lebih rinci melalui faktor siklik berorde pangkat prima. Sumber: Dummit &amp; Foote (ed. 3, 2004), §3.4; Gallian (ed. 10, 2021), Bab 24.</p>
@@ -1397,7 +1397,7 @@
 <h4>Tujuan</h4><p>Menyusun enam tipe grup abelian berorde 72 dan memilih invarian untuk membedakan pasangan dengan faktor komposisi sama.</p>
 <h4>Poin bahasan</h4><p>Faktorisasi 72 = 2³ · 3², dekomposisi komponen primer, partisi eksponen, daftar tipe, dan eksponen grup sebagai pembeda.</p>
 <h4>Definisi &amp; notasi</h4><p>Grup abelian berhingga merupakan hasil kali langsung komponen primernya. Bagian 2-primer berorde 2³ bertipe C₈, C₄ × C₂, atau C₂³. Bagian 3-primer berorde 3² bertipe C₉ atau C₃².</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih satu tipe dari setiap bagian primer. Enam hasil kali langsungnya ialah C₈ × C₉, C₈ × C₃², C₄ × C₂ × C₉, C₄ × C₂ × C₃², C₂³ × C₉, dan C₂³ × C₃². Eksponen hasil kali adalah kelipatan persekutuan terkecil eksponen faktor. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.2; Gallian (ed. 10, 2021), Bab 11.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satu tipe dari setiap bagian primer. Enam hasil kali langsungnya ialah C₈ × C₉, C₈ × C₃², C₄ × C₂ × C₉, C₄ × C₂ × C₃², C₂³ × C₉, dan C₂³ × C₃². Eksponen hasil kali adalah kelipatan persekutuan terkecil eksponen faktor.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Bandingkan C₈ × C₉ dengan C₄ × C₂ × C₉. Hasil akhir: Keduanya berorde 72 dan memiliki faktor komposisi C₂ tiga kali serta C₃ dua kali, tetapi tidak isomorfik. Verifikasi: Eksponen pertama lcm(8, 9) = 72, sedangkan eksponen kedua lcm(4, 2, 9) = 36; eksponennya berbeda. Latihan: Tentukan eksponen keenam tipe dan pilih invarian pembeda untuk setiap pasangan.</p>
 <h4>Batas Cakupan</h4><p>Daftar ini hanya mencakup grup abelian. Kesimpulannya mengikuti teorema struktur grup abelian berhingga; faktor komposisi saja tidak memberi daftar lengkap grup berorde 72 yang tidak abelian.</p>
 <h4>Keterkaitan</h4><p>Teorema struktur menentukan komponen siklik, sedangkan teorema Jordan–Hölder hanya menetapkan faktor sederhana hingga urutan. Sumber: Dummit &amp; Foote (ed. 3, 2004), §5.2; Gallian (ed. 10, 2021), Bab 11.</p>
