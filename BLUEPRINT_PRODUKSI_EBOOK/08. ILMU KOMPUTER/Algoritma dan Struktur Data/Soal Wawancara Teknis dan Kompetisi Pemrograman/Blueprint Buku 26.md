@@ -98,7 +98,7 @@
 <h4>Tujuan</h4>
 <p>Memahami batas cakupan antara perancangan sistem terdistribusi dengan algoritma kompetitif maupun arsitektur kode.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Buku 26 memfokuskan analisis pada arsitektur terdistribusi, penyimpanan, caching, dan konsistensi, sedangkan Buku 22–25 membahas algoritma kompetitif</li><li>Buku 26 memfokuskan analisis pada arsitektur terdistribusi, penyimpanan skala besar, caching, dan konsistensi</li><li>Buku 01–06 rumpun Rekayasa Perangkat Lunak membahas UML, Clean Architecture, dan pola desain OOP</li><li>Kapan harus menyebut algoritma inti tanpa menulis kode sintaks penuh</li></ul>
+<ul><li>Buku 26 memfokuskan analisis pada arsitektur terdistribusi, penyimpanan skala besar, caching, konsistensi, dan studi kasus sistem produksi, sedangkan Buku 22–25 membahas algoritma kompetitif</li><li>Buku 01–06 rumpun Rekayasa Perangkat Lunak membahas UML, Clean Architecture, dan pola desain OOP</li><li>Kapan harus menyebut algoritma inti tanpa menulis kode sintaks penuh</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Wawancara Perancangan Sistem menilai komposisi komponen makro (jaringan, penyimpanan, replikasi, antrean) beserta trade-off kuantitatifnya, bukan implementasi fungsi baris demi baris.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -320,7 +320,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Connection Draining (Graceful Shutdown) ialah proses mengeluarkan node dari rotasi aktif Load Balancer sambil memberi tenggat waktu (drain timeout) agar permintaan yang sudah terlanjur masuk selesai dengan aman.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Atur heartbeat interval T_hb (misal 1 detik) dengan ambang gagal k = 3 kali, sehingga deteksi kegagalan failover Active-Passive terjadalam T_failover = k × T_hb = 3 detik.</p>
+<p>Atur heartbeat interval T_hb (misal 1 detik) dengan ambang gagal k = 3 kali, sehingga deteksi kegagalan failover Active-Passive terjadi dalam T_failover = k × T_hb = 3 detik.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dalam skenario Active-Active dengan 4 node Load Balancer berkapasitas tiap 100.000 RPS (total 400.000 RPS), beban normal 240.000 RPS terbagi 60.000 RPS per node (utilitas 60%). Jika 1 node mati mendadak, 3 node tersisa menanggung 240.000 / 3 = 80.000 RPS per node (utilitas 80%), tetap aman di bawah batas 100% tanpa downtime. Latihan: Apa yang terjadi pada koneksi WebSocket berdurasi panjang ketika batas waktu drain timeout ditetapkan terlalu singkat (misal 5 detik)?</p>
 <h4>Batas Cakupan</h4>
@@ -1374,7 +1374,7 @@
 <h4>Batas Cakupan</h4>
 <p>Cakupan: struktur cache feed dan pagination; algoritma feed ranking berbasis fitur pengguna tidak dibahas mendalam.</p>
 <h4>Keterkaitan</h4>
-<p>Terkait Bab 11.D, Bab 4. Sumber: Alex Xu, System Design Interview Vol. 1 (2020) §11; Alex Xu &amp; Sahn Lam, System Design Interview Vol. 2 (2022) §10.</p>
+<p>Terkait Bab 11.D, Bab 4. Sumber: Alex Xu, System Design Interview Vol. 1 (2020) §11; Martin Kleppmann, Designing Data-Intensive Applications (2017) §1–§2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpan seluruh isi teks, URL gambar, dan jumlah like dalam setiap salinan daftar feed jutaan pengikut (duplikasi data parah dan mustahil diperbarui saat jumlah like berubah).</p>
 </details>
