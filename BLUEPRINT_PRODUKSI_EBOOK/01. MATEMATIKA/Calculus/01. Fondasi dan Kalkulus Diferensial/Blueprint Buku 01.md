@@ -132,7 +132,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pindahkan semua suku ke satu ruas sehingga berbentuk P(x)/Q(x) ≥ 0, faktorkan kedua polinomial, lalu kumpulkan x yang membuat P(x) = 0 atau Q(x) = 0 sebagai titik partisi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada (x − 1)(x + 2)/(x − 3) &gt; 0 titik partisinya adalah −2, 1, dan 3 sehingga garis bilangan terbagi menjadi (−∞, −2), (−2, 1), (1, 3), dan (3, ∞). Latihan: tentukan titik partisi (x + 3)(x − 1)/(x − 2) &gt; 0.</p>
 <h4>Batas Cakupan</h4><p>Prosedur menstandarkan bentuk, memfaktorkan, lalu mendaftar titik partisi secara terurut.</p>
-<h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan aturan tanda yang dipakai menilai setiap interval uji, dan teknik partisi yang sama menjadi dasar penentuan interval kenaikan fungsi di Buku 06 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.7 analisis tanda interval penyelesaian.</p>
+<h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan aturan tanda yang dipakai menilai setiap interval uji, dan teknik partisi yang sama menjadi dasar penentuan interval kenaikan fungsi di Buku 06 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Marecek & Mathis, <em>Intermediate Algebra 2e</em>, OpenStax (2020), §9.8 pertidaksamaan kuadrat dan analisis tanda.</p>
 </details>
 <details>
 <summary><h3>B. Tabel tanda pada interval uji</h3></summary>
@@ -143,7 +143,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kalikan tanda per interval: jumlah faktor bertanda negatif yang ganjil memberi hasil negatif dan yang genap memberi hasil positif; pada hasil bagi, tanda penyebut membalik tanda pembilang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk (x − 1)(x + 2)/(x − 3) &gt; 0 dengan nilai uji x = −3, 0, 2, dan 4 diperoleh tanda −, +, −, dan + sehingga solusinya adalah (−2, 1) ∪ (3, ∞). Latihan: susun tabel tanda (x + 3)(x − 1)/(x − 2) dengan nilai uji −4, 0, 1,5, dan 3.</p>
 <h4>Batas Cakupan</h4><p>Penyusunan tabel tanda penuh untuk tiga faktor yang ditutup keputusan akhir dan penulisan solusi sebagai gabungan interval.</p>
-<h4>Keterkaitan</h4><p>Bab 1 buku ini menyediakan notasi interval untuk menuliskan hasil dan Bab 20 memakai pembacaan tanda yang sama saat memperkirakan bentuk grafik, sedangkan analisis tanda untuk interval kenaikan dibahas di Buku 06 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.7 analisis tanda interval penyelesaian.</p>
+<h4>Keterkaitan</h4><p>Bab 1 buku ini menyediakan notasi interval untuk menuliskan hasil dan Bab 20 memakai pembacaan tanda yang sama saat memperkirakan bentuk grafik, sedangkan analisis tanda untuk interval kenaikan dibahas di Buku 06 Bab 3. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Marecek & Mathis, <em>Intermediate Algebra 2e</em>, OpenStax (2020), §9.8 pertidaksamaan kuadrat dan analisis tanda.</p>
 </details>
 <details>
 <summary><h3>C. Kasus kuadrat dan pola selisih kuadrat</h3></summary>
@@ -154,7 +154,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bila D &gt; 0 dan a &gt; 0 maka ax² + bx + c &gt; 0 di luar selang antara x₁ dan x₂; bila D &lt; 0 dan a &gt; 0 ekspresi positif untuk semua x; bila D = 0 ekspresi nol tepat di x = −b/(2a).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: x² − 9 ≤ 0 menjadi (x − 3)(x + 3) ≤ 0 dengan titik partisi −3 dan 3; nilai uji x = 0 memberi −9 ≤ 0 yang benar sehingga solusinya [−3, 3]. Latihan: selesaikan x² − 16 ≥ 0 dengan pola selisih kuadrat.</p>
 <h4>Batas Cakupan</h4><p>Empat pola kuadrat diselesaikan penuh dengan tabel tanda ringkas dan solusi akhir dalam notasi interval.</p>
-<h4>Keterkaitan</h4><p>Bab 5 buku ini menyediakan teorema faktor untuk kuadrat yang akarnya tidak langsung terlihat, dan penyelesaian pertidaksamaan kuadrat dalam konteks grafik dibahas di Buku 06 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.7 analisis tanda interval penyelesaian.</p>
+<h4>Keterkaitan</h4><p>Bab 5 buku ini menyediakan teorema faktor untuk kuadrat yang akarnya tidak langsung terlihat, dan penyelesaian pertidaksamaan kuadrat dalam konteks grafik dibahas di Buku 06 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Marecek & Mathis, <em>Intermediate Algebra 2e</em>, OpenStax (2020), §9.8 pertidaksamaan kuadrat dan analisis tanda.</p>
 </details>
 <details>
 <summary><h3>D. Penyebut bernilai nol dan pengecualiannya dari solusi</h3></summary>
@@ -165,7 +165,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan P(x)/Q(x) ≥ 0 dengan tabel tanda, masukkan x yang membuat P(x) = 0 sebagai anggota solusi, lalu buang setiap x yang membuat Q(x) = 0 walau tandanya tampak memenuhi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada (x − 2)/(x + 4) ≥ 0 titik partisi −4 dan 2 memberi solusi (−∞, −4) ∪ [2, ∞); x = 2 ikut karena pembilang nol, sedangkan x = −4 tetap dibuang. Latihan: selesaikan (x − 1)/(x + 2) &lt; 0 dan sebutkan titik yang dikecualikan.</p>
 <h4>Batas Cakupan</h4><p>Aturan pengecualian disertai tiga contoh dengan relasi berbeda.</p>
-<h4>Keterkaitan</h4><p>Bab 7 buku ini membahas domain pecahan rasional secara penuh dan Bab 21 membedakan titik ini dari lubang terhapuskan, sedangkan klasifikasi titik tak terdefinisi menjadi diskontinuitas ada di Buku 03 Bab 9. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.7 analisis tanda interval penyelesaian.</p>
+<h4>Keterkaitan</h4><p>Bab 7 buku ini membahas domain pecahan rasional secara penuh dan Bab 21 membedakan titik ini dari lubang terhapuskan, sedangkan klasifikasi titik tak terdefinisi menjadi diskontinuitas ada di Buku 03 Bab 9. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Marecek & Mathis, <em>Intermediate Algebra 2e</em>, OpenStax (2020), §9.8 pertidaksamaan kuadrat dan analisis tanda.</p>
 </details>
 <details>
 <summary><h3>E. Kasus batas: faktor kuadrat tanpa akar real yang sering dilewatkan</h3></summary>
@@ -176,7 +176,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Lengkapkan kuadratnya: x² + 2x + 5 = (x + 1)² + 4, dan karena (x + 1)² ≥ 0 maka seluruh ekspresi bernilai ≥ 4 &gt; 0 sehingga tandanya selalu positif.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada (x − 1)(x² + 4) &gt; 0 faktor x² + 4 selalu positif sehingga tanda hanya ditentukan oleh x − 1 dan solusinya (1, ∞), bukan gabungan dua ruas. Latihan: selesaikan x² + 9 &gt; 0 lalu jelaskan mengapa semua bilangan real menjadi penyelesaian.</p>
 <h4>Batas Cakupan</h4><p>Verifikasi tanda melalui melengkapkan kuadrat dan satu contoh penuh yang menunjukkan solusi tidak berubah meski faktor itu tidak dipartisi.</p>
-<h4>Keterkaitan</h4><p>Bab 6 buku ini membahas faktor kuadrat tak tereduksi saat memfaktorkan polinomial berderajat tinggi, dan faktor semacam ini muncul kembali sebagai penyebut pada penguraian pecahan parsial di Buku 11 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.7 analisis tanda interval penyelesaian.</p>
+<h4>Keterkaitan</h4><p>Bab 6 buku ini membahas faktor kuadrat tak tereduksi saat memfaktorkan polinomial berderajat tinggi, dan faktor semacam ini muncul kembali sebagai penyebut pada penguraian pecahan parsial di Buku 11 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.8 pertidaksamaan non-linear dan analisis tanda; Marecek & Mathis, <em>Intermediate Algebra 2e</em>, OpenStax (2020), §9.8 pertidaksamaan kuadrat dan analisis tanda.</p>
 </details>
 </details>
 <details>
@@ -250,7 +250,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Susun polinomial menurut pangkat menurun, baca derajat dari suku pertama yang koefisiennya tak nol, dan baca konstanta dari suku yang tidak memuat peubah.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada P(x) = 4x⁵ − 2x³ + 7x − 1 derajatnya 5, koefisien utamanya 4, koefisien x² bernilai 0 karena sukunya tidak muncul, dan suku konstannya −1. Latihan: sebutkan derajat, koefisien utama, dan koefisien x² pada 3x⁴ − x² + 5.</p>
 <h4>Batas Cakupan</h4><p>Pengenalan struktur disertai latihan menunjuk derajat dan koefisien tiap suku.</p>
-<h4>Keterkaitan</h4><p>Bab 4 buku ini menyediakan hukum pangkat yang menjamin bentuk aₖxᵏ, dan pembagian polinomial sebagai langkah awal pecahan parsial dibahas di Buku 11 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4 pembagian polinomial dan teorema sisa.</p>
+<h4>Keterkaitan</h4><p>Bab 4 buku ini menyediakan hukum pangkat yang menjamin bentuk aₖxᵏ, dan pembagian polinomial sebagai langkah awal pecahan parsial dibahas di Buku 11 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4–5.5 pembagian polinomial, teorema sisa, dan pembuat nol polinomial.</p>
 </details>
 <details>
 <summary><h3>B. Pembagian bersusun dan pembagian sintetik Horner</h3></summary>
@@ -261,7 +261,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Sintetik: turunkan koefisien utama, kalikan dengan c, tambahkan ke koefisien berikutnya, dan ulangi sampai habis; angka terakhir adalah sisa sedangkan baris di atasnya adalah koefisien hasil bagi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Bagi P(x) = 2x³ − 3x² + 0x + 4 oleh x − 2 secara sintetik dengan c = 2: baris koefisien 2, 1, 2, 8 memberi hasil bagi 2x² + x + 2 dan sisa 8. Latihan: bagi 2x³ + x² − 4x + 1 oleh x − 1 dengan pembagian sintetik.</p>
 <h4>Batas Cakupan</h4><p>Kedua metode dikerjakan penuh pada contoh yang sama agar hasilnya dapat diperiksa silang.</p>
-<h4>Keterkaitan</h4><p>Bab 3 buku ini memakai faktorisasi hasil pembagian untuk menyusun tabel tanda, dan pembagian yang sama menjadi syarat penguraian pecahan parsial di Buku 11 Bab 7. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4 pembagian polinomial dan teorema sisa.</p>
+<h4>Keterkaitan</h4><p>Bab 3 buku ini memakai faktorisasi hasil pembagian untuk menyusun tabel tanda, dan pembagian yang sama menjadi syarat penguraian pecahan parsial di Buku 11 Bab 7. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4–5.5 pembagian polinomial, teorema sisa, dan pembuat nol polinomial.</p>
 </details>
 <details>
 <summary><h3>C. Teorema sisa dan teorema faktor</h3></summary>
@@ -272,7 +272,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Substitusikan c ke P: dari P(x) = (x − c)H(x) + S diperoleh P(c) = 0 · H(c) + S = S, dan bila S = 0 maka P(x) = (x − c)H(x) sehingga x − c faktor.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk P(x) = x³ − 4x² + x + 6 diperoleh P(2) = 8 − 16 + 2 + 6 = 0 sehingga x − 2 faktor, dan P(−1) = −1 − 4 − 1 + 6 = 0 sehingga x + 1 juga faktor dengan faktor ketiga x − 3. Latihan: tentukan sisa pembagian x³ − 2x + 4 oleh x + 2 memakai teorema sisa.</p>
 <h4>Batas Cakupan</h4><p>Pernyataan diturunkan langsung dari bentuk P(x) = (x − c)H(x) + S tanpa mengulang pembagian, disertai tiga contoh penerapan berbeda.</p>
-<h4>Keterkaitan</h4><p>Bab 6 buku ini meneruskan faktor yang ditemukan menjadi faktorisasi tuntas, dan akar polinomial sebagai pembuat nol grafik dianalisis di Buku 06 Bab 2. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4 pembagian polinomial dan teorema sisa.</p>
+<h4>Keterkaitan</h4><p>Bab 6 buku ini meneruskan faktor yang ditemukan menjadi faktorisasi tuntas, dan akar polinomial sebagai pembuat nol grafik dianalisis di Buku 06 Bab 2. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4–5.5 pembagian polinomial, teorema sisa, dan pembuat nol polinomial.</p>
 </details>
 <details>
 <summary><h3>D. Uji akar rasional dan penyaringan kandidatnya</h3></summary>
@@ -283,7 +283,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Daftarkan pembagi a₀ dan aₙ, bentuk semua rasio ±p/q yang sudah disederhanakan, uji satu per satu sampai diperoleh nilai nol, lalu bagi polinomial dengan faktor yang ditemukan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk P(x) = 2x³ − 3x² − 8x − 3 kandidatnya ±1, ±3, ±1/2, ±3/2; P(1) = −12 sedangkan P(3) = 54 − 27 − 24 − 3 = 0 sehingga x − 3 faktor dan hasil baginya 2x² + 3x + 1 = (2x + 1)(x + 1). Latihan: sebutkan kandidat akar rasional 3x³ − 2x² − 7x + 2.</p>
 <h4>Batas Cakupan</h4><p>Pendaftaran seluruh kandidat untuk satu contoh, penyaringan sampai akar ditemukan, lalu penurunan derajat polinomial dengan pembagian.</p>
-<h4>Keterkaitan</h4><p>Bab 3 buku ini memakai akar yang ditemukan sebagai titik partisi tabel tanda, dan banyaknya akar real menentukan bentuk grafik yang dianalisis di Buku 06 Bab 5. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4 pembagian polinomial dan teorema sisa.</p>
+<h4>Keterkaitan</h4><p>Bab 3 buku ini memakai akar yang ditemukan sebagai titik partisi tabel tanda, dan banyaknya akar real menentukan bentuk grafik yang dianalisis di Buku 06 Bab 5. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4–5.5 pembagian polinomial, teorema sisa, dan pembuat nol polinomial.</p>
 </details>
 <details>
 <summary><h3>E. Kasus batas: membatasi banyaknya akar dengan aturan tanda Descartes</h3></summary>
@@ -294,7 +294,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung v₊: banyaknya akar positif sama dengan v₊ atau v₊ − 2 atau v₊ − 4 sampai tidak negatif; ulangi perhitungan pada P(−x) untuk memperoleh batas akar negatif.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada P(x) = x³ − 4x² + x + 6 ada dua perubahan tanda sehingga akar positifnya 2 atau 0, sedangkan P(−x) = −x³ − 4x² − x + 6 memiliki satu perubahan sehingga tepat ada satu akar negatif. Latihan: tentukan banyaknya akar positif paling banyak pada x³ − 3x² + 4 memakai aturan tanda Descartes.</p>
 <h4>Batas Cakupan</h4><p>Penerapan aturan pada dua polinomial disertai kesimpulan banyaknya akar tiap jenis; aturan diterima sebagai pernyataan tanpa pembuktian.</p>
-<h4>Keterkaitan</h4><p>Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 39 Bab 7. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4 pembagian polinomial dan teorema sisa.</p>
+<h4>Keterkaitan</h4><p>Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 39 Bab 7. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §3.3–3.4 pembagian polinomial dan akar real; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §5.4–5.5 pembagian polinomial, teorema sisa, dan pembuat nol polinomial.</p>
 </details>
 </details>
 <details>
@@ -407,10 +407,10 @@
 <summary><h3>E. Kasus batas: menyederhanakan tanpa menuliskan syarat domain</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menjaga syarat domain aljabar dari penyebut asal setiap kali menyederhanakan pecahan rasional berfaktor sekutu.</p>
-<h4>Poin bahasan</h4><p>Syarat penyebut asal pada penyederhanaan (x − 2)/(x² − 4); Pengecualian nilai peubah yang hilang dari penyebut akhir.</p>
+<h4>Poin bahasan</h4><p>Syarat penyebut asal pada perkalian pecahan ((x² − 4)/x) · (x/(x − 2)); Pengecualian nilai peubah yang hilang setelah penyederhanaan.</p>
 <h4>Definisi &amp; notasi</h4><p>Kesetaraan ekspresi rasional menuntut nilai pembilang-penyebut terdefinisi; faktor (x − a) yang dicoret tetap mewariskan syarat x ≠ a.</p>
 <h4>Rumus &amp; prosedur</h4><p>Faktorkan pembilang dan penyebut asal, catat seluruh pembuat nol penyebut asal, lalu coret faktor sekutu dan pertahankan syarat pengecualiannya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Bentuk (x − 2)/(x² − 4) = (x − 2)/((x − 2)(x + 2)) disederhanakan menjadi 1/(x + 2) dengan syarat x ≠ 2 dan x ≠ −2; pada x = 2 ekspresi awal 0/0 sedangkan hasil akhir bernilai 1/4. Latihan: sederhanakan (x + 3)/(x² − 9) dan sebutkan kedua syarat domainnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Hasil kali ((x² − 4)/x) · (x/(x − 2)) disederhanakan menjadi x + 2 dengan syarat x ≠ 0 dan x ≠ 2 karena kedua faktor itu pernah menjadi penyebut; pada x = 0 ekspresi awal tak terdefinisi sedangkan x + 2 bernilai 2. Latihan: sederhanakan ((x² − 9)/(x + 1)) · ((x + 1)/(x + 3)) dan sebutkan kedua syarat domainnya.</p>
 <h4>Batas Cakupan</h4><p>Satu contoh penuh yang memperlihatkan selisih domain, diikuti prosedur pemeriksaan yang dapat diulang pada bentuk rasional lain.</p>
 <h4>Keterkaitan</h4><p>Bab 3 buku ini menetapkan titik yang dikecualikan lewat analisis tanda dan lubang grafik akibat pembatalan dibahas tuntas pada Bab 21 buku ini, sedangkan diskontinuitas terhapuskan diklasifikasikan di Buku 03 Bab 9. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.4 ekspresi rasional; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §1.6 pecahan aljabar rasional dan domain.</p>
 </details>
@@ -425,7 +425,7 @@
 <h4>Poin bahasan</h4><p>Rumus jarak yang berasal dari teorema Pythagoras; Rumus titik tengah; Jarak titik ke sumbu koordinat.</p>
 <h4>Definisi &amp; notasi</h4><p>Jarak Euclidean antara dua titik adalah panjang ruas garis lurus yang menghubungkannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jarak |AB| = √((x₂ − x₁)² + (y₂ − y₁)²), sedangkan titik tengah diperoleh dengan merata-ratakan setiap koordinat secara terpisah.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Jarak A(1, 2) ke B(4, 6) adalah √(3² + 4²) = √25 = 5, dan titik tengah ruas AB adalah M(5/2, 4) yang berjarak 2,5 satuan dari masing-masing ujung secara mendatar. Latihan: tentukan jarak dan titik tengah A(−1, 2) dan B(3, 5).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jarak A(1, 2) ke B(4, 6) adalah √(3² + 4²) = √25 = 5, dan titik tengah ruas AB adalah M(5/2, 4) yang berjarak 2,5 satuan dari masing-masing ujung sepanjang ruas AB (selisih mendatar 1,5 satuan dan selisih tegak 2 satuan). Latihan: tentukan jarak dan titik tengah A(−1, 2) dan B(3, 5).</p>
 <h4>Batas Cakupan</h4><p>Penurunan ringkas rumus jarak lewat teorema Pythagoras diikuti tiga contoh hitung yang hasilnya disederhanakan ke bentuk akar paling ringkas.</p>
 <h4>Keterkaitan</h4><p>Bab 1 buku ini menyediakan garis bilangan satu dimensi yang menjadi dasar Δx, dan panjang kurva yang bukan ruas garis dihitung ulang di Buku 13 Bab 5. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.9–1.10 bidang koordinat dan persamaan garis; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.1 sistem koordinat kartesius dan §4.1 fungsi linear.</p>
 </details>
@@ -876,12 +876,12 @@
 <h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan pengertian jarak yang mendasari nilai mutlak koordinat lingkaran, dan evaluasi tanda per kuadran dipakai pada identitas di Bab 16 buku ini serta Buku 04 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §5.1 lingkaran satuan dan §6.1 ukuran radian; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §7.1 ukuran sudut radian dan §7.3 lingkaran satuan.</p>
 </details>
 <details>
-<summary><h3>E. Kasus batas: menurunkan rumus turunan saat sudut masih dalam derajat</h3></summary>
+<summary><h3>E. Kasus batas: memakai derajat pada rasio sin h/h sebagai persiapan turunan</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Mampu menjelaskan mengapa seluruh rumus turunan trigonometri mengandaikan radian serta menunjukkan faktor koreksi yang muncul bila derajat dipakai.</p>
-<h4>Poin bahasan</h4><p>Asal faktor π/180 pada hasil bagi sin h/h bila h dalam derajat; Akibatnya pada rumus turunan sin dan cos.</p>
+<h4>Tujuan</h4><p>Mampu menjelaskan mengapa kalkulus trigonometri mengandaikan radian serta menunjukkan faktor koreksi π/180 pada rasio sin h/h bila derajat dipakai.</p>
+<h4>Poin bahasan</h4><p>Asal faktor π/180 pada hasil bagi sin h/h bila h dalam derajat; Perubahan nilai rasio saat sudut tidak dikonversi ke radian.</p>
 <h4>Definisi &amp; notasi</h4><p>Satuan sudut baku kalkulus adalah radian karena hanya pada satuan itu hasil bagi sin h/h mendekati satu.</p>
-<h4>Rumus &amp; prosedur</h4><p>Ubah seluruh sudut ke radian sebelum menurunkan; bila soal memaksa derajat, kalikan hasil turunan dengan π/180 dan nyatakan faktor koreksi itu secara eksplisit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversi seluruh sudut ke radian sebelum mengevaluasi rasio sin h/h; bila sudut dinyatakan dalam derajat (h°), ubah menjadi (πh/180) rad sehingga rasio nilainya menyusut sebesar faktor π/180.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk h = 0,01 radian diperoleh sin h/h ≈ 0,99998, sedangkan untuk h = 0,01 derajat diperoleh sin h/h ≈ 0,01745 yang mendekati π/180 ≈ 0,01745. Latihan: jelaskan mengapa sin h/h ≈ 0,99998 untuk h = 0,01 radian tetapi berbeda jauh bila h dinyatakan dalam derajat.</p>
 <h4>Batas Cakupan</h4><p>Penjelasan intuitif lewat perbandingan nilai sin h/h pada h kecil dalam dua satuan, tanpa pembuktian limit formal yang dibahas di Buku 03 Bab 6–7.</p>
 <h4>Keterkaitan</h4><p>Bab 23 buku ini memperkenalkan hasil bagi beda hingga yang menjadi tempat faktor satuan itu muncul, dan penurunan lengkap turunan trigonometri dalam radian dikerjakan di Buku 04 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §5.1 lingkaran satuan dan §6.1 ukuran radian; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §7.1 ukuran sudut radian dan §7.3 lingkaran satuan.</p>
@@ -958,7 +958,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Evaluasi memakai hukum pangkat a^(x+y) = aˣaʸ dan a^(−x) = 1/aˣ, lalu bandingkan dua basis pada masukan yang sama untuk menentukan mana yang tumbuh lebih cepat.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = 2ˣ diperoleh f(3) = 8, f(−2) = 1/4, dan f(0) = 1; untuk g(x) = (1/2)ˣ diperoleh g(3) = 1/8 sehingga g meluruh ketika f tumbuh. Latihan: tentukan f(2), f(−1), dan f(0) untuk f(x) = 3ˣ.</p>
 <h4>Batas Cakupan</h4><p>Sifat dasar diturunkan dari hukum pangkat disertai tiga contoh evaluasi dan perbandingan dua basis berbeda pada masukan yang sama.</p>
-<h4>Keterkaitan</h4><p>Bab 4 buku ini menyediakan hukum pangkat yang menjadi dasar seluruh sifat fungsi ini, dan inversnya dibahas pada subbab C sementara turunannya dikerjakan di Buku 04 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1 fungsi eksponensial dan §6.3 fungsi logaritma.</p>
+<h4>Keterkaitan</h4><p>Bab 4 buku ini menyediakan hukum pangkat yang menjadi dasar seluruh sifat fungsi ini, dan inversnya dibahas pada subbab C sementara turunannya dikerjakan di Buku 04 Bab 6. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1, §6.3, dan §6.5 fungsi eksponensial, logaritma, dan sifat-sifatnya.</p>
 </details>
 <details>
 <summary><h3>B. Bilangan e dari pertumbuhan berkesinambungan</h3></summary>
@@ -969,7 +969,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung (1 + 1/n)ⁿ untuk n = 10, 100, 1000, dan 10000, amati nilai yang menetap di sekitar 2,718, lalu pakai e sebagai basis fungsi eksponensial alami.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Nilai (1 + 1/10)¹⁰ ≈ 2,5937, (1 + 1/100)¹⁰⁰ ≈ 2,7048, (1 + 1/1000)¹⁰⁰⁰ ≈ 2,7169, dan (1 + 1/10000)¹⁰⁰⁰⁰ ≈ 2,7181 sehingga barisannya mendekati e ≈ 2,71828. Latihan: hitung (1 + 1/100)¹⁰⁰ secara kasar dan bandingkan dengan e ≈ 2,71828.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan numerik (1 + 1/n)ⁿ untuk empat nilai n yang menaik, diikuti penjelasan intuitif mengapa nilainya tidak tumbuh tanpa batas.</p>
-<h4>Keterkaitan</h4><p>Bab 23 buku ini memakai bentuk hasil bagi yang serupa ketika mendekati nilai turunan, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di Buku 29 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1 fungsi eksponensial dan §6.3 fungsi logaritma.</p>
+<h4>Keterkaitan</h4><p>Bab 23 buku ini memakai bentuk hasil bagi yang serupa ketika mendekati nilai turunan, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di Buku 29 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1, §6.3, dan §6.5 fungsi eksponensial, logaritma, dan sifat-sifatnya.</p>
 </details>
 <details>
 <summary><h3>C. ln x sebagai invers exp beserta pasangan domain dan range</h3></summary>
@@ -980,7 +980,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Ubah bentuk logaritma menjadi bentuk eksponensial untuk menyelesaikan persamaan dan sebaliknya, lalu pakai pasangan identitas invers untuk menyederhanakan komposisi kedua fungsi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Selesaikan eˣ = 7 dengan mengambil ln kedua ruas sehingga x = ln 7 ≈ 1,9459, lalu periksa e^1,9459 ≈ 7,00 yang cocok dengan ruas kanan persamaan. Latihan: selesaikan e^x = 10 lalu periksa hasilnya.</p>
 <h4>Batas Cakupan</h4><p>Hubungan invers ditunjukkan lewat pasangan nilai numerik, disertai penentuan domain dan range kedua fungsi secara eksplisit.</p>
-<h4>Keterkaitan</h4><p>Bab 19 buku ini membahas invers secara umum beserta syarat sifat satu-ke-satu (injektivitas) yang menjamin keberadaannya, dan domain fungsi logaritma dipakai menentukan kekontinuan di Buku 03 Bab 13. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1 fungsi eksponensial dan §6.3 fungsi logaritma.</p>
+<h4>Keterkaitan</h4><p>Bab 19 buku ini membahas invers secara umum beserta syarat sifat satu-ke-satu (injektivitas) yang menjamin keberadaannya, dan domain fungsi logaritma dipakai menentukan kekontinuan di Buku 03 Bab 13. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1, §6.3, dan §6.5 fungsi eksponensial, logaritma, dan sifat-sifatnya.</p>
 </details>
 <details>
 <summary><h3>D. Sifat logaritma dan perubahan basis</h3></summary>
@@ -991,7 +991,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Turunkan dari eᵘeᵛ = e^(u+v): bila u = ln x dan v = ln y maka xy = eᵘ⁺ᵛ sehingga ln(xy) = u + v, dan untuk perubahan basis pakai log_b x = ln x/ln b.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Hitung log₂ 5 = ln 5/ln 2 ≈ 1,6094/0,6931 ≈ 2,3219, lalu periksa 2^2,3219 ≈ 5,00 yang sesuai dengan definisi logaritma basis dua. Latihan: hitung log₃ 7 dan periksa dengan 3 pangkat hasilnya.</p>
 <h4>Batas Cakupan</h4><p>Tiga sifat diturunkan dari hukum pangkat e, diikuti rumus perubahan basis dengan dua contoh hitung numerik yang diperiksa balik.</p>
-<h4>Keterkaitan</h4><p>Bab 4 buku ini menyediakan hukum pangkat yang menjadi sumber sifat logaritma, dan bentuk ln|x| muncul kembali sebagai hasil integrasi 1/x di Buku 09 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1 fungsi eksponensial dan §6.3 fungsi logaritma.</p>
+<h4>Keterkaitan</h4><p>Bab 4 buku ini menyediakan hukum pangkat yang menjadi sumber sifat logaritma, dan bentuk ln|x| muncul kembali sebagai hasil integrasi 1/x di Buku 09 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1, §6.3, dan §6.5 fungsi eksponensial, logaritma, dan sifat-sifatnya.</p>
 </details>
 <details>
 <summary><h3>E. Kasus batas: menganggap ln(x²) sama dengan 2 ln x tanpa nilai mutlak</h3></summary>
@@ -1002,7 +1002,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan domain kedua ruas: karena x² &gt; 0 untuk tiap x ≠ 0 sedangkan ln x menuntut x &gt; 0, sisipkan nilai mutlak agar domain ruas kanan menyamai ruas kiri.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada x = −2 diperoleh ln(x²) = ln 4 ≈ 1,386 sedangkan 2 ln x tidak terdefinisi; bentuk benar 2 ln|x| = 2 ln 2 ≈ 1,386 yang cocok dengan ruas kiri. Latihan: jelaskan mengapa ln(x²) = 2 ln x gagal pada x = −3.</p>
 <h4>Batas Cakupan</h4><p>Diagnosis lewat perbandingan domain dan satu nilai uji negatif, diikuti koreksi bentuk serta pernyataan syarat yang menyertainya.</p>
-<h4>Keterkaitan</h4><p>Bab 1 buku ini memperkenalkan peran nilai mutlak pada bentuk √(x²), Bab 4 melatih penulisannya pada ekspresi akar, dan hasil integrasi 1/x yang benar dituliskan ln|x| + C di Buku 09 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1 fungsi eksponensial dan §6.3 fungsi logaritma.</p>
+<h4>Keterkaitan</h4><p>Bab 1 buku ini memperkenalkan peran nilai mutlak pada bentuk √(x²), Bab 4 melatih penulisannya pada ekspresi akar, dan hasil integrasi 1/x yang benar dituliskan ln|x| + C di Buku 09 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §4.1–4.4 fungsi eksponensial dan logaritma; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §6.1, §6.3, dan §6.5 fungsi eksponensial, logaritma, dan sifat-sifatnya.</p>
 </details>
 </details>
 <details>
@@ -1076,7 +1076,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Andaikan f(a) = f(b), sederhanakan persamaan itu, lalu periksa apakah kesimpulannya pasti a = b; bila masih terbuka kemungkinan a ≠ b, fungsi tidak satu-ke-satu.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Uji f(x) = 2x + 3: dari 2a + 3 = 2b + 3 diperoleh 2a = 2b sehingga a = b dan fungsi ini satu-ke-satu, sedangkan f(x) = x² gagal karena f(2) = f(−2) = 4. Latihan: uji apakah f(x) = 3x − 7 satu-ke-satu.</p>
 <h4>Batas Cakupan</h4><p>Pengujian aljabar pada empat fungsi dengan kesimpulan keberadaan inversnya, tanpa menjadikan uji garis mendatar sebagai kriteria utama.</p>
-<h4>Keterkaitan</h4><p>Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pencerminan grafik sebagai operasi pelukisan dibaca di Bab 14 buku ini, sedangkan kriteria injektivitas dibahas di Aljabar Buku 06. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §2.8 fungsi satu-ke-satu dan inversnya; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §3.7 fungsi invers dan uji garis horizontal.</p>
+<h4>Keterkaitan</h4><p>Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pencerminan grafik fungsi invers terhadap garis y = x dibahas pada Subbab F bab ini, sedangkan kriteria injektivitas dibahas di Aljabar Buku 06. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §2.8 fungsi satu-ke-satu dan inversnya; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §3.7 fungsi invers dan uji garis horizontal.</p>
 </details>
 <details>
 <summary><h3>B. Algoritma menukar x dan y beserta domain dan range invers</h3></summary>
@@ -1121,6 +1121,17 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = 2x diperoleh invers f⁻¹(x) = x/2 sedangkan resiprokalnya 1/(2x); pada x = 4 nilainya 2 berbanding 1/8 sehingga keduanya jelas berbeda. Latihan: bandingkan f⁻¹(6) dengan 1/f(6) untuk f(x) = 3x.</p>
 <h4>Batas Cakupan</h4><p>Dua contoh numerik yang memperlihatkan perbedaan hasil, ditambah satu kasus khusus ketika keduanya kebetulan berimpit.</p>
 <h4>Keterkaitan</h4><p>Bab 15 buku ini memakai csc x sebagai resiprokal sinus sehingga ambiguitas notasi menjadi nyata, Bab 17 menunjukkan invers eksponensial yang tidak memakai notasi pangkat, dan turunan invers dibahas di Buku 07 Bab 9. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §2.8 fungsi satu-ke-satu dan inversnya; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §3.7 fungsi invers dan uji garis horizontal.</p>
+</details>
+<details>
+<summary><h3>F. Grafik fungsi invers sebagai pencerminan terhadap garis y = x</h3></summary>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mampu melukis grafik f⁻¹ dengan mencerminkan titik-titik grafik f terhadap garis diagonal y = x secara tepat.</p>
+<h4>Poin bahasan</h4><p>Sifat simetri pasangan titik (a, b) dan (b, a); Kedudukan garis cermin y = x; Uji visual kesesuaian domain dan range.</p>
+<h4>Definisi &amp; notasi</h4><p>Grafik cermin invers adalah himpunan titik (b, a) yang diperoleh dengan menukar koordinat setiap titik (a, b) pada grafik f.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil beberapa titik kunci (a, b) pada grafik f, tukar koordinatnya menjadi (b, a), lalu hubungkan titik hasil secara simetris terhadap garis y = x.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = 2x + 3, titik (0, 3) dan (1, 5) dicerminkan terhadap y = x menjadi (3, 0) dan (5, 1) yang terletak pada grafik f⁻¹(x) = (x − 3)/2. Latihan: tentukan bayangan titik (−2, 4) dan (3, 9) pada grafik fungsi invers hasil pencerminan terhadap y = x.</p>
+<h4>Batas Cakupan</h4><p>Pelukisan titik cermin dan verifikasi pada dua fungsi sederhana, tanpa transformasi matriks refleksi aljabar linear.</p>
+<h4>Keterkaitan</h4><p>Subbab B bab ini menyediakan rumus aljabar f⁻¹ yang titik-titiknya dicerminkan di sini, dan transformasi grafik lanjutan dibahas di Buku 02 Bab 13. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §2.8 fungsi satu-ke-satu dan inversnya; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §3.7 fungsi invers dan uji garis horizontal.</p>
 </details>
 </details>
 <details>
@@ -1391,7 +1402,7 @@
 <h4>Poin bahasan</h4><p>Syarat besaran panjang dan waktu yang tidak negatif; Syarat penyebut tidak nol pada model rasional.</p>
 <h4>Definisi &amp; notasi</h4><p>Domain fisis adalah himpunan nilai peubah yang masuk akal dalam konteks soal dan biasanya lebih sempit daripada domain aljabar fungsi yang bersangkutan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Daftarkan seluruh syarat fisis dan syarat aljabar, selesaikan masing-masing menjadi interval, lalu ambil irisannya sebagai domain model dan nyatakan alasan setiap ujungnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Model L(x) = x(20 − x) untuk pagar berkawat 40 m berdomain 0 &lt; x &lt; 20 karena x = 0 dan x = 20 membuat salah satu sisinya hilang sehingga tidak terbentuk persegi panjang. Latihan: tentukan batas domain fisis model pagar berkawat 60 m.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Model volume kotak terbuka V(x) = x(12 − 2x)² dari karton 12 cm × 12 cm berdomain 0 &lt; x &lt; 6 karena x ≤ 0 berarti tidak ada potongan dan x ≥ 6 menghabiskan seluruh sisi. Latihan: tentukan batas domain fisis model talang air dengan lebar pelat 20 cm dan tinggi lipatan x.</p>
 <h4>Batas Cakupan</h4><p>Penentuan domain pada tiga model berbeda dengan alasan tiap batas dinyatakan dalam satu kalimat, termasuk kasus interval terbuka di ujung atas.</p>
 <h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan penyelesaian pertidaksamaan yang menghasilkan interval domain, Bab 11 menetapkan domain alami sebagai pembandingnya, dan optimasi pada interval tertutup dikerjakan di Buku 05 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
@@ -1413,7 +1424,7 @@
 <h4>Poin bahasan</h4><p>Contoh model luas dengan domain aljabar seluruh ℝ; Nilai negatif yang tidak bermakna sebagai besaran.</p>
 <h4>Definisi &amp; notasi</h4><p>Domain aljabar adalah himpunan nilai yang membuat ungkapan fungsi terdefinisi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan domain aljabar lebih dulu, lalu saring dengan syarat fisis berupa tanda dan makna besaran, dan tuliskan domain akhir beserta alasan setiap batasnya.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Model L(x) = x(20 − x) terdefinisi untuk semua x secara aljabar, tetapi L(−5) = (−5)(25) = −125 m² tidak bermakna sebagai luas sehingga domain fisisnya (0, 20). Latihan: jelaskan mengapa domain aljabar model luas tidak semuanya bermakna fisis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Model ketinggian peluru h(t) = 20t − 5t² terdefinisi untuk semua t ∈ ℝ secara aljabar, tetapi h(−1) = −25 m dan h(5) = −25 m tidak bermakna setelah peluru menyentuh tanah sehingga domain fisisnya [0, 4]. Latihan: jelaskan mengapa t = −2 dan t = 6 ditolak pada model gerak h(t) = 15t − 5t².</p>
 <h4>Batas Cakupan</h4><p>Satu contoh penuh yang membandingkan domain aljabar dengan domain fisis, ditutup prosedur periksa tiga langkah untuk model satu peubah.</p>
 <h4>Keterkaitan</h4><p>Bab 2 buku ini menyediakan penyelesaian pertidaksamaan yang menyaring domain, Bab 11 membedakan domain alami dari domain yang ditetapkan, dan optimasi model pada domain fisis dikerjakan di Buku 05 Bab 4. Sumber: Stewart, Redlin & Watson, <em>Precalculus</em> 7e, Cengage (2016), §1.7 dan Focus on Modeling (Bab 2) pemodelan fungsi dari kendala geometri; Abramson, <em>Algebra & Trigonometry 2e</em>, OpenStax (2021), §2.3 pemodelan persamaan dan §4.2 pemodelan linear.</p>
 </details>
