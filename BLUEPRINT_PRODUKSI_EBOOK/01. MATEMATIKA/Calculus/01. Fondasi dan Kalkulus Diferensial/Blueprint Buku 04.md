@@ -795,7 +795,7 @@
 <p>Pembaca mampu menunjukkan bahwa penyederhanaan fungsi rasional menghapus satu titik dari domain, lalu menjelaskan akibatnya pada turunan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Contoh y = (x² − 1)/(x − 1) yang tidak terdefinisi di x = 1</li>
+<li>Contoh y = (x² + x − 6)/(x − 2) yang tidak terdefinisi di x = 2</li>
 <li>Turunan bentuk sederhana yang tetap berlaku di semua titik kecuali titik itu</li>
 <li>Perbedaan nilai fungsi dan nilai batas di titik lubang</li>
 </ul>
@@ -804,7 +804,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama catat titik yang membuat penyebut nol sebelum penyederhanaan, lalu sederhanakan, kemudian periksa turunan di titik itu, misalnya (x² − 1)/(x − 1) mempunyai lubang di x = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = (x² − 1)/(x − 1) berbentuk garis y = x + 1 dengan lubang di (1, 2), sehingga turunannya 1 di semua x ≠ 1. Latihan: periksa titik lubang pada y = (x² − 4)/(x − 2).</p>
+<p>Contoh: y = (x² + x − 6)/(x − 2) berbentuk garis y = x + 3 dengan lubang di (2; 5), sehingga turunannya 1 di semua x ≠ 2. Latihan: periksa titik lubang pada y = (x² − 4)/(x − 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pengenalan keadaan itu; penggambarannya dibahas pada Buku 06 Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -1421,7 +1421,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa letak peubah dan banyaknya faktor, lalu pilih caranya, kemudian periksa hasilnya pada satu titik, misalnya x³ cukup dengan aturan pangkat sedangkan x^x memerlukan logaritma.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = x³ diturunkan lebih cepat dengan aturan pangkat, sedangkan y = x^x hanya dapat diturunkan dengan diferensiasi logaritmik. Latihan: pilih cara untuk y = (x² + 1)^{x} dan jelaskan alasannya.</p>
+<p>Contoh: y = x³ diturunkan dengan aturan pangkat memberi y′ = 3x² (y′(2) = 12), sedangkan y = (x² + 1)^x hanya dapat diturunkan dengan diferensiasi logaritmik memberi y′ = (x² + 1)^x [ln(x² + 1) + 2x²/(x² + 1)], sehingga y′(1) = 2(ln 2 + 1) ≈ 3,3863. Latihan: pilih cara untuk y = (x² + 1)^{x} dan jelaskan alasannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membandingkan panjang pekerjaan secara rinci; kriterianya dinyatakan secara kualitatif.</p>
 <h4>Keterkaitan</h4>
@@ -1452,7 +1452,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa tanda basisnya, lalu tentukan bagian domain yang membuatnya positif, kemudian nyatakan batasnya pada hasil, misalnya x^x hanya diturunkan dengan cara ini untuk x &gt; 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = x^x dengan cara logaritma hanya berlaku untuk x &gt; 0, sedangkan y = (x²)^x dapat diturunkan dengan cara logaritma untuk semua x ≠ 0 karena basisnya positif tegas di luar titik nol. Latihan: tentukan batas domain untuk menurunkan y = (x + 1)^x.</p>
+<p>Contoh: y = x^x dengan cara logaritma hanya berlaku untuk x &gt; 0, sedangkan y = (x²)^x dapat diturunkan dengan cara logaritma untuk semua x ≠ 0 (basis positif tegas di luar nol) menghasilkan y′ = (x²)^x (2 ln|x| + 2); di x = −1 nilainya y′(−1) = 1^{−1}(2 ln 1 + 2) = 2. Latihan: tentukan batas domain untuk menurunkan y = (x + 1)^x.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas perluasan ke bilangan kompleks; seluruh pembahasan dibatasi pada bilangan nyata.</p>
 <h4>Keterkaitan</h4>
@@ -1728,7 +1728,7 @@
   <summary><h3>D. Peta keputusan menggolongkan jenis titik tak terturunkan</h3></summary>
 
   
-<p><strong>Catatan:</strong> Peta ini menggolongkan bentuk aljabar dan geometri titik tak terturunkan (sudut tajam, taring, garis singgung tegak, dan diskontinu); uji sepihak berurutan dibahas di Bab 10D.</p>
+<p><strong>Catatan:</strong> Peta ini menggolongkan bentuk aljabar dan geometri titik tak terturunkan (sudut tajam, garis singgung tegak, dan ketakkontinuan); uji sepihak berurutan dibahas di Bab 10D.</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -1741,7 +1741,7 @@
 <li>Contoh pemeriksaan menyeluruh pada satu fungsi sepotong</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pemeriksaan berurutan adalah urutan tiga langkah yang menghasilkan kesimpulan bergolongan. Urutan itu memastikan alasannya selalu disebut, bukan hanya hasilnya.</p>
+<p>Peta keputusan penggolongan mengelompokkan titik tak terturunkan berdasarkan ciri aljabar rumus dan bentuk geometris grafiknya: tanda nilai mutlak atau sambungan bergradien beda memberi sudut tajam, akar ganjil/pangkat pecahan dengan penyebut turunan nol memberi garis singgung tegak, dan penyebut fungsi nol atau loncatan memberi ketakkontinuan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa kekontinuan, lalu hitung kemiringan sepihak bila kontinu, kemudian tetapkan golongannya, misalnya fungsi sepotong yang kontinu tetapi bersudut tajam digolongkan sudut tajam.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -3034,7 +3034,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama pecah fungsi menjadi lapisan, lalu periksa turunan setiap lapisan, kemudian susun kembali, misalnya ln(√(x² + 1)) disederhanakan menjadi ½ ln(x² + 1) lebih dahulu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = ln(√(x² + 1)) sin(2x) = ½ ln(x² + 1) sin(2x) menghasilkan y′ = [x/(x² + 1)] sin(2x) + ln(x² + 1) cos(2x); di x = 0 nilainya 0 dan di x = 1 nilainya ½ sin(2) + ln(2) cos(2) ≈ 0,1661. Latihan: tentukan urutan pemeriksaan untuk y = e^{sin(x²)}.</p>
+<p>Contoh: y = ln(√(x² + 1)) sin(2x) = ½ ln(x² + 1) sin(2x) menghasilkan y′ = [x/(x² + 1)] sin(2x) + ln(x² + 1) cos(2x); di x = 0 nilainya 0 dan di x = 1 nilainya ½ sin(2) + ln(2) cos(2) ≈ 0,1662. Latihan: tentukan urutan pemeriksaan untuk y = e^{sin(x²)}.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan berhenti pada pilihan pemeriksaan; penyusunan laporan pemeriksaan dibahas pada Bab 20.</p>
 <h4>Keterkaitan</h4>
@@ -3227,7 +3227,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama kumpulkan pertanyaan yang muncul selama membaca, lalu golongkan menurut jenisnya, kemudian cocokkan dengan buku lanjutan, misalnya pertanyaan tentang nilai terbesar masuk ke Buku 05.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pertanyaan tentang nilai terbesar masuk ke Buku 05, tentang bentuk kurva ke Buku 06, tentang fungsi implisit ke Buku 07, dan tentang galat ke Buku 08. Latihan: susun peta tiga pertanyaanmu sendiri.</p>
+<p>Contoh: pada f(x) = x e^{−x}, pencarian nilai maksimum di x = 1 masuk ke Buku 05, bentuk asimtot mendatar y = 0 ke Buku 06, inversnya ke Buku 07, dan hampiran di sekitar x = 0 sebesar f(0,1) ≈ 0 + 1(0,1) = 0,1 ke Buku 08. Latihan: susun peta tiga pertanyaanmu sendiri.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya memetakan isi; tidak ada materi baru yang diperkenalkan pada subbab ini.</p>
 <h4>Keterkaitan</h4>
@@ -3382,12 +3382,12 @@
 <ul>
 <li>Perbandingan panjang pekerjaan dua jalur</li>
 <li>Penulisan alasan pemilihan jalur</li>
-<li>Kasus y = (x² − 1)/(x − 1) dan y = ln(x²/√x)</li>
+<li>Kasus y = (x³ − 8)/(x − 2) dan y = ln(x²/√x)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pemilihan jalur adalah keputusan yang dapat dipertanggungjawabkan. Laporan yang baik menyebut jalur yang dipakai beserta alasan singkat mengapa jalur itu lebih murah.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama perkirakan panjang kedua jalur, lalu pilih yang lebih pendek, kemudian tuliskan alasannya dalam satu kalimat, misalnya (x² − 1)/(x − 1) disederhanakan menjadi x + 1.</p>
+<p>Pertama perkirakan panjang kedua jalur, lalu pilih yang lebih pendek, kemudian tuliskan alasannya dalam satu kalimat, misalnya (x³ − 8)/(x − 2) disederhanakan menjadi x + 1.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: y = (x³ − 8)/(x − 2) lebih singkat disederhanakan menjadi x² + 2x + 4 dengan catatan x ≠ 2 (di x = 3, y′(3) = 8), sedangkan ln(x²/√x) disederhanakan menjadi 1,5 ln x. Latihan: pilih jalur untuk y = (x² − 4)/(x − 2) (x ≠ 2).</p>
 <h4>Batas Cakupan</h4>
@@ -3420,7 +3420,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tuliskan fungsinya, lalu turunannya, kemudian pemeriksaan dan tafsirannya, dan terakhir titik khusus, misalnya laporan x² ln(3x) memuat pemberitahuan domain x &gt; 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: laporan untuk y = x² ln(3x) memuat y′ = 2x ln(3x) + x, pemeriksaan pada x = 1, dan catatan domain x &gt; 0. Latihan: susun laporan lengkap untuk y = x e^{−x}.</p>
+<p>Contoh: laporan untuk y = x² ln(3x) memuat y′ = 2x ln(3x) + x, pemeriksaan pada x = 1 yang memberi y′(1) = 2 ln 3 + 1 ≈ 3,1972, dan catatan domain x &gt; 0. Latihan: susun laporan lengkap untuk y = x e^{−x}.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak menetapkan format baku penulisan; susunan yang dianjurkan bersifat praktis dan dapat disesuaikan.</p>
 <h4>Keterkaitan</h4>
@@ -3451,7 +3451,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa setiap kemampuan pada daftar, lalu tandai yang belum mantap, kemudian kerjakan latihan tambahan pada topik itu, misalnya menurunkan fungsi majemuk tanpa melihat contoh.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pembaca yang dapat menurunkan fungsi berlapis tiga, memeriksa hasilnya, dan menafsirkan satuannya sudah siap masuk ke Buku 05. Latihan: tandai satu topik yang perlu diulang dan kerjakan tiga soal tambahan.</p>
+<p>Contoh: pembaca yang dapat menurunkan tolok ukur y = e^{2x} sin x menjadi y′ = e^{2x}(2 sin x + cos x) dengan pemeriksaan y′(0) = 1 dan menafsirkan satuannya sudah siap masuk ke Buku 05. Latihan: tandai satu topik yang perlu diulang dan kerjakan tiga soal tambahan.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak memberi ujian akhir; penilaian dilakukan melalui latihan mandiri dan pemeriksaan diri sendiri.</p>
 <h4>Keterkaitan</h4>
