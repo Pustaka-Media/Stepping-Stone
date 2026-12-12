@@ -22,7 +22,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung U = −(3/5) G M² / R. 2) Menurut teorema virial, setengahnya dipancarkan (E_rad ≈ 0,5 |U| = 0,3 G M² / R). 3) Bagi E_rad dengan luminositas L: τ_KH ≈ 3 G M² / (10 R L).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk Matahari (M☉ = 1,989 × 10³⁰ kg, R☉ = 6,957 × 10⁸ m, L☉ = 3,828 × 10²⁶ W), |U| = 0,6 × 6,674×10⁻¹¹ × (1,989×10³⁰)² / 6,957×10⁸ = 2,276 × 10⁴¹ J. Energi radiasi E_rad ≈ 1,138 × 10⁴¹ J menghasilkan τ_KH = 1,138×10⁴¹ / 3,828×10²⁶ = 2,97 × 10¹⁴ s ≈ 9,4 juta tahun (atau ~19 juta tahun bila memakai faktor penuh |U|). Nilai ini 240 kali lebih singkat daripada umur Bumi (~4,57 × 10⁹ tahun). Latihan: Hitung τ_KH sebuah bintang bermassa 5 M☉, jari-jari 3 R☉, dan luminositas 600 L☉.</p>
+  <p>Contoh: Untuk Matahari (M☉ = 1,989 × 10³⁰ kg, R☉ = 6,957 × 10⁸ m, L☉ = 3,828 × 10²⁶ W), |U| = 0,6 × 6,674×10⁻¹¹ × (1,989×10³⁰)² / 6,957×10⁸ = 2,276 × 10⁴¹ J. Energi radiasi E_rad ≈ 1,138 × 10⁴¹ J menghasilkan τ_KH = 1,138×10⁴¹ / 3,828×10²⁶ = 2,97 × 10¹⁴ s ≈ 9,4 juta tahun (atau ~19 juta tahun bila memakai faktor penuh |U|). Nilai 9,4 juta tahun ini hampir 490 kali lebih singkat (atau ~240 kali lebih singkat untuk 19 juta tahun) daripada umur Bumi (~4,57 × 10⁹ tahun). Latihan: Hitung τ_KH sebuah bintang bermassa 5 M☉, jari-jari 3 R☉, dan luminositas 600 L☉.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: estimasi bola kerapatan seragam; profil polytrop realistis tidak dibahas rinci (milik struktur interior lanjut).</p>
   <h4>Keterkaitan</h4>
@@ -41,7 +41,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung Δm = 4 m(¹H) − m(⁴He). 2) Konversikan ke energi via E = Δm c² (1 u = 931,494 MeV/c²). 3) Hitung η = Δm / (4 m(¹H)) dan energi per kg = η c².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Massa 4 atom ¹H adalah 4 × 1,007825 u = 4,031300 u, sedangkan massa ¹He (⁴He) adalah 4,002603 u. Selisih Δm = 0,028697 u, sehingga η = 0,028697 / 4,031300 = 0,007119 (~0,71%). Energi per reaksi adalah 0,028697 × 931,494 = 26,73 MeV. Per 1 kg hidrogen, energi yang dilepaskan mencapai 0,007119 × (2,998 × 10⁸)² = 6,40 × 10¹⁴ J/kg. Latihan: Berapa kilogram hidrogen per detik yang diubah menjadi helium di inti Matahari untuk menopang L☉ = 3,828 × 10²⁶ W (abaikan ~2% kerugian neutrino)?</p>
+  <p>Contoh: Massa 4 atom ¹H adalah 4 × 1,007825 u = 4,031300 u, sedangkan massa atom ⁴He adalah 4,002603 u. Selisih Δm = 0,028697 u, sehingga η = 0,028697 / 4,031300 = 0,007119 (~0,71%). Energi per reaksi adalah 0,028697 × 931,494 = 26,73 MeV. Per 1 kg hidrogen, energi yang dilepaskan mencapai 0,007119 × (2,998 × 10⁸)² = 6,40 × 10¹⁴ J/kg. Latihan: Berapa kilogram hidrogen per detik yang diubah menjadi helium di inti Matahari untuk menopang L☉ = 3,828 × 10²⁶ W (abaikan ~2% kerugian neutrino)?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: memakai massa atom netral agar massa elektron ikut terhitung otomatis dalam reaksi pp; detail energi ikat inti dibahas di Bab 2.</p>
   <h4>Keterkaitan</h4>
@@ -472,7 +472,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Jumlahkan seluruh reaktan dan produk di ruas kiri dan kanan siklus. 2) Coret inti katalis yang muncul di kedua ruas. 3) Verifikasi bahwa persamaan bersihnya tetap 4 ¹H → ⁴He + 2 e⁺ + 2 ν_e.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang Populasi III purba yang terbentuk sesaat setelah Big Bang tidak memiliki karbon maupun nitrogen (X_CNO = 0), sehingga meski massanya besar (misal 50 M☉), ia tidak bisa langsung menyalakan siklus CNO dan harus berkontraksi hingga ~10⁸ K untuk membuat sedikit ¹²C lewat tripel-alfa guna memicu CNO! Latihan: Jika suatu bintang Populasi II memiliki metalisitas Z = 0,001 (sekitar 1/20 Matahari), bagaimana pengaruhnya terhadap laju ε_CNO pada suhu tetap?</p>
+  <p>Contoh: Bintang Populasi III purba bermassa 50 M☉ tidak memiliki karbon maupun nitrogen (X_CNO = 0), sehingga ε_CNO = 0 pada suhu awal deret utama dan ia berkontraksi hingga T ≈ 10⁸ K untuk menyalakan tripel-alfa sampai X_CNO ≈ 10⁻¹⁰. Pada suhu tetap, rasio laju CNO-nya terhadap bintang Populasi I (X_CNO = 0,012) adalah ε_CNO(Pop III) / ε_CNO(Pop I) = 10⁻¹⁰ / 0,012 = 8,3 × 10⁻⁹—cukup untuk memicu pembakaran hidrogen CNO! Latihan: Jika suatu bintang Populasi II memiliki metalisitas Z = 0,001 (sekitar 1/20 Matahari), bagaimana pengaruhnya terhadap laju ε_CNO pada suhu tetap?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: membahas prinsip katalisis dasar; evolusi bintang Populasi III secara rinci milik Kosmologi/Buku 04.</p>
   <h4>Keterkaitan</h4>
@@ -529,7 +529,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Catat rasio percabangan ~1 dari 2.500 kejadian di ¹⁵N. 2) Ikuti urutan reaksi hingga kembali ke ¹⁴N. 3) Jelaskan bahwa setelah ribuan putaran, ¹⁶O awal ikut dikonversi perlahan menjadi ¹⁴N.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Meskipun peluang cabang ¹⁵N(p,γ)¹⁶O hanya ~4 × 10⁻⁴ per putaran CNO-I, dalam bintang bermassa 2 M☉ yang membakar hidrogen selama ~1 miliar tahun, setiap inti katalis berputar ribuan kali. Akibatnya, oksigen awal (¹⁶O) di inti konvektif ikut tersedot masuk ke dalam kesetimbangan CNO dan sebagian besar berubah menjadi ¹⁴N. Latihan: Tulis persamaan lengkap 4 langkah dari ¹⁵N + p hingga kembali menjadi ¹⁴N.</p>
+  <p>Contoh: Jika peluang cabang ¹⁵N(p,γ)¹⁶O adalah p = 4 × 10⁻⁴ per putaran CNO-I dan satu inti katalis di bintang 2 M☉ mengalami N ≈ 10⁴ putaran selama ~1 miliar tahun pembakaran hidrogen, peluang kumulatif masuk ke cabang CNO-II adalah 1 − (1 − 4 × 10⁻⁴)^(10⁴) ≈ 98,2% (rata-rata 4 kali per inti). Akibatnya, oksigen awal (¹⁶O) di inti konvektif ikut tersedot masuk ke dalam kesetimbangan CNO dan sebagian besar berubah menjadi ¹⁴N. Latihan: Tulis persamaan lengkap 4 langkah dari ¹⁵N + p hingga kembali menjadi ¹⁴N.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: cabang CNO-III dan CNO-IV (melalui ¹⁸O dan ¹⁹F) yang jauh lebih kecil diabaikan pada tingkat pengantar.</p>
   <h4>Keterkaitan</h4>
@@ -594,7 +594,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Samakan ε_pp(T₆) = ε_CNO(T₆) sehingga faktor ρ dan satu pangkat X saling meniadakan: (X / X_CNO) menentukan rasio. 2) Uji nilai T₆ = 15, 17, 18 secara iteratif hingga ε_CNO / ε_pp ≈ 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada komposisi standar X = 0,70 dan X_CNO = 0,012 (f_pp ≈ 1,0, ψ_pp ≈ 1,4), di T₆ = 16,0 rasio ε_CNO / ε_pp hanya 0,168 (pp masih mendominasi 86%); di T₆ = 17,0 rasionya naik ke 0,431; dan di T₆ = 18,0 (T = 1,8 × 10⁷ K), faktor exp(−152,28 × 18^(-1/3)) melambung sehingga ε_CNO / (ρX) = 0,882 melampaui ε_pp / (ρX) = 0,858 (rasio 1,03 ≈ 1). Jadi titik persilangan berada pada T_cross ≈ 1,7–1,8 × 10⁷ K! Latihan: Jika X_CNO diturunkan 10 kali lipat menjadi 0,0012 (bintang miskin logam), apakah T_cross bergeser naik atau turun?</p>
+  <p>Contoh: Pada komposisi standar X = 0,70 dan X_CNO = 0,012 (f_pp ≈ 1,0, ψ_pp ≈ 1,4), di T₆ = 16,0 rasio ε_CNO / ε_pp hanya 0,168 (pp masih mendominasi 86%); di T₆ = 17,0 rasionya naik ke 0,431; dan di T₆ = 18,0 (T = 1,8 × 10⁷ K), faktor exp(−152,28 × 18^(-1/3)) melambung sehingga ε_CNO / (ρX) = 8,82 × 10⁻⁸ W·m³/kg² melampaui ε_pp / (ρX) = 8,58 × 10⁻⁸ W·m³/kg² (rasio 1,03 ≈ 1). Jadi titik persilangan berada pada T_cross ≈ 1,7–1,8 × 10⁷ K! Latihan: Jika X_CNO diturunkan 10 kali lipat menjadi 0,0012 (bintang miskin logam), apakah T_cross bergeser naik atau turun?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: berlaku pada komposisi X_CNO standar Tata Surya; pada bintang miskin logam, T_cross bergeser lebih tinggi.</p>
   <h4>Keterkaitan</h4>
@@ -813,13 +813,13 @@
   <h4>Tujuan</h4>
   <p>Menghitung fraksi jumlah kesetimbangan n(⁸Be) / n(⁴He) menggunakan persamaan Saha nuklir pada T = 1,0 × 10⁸ K dan ρ = 10⁸ kg/m³.</p>
   <h4>Poin bahasan</h4>
-  <p>Keseimbangan dinamis pembentukan vs peluruhan ⁸Be, energi ambang 91,8 keV (k_B T = 8,62 keV di T = 10⁸ K), dan fraksi populasi ~10⁻¹⁰ yang cukup untuk langkah kedua.</p>
+  <p>Keseimbangan dinamis pembentukan vs peluruhan ⁸Be, energi ambang 91,8 keV (k_B T = 8,62 keV di T = 10⁸ K), dan fraksi populasi ~10⁻¹³–10⁻¹¹ yang cukup untuk langkah kedua.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kesetimbangan statistik nuklir 2 α ↔ ⁸Be adalah kondisi di mana laju pembentukan ⁸Be dari tumbukan dua partikel alfa tepat sama dengan laju peluruhan spontannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tulis persamaan Saha nuklir (tanpa elektron, dengan massa tereduksi μ_αα = m_α/2): n(⁸Be) = n_α² (2π ħ² / (μ_αα k_B T))^(3/2) exp(−91,8 keV / (k_B T)). 2) Substitusikan T = 10⁸ K dan ρ = 10⁸ kg/m³.</p>
+  <p>1) Tulis persamaan Saha nuklir (tanpa elektron, dengan massa tereduksi μ_αα = m_α/2): n(⁸Be) = (1/2) n_α² (h² / (2π μ_αα k_B T))^(3/2) exp(−91,8 keV / (k_B T)) (faktor 1/2 untuk dua partikel alfa identik). 2) Substitusikan T = 10⁸ K dan ρ = 10⁸ kg/m³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada T = 1,0 × 10⁸ K (k_B T = 8,617 keV) dan ρ = 1,0 × 10⁸ kg/m³ (n_α = ρ / m_α = 1,50 × 10³¹ m⁻³), faktor eksponensial bernilai exp(−91,8 / 8,617) = 2,36 × 10⁻⁵, dan suku volume kuantum (h² / (2π μ_αα k_B T))^(3/2) = 1,18 × 10⁻³⁶ m³. Jadi rasio n(⁸Be)/n_α = 1,50×10³¹ × 1,18×10⁻³⁶ × 2,36×10⁻⁵ ≈ 4,2 × 10⁻¹⁰ (sekitar 4 inti ⁸Be per 10 miliar partikel alfa—cukup untuk menjadi sasaran alfa ketiga!). Latihan: Hitung kembali rasio n(⁸Be)/n_α jika suhu naik menjadi T = 1,5 × 10⁸ K.</p>
+  <p>Contoh: Pada T = 1,0 × 10⁸ K (k_B T = 8,617 keV) dan ρ = 1,0 × 10⁸ kg/m³ (n_α = ρ / m_α = 1,50 × 10³¹ m⁻³), faktor eksponensial bernilai exp(−91,8 / 8,617) = 2,36 × 10⁻⁵, dan suku volume kuantum (h² / (2π μ_αα k_B T))^(3/2) = 1,88 × 10⁻³⁹ m³. Dengan faktor statistik 1/2, rasio n(⁸Be)/n_α = 0,5 × 1,50×10³¹ × 1,88×10⁻³⁹ × 2,36×10⁻⁵ ≈ 3,3 × 10⁻¹³ (sekitar 3 inti ⁸Be per 10 triliun partikel alfa—cukup untuk memicu penangkapan alfa ketiga!). Latihan: Hitung kembali rasio n(⁸Be)/n_α jika suhu naik menjadi T = 1,5 × 10⁸ K.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: mengabaikan koreksi penyaringan elektron pada kesetimbangan ⁸Be.</p>
   <h4>Keterkaitan</h4>
@@ -964,7 +964,7 @@
   <h4>Batas Cakupan</h4>
   <p>Batas: hanya membahas efek pendinginan neutrino pada skala waktu pembakaran; penampang lintang interaksi lemah elektrolemah milik Fisika Partikel.</p>
   <h4>Keterkaitan</h4>
-  <p>menentukan mekanisme memahami lonjakan laju pembakaran pada Subbab 9.D–9.F. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 18 (§18.6) &amp; Bab 33 dan Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.5).</p>
+  <p>Menjelaskan penyebab lonjakan laju pembakaran pada Subbab 9.D–9.F. Rujukan: Kippenhahn, Weigert &amp; Weiss (2012, ISBN 978-3-642-30255-8) Bab 18 (§18.6) &amp; Bab 33 dan Iliadis (2015, ISBN 978-3-527-33648-7) Bab 5 (§5.5).</p>
   </details>
   <details>
   <summary><h3>D. Fotodisintegrasi dan Pembakaran Neon (T ~ 1,2–1,5 × 10⁹ K)</h3></summary>
@@ -1475,7 +1475,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung kerapatan elektron n_e = ρ / (μ_e m_u) dengan m_u = 1,6605 × 10⁻²⁷ kg. 2) Hitung p_F = ħ (3π² n_e)^(1/3). 3) Hitung energi kinetik Fermi non-relativistik E_F = p_F² / (2 m_e) dan bandingkan dengan k_B T.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di dalam katai putih karbon-oksigen (μ_e = 2,0) berkerapatan ρ = 1,0 × 10⁹ kg/m³, n_e = 10⁹ / (2 × 1,6605×10⁻²⁷) = 3,01 × 10³⁵ m⁻³. Maka p_F = 1,055×10⁻³⁴ × (3π² × 3,01×10³⁵)^(1/3) = 2,18 × 10⁻²⁴ kg·m/s. Energi Fermi non-relativistiknya (aproksimasi awal) adalah E_F ≈ p_F²/(2 m_e) = 2,61 × 10⁻¹⁸ J ≈ 163 keV! Pada suhu interior T = 10⁷ K, k_B T hanya 0,86 keV—sehingga E_F / (k_B T) ≈ 190 ≫ 1 (gas elektron terdegenerasi kuat!). Latihan: Hitung kerapatan ρ di mana energi Fermi elektron menyamai energi termal k_B T pada T = 1,57 × 10⁷ K (pusat Matahari saat ini: apakah pusat Matahari sudah terdegenerasi?).</p>
+  <p>Contoh: Di dalam katai putih karbon-oksigen (μ_e = 2,0) berkerapatan ρ = 1,0 × 10⁹ kg/m³, n_e = 10⁹ / (2 × 1,6605×10⁻²⁷) = 3,01 × 10³⁵ m⁻³. Maka p_F = 1,055×10⁻³⁴ × (3π² × 3,01×10³⁵)^(1/3) = 2,19 × 10⁻²² kg·m/s. Energi Fermi non-relativistiknya (aproksimasi awal) adalah E_F ≈ p_F²/(2 m_e) = 2,63 × 10⁻¹⁴ J ≈ 164 keV! Pada suhu interior T = 10⁷ K, k_B T hanya 0,86 keV—sehingga E_F / (k_B T) ≈ 190 ≫ 1 (gas elektron terdegenerasi kuat!). Latihan: Hitung kerapatan ρ di mana energi Fermi elektron menyamai energi termal k_B T pada T = 1,57 × 10⁷ K (pusat Matahari saat ini: apakah pusat Matahari sudah terdegenerasi?).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: menggunakan pendekatan gas Fermi seragam pada suhu T → 0; degenerasi parsial hanya dicatat sebagai transisi.</p>
   <h4>Keterkaitan</h4>
@@ -1494,7 +1494,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan v = p/m_e dalam integral tekanan Fermi: P_e = (2/5) n_e E_F = [(3π²)^(2/3) ħ² / (5 m_e)] (ρ / (μ_e m_u))^(5/3). 2) Substitusikan K₁ = 9,91 × 10⁶ Pa·(kg/m³)^(-5/3). 3) Bandingkan nilainya terhadap tekanan termal ion.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada inti helium bintang raksasa merah tepat sebelum kilatan helium (ρ = 1,0 × 10⁹ kg/m³, μ_e = 2,0, T = 8 × 10⁷ K), tekanan degenerasi elektron non-relativistik adalah P_e = 9,91×10⁶ × (10⁹ / 2,0)^(5/3) = 9,91×10⁶ × 1,98×10¹⁴ = 1,96 × 10²¹ Pa! Bandingkan dengan tekanan gas ideal ion helium (μ_ion = 4): P_ion = (10⁹ × 1,381×10⁻²³ × 8×10⁷) / (4 × 1,66×10⁻²⁷) = 1,66 × 10²⁰ Pa—lebih dari 10 kali lebih kecil daripada P_e! Latihan: Jika kerapatan katai putih naik 8 kali lipat (masih non-relativistik), berapa kali lipat tekanan degenerasi elektronnya meningkat?</p>
+  <p>Contoh: Pada inti helium bintang raksasa merah tepat sebelum kilatan helium (ρ = 1,0 × 10⁹ kg/m³, μ_e = 2,0, T = 8 × 10⁷ K), tekanan degenerasi elektron non-relativistik adalah P_e = 9,91×10⁶ × (10⁹ / 2,0)^(5/3) = 9,91×10⁶ × 3,15×10¹⁴ = 3,12 × 10²¹ Pa! Bandingkan dengan tekanan gas ideal ion helium (μ_ion = 4): P_ion = (10⁹ × 1,381×10⁻²³ × 8×10⁷) / (4 × 1,66×10⁻²⁷) = 1,66 × 10²⁰ Pa—lebih dari 10 kali lebih kecil daripada P_e! Latihan: Jika kerapatan katai putih naik 8 kali lipat (masih non-relativistik), berapa kali lipat tekanan degenerasi elektronnya meningkat?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: berlaku selama p_F ≪ m_e c (ρ ≪ 10⁹ kg/m³ untuk μ_e=2); di atas ρ ~ 10⁹ kg/m³, efek relativistik mulai dominan.</p>
   <h4>Keterkaitan</h4>
@@ -1513,7 +1513,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung kerapatan saat p_F = m_e c: n_e = (m_e c / ħ)³ / (3π²) → ρ_rel = μ_e m_u n_e ≈ 1,94 × 10⁹ kg/m³ (untuk μ_e=2). 2) Ganti v = c dalam integral tekanan: P_e = (1/4) n_e p_F c = K₂ (ρ / μ_e)^(4/3) dengan K₂ = 1,231 × 10¹⁰ SI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kerapatan ρ = 1,0 × 10¹¹ kg/m³ di pusat katai putih supermasif (μ_e = 2), rumus non-relativistik akan memprediksi P = 9,91×10⁶ × (5×10¹⁰)^(5/3) = 4,2 × 10²⁴ Pa—tetapi itu melanggar batas kecepatan cahaya c! Rumus relativistik yang benar hanya menghasilkan P_e = 1,231×10¹⁰ × (5×10¹⁰)^(4/3) = 2,64 × 10²⁴ Pa—lebih lemah daripada perkiraan non-relativistik dan terus tertinggal dari tarikan gravitasi P_grav ∝ ρ^(4/3)! Latihan: Hitung momentum Fermi p_F dalam satuan m_e c pada ρ = 2,0 × 10⁹ kg/m³ (μ_e = 2).</p>
+  <p>Contoh: Pada kerapatan ρ = 1,0 × 10¹¹ kg/m³ di pusat katai putih supermasif (μ_e = 2), rumus non-relativistik akan memprediksi P = 9,91×10⁶ × (5×10¹⁰)^(5/3) = 6,73 × 10²⁴ Pa—tetapi itu melanggar batas kecepatan cahaya c! Rumus relativistik yang benar hanya menghasilkan P_e = 1,231×10¹⁰ × (5×10¹⁰)^(4/3) = 2,27 × 10²⁴ Pa—lebih lemah daripada perkiraan non-relativistik dan terus tertinggal dari tarikan gravitasi P_grav ∝ ρ^(4/3)! Latihan: Hitung momentum Fermi p_F dalam satuan m_e c pada ρ = 2,0 × 10⁹ kg/m³ (μ_e = 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: perlakuan batas relativistik ekstrem v → c; persamaan keadaan penuh Chandrasekhar dengan fungsi f(x) untuk rezim transisi hanya dicatat.</p>
   <h4>Keterkaitan</h4>
@@ -1738,7 +1738,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung fraksi bahan bakar tersedia: ~10% pada 1 M☉ vs ~100% pada 0,15 M☉. 2) Untuk bintang O (40 M☉, L ~ 3 × 10⁵ L☉), gunakan L ∝ M untuk menunjukkan batas bawah umur ~3–4 juta tahun. 3) Bandingkan dengan skala waktu 10¹²–10¹³ tahun pada katai M8V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang Proxima Centauri (M5.5V, M = 0,122 M☉, L = 0,0017 L☉) bersifat konvektif penuh: hampir seluruh massa hidrogennya (~0,71 × 0,122 = 0,087 M☉) dapat mengalir masuk ke inti fusi! Jadi energinya ~8,7 kali lebih besar daripada asumsi f_core = 0,10, menghasilkan umur total τ_MS ≈ 10¹⁰ × (0,087 / 0,071) / 0,0017 ≈ 7 × 10¹¹ tahun (bahkan model rinci memberi ~4 triliun tahun karena evolusi lambat!). Sebaliknya, bintang O5V (40 M☉, L ~ 4 × 10⁵ L☉) habis dalam ~10¹⁰ × (40 / 4×10⁵) × ~3 ≈ 3 juta tahun! Latihan: Mengapa penemuan bintang O di lengan spiral galaksi menandakan bahwa pembentukan bintang baru baru saja terjadi di sana?</p>
+  <p>Contoh: Bintang Proxima Centauri (M5.5V, M = 0,122 M☉, L = 0,0017 L☉) bersifat konvektif penuh: hampir seluruh massa hidrogennya (~0,71 × 0,122 = 0,087 M☉) dapat mengalir masuk ke inti fusi! Jadi energinya ~8,7 kali lebih besar daripada asumsi f_core = 0,10, menghasilkan umur total τ_MS ≈ 10¹⁰ × (0,087 / 0,071) / 0,0017 ≈ 7,2 × 10¹² tahun (bahkan model rinci memberi ~4 triliun tahun karena evolusi lambat!). Sebaliknya, bintang O5V (40 M☉, L ~ 4 × 10⁵ L☉) habis dalam ~10¹⁰ × (40 / 4×10⁵) × ~3 ≈ 3 juta tahun! Latihan: Mengapa penemuan bintang O di lengan spiral galaksi menandakan bahwa pembentukan bintang baru baru saja terjadi di sana?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: fokus pada implikasi energi fusi dan fraksi bahan bakar; kondisi zona layak huni planet katai M tidak dibahas.</p>
   <h4>Keterkaitan</h4>
