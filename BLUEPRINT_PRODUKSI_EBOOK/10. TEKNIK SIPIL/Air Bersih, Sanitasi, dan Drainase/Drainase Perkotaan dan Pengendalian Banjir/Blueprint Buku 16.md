@@ -113,7 +113,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk pemeriksaan aliran seragam, rumus Manning: Q = (1 ÷ n) × A × R<sup>2/3</sup> × √S₀. Syarat n &gt; 0, A &gt; 0, R &gt; 0, dan S₀ ≥ 0; untuk aliran gravitasi, S₀ umumnya positif. Langkah: 1) petakan lintasan mikro-makro; 2) survei dimensi dan elevasi; 3) uji kapasitas serta hambatan di hilir.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran dengan n = 0,015, A = 0,30 m², R = 0,20 m, S₀ = 0,001: Q = (1 ÷ 0,015) × 0,30 × 0,20<sup>2/3</sup> × √0,001 ≈ 0,067 m³/s. Semua nilai domain positif dan hasil setara sekitar 67 L/s. Latihan: hitung Q untuk n = 0,013, A = 0,25 m², R = 0,18 m, S₀ = 0,002.</p>
+<p>Saluran dengan n = 0,015, A = 0,30 m², R = 0,20 m, S₀ = 0,001: Q = (1 ÷ 0,015) × 0,30 × 0,20<sup>2/3</sup> × √0,001 ≈ 0,216 m³/s. Semua nilai domain positif dan hasil setara sekitar 216 L/s. Latihan: hitung Q untuk n = 0,013, A = 0,25 m², R = 0,18 m, S₀ = 0,002.</p>
 <h4>Batas Cakupan</h4>
 <p>Rumus ini memeriksa aliran seragam, bukan aliran balik, kehilangan energi, atau banjir. Debit rencana: Buku 17 Metode Rasional/HSPW; simulasi jaringan: Buku 18 SWMM/InfoWorks; resapan: Buku 19 Biopori/Sumur Resapan dan Buku 20 SuDS; rob: Buku 21 Rob Pesisir.</p>
 <h4>Keterkaitan</h4>
@@ -204,7 +204,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk pemeriksaan aliran, Q = A × v; syarat A &gt; 0 dan v ≥ 0. Langkah: 1) validasi survei dan kebutuhan; 2) bandingkan alternatif berdasarkan kinerja, biaya, dampak, dan risiko; 3) kunci alternatif terpilih, lalu hitung dimensi, koordinasikan utilitas, dan terbitkan gambar serta spesifikasi DED.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran berpenampang basah A = 1,20 m² dengan v = 0,75 m/s memiliki Q = 1,20 × 0,75 = 0,90 m³/s. A positif dan kecepatan berada pada orde yang masuk akal untuk pemeriksaan awal, tetapi kapasitas tetap harus diuji terhadap debit desain dan batas erosi. Latihan: hitung Q jika A = 0,85 m² dan v = 0,60 m/s.</p>
+<p>Tahap DED mengevaluasi saluran segiempat lebar b = 1,20 m dan kedalaman rencana y = 0,80 m (A = 1,20 × 0,80 = 0,96 m²) untuk debit Q = 1,15 m³/s, sehingga v = 1,15 ÷ 0,96 = 1,20 m/s. A positif dan v berada di antara batas endapan 0,60 m/s dan batas izin beton 2,00 m/s. Latihan: hitung v jika b = 1,00 m, y = 0,75 m, dan Q = 0,90 m³/s.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini merangkum gerbang keputusan, bukan pengadaan atau persetujuan lingkungan; rincian teknis tersedia pada Buku 17–21.</p>
 <h4>Keterkaitan</h4>
@@ -431,9 +431,9 @@
 <li><strong>Sumber:</strong> Badan Standardisasi Nasional (2016), <i>SNI 2415:2016 Tata Cara Perhitungan Debit Banjir Rencana</i>, bagian analisis hidrologi dan hujan rancangan, ISBN tidak dicantumkan dalam daftar rujukan terverifikasi; Suripin (2004), <i>Sistem Drainase Perkotaan yang Berkelanjutan</i>, edisi ke-1, Bab 7: Analisis Statistik dan Analisis Intensitas Hujan, ISBN 979-731-137-6.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Xₜ ialah kuantil hujan kala ulang T tahun (mm); x̄ ialah rerata sampel; s ialah simpangan baku sampel; Fₜ ialah faktor frekuensi; yₜ = −ln[−ln(1 − 1/T)] ialah variat tereduksi Gumbel. Untuk Log-Pearson III, Y = log₁₀X, dengan rerata Ȳ, simpangan baku Sᵧ, dan koefisien kemencengan Cₛ.</p>
+<p>Xₜ ialah kuantil hujan kala ulang T tahun (mm); x̄ ialah rerata sampel; s ialah simpangan baku sampel; Kₜ ialah faktor frekuensi (dan Kₚ untuk Log-Pearson III); yₜ = −ln[−ln(1 − 1/T)] ialah variat tereduksi Gumbel. Untuk Log-Pearson III, Y = log₁₀X, dengan rerata Ȳ, simpangan baku Sᵧ, dan koefisien kemencengan Cₛ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gumbel: Xₜ = x̄ + Kₜs, dengan Kₜ = (yₜ − ȳₙ) ÷ Sₙ; ȳₙ dan Sₙ ialah konstanta tabel bergantung ukuran sampel n. Log-Pearson III: log₁₀Xₜ = Ȳ + KₚSᵧ; Kₚ diperoleh dari tabel/fungsi sesuai Cₛ dan peluang. Syarat T &gt; 1, n ≥ 2, s &gt; 0, X &gt; 0, dan radikan tidak digunakan. Langkah: 1) susun maksimum tahunan; 2) hitung statistik dan faktor; 3) transformasikan balik Xₜ = 10^(log₁₀Xₜ) untuk Log-Pearson III.</p>
+<p>Gumbel: Xₜ = x̄ + Kₜs, dengan Kₜ = (yₜ − ȳₙ) ÷ Sₙ; ȳₙ dan Sₙ ialah konstanta tabel bergantung ukuran sampel n. Log-Pearson III: log₁₀Xₜ = Ȳ + KₚSᵧ; Kₚ diperoleh dari tabel/fungsi sesuai Cₛ dan peluang. Syarat T &gt; 1, n ≥ 2, s &gt; 0, serta syarat domain logaritma X &gt; 0. Langkah: 1) susun maksimum tahunan; 2) hitung statistik dan faktor; 3) transformasikan balik Xₜ = 10^(log₁₀Xₜ) untuk Log-Pearson III.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh Gumbel, n cukup besar: x̄ = 80 mm, s = 15 mm, T = 10 tahun, yₜ = −ln[−ln(0,9)] = 2,250. Gunakan konstanta pendekatan ȳₙ = 0,577 dan Sₙ = 1,283: Kₜ = (2,250 − 0,577) ÷ 1,283 = 1,304; X₁₀ = 80 + (1,304 × 15) = 99,6 mm. T &gt; 1 dan s positif; nilai di atas rerata wajar untuk kuantil 10 tahunan, tetapi pekerjaan resmi perlu konstanta tabel sesuai n. Latihan: x̄ = 70 mm, s = 12 mm, Kₜ = 1,20; hitung Xₜ.</p>
 <h4>Batas Cakupan</h4>
@@ -848,7 +848,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kirpich SI: tc = 0,0195 × L^0,77 × S^−0,385, L dalam m dan tc dalam menit, untuk daerah kecil-curam sesuai kalibrasi asal. Kerby-Hathaway: tc = 1,44 × (L × nₖ ÷ √S)^0,467 menit; satuan dan rentang nₖ mengikuti pedoman. Syarat kedua rumus: L &gt; 0, S &gt; 0, √S ≥ 0; pangkat negatif memerlukan S &gt; 0. Langkah: 1. Ukur L dan H, hitung S. 2. Pilih rumus sesuai kondisi. 3. Hitung tc dan bandingkan dengan jumlah waktu segmen.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Lintasan curam: L = 300 m, H = 6 m, sehingga S = 6 ÷ 300 = 0,020. Kirpich: tc = 0,0195 × 300^0,77 × 0,020^−0,385 ≈ 5,2 menit. L dan S positif; bandingkan hasil dengan waktu terukur dan kondisi nyata. Latihan: L = 500 m, H = 5 m; hitung tc Kirpich dan nyatakan apakah syarat S terpenuhi.</p>
+<p>Lintasan curam: L = 300 m, H = 6 m, sehingga S = 6 ÷ 300 = 0,020. Kirpich: tc = 0,0195 × 300^0,77 × 0,020^−0,385 ≈ 7,1 menit. L dan S positif; bandingkan hasil dengan waktu terukur dan kondisi nyata. Latihan: L = 500 m, H = 5 m; hitung tc Kirpich dan nyatakan apakah syarat S terpenuhi.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini tidak menetapkan hujan, debit puncak, atau kapasitas; pembebanan dan pemodelan jaringan memerlukan analisis tersendiri.</p>
 <h4>Keterkaitan</h4>
@@ -911,7 +911,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kontinuitas lokal: ∂A/∂t + ∂Q/∂x = qₗ, dengan qₗ aliran lateral per satuan panjang dalam m²/s. Tanpa aliran lateral dan pada kondisi tetap, Q konstan sepanjang x. Langkah pemeriksaan: 1) tentukan perubahan data selama pengamatan; 2) bandingkan kedalaman beberapa penampang; 3) kedalaman hampir konstan menunjukkan aliran seragam, sedangkan perubahan gradual atau tajam memerlukan analisis berubah lambat atau cepat. Gunakan profil dan kondisi batas, bukan satu pengukuran.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran prismatik tanpa aliran lateral memiliki debit 0,80 m³/s dan kedalaman 0,60 m di tiga penampang berjarak 20 m, selama 10 menit. Jika kedalaman dan debit tidak berubah dalam ketelitian alat, klasifikasi awalnya tetap dan mendekati seragam. Syarat domain: Q positif dan A lebih dari nol; tanpa luas penampang dan toleransi alat, V tidak dapat dihitung dan keseragaman tidak dapat dibuktikan kuantitatif. Latihan: debit 1,2 m³/s tetap, tetapi kedalaman berubah dari 0,45 m menjadi 0,80 m dalam 5 m di hilir ambang. Klasifikasikan perubahan dan sebutkan data tambahan yang diperlukan.</p>
+<p>Saluran prismatik segiempat lebar b = 1,60 m tanpa aliran lateral memiliki debit Q = 0,80 m³/s dan kedalaman y = 0,60 m konstan di tiga penampang berjarak 20 m selama 10 menit. Diperoleh A = 1,60 × 0,60 = 0,96 m² dan V = 0,80 ÷ 0,96 = 0,83 m/s di ketiga titik. Syarat domain Q &gt; 0 dan A &gt; 0 terpenuhi; karena y dan V konstan terhadap waktu serta jarak, alirannya diklasifikasikan sebagai aliran tetap seragam. Latihan: debit 1,2 m³/s tetap, tetapi kedalaman berubah dari 0,45 m menjadi 0,80 m dalam 5 m di hilir ambang. Klasifikasikan perubahan dan sebutkan data tambahan yang diperlukan.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini membatasi klasifikasi konseptual; profil muka air, loncatan hidraulik, dan rancangan ambang memerlukan kajian tersendiri.</p>
 <h4>Keterkaitan</h4>
@@ -1041,7 +1041,7 @@
 <h4>Poin bahasan</h4><ul><li>Lampiran I mencantumkan Chézy, Manning, dan Strickler; sesuaikan rumus, kekasaran, serta satuan.</li><li>Aliran seragam: S = S₀; kesetaraan tidak otomatis berlaku pada aliran berubah, balik, atau dekat bangunan.</li><li><strong>Sumber:</strong> Kementerian Pekerjaan Umum RI (2014), <em>Peraturan Menteri PU Nomor 12/PRT/M/2014 tentang Penyelenggaraan Sistem Drainase Perkotaan</em>, Lampiran I, Kriteria Hidrolika, tanpa ISBN; Chow, V. T. (1959), <em>Open-Channel Hydraulics</em>, bagian aliran seragam, ISBN 978-0-07-085906-7.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Q = debit (m³/s), V = kecepatan rata-rata (m/s), A = luas basah (m²), P = keliling basah (m), R = jari-jari hidraulik (m), S = kemiringan energi (m/m, tak berdimensi), n = koefisien Manning (s/m¹ᐟ³), C = koefisien Chézy (m¹ᐟ²/s). Q = AV; R = A/P.</p>
 <h4>Rumus &amp; prosedur</h4><p>Manning SI: V = (1/n)R²ᐟ³S¹ᐟ²; Q = (A/n)R²ᐟ³S¹ᐟ². Chézy: V = C√(RS); Q = AC√(RS). Kesetaraan SI: C = R¹ᐟ⁶/n; C bukan konstanta universal. Domain: A, P, R, n, C, S positif. Langkah: 1) hitung A dan P pada muka air rencana; 2) hitung R dan pilih S garis energi; 3) hitung V dan Q, bandingkan Q dengan debit rencana, periksa batas kecepatan.</p>
-<h4>Contoh &amp; latihan</h4><p>Persegi panjang: lebar 1,20 m, kedalaman 0,80 m, n = 0,015, S = 0,001. A = 1,20 × 0,80 = 0,96 m²; P = 1,20 + 2(0,80) = 2,80 m; R = 0,96/2,80 = 0,343 m. V = (1/0,015)(0,343)²ᐟ³(0,001)¹ᐟ² = 0,878 m/s; Q = 0,96 × 0,878 = 0,843 m³/s. Domain terpenuhi: A, P, R, n, S positif. Latihan: hitung Q untuk A = 1,50 m², R = 0,40 m, n = 0,017, S = 0,0008.</p>
+<h4>Contoh &amp; latihan</h4><p>Persegi panjang: lebar 1,20 m, kedalaman 0,80 m, n = 0,015, S = 0,001. A = 1,20 × 0,80 = 0,96 m²; P = 1,20 + 2(0,80) = 2,80 m; R = 0,96/2,80 = 0,343 m. V = (1/0,015)(0,343)²ᐟ³(0,001)¹ᐟ² = 1,033 m/s; Q = 0,96 × 1,033 = 0,992 m³/s. Domain terpenuhi: A, P, R, n, S positif. Latihan: hitung Q untuk A = 1,50 m², R = 0,40 m, n = 0,017, S = 0,0008.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan terbatas pada aliran seragam, bukan debit banjir rencana, inlet, atau desain jaringan lengkap.</p>
 <h4>Keterkaitan</h4><p>Kapasitas memakai n dari B dan geometri C; hasil mendasari optimasi D serta pemeriksaan E.</p>
 </details>
@@ -1051,7 +1051,7 @@
 <h4>Poin bahasan</h4><ul><li>Beton halus umumnya bernilai n lebih kecil daripada permukaan kasar atau bersambungan menonjol.</li><li>Pasangan batu dipengaruhi ukuran dan sambungan; tanah dipengaruhi jenis, erosi, vegetasi, kelokan, serta endapan.</li><li><strong>Sumber:</strong> Kementerian Pekerjaan Umum RI (2014), <em>Peraturan Menteri PU Nomor 12/PRT/M/2014 tentang Penyelenggaraan Sistem Drainase Perkotaan</em>, Lampiran I, Kriteria Hidrolika, tanpa ISBN; Chow, V. T. (1959), <em>Open-Channel Hydraulics</em>, bagian aliran seragam dan koefisien kekasaran, ISBN 978-0-07-085906-7.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>n adalah koefisien empiris Manning untuk tahanan batas saluran, SI s/m¹ᐟ³. Kisaran orientatif: beton halus 0,012–0,015, pasangan batu 0,020–0,035, tanah 0,020–0,035; bukan ketentuan tunggal, kondisi aktual dapat di luar kisaran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Q = (A/n)R²ᐟ³S¹ᐟ²; kapasitas berbanding terbalik dengan n jika A, R, S tetap. Langkah: 1) identifikasi bahan, tekstur, sambungan, vegetasi, pemeliharaan; 2) pilih n konservatif dan catat alasan; 3) hitung kapasitas, uji n lebih kecil dan besar. Domain: n, A, R, S positif.</p>
-<h4>Contoh &amp; latihan</h4><p>A = 0,96 m², R = 0,343 m, S = 0,001. Beton rapi n = 0,013: V = (1/0,013)(0,343)²ᐟ³(0,001)¹ᐟ² = 1,013 m/s; Q = 0,972 m³/s. Sambungan kasar n = 0,015: V = 0,878 m/s; Q = 0,843 m³/s. Domain terpenuhi karena n, geometri, dan kemiringan positif. Latihan: hitung Q untuk pasangan batu, n = 0,025, A = 1,10 m², R = 0,37 m, S = 0,0012.</p>
+<h4>Contoh &amp; latihan</h4><p>A = 0,96 m², R = 0,343 m, S = 0,001. Beton rapi n = 0,013: V = (1/0,013)(0,343)²ᐟ³(0,001)¹ᐟ² = 1,192 m/s; Q = 1,144 m³/s. Sambungan kasar n = 0,015: V = 1,033 m/s; Q = 0,992 m³/s. Domain terpenuhi karena n, geometri, dan kemiringan positif. Latihan: hitung Q untuk pasangan batu, n = 0,025, A = 1,10 m², R = 0,37 m, S = 0,0012.</p>
 <h4>Batas Cakupan</h4><p>Kisaran hanya panduan awal, bukan pengganti tabel resmi, pengujian, atau evaluasi lapangan.</p>
 <h4>Keterkaitan</h4><p>n digunakan untuk kapasitas A dan bentuk C–D; kekasaran memengaruhi kecepatan yang diperiksa di E.</p>
 </details>
@@ -1071,7 +1071,7 @@
 <h4>Poin bahasan</h4><ul><li>Untuk A, n, S tetap, R = A/P; keliling basah minimum memaksimalkan kapasitas Manning.</li><li>Trapesium optimum: T/2 = y√(1 + z²); untuk z tertentu, b = 2y(√(1 + z²) − z).</li><li><strong>Sumber:</strong> Chow, V. T. (1959), <em>Open-Channel Hydraulics</em>, bagian aliran seragam dan penampang paling ekonomis, ISBN 978-0-07-085906-7; Mays, L. W. (Ed.) (2001), <em>Stormwater Collection Systems Design Handbook</em>, Bab 3, “Hydraulics of Open-Channel Flow” §§3.1–3.7, ISBN 978-0-07-135471-4.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Penampang paling ekonomis memiliki keliling basah minimum untuk luas tertentu atau kapasitas maksimum untuk luas, n, S tertentu. Pada trapesium b, y, z seperti C; optimum bukan biaya siklus hidup minimum.</p>
 <h4>Rumus &amp; prosedur</h4><p>Trapesium optimum pada z tertentu: b = 2y(√(1 + z²) − z), A = y²(2√(1 + z²) − z), P = 2y(2√(1 + z²) − z), R = y/2. Persegi panjang optimum: b = 2y dan R = y/2. Langkah: 1) tetapkan z yang dapat dibangun dan debit rencana; 2) gunakan Manning dan hubungan optimum mencari y, lalu b, A, P, Q; 3) verifikasi ruang, kecepatan, jagaan, kestabilan. Domain: radikan 1 + z² tidak negatif; secara fisik z, y, n, S positif dan b tidak negatif.</p>
-<h4>Contoh &amp; latihan</h4><p>Trapesium optimum z = 1, b = 2,00 m, n = 0,015, S = 0,001. Dari b = 2y(√2 − 1), y = 2,00/[2(1,4142 − 1)] = 2,414 m. A = y(b + zy) = 2,414(2,00 + 2,414) = 10,657 m²; R = y/2 = 1,207 m. V = (1/0,015)(1,207)²ᐟ³(0,001)¹ᐟ² = 1,90 m/s; Q = 10,657 × 1,90 = 20,2 m³/s. Domain terpenuhi: y, b, R, n, S positif; radikan 2 positif. Latihan: z = 1,5, y = 1,20 m, n = 0,020, S = 0,0009; hitung b optimum dan Q.</p>
+<h4>Contoh &amp; latihan</h4><p>Trapesium optimum z = 1, b = 2,00 m, n = 0,015, S = 0,001. Dari b = 2y(√2 − 1), y = 2,00/[2(1,4142 − 1)] = 2,414 m. A = y(b + zy) = 2,414(2,00 + 2,414) = 10,657 m²; R = y/2 = 1,207 m. V = (1/0,015)(1,207)²ᐟ³(0,001)¹ᐟ² = 2,39 m/s; Q = 10,657 × 2,39 = 25,5 m³/s. Domain terpenuhi: y, b, R, n, S positif; radikan 2 positif. Latihan: z = 1,5, y = 1,20 m, n = 0,020, S = 0,0009; hitung b optimum dan Q.</p>
 <h4>Batas Cakupan</h4><p>Optimasi hanya membandingkan efisiensi hidraulik penampang ideal, bukan biaya, lahan, struktur, atau keterbangunan.</p>
 <h4>Keterkaitan</h4><p>Optimasi memakai geometri C, kapasitas A, dan n dari B; tambahkan jagaan serta pemeriksaan E.</p>
 </details>
@@ -1081,7 +1081,7 @@
 <h4>Poin bahasan</h4><ul><li>Jagaan adalah jarak muka air rencana ke puncak dinding atau tepi, bukan kedalaman aliran.</li><li>S memengaruhi V dan Q; kemiringan minimum juga bergantung endapan, material, kecepatan, hilir, dan ketentuan teknis.</li><li><strong>Sumber:</strong> Kementerian Pekerjaan Umum RI (2014), <em>Peraturan Menteri PU Nomor 12/PRT/M/2014 tentang Penyelenggaraan Sistem Drainase Perkotaan</em>, Lampiran I, Kriteria Hidrolika dan Operasi &amp; Pemeliharaan, tanpa ISBN; Chow, V. T. (1959), <em>Open-Channel Hydraulics</em>, bagian aliran seragam, ISBN 978-0-07-085906-7.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>y = kedalaman aliran rencana (m), f = tinggi jagaan (m), H = kedalaman total sampai puncak (m), S₀ = kemiringan memanjang dasar (m/m). Saluran tanpa tekanan: H = y + f; f memberi ruang terhadap gelombang, ketidakpastian debit, dan kenaikan muka air.</p>
 <h4>Rumus &amp; prosedur</h4><p>f = H − y, dengan f positif; kapasitas memakai y, bukan H. Untuk A, R, n, Q diketahui, Manning memberi S = [Qn/(A R²ᐟ³)]². Langkah: 1) tentukan debit dan kedalaman yang memenuhi kapasitas; 2) pilih f menurut standar dan lokasi, lalu H = y + f; 3) hitung S, cek kecepatan, endapan/gerusan, elevasi hilir, keterbangunan. Domain: A, R, n, Q positif; penyebut A R²ᐟ³ tidak nol. S hasil hitungan bukan pengganti batas kemiringan proyek.</p>
-<h4>Contoh &amp; latihan</h4><p>Q = 1,00 m³/s, A = 1,20 m², R = 0,40 m, n = 0,015: S = [1,00 × 0,015/(1,20 × 0,40²ᐟ³)]² = 0,000526, atau sekitar 0,053%. Jika y = 0,80 m dan kriteria proyek menetapkan f = 0,20 m, H = 0,80 + 0,20 = 1,00 m. Domain terpenuhi: Q, A, R, n positif, penyebut tidak nol, S positif. f adalah asumsi contoh, bukan angka baku peraturan. Latihan: Q = 0,75 m³/s, A = 0,90 m², R = 0,32 m, n = 0,017; hitung S. Jika y = 0,70 m dan f proyek = 0,25 m, tentukan H.</p>
+<h4>Contoh &amp; latihan</h4><p>Q = 1,00 m³/s, A = 1,20 m², R = 0,40 m, n = 0,015: S = [1,00 × 0,015/(1,20 × 0,40²ᐟ³)]² = 0,000530, atau sekitar 0,053%. Jika y = 0,80 m dan kriteria proyek menetapkan f = 0,20 m, H = 0,80 + 0,20 = 1,00 m. Domain terpenuhi: Q, A, R, n positif, penyebut tidak nol, S positif. f adalah asumsi contoh, bukan angka baku peraturan. Latihan: Q = 0,75 m³/s, A = 0,90 m², R = 0,32 m, n = 0,017; hitung S. Jika y = 0,70 m dan f proyek = 0,25 m, tentukan H.</p>
 <h4>Batas Cakupan</h4><p>Tidak ada nilai jagaan atau kemiringan minimum universal; keputusan bergantung standar, lokasi, dan fungsi.</p>
 <h4>Keterkaitan</h4><p>y berasal dari geometri C atau optimasi D; Q dan V dari A, dengan n dari B.</p>
 </details>
@@ -1091,7 +1091,7 @@
 <h4>Poin bahasan</h4><ul><li>Identifikasi saluran utama, bantaran, elevasi limpasan, geometri, serta keliling basah tiap subseksi.</li><li>Hitung konveyans subseksi dengan n masing-masing, jumlahkan pada kemiringan energi sama, lalu periksa jagaan.</li><li><strong>Sumber:</strong> Chow, V. T. (1959). <em>Open-Channel Hydraulics</em>. New York: McGraw-Hill. Bagian tentang aliran seragam dan aliran berubah lambat; ISBN 978-0-07-085906-7. Mays, L. W. (Ed.) (2001). <em>Stormwater Collection Systems Design Handbook</em>. New York: McGraw-Hill. Bab 3, “Hydraulics of Open-Channel Flow,” §3.1–3.7; ISBN 978-0-07-135471-4.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Saluran majemuk terdiri atas saluran utama dan bantaran luapan yang teraliri saat muka air melampaui tepi utama. Subseksi i: Aᵢ = luas aliran (m²), Pᵢ = keliling basah (m), Rᵢ = Aᵢ/Pᵢ (m), nᵢ = kekasaran Manning (s·m⁻¹ᐟ³), Kᵢ = konveyans (m³/s), S = kemiringan energi (m/m), Q = debit total (m³/s). Batas imajiner bukan keliling basah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Setiap subseksi: Kᵢ = (1/nᵢ)AᵢRᵢ^(2/3); Q = (ΣKᵢ)√S. Berlaku untuk aliran seragam atau pendekatan dengan satu kemiringan energi bersama; gunakan SI konsisten dan n dalam s·m⁻¹ᐟ³. Langkah: 1) tetapkan muka air, geometri, subseksi, n; 2) hitung Aᵢ, Pᵢ, Rᵢ, Kᵢ tiap subseksi terbasahi; 3) jumlahkan Kᵢ, hitung Q, bandingkan debit rencana, periksa jagaan terpisah. Pertukaran momentum dan aliran tak seragam mungkin memerlukan analisis lanjut.</p>
-<h4>Contoh &amp; latihan</h4><p>Saluran utama persegi panjang: lebar dasar 4 m, kedalaman 1 m sampai elevasi bantaran; dua bantaran masing-masing lebar 3 m dan kedalaman aliran 0,5 m. n utama = 0,030, n bantaran = 0,050, S = 0,001. Utama: A₁ = 4 × 1 = 4 m², P₁ = 4 + 2(1) = 6 m, R₁ = 4/6 = 0,667 m, K₁ = (1/0,030) × 4 × 0,667^(2/3) ≈ 101,8 m³/s. (Koreksi numerik: 0,667^(2/3) ≈ 0,763, sehingga K₁ ≈ 101,7 m³/s.) Tiap bantaran: A₂ = 3 × 0,5 = 1,5 m², P₂ = 3 + 0,5 = 3,5 m, R₂ = 1,5/3,5 = 0,429 m, K₂ = (1/0,050) × 1,5 × 0,429^(2/3) ≈ 17,1 m³/s. ΣKᵢ ≈ 101,7 + 2(17,1) = 135,9 m³/s; Q ≈ 135,9√0,001 = 4,30 m³/s. Asumsi: geometri terbasahi, bantaran teraliri 0,5 m, kemiringan energi bersama 0,001 m/m; kapasitas pendekatan, bukan pemeriksaan lengkap aliran tak seragam. Latihan: hitung debit untuk geometri sama jika n bantaran = 0,040 dan S = 0,0008; nyatakan dalam m³/s.</p>
+<h4>Contoh &amp; latihan</h4><p>Saluran utama persegi panjang: lebar dasar 4 m, kedalaman 1 m sampai elevasi bantaran; dua bantaran masing-masing lebar 3 m dan kedalaman aliran 0,5 m. n utama = 0,030, n bantaran = 0,050, S = 0,001. Utama: A₁ = 4 × 1 = 4 m², P₁ = 4 + 2(1) = 6 m, R₁ = 4/6 = 0,667 m, K₁ = (1/0,030) × 4 × 0,667^(2/3) ≈ 101,7 m³/s. Tiap bantaran: A₂ = 3 × 0,5 = 1,5 m², P₂ = 3 + 0,5 = 3,5 m, R₂ = 1,5/3,5 = 0,429 m, K₂ = (1/0,050) × 1,5 × 0,429^(2/3) ≈ 17,1 m³/s. ΣKᵢ ≈ 101,7 + 2(17,1) = 135,9 m³/s; Q ≈ 135,9√0,001 = 4,30 m³/s. Asumsi: geometri terbasahi, bantaran teraliri 0,5 m, kemiringan energi bersama 0,001 m/m; kapasitas pendekatan, bukan pemeriksaan lengkap aliran tak seragam. Latihan: hitung debit untuk geometri sama jika n bantaran = 0,040 dan S = 0,0008; nyatakan dalam m³/s.</p>
 <h4>Batas Cakupan</h4><p>Konveyans Manning mengestimasi kapasitas, bukan debit banjir rencana, pemodelan dua dimensi, tanggul, atau analisis rinci transisi dan struktur.</p>
 <h4>Keterkaitan</h4><p>Subbab menerapkan kemiringan dan jagaan E pada penampang berbantaran; muka air rencana tetap memperhatikan jagaan.</p>
 </details>
@@ -1126,7 +1126,7 @@
 <p>Untuk aliran seragam, persamaan Manning: V = (1/n) × R^(2/3) × S^(1/2), dengan n koefisien kekasaran Manning dan S kemiringan garis energi, tak berdimensi. Debit Q = V × A. Langkah: 1) tetapkan debit operasi dan geometri basah; 2) hitung R dan V, lalu bandingkan V dengan Vsc berdasarkan data atau standar proyek; 3) jika tidak memenuhi, evaluasi sedimen, pengendapan, desain, atau pemeliharaan. Manning memerlukan n lebih dari nol, R lebih dari nol, dan S tidak negatif; aliran seragam harus dibenarkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran beton pada debit rendah mempunyai A = 0,30 m², P = 1,10 m, n = 0,015, dan S = 0,001. R = 0,30/1,10 = 0,273 m; V = (1/0,015) × 0,273^(2/3) × 0,001^(1/2) ≈ 0,45 m/s; Q ≈ 0,45 × 0,30 = 0,135 m³/s. Domain terpenuhi: n dan R positif, S positif. Jika kriteria proyek 0,60 m/s, hasil belum memenuhi; nilai itu bukan batas universal. Latihan: hitung V untuk A = 0,24 m², P = 0,90 m, n = 0,014, dan S = 0,002, lalu bandingkan dengan kriteria proyek 0,50 m/s.</p>
+<p>Saluran beton pada debit rendah mempunyai A = 0,30 m², P = 1,10 m, n = 0,015, dan S = 0,0003. R = 0,30/1,10 = 0,273 m; V = (1/0,015) × 0,273^(2/3) × 0,0003^(1/2) ≈ 0,486 m/s; Q ≈ 0,486 × 0,30 = 0,146 m³/s. Domain terpenuhi: n dan R positif, S positif. Jika kriteria proyek 0,60 m/s, hasil belum memenuhi; nilai itu bukan batas universal. Latihan: hitung V untuk A = 0,24 m², P = 0,90 m, n = 0,014, dan S = 0,002, lalu bandingkan dengan kriteria proyek 0,50 m/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan terbatas pada pengangkutan sedimen, bukan desain pengurasan atau pemeliharaan rinci; topik terkait mengikuti pembagian Buku 17–21.</p>
@@ -1160,7 +1160,7 @@
 <p>Untuk aliran seragam, V = (1/n) × R^(2/3) × S^(1/2), dan τ = γ × R × S. Langkah: 1) tetapkan geometri, debit, kekasaran, serta material; 2) hitung V dan τ pada kondisi pengendali; 3) bandingkan dengan Vizin dan kriteria material, lalu periksa sambungan serta transisi. Manning mensyaratkan n lebih dari nol, R lebih dari nol, dan S tidak negatif; persamaan τ merupakan pendekatan aliran seragam, bukan pemeriksaan gaya lokal lengkap.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran berlapis beton memiliki A = 0,80 m², P = 2,00 m, n = 0,015, dan S = 0,004. R = 0,80/2,00 = 0,40 m; V = (1/0,015) × 0,40^(2/3) × 0,004^(1/2) ≈ 1,33 m/s. Bila dokumen proyek menetapkan Vizin = 2,0 m/s, V lebih kecil daripada Vizin. Untuk γ = 9.810 N/m³, τ = 9.810 × 0,40 × 0,004 ≈ 15,7 N/m². Domain terpenuhi karena n dan R positif serta S positif; tegangan harus dibandingkan dengan kriteria sesuai, bukan angka kecepatan semata. Latihan: hitung V untuk R = 0,35 m, n = 0,014, dan S = 0,006, lalu bandingkan dengan Vizin proyek 1,8 m/s.</p>
+<p>Saluran berlapis beton memiliki A = 0,80 m², P = 2,00 m, n = 0,015, dan S = 0,004. R = 0,80/2,00 = 0,40 m; V = (1/0,015) × 0,40^(2/3) × 0,004^(1/2) ≈ 2,29 m/s. Bila dokumen proyek menetapkan Vizin = 2,0 m/s, hasil V melampaui Vizin sehingga kemiringan perlu diturunkan atau pelapis diperkuat. Untuk γ = 9.810 N/m³, τ = 9.810 × 0,40 × 0,004 ≈ 15,7 N/m². Domain terpenuhi karena n dan R positif serta S positif; tegangan harus dibandingkan dengan kriteria sesuai, bukan angka kecepatan semata. Latihan: hitung V untuk R = 0,35 m, n = 0,014, dan S = 0,006, lalu bandingkan dengan Vizin proyek 1,8 m/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan tidak menentukan mutu produksi atau penulangan pelapis; spesifikasi struktur mengikuti pembagian Buku 17–21.</p>
@@ -1354,7 +1354,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Q = (Q/Q₀)Q₀ dan V = (V/V₀)V₀. Tentukan y/D pada sumbu grafik, baca rasio terkait dengan interpolasi bila perlu, lalu kalikan dengan nilai kondisi penuh. Pastikan Q₀ dan V₀ berasal dari D, n, S, dan sistem satuan yang sama; domain grafik umumnya 0 ≤ y/D ≤ 1. Periksa hasil dengan persamaan Manning.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan grafik yang dipakai memberi Q/Q₀ = 0,90 pada y/D = 0,70; untuk Q₀ = 0,120 m³/s, Q = 0,90 × 0,120 = 0,108 m³/s. Rasio kedalaman 0,70 berada dalam domain 0–1; angka grafik wajib dicocokkan dengan edisi sumber dan dihitung ulang secara hidraulik. Latihan: bila V₀ = 1,20 m/s dan V/V₀ = 1,08, tentukan V.</p>
+  <p>Pada kurva Manning untuk y/D = 0,70 diperoleh Q/Q₀ ≈ 0,84; untuk Q₀ = 0,120 m³/s, Q ≈ 0,84 × 0,120 = 0,101 m³/s. Rasio kedalaman 0,70 berada dalam domain 0–1; angka grafik wajib dicocokkan dengan edisi sumber dan dihitung ulang secara hidraulik. Latihan: bila V₀ = 1,20 m/s dan V/V₀ = 1,08, tentukan V.</p>
   <h4>Batas Cakupan</h4>
   <p>Grafik tidak menetapkan debit rencana, diameter minimum, atau kriteria penerimaan; penetapan memerlukan data, standar, dan materi Buku 17–21.</p>
   <h4>Keterkaitan</h4>
@@ -1410,7 +1410,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pipa penuh, Q₀ = (πD²/4)(D/4)^(2/3)S^(1/2)/n dan V₀ = Q₀/(πD²/4). Selesaikan Q₀ ≥ Qᵣ untuk kandidat D atau S, dengan n &gt; 0, D &gt; 0, dan S ≥ 0; radikan S tidak negatif. Langkah: tetapkan Qᵣ dan n, uji ukuran komersial serta kemiringan, lalu verifikasi kondisi sebagian penuh, kecepatan, elevasi, dan batas minimum setempat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Qᵣ = 0,10 m³/s, n = 0,013, dan S = 0,003, uji D = 0,40 m: A₀ = π(0,40)²/4 = 0,1257 m²; R₀ = 0,10 m; Q₀ = 0,1257(0,10)^(2/3)(0,003)^(1/2)/0,013 = 0,120 m³/s. Karena Q₀ &gt; Qᵣ dan domain positif terpenuhi, kandidat lolos kapasitas penuh awal, tetapi tetap harus lolos kriteria lokal. Latihan: uji D = 0,35 m pada debit dan kemiringan sama.</p>
+  <p>Untuk Qᵣ = 0,10 m³/s, n = 0,013, dan S = 0,003, uji D = 0,40 m: A₀ = π(0,40)²/4 = 0,1257 m²; R₀ = 0,10 m; Q₀ = 0,1257(0,10)^(2/3)(0,003)^(1/2)/0,013 = 0,114 m³/s. Karena Q₀ &gt; Qᵣ dan domain positif terpenuhi, kandidat lolos kapasitas penuh awal, tetapi tetap harus lolos kriteria lokal. Latihan: uji D = 0,35 m pada debit dan kemiringan sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Contoh tidak menetapkan diameter minimum nasional atau kemiringan wajib; periksa ketentuan proyek, profil elevasi, sedimentasi, kapasitas hilir, dan Buku 17–21.</p>
   <h4>Keterkaitan</h4>
@@ -1446,11 +1446,11 @@
 <p>Q ialah debit talang (m³/s), n koefisien Manning (s/m⅓), S₀ kemiringan memanjang (m/m), Sₓ kemiringan melintang (m/m), T lebar aliran (m), dan y kedalaman maksimum tepi (m). Talang segitiga ideal memiliki y = SₓT.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Persamaan Manning modifikasi talang segitiga: Q = (1/n) × [0,5SₓT²] × [SₓT/(2√(1+Sₓ²))]⅔ × √S₀. Domain: n, S₀, Sₓ, T positif; radikan 1+Sₓ² positif; satuan konsisten.</p>
+<p>Persamaan Manning modifikasi Izzard/HEC-22 untuk talang segitiga (asumsi Sₓ kecil): Q = (0,376 ÷ n) × Sₓ^(5/3) × S₀^(1/2) × T^(8/3). Domain: n, S₀, Sₓ, T positif; satuan SI konsisten.</p>
 <p>Langkah: 1) hitung debit masuk; 2) masukkan parameter dan iterasikan T; 3) hitung y = SₓT dan bandingkan T dengan batas genangan. Persamaan mengasumsikan aliran seragam dan penampang representatif.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Q = 0,020 m³/s, n = 0,016, S₀ = 0,005, dan Sₓ = 0,03, diperoleh T ≈ 1,02 m dan y ≈ 0,031 m. Penyebut positif, radikan 1,0009; kapasitas pada T = 1,02 m sekitar 0,020 m³/s.</p>
+<p>Untuk Q = 0,020 m³/s, n = 0,016, S₀ = 0,005, dan Sₓ = 0,03, diperoleh T ≈ 1,70 m dan y = 0,03 × 1,70 = 0,051 m. Penyebut n positif dan S₀, Sₓ positif; kapasitas pada T = 1,70 m tepat sekitar 0,020 m³/s.</p>
 <p>Latihan: hitung T untuk Q = 0,030 m³/s, n = 0,015, S₀ = 0,006, dan Sₓ = 0,025; periksa kedalaman serta perubahan lebar jika kemiringan memanjang turun 20%.</p>
 
 <h4>Batas Cakupan</h4>
@@ -1594,7 +1594,7 @@
 <p>Langkah: 1) gunakan debit inlet termasuk bypass relevan; 2) pilih D dan S, periksa kapasitas, kecepatan, elevasi, dan kehilangan lokal; 3) tetapkan ukuran bak, ruang sedimen, penutup, akses, dan sambungan. Periksa garis energi serta kondisi hilir, bukan kapasitas pipa saja.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Q = 0,030 m³/s, D = 0,30 m, n = 0,013, dan S = 0,005, A = π(0,30)²/4 = 0,0707 m² dan V = 0,030/0,0707 = 0,424 m/s. Kapasitas Manning penuh sekitar 0,041 m³/s, lebih besar dari debit rencana; D dan S positif sehingga √S terdefinisi.</p>
+<p>Untuk Q = 0,030 m³/s, D = 0,30 m, n = 0,013, dan S = 0,005, A = π(0,30)²/4 = 0,0707 m² dan V = 0,030/0,0707 = 0,424 m/s. Kapasitas Manning penuh sekitar 0,068 m³/s, lebih besar dari debit rencana; D dan S positif sehingga √S terdefinisi.</p>
 <p>Latihan: pipa D = 0,25 m, n = 0,013, S = 0,004 membawa Q = 0,020 m³/s; hitung kapasitas penuh dan kecepatan, lalu nyatakan pemeriksaan elevasi atau kehilangan yang diperlukan.</p>
 
 <h4>Batas Cakupan</h4>
@@ -1802,7 +1802,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Energi tersedia secara pendekatan: Δz = hₗ + Δ(V²/2g) + Δy. Semua suku panjangnya meter; g positif. Langkah: tentukan debit dan elevasi, hitung energi serta kondisi hilir, lalu pilih geometri disipasi dan verifikasi gerusan, stabilitas, serta limpasan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Δz = 1,20 m, Vmasuk = 1,0 m/s, Vkeluar = 1,5 m/s, dan Δy = 0,10 m, hₗ = 1,20 − (1,5²−1,0²)/(2×9,81) − 0,10 = 0,164 m. Nilai positif dan semua besaran berdimensi panjang. Latihan: ulangi untuk Δz = 0,80 m dan Vkeluar = 2,0 m/s, dengan data lain sama.</p>
+<p>Untuk Δz = 1,20 m, Vmasuk = 1,0 m/s, Vkeluar = 1,5 m/s, dan Δy = 0,10 m, hₗ = 1,20 − (1,5²−1,0²)/(2×9,81) − 0,10 = 1,20 − 0,064 − 0,10 = 1,036 m. Nilai positif dan semua besaran berdimensi panjang. Latihan: ulangi untuk Δz = 0,80 m dan Vkeluar = 2,0 m/s, dengan data lain sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Contoh adalah neraca energi awal, bukan penentuan dimensi kolam olak atau analisis struktur. Detail konstruksi, geoteknik, dan pengendalian banjir dibahas pada Buku 17–21.</p>
 <h4>Keterkaitan</h4>
@@ -1952,7 +1952,7 @@
 <p>Rumus merupakan pendekatan untuk aliran bebas dengan geometri dan koefisien sesuai; H harus positif dan radikan 2g tidak negatif. Tentukan muka air dan mercu, hitung H serta L efektif, lalu verifikasi kapasitas terhadap kondisi aliran pendekat dan hilir.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ambang melintang tajam memiliki Cd = 0,62, L = 1,0 m, dan H = 0,20 m; Qw = (2/3)(0,62)(1,0)√(19,62)(0,20)³ᐟ² ≈ 0,165 m³/s. H positif dan radikan positif; latihan: hitung Qw untuk L = 1,5 m dan H = 0,15 m dengan Cd sama.</p>
+<p>Ambang melintang tajam memiliki Cd = 0,62, L = 1,0 m, dan H = 0,20 m; Qw = (2/3)(0,62)(1,0)√(19,62)(0,20)³ᐟ² ≈ 0,164 m³/s. H positif dan radikan positif; latihan: hitung Qw untuk L = 1,5 m dan H = 0,15 m dengan Cd sama.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Estimasi awal ini bukan desain akhir untuk aliran berubah sepanjang mercu, aliran tenggelam, erosi, atau struktur beton.</p>
@@ -2020,7 +2020,7 @@
 <p>Perkiraan tampungan bersih Vₛ = max(0, C P A − Vₒ); satuan harus konsisten dan P serta A tidak negatif. Tetapkan batas daerah, pilih C dan hujan rancangan, hitung Vᵢ, lalu kurangi Vₒ hanya jika kapasitas outlet dan waktunya diketahui.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Perumahan 2,0 ha menerima hujan 40 mm dengan C = 0,65; Vᵢ = 0,65×0,040×20.000 = 520 m³. Jika pelepasan terverifikasi selama kejadian 120 m³, Vₛ = 400 m³; semua masukan nonnegatif. Latihan: hitung Vₛ untuk A = 1,5 ha, P = 50 mm, C = 0,60, dan Vₒ = 100 m³.</p>
+<p>Perumahan 2,5 ha (25.000 m²) menerima hujan 45 mm dengan C = 0,60; Vᵢ = 0,60×0,045×25.000 = 675 m³. Jika pelepasan terverifikasi selama kejadian 150 m³, Vₛ = 525 m³; semua masukan nonnegatif. Latihan: hitung Vₛ untuk A = 1,5 ha, P = 50 mm, C = 0,60, dan Vₒ = 100 m³.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Metode ini tidak menangkap urutan hujan, perubahan debit, infiltrasi rinci, atau hubungan elevasi-volume, dan tidak menggantikan pemodelan hidrologi.</p>
@@ -2162,7 +2162,7 @@
 <p>Q_k = (1/n) A R_h^(2/3) S₀^(1/2); syarat n lebih dari nol, A lebih dari nol, R_h lebih dari nol, dan S₀ tidak negatif. Langkah: 1) jumlahkan debit hulu dan lokal; 2) hitung Q_k; 3) catat margin Q_k − Q_r. Pastikan asumsi aliran seragam.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk A = 0,80 m², R_h = 0,40 m, S₀ = 0,0025, dan n = 0,015, Q_k = (1/0,015)(0,80)(0,40)^(2/3)(0,0025)^(1/2) ≈ 1,02 m³/s. Semua besaran domain positif; jika Q_r = 0,90 m³/s, margin ≈ 0,12 m³/s. Latihan: hitung margin bila Q_r = 1,08 m³/s.</p>
+<p>Untuk A = 0,80 m², R_h = 0,40 m, S₀ = 0,0025, dan n = 0,015, Q_k = (1/0,015)(0,80)(0,40)^(2/3)(0,0025)^(1/2) ≈ 1,45 m³/s. Semua besaran domain positif; jika Q_r = 0,90 m³/s, margin ≈ 0,55 m³/s. Latihan: hitung margin bila Q_r = 1,08 m³/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tabel merangkum kapasitas geometri asumsi, bukan profil aliran, kehilangan energi, atau desain inlet; Buku 17–21 menyediakan analisis lanjutan.</p>
@@ -2329,7 +2329,7 @@
 <ul>
 <li>Jeda kering memungkinkan deposit menumpuk di permukaan.</li>
 <li>First flush bergantung lokasi, parameter, dan metode sampling.</li>
-<li><strong>Sumber:</strong> Butler, D., Digman, C. J., Makropoulos, C., &amp; Davies, J. W. (2018), <em>Urban Drainage</em>, edisi ke-4, Bab 2: Water quality, §2.1–2.7, ISBN 978-1-4987-5058-5; Akan, A. O., &amp; Houghtalen, R. J. (2003), <em>Urban Hydrology, Hydraulics, and Stormwater Quality: Engineering Applications and Computer Modeling</em>, Bab 1: Introduction, §1.1–1.3, ISBN 978-0-471-43158-9.</li>
+<li><strong>Sumber:</strong> Butler, D., Digman, C. J., Makropoulos, C., &amp; Davies, J. W. (2018), <em>Urban Drainage</em>, edisi ke-4, Bab 2: Water quality, §2.1–2.7, ISBN 978-1-4987-5058-5; Akan, A. O., &amp; Houghtalen, R. J. (2003), <em>Urban Hydrology, Hydraulics, and Stormwater Quality: Engineering Applications and Computer Modeling</em>, Bab 7: Stormwater Quality, ISBN 978-0-471-43158-9.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -2472,7 +2472,7 @@
 <ul>
 <li>Identifikasi tanah, parameter kuat geser, dan muka air.</li>
 <li>Periksa tekanan lateral, geser, guling, daya dukung, dan stabilitas global.</li>
-<li><strong>Sumber:</strong> Mays, L. W. (Ed.), 2001, <em>Stormwater Collection Systems Design Handbook</em>, Bab 5, §5.1–5.9, ISBN 978-0-07-135471-4; Kementerian Pekerjaan Umum RI, 2014, Peraturan Menteri PU Nomor 12/PRT/M/2014, Pasal 7 dan Lampiran I, tanpa ISBN.</li>
+<li><strong>Sumber:</strong> Butler, D., Digman, C. J., Makropoulos, C., &amp; Davies, J. W. (2018), <em>Urban Drainage</em>, edisi ke-4, Bab 6 §6.1–6.2, ISBN 978-1-4987-5058-5; Kementerian Pekerjaan Umum RI, 2014, Peraturan Menteri PU Nomor 12/PRT/M/2014, Pasal 7 dan Lampiran I, tanpa ISBN.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -2616,7 +2616,7 @@
 <ul>
 <li>Amankan utilitas, galian, dan pengaruh air tanah.</li>
 <li>Siapkan bedding, urugan berlapis, dan pemadatan terverifikasi.</li>
-<li><strong>Sumber:</strong> Badan Standardisasi Nasional, 1994, SNI 03-3424-1994 <em>Tata Cara Perencanaan Drainase Permukaan Jalan</em>, tanpa ISBN; Mays, L. W. (Ed.), 2001, <em>Stormwater Collection Systems Design Handbook</em>, Bab 5, §5.1–5.9, ISBN 978-0-07-135471-4.</li>
+<li><strong>Sumber:</strong> Kementerian Pekerjaan Umum RI, 2014, <em>Peraturan Menteri PU Nomor 12/PRT/M/2014 tentang Penyelenggaraan Sistem Drainase Perkotaan</em>, Lampiran I pelaksanaan &amp; pemeliharaan, tanpa ISBN; Mays, L. W. (Ed.), 2001, <em>Stormwater Collection Systems Design Handbook</em>, Bab 6: Design of Storm Sewers, §6.1–6.10, ISBN 978-0-07-135471-4.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
@@ -2768,7 +2768,7 @@
 <p>Aliran seragam, Manning: Q = (1/n) × A × R⅔ × S½; syarat A &gt; 0, R &gt; 0, S ≥ 0, n &gt; 0. Langkah: 1) verifikasi kerusakan; 2) hitung dan tinjau opsi; 3) desain, laksanakan, uji kekedapan, ukur hasil.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk n = 0,015, A = 1,2 m², R = 0,40 m, dan S = 0,0016: Q = (1/0,015) × 1,2 × 0,40⅔ × 0,0016½ ≈ 1,35 m³/s. Semua parameter memenuhi domain. Latihan: hitung Q untuk n = 0,013, A = 0,9 m², R = 0,30 m, S = 0,0025.</p>
+<p>Untuk n = 0,015, A = 1,2 m², R = 0,40 m, dan S = 0,0016: Q = (1/0,015) × 1,2 × 0,40⅔ × 0,0016½ ≈ 1,74 m³/s. Semua parameter memenuhi domain. Latihan: hitung Q untuk n = 0,013, A = 0,9 m², R = 0,30 m, S = 0,0025.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Subbab ini menyeleksi dan memverifikasi tindakan, bukan gambar kerja, tulangan, fondasi, atau metode konstruksi spesifik. Uji dampak perubahan kapasitas pada ruas hilir sebelum persetujuan.</p>
