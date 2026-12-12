@@ -62,7 +62,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Koreksi jarak melalui paralaks atau modulus jarak untuk mengubah m menjadi M. 2) Koreksi pemerahan jika ada debu. 3) Gunakan kalibrasi T_eff dan BC untuk memperoleh L dan R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang Altair bersuhu T_eff = 7.550 K dengan L = 10,6 L☉ = 4,058 × 10²⁷ W menghasilkan jari-jari R = √[L / (4π σ T_eff⁴)] = √[4,058 × 10²⁷ / (4π × 5,6704 × 10⁻⁸ × 7.550⁴)] = 1,26 × 10⁹ m ≈ 1,81 R☉. Latihan: Hitung jari-jari bintang dengan L = 100 L☉ dan T_eff = 5.772 K.</p>
+  <p>Contoh: Bintang Altair bersuhu T_eff = 7.550 K dengan L = 10,6 L☉ = 4,058 × 10²⁷ W menghasilkan jari-jari R = √[L / (4π σ T_eff⁴)] = √[4,058 × 10²⁷ / (4π × 5,6704 × 10⁻⁸ × 7.550⁴)] = 1,32 × 10⁹ m ≈ 1,90 R☉. Latihan: Hitung jari-jari bintang dengan L = 100 L☉ dan T_eff = 5.772 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: pemetaan hubungan makro; penurunan rinci setiap rumus dibahas pada Bab 3, 4, 14, dan 15.</p>
   <h4>Keterkaitan</h4>
@@ -256,7 +256,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan hubungan rasio fluks F(10 pc) / F(d) = (d / 10 pc)². 2) Jika d = 10 pc, maka m = M. 3) Jika d &gt; 10 pc (tanpa ekstingsi), maka m &gt; M (tampak lebih redup).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Matahari memiliki M_V = +4,83; jika diamati dari jarak 10 pc, ia tampak sebagai bintang redup yang hampir mendekati batas mata telanjang; Rigel memiliki M_V = −7,84 sehingga pada jarak 10 pc akan 10^(0,4 × (4,83 − (−7,84))) = 10^(5,068) = 117.000 kali lebih terang daripada Matahari di pita V. Latihan: Berapa kali lebih terang bintang M_V = 0,0 daripada Matahari (M_V = +4,83) di pita V?</p>
+  <p>Contoh: Matahari memiliki M_V = +4,83; jika diamati dari jarak 10 pc, ia tampak sebagai bintang redup yang hampir mendekati batas mata telanjang; Rigel memiliki M_V = −6,98 sehingga pada jarak 10 pc akan 10^(0,4 × (4,83 − (−6,98))) = 10^(4,724) = 53.000 kali lebih terang daripada Matahari di pita V. Latihan: Berapa kali lebih terang bintang M_V = 0,0 daripada Matahari (M_V = +4,83) di pita V?</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mendefinisikan M dan perbandingannya; perhitungan jarak dibahas pada Subbab 3.B dan 3.D.</p>
   <h4>Keterkaitan</h4>
@@ -415,7 +415,7 @@
   <p><strong>Catatan:</strong> Mengintegrasikan fungsi Planck ke seluruh panjang gelombang dan arah keluar untuk mendefinisikan suhu efektif T_eff bintang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendefinisikan T_eff tepat dan menggunakan persamaan L = 4π R² σ T_eff⁴.</p>
+  <p>Pembaca mampu mendefinisikan T_eff secara tepat dan menggunakan persamaan L = 4π R² σ T_eff⁴.</p>
   <h4>Poin bahasan</h4>
   <p>Fluks permukaan F_surf = σ T_eff⁴, konstanta Stefan–Boltzmann σ = 5,6704 × 10⁻⁸ W m⁻² K⁻⁴, dan luas permukaan bola 4π R².</p>
   <h4>Definisi &amp; notasi</h4>
@@ -481,7 +481,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Efek blanketing garis (line blanketing) adalah pemblokiran sebagian fluks radiasi oleh ribuan garis serapan atom/molekul di λ pendek, yang mendistribusikan ulang energi ke panjang gelombang lebih panjang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan spektrum kontinu teramati ke kurva Planck pada T_eff sama. 2) Identifikasi panjang gelombang batas serapan (misal 364,6 nm untuk Balmer). 3) Gunakan garis spektrum spesifik (Bab 6–9) sebagai indikator suhu lebih presisi.</p>
+  <p>1) Bandingkan spektrum kontinu teramati ke kurva Planck pada T_eff yang sama. 2) Identifikasi panjang gelombang batas serapan (misal 364,6 nm untuk Balmer). 3) Gunakan garis spektrum spesifik (Bab 6–9) sebagai indikator suhu lebih presisi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada bintang kelas M dengan T_eff = 3.200 K, pita molekul TiO menyerap sebagian besar cahaya di pita visual V (500–600 nm), membuat B−V menjenuh di ~+1,5 hingga +1,8 mag meskipun suhu turun dari 3.800 K ke 2.800 K. Latihan: Mengapa warna B−V menjadi kurang peka guna membedakan subkelas bintang M dingin dibanding rasio pita TiO?</p>
   <h4>Batas Cakupan</h4>
@@ -550,7 +550,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan warna bebas pemerahan: (B−V)₀. 2) Terapkan rumus Ballesteros untuk rentang deret utama: T_eff = 4.600 K × [1 / (0,92(B−V)₀ + 1,7) + 1 / (0,92(B−V)₀ + 0,62)]. 3) Bandingkan dengan tabel kalibrasi tipe spektral.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk Matahari dengan (B−V)₀ = +0,65, nilai 0,92 × 0,65 = 0,598. Rumus memberi T_eff = 4.600 × [1/2,298 + 1/1,218] = 4.600 × (0,4352 + 0,8210) = 4.600 × 1,2562 = 5.778 K (sangat dekat dengan nilai 5.772 K!). Latihan: Gunakan rumus sama untuk memperkirakan T_eff bintang A0V dengan (B−V)₀ = 0,00.</p>
+  <p>Contoh: Untuk Matahari dengan (B−V)₀ = +0,65, nilai 0,92 × 0,65 = 0,598. Rumus memberi T_eff = 4.600 × [1/2,298 + 1/1,218] = 4.600 × (0,4352 + 0,8210) = 4.600 × 1,2562 = 5.778 K (sangat dekat dengan nilai 5.772 K!). Latihan: Gunakan rumus yang sama untuk memperkirakan T_eff bintang A0V dengan (B−V)₀ = 0,00.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku bagi bintang deret utama dengan metalisitas normal; koreksi metalisitas dan raksasa tidak diturunkan.</p>
   <h4>Keterkaitan</h4>
@@ -633,9 +633,9 @@
   <h4>Poin bahasan</h4>
   <p>Hukum Kirchhoff I–III, gradien suhu menurun ke luar di fotosfer, dan pembentukan garis serapan di λ resonansi atom.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Spektrum serapan terjadi ketika radiasi kontinu dari lapisan fotosfer di lebih panas melewati lapisan atmosfer luar lebih dingin, sehingga atom menyerap foton di λ tertentu.</p>
+  <p>Spektrum serapan terjadi ketika radiasi kontinu dari lapisan fotosfer di lebih panas melewati lapisan atmosfer luar yang lebih dingin, sehingga atom menyerap foton di λ tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi sumber kontinu (fotosfer di yang rapat dan panas). 2) Identifikasi lapisan penyerap (fotosfer atas lebih dingin). 3) Tentukan panjang gelombang garis serapan dari selisih tingkat energi ΔE = hc/λ.</p>
+  <p>1) Identifikasi sumber kontinu (fotosfer bagian dalam yang rapat dan panas). 2) Identifikasi lapisan penyerap (fotosfer atas lebih dingin). 3) Tentukan panjang gelombang garis serapan dari selisih tingkat energi ΔE = hc/λ.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Transisi elektron hidrogen dari tingkat n = 2 (E₂ = −3,40 eV) ke n = 3 (E₃ = −1,51 eV) menyerap foton berenergi ΔE = 1,89 eV = 3,028 × 10⁻¹⁹ J, menghasilkan garis serapan Hα pada λ = hc/ΔE = (6,626 × 10⁻³⁴ × 2,998 × 10⁸) / 3,028 × 10⁻¹⁹ = 656,1 nm (merah). Latihan: Hitung panjang gelombang garis serapan Hβ (transisi n = 2 ke n = 4, E₄ = −0,85 eV).</p>
   <h4>Batas Cakupan</h4>
@@ -824,7 +824,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Evaluasi N₂/N_tot pada kisi suhu 4.000 K, 6.000 K, 9.500 K, 15.000 K, 25.000 K. 2) Identifikasi titik balik tempat laju ionisasi mengalahkan laju kenaikan eksitasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada n_e ≈ 10²⁰ m⁻³, N₂/N_tot bernilai ~5 × 10⁻⁹ di 5.772 K (G2), memuncak ~8 × 10⁻⁶ di 9.500 K (A0), lalu turun kembali ke ~3 × 10⁻⁷ di 15.000 K (B5) dan ~2 × 10⁻⁸ di 25.000 K (B1) karena &gt;99,9% hidrogen telah kehilangan elektronnya. Latihan: Jika suatu bintang memiliki garis Balmer sangat lemah, pengamatan tambahan apa pembeda apakah ia bintang O atau bintang M?</p>
+  <p>Contoh: Pada n_e ≈ 10²⁰ m⁻³, N₂/N_tot bernilai ~5 × 10⁻⁹ di 5.772 K (G2), memuncak ~6,6 × 10⁻⁶ di 9.500 K (A0), lalu turun kembali ke ~1,2 × 10⁻⁶ di 15.000 K (B5) dan ~2,0 × 10⁻⁷ di 25.000 K (B1) karena &gt;99,9% hidrogen telah kehilangan elektronnya. Latihan: Jika suatu bintang memiliki garis Balmer sangat lemah, pengamatan tambahan apa pembeda apakah ia bintang O atau bintang M?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: mekanisme kurva puncak Balmer; profil garis dan kurva pertumbuhan (curve of growth) milik Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -1264,7 +1264,7 @@
   <p><strong>Catatan:</strong> Menetapkan Matahari sebagai bintang acuan paling terukur di seluruh astrofisika untuk menormalisasi magnitudo, warna, dan ukuran bintang kelas G2V.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memakai parameter acuan IAU Matahari (T_eff, M_V, M_bol, BC, B−V) konsisten di perhitungan kalibrasi.</p>
+  <p>Memakai parameter acuan IAU Matahari (T_eff, M_V, M_bol, BC, B−V) secara konsisten dalam perhitungan kalibrasi.</p>
   <h4>Poin bahasan</h4>
   <p>Parameter acuan Matahari: tipe G2V, T_eff = 5.772 K, (B−V)₀ = +0,65, M_V = +4,83, M_bol = +4,74, BC = −0,09 mag, dan m_V,☉ = −26,74.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1437,7 +1437,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas pembakaran hidrogen (~0,075 M☉ atau ~78 M_Jupiter) memisahkan bintang bermassa terendah (ujung M hingga L awal) dari katai coklat yang terus mendingin melintasi kelas L, T, dan Y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Amati hilangnya pita TiO dan menguatnya garis lebar K I dan pita FeH → kelas L. 2) Amati munculnya pita serapan di metana (CH₄) di inframerah dekat → kelas T. 3) Amati kemunculan amonia (NH₃) pada suhu di bawah ~500 K → kelas Y.</p>
+  <p>1) Amati hilangnya pita TiO dan menguatnya garis lebar K I dan pita FeH → kelas L. 2) Amati munculnya pita serapan metana (CH₄) di inframerah dekat → kelas T. 3) Amati kemunculan amonia (NH₃) pada suhu di bawah ~500 K → kelas Y.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah objek kelas T5 memiliki T_eff ≈ 1.000 K dan jari-jari ~R ≈ 0,10 R☉ (seukuran Jupiter). Dengan rumus Stefan–Boltzmann, luminositasnya adalah L/L☉ = (0,10)² × (1.000 / 5.772)⁴ = 0,01 × 9,00 × 10⁻⁴ = 9,0 × 10⁻⁶ L☉. Latihan: Mengapa katai coklat tidak menempati satu titik tetap di deret utama melainkan terus bergeser dari kelas M/L menuju T dan Y seiring waktu?</p>
   <h4>Batas Cakupan</h4>
@@ -1459,7 +1459,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung M_V tiap bintang dari m_V dan jarak d. 2) Bandingkan M_V Arcturus/Aldebaran (~0 hingga −0,7), Betelgeuse (~−5,8), dan Proxima Centauri (+15,6). 3) Kaitkan ke kelas luminositas III, Ia-ab, dan V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Arcturus (K1.5III, m_V = −0,05, d = 11,26 pc) memiliki modulus jarak 5 log₁₀(11,26) − 5 = +0,26 mag, sehingga M_V = −0,05 − 0,26 = −0,31 mag. Sebaliknya, Proxima Centauri (M5.5V, m_V = +11,13, d = 1,302 pc) memiliki modulus jarak 5 log₁₀(1,302) − 5 = −4,43 mag, sehingga M_V = 11,13 − (−4,43) = +15,56 mag! Selisih M_V keduanya mencapai 15,87 mag (lebih dari 2,2 juta kali lipat kecerlangan visual). Latihan: Aldebaran (K5III) memiliki m_V = +0,86 dan jarak d = 20,4 pc; hitung M_V Aldebaran dan bandingkan dengan Arcturus.</p>
+  <p>Contoh: Pollux (K0III, m_V = +1,14, d = 10,36 pc) memiliki modulus jarak 5 log₁₀(10,36) − 5 = +0,08 mag, sehingga M_V = 1,14 − 0,08 = +1,06 mag. Sebaliknya, Bintang Barnard (M4V, m_V = +9,51, d = 1,828 pc) memiliki modulus jarak 5 log₁₀(1,828) − 5 = −3,69 mag, sehingga M_V = 9,51 − (−3,69) = +13,20 mag! Selisih M_V keduanya 12,14 mag (~71.800 kali kecerlangan visual). Latihan: Antares (M1.5Iab) memiliki m_V = +0,96 pada jarak d = 170 pc (A_V ≈ 0,10); hitunglah M_V Antares.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: parameter klasik pengamatan dan klasifikasi; variabilitas semi-reguler Betelgeuse hanya dicatat sebagai rentang tipe M1–2.</p>
   <h4>Keterkaitan</h4>
@@ -1504,7 +1504,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Diagram H-R observasional (atau Color–Magnitude Diagram) memplot M_V terhadap B−V; diagram H-R teoretis memplot log₁₀(L/L☉) ke log₁₀(T_eff).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Koreksi pemerahan jika ada: (B−V)₀ = (B−V) − E(B−V) dan M_V dari m_V − μ − A_V. 2) Konversi (B−V)₀ terhadap T_eff. 3) Tambahkan BC: M_bol = M_V + BC. 4) Hitung log₁₀(L/L☉) = 0,4(4,74 − M_bol).</p>
+  <p>1) Koreksi pemerahan jika ada: (B−V)₀ = (B−V) − E(B−V) dan M_V dari m_V − μ − A_V. 2) Konversi (B−V)₀ menjadi T_eff. 3) Tambahkan BC: M_bol = M_V + BC. 4) Hitung log₁₀(L/L☉) = 0,4(4,74 − M_bol).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah bintang deret utama memiliki (B−V)₀ = +0,65, M_V = +4,83, dan BC = −0,09. Rumus warna–suhu memberi T_eff ≈ 5.778 K (log₁₀ T_eff = 3,762), dan M_bol = 4,83 − 0,09 = +4,74, sehingga log₁₀(L/L☉) = 0,4(4,74 − 4,74) = 0,00 (L = 1,00 L☉). Latihan: Ubah data bintang dengan M_V = −1,0, BC = −0,50, dan T_eff = 12.000 K menjadi koordinat (log T_eff, log(L/L☉)).</p>
   <h4>Batas Cakupan</h4>
@@ -1645,7 +1645,7 @@
   <p><strong>Catatan:</strong> Menyusun prosedur operasional baku guna menghitung jarak bintang tunggal dari data spektrum MK dan magnitudo semu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Melaksanakan seluruh tahapan perhitungan paralaks spektroskopis dan berurutan.</p>
+  <p>Melaksanakan seluruh tahapan perhitungan paralaks spektroskopis secara mandiri dan berurutan.</p>
   <h4>Poin bahasan</h4>
   <p>Lima langkah baku: (1) Tentukan tipe MK, (2) Cari M_V dan (B−V)₀ tabel kalibrasi, (3) Hitung E(B−V) dan A_V jika B−V tersedia, (4) Evaluasi modulus jarak sejati, (5) Hitung d dalam parsec.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1840,7 +1840,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kumpulkan (L/L☉, T_eff) tiap bintang. 2) Terapkan R/R☉ = (5.772 / T_eff)² √(L/L☉). 3) Urutkan dari yang terkecil hingga terbesar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (1) Sirius B: L = 0,0231 L☉, T_eff = 25.200 K → R = (5.772/25.200)² √0,0231 = 0,0080 R☉. (2) Altair: L = 10,6 L☉, T_eff = 7.550 K → R = (5.772/7.550)² √10,6 = 1,90 R☉. (3) Aldebaran: L = 325 L☉, T_eff = 3.910 K → R = (5.772/3.910)² √325 = 39,3 R☉. (4) Rigel: L = 89.500 L☉, T_eff = 12.100 K → R = (5.772/12.100)² √89.500 = 68,1 R☉. Latihan: Verifikasi jari-jari Vega (A0V) jika L = 40,1 L☉ dan T_eff = 9.602 K.</p>
+  <p>Contoh: (1) Sirius B: L = 0,0231 L☉, T_eff = 25.200 K → R = (5.772/25.200)² √0,0231 = 0,0080 R☉. (2) Sirius A: L = 25,4 L☉, T_eff = 9.940 K → R = (5.772/9.940)² √25,4 = 1,70 R☉. (3) Aldebaran: L = 325 L☉, T_eff = 3.910 K → R = (5.772/3.910)² √325 = 39,3 R☉. (4) Rigel: L = 89.500 L☉, T_eff = 12.100 K → R = (5.772/12.100)² √89.500 = 68,1 R☉. Latihan: Verifikasi jari-jari Vega (A0V) jika L = 40,1 L☉ dan T_eff = 9.602 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Memakai parameter rata-rata tanpa memasukkan ketidakpastian rotasi cepat atau peredupan tepi (limb darkening).</p>
   <h4>Keterkaitan</h4>
@@ -2030,7 +2030,7 @@
   <h4>Poin bahasan</h4>
   <p>Rigel (B8Ia, m_V = +0,13, d = 264 pc, B−V = −0,03, T_eff = 12.100 K, BC = −0,66) dan Betelgeuse (M1–2 Ia-ab, m_V ≈ +0,45, d ≈ 168 pc, B−V = +1,85, T_eff = 3.600 K, BC = −1,55).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rigel dan Betelgeuse membentangkan rentang suhu horizontal di puncak diagram H-R: Rigel mencapai luminositas ~10⁵ L☉ lewat suhu panas (12.100 K) dengan R ~ 79 R☉; Betelgeuse mencapainya lewat ukuran raksasa (~700–800 R☉) pada suhu 3.600 K.</p>
+  <p>Rigel dan Betelgeuse membentangkan rentang suhu horizontal di puncak diagram H-R: Rigel mencapai luminositas ~10⁵ L☉ lewat suhu panas (12.100 K) dengan R ~ 68 R☉; Betelgeuse mencapainya lewat ukuran raksasa (~700–800 R☉) pada suhu 3.600 K.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung M_V dari m_V dan jarak (perhatikan A_V kecil untuk Rigel dan Betelgeuse, atau nyatakan asumsi A_V ≈ 0–0,2). 2) Tambahkan BC untuk memperoleh M_bol dan L/L☉. 3) Hitung R/R☉ dan bandingkan kedua bintang.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2054,7 +2054,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung M_V dan M_bol tiap bintang. 2) Hitung L/L☉ dan R/R☉. 3) Bandingkan kerapatan fluks permukaan σ T_eff⁴ keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Proxima Centauri (d = 1,302 pc → μ = −4,427 mag) memiliki M_V = 11,13 − (−4,427) = +15,56 mag. Dengan BC = −2,35 mag (M_bol = +13,21 → L = 10^(0,4(4,74 − 13,21)) = 4,09 × 10⁻⁴ L☉) atau kalibrasi modern L = 1,55 × 10⁻³ L☉ pada T_eff = 2.992 K, diperoleh R = (5.772 / 2.992)² √(1,55 × 10⁻³) = 3,722 × 0,0394 = 0,147 R☉ (~sepertujuh Matahari). Latihan: Hitung M_V, M_bol, L/L☉, dan R/R☉ bagi Sirius B dengan m_V = +8,44, d = 2,637 pc, BC = −2,50, dan T_eff = 25.200 K.</p>
+  <p>Contoh: Proxima Centauri (d = 1,302 pc → μ = −4,427 mag) memiliki M_V = 11,13 − (−4,427) = +15,56 mag. Dengan BC = −2,95 mag, M_bol = +12,61 mag → L = 10^(0,4(4,74 − 12,61)) = 10^(−3,148) = 7,11 × 10⁻⁴ L☉. Pada T_eff = 3.050 K, diperoleh R = (5.772 / 3.050)² √(7,11 × 10⁻⁴) = 3,582 × 0,0267 = 0,095 R☉. Latihan: Hitung M_V, M_bol, L/L☉, dan R/R☉ bagi Sirius B dengan m_V = +8,44, d = 2,637 pc, BC = −2,50, dan T_eff = 25.200 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan kontribusi koreksi relativistik pergeseran merah gravitasi pada spektrum Sirius B.</p>
   <h4>Keterkaitan</h4>
@@ -2117,7 +2117,7 @@
   <h4>Poin bahasan</h4>
   <p>Cabang 1: He II ada → O; Cabang 2: He I ada tanpa He II → B; Cabang 3: Balmer dominan tanpa He I → A; Cabang 4: Balmer ≈ Ca II / Fe I → F; Cabang 5: pita G CH &amp; logam kuat → G/K; Cabang 6: pita TiO → M; diikuti cabang lebar sayap Balmer atau rasio Sr II/Fe I bagi kelas I–V.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pohon keputusan klasifikasi adalah panduan langkah-bina (if-then) berbasis kehadiran dan rasio garis spektrum kunci guna meminimalkan ambiguitas tipe MK.</p>
+  <p>Pohon keputusan klasifikasi adalah panduan aturan bercabang (if-then) berbasis kehadiran dan rasio garis spektrum kunci guna meminimalkan ambiguitas tipe MK.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa pita molekul TiO dahulu (jika dominan → langsung kelas M). 2) Jika tidak ada TiO, cek He II → O; lalu He I → B; lalu dominasi Balmer → A. 3) Di antara F, G, K, gunakan rasio Hγ / Fe I 432,5 nm dan pita G CH 430 nm. 4) Terakhir, tentukan I–V dari lebar sayap Balmer (O–A) atau Sr II 407,7 nm / Fe I 404,6 nm (F–K) atau Na I D / CaH (M).</p>
   <h4>Contoh &amp; latihan</h4>
