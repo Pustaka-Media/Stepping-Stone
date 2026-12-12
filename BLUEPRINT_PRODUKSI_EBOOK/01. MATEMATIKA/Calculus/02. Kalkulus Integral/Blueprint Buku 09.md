@@ -142,16 +142,16 @@
   <p>Pembaca mampu mengenali integran yang antiturunannya tidak dapat ditulis dengan fungsi dasar, lalu memilih tindakan yang tepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh e^{−x²} dan sin(x)/x sebagai integran tanpa antiturunan dasar</li>
+    <li>Contoh √(1 + x³) dan sin(x)/x sebagai integran tanpa antiturunan dasar</li>
     <li>Perbedaan antara tidak ada antiturunan dan antiturunan yang sulit dicari</li>
     <li>Pilihan tindakan: bentuk khusus, deret, atau nilai numerik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap fungsi kontinu memiliki antiturunan, tetapi tidak setiap antiturunan dapat ditulis dengan gabungan fungsi dasar. Pengenalan keadaan ini mencegah pembaca menghabiskan waktu pada bentuk yang memang tidak tertutup.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa apakah bentuknya termasuk keluarga dasar, lalu periksa apakah teknik yang sudah dikenal berlaku, kemudian pilih jalan lain bila keduanya gagal, misalnya e^{−x²} diserahkan ke deret.</p>
+  <p>Pertama periksa apakah bentuknya termasuk keluarga dasar, lalu periksa apakah teknik yang sudah dikenal berlaku, kemudian pilih jalan lain bila keduanya gagal, misalnya √(1 + x³) diserahkan ke deret.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: e^{−x²} mempunyai antiturunan, tetapi tidak dapat dinyatakan dengan fungsi dasar, sedangkan sin(x)/x juga demikian. Latihan: tentukan apakah x e^{x²} termasuk bentuk tertutup.</p>
+  <p>Contoh: √(1 + x³) mempunyai antiturunan pada x ≥ −1, tetapi tidak dapat dinyatakan dengan fungsi dasar, sedangkan sin(x)/x juga demikian. Latihan: tentukan apakah x√(1 + x²) termasuk bentuk tertutup.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret maupun integrasi numerik; keduanya menjadi bahan Buku 10 Bab 17 dan Buku 32.</p>
   <h4>Keterkaitan</h4>
@@ -1134,7 +1134,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi teknik umum untuk hasil bagi; pola yang dipakai di sini hanya berlaku karena pembilangnya turunan penyebut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi pratinjau Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 antiturunan tangen. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
+  <p>Subbab ini memakai Bab 6 Subbab A dan menjadi pratinjau Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 antiturunan tangen. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan hasil sebagai ln|cos x| tanpa tanda negatif, sehingga turunannya menjadi −tan x.</p>
 
@@ -1164,7 +1164,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kotangen berpangkat; bentuk itu memerlukan pengurangan pangkat pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menegaskan pola hasil bagi. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2 antiturunan kotangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
+  <p>Subbab ini memakai Subbab A dan menegaskan pola hasil bagi. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5 antiturunan kotangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar tanda kedua hasil karena menganggap tangen dan kotangen bersifat simetris sepenuhnya.</p>
 
@@ -1254,7 +1254,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi sepotong yang menyatukan dua selang; bentuk itu menjadi bahan Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 8 dan menyerahkan pembaca ke keluarga logaritma Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2 batas selang antiturunan trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §3.2.</p>
+  <p>Subbab ini menutup Bab 8 dan menyerahkan pembaca ke keluarga logaritma Bab 9. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 batas selang antiturunan trigonometri. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan ln(cos x) tanpa nilai mutlak, sehingga hasilnya tidak terdefinisi pada separuh domain.</p>
 
@@ -1351,7 +1351,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada penyebut dua faktor linear; penyebut dengan lebih dari dua faktor memerlukan pecahan parsial pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Buku 11 Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 selisih kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi pratinjau Buku 11 Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 selisih kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai bentuk arctangen pada penyebut yang dapat difaktorkan, sehingga hasilnya mengandung arctan yang tidak seharusnya muncul.</p>
 
@@ -1908,7 +1908,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik nol fungsi dalamnya, lalu buka nilai mutlak pada setiap selang, kemudian integrasikan per cabang, misalnya x² − 4 berganti tanda di x = ±2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫|x² − 4| dx dipecah menjadi x³/3 − 4x + C₁ pada x &lt; −2, −x³/3 + 4x + C₂ pada −2 ≤ x ≤ 2, dan x³/3 − 4x + C₃ pada x &gt; 2; dengan syarat sambung di x = −2 dan x = 2 (misal C₁ = 0 memberi C₂ = −32/3 dan C₃ = −64/3), sedangkan |sin x| berganti tanda di setiap kelipatan π. Latihan: tentukan titik ganti dan susun cabang antiturunan ∫|x² − 9| dx.</p>
+  <p>Contoh: ∫|x² − 4| dx dipecah menjadi x³/3 − 4x + C₁ pada x &lt; −2, −x³/3 + 4x + C₂ pada −2 ≤ x ≤ 2, dan x³/3 − 4x + C₃ pada x &gt; 2; dengan syarat sambung di x = −2 dan x = 2 (misal C₁ = 0 memberi C₂ = 32/3 dan C₃ = 64/3), sedangkan |sin x| berganti tanda di setiap kelipatan π. Latihan: tentukan titik ganti dan susun cabang antiturunan ∫|x² − 9| dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk semacam itu dibuka dari dalam ke luar.</p>
   <h4>Keterkaitan</h4>
@@ -2185,14 +2185,14 @@
   <ul>
     <li>Penjumlahan pangkat pada hasil kali bentuk sejenis</li>
     <li>Penulisan hasil dalam akar atau pangkat</li>
-    <li>Contoh ∫x√x dx dan ∫x²/√x dx</li>
+    <li>Contoh ∫x√x dx dan ∫x/∛x dx beserta syarat domainnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hasil kali pangkat dan akar dengan basis sama dapat disatukan menjadi satu pangkat. Penyatuan itu mengurangi integran menjadi satu suku sederhana.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama ubah akar menjadi pangkat, lalu jumlahkan pangkatnya, kemudian integrasikan, misalnya x√x menjadi x^{3/2}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫x√x dx = (2/5)x^{5/2} + C, dan ∫x²/√x dx = (2/5)x^{5/2} + C. Latihan: hitung ∫√x/x dx.</p>
+  <p>Contoh: ∫x√x dx = (2/5)x^{5/2} + C untuk x ≥ 0, sedangkan ∫x/∛x dx = ∫x^{2/3} dx = (3/5)x^{5/3} + C untuk x ≠ 0. Latihan: hitung ∫x²/√x dx dan catat syarat x &gt; 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas basis berbeda; bentuk seperti 2^x x² tidak dapat disatukan dengan cara ini.</p>
   <h4>Keterkaitan</h4>
@@ -2379,7 +2379,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah semua x dapat dinyatakan dengan u, lalu sederhanakan bila tidak, kemudian integrasikan, misalnya x(x + 1)⁴ ditulis dengan u − 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x(x + 1)⁴ ditulis (u − 1)u⁴ dengan u = x + 1 sehingga dapat diintegrasikan suku demi suku. Latihan: tentukan langkah pertama untuk x²(x + 2)³.</p>
+  <p>Contoh: x(x + 1)⁴ ditulis (u − 1)u⁴ dengan u = x + 1 sehingga ∫x(x + 1)⁴ dx = ∫(u⁵ − u⁴) du = (x + 1)⁶/6 − (x + 1)⁵/5 + C. Latihan: tentukan langkah pertama untuk x²(x + 2)³.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan di sini hanya menyelesaikan bentuk polinomial sederhana seperti x(x + 1)⁴ lewat (u − 1)u⁴, sedangkan hasil kali fungsi transenden seperti x sin x atau x e^x diserahkan ke integrasi parsial pada Buku 11 Bab 3.</p>
   <h4>Keterkaitan</h4>
