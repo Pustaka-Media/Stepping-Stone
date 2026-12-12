@@ -880,7 +880,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekan berpangkat lain; bentuk itu memerlukan penulisan ulang pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan turunan tangen Buku 04 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.6 antiturunan sekan dan kosekan kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
+  <p>Subbab ini memakai Subbab A dan turunan tangen Buku 04 Bab 6. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 antiturunan sekan dan kosekan kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan csc²x sebagai cot x tanpa tanda negatif, sehingga hasilnya berlawanan tanda.</p>
 
@@ -1437,14 +1437,14 @@
   <ul>
     <li>Langkah tunggal: turunkan hasil, bandingkan dengan integran</li>
     <li>Pemeriksaan konstanta yang harus hilang</li>
-    <li>Contoh pemeriksaan x³/3 + C untuk integran x²</li>
+    <li>Contoh pemeriksaan x⁴ + C untuk integran 4x³</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan balik memakai definisi antiturunan itu sendiri. Bila turunan hasil sama dengan integran di seluruh selang, hasilnya sah; bila tidak, hasilnya salah tanpa perlu diperdebatkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama turunkan hasil antiturunan, lalu sederhanakan, kemudian bandingkan dengan integran awal, misalnya x³/3 diturunkan menjadi x².</p>
+  <p>Pertama turunkan hasil antiturunan, lalu sederhanakan, kemudian bandingkan dengan integran awal, misalnya x⁴ diturunkan menjadi 4x³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: x³/3 + C lulus pemeriksaan untuk x², sedangkan x³/2 + C gagal karena turunannya 3x²/2. Latihan: periksa hasil ∫6x dx = 3x² + C.</p>
+  <p>Contoh: x⁴ + C lulus pemeriksaan untuk 4x³, sedangkan 4x⁴ + C gagal karena turunannya 16x³. Latihan: periksa hasil ∫6x dx = 3x² + C.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan melalui grafik; cara itu sudah dipakai pada Bab 1 Subbab D.</p>
   <h4>Keterkaitan</h4>
@@ -1478,7 +1478,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan otomatis dengan perangkat lunak; hal itu menjadi bahan Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 12. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.1 pemeriksaan numerik antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 12. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.1 pemeriksaan numerik antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji hanya pada bilangan bulat positif sehingga kesalahan tanda atau domain pada selang negatif terlewat.</p>
 
@@ -1555,16 +1555,16 @@
   <p>Pembaca mampu menemukan antiturunan yang hanya sah pada sebagian domain, lalu memperbaikinya dengan konstanta terpisah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh antiturunan yang gagal di satu sisi nol</li>
+    <li>Contoh antiturunan yang gagal di satu sisi titik putus</li>
     <li>Perbaikan dengan konstanta berbeda per selang</li>
-    <li>Contoh antiturunan x^{−1} pada domain terputus</li>
+    <li>Contoh antiturunan (x − 2)^{−1} pada domain terputus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan yang hanya dijalankan pada satu selang dapat meloloskan hasil yang sebenarnya tidak sah di selang lain. Antiturunan pada domain terputus memerlukan konstanta terpisah untuk setiap selang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa seluruh domain, lalu tentukan selang yang gagal, kemudian tuliskan konstanta terpisah, misalnya x^{−1} pada (−∞, 0) dan (0, ∞).</p>
+  <p>Pertama periksa seluruh domain, lalu tentukan selang yang gagal, kemudian tuliskan konstanta terpisah, misalnya (x − 2)^{−1} pada (−∞, 2) dan (2, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antiturunan 1/x yang ditulis ln x gagal pada x &lt; 0, sedangkan ln|x| lulus di kedua selang. Latihan: periksa antiturunan 1/x² pada x = −1.</p>
+  <p>Contoh: antiturunan 1/(x − 2) yang ditulis ln(x − 2) gagal pada x &lt; 2, sedangkan ln|x − 2| lulus di kedua selang. Latihan: periksa antiturunan 1/(x − 2)² pada x = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi sepotong yang menyusun dua cabang; bentuk itu menjadi bahan Bab 12.</p>
   <h4>Keterkaitan</h4>
@@ -1635,7 +1635,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan satu bentuk baku untuk seluruh buku; pilihan disesuaikan dengan pemakaian berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pedoman penulisan Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 penulisan hasil antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pedoman penulisan Bab 20. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §6.2 penulisan hasil antiturunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan pecahan dengan penyebut berbeda tanpa menyamakan penyebut, sehingga bentuknya berubah nilai.</p>
 
@@ -2086,16 +2086,16 @@
   <p>Pembaca mampu mengenali integran periodik yang antiturunannya tidak tertutup, lalu memilih bentuk lain yang sah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh sin(x²) dan cos(e^x)</li>
+    <li>Contoh sin(cos x) dan √(1 + sin²x)</li>
     <li>Perbedaan antara tidak tertutup dan tidak periodik</li>
     <li>Pilihan: deret atau nilai numerik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Periodisitas integran tidak menjamin antiturunannya dapat ditulis dengan fungsi dasar. Sebagian integran periodik hanya dapat dihampiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa apakah integran termasuk keluarga dasar, lalu periksa apakah penulisan ulang mungkin, kemudian pilih jalan lain, misalnya sin(x²) diserahkan ke deret.</p>
+  <p>Pertama periksa apakah integran termasuk keluarga dasar, lalu periksa apakah penulisan ulang mungkin, kemudian pilih jalan lain, misalnya sin(cos x) diserahkan ke deret.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(x²) periodik tetapi antiturunannya tidak tertutup, sedangkan sin(2x) tertutup. Latihan: tentukan mana yang tertutup di antara cos(x³) dan cos(3x).</p>
+  <p>Contoh: sin(cos x) periodik dengan periode 2π tetapi antiturunannya tidak tertutup, sedangkan sin(2x) tertutup. Latihan: tentukan mana yang tertutup di antara √(1 + sin²x) dan cos(3x).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat secara rinci; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -2254,7 +2254,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: x(x + 1) ditulis sebagai u² − u dengan u = x + 1, memberi ∫(u² − u) du = u³/3 − u²/2 + C = (x + 1)³/3 − (x + 1)²/2 + C (setara dengan x³/3 + x²/2 + C′ karena konstanta −1/6 terserap ke C′). Latihan: tuliskan x(x − 2) dengan peubah bantu u = x − 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas penggantian diferensial; langkah itu menjadi inti Buku 11 Bab 1.</p>
+  <p>Pembahasan hanya memakai peubah bantu geseran u = x + c (dengan du = dx) pada bentuk aljabar sederhana; substitusi linear umum u = ax + b dibahas pada Bab 15, sedangkan substitusi non-linear penuh menjadi inti Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab B dan menjadi pratinjau Bab 15. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.3 peubah bantu sederhana. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
