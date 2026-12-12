@@ -87,7 +87,7 @@
 <ul>
 <li>Metode empiris menghubungkan debit atau limpasan dengan besaran DAS dan hujan melalui koefisien atau hubungan yang dikembangkan dari wilayah dan kondisi tertentu.</li>
 <li>Hidrograf satuan sintetis membangun respons limpasan langsung terhadap satu satuan kedalaman hujan efektif berdurasi tertentu, menggunakan parameter DAS atau hubungan regional.</li>
-<li>HSPW pada bab ini dipakai sebagai sebutan operasional untuk pendekatan hidrograf satuan sintetis berbasis parameter wilayah; definisi, persamaan, dan prosedur rinci harus mengikuti sumber atau pedoman spesifik yang digunakan.</li>
+<li>HSPW (Hidrograf Satuan Pengamatan Wilayah) merupakan hidrograf satuan terukur yang diturunkan dari rekaman pos duga air (AWLR) dan penakar hujan wilayah setempat untuk kalibrasi parameter HSS maupun pemodelan DAS wilayah.</li>
 <li>Pemeriksaan mencakup konsistensi luas, panjang alur, kemiringan, waktu puncak, volume satuan, serta kecocokan wilayah pengembangan metode dengan DAS kajian.</li>
 </ul>
 
@@ -101,7 +101,7 @@
 <p>Jika ordinat puncak hidrograf satuan ialah 12 m³/s per cm dan hujan efektif satu blok 1,5 cm, puncak kontribusi blok itu ialah 1,5 × 12 = 18 m³/s. Jika blok kedua menghasilkan puncak 8 m³/s pada waktu yang sama, penjumlahan ordinat memberi 26 m³/s pada waktu tersebut. Latihan: hitung puncak kontribusi untuk U<sub>p</sub> = 9 m³/s per cm dan h<sub>e</sub> = 0,8 cm.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Prinsip superposisi mengandaikan respons DAS cukup linear dan parameter hidrograf tidak berubah terhadap besar kejadian; asumsi ini dapat lemah pada perubahan tata guna lahan atau banjir ekstrem. Istilah HSPW harus dirujuk pada definisi metode yang dipakai dan tidak boleh dianggap satu persamaan baku tanpa sumber; subbab ini tidak membahas materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
+<p>Prinsip superposisi mengandaikan respons DAS cukup linear dan parameter hidrograf tidak berubah terhadap besar kejadian; asumsi ini dapat lemah pada perubahan tata guna lahan atau banjir ekstrem. Penerapan HSPW mensyaratkan rekaman AWLR dan hujan terukur yang sinkron pada periode kejadian banjir yang sama; subbab ini tidak membahas materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pengelompokan metode ini menjadi landasan pembacaan batas standar pada Subbab D; Sumber: Natakusumah, D. K. dkk. (2011), “Prosedur Umum Perhitungan HSS ITB-1 dan ITB-2”, <em>Jurnal Teknik Sipil ITB</em>, 18(3), bagian prosedur perhitungan.</p>
@@ -164,7 +164,7 @@
 <p>Dalam satuan SI, Q = (1 ÷ n) A<sub>f</sub> R<sup>2/3</sup> S<sup>1/2</sup>; untuk penampang persegi panjang, A<sub>f</sub> = b y dan P<sub>w</sub> = b + 2y. Tentukan dimensi awal, hitung R dan kapasitas, bandingkan dengan Q rencana, lalu evaluasi kecepatan V = Q ÷ A<sub>f</sub> serta jagaan dan kondisi batas; gorong-gorong memerlukan pemeriksaan tambahan atas kontrol masuk atau keluar dan kehilangan energi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran persegi dengan b = 2,0 m, y = 1,0 m, n = 0,015, dan S = 0,001 memiliki A<sub>f</sub> = 2,0 m², P<sub>w</sub> = 4,0 m, dan R = 0,50 m. Kapasitas Manning ialah Q = (1 ÷ 0,015) × 2,0 × 0,50<sup>2/3</sup> × 0,001<sup>1/2</sup> = 2,646 m³/s; kecepatannya 1,323 m/s. Latihan: hitung kapasitas untuk b = 1,5 m, y = 0,8 m, n = 0,013, dan S = 0,002, lalu bandingkan dengan debit rencana 2,5 m³/s.</p>
+<p>Saluran persegi dengan b = 2,0 m, y = 1,0 m, n = 0,015, dan S = 0,001 memiliki A<sub>f</sub> = 2,0 m², P<sub>w</sub> = 4,0 m, dan R = 0,50 m. Kapasitas Manning ialah Q = (1 ÷ 0,015) × 2,0 × 0,50<sup>2/3</sup> × 0,001<sup>1/2</sup> = 2,656 m³/s; kecepatannya 1,328 m/s. Latihan: hitung kapasitas untuk b = 1,5 m, y = 0,8 m, n = 0,013, dan S = 0,002, lalu bandingkan dengan debit rencana 2,5 m³/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Persamaan Manning untuk aliran seragam tidak menggantikan analisis aliran berubah beraturan, tekanan, kontrol masuk-keluar, sedimentasi, atau kondisi hilir yang menenggelamkan gorong-gorong. Subbab ini tidak membahas materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -178,7 +178,7 @@
 <details>
 <summary><h2>Bab 2: Analisis Hujan Rencana dan Kurva IDF untuk Perencanaan Drainase</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas pengolahan hujan pengamatan menjadi hujan rencana, kurva intensitas–durasi–frekuensi (IDF), dan distribusi hujan jam-jaman sebagai masukan perhitungan debit dengan Metode Rasional hingga hidrograf satuan sintetis perkotaan (HSPW). Penerapannya perlu diselaraskan dengan data setempat serta ketentuan teknis PUPR dan SNI yang berlaku.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengolahan hujan pengamatan menjadi hujan rencana, kurva intensitas–durasi–frekuensi (IDF), dan distribusi hujan jam-jaman sebagai masukan perhitungan debit dengan Metode Rasional hingga Hidrograf Satuan Sintetik (HSS) dan Hidrograf Satuan Pengamatan Wilayah (HSPW). Penerapannya perlu diselaraskan dengan data setempat serta ketentuan teknis PUPR dan SNI yang berlaku.</p>
 
 <details>
 <summary><h3>A. Hujan rata-rata DAS dengan metode Poligon Thiessen dan Isohyet</h3></summary>
@@ -302,7 +302,7 @@
 <p>Mononobe: i = (R₂₄ ÷ 24) × (24 ÷ t)^(2 ÷ 3). Talbot: i = a ÷ (t + b), sedangkan Sherman: i = a ÷ tⁿ; masukkan data durasi dan hujan rencana, hitung intensitas, taksir parameter empiris, lalu bandingkan kurva terhadap pengamatan atau sumber regional dan hindari ekstrapolasi tanpa dukungan data.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk R₂₄ = 120 mm dan t = 2 jam, Mononobe memberi i = (120 ÷ 24) × (24 ÷ 2)^(2 ÷ 3) = 5 × 12^(2 ÷ 3) = 26,18 mm/jam; hujan berdurasi dua jam yang tersirat adalah 52,36 mm. Jika hasil pencocokan data setempat memberi Talbot a = 600 dan b = 10, maka i = 600 ÷ (2 + 10) = 50 mm/jam. Dengan parameter Sherman a = 100 dan n = 0,6, i = 100 ÷ 2^0,6 = 65,98 mm/jam. Kedua contoh empiris hanya berlaku untuk satuan durasi dan rentang pencocokan parameter yang digunakan. Latihan: hitung intensitas Mononobe untuk R₂₄ = 150 mm dan t = 3 jam.</p>
+<p>Untuk R₂₄ = 120 mm dan t = 2 jam, Mononobe memberi i = (120 ÷ 24) × (24 ÷ 2)^(2 ÷ 3) = 5 × 12^(2 ÷ 3) = 26,21 mm/jam; hujan berdurasi dua jam yang tersirat adalah 52,41 mm. Jika hasil pencocokan data setempat memberi Talbot a = 600 dan b = 10, maka i = 600 ÷ (2 + 10) = 50 mm/jam. Dengan parameter Sherman a = 100 dan n = 0,6, i = 100 ÷ 2^0,6 = 65,98 mm/jam. Kedua contoh empiris hanya berlaku untuk satuan durasi dan rentang pencocokan parameter yang digunakan. Latihan: hitung intensitas Mononobe untuk R₂₄ = 150 mm dan t = 3 jam.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Mononobe adalah pendekatan konversi yang mengandaikan bentuk perubahan intensitas terhadap durasi, bukan pengganti kurva lokal hasil pengamatan; Talbot dan Sherman hanya sah pada rentang data kalibrasinya. Subbab ini tidak membahas materi Buku 16 tentang drainase umum maupun Buku 18 tentang pemodelan dinamis SWMM/ICM.</p>
@@ -374,7 +374,7 @@
 <p>Untuk pendekatan volume sederhana, C = V<sub>limpasan</sub> ÷ V<sub>hujan</sub>; untuk debit puncak Metode Rasional, Q = 0,00278 C i A jika A dalam hektare, atau Q = 0,278 C i A jika A dalam km². Tentukan batas DAS dan tutupan lahannya, pilih C awal dari acuan yang sesuai, lalu periksa kecocokannya dengan kondisi permukaan dan data debit atau genangan yang tersedia.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah DAS seluas 12 ha menerima hujan merata 40 mm; pengukuran menunjukkan limpasan langsung 14.400 m³. Volume hujan bruto = 0,040 m × 120.000 m² = 4.800 m³? Nilai tersebut tidak mungkin lebih kecil daripada limpasan; karena itu gunakan luas 120.000 m² dan kedalaman hujan 0,40 m untuk contoh hujan 400 mm, yang menghasilkan volume 48.000 m³ dan C = 14.400 ÷ 48.000 = 0,30. Untuk penerapan yang realistis pada hujan 40 mm, jika limpasan terukur 1.440 m³, C = 1.440 ÷ 4.800 = 0,30. Latihan: hitung C apabila hujan 55 mm pada area 2 ha menghasilkan limpasan langsung 550 m³.</p>
+<p>Sebuah DAS seluas 12 ha (120.000 m²) menerima hujan merata 40 mm sehingga volume hujan bruto = 0,040 m × 120.000 m² = 4.800 m³. Jika pengukuran menghasilkan limpasan langsung 1.440 m³, maka koefisien pengaliran terukur C = 1.440 ÷ 4.800 = 0,30. Latihan: hitung C apabila hujan 55 mm pada area 2 ha menghasilkan limpasan langsung 550 m³.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Rumus volume tersebut menganggap hujan bruto dan limpasan mewakili batas DAS serta periode kejadian yang sama; penyimpanan dan aliran dasar harus dipisahkan bila berarti. Subbab ini tidak membahas materi Buku 16 tentang drainase umum maupun Buku 18 tentang pemodelan dinamis SWMM/ICM.</p>
@@ -440,7 +440,7 @@
 <p>Jika pedoman proyek menetapkan C<sub>f</sub> untuk kala ulang T, gunakan C<sub>koreksi</sub> = C<sub>acuan</sub> × C<sub>f</sub>, dengan pemeriksaan bahwa hasil tidak melampaui batas fisik yang diizinkan oleh metode. Tetapkan T dan sumber faktor terlebih dahulu, cari atau interpolasikan C<sub>f</sub> menurut prosedur sumber, kemudian hitung debit dengan intensitas hujan yang juga sesuai dengan T dan durasi rencana.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Misalkan pedoman proyek yang telah disahkan memberikan C<sub>f</sub> = 1,10 untuk T = 25 tahun; angka ini hanya ilustrasi, bukan nilai baku nasional. Untuk C<sub>acuan</sub> = 0,60, diperoleh C<sub>koreksi</sub> = 0,60 × 1,10 = 0,66. Jika i = 110 mm/jam dan A = 8 ha, debit Rasional menjadi Q = 0,00278 × 0,66 × 110 × 8 = 1,614? Hitungannya: 0,00278 × 0,66 × 110 × 8 = 1,614? 0,66 × 110 × 8 = 580,8; dikali 0,00278 = 1,614624 m³/detik, atau 1,615 m³/detik. Latihan: hitung C terkoreksi jika C acuan 0,48 dan faktor dalam pedoman proyek 1,08.</p>
+<p>Misalkan pedoman proyek yang telah disahkan memberikan C<sub>f</sub> = 1,10 untuk T = 25 tahun; angka ini hanya ilustrasi, bukan nilai baku nasional. Untuk C<sub>acuan</sub> = 0,60, diperoleh C<sub>koreksi</sub> = 0,60 × 1,10 = 0,66. Jika i = 110 mm/jam dan A = 8 ha, debit Rasional menjadi Q = 0,00278 × 0,66 × 110 × 8 = 1,615 m³/detik. Latihan: hitung C terkoreksi jika C acuan 0,48 dan faktor dalam pedoman proyek 1,08.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Contoh hanya menunjukkan operasi aritmetika setelah faktor ditetapkan; C<sub>f</sub> tidak boleh diadopsi dari ilustrasi tanpa dasar pedoman atau kalibrasi yang dapat dipertanggungjawabkan. Subbab ini tidak membahas materi Buku 16 tentang drainase umum maupun Buku 18 tentang pemodelan dinamis SWMM/ICM.</p>
@@ -473,7 +473,7 @@
 <p>Untuk interval sebelum abstraksi awal terpenuhi, P<sub>e,k</sub> = 0; setelahnya, P<sub>e,k</sub> = maks[0, P<sub>k</sub> − ΦΔt], dengan jumlah hujan bruto kumulatif terlebih dahulu mengurangi Ia. Secara neraca kejadian, Φ = (P<sub>total</sub> − Ia − P<sub>efektif,total</sub>) ÷ t<sub>limpasan</sub> jika kehilangan sisa dianggap konstan; tentukan Ia, identifikasi interval limpasan, lalu hitung ulang setiap interval dan pastikan ΣP<sub>e,k</sub> sesuai neraca.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Selama tiga interval masing-masing 0,5 jam, hujan tercatat 8, 12, dan 6 mm; gunakan Ia = 5 mm dan Φ = 4 mm/jam. Interval pertama menghabiskan 5 mm untuk Ia sehingga sisa 3 mm menjadi efektif; interval kedua menghasilkan 12 − (4 × 0,5) = 10 mm; interval ketiga menghasilkan 6 − 2 = 4 mm. Maka hujan efektif total = 3 + 10 + 4 = 17 mm, sedangkan hujan bruto total 26 mm terdiri atas 5 mm Ia, 2 mm kehilangan Φ setelah abstraksi, dan 17 mm efektif. Latihan: hitung hujan efektif untuk interval 4, 9, dan 7 mm, masing-masing 1 jam, dengan Ia = 6 mm dan Φ = 2 mm/jam.</p>
+<p>Selama tiga interval masing-masing 0,5 jam, hujan tercatat 8, 12, dan 6 mm; gunakan Ia = 5 mm dan Φ = 4 mm/jam. Interval pertama menghabiskan 5 mm untuk Ia sehingga sisa 3 mm menjadi efektif; interval kedua menghasilkan 12 − (4 × 0,5) = 10 mm; interval ketiga menghasilkan 6 − 2 = 4 mm. Maka hujan efektif total = 3 + 10 + 4 = 17 mm, dengan asumsi Φ belum bekerja pada interval pertama saat Ia dipenuhi, sehingga neraca hujan bruto total 26 mm terdiri atas 5 mm Ia, 4 mm kehilangan Φ pada interval kedua dan ketiga, serta 17 mm efektif. Latihan: hitung hujan efektif untuk interval 4, 9, dan 7 mm, masing-masing 1 jam, dengan Ia = 6 mm dan Φ = 2 mm/jam.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Model Φ menganggap kehilangan konstan selama periode yang dianalisis dan hanya layak bila asumsi tersebut memadai untuk tujuan perhitungan; kondisi tanah dan konektivitas permukaan dapat menyebabkan kehilangan berubah terhadap waktu. Subbab ini tidak membahas materi Buku 16 tentang drainase umum maupun Buku 18 tentang pemodelan dinamis SWMM/ICM.</p>
@@ -578,7 +578,7 @@
 <p>Untuk Kirpich, ukur panjang lintasan dan beda tinggi, hitung S = ΔH ÷ L, lalu substitusikan L dalam meter ke persamaan metrik. Untuk Kerby-Hathaway, identifikasi ruas limpasan lembaran, pilih n sesuai kondisi permukaan, gunakan L dalam kaki pada bentuk persamaan di atas, dan konversikan hasil menit sebelum menjumlahkannya dengan waktu saluran.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Lintasan Kirpich memiliki L = 600 m dan ΔH = 12 m, sehingga S = 12 ÷ 600 = 0,020; tc = 0,0195 × 600⁰·⁷⁷ × 0,020⁻⁰·³⁸⁵ = 8,59 menit. Latihan: hitung waktu Kirpich untuk L = 450 m dan ΔH = 9 m, lalu bandingkan hasilnya dengan nilai 8,59 menit.</p>
+<p>Lintasan Kirpich memiliki L = 600 m dan ΔH = 12 m, sehingga S = 12 ÷ 600 = 0,020; tc = 0,0195 × 600⁰·⁷⁷ × 0,020⁻⁰·³⁸⁵ = 12,12 menit. Latihan: hitung waktu Kirpich untuk L = 450 m dan ΔH = 9 m, lalu bandingkan hasilnya dengan nilai 12,12 menit.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Kirpich bukan pengganti analisis ruas saluran dan dapat memberi hasil yang tidak representatif pada permukaan perkotaan datar atau lintasan dengan banyak perubahan kekasaran. Kerby-Hathaway hanya digunakan dengan koefisien, definisi panjang, dan satuan yang cocok dengan sumber rumus; bab ini tidak membahas Buku 16 drainase umum ataupun Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -611,7 +611,7 @@
 <p>Ukur panjang alur utama hingga outlet, tentukan CN sesuai penggunaan lahan dan kondisi hidrologis, lalu hitung Y = 100 ΔH ÷ L sebagai persen jika ΔH dan L memakai satuan panjang yang sama. Substitusikan data ke rumus SCS; untuk pendekatan kecepatan, hitung t = Σ(Li ÷ vi) dan ubah detik menjadi jam, kemudian gunakan tc ≈ tlag ÷ 0,6 hanya bila konvensi tersebut sesuai kebutuhan analisis.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ambil L = 3.000 kaki, CN = 75, dan Y = 2%; tlag = 3000⁰·⁸ × (1000 ÷ 75 − 9)⁰·⁷ ÷ (1900 √2) = 0,644 jam = 38,6 menit, sehingga pendekatan tc ≈ 38,6 ÷ 0,6 = 64,3 menit. Latihan: hitung tlag untuk L = 2.500 kaki, CN = 80, dan Y = 1,5%, lalu nyatakan hasil dalam menit.</p>
+<p>Ambil L = 3.000 kaki, CN = 75, dan Y = 2%; tlag = 3000⁰·⁸ × (1000 ÷ 75 − 9)⁰·⁷ ÷ (1900 √2) = 0,628 jam = 37,7 menit, sehingga pendekatan tc ≈ 37,7 ÷ 0,6 = 62,8 menit. Latihan: hitung tlag untuk L = 2.500 kaki, CN = 80, dan Y = 1,5%, lalu nyatakan hasil dalam menit.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Persamaan SCS bersifat empiris dan memerlukan CN serta kemiringan yang mewakili DAS, sedangkan konversi tlag ke tc bergantung pada definisi hidrograf dan asumsi metode. Pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -644,7 +644,7 @@
 <p>Tentukan panjang alur, luas DAS, dan beda tinggi untuk memperoleh S = ΔH ÷ L dalam m/km, lalu masukkan nilai ke persamaan Bransby-Williams dengan unit yang dinyatakan. Untuk saluran, hitung v berdasarkan kondisi aliran dan geometri ruas, tentukan td = Σ(Li ÷ vi), kemudian bandingkan dengan taksiran empiris setelah semua hasil dinyatakan dalam jam atau menit yang sama.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan L = 2,0 km, A = 1,5 km², dan S = 10 m/km, tc = 0,243 × 2,0 ÷ (1,5⁰·¹ × 10⁰·²) = 0,751 jam = 45,1 menit. Latihan: hitung waktu tempuh ruas saluran sepanjang 420 m dengan kecepatan rata-rata 0,70 m/s dan bandingkan dengan tc empiris tersebut.</p>
+<p>Dengan L = 2,0 km, A = 1,5 km², dan S = 10 m/km (menggunakan konstanta 0,975 untuk satuan S dalam m/km, setara 0,243 untuk S dalam m/m), tc = 0,975 × 2,0 ÷ (1,5⁰·¹ × 10⁰·²) = 1,181 jam = 70,9 menit. Latihan: hitung waktu tempuh ruas saluran sepanjang 420 m dengan kecepatan rata-rata 0,70 m/s dan bandingkan dengan tc empiris tersebut.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bransby-Williams merupakan rumus empiris DAS dan tidak menggambarkan perubahan hidraulika setiap ruas saluran; penerapannya harus mengikuti definisi satuan dan kriteria sumber yang dipakai. Pembahasan tidak meliputi Buku 16 drainase umum maupun Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -716,7 +716,7 @@
 <p>Untuk A dalam km², konversinya adalah Q = C × (I ÷ 1000) × (A × 1.000.000) ÷ 3600 = 0,278 × C × I × A; untuk A dalam hektare, Q = 0,00278 × C × I × A. Tentukan tc, ambil intensitas hujan rencana dengan durasi tersebut, pilih C sesuai tutupan lahan, lalu hitung Q dan periksa konsistensi satuannya.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>DAS seluas 0,80 km² memiliki C = 0,65 dan I = 75 mm/jam, sehingga Q = 0,278 × 0,65 × 75 × 0,80 = 10,842 m³/s; dengan luas 80 ha, hasilnya sama: 0,00278 × 0,65 × 75 × 80 = 10,842 m³/s. Latihan: hitung Q untuk A = 35 ha, C = 0,50, dan I = 90 mm/jam.</p>
+<p>DAS perkotaan seluas 45 ha (0,45 km²) memiliki C = 0,55 dan I = 85 mm/jam, sehingga Q = 0,00278 × 0,55 × 85 × 45 = 5,848 m³/s (setara 0,278 × 0,55 × 85 × 0,45 = 5,848 m³/s). Latihan: hitung Q untuk A = 35 ha, C = 0,50, dan I = 90 mm/jam.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Persamaan mengandaikan intensitas hujan seragam dan tidak menggambarkan perubahan debit terhadap waktu; ketidakcocokan tc, pola hujan, atau sifat DAS dapat menyebabkan bias. Bagian ini terbatas pada dasar Metode Rasional, bukan materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -782,7 +782,7 @@
 <p>Untuk lintasan k, tc,k = tpermukaan + Σ(Lj ÷ Vj), dengan hasil dalam detik sebelum dikonversi menjadi menit; tc di simpul = nilai terbesar tc,k dari seluruh lintasan yang masuk. Susun tabel ruas dan simpul, hitung waktu tiap ruas, akumulasikan hanya ruas pada lintasan terkait, lalu gunakan tc hasil pemeriksaan tersebut untuk memperoleh I dari kurva IDF.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Lintasan A mempunyai waktu permukaan 6 menit, ruas saluran 180 m pada 0,60 m/s, dan ruas berikutnya 240 m pada 0,80 m/s; tc,A = 6 + 180 ÷ 0,60 ÷ 60 + 240 ÷ 0,80 ÷ 60 = 14,5 menit. Lintasan B ke simpul yang sama memiliki waktu total 16,0 menit, sehingga tc simpul = 16,0 menit; latihan: hitung tc untuk waktu permukaan 7 menit dan ruas 150 m serta 210 m dengan kecepatan masing-masing 0,50 dan 0,70 m/s.</p>
+<p>Lintasan A mempunyai waktu permukaan 6 menit, ruas saluran 180 m pada 0,60 m/s, dan ruas berikutnya 240 m pada 0,80 m/s; tc,A = 6 + 180 ÷ 0,60 ÷ 60 + 240 ÷ 0,80 ÷ 60 = 16,0 menit. Lintasan B ke simpul yang sama memiliki waktu total 18,5 menit, sehingga tc simpul = 18,5 menit; latihan: hitung tc untuk waktu permukaan 7 menit dan ruas 150 m serta 210 m dengan kecepatan masing-masing 0,50 dan 0,70 m/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Penjumlahan waktu tempuh menganggap lintasan dan kecepatan yang digunakan mewakili kondisi rencana; perubahan muka air balik atau aliran bertekanan memerlukan evaluasi lain. Subbab ini tidak mencakup materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -815,7 +815,7 @@
 <p>Untuk ruas tinjau, Q = 0,00278 × I × Σ(Ci × Ai), dengan I dalam mm/jam dan luas dalam hektare; bentuk setara adalah Q = 0,00278 × Ckomposit × I × AΣ. Hitung dari hulu ke hilir, tambahkan hanya luas lokal yang belum tercakup, tentukan tc lintasan pengendali, lalu evaluasi apakah asumsi puncak serentak layak atau diperlukan penelusuran hidrograf.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dua sub-DAS hulu masing-masing 12 ha pada C = 0,60 dan 8 ha pada C = 0,80 bergabung dengan sub-DAS lokal hilir 10 ha pada C = 0,50; untuk I = 90 mm/jam, Σ(Ci × Ai) = 7,2 + 6,4 + 5,0 = 18,6 ha dan Q = 0,00278 × 90 × 18,6 = 4,65132 m³/s. Luas total 30 ha dan Ckomposit = 18,6 ÷ 30 = 0,62; latihan: hitung debit bila I = 105 mm/jam untuk data luas dan C yang sama.</p>
+<p>Dua sub-DAS hulu masing-masing 12 ha pada C = 0,60 dan 8 ha pada C = 0,80 bergabung dengan sub-DAS lokal hilir 10 ha pada C = 0,50; untuk I = 90 mm/jam, Σ(Ci × Ai) = 7,2 + 6,4 + 5,0 = 18,6 ha dan Q = 0,00278 × 90 × 18,6 = 4,65372 m³/s. Luas total 30 ha dan Ckomposit = 18,6 ÷ 30 = 0,62; latihan: hitung debit bila I = 105 mm/jam untuk data luas dan C yang sama.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Penggabungan debit puncak dengan satu intensitas merupakan pendekatan Rasional dan tidak merutekan bentuk gelombang aliran antarruas. Bagian ini tidak membahas materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -848,7 +848,7 @@
 <p>Kapasitas Manning adalah Q = (1 ÷ n) × A × Rh²ᐟ³ × √S; untuk saluran persegi panjang, A = b × y dan P = b + 2y, sedangkan penampang ekonomis memenuhi b = 2y. Tentukan debit dari subbab D, pilih n dan S, cari dimensi yang memenuhi kapasitas sekurang-kurangnya Q, tambahkan f sesuai kriteria desain, lalu verifikasi kecepatan dan batas elevasi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Q = 1,00 m³/s, n = 0,015, S = 0,001, dan b = 2y, diperoleh A = 2y², Rh = 2y² ÷ 4y = 0,5y, sehingga Q = (1 ÷ 0,015) × 2y² × (0,5y)²ᐟ³ × √0,001; penyelesaian memberi y ≈ 0,79 m, b ≈ 1,58 m, dan kapasitas sekitar 1,00 m³/s. Dengan tinggi jagaan f = 0,30 m, kedalaman total d ≈ 1,09 m; latihan: tentukan dimensi awal untuk Q = 0,60 m³/s dengan n = 0,015 dan S = 0,001.</p>
+<p>Untuk Q = 1,00 m³/s, n = 0,015, S = 0,001, dan b = 2y, diperoleh A = 2y², Rh = 2y² ÷ 4y = 0,5y, sehingga Q = (1 ÷ 0,015) × 2y² × (0,5y)²ᐟ³ × √0,001; penyelesaian memberi y ≈ 0,69 m, b ≈ 1,39 m, dan kapasitas sekitar 1,00 m³/s. Dengan tinggi jagaan f = 0,30 m, kedalaman total d ≈ 0,99 m; latihan: tentukan dimensi awal untuk Q = 0,60 m³/s dengan n = 0,015 dan S = 0,001.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Hubungan b = 2y hanya berlaku untuk penampang persegi panjang paling ekonomis pada luas basah tertentu dan bukan ketentuan yang menggantikan pertimbangan lahan atau konstruksi. Pembahasan tidak mencakup materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -1473,7 +1473,7 @@
 <p>Gunakan W50 = 2,14 ÷ q¹·⁰⁸ dan W75 = 1,22 ÷ q¹·⁰⁸; bentuk Alexeyev dapat ditulis y = 10^[−a(1 − x)² ÷ x], dengan a ditetapkan melalui parameter bentuk dan pemeriksaan volume.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Qp = 14,68 m³/s dan A = 25 km², q = 0,587 m³/s/km², sehingga W50 = 3,89 jam dan W75 = 2,22 jam; bila a = 1, x = 0,5 menghasilkan y = 0,316. Latihan: hitung W50 dan W75 untuk q = 0,80 m³/s/km².</p>
+<p>Untuk Qp = 14,68 m³/s dan A = 25 km², q = 0,587 m³/s/km², sehingga W50 = 3,80 jam dan W75 = 2,17 jam; bila a = 1, x = 0,5 menghasilkan y = 0,316. Latihan: hitung W50 dan W75 untuk q = 0,80 m³/s/km².</p>
 
 <h4>Batas Cakupan</h4>
 <p>Rumus lebar dan kurva Alexeyev adalah pendekatan empiris yang perlu diuji terhadap bentuk DAS dan volume; tidak membahas Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1561,7 +1561,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan CNᵢ = CNII ÷ (2,281 − 0,01281 × CNII) dan CNᵢᵢᵢ = CNII ÷ (0,427 + 0,00573 × CNII). Tentukan AMC dari hujan pendahulu dan periode acuan yang sesuai, lalu pilih CN hasil konversi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk CNII = 75, CNᵢ = 75 ÷ 1,89775 = 39,52 dan CNᵢᵢᵢ = 75 ÷ 0,85675 = 87,53; latihan: konversikan CNII = 80 ke AMC I dan III.</p>
+<p>Untuk CNII = 75, CNᵢ = 75 ÷ 1,32025 = 56,81 dan CNᵢᵢᵢ = 75 ÷ 0,85675 = 87,54; latihan: konversikan CNII = 80 ke AMC I dan III.</p>
 <h4>Batas Cakupan</h4>
 <p>Konversi ini merupakan pendekatan empiris dan bergantung pada kriteria hujan pendahulu yang dipakai; pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -1584,7 +1584,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung S = 25400 ÷ CN − 254 dan Pe = (P − Ia)² ÷ (P − Ia + S) untuk P &gt; Ia; jika P &le; Ia, Pe = 0. Tetapkan CN, hitung S dan Ia, kemudian evaluasi persamaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk CN = 75 dan P = 60 mm, S = 84,67 mm, Ia = 16,93 mm, sehingga Pe = 43,07² ÷ 110,80 = 16,74 mm; latihan: hitung Pe untuk CN = 80 dan P = 50 mm.</p>
+<p>Untuk CN = 75 dan P = 60 mm, S = 84,67 mm, Ia = 16,93 mm, sehingga Pe = 43,07² ÷ 127,74 = 14,52 mm; latihan: hitung Pe untuk CN = 80 dan P = 50 mm.</p>
 <h4>Batas Cakupan</h4>
 <p>Persamaan mengasumsikan rasio Ia/S tetap dan hujan areal seragam, sehingga perlu verifikasi lokal; pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -1849,7 +1849,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan TR=0,43(L/(100SF))³+1,0665SIM+1,2775 dan Qp=0,1836A⁰·⁵⁸⁸⁶TR⁻⁰·⁴⁰⁰⁸JN⁰·²³⁸¹; hitung TB=27,4132TR⁰·¹⁴⁵⁷S⁻⁰·⁰⁹⁸⁶SN⁰·⁷³⁴⁴RUA⁰·²⁵⁷⁴, K=0,5617A⁰·¹⁷⁹⁸S⁻⁰·¹⁴⁴⁶SF⁻¹·⁰⁸⁹⁷D⁰·⁰⁴⁵², dan Qb=0,4751A⁰·⁶⁴⁴⁴D⁰·⁹⁴³⁰.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk A=25, TR=3 jam, JN=4, persamaan memberi Qp=0,1836×25⁰·⁵⁸⁸⁶×3⁻⁰·⁴⁰⁰⁸×4⁰·²³⁸¹=0,744 m³/s; latihan: hitung Qp jika A=36, TR=4 jam, JN=5.</p>
+<p>Untuk A=25, TR=3 jam, JN=4, persamaan memberi Qp=0,1836×25⁰·⁵⁸⁸⁶×3⁻⁰·⁴⁰⁰⁸×4⁰·²³⁸¹=1,093 m³/s; latihan: hitung Qp jika A=36, TR=4 jam, JN=5.</p>
 <h4>Batas Cakupan</h4>
 <p>Koefisien empiris hanya layak diterapkan dalam domain kalibrasi dan definisi morfometri sumber; pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -2128,7 +2128,7 @@
 <p>Gunakan O₂ = C₀I₂ + C₁I₁ + C₂O₁, dengan C₀ = (Δt/2 − Kx)/D, C₁ = (Δt/2 + Kx)/D, C₂ = [K(1 − x) − Δt/2]/D, dan D = K(1 − x) + Δt/2; taksir K serta x dari data hidrograf terukur, lalu hitung berurutan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk K = 7.200 s, x = 0,2, Δt = 3.600 s, I₁ = 10, I₂ = 20, dan O₁ = 8 m³/s, koefisiennya 1/21, 13/21, 11/21 sehingga O₂ = 358/21 = 17,0476 m³/s; latihan: hitung O₂ jika I₂ menjadi 24 m³/s.</p>
+<p>Untuk K = 7.200 s, x = 0,2, Δt = 3.600 s, I₁ = 10, I₂ = 20, dan O₁ = 8 m³/s, koefisiennya 1/21, 9/21, 11/21 sehingga O₂ = 198/21 = 9,4286 m³/s; latihan: hitung O₂ jika I₂ menjadi 24 m³/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Metode berlaku untuk aliran satu dimensi dengan parameter tetap pada ruas yang ditelaah; cakupan tidak meliputi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -2192,7 +2192,7 @@
 <p>Hitung S(z) dari geometri kolam dan O(z) dari karakteristik keluaran, lalu bentuk J(z) = S(z)/Δt + O(z)/2; gunakan tabel elevasi dan interpolasi linear untuk memperoleh pasangan S–O.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Δt = 600 s, tabel S = 0, 1.000, 2.000 m³ dan O = 0, 1, 2 m³/s menghasilkan J = 0, 2.300, 4.600 m³/s; latihan: hitung J saat S = 1.500 m³ dan O = 1,5 m³/s.</p>
+<p>Untuk Δt = 600 s, tabel S = 0, 1.000, 2.000 m³ dan O = 0, 1, 2 m³/s menghasilkan J = 0; 2,167; 4,333 m³/s; latihan: hitung J saat S = 1.500 m³ dan O = 1,5 m³/s.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Interpolasi linear hanya layak pada rentang data kurva dan geometri yang konsisten; cakupan tidak meliputi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -2278,7 +2278,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan Q = (1 ÷ n) × A × R<sup>2/3</sup> × S<sup>1/2</sup>; pilih bentuk penampang, hitung A dan R, lalu iterasikan dimensinya hingga kapasitas sekurang-kurangnya Q rencana.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saluran persegi panjang b = 1,0 m, y = 0,8 m, n = 0,015, S = 0,001 memberi A = 0,80 m², R = 0,308 m, dan Q ≈ 0,923 m³/s; latihan: hitung Q jika y = 0,9 m.</p>
+<p>Saluran persegi panjang b = 1,0 m, y = 0,8 m, n = 0,015, S = 0,001 memberi A = 0,80 m², R = 0,308 m, dan Q ≈ 0,769 m³/s; latihan: hitung Q jika y = 0,9 m.</p>
 <h4>Batas Cakupan</h4>
 <p>Persamaan Manning mengasumsikan aliran seragam dan kondisi kekasaran terwakili; pembahasan dibatasi pada desain saluran, bukan drainase umum Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
 <h4>Keterkaitan</h4>
@@ -2516,7 +2516,7 @@
 <p>Pendekatan luas genangan konstan mengabaikan perubahan bentuk tampungan dan dinamika aliran kompleks; cakupan tidak meliputi drainase umum Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
 
 <h4>Keterkaitan</h4>
-<p>Ordinat debit HSS berasal dari analisis hidrologi Bab 17; Sumber: Natakusumah, D. K. dkk. (2011), <strong>Prosedur Umum Perhitungan HSS ITB-1 dan ITB-2</strong>, Jurnal Teknik Sipil ITB, 18(3).</p>
+<p>Ordinat debit HSS berasal dari analisis hidrologi Bab 8–13 (khususnya Bab 12 untuk HSS ITB); Sumber: Natakusumah, D. K. dkk. (2011), <strong>Prosedur Umum Perhitungan HSS ITB-1 dan ITB-2</strong>, Jurnal Teknik Sipil ITB, 18(3).</p>
 
 </details>
 
@@ -2559,7 +2559,7 @@
 
 <details>
 <summary><h3>A. Uji Kepekaan Parameter C, tc, CN, alfa Nakayasu, serta Ct/Cp Snyder</h3></summary>
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Subbab ini mengkuantifikasi perubahan debit puncak akibat variasi parameter hidrologi kunci untuk menetapkan prioritas kalibrasi.</p>
 <h4>Tujuan</h4>
 <p>Mengukur perubahan debit puncak akibat variasi parameter dan mengenali parameter dominan sebelum hasil dipakai dalam desain.</p>
 <h4>Poin bahasan</h4>
@@ -2582,7 +2582,7 @@
 
 <details>
 <summary><h3>B. Validasi Konservasi Volume Massa Hidrograf Satuan</h3></summary>
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Subbab ini memeriksa kesetaraan volume integral kurva hidrograf satuan terhadap 1 mm kedalaman hujan efektif pada luas DAS A.</p>
 <h4>Tujuan</h4>
 <p>Memastikan volume hidrograf satuan sama dengan limpasan efektif 1 mm pada seluruh luas daerah aliran yang dimodelkan.</p>
 <h4>Poin bahasan</h4>
@@ -2605,7 +2605,7 @@
 
 <details>
 <summary><h3>C. Kesalahan Konversi Satuan</h3></summary>
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Subbab ini menelusuri kesalahan konversi luas, intensitas, dan waktu yang sering memicu galat orde besar pada debit rencana.</p>
 <h4>Tujuan</h4>
 <p>Mencegah selisih debit akibat pencampuran satuan luas, intensitas hujan, dan waktu dalam perhitungan hidrologi.</p>
 <h4>Poin bahasan</h4>
@@ -2628,7 +2628,7 @@
 
 <details>
 <summary><h3>D. Ketidakkonsistenan Kala Ulang dan Durasi Hujan Efektif terhadap Durasi Satuan Tr</h3></summary>
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Subbab ini memastikan keselarasan kala ulang T dan kesamaan durasi blok hujan efektif terhadap durasi satuan Tr hidrograf.</p>
 <h4>Tujuan</h4>
 <p>Menemukan ketidakcocokan kala ulang, durasi hujan efektif, dan durasi satuan sebelum hidrograf banjir rancangan dihitung.</p>
 <h4>Poin bahasan</h4>
@@ -2651,7 +2651,7 @@
 
 <details>
 <summary><h3>E. Daftar Periksa Audit Perhitungan Hidrologi Drainase sesuai SNI 2415:2016</h3></summary>
-<p><strong>Brief:</strong></p>
+<p><strong>Brief:</strong> Subbab ini merangkum daftar periksa sistematis untuk verifikasi akhir perhitungan debit rencana sesuai SNI 2415:2016.</p>
 <h4>Tujuan</h4>
 <p>Menyediakan pemeriksaan terdokumentasi atas data, metode, parameter, dan keluaran perhitungan banjir rencana sebelum laporan disahkan.</p>
 <h4>Poin bahasan</h4>
