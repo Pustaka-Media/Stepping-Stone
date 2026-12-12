@@ -931,7 +931,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan semua besaran lokal r, ρ, T, κ, dan L(r) dalam SI. 2) Substitusikan ke dT/dr = −3 κ ρ L(r) / (16 π a c r² T³). 3) Bandingkan nilainya dengan gradien adiabatik di Bab 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada r = 0,5 R☉ (3,479 × 10⁸ m) di Matahari dengan L(r) = 3,83 × 10²⁶ W, ρ = 1.400 kg/m³, T = 3,9 × 10⁶ K, dan κ = 0,15 m²/kg, diperoleh penyebut 16π × 7,566 × 10⁻¹⁶ × 2,998 × 10⁸ × (3,479 × 10⁸)² × (3,9 × 10⁶)³ = 8,17 × 10³¹ W m⁴ K⁻¹. Pembilang = 3 × 0,15 × 1.400 × 3,83 × 10²⁶ = 2,41 × 10²⁹ W m³ kg⁻¹, sehingga dT/dr = −2,41 × 10²⁹ / 8,17 × 10³¹ = −2,95 × 10⁻³ K/m (turun sekitar 3 K per km). Latihan: Bagaimana dT/dr berubah jika κ meningkat dua kali lipat?</p>
+  <p>Contoh: Pada r = 0,5 R☉ (3,479 × 10⁸ m) di Matahari dengan L(r) = 3,83 × 10²⁶ W, ρ = 1.400 kg/m³, T = 3,9 × 10⁶ K, dan κ = 0,15 m²/kg, diperoleh penyebut 16π × 7,566 × 10⁻¹⁶ × 2,998 × 10⁸ × (3,479 × 10⁸)² × (3,9 × 10⁶)³ = 8,19 × 10³¹ W K⁻¹. Pembilang = 3 × 0,15 × 1.400 × 3,83 × 10²⁶ = 2,41 × 10²⁹ W m⁻¹, sehingga dT/dr = −2,41 × 10²⁹ / 8,19 × 10³¹ = −2,94 × 10⁻³ K/m (turun sekitar 3 K per km). Latihan: Bagaimana dT/dr berubah jika κ meningkat dua kali lipat?</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada kondisi difusi optik tebal (τ &gt;&gt; 1), bukan di lapisan fotosfer tipis.</p>
   <h4>Keterkaitan</h4>
@@ -2181,7 +2181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cocokkan topik lanjutan (populasi umur sama, pulsasi, sistem dua bintang, objek relativistik, atau sistem planet) dengan buku atau rumpun tujuannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk sistem biner gerhana berperiode P = 2,87 hari (2,48 × 10⁵ s) dan jarak pisah a = 0,062 AU (9,27 × 10⁹ m), massa total sistem dari hukum Kepler III adalah M_tot = 4π² a³ / (G P²) = 5,1 M☉—teknik penimbangan dan kurva cahaya lengkapnya dipelajari di Buku 07. Latihan: Ke rumpun mana pembaca harus beralih untuk mempelajari pembentukan planet raksasa di piringan bintang T Tauri?</p>
+  <p>Contoh: Untuk sistem biner gerhana berperiode P = 2,87 hari (2,48 × 10⁵ s) dan jarak pisah a = 0,062 AU (9,27 × 10⁹ m), massa total sistem dari hukum Kepler III adalah M_tot = 4π² a³ / (G P²) = 3,85 M☉—teknik penimbangan dan kurva cahaya lengkapnya dipelajari di Buku 07. Latihan: Ke rumpun mana pembaca harus beralih untuk mempelajari pembentukan planet raksasa di piringan bintang T Tauri?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas isi teknis cabang Fisika Nuklir atau Kosmologi di luar relevansi bintang.</p>
   <h4>Keterkaitan</h4>
