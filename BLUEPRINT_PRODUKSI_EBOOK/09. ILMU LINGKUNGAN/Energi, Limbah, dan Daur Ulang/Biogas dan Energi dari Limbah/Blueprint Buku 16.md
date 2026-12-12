@@ -328,11 +328,11 @@
 <h4>Poin bahasan</h4>
 <ul><li>Perbedaan HHV dan LHV.</li><li>Konversi basis kering dan diterima.</li><li>Korelasi Dulong dan keterbatasannya.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>HHV mengembunkan air produk, sedangkan LHV menganggapnya sebagai uap; satuannya MJ·kg⁻¹. C, H, O, S ialah fraksi unsur dan M fraksi air pada basis yang dinyatakan.</p>
+<p>HHV mengembunkan air produk, sedangkan LHV menganggapnya sebagai uap; satuannya MJ·kg⁻¹. Pada rumus Dulong, C%, H%, O%, dan S% dinyatakan dalam persen massa kering (0-100), sedangkan M dan H ar pada rumus LHV ar dinyatakan dalam fraksi massa desimal (0-1).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>HHV kering ≈ 0,338C% + 1,428(H% − O%/8) + 0,095S%; HHV ar ≈ (1 − M)HHV kering; LHV ar ≈ HHV ar − 2,442(9H ar + M). Tetapkan basis, hitung HHV, lalu kurangi kalor penguapan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sekam: C 38%, H 5%, O 36%, S 0,2%; HHV kering ≈ 13,58 MJ·kg⁻¹. Pada M = 0,10, HHV ar ≈ 12,22 dan LHV ar ≈ 10,98 MJ·kg⁻¹. Verifikasi: LHV lebih rendah daripada HHV. Latihan: HHV kering 16,0, M 0,15, H kering 0,06; cari LHV ar (Jwb: 12,00 MJ·kg⁻¹).</p>
+<p>Sekam: C 38%, H 5%, O 36%, S 0,2%; HHV kering ≈ 13,58 MJ·kg⁻¹. Pada M = 0,10, HHV ar ≈ 12,22 dan LHV ar ≈ 10,98 MJ·kg⁻¹. Verifikasi: LHV lebih rendah daripada HHV. Latihan: HHV kering 16,0, M 0,15, H kering 0,06; cari LHV ar (Jwb: 12,11 MJ·kg⁻¹).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup biomassa padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -385,7 +385,7 @@
 <p>LHV dan AFR membantu menaksir suhu serta kehilangan gas buang boiler.</p>
 <h4>Kesalahan umum</h4>
 <p>Suhu adiabatik bukan suhu gas buang terukur; kapasitas panas tetap memberi estimasi kasar.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); Hugot, <em>Handbook of Cane Sugar Engineering</em> (1986).</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (Ed. 4).</p>
 </details>
 
 <details>
@@ -544,7 +544,7 @@
 <p>Klorin dan deposit terkait dengan abu serta fouling pada Subbab A dan C.</p>
 <h4>Kesalahan umum</h4>
 <p>Masukan klorin tidak sama dengan HCl cerobong karena klorin terbagi ke beberapa fase.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); Kementerian LHK, <em>Permen LHK P.15/2019</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Jenkins et al. (1998), <em>Fuel Processing Technology</em>, 54(1-3), 17-46.</p>
 </details>
 
 <details>
@@ -860,16 +860,16 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Terefaksi dan Karbonisasi Hidrotermal untuk Peningkatan Kualitas Bahan Bakar</h2></summary>
+<summary><h2>Bab 7: Torefaksi dan Karbonisasi Hidrotermal untuk Peningkatan Kualitas Bahan Bakar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membandingkan terefaksi biomassa kering dan karbonisasi hidrotermal untuk biomassa basah, mencakup perubahan kimia, rendemen, mutu bahan bakar, kebutuhan energi, dan evaluasi pemanfaatan di PLTU.</p>
+<p><em>Konteks bab:</em> Bab ini membandingkan torefaksi biomassa kering dan karbonisasi hidrotermal untuk biomassa basah, mencakup perubahan kimia, rendemen, mutu bahan bakar, kebutuhan energi, dan evaluasi pemanfaatan di PLTU.</p>
 
 <details>
-<summary><h3>A. Kimia Proses Terefaksi pada Suhu 200-300 Derajat Celsius</h3></summary>
-<p><strong>Catatan:</strong> Terefaksi mengubah komposisi dan sifat biomassa melalui pemanasan terbatas oksigen.</p>
+<summary><h3>A. Kimia Proses Torefaksi pada Suhu 200-300 Derajat Celsius</h3></summary>
+<p><strong>Catatan:</strong> Torefaksi mengubah komposisi dan sifat biomassa melalui pemanasan terbatas oksigen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan perubahan komponen biomassa serta pengaruh kondisi terefaksi terhadap produk.</p>
+<p>Menjelaskan perubahan komponen biomassa serta pengaruh kondisi torefaksi terhadap produk.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Pemanasan biomassa relatif kering pada 200-300 °C.</li>
@@ -877,23 +877,23 @@
 <li>Pengaruh bahan baku, suhu, dan waktu tinggal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Terefaksi ialah perlakuan termal terbatas oksigen yang meningkatkan mutu bahan bakar tanpa karbonisasi penuh. Suhu, waktu, kadar air, dan laju pemanasan masing-masing dinyatakan T<sub>r</sub>, t<sub>r</sub>, X<sub>ar</sub>, dan β.</p>
+<p>Torefaksi ialah perlakuan termal terbatas oksigen yang meningkatkan mutu bahan bakar tanpa karbonisasi penuh. Suhu, waktu, kadar air, dan laju pemanasan masing-masing dinyatakan T<sub>r</sub>, t<sub>r</sub>, X<sub>ar</sub>, dan β.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>m<sub>umpan</sub> = m<sub>padatan</sub> + m<sub>gas/uap</sub> + m<sub>kondensat</sub>. Catat suhu aktual bahan, kadar air, ukuran partikel, waktu tinggal, dan massa setiap keluaran.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Umpan kering 100 kg menghasilkan 72 kg padatan, 18 kg kondensat, dan 10 kg gas/uap; rendemen padatan = 72%. Verifikasi: total keluaran 100 kg. Latihan: 80 kg umpan menghasilkan 60 kg padatan. Berapa rendemennya? (Jwb: 75%).</p>
 <h4>Batas Cakupan</h4>
-<p>Cakupan terbatas pada terefaksi biomassa padat; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
+<p>Cakupan terbatas pada torefaksi biomassa padat; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
 <h4>Keterkaitan</h4>
 <p>Kimia proses ini menjadi dasar neraca massa, energi, dan penilaian mutu produk.</p>
 <h4>Kesalahan umum</h4>
-<p>Suhu reaktor tidak selalu mewakili suhu partikel, dan terefaksi bukan karbonisasi penuh.</p>
+<p>Suhu reaktor tidak selalu mewakili suhu partikel, dan torefaksi bukan karbonisasi penuh.</p>
 <p><strong>Sumber:</strong> <em>Basu, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Van Loo dan Koppejan, The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
 </details>
 
 <details>
 <summary><h3>B. Neraca Massa dan Efisiensi Energi</h3></summary>
-<p><strong>Catatan:</strong> Rendemen massa dan energi mengukur aspek berbeda dari hasil terefaksi.</p>
+<p><strong>Catatan:</strong> Rendemen massa dan energi mengukur aspek berbeda dari hasil torefaksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung rendemen massa dan energi pada basis kering serta membedakan keduanya.</p>
@@ -910,7 +910,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Umpan 100 kg dengan LHV 18 MJ/kg menghasilkan 70 kg produk ber-LHV 22 MJ/kg. Y<sub>m</sub> = 70%; Y<sub>E</sub> = 1.540 ÷ 1.800 × 100% = 85,6%. Verifikasi: LHV produk meningkat, tetapi energi produk tetap di bawah energi umpan. Latihan: 200 kg ber-LHV 16 menghasilkan 150 kg ber-LHV 19. Hitung kedua rendemen. (Jwb: 75% dan 89,1%).</p>
 <h4>Batas Cakupan</h4>
-<p>Cakupan terbatas pada neraca terefaksi biomassa padat; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
+<p>Cakupan terbatas pada neraca torefaksi biomassa padat; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
 <h4>Keterkaitan</h4>
 <p>Hasil neraca melengkapi kimia proses dan membantu membandingkan mutu serta kelayakan produk.</p>
 <h4>Kesalahan umum</h4>
@@ -920,7 +920,7 @@
 
 <details>
 <summary><h3>C. Hidrofobisitas, Nilai Kalor, dan Kemampuan Giling Pelet</h3></summary>
-<p><strong>Catatan:</strong> Perubahan kimia terefaksi memengaruhi penanganan, penggilingan, pemadatan, dan pembakaran.</p>
+<p><strong>Catatan:</strong> Perubahan kimia torefaksi memengaruhi penanganan, penggilingan, pemadatan, dan pembakaran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan perubahan sifat bahan bakar dan menilai mutu produk bersama rendemen energi.</p>
@@ -937,7 +937,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>LHV naik dari 17 menjadi 21 MJ/kg: ΔLHV = 23,5%. Penggilingan 0,5 ton dengan 40 kWh setara 80 kWh/t. Verifikasi: kenaikan dihitung relatif terhadap 17 MJ/kg. Latihan: LHV naik dari 16 menjadi 20 MJ/kg. (Jwb: 25%).</p>
 <h4>Batas Cakupan</h4>
-<p>Cakupan terbatas pada bahan bakar padat terefaksi; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
+<p>Cakupan terbatas pada bahan bakar padat torefaksi; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
 <h4>Keterkaitan</h4>
 <p>Karakter produk melengkapi neraca energi dan mendukung perbandingan dengan HTC serta aplikasi PLTU.</p>
 <h4>Kesalahan umum</h4>
@@ -966,15 +966,15 @@
 <h4>Batas Cakupan</h4>
 <p>Cakupan terbatas pada HTC biomassa padat basah; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
 <h4>Keterkaitan</h4>
-<p>HTC melengkapi terefaksi kering sebagai pilihan untuk biomassa agroindustri basah.</p>
+<p>HTC melengkapi torefaksi kering sebagai pilihan untuk biomassa agroindustri basah.</p>
 <h4>Kesalahan umum</h4>
 <p>Rendemen terhadap umpan basah keliru, dan HTC tetap memerlukan energi proses.</p>
 <p><strong>Sumber:</strong> <em>Basu, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Van Loo dan Koppejan, The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
 </details>
 
 <details>
-<summary><h3>E. Kelayakan Terefaksi sebagai Pengganti Batubara di PLTU</h3></summary>
-<p><strong>Catatan:</strong> Kelayakan terefaksi bergantung pada mutu, pasokan, logistik, kinerja unit, emisi, dan ketentuan berlaku.</p>
+<summary><h3>E. Kelayakan Torefaksi sebagai Pengganti Batubara di PLTU</h3></summary>
+<p><strong>Catatan:</strong> Kelayakan torefaksi bergantung pada mutu, pasokan, logistik, kinerja unit, emisi, dan ketentuan berlaku.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyusun penilaian awal substitusi berdasarkan energi, mutu bahan bakar, dan risiko operasi.</p>
@@ -991,7 +991,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Q = 1.000 GJ/jam, f<sub>E</sub> = 10%, LHV biomassa = 20 GJ/t: kebutuhan biomassa = 5 t/jam. Jika LHV batubara 24 GJ/t, sisanya 37,5 t/jam. Verifikasi: energi total 100 + 900 = 1.000 GJ/jam. Latihan: Q = 600 GJ/jam, f<sub>E</sub> = 5%, LHV = 18 GJ/t. (Jwb: 1,67 t/jam).</p>
 <h4>Batas Cakupan</h4>
-<p>Cakupan terbatas pada penyaringan biomassa padat terefaksi di PLTU; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
+<p>Cakupan terbatas pada penyaringan biomassa padat torefaksi di PLTU; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
 <h4>Keterkaitan</h4>
 <p>Evaluasi ini menggabungkan kimia, neraca, mutu produk, dan pilihan HTC pada Subbab A-D.</p>
 <h4>Kesalahan umum</h4>
@@ -1084,7 +1084,7 @@
 <p>Pembakaran pada B menjadi dasar neraca energi; kendali proses memengaruhi mutu abu pada D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan listrik bruto dan bersih atau mengabaikan jam operasi serta variasi rendemen menyebabkan estimasi keliru.</p>
-<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Kementerian ESDM (2023), <em>Permen ESDM No. 12 Tahun 2023</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Ditjen EBTKE Kementerian ESDM &amp; PLN EPI (2024), <em>Implementasi Co-firing dan Pemanfaatan Biomassa di Indonesia</em>.</p>
 </details>
 
 <details>
@@ -1281,9 +1281,9 @@
 <li>Pengaruh kadar air dan kehilangan bahan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>TBS</sub> ialah massa TBS; &lt;i&gt;y&lt;/i&gt;<sub>i</sub> hasil basah fraksi per massa TBS; &lt;i&gt;m&lt;/i&gt;<sub>i</sub> massa basah; &lt;i&gt;X&lt;/i&gt;<sub>i</sub> kadar air basis basah; dan &lt;i&gt;m&lt;/i&gt;<sub>kering,i</sub> massa kering. Fraksi &lt;i&gt;i&lt;/i&gt; ialah PKS, sabut, atau EFB.</p>
+<p><i>m</i><sub>TBS</sub> ialah massa TBS; <i>y</i><sub>i</sub> hasil basah fraksi per massa TBS; <i>m</i><sub>i</sub> massa basah; <i>X</i><sub>i</sub> kadar air basis basah; dan <i>m</i><sub>kering,i</sub> massa kering. Fraksi <i>i</i> ialah PKS, sabut, atau EFB.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>i</sub> = &lt;i&gt;y&lt;/i&gt;<sub>i</sub> × &lt;i&gt;m&lt;/i&gt;<sub>TBS</sub>; &lt;i&gt;m&lt;/i&gt;<sub>kering,i</sub> = &lt;i&gt;m&lt;/i&gt;<sub>i</sub> × (1 − &lt;i&gt;X&lt;/i&gt;<sub>i</sub>). Tetapkan basis, pilih hasil sesuai kondisi pabrik, lalu periksa kehilangan dan aliran padat lain; ilustrasi hasil basah: PKS 6%, sabut 12%, EFB 23%.</p>
+<p><i>m</i><sub>i</sub> = <i>y</i><sub>i</sub> × <i>m</i><sub>TBS</sub>; <i>m</i><sub>kering,i</sub> = <i>m</i><sub>i</sub> × (1 − <i>X</i><sub>i</sub>). Tetapkan basis, pilih hasil sesuai kondisi pabrik, lalu periksa kehilangan dan aliran padat lain; ilustrasi hasil basah: PKS 6%, sabut 12%, EFB 23%.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada 1.000 kg TBS, hasilnya PKS 60 kg, sabut 120 kg, EFB 230 kg; total 410 kg basah. Verifikasi: semua fraksi berbasis TBS yang sama. Latihan: EFB 22% dari 1.500 kg TBS? (Jwb: 330 kg).</p>
 <h4>Batas Cakupan</h4>
@@ -1308,9 +1308,9 @@
 <li>Persaingan konsumsi internal dan pasar.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>PKS</sub> ialah massa diterima; &lt;i&gt;X&lt;/i&gt;<sub>PKS</sub> kadar air; &lt;i&gt;HHV&lt;/i&gt;<sub>d</sub> nilai kalor atas kering; &lt;i&gt;Q&lt;/i&gt;<sub>PKS</sub> energi kimia; &lt;i&gt;η&lt;/i&gt; efisiensi; dan &lt;i&gt;Q&lt;/i&gt;<sub>berguna</sub> panas berguna.</p>
+<p><i>m</i><sub>PKS</sub> ialah massa diterima; <i>X</i><sub>PKS</sub> kadar air; <i>HHV</i><sub>d</sub> nilai kalor atas kering; <i>Q</i><sub>PKS</sub> energi kimia; <i>η</i> efisiensi; dan <i>Q</i><sub>berguna</sub> panas berguna.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>&lt;i&gt;Q&lt;/i&gt;<sub>PKS</sub> ≈ &lt;i&gt;m&lt;/i&gt;<sub>PKS</sub> × (1 − &lt;i&gt;X&lt;/i&gt;<sub>PKS</sub>) × &lt;i&gt;HHV&lt;/i&gt;<sub>d</sub>; &lt;i&gt;Q&lt;/i&gt;<sub>berguna</sub> = &lt;i&gt;η&lt;/i&gt; × &lt;i&gt;Q&lt;/i&gt;<sub>PKS</sub>. Bandingkan panas berguna dan biaya pengganti dengan pendapatan ekspor bersih setelah biaya pengeringan, penanganan, angkut, dan mutu.</p>
+<p><i>Q</i><sub>PKS</sub> ≈ <i>m</i><sub>PKS</sub> × (1 − <i>X</i><sub>PKS</sub>) × <i>HHV</i><sub>d</sub>; <i>Q</i><sub>berguna</sub> = <i>η</i> × <i>Q</i><sub>PKS</sub>. Bandingkan panas berguna dan biaya pengganti dengan pendapatan ekspor bersih setelah biaya pengeringan, penanganan, angkut, dan mutu.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>100 kg PKS, air 15%, HHV kering 20 MJ/kg, efisiensi 70% menghasilkan 1.700 MJ energi dan 1.190 MJ panas berguna. Verifikasi: panas berguna di bawah energi kimia. Latihan: massa kering 80 kg PKS pada air 10%? (Jwb: 72 kg).</p>
 <h4>Batas Cakupan</h4>
@@ -1335,9 +1335,9 @@
 <li>Udara, pencampuran, emisi, dan residu pembakaran.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>f</sub> ialah massa sabut diterima; &lt;i&gt;X&lt;/i&gt;<sub>f</sub> kadar air; &lt;i&gt;LHV&lt;/i&gt;<sub>d</sub> nilai kalor bawah kering; &lt;i&gt;Q&lt;/i&gt;<sub>in</sub> energi bahan bakar; &lt;i&gt;η&lt;/i&gt;<sub>b</sub> efisiensi boiler; dan &lt;i&gt;Q&lt;/i&gt;<sub>uap</sub> panas ke sistem uap.</p>
+<p><i>m</i><sub>f</sub> ialah massa sabut diterima; <i>X</i><sub>f</sub> kadar air; <i>LHV</i><sub>d</sub> nilai kalor bawah kering; <i>Q</i><sub>in</sub> energi bahan bakar; <i>η</i><sub>b</sub> efisiensi boiler; dan <i>Q</i><sub>uap</sub> panas ke sistem uap.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>&lt;i&gt;Q&lt;/i&gt;<sub>in</sub> ≈ &lt;i&gt;m&lt;/i&gt;<sub>f</sub> × (1 − &lt;i&gt;X&lt;/i&gt;<sub>f</sub>) × &lt;i&gt;LHV&lt;/i&gt;<sub>d</sub>; &lt;i&gt;Q&lt;/i&gt;<sub>uap</sub> = &lt;i&gt;η&lt;/i&gt;<sub>b</sub> × &lt;i&gt;Q&lt;/i&gt;<sub>in</sub>. Gunakan nilai kalor pada basis konsisten, lalu pantau kadar air, laju umpan, distribusi sabut, udara, temperatur, oksigen gas buang, dan residu.</p>
+<p><i>Q</i><sub>in</sub> ≈ <i>m</i><sub>f</sub> × (1 − <i>X</i><sub>f</sub>) × <i>LHV</i><sub>d</sub>; <i>Q</i><sub>uap</sub> = <i>η</i><sub>b</sub> × <i>Q</i><sub>in</sub>. Gunakan nilai kalor pada basis konsisten, lalu pantau kadar air, laju umpan, distribusi sabut, udara, temperatur, oksigen gas buang, dan residu.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>200 kg sabut, air 40%, LHV kering 17 MJ/kg, efisiensi 65% menghasilkan 2.040 MJ energi dan 1.326 MJ panas uap. Verifikasi: panas uap di bawah energi masukan. Latihan: massa kering 150 kg sabut pada air 30%? (Jwb: 105 kg).</p>
 <h4>Batas Cakupan</h4>
@@ -1362,9 +1362,9 @@
 <li>Serat panjang berisiko menyumbat pencacah dan pengumpan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>EFB</sub> ialah massa basah; &lt;i&gt;X&lt;/i&gt;<sub>EFB</sub> kadar air; &lt;i&gt;m&lt;/i&gt;<sub>kering</sub> massa padatan kering; &lt;i&gt;m&lt;/i&gt;<sub>air</sub> massa air; &lt;i&gt;K&lt;/i&gt;<sub>abu</sub> fraksi kalium pada abu; dan &lt;i&gt;T&lt;/i&gt; temperatur.</p>
+<p><i>m</i><sub>EFB</sub> ialah massa basah; <i>X</i><sub>EFB</sub> kadar air; <i>m</i><sub>kering</sub> massa padatan kering; <i>m</i><sub>air</sub> massa air; <i>K</i><sub>abu</sub> fraksi kalium pada abu; dan <i>T</i> temperatur.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>kering</sub> = &lt;i&gt;m&lt;/i&gt;<sub>EFB</sub> × (1 − &lt;i&gt;X&lt;/i&gt;<sub>EFB</sub>); &lt;i&gt;m&lt;/i&gt;<sub>air</sub> = &lt;i&gt;m&lt;/i&gt;<sub>EFB</sub> × &lt;i&gt;X&lt;/i&gt;<sub>EFB</sub>. Ambil sampel representatif, ukur air dan abu, analisis mineral bila perlu, serta uji ukuran dan pengumpanan; kalium saja tidak menentukan risiko kerak.</p>
+<p><i>m</i><sub>kering</sub> = <i>m</i><sub>EFB</sub> × (1 − <i>X</i><sub>EFB</sub>); <i>m</i><sub>air</sub> = <i>m</i><sub>EFB</sub> × <i>X</i><sub>EFB</sub>. Ambil sampel representatif, ukur air dan abu, analisis mineral bila perlu, serta uji ukuran dan pengumpanan; kalium saja tidak menentukan risiko kerak.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>1.000 kg EFB pada air 60% mengandung 600 kg air dan 400 kg padatan; pada air 30%, massanya sekitar 571,4 kg. Verifikasi: padatan tetap 400 kg. Latihan: padatan 500 kg EFB pada air 50%? (Jwb: 250 kg).</p>
 <h4>Batas Cakupan</h4>
@@ -1389,9 +1389,9 @@
 <li>Peletisasi memadatkan bahan yang sesuai untuk umpan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>0</sub> ialah massa awal; &lt;i&gt;X&lt;/i&gt;<sub>0</sub> kadar air awal; &lt;i&gt;X&lt;/i&gt;<sub>1</sub> kadar air setelah pressing; &lt;i&gt;m&lt;/i&gt;<sub>1</sub> massa setelah pressing; &lt;i&gt;m&lt;/i&gt;<sub>padatan</sub> massa kering; dan &lt;i&gt;R&lt;/i&gt; rendemen massa.</p>
+<p><i>m</i><sub>0</sub> ialah massa awal; <i>X</i><sub>0</sub> kadar air awal; <i>X</i><sub>1</sub> kadar air setelah pressing; <i>m</i><sub>1</sub> massa setelah pressing; <i>m</i><sub>padatan</sub> massa kering; dan <i>R</i> rendemen massa.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>&lt;i&gt;m&lt;/i&gt;<sub>padatan</sub> = &lt;i&gt;m&lt;/i&gt;<sub>0</sub> × (1 − &lt;i&gt;X&lt;/i&gt;<sub>0</sub>); &lt;i&gt;m&lt;/i&gt;<sub>1</sub> = &lt;i&gt;m&lt;/i&gt;<sub>padatan</sub> ÷ (1 − &lt;i&gt;X&lt;/i&gt;<sub>1</sub>); air terpisah = &lt;i&gt;m&lt;/i&gt;<sub>0</sub> − &lt;i&gt;m&lt;/i&gt;<sub>1</sub>; &lt;i&gt;R&lt;/i&gt; = 100 × &lt;i&gt;m&lt;/i&gt;<sub>1</sub> ÷ &lt;i&gt;m&lt;/i&gt;<sub>0</sub>. Urutan umum: sortir, cacah, press, keringkan bila perlu, kondisikan, peletisasi, dinginkan, ayak, lalu simpan kering.</p>
+<p><i>m</i><sub>padatan</sub> = <i>m</i><sub>0</sub> × (1 − <i>X</i><sub>0</sub>); <i>m</i><sub>1</sub> = <i>m</i><sub>padatan</sub> ÷ (1 − <i>X</i><sub>1</sub>); air terpisah = <i>m</i><sub>0</sub> − <i>m</i><sub>1</sub>; <i>R</i> = 100 × <i>m</i><sub>1</sub> ÷ <i>m</i><sub>0</sub>. Urutan umum: sortir, cacah, press, keringkan bila perlu, kondisikan, peletisasi, dinginkan, ayak, lalu simpan kering.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>1.000 kg EFB pada air 60% dipres hingga 45% menghasilkan 400 kg padatan, massa akhir 727,3 kg, air terpisah 272,7 kg, dan rendemen 72,7%. Verifikasi: padatan tetap 400 kg. Latihan: 600 kg pada air 50% dipres hingga 40%? (Jwb: 500 kg).</p>
 <h4>Batas Cakupan</h4>
@@ -1514,7 +1514,7 @@
 <p>Karakter A sampai C menjadi dasar campuran dan batas mutu E.</p>
 <h4>Kesalahan umum</h4>
 <p>Nilai kalor target tidak menjamin keamanan tanpa pemeriksaan air, abu, dan unsur.</p>
-<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Kementerian ESDM (2023), <em>Permen ESDM No. 12 Tahun 2023</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; CREA (2025), <em>Co-firing Biomassa di Indonesia</em>.</p>
 </details>
 
 <details>
@@ -1593,7 +1593,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>m<sub>O₂,st</sub> = 2,667C + 8H + S − O; ṁ<sub>a,st</sub> = ṁ<sub>f</sub> × m<sub>O₂,st</sub> ÷ 0,232; ṁ<sub>a</sub> = λ × ṁ<sub>a,st</sub>. Samakan basis analisis, lalu kendalikan udara primer dan sekunder dengan pemantauan O₂, CO, suhu, dan nyala.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk ṁ<sub>f</sub> 1 kg/s, C 0,40, H 0,05, O 0,35, S 0,01, O₂ teoritis = 1,117 kg/kg; udara teoritis = 4,81 kg/s. Pada λ 1,25, udara aktual ≈ 6,01 kg/s. Verifikasi: λ di atas satu menambah udara. Latihan: udara teoritis 5 kg/s, λ 1,20. (Jwb: 6 kg/s).</p>
+<p>Untuk ṁ<sub>f</sub> 1 kg/s, C 0,40, H 0,05, O 0,35, S 0,01, O₂ teoritis = 1,127 kg/kg; udara teoritis = 4,86 kg/s. Pada λ 1,25, udara aktual ≈ 6,07 kg/s. Verifikasi: λ di atas satu menambah udara. Latihan: udara teoritis 5 kg/s, λ 1,20. (Jwb: 6 kg/s).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup ampas tebu dan sabut sawit padat, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1681,7 +1681,7 @@
 <p>Subbab ini menutup A sampai D dan mengaitkan desain dengan mutu bahan bakar serta ketentuan emisi.</p>
 <h4>Kesalahan umum</h4>
 <p>Kenaikan suhu dianggap panas berguna tanpa laju massa, atau suhu gas rendah dianggap selalu lebih efisien.</p>
-<p><strong>Sumber:</strong> <em>The Handbook of Biomass Combustion and Co-firing</em> (Van Loo &amp; Koppejan, 2008); <em>SNI 8951:2020: Pelet Biomassa untuk Pembangkit Listrik</em> (BSN, 2020).</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Hugot (1986), <em>Handbook of Cane Sugar Engineering</em> (Ed. 3).</p>
 </details>
 </details>
 
@@ -1801,7 +1801,7 @@
 <p>Kendali D dan indikator B mendukung pemantauan keandalan operasi CHP.</p>
 <h4>Kesalahan umum</h4>
 <p>Faktor kapasitas berbeda dari ketersediaan; sinkronisasi juga mensyaratkan kecocokan fasa.</p>
-<p><strong>Sumber:</strong> Kementerian ESDM RI (2023), <em>Permen ESDM No. 12 Tahun 2023</em>; Kementerian LHK RI (2019), <em>Permen LHK No. P.15/2019</em>.</p>
+<p><strong>Sumber:</strong> Kementerian ESDM RI (2020), <em>Permen ESDM No. 20 Tahun 2020 tentang Aturan Jaringan Sistem Tenaga Listrik (Grid Code)</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 </details>
@@ -1827,7 +1827,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>x<sub>b,E</sub> = m<sub>b</sub> × LHV<sub>b</sub> ÷ (m<sub>b</sub> × LHV<sub>b</sub> + m<sub>c</sub> × LHV<sub>c</sub>) × 100%. Uji mutu bahan bakar, pilih jalur sesuai desain, lalu evaluasi peralatan, keselamatan, emisi, dan batas operasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 1 × 15 MJ/kg biomassa dan 9 × 25 MJ/kg batubara menghasilkan x<sub>b,E</sub> = 6,25%. Verifikasi: 15 ÷ 240 × 100% = 6,25%. Latihan: 2 × 12 dan 8 × 24; hitung fraksi energi. (Jwb: 11,11%).</p>
+<p>Contoh: 1 × 15 MJ/kg biomassa dan 9 × 25 MJ/kg batubara menghasilkan x<sub>b,E</sub> = 6,25%. Verifikasi: 15 ÷ 240 × 100% = 6,25%. Latihan: CFB membakar 3,5 kg/s pelet sawit (LHV 17 MJ/kg, kadar air 10%) dan 6,5 kg/s batubara (LHV 21 MJ/kg, kadar air 22%); hitung fraksi energi biomassa dan kadar air campuran. (Jwb: x<sub>b,E</sub> = 30,36%; X<sub>w,camp</sub> = 17,80%).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada biomassa padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1881,7 +1881,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Fluidisasi memerlukan U ≥ u<sub>mf</sub>; X<sub>w</sub> = m<sub>air</sub> ÷ (m<sub>air</sub> + m<sub>kering</sub>). Analisis bahan bakar, ikuti rancangan, dan pantau suhu, tekanan, emisi, abu, serta korosi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 3 × 15 MJ/kg biomassa dan 7 × 24 MJ/kg batubara memberi x<sub>b,E</sub> = 21,13%, bukan batas universal. Verifikasi: 45 ÷ 213 × 100% = 21,13%. Latihan: 2 × 12 dan 8 × 24; hitung fraksi energi. (Jwb: 11,11%).</p>
+<p>Contoh: 3 × 15 MJ/kg biomassa dan 7 × 24 MJ/kg batubara memberi x<sub>b,E</sub> = 21,13%, bukan batas universal. Verifikasi: 45 ÷ 213 × 100% = 21,13%. Latihan: CFB membakar 3,5 kg/s pelet sawit (LHV 17 MJ/kg, kadar air 10%) dan 6,5 kg/s batubara (LHV 21 MJ/kg, kadar air 22%); hitung fraksi energi biomassa dan kadar air campuran. (Jwb: x<sub>b,E</sub> = 30,36%; X<sub>w,camp</sub> = 17,80%).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada biomassa padat CFB dan stoker; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1994,7 +1994,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>C<sub>ref</sub> = C<sub>ukur</sub> × (21 − O<sub>2,ref</sub>) ÷ (21 − O<sub>2,ukur</sub>). Ukur NOx dan oksigen serempak saat stabil, tetapkan acuan unit, lalu hitung konsentrasi terkoreksi sesuai ketentuan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>NOx 180 mg/Nm<sup>3</sup> pada O<sub>2</sub> 10%, dikoreksi ke 6%: 180 × 15 ÷ 11 = 245,5 mg/Nm<sup>3</sup>. Verifikasi: faktor 15/11 = 1,364. Latihan: NOx 220 pada O<sub>2</sub> 8%, koreksi ke 6%? (Jwb: 254,3 mg/Nm<sup>3</sup>).</p>
+<p>NOx 180 mg/Nm<sup>3</sup> pada O<sub>2</sub> 10%, dikoreksi ke 6%: 180 × 15 ÷ 11 = 245,5 mg/Nm<sup>3</sup>. Verifikasi: faktor 15/11 = 1,364. Latihan: NOx 220 pada O<sub>2</sub> 8%, koreksi ke 6%? (Jwb: 253,8 mg/Nm<sup>3</sup>).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup NOx biomassa padat dan co-firing; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -2028,7 +2028,7 @@
 <p>Identifikasi polutan ini mendukung pemilihan parameter pemantauan dan evaluasi baku mutu subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Hasil stoikiometri dianggap konsentrasi cerobong tanpa data debit gas.</p>
-<p><strong>Sumber:</strong> Jenkins et al., <em>Fuel Processing Technology</em> (1998); Hugot, <em>Handbook of Cane Sugar Engineering</em> (1986).</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Kementerian LHK RI (2019), <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 
 <details>
@@ -2044,11 +2044,11 @@
 <li>CEMS memerlukan kalibrasi, validasi, pencatatan, dan pelaporan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>CEMS adalah sistem pemantauan emisi kontinu; C dinyatakan dalam mg/Nm<sup>3</sup> dan O<sub>2</sub> dalam persen. Nilai batas serta kondisi acuan diambil dari lampiran yang berlaku bagi unit.</p>
+<p>CEMS adalah sistem pemantauan emisi kontinu; BME adalah baku mutu emisi (mg/Nm<sup>3</sup>); N<sub>valid</sub> ialah jumlah jam pembacaan sah dalam sehari (jam) dan rasio validitas f<sub>valid</sub> = N<sub>valid</sub> ÷ 24.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>C<sub>ref</sub> = C<sub>ukur</sub> × (21 − O<sub>2,ref</sub>) ÷ (21 − O<sub>2,ukur</sub>). Identifikasi unit, cocokkan klasifikasi dan izin, lalu bandingkan data tervalidasi dengan batas serta kondisi acuan yang tepat.</p>
+<p>Syarat sah data harian CEMS: f<sub>valid</sub> ≥ 0,75 (minimal 18 dari 24 jam) dan kepatuhan terpenuhi bila C<sub>ref,harian</sub> ≤ BME. Identifikasi unit, validasi kelengkapan data jam, lalu bandingkan rerata harian terkoreksi terhadap BME pada lampiran izin.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>CEMS 160 mg/Nm<sup>3</sup> pada O<sub>2</sub> 10%, dikoreksi ke 6%: 160 × 15 ÷ 11 = 218,2 mg/Nm<sup>3</sup>. Verifikasi: faktor 15/11. Latihan: 120 mg/Nm<sup>3</sup> pada O<sub>2</sub> 9%, koreksi ke 6%? (Jwb: 180 mg/Nm<sup>3</sup>).</p>
+<p>Contoh: CEMS mencatat 20 jam sah dalam 24 jam dengan rerata terkoreksi partikulat 82 mg/Nm<sup>3</sup> terhadap BME PLTU eksisting 100 mg/Nm<sup>3</sup>; f<sub>valid</sub> = 20 ÷ 24 = 0,833 (≥ 0,75, sah) dan 82 ≤ 100 (patuh). Verifikasi: 0,75 × 24 = 18 jam minimal terpenuhi. Latihan: CEMS mencatat 16 jam sah dalam sehari dengan rerata SO<sub>2</sub> 480 mg/Nm<sup>3</sup> (BME 550 mg/Nm<sup>3</sup>); apakah pelaporan harian sah? (Jwb: Tidak sah karena f<sub>valid</sub> = 0,667 &lt; 0,75, sehingga wajib pemantauan manual).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup kepatuhan pembangkit biomassa padat atau co-firing; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -2133,7 +2133,7 @@
 <p>Hasil karakterisasi Subbab A mendukung kepatuhan sebelum pemanfaatan pertanian atau konstruksi.</p>
 <h4>Kesalahan umum</h4>
 <p>Satu hasil TCLP atau baku emisi tidak cukup untuk menyimpulkan kelayakan abu.</p>
-<p><strong>Sumber:</strong> <em>Kementerian LHK (2019), Permen LHK P.15/MENLHK/SETJEN/KUM.1/4/2019.</em>; <em>Kementerian ESDM (2023), Permen ESDM No. 12 Tahun 2023.</em></p>
+<p><strong>Sumber:</strong> Pemerintah RI (2021), <em>PP No. 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup (Lampiran IX/XIII FABA &amp; TCLP)</em>; Kementerian LHK RI (2021), <em>PermenLHK No. 6 Tahun 2021 tentang Tata Cara dan Persyaratan Pengelolaan Limbah B3</em>.</p>
 </details>
 
 <details>
@@ -2172,14 +2172,14 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>m<sub>a</sub> = r × m<sub>c</sub>; m<sub>b</sub> = (1 − r) × m<sub>c</sub>. Uji beberapa campuran kontrol dan substitusi untuk kebutuhan air, waktu ikat, kekuatan, durabilitas, serta pelindian menurut spesifikasi produk.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Substitusi 10% dari 100 kg pengikat memerlukan 10 kg abu dan menyisakan 90 kg pengikat. Verifikasi: 10 + 90 = 100 kg. Latihan: substitusi 8% dari 250 kg. (Jwb: abu 20 kg; pengikat 230 kg.)</p>
+<p>Beton struktural memakai 350 kg/m<sup>3</sup> pengikat total dengan substitusi FABA co-firing 15%: m<sub>a</sub> = 52,5 kg/m<sup>3</sup> FABA dan m<sub>b</sub> = 297,5 kg/m<sup>3</sup> semen Portland. Verifikasi: 52,5 + 297,5 = 350 kg/m<sup>3</sup>. Latihan: Campuran paving block memakai 400 kg/m<sup>3</sup> pengikat dengan substitusi FABA 20%; tentukan massa FABA dan semen. (Jwb: FABA 80 kg/m<sup>3</sup>; semen 320 kg/m<sup>3</sup>.)</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada abu padat dalam bahan konstruksi, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
 <p>Karakterisasi dan kepatuhan menentukan kelayakan awal; LOI dibahas pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Angka substitusi abu lain tidak membuktikan kompatibilitas, durabilitas, atau keamanan pelindian.</p>
-<p><strong>Sumber:</strong> <em>Van Loo &amp; Koppejan, eds. (2008), The Handbook of Biomass Combustion and Co-firing.</em>; <em>Basu &amp; Kaushal (2023), Biomass Gasification, Pyrolysis, and Torrefaction, edisi 4.</em></p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Badan Standardisasi Nasional (2014), <em>SNI 2460:2014 (ASTM C618): Spesifikasi Abu Terbang Batubara dan Pozolan Alami sebagai Bahan Campuran Beton</em>.</p>
 </details>
 
 <details>
@@ -2308,7 +2308,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>LCOE = [CAPEX + Σ OPEX<sub>t</sub> ÷ (1 + r)<sup>t</sup>] ÷ [Σ E<sub>t</sub> ÷ (1 + r)<sup>t</sup>]; NPV = −CAPEX + Σ CF<sub>t</sub> ÷ (1 + r)<sup>t</sup>. Tetapkan basis riil atau nominal secara konsisten, hitung arus kas, lalu uji sensitivitas; alokasikan manfaat panas kogenerasi tanpa penghitungan ganda.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: CAPEX Rp10 miliar, OPEX Rp1 miliar/tahun, produksi 2.000 MWh/tahun selama dua tahun, r = 10%; LCOE ≈ Rp3,38 juta/MWh. Penerimaan Rp7 miliar/tahun memberi CF Rp6 miliar/tahun, NPV Rp0,413 miliar, dan IRR ≈ 13,1%. Verifikasi: NPV positif pada diskonto 10%. Latihan: CAPEX Rp8 miliar, OPEX Rp1 miliar/tahun, produksi 1.500 MWh/tahun selama dua tahun, r = 10%; hitung LCOE. (Jwb: sekitar Rp3,38 juta/MWh.)</p>
+<p>Contoh: CAPEX Rp10 miliar, OPEX Rp1 miliar/tahun, produksi 2.000 MWh/tahun selama dua tahun, r = 10%; LCOE ≈ Rp3,38 juta/MWh. Penerimaan Rp7 miliar/tahun memberi CF Rp6 miliar/tahun, NPV Rp0,413 miliar, dan IRR ≈ 13,1%. Verifikasi: NPV positif pada diskonto 10%. Latihan: CAPEX Rp8 miliar, OPEX Rp1 miliar/tahun, produksi 1.500 MWh/tahun selama dua tahun, r = 10%; hitung LCOE. (Jwb: sekitar Rp3,74 juta/MWh.)</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada PLTBm dan kogenerasi residu padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
