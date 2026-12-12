@@ -428,14 +428,14 @@
   <ul>
     <li>Perbedaan batas galat dan galat sebenarnya</li>
     <li>Jaminan yang diberikan batas: galat tidak akan melampaui batas itu</li>
-    <li>Contoh perbandingan batas dan galat sebenarnya pada e^x ≈ 1 + x untuk 0 ≤ x ≤ 0,1</li>
+    <li>Contoh perbandingan batas dan galat sebenarnya pada arctan x ≈ x untuk 0 ≤ x ≤ 0,2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas galat adalah angka yang menjamin galat tidak melampauinya, sedangkan galat sebenarnya adalah selisih yang terjadi pada satu titik. Batas biasanya lebih besar, dan justru karena itu dapat dipakai sebagai jaminan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung batas galat pada selang, lalu hitung galat sebenarnya di beberapa titik, kemudian bandingkan keduanya, misalnya pada e^x ≈ 1 + x untuk 0 ≤ x ≤ 0,1 batasnya 5,53 × 10⁻³ dan galat sebenarnya 5,17 × 10⁻³.</p>
+  <p>Pertama hitung batas galat pada selang, lalu hitung galat sebenarnya di beberapa titik, kemudian bandingkan keduanya, misalnya pada arctan x ≈ x untuk 0 ≤ x ≤ 0,2 batasnya 8,00 × 10⁻³ dan galat sebenarnya di x = 0,2 sebesar 2,60 × 10⁻³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada hampiran e^x ≈ 1 + x untuk 0 ≤ x ≤ 0,1 dengan M = e^{0,1} ≈ 1,1052, batasnya (1,1052/2)(0,1)² ≈ 5,53 × 10⁻³ sedangkan galat sebenarnya di x = 0,1 sebesar 5,17 × 10⁻³, sehingga batas itu aman. Latihan: bandingkan batas dan galat sebenarnya pada hampiran sin x ≈ x untuk |x| ≤ 0,2.</p>
+  <p>Contoh: pada hampiran arctan x ≈ x untuk 0 ≤ x ≤ 0,2 dengan |f″(t)| = 2t/(1 + t²)² ≤ 0,4 pada [0; 0,2], batasnya (0,4/2)(0,2)² = 8,00 × 10⁻³ sedangkan galat sebenarnya di x = 0,2 sebesar 2,60 × 10⁻³, sehingga batas itu aman. Latihan: bandingkan batas dan galat sebenarnya pada hampiran sin x ≈ x untuk |x| ≤ 0,2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menuntut batas terketat; yang dituntut hanya batas yang sah dan cukup kecil untuk keperluan yang dinyatakan.</p>
   <h4>Keterkaitan</h4>
@@ -585,14 +585,14 @@
   <ul>
     <li>Hampiran kuadrat yang meninggalkan galat berorde x³</li>
     <li>Hampiran kubik yang meninggalkan galat berorde x⁴</li>
-    <li>Contoh perbandingan galat ketiga tingkat pada 1/(1 + x)</li>
+    <li>Contoh perbandingan galat ketiga tingkat pada ln(1 + x)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Galat orde tinggi adalah galat yang tersisa setelah beberapa suku dipakai. Setiap penambahan satu suku menurunkan orde galat satu tingkat, sehingga galatnya menyusut lebih cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama susun hampiran dengan tingkat yang diinginkan, lalu tandai suku pertama yang dihilangkan, kemudian tetapkan orde galatnya, misalnya hampiran kuadrat 1/(1 + x) ≈ 1 − x + x² meninggalkan galat berorde x³.</p>
+  <p>Pertama susun hampiran dengan tingkat yang diinginkan, lalu tandai suku pertama yang dihilangkan, kemudian tetapkan orde galatnya, misalnya hampiran kuadrat ln(1 + x) ≈ x − x²/2 meninggalkan galat berorde x³.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada x = 0,1 (acuan 1/1,1 ≈ 0,909091), hampiran linear 0,9 bergalat 9,09 × 10⁻³, kuadrat 0,91 bergalat 9,09 × 10⁻⁴, dan kubik 0,909 bergalat 9,09 × 10⁻⁵. Latihan: bandingkan ketiga tingkat pada (1 + x)^{1/3} di x = 0,1.</p>
+  <p>Contoh: pada x = 0,1 (acuan ln 1,1 ≈ 0,0953102), hampiran linear x = 0,1 bergalat 4,69 × 10⁻³, kuadrat x − x²/2 = 0,095 bergalat 3,10 × 10⁻⁴, dan kubik x − x²/2 + x³/3 ≈ 0,0953333 bergalat 2,32 × 10⁻⁵. Latihan: bandingkan ketiga tingkat pada (1 + x)^{1/3} di x = 0,1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai tingkat tiga; teorema Taylor beserta bentuk sisa yang umum menjadi milik Buku 32 dan tidak dibangun di sini.</p>
   <h4>Keterkaitan</h4>
@@ -620,9 +620,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Batas keberlakuan orde galat adalah jarak tempat suku berorde tinggi tidak lagi dapat diabaikan. Di luar jarak itu, pola penyusutan masih cenderung berlaku tetapi taksirannya menjadi jauh dari kenyataan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung galat pada jarak yang cukup besar, lalu bandingkan dengan taksiran berdasarkan orde, kemudian simpulkan batas keberlakuannya, misalnya x = 1 memberi galat 0,086 pada √(1 + x) sedangkan taksiran berorde x² memberi 0,25.</p>
+  <p>Pertama hitung galat pada jarak yang cukup besar, lalu bandingkan dengan taksiran berdasarkan orde, kemudian simpulkan batas keberlakuannya, misalnya x = 1 memberi galat 0,0858 pada √(1 + x) sedangkan taksiran berorde x² dari (1/8)x² memberi 0,125 (dan ekstrapolasi pola dari x = 0,1 memberi 0,119).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada √(1 + x) di x = 1 nilai sebenarnya 1,41421 dan hampiran linear 1,5, sehingga galatnya 0,0858 — lebih kecil daripada taksiran 0,25 tetapi jauh lebih besar daripada pola di jarak kecil. Latihan: periksa galat hampiran ln(1 + x) ≈ x di x = 1.</p>
+  <p>Contoh: pada √(1 + x) di x = 1 nilai sebenarnya 1,41421 dan hampiran linear 1,5, sehingga galatnya 0,0858; angka ini menyimpang dari taksiran orde x² sebesar 0,119–0,125 dan jauh lebih besar daripada pola di jarak kecil. Latihan: periksa galat hampiran ln(1 + x) ≈ x di x = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu contoh; pemilihan radius pemakaian hampiran secara menyeluruh dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -1084,16 +1084,16 @@
   <p>Pembaca mampu menunjukkan ketaksamaan yang tetap sah tetapi menjadi terlalu longgar pada selang lebar, lalu menjelaskan akibatnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh batas |sin x − x| ≤ x²/2 yang menjadi sangat longgar pada x besar</li>
+    <li>Contoh batas MVT orde satu |sin x − x| ≤ x² yang menjadi sangat longgar pada x besar</li>
     <li>Pembedaan ketaksamaan yang salah dan ketaksamaan yang longgar</li>
     <li>Kesimpulan bahwa ketaksamaan longgar tetap sah, tetapi kurang berguna</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ketaksamaan longgar adalah ketaksamaan yang benar tetapi batasnya jauh lebih besar daripada kenyataan. Ketaksamaan semacam itu tetap sah dan tetap memberi jaminan, hanya jaminannya lemah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa kebenaran ketaksamaan, lalu bandingkan batasnya dengan nilai sebenarnya, kemudian simpulkan kegunaannya, misalnya |sin x − x| ≤ x²/2 memberi batas 0,5 pada x = 1 sedangkan selisih sebenarnya 0,1585.</p>
+  <p>Pertama periksa kebenaran ketaksamaan, lalu bandingkan batasnya dengan nilai sebenarnya, kemudian simpulkan kegunaannya, misalnya batas MVT orde satu |sin x − x| ≤ x² memberi batas 1 pada x = 1 sedangkan selisih sebenarnya 0,1585.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada x = 1 batas x²/2 = 0,5 sudah lebih besar daripada nilai |sin x| sendiri, sehingga jaminannya hampir tidak berguna. Latihan: periksa batas yang sama pada x = 0,5 dan nilai sebenarnya.</p>
+  <p>Contoh: pada x = 1 batas MVT orde satu x² = 1 jauh melampaui selisih sebenarnya 0,1585 (bahkan lebih besar daripada nilai |sin 1| sendiri), sehingga jaminannya tidak berguna. Latihan: periksa batas yang sama pada x = 0,5 dan nilai sebenarnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berhenti pada satu contoh; pemilihan lebar selang yang wajar menjadi bahan Bab 16.</p>
   <h4>Keterkaitan</h4>
