@@ -465,7 +465,7 @@
   <p>Tentukan kandidat identitas dari persamaan e + a = a, lalu periksa apakah kandidat itu anggota domain. Jika kandidat tidak berada di dalam domain, simpulkan bahwa identitas tidak ada pada domain tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Bandingkan penjumlahan pada bilangan bulat positif ℤ⁺ = {1, 2, 3, ...} dan bilangan bulat nonnegatif ℤ≥0 = {0, 1, 2, ...}. Langkah 1: Jika e identitas penjumlahan pada ℤ⁺, gunakan a = 1 sehingga e + 1 = 1; maka e = 0. Langkah 2: Karena 0 ∉ ℤ⁺, domain ℤ⁺ tidak mempunyai identitas penjumlahan, sedangkan 0 ∈ ℤ≥0 dan 0 + n = n + 0 = n untuk setiap n ∈ ℤ≥0. Hasil akhir: ℤ⁺ tidak mempunyai identitas penjumlahan, tetapi ℤ≥0 mempunyai identitas penjumlahan 0. Verifikasi: Pada domain kedua, 0 + 4 = 4 + 0 = 4, sedangkan 0 bukan anggota domain pertama. Latihan: Tentukan apakah himpunan bilangan bulat negatif mempunyai identitas penjumlahan dengan menggunakan unsur 1 sebagai penguji persamaan e + a = a.</p>
+  <p>Contoh terhitung: Bandingkan penjumlahan pada bilangan bulat positif ℤ⁺ = {1, 2, 3, ...} dan bilangan bulat nonnegatif ℤ≥0 = {0, 1, 2, ...}. Langkah 1: Jika e identitas penjumlahan pada ℤ⁺, gunakan a = 1 sehingga e + 1 = 1; maka e = 0. Langkah 2: Karena 0 ∉ ℤ⁺, domain ℤ⁺ tidak mempunyai identitas penjumlahan, sedangkan 0 ∈ ℤ≥0 dan 0 + n = n + 0 = n untuk setiap n ∈ ℤ≥0. Hasil akhir: ℤ⁺ tidak mempunyai identitas penjumlahan, tetapi ℤ≥0 mempunyai identitas penjumlahan 0. Verifikasi: Pada domain kedua, 0 + 4 = 4 + 0 = 4, sedangkan 0 bukan anggota domain pertama. Latihan: Tentukan apakah himpunan bilangan bulat negatif mempunyai identitas penjumlahan dengan menggunakan unsur −1 sebagai penguji persamaan e + a = a.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perbandingan dibatasi pada bilangan bulat positif dan bilangan bulat nonnegatif dengan operasi penjumlahan biasa. Ketiadaan identitas pada bilangan bulat positif ditentukan oleh syarat keanggotaan domain, bukan oleh kegagalan memiliki invers.</p>
@@ -1522,7 +1522,7 @@
   <p>Untuk membuktikan produk uv merupakan unit, gunakan v⁻¹u⁻¹ sebagai kandidat invers dan periksa hasil perkalian dari kedua sisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tinjau 3 dan 7 dalam U(10). Langkah 1: Hitung 3·7 = 21 ≡ 1 mod 10, sehingga 3 dan 7 saling menjadi invers. Langkah 2: Produk 3·3 ≡ 9 mod 10 juga unit karena 9·9 = 81 ≡ 1 mod 10. Hasil akhir: Produk dua unit yang diperiksa, 3·3, adalah unit dengan invers 9. Verifikasi: (3·3)·9 = 9·9 = 81 ≡ 1 mod 10. Latihan: Dalam U(12), tentukan hasil kali 5 dan 11 serta invers hasil kali tersebut.</p>
+  <p>Contoh terhitung: Tinjau 3 dan 7 dalam U(10). Langkah 1: Hitung 3·7 = 21 ≡ 1 mod 10, sehingga 3 dan 7 saling menjadi invers. Langkah 2: Untuk produk 3·3 ≡ 9 mod 10, kandidat invers menurut urutan terbalik adalah 7·7 = 49 ≡ 9 mod 10, dan 9·9 = 81 ≡ 1 mod 10. Hasil akhir: Produk dua unit yang diperiksa, 3·3, adalah unit dengan invers 9. Verifikasi: (3·3)·9 = 9·9 = 81 ≡ 1 mod 10. Latihan: Dalam U(12), tentukan hasil kali 5 dan 11 serta invers hasil kali tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Modulus n tetap sama dan lebih besar dari 1. Asosiativitas perkalian kelas sudah diketahui; invers tidak diasumsikan ada untuk kelas yang bukan unit.</p>
@@ -2488,7 +2488,7 @@
   <p>Kesamaan banyaknya koset tidak menyatakan bahwa pasangan koset yang bersesuaian identik sebagai himpunan. H tidak perlu normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Alat: Bab 12, subbab D, dan Bab 14, subbab E. Menyiapkan penggunaan indeks tanpa memilih sisi koset; grup hasil bagi tetap dibahas pada Buku 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
+  <p>Alat: Bab 4, subbab D, Bab 12, subbab A, dan Bab 14, subbab E. Menyiapkan penggunaan indeks tanpa memilih sisi koset; grup hasil bagi tetap dibahas pada Buku 14. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §6.2; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §3.2</p>
 
   </details>
 
