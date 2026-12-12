@@ -201,7 +201,7 @@
   <details>
   <summary><h3>B. Diferensial sebagai perubahan kecil nilai fungsi</h3></summary>
 
-  <p><strong>Catatan:</strong> Diferensial adalah perubahan kecil pada peubah, ditulis dx, beserta perubahan kecil yang bersesuaian pada fungsi, ditulis dy =.</p>
+  <p><strong>Catatan:</strong> Diferensial adalah perubahan kecil pada peubah, ditulis dx, beserta perubahan kecil yang bersesuaian pada fungsi, ditulis dy = f′(x) dx.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -349,7 +349,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian ketaksamaan segitiga; sifat itu dipakai sebagai alat, dan pembuktiannya menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai nilai mutlak Buku 01 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.2 ketaksamaan nilai mutlak. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10.</p>
+  <p>Subbab ini memakai nilai mutlak Buku 01 Bab 3 dan menjadi dasar Subbab B sampai E. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 ulasan nilai mutlak dan ketaksamaan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10.</p>
   <h4>Kesalahan umum</h4>
   <p>Membatasi setiap suku dengan nilai terbesar pada titik ujung yang berbeda, sehingga batas yang diperoleh terlalu ketat dan tidak sah.</p>
 
@@ -418,7 +418,7 @@
   <details>
   <summary><h3>D. Membaca batas galat sebagai jaminan, bukan perkiraan</h3></summary>
 
-  <p><strong>Catatan:</strong> Batas galat adalah angka yang menjamin galat tidak melampauinya, sedangkan galat sebenarnya adalah selisih yang terjadi pada.</p>
+  <p><strong>Catatan:</strong> Batas galat adalah angka yang menjamin galat tidak melampauinya, sedangkan galat sebenarnya adalah selisih yang terjadi pada satu titik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -495,14 +495,14 @@
   <ul>
     <li>Perbandingan galat pada selisih yang diperkecil sepuluh kali</li>
     <li>Faktor penyusutan sekitar seratus kali pada pola kuadrat</li>
-    <li>Contoh galat hampiran 1/(1 + x) ≈ 1 − x pada x = 0,1 dan x = 0,01</li>
+    <li>Contoh penyusutan kuadrat (1/(1 + x) ≈ 1 − x) dan kubik (1/(1 + x) ≈ 1 − x + x²) pada x = 0,1 dan x = 0,01</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pola penyusutan galat adalah keteraturan besar galat ketika jarak titik hitung ke titik sentuh diperkecil. Pada hampiran linear galatnya sebanding dengan kuadrat jarak, sehingga jarak yang menjadi sepersepuluh membuat galat menjadi sekitar seperseratus.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung galat pada dua jarak berbeda, lalu bandingkan nisbahnya, kemudian periksa apakah nisbah itu mendekati kuadrat nisbah jaraknya, misalnya galat pada x = 0,1 dan 0,01 berbanding sekitar 100.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada 1/(1 + x) ≈ 1 − x, galat di x = 0,1 (0,90909 vs 0,9) sebesar 9,09 × 10⁻³ dan di x = 0,01 (0,990099 vs 0,99) sebesar 9,90 × 10⁻⁵ dengan nisbah sekitar 92, dekat ke 100. Latihan: periksa pola itu pada hampiran ln(1 + x) ≈ x.</p>
+  <p>Contoh: pada hampiran linear 1 − x, galat di x = 0,1 sebesar 9,09 × 10⁻³ dan di x = 0,01 sebesar 9,90 × 10⁻⁵ (menyusut ~92 kali, dekat 100); pada hampiran kuadrat 1 − x + x², galat di x = 0,1 sebesar 9,09 × 10⁻⁴ dan di x = 0,01 sebesar 9,90 × 10⁻⁷ (menyusut ~918 kali, dekat 1.000). Latihan: periksa pola itu pada hampiran ln(1 + x) ≈ x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya menunjukkan pola melalui hitungan; jaminan formalnya berasal dari teorema nilai rata-rata umum dan bentuk sisa, yang dibahas pada Bab 11 dan Buku 32.</p>
   <h4>Keterkaitan</h4>
@@ -642,7 +642,7 @@
   <details>
   <summary><h3>A. Pernyataan teorema Rolle dan ketiga syaratnya</h3></summary>
 
-  <p><strong>Catatan:</strong> Teorema Rolle menyatakan bahwa bila f kontinu pada [a, b], terturunkan pada (a, b), dan f(a) = f(b), maka terdapat paling.</p>
+  <p><strong>Catatan:</strong> Teorema Rolle menyatakan bahwa bila f kontinu pada [a, b], terturunkan pada (a, b), dan f(a) = f(b), maka terdapat paling sedikit satu titik c di dalam (a, b) dengan f′(c) = 0.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -732,7 +732,7 @@
   <details>
   <summary><h3>D. Membaca teorema Rolle melalui gambar</h3></summary>
 
-  <p><strong>Catatan:</strong> Pembacaan melalui gambar adalah cara memahami Rolle secara visual: bila kedua ujung kurva sama tinggi, kurva harus berbalik.</p>
+  <p><strong>Catatan:</strong> Pembacaan melalui gambar adalah cara memahami Rolle secara visual: bila kedua ujung kurva sama tinggi, kurva harus berbalik arah di antaranya, dan di titik pembalikan itu garis singgungnya mendatar.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -772,7 +772,7 @@
   <ul>
     <li>Contoh fungsi yang gagal di syarat kekontinuan ujung tetapi tetap mempunyai f′ = 0</li>
     <li>Alasan: teorema hanya memberi syarat cukup, bukan syarat perlu</li>
-    <li>Contoh f(x) = x² pada (0, 1] yang tetap berpuncak datar di luar selang</li>
+    <li>Contoh f(x) = x² pada [−1, 1] dengan f(1) diubah menjadi 0</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Syarat cukup adalah syarat yang menjamin kesimpulan bila dipenuhi, tanpa menjadi satu-satunya jalan. Teorema Rolle bersifat demikian, sehingga kegagalan syaratnya tidak berarti titik dengan f′ = 0 tidak ada.</p>
@@ -829,7 +829,7 @@
   <details>
   <summary><h3>B. Pernyataan teorema dan ketiga syaratnya</h3></summary>
 
-  <p><strong>Catatan:</strong> Teorema nilai rata-rata menyatakan bahwa bila f kontinu pada [a, b] dan terturunkan pada (a, b), maka terdapat c di dalam.</p>
+  <p><strong>Catatan:</strong> Teorema nilai rata-rata menyatakan bahwa bila f kontinu pada [a, b] dan terturunkan pada (a, b), maka terdapat c di dalam selang itu dengan f′(c) sama dengan laju rata-ratanya.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1108,7 +1108,7 @@
 <details>
 <summary><h2>Bab 8: Membuktikan Ketaksamaan dan Kemonotonan dengan MVT</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini memakai teorema nilai rata-rata untuk membuktikan ketaksamaan dan sifat naik-turun yang lazim muncul dalam analisis. Bab ini khusus membahas pembuktian ketaksamaan konkret dengan teorema nilai rata-rata, sedangkan bukti monoton tidak diulang di sini karena sudah ditetapkan pada bab berikutnya.</p>
+<p><strong>Catatan:</strong> Bab ini memakai teorema nilai rata-rata untuk membuktikan ketaksamaan dan sifat naik-turun yang lazim muncul dalam analisis. Bab ini khusus membahas pembuktian ketaksamaan konkret dengan teorema nilai rata-rata, sedangkan bukti teorema kemonotonan tidak diulang di sini karena ditetapkan secara menyeluruh pada Bab 10.</p>
 
   <details>
   <summary><h3>A. Pola pembuktian ketaksamaan dengan fungsi bantu</h3></summary>
@@ -1270,7 +1270,7 @@
   <details>
   <summary><h3>A. Pernyataan teorema nilai rata-rata Cauchy</h3></summary>
 
-  <p><strong>Catatan:</strong> Teorema nilai rata-rata Cauchy menyatakan bahwa perbandingan dua selisih nilai fungsi sama dengan perbandingan turunan.</p>
+  <p><strong>Catatan:</strong> Teorema nilai rata-rata Cauchy menyatakan bahwa perbandingan dua selisih nilai fungsi sama dengan perbandingan turunan keduanya di suatu titik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1377,7 +1377,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan kedua besaran sebagai fungsi peubah bersama, lalu susun perbandingan turunannya, kemudian tafsirkan hasilnya, misalnya perbandingan turunan x² dan x³ adalah 2/(3x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk besaran x² dan x³ pada x = 2, perbandingan lajunya 2(2)/(3(4)) = 1/3 sehingga besaran ketiga berubah tiga kali lebih cepat. Latihan: bandingkan laju x dan ln x pada x = 2.</p>
+  <p>Contoh: untuk besaran x² dan x³ pada x = 2, perbandingan lajunya 2(2)/(3(4)) = 1/3 sehingga besaran kedua (x³) berubah tiga kali lebih cepat. Latihan: bandingkan laju x dan ln x pada x = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan laju pada besaran yang tidak sepeubah; keadaan itu memerlukan bahan buku lanjutan dan tidak termasuk cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -1607,7 +1607,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai turunan kedua Buku 04 dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.10 pendekatan kuadrat. Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §4.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghilangkan pembagi 2 pada suku kuadrat, sehingga kecekungan hamirannya tidak lagi sama dengan fungsi aslinya.</p>
+  <p>Menghilangkan pembagi 2 pada suku kuadrat, sehingga kecekungan hampirannya tidak lagi sama dengan fungsi aslinya.</p>
 
   </details>
 
@@ -1631,7 +1631,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung turunan sampai ketiga, lalu susun P₃ dengan pembagi yang sesuai, kemudian periksa keempat kesamaannya, misalnya √(1 + x) memberi tambahan suku x³/16.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pendekatan kubik √(1 + x) adalah 1 + x/2 − x²/8 + x³/16, yang di x = 0,1 memberi 1,0488125 dengan galat sekitar 2 × 10⁻⁶. Latihan: susun pendekatan kubik sin x di a = 0.</p>
+  <p>Contoh: pendekatan kubik √(1 + x) adalah 1 + x/2 − x²/8 + x³/16, yang di x = 0,1 memberi 1,0488125 dengan galat sekitar 3,7 × 10⁻⁶. Latihan: susun pendekatan kubik sin x di a = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya sampai orde tiga; penambahan suku lebih tinggi menuntut teorema Taylor dan menjadi bahan Buku 32.</p>
   <h4>Keterkaitan</h4>
@@ -2175,7 +2175,7 @@
   <details>
   <summary><h3>E. Kasus batas: galat yang saling membatalkan dan galat yang saling memperkuat</h3></summary>
 
-  <p><strong>Catatan:</strong> Galat yang saling membatalkan adalah keadaan ketika galat dua masukan berlawanan tanda sehingga hasilnya lebih teliti daripada.</p>
+  <p><strong>Catatan:</strong> Galat yang saling membatalkan adalah keadaan ketika galat dua masukan berlawanan tanda sehingga hasilnya lebih teliti daripada batas.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2272,7 +2272,7 @@
   <details>
   <summary><h3>C. Membandingkan hampiran linear, kuadrat, dan deret pada satu titik</h3></summary>
 
-  <p><strong>Catatan:</strong> Perbandingan tingkat hampiran adalah kegiatan menghitung beberapa hampiran pada satu titik untuk melihat seberapa cepat.</p>
+  <p><strong>Catatan:</strong> Perbandingan tingkat hampiran adalah kegiatan menghitung beberapa hampiran pada satu titik untuk melihat seberapa cepat galatnya menyusut.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2287,7 +2287,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perbandingan tingkat hampiran adalah kegiatan menghitung beberapa hampiran pada satu titik untuk melihat seberapa cepat galatnya menyusut. Setiap penambahan suku biasanya memperbaiki hasil, tetapi perbaikannya makin kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama hitung hampiran linear, lalu kuadrat, kemudian deret beberapa suku, lalu bandingkan galatnya masing-masing, misalnya e^{0,5} memberi 1,5; 1,625; dan 1,6487.</p>
+  <p>Pertama hitung hampiran linear, lalu kuadrat, kemudian deret beberapa suku, lalu bandingkan galatnya masing-masing, misalnya e^{0,5} memberi 1,5; 1,625; dan lima suku memberi 1,64844.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: e^{0,5} dengan hampiran linear 1,5 bergalat 0,1487, dengan kuadrat 1,625 bergalat 0,0237, dan dengan lima suku (sampai pangkat empat) 1,64844 bergalat 0,00028. Latihan: bandingkan tiga tingkat hampiran untuk sin 0,5.</p>
   <h4>Batas Cakupan</h4>
@@ -2369,7 +2369,7 @@
   <details>
   <summary><h3>A. Membedakan keabsahan hampiran dari ketelitiannya</h3></summary>
 
-  <p><strong>Catatan:</strong> Keabsahan hampiran adalah sifat bahwa garis singgung memang ada di titik sentuh, sedangkan ketelitiannya adalah seberapa dekat.</p>
+  <p><strong>Catatan:</strong> Keabsahan hampiran adalah sifat bahwa garis singgung memang ada di titik sentuh, sedangkan ketelitiannya adalah seberapa dekat hampiran itu dengan fungsi pada jarak tertentu.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2526,7 +2526,7 @@
   <details>
   <summary><h3>A. Menulis batas galat sebagai galat yang pasti terjadi</h3></summary>
 
-  <p><strong>Catatan:</strong> Penulisan batas galat menuntut kata yang menyatakan jaminan, sedangkan penulisan galat terukur menuntut kata yang menyatakan.</p>
+  <p><strong>Catatan:</strong> Penulisan batas galat menuntut kata yang menyatakan jaminan, sedangkan penulisan galat terukur menuntut kata yang menyatakan perkiraan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2586,7 +2586,7 @@
   <details>
   <summary><h3>C. Kesalahan tanda pada galat dan pada batas galat</h3></summary>
 
-  <p><strong>Catatan:</strong> Galat dapat ditulis bertanda untuk menunjukkan arah penyimpangan, tetapi batas galat selalu berupa bilangan tak negatif karena.</p>
+  <p><strong>Catatan:</strong> Galat dapat ditulis bertanda untuk menunjukkan arah penyimpangan, tetapi batas galat selalu berupa bilangan tak negatif karena menyatakan jarak.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2730,7 +2730,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama pilih titik sentuh terdekat yang mudah dihitung, lalu susun hampirannya, kemudian hitung galat dan batasnya, dan tutup dengan laporan, misalnya √26 dari a = 25.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: √26 dihampiri dari a = 25 dengan L(x) = 5 + (x − 25)/10 sehingga L(26) = 5,1, sedangkan nilai sebenarnya 5,09902 dan batas galat pada selang itu 0,01. Latihan: jalankan alur yang sama untuk ln 1,02.</p>
+  <p>Contoh: √26 dihampiri dari a = 25 dengan L(x) = 5 + (x − 25)/10 sehingga L(26) = 5,1, sedangkan nilai sebenarnya 5,09902 dan batas galat pada selang itu 0,001. Latihan: jalankan alur yang sama untuk ln 1,02.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah langkah lain; alur ini sudah mencakup kelima langkah yang dituntut buku ini.</p>
   <h4>Keterkaitan</h4>
