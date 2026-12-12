@@ -792,7 +792,7 @@
 <h4>Batas Cakupan</h4>
 <p>Gunakan sebagai penyaring calon; asimtot tegak dan perilaku ujung kurva dibahas di Buku 06 Bab 8.</p>
 <h4>Keterkaitan</h4>
-<p>Menyiapkan Subbab A dan melengkapi prosedur selang tertutup saat titik kutub masuk selang. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §2.6 perilaku fungsi rasional di dekat asimtot tegak. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.3.</p>
+<p>Menyiapkan Subbab A dan melengkapi prosedur selang tertutup saat titik kutub masuk selang. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §2.2 perilaku fungsi rasional di dekat asimtot tegak. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.3.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap nilai dekat titik kutub sebagai bilangan besar yang bisa dibandingkan, padahal tidak berhingga dan bukan jawaban.</p>
 </details>
@@ -1591,7 +1591,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya laju tetap per tahap; laju berubah terhadap waktu memerlukan integral yang dibahas dalam kalkulus integral.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi waktu tempuh Subbab A dan memakai aritmetika laju dari Buku 01 Bab 23. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §3.5 masalah laju dan waktu tempuh. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
+<p>Melengkapi waktu tempuh Subbab A dan memakai aritmetika laju dari Buku 01 Bab 23. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §3.4 masalah laju dan waktu tempuh. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Merata-ratakan laju kedua tahap, padahal waktu total menjumlahkan panjang tiap tahap dibagi lajunya.</p>
 </details>
@@ -2384,7 +2384,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kriteria berhenti mengakhiri perulangan, misalnya |xn+1 − xn| &lt; ε, dengan ε batas ketelitian. Selisih langkah hanya perkiraan galat.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tetapkan ε dan jumlah langkah maksimum; ulangi sampai syarat terpenuhi, lalu laporkan hasil dan jumlah langkah. Contoh: akar x² − 2 dengan ε = 10⁻⁶ berhenti setelah empat langkah pada x ≈ 1,414214.</p>
+<p>Tetapkan ε dan jumlah langkah maksimum; ulangi sampai syarat terpenuhi, lalu laporkan hasil dan jumlah langkah. Contoh: akar x² − 2 dari x₀ = 1 dengan ε = 10⁻⁶ dan syarat |xₙ₊₁ − xₙ| &lt; ε berhenti setelah lima langkah di x₅ ≈ 1,414214.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: pada pencarian akar x² − 2 dari x₀ = 1 dengan ε = 10⁻⁶, selisih |x₄ − x₃| ≈ 2,1 × 10⁻⁶ masih melebihi ε sehingga perulangan berhenti di x₅ ≈ 1,414214 dengan selisih |x₅ − x₄| ≈ 1,6 × 10⁻¹² dan galat terhadap √2 di bawah 10⁻¹². Latihan: tentukan banyaknya langkah yang diperlukan bila ε = 10⁻³ pada soal yang sama.</p>
 <h4>Batas Cakupan</h4>
@@ -2619,7 +2619,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cek titik pemenuh semua kendala; cek batas nilai fungsi di daerah layak; nyatakan sebab jawaban tiada. Contoh tabung volume 10.000 cm³, bahan paling banyak 500 cm²: mustahil dibuat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: tabung bervolume 10.000 cm³ memerlukan bahan paling sedikit 6π(10.000/(2π))^(2/3) ≈ 2.570 cm² pada keadaan optimum, sehingga batas bahan 500 cm² membuat daerah layaknya kosong. Latihan: periksa apakah kotak bervolume 1.000 cm³ dengan bahan paling banyak 400 cm² dapat dibuat.</p>
+<p>Contoh: tabung bervolume 10.000 cm³ memerlukan bahan paling sedikit 6π(10.000/(2π))^(2/3) ≈ 2.569 cm² pada keadaan optimum, sehingga batas bahan 500 cm² membuat daerah layaknya kosong. Latihan: periksa apakah kotak bervolume 1.000 cm³ dengan bahan paling banyak 400 cm² dapat dibuat.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya menandai tiga sebab; daerah layak sebagai sistem pertidaksamaan dibahas di Buku 01 Bab 2 dan Buku 18.</p>
 <h4>Keterkaitan</h4>
@@ -2777,7 +2777,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya pemeriksaan sederhana; ketelitian alat dan galat lanjut di Buku 08 Bab 14, grafik terperinci di Buku 06 Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan pemeriksaan silang pada Bab 6 Subbab B dan Bab 17 Subbab D. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §3.2 penggunaan teknologi pada analisis fungsi. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
+<p>Melanjutkan pemeriksaan silang pada Bab 6 Subbab B dan Bab 17 Subbab D. Sumber: Boelkins dkk., <em>Active Calculus</em> 2e (2025), §3.3 penggunaan teknologi pada analisis fungsi. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Meniadakan titik kritis karena grafik datar; dua titik berdekatan bisa menyatu dalam satu piksel.</p>
 </details>
