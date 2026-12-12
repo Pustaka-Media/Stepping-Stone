@@ -22,7 +22,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Nyatakan besaran optimasi dan satuannya; pilih peubah keputusan dan batas; susun f(x) dari hubungan, hanya memuat peubah itu. Contoh luas pagar persegi panjang, keliling 40 meter: L(x) = x(20 − x), 0 ≤ x ≤ 20.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: sebuah kawat 40 cm dibentuk persegi panjang, luasnya ditulis L(x) = x(20 − x) cm² untuk lebar x cm dengan 0 ≤ x ≤ 20, sehingga masalahnya menjadi mencari x yang membuat L terbesar. Latihan: sebuah kotak tanpa tutup bervolume 500 cm³ beralas persegi bersisi s cm; tuliskan luas bahan sebagai fungsi s, yaitu 2s² + 2000/s, dan sebutkan batas s &gt; 0.</p>
+<p>Contoh: sebuah kawat 40 cm dibentuk persegi panjang, luasnya ditulis L(x) = x(20 − x) cm² untuk lebar x cm dengan 0 ≤ x ≤ 20, sehingga masalahnya menjadi mencari x yang membuat L terbesar. Latihan: sebuah kotak tanpa tutup bervolume 500 cm³ beralas persegi bersisi s cm; tuliskan luas bahan sebagai fungsi s, yaitu A(s) = s² + 2000/s, dan sebutkan batas s &gt; 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Berhenti pada fungsi sasaran dan daerah layak; pencarian dibahas di Subbab B–E, penggabungan kendala di Bab 14 buku ini.</p>
 <h4>Keterkaitan</h4>
@@ -276,7 +276,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Faktorkan f′ dan catat pangkat faktor; uji tanda per selang, simpulkan perubahan tanda dari faktor berpangkat ganjil. Contoh f(x) = x⁵: f′(x) = 5x⁴ bertanda positif di kedua sisi x = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: f(x) = x⁴ mempunyai titik kritis x = 0 yang bukan ekstrem karena f′(x) = 4x³ negatif di kiri dan positif di kanan, sehingga sebenarnya x = 0 adalah minimum; sedangkan g(x) = x⁵ dengan g′(x) = 5x⁴ bertanda positif di kedua sisi sehingga x = 0 bukan ekstrem. Latihan: tetapkan jenis titik kritis f(x) = (x − 1)⁴.</p>
+<p>Contoh: f(x) = x⁴ mempunyai f′(x) = 4x³ berpangkat ganjil (negatif di kiri, positif di kanan) sehingga x = 0 adalah minimum lokal; sebaliknya g(x) = x⁵ mempunyai g′(x) = 5x⁴ berpangkat genap (positif di kedua sisi) sehingga x = 0 bukan ekstrem. Latihan: tetapkan jenis titik kritis f(x) = (x − 1)⁴.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada polinomial terfaktor; bentuk kurva dan titik belok dibahas di Buku 06 Bab 4.</p>
 <h4>Keterkaitan</h4>
@@ -439,29 +439,29 @@
 <p>Menyimpulkan bukan ekstrem hanya karena f″(c) = 0, sehingga minimum pada x⁴ terlewat.</p>
 </details>
 <details>
-<summary><h3>F. Menyusun fungsi waktu dari gambar rute</h3></summary>
-<p><strong>Catatan:</strong> Fokus: memindahkan rute ke gambar berskala.</p>
+<summary><h3>F. Interpretasi grafis kecekungan dan perubahan kemiringan pada optimasi</h3></summary>
+<p><strong>Catatan:</strong> Fokus: membaca kecekungan dan perubahan kemiringan pada grafik fungsi optimasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menggambar rute berskala, melambangkan titik persinggahan, dan menyusun panjang tiap tahap.</p>
+<p>Pembaca mampu membaca tanda f″ dan jenis ekstrem langsung dari bentuk lengkungan grafik.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Gambar rute dengan sumbu tepian dan arah menyeberang</li>
-<li>Lambangkan x sebagai jarak persinggahan dari proyeksi titik awal</li>
-<li>Susun panjang tahap pertama dan kedua dari gambar</li>
+<li>Cekung ke atas: kemiringan garis singgung terus bertambah</li>
+<li>Cekung ke bawah: kemiringan garis singgung terus berkurang</li>
+<li>Perubahan kecekungan menandai titik belok pada kurva</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Gambar rute berskala memuat titik penting dengan jarak sebenarnya. Titik persinggahan ialah tempat rute berpindah tahap.</p>
+<p>Grafik cekung ke atas (f″ &gt; 0) melengkung membuka ke atas dengan garis singgung di bawah kurva; cekung ke bawah (f″ &lt; 0) membuka ke bawah.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gambar rute, tandai awal/akhir/persinggahan, beri lambang x; susun panjang tahap dengan Pythagoras atau selisih lurus. Contoh perahu 3 km tegak lurus tepian, jalan kaki 8 km di tepian: √(9 + x²) dan 8 − x.</p>
+<p>Amati arah lengkungan di sekitar titik mendatar (f′ = 0): lengkungan membuka ke atas menandakan minimum lokal, membuka ke bawah menandakan maksimum lokal. Contoh f(x) = x³ − 3x cekung ke bawah untuk x &lt; 0 (maksimum di x = −1) dan cekung ke atas untuk x &gt; 0 (minimum di x = 1).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: perahu menyeberang dari titik 3 km di seberang tepian dan berjalan 8 km di tepian menghasilkan panjang tahap √(9 + x²) dan 8 − x untuk x jarak titik persinggahan dari titik proyeksi awal. Latihan: susun panjang kedua tahap bila jarak menyeberang 4 km dan panjang tepian 10 km.</p>
+<p>Contoh: kurva biaya rata-rata AC(q) = q + 100/q untuk q &gt; 0 mempunyai AC″(q) = 200/q³ &gt; 0 sehingga grafiknya selalu cekung ke atas dan titik mendatarnya q = 10 pasti minimum global. Latihan: tentukan selang cekung ke atas dan ke bawah pada f(x) = x³ − 6x² + 9x dari tanda f″(x) = 6x − 12.</p>
 <h4>Batas Cakupan</h4>
-<p>Hasilnya hanya panjang; pembagian dengan kecepatan dan waktu minimum dibahas di Subbab A. Rute dengan banyak persinggahan tidak dibahas.</p>
+<p>Terbatas pada pembacaan kualitatif kecekungan di sekitar titik kritis; sketsa kurva lengkap dibahas di Buku 06 Bab 4.</p>
 <h4>Keterkaitan</h4>
-<p>Menyiapkan Subbab A dan B dengan gambar yang sama; memakai Pythagoras dari Buku 01 Bab 8. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §4.7 penyusunan gambar pada masalah waktu tempuh. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.5.</p>
+<p>Melengkapi Subbab B dan C dengan sudut pandang grafik sebelum latihan terpadu Subbab G. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §4.3 hubungan kecekungan dan bentuk grafik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.5.</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap panjang tahap pertama hanya jarak mendatar, padahal perahu bergerak miring sehingga panjangnya sisi miring segitiga.</p>
+<p>Mengira grafik yang bernilai positif selalu cekung ke atas, padahal kecekungan ditentukan oleh perubahan kemiringan, bukan tinggi kurva.</p>
 </details>
 <details>
 <summary><h3>G. Latihan terpadu: dua uji pada satu fungsi</h3></summary>
@@ -1175,7 +1175,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Nyatakan waktu sebagai jumlah panjang lintasan dibagi kecepatan, turunkan terhadap posisi pantul, selesaikan dan baca sebagai perbandingan sudut: cermin datar memenuhi sin θ₁ = sin θ₂ sehingga θ₁ = θ₂.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: sumber cahaya di (1, 2) dan penerima di (5, 2) dengan cermin pada sumbu x memberi titik pantul x = 3 dan kedua sudut sama besar, yaitu sekitar 63,4°. Latihan: tentukan titik pantul bila sumber di (0, 3) dan penerima di (4, 1) terhadap sumbu x.</p>
+<p>Contoh: sumber cahaya di (1, 2) dan penerima di (5, 2) dengan cermin pada sumbu x memberi titik pantul x = 3 dengan Δx = 2 dan Δy = 2 sehingga sudut datang dan sudut pantul terhadap garis normal sama besar, yaitu arctan(2/2) = 45°. Latihan: tentukan titik pantul bila sumber di (0, 3) dan penerima di (4, 1) terhadap sumbu x.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya cermin datar dalam satu medium; pembiasan atau hukum Snellius milik Fisika, sedangkan bukti variasional di luar rumpun ini.</p>
 <h4>Keterkaitan</h4>
@@ -1198,9 +1198,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Jarak terpendek di permukaan adalah garis lurus pada bidang hasil pembukaan, yang mempertahankan panjang ruas di permukaan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pilih pembukaan yang memuat kedua titik, gambarkan, lalu hitung jarak dengan Pythagoras: kubus bersisi 1 dengan titik di dua sisi bersebelahan memberi √(2² + 1²) = √5 ≈ 2,236.</p>
+<p>Pilih pembukaan yang memuat kedua titik, gambarkan, lalu hitung jarak dengan Pythagoras: kubus bersisi 1 dari titik sudut alas (0, 0, 0) ke titik sudut atas berseberangan (1, 1, 1) melalui dua sisi memberi √(2² + 1²) = √5 ≈ 2,236.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada kubus bersisi 1, jarak terpendek dari titik tengah rusuk alas ke titik tengah rusuk tegak di seberangnya adalah √5 ≈ 2,236 satuan melalui pembukaan dua sisi. Latihan: tentukan jarak terpendek sepanjang selimut silinder berjari-jari 3 cm dan tinggi 8 cm dari titik di tepi alas ke titik di tepi atas yang berseberangan.</p>
+<p>Contoh: pada kubus bersisi 1, jarak terpendek dari titik sudut alas (0, 0, 0) ke titik sudut atas berseberangan (1, 1, 1) adalah √(2² + 1²) = √5 ≈ 2,236 satuan melalui pembukaan dua sisi (sedangkan antara dua titik tengah rusuk (0,5; 0; 0) dan (1; 1; 0,5) berjarak √(1,5² + 0,5²) = √2,5 ≈ 1,581). Latihan: tentukan jarak terpendek sepanjang selimut silinder berjari-jari 3 cm dan tinggi 8 cm dari titik di tepi alas ke titik di tepi atas yang berseberangan.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya bangun yang permukaannya dapat dibuka menjadi bidang; bola memerlukan geometri diferensial di luar rumpun ini.</p>
 <h4>Keterkaitan</h4>
@@ -1333,7 +1333,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya biaya total sederhana; asimtot dan bentuk kurva biaya rata-rata dibahas sebagai grafik di Buku 06 Bab 14.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan bentuk x + k/x dari Bab 5 Subbab C; menjadi bahan perbandingan pada Bab 10. Sumber: Rowland dan Tozer, <em>Clinical Pharmacokinetics and Pharmacodynamics</em> 4e, Lippincott Williams &amp; Wilkins (2011), prinsip besaran per satuan waktu dan dosis yang dipakai sebagai analogi biaya per unit. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
+<p>Melanjutkan bentuk x + k/x dari Bab 5 Subbab C; menjadi bahan perbandingan pada Bab 10. Sumber: Chiang &amp; Wainwright, <em>Fundamental Methods of Math. Economics</em> 4e (2005), Bab 9 biaya rata-rata dan biaya marginal. Pembanding: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap minimum biaya rata-rata sama dengan keuntungan maksimum, padahal keduanya menjawab hal berbeda.</p>
 </details>
@@ -1408,7 +1408,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama nyatakan q sebagai fungsi p, lalu hitung dq/dp, kemudian substitusikan p dan q pada titik yang ditanyakan, misalnya q = 20 − 2p memberi dq/dp = −2 sehingga pada p = 5 dan q = 10 diperoleh E = (5/10)(−2) = −1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: q = 20 − 2p pada p = 5 memberi E = −1, yaitu permintaan berelastisitas unit; pada p = 8 dan q = 4 diperoleh E = −2, yaitu permintaan elastis. Latihan: hitung elastisitas q = 30 − 3p pada p = 4 dan pada p = 9, lalu sebutkan keadaannya.</p>
+<p>Contoh: q = 20 − 2p pada p = 5 memberi E = −1, yaitu permintaan berelastisitas unit; pada p = 8 dan q = 4 diperoleh E = (8/4)(−2) = −4, yaitu permintaan elastis. Latihan: hitung elastisitas q = 30 − 3p pada p = 4 dan pada p = 9, lalu sebutkan keadaannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya elastisitas titik pada fungsi permintaan sederhana; elastisitas busur dan silang di luar rumpun, penurunan logaritmik pada Bab 15.</p>
 <h4>Keterkaitan</h4>
@@ -1481,9 +1481,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Inelastis: |E| &lt; 1; elastis: |E| &gt; 1; unit: |E| = 1. Di inelastis, harga naik menaikkan R; di elastis, harga turun menaikkan R.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama hitung E pada harga yang berlaku, lalu tentukan daerahnya, kemudian putuskan arah perubahan harga, misalnya pada q = 20 − 2p di p = 2 diperoleh E = −0,2 sehingga harga layak dinaikkan.</p>
+<p>Pertama hitung E pada harga yang berlaku, lalu tentukan daerahnya, kemudian putuskan arah perubahan harga, misalnya pada q = 20 − 2p di p = 2 diperoleh E = −0,25 sehingga harga layak dinaikkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada q = 20 − 2p, harga p = 2 memberi |E| = 0,2 sehingga kenaikan harga menaikkan penerimaan dari 32 menjadi lebih besar, sedangkan p = 8 memberi |E| = 4 sehingga penurunan harga justru menaikkan penerimaan. Latihan: tentukan arah perubahan harga yang menaikkan penerimaan pada q = 50 − 5p di p = 4.</p>
+<p>Contoh: pada q = 20 − 2p, harga p = 2 memberi |E| = 0,25 sehingga kenaikan harga menaikkan penerimaan dari 32 menjadi lebih besar, sedangkan p = 8 memberi |E| = 4 sehingga penurunan harga justru menaikkan penerimaan. Latihan: tentukan arah perubahan harga yang menaikkan penerimaan pada q = 50 − 5p di p = 4.</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku untuk perubahan kecil dengan fungsi permintaan tetap; perubahan besar perlu dihitung ulang. Pajak per unit dibahas pada Bab 19.</p>
 <h4>Keterkaitan</h4>
@@ -1535,9 +1535,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Waktu tiap tahap = panjang lintasan dibagi kecepatannya. Waktu total menjumlahkan waktu semua tahap dan menjadi fungsi t(x) bila rute melalui titik persinggahan berjarak x.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Gambar rute, beri lambang x pada persinggahan, hitung tiap tahap dengan Pythagoras, bagi kecepatan dan jumlahkan: perahu 3 km dari tepian, 5 km/jam; jalan kaki 4 km/jam sepanjang 8 km memberi t(x) = √(9 + x²)/5 + (8 − x)/4.</p>
+<p>Gambar rute, beri lambang x pada persinggahan, hitung tiap tahap dengan Pythagoras, bagi kecepatan dan jumlahkan: perahu 3 km dari tepian, 3 km/jam; jalan kaki 5 km/jam sepanjang 8 km memberi t(x) = √(9 + x²)/3 + (8 − x)/5.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: t(x) = √(9 + x²)/5 + (8 − x)/4 memberi t′(x) = x/(5√(9 + x²)) − 1/4 sehingga x = 1 km, dengan t(1) = 2,061 jam; bandingkan t(0) = 2,600 jam dan t(8) = 2,475 jam. Latihan: tentukan x terbaik bila kecepatan perahu 4 km/jam dan kecepatan jalan kaki 5 km/jam pada rute yang sama.</p>
+<p>Contoh: t(x) = √(9 + x²)/3 + (8 − x)/5 memberi t′(x) = x/(3√(9 + x²)) − 1/5 = 0 sehingga x = 2,25 km dengan t(2,25) = 2,400 jam; bandingkan dengan ujung selang t(0) = 2,600 jam dan t(8) = 2,848 jam. Latihan: tentukan x terbaik bila kecepatan perahu 4 km/jam dan kecepatan jalan kaki 5 km/jam pada rute yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya kecepatan tetap dan satu persinggahan; kasus lain tak diselesaikan dengan turunan biasa. Asal kecepatan dibahas dalam Fisika.</p>
 <h4>Keterkaitan</h4>
@@ -1637,7 +1637,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Selesaikan t′(x) = 0 tanpa batas, periksa selang rute; jika di luar, bandingkan waktu di ujung: t(x) = √(9 + x²)/3 + (2 − x)/5 memberi x = 2,25 di luar 0 ≤ x ≤ 2, jadi jawabannya x = 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada t(x) = √(9 + x²)/3 + (2 − x)/5 dengan rute 0 ≤ x ≤ 2, titik kritis x = 2,25 jatuh di luar sehingga waktu terpendek ada di ujung x = 2 dengan t = 1,803 jam. Latihan: tentukan x terbaik bila rutenya dibatasi 0 ≤ x ≤ 1 pada fungsi yang sama.</p>
+<p>Contoh: pada t(x) = √(9 + x²)/3 + (2 − x)/5 dengan rute 0 ≤ x ≤ 2, titik kritis x = 2,25 jatuh di luar sehingga waktu terpendek ada di ujung x = 2 dengan t(2) = √13/3 ≈ 1,202 jam. Latihan: tentukan x terbaik bila rutenya dibatasi 0 ≤ x ≤ 1 pada fungsi yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya memeriksa ujung rute; penyataan kendala secara sistematis dengan fungsi bantu dibahas pada Bab 14 dan Bab 15.</p>
 <h4>Keterkaitan</h4>
@@ -1745,7 +1745,7 @@
 <h4>Batas Cakupan</h4>
 <p>Model gaya linear; gaya kuadrat seperti hambatan udara memakai pola serupa pada Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai aturan hasil kali dan turunan polinomial Buku 04 Bab 2; contoh daya sederhana. Sumber: Nocedal &amp; Wright, <em>Numerical Optimization</em> 2e (2006), Bab 1 contoh memaksimumkan besaran hasil kali dua fungsi yang berlawanan arah. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
+<p>Memakai aturan hasil kali dan turunan polinomial Buku 04 Bab 2; contoh daya sederhana. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §4.7 aplikasi optimasi daya mekanik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghitung daya pada kecepatan tertinggi karena mengira daya selalu terbesar pada kecepatan maksimum.</p>
 </details>
@@ -1793,9 +1793,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kekuatan lentur sebanding b·h²; untuk kekuatan tetap, b·h² tetap. Bahan paling hemat saat h/b sebesar mungkin dalam batas rencana.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama tulis syarat kekuatan b·h² = K, lalu susun luas penampang A = b·h sebagai fungsi satu peubah, kemudian minimumkan A dengan turunan, misalnya K = 32 memberi b = 4 cm dan h = 8 cm untuk A = 32 cm².</p>
+<p>Tulis syarat penampang lingkaran b² + h² = d², nyatakan h² = d² − b² dalam kekuatan S = b·h², lalu selesaikan S′(b) = 0; untuk d = 10 cm diperoleh b = 10/√3 ≈ 5,77 cm dan h = 10√(2/3) ≈ 8,16 cm.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: balok berkekuatan b·h² = 32 cm³ memerlukan bahan paling sedikit pada b = 4 cm dan h = 8 cm, yaitu A = 32 cm², sedangkan b = 8 cm dan h = 2 cm memberi kekuatan yang sama dengan A = 16 cm² tetapi bentuk yang jauh lebih rendah. Latihan: tentukan b dan h pada K = 54 cm³ yang meminimumkan luas penampang bila h paling banyak 9 cm.</p>
+<p>Contoh: balok persegi panjang yang dipotong dari batang silinder berdiameter d = 10 cm (b² + h² = 100) mencapai kekuatan lentur maksimum S = b·h² = b(100 − b²) pada S′(b) = 100 − 3b² = 0, yakni b = 10/√3 ≈ 5,77 cm dan h = 10√(2/3) ≈ 8,16 cm dengan S_maks ≈ 384,9 cm³. Latihan: tentukan b dan h terkuat dari batang silinder berdiameter d = 12 cm.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada penampang persegi panjang dan kekuatan lentur sederhana; penampang I dan tegangan lengkap dibahas Teknik Sipil.</p>
 <h4>Keterkaitan</h4>
@@ -1818,7 +1818,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kemasan hemat bahan meminimumkan luas permukaan pada volume tetap; batas tinggi h ≤ H dapat menggeser optimum ke batas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama tentukan ukuran optimum tanpa batas tinggi, lalu periksa apakah tingginya memenuhi h ≤ H, kemudian bila tidak, pakai h = H dan hitung turunannya ulang, misalnya V = 1.000 cm³ memberi sisi 10 cm dan tinggi 10 cm</p>
+<p>Pertama tentukan ukuran optimum tanpa batas tinggi, lalu periksa apakah tingginya memenuhi h ≤ H, kemudian bila tidak, pakai h = H dan hitung turunannya ulang, misalnya V = 1.000 cm³ memberi sisi 10 cm dan tinggi 10 cm.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: kotak bervolume 1.000 cm³ paling hemat bahan berukuran 10 × 10 × 10 cm, tetapi bila tinggi maksimum 8 cm maka ukuran terbaik menjadi 11,18 × 11,18 × 8 cm dengan bahan sekitar 608 cm². Latihan: tentukan ukuran hemat bahan untuk volume 512 cm³ bertinggi paling banyak 4 cm.</p>
 <h4>Batas Cakupan</h4>
@@ -1893,13 +1893,13 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Faktor keamanan lebih besar dari satu mengalikan beban rencana atau membagi kekuatan izin, sehingga komponen lebih besar dari optimum teoretis.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama hitung ukuran optimum pada beban nominal, lalu kalikan beban itu dengan faktor keamanan, kemudian hitung ulang ukuran dan sebutkan keduanya, misalnya balok dengan K = 32 cm³ pada faktor keamanan 1,5 menuntut K = 48 cm³.</p>
+<p>Pertama hitung ukuran optimum pada beban nominal, lalu kalikan beban itu dengan faktor keamanan, kemudian hitung ulang ukuran dan sebutkan keduanya, misalnya batang berdiameter d = 10 cm dengan kelonggaran keamanan 10% pada diameter efektif (d_ef = 9 cm) memberi b ≈ 5,20 cm dan h ≈ 7,35 cm.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: balok yang pada beban nominal cukup dengan b = 4 cm dan h = 8 cm memerlukan b = 4,62 cm dan h = 9,24 cm bila faktor keamanannya 1,5, karena K naik dari 32 menjadi 48 cm³. Latihan: tentukan ukuran balok pada faktor keamanan 2 untuk beban nominal yang sama.</p>
+<p>Contoh: jika kekuatan perlu S_rencana = 1,5 × 384,9 ≈ 577,4 cm³ dengan faktor keamanan 1,5, maka diameter batang minimum naik dari 10 cm menjadi 10 × 1,5^(1/3) ≈ 11,45 cm (memberi b ≈ 6,61 cm dan h ≈ 9,35 cm). Latihan: hitung diameter minimum batang bila faktor keamanannya 2 untuk S_nominal = 384,9 cm³.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada satu faktor keamanan pengali beban; aturan dengan beberapa faktor dibahas Teknik Sipil.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup Bab 13 dan menyiapkan Bab 19 tentang sensitivitas parameter. Sumber: Chiang &amp; Wainwright, <em>Fundamental Methods of Math. Economics</em> 4e (2005), Bab 9 pengaruh parameter pada nilai optimum sebagai pola analisis sensitivitas. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
+<p>Menutup Bab 13 dan menyiapkan Bab 19 tentang sensitivitas parameter. Sumber: Stewart dkk., <em>Calculus: Early Transcendentals</em> 9e (2021), §4.7 pengaruh batas dan parameter pada desain teknik. Pembanding: Strang &amp; Herman, <em>Calculus Vol. 1</em> (2016), §4.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menerapkan faktor keamanan pada luas akhir, bukan beban, sehingga bentuk penampang tidak lagi optimum.</p>
 </details>
@@ -2078,7 +2078,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Nyatakan λ dari Lx = 0, substitusikan ke Ly = 0, lalu gunakan kendala. Contoh: maksimum x²y, x + y = 6 memberi 2xy = x², x = 2y, y = 2, x = 4.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: maksimum x²y dengan kendala x + y = 6 tercapai di x = 4 dan y = 2 dengan nilai 32 dan λ = 8. Latihan: minimumkan x² + y² dengan kendala x + 2y = 5.</p>
+<p>Contoh: maksimum x²y dengan kendala x + y = 6 tercapai di x = 4 dan y = 2 dengan nilai 32 dan λ = 4² = 16. Latihan: minimumkan x² + y² dengan kendala x + 2y = 5.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada kendala linear dua peubah; kendala lengkung di Subbab C, lebih dari satu kendala di Buku 18 Bab 8.</p>
 <h4>Keterkaitan</h4>
@@ -2128,7 +2128,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Selesaikan pada c dan c + Δc; bandingkan selisih nilai optimum dengan λ pertama. Contoh: maksimum x·y, x + y = 10 memberi λ = 5; kendala 10,2 menaikkan optimum sekitar 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: maksimum x·y dengan kendala x + y = 10 adalah 25 dengan λ = 5; bila anggaran kendala naik menjadi 11, nilai optimumnya 30,25 sehingga per satuan tambahan bernilai sekitar 5,25, berdekatan dengan λ pada titik awal. Latihan: tafsirkan λ = 8 pada masalah x²y dengan kendala x + y = 6 bila kendalanya dinaikkan menjadi 6,1.</p>
+<p>Contoh: maksimum x·y dengan kendala x + y = 10 adalah 25 dengan λ = 5; bila anggaran kendala naik menjadi 11, nilai optimumnya 30,25 sehingga per satuan tambahan bernilai sekitar 5,25, berdekatan dengan λ pada titik awal. Latihan: tafsirkan λ = 16 pada masalah x²y dengan kendala x + y = 6 bila kendalanya dinaikkan menjadi 6,1.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya perkiraan orde pertama untuk perubahan kecil. Teorema selubung dan bukti formal di Buku 18 Bab 8; penerapan ekonomi lengkap di cabang ekonomi.</p>
 <h4>Keterkaitan</h4>
@@ -2403,15 +2403,15 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Jika f′(xn) = 0, perhitungan gagal karena pembagian nol</li>
-<li>f(x) = x³ − 2x + 1 dari tebakan 1 berakhir di titik kritis</li>
+<li>f(x) = x³ − x − 1 dari tebakan 1/√3 gagal karena f′ = 0</li>
 <li>Ganti tebakan awal atau gunakan metode yang lebih aman</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Newton gagal jika f′(xn) = 0 atau iterasi berayun jauh dari akar; konvergensi tak dijamin untuk sembarang tebakan awal.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Periksa f′ di sekitar tebakan awal; jika ada titik f′ = 0 di dekatnya, pilih tebakan lain. Pantau f(xn), hentikan bila membesar. Contoh: f(x) = x³ − 2x + 1, x₀ = 1 memberi f′(1) = 1; x₀ = 0,577 hampir gagal.</p>
+<p>Periksa f′ di sekitar tebakan awal; jika ada titik f′ = 0 di dekatnya, pilih tebakan lain. Pantau f(xn), hentikan bila membesar. Contoh: f(x) = x³ − x − 1, x₀ = 1,5 konvergen ke 1,3247; x₀ = 0,5774 hampir gagal.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: f(x) = x³ − 2x + 1 mempunyai akar dekat 1,618; tebakan awal 1 memberi deretan yang konvergen, sedangkan tebakan awal 0,577 membuat f′ hampir nol sehingga langkahnya melompat jauh. Latihan: jelaskan mengapa tebakan awal 0 pada f(x) = x³ − 3x gagal dipakai pada metode Newton.</p>
+<p>Contoh: f(x) = x³ − x − 1 mempunyai akar real tunggal x ≈ 1,3247; tebakan awal x₀ = 1,5 konvergen cepat ke 1,3247, sedangkan tebakan awal x₀ = 0,5774 dekat titik kritis x = 1/√3 membuat f′(x₀) ≈ 0 sehingga garis singgung nyaris mendatar dan langkahnya melompat jauh. Latihan: jelaskan mengapa tebakan awal 0 pada f(x) = x³ − 3x gagal dipakai pada metode Newton.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya mengenali penyebab; syarat konvergensi dan metode bagi dua dibahas di Burden Bab 2.1 dan Bab 2.4.</p>
 <h4>Keterkaitan</h4>
@@ -2513,7 +2513,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Kondisi penghentian gradien, misalnya |f′| &lt; ε atau selisih nilai fungsi antar-langkah &lt; ε. Sisa gradien menandai kedekatan ke titik kritis.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Tentukan ε; catat gradien dan nilai fungsi tiap langkah; hentikan bila salah satu syarat terpenuhi. Contoh f(x) = x², α = 0,5, x₀ = 4: |f′| 8; 4; 2; 1, maka |f′| &lt; 0,5 terpenuhi langkah keempat.</p>
+<p>Tentukan ε; catat gradien dan nilai fungsi tiap langkah; hentikan bila salah satu syarat terpenuhi. Contoh f(x) = x², α = 0,25, x₀ = 4: |f′| berturut-turut 8; 4; 2; 1; 0,5; 0,25, maka |f′| &lt; 0,5 terpenuhi pada langkah kelima.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: f(x) = x² dengan α = 0,5 dari x₀ = 4 memberi deret 4 → 0 → 0 sehingga berhenti pada langkah kedua dengan sisa besar gradien nol. Latihan: tentukan langkah berhenti bila ε = 0,1 pada f(x) = x² dengan α = 0,25 dari x₀ = 2.</p>
 <h4>Batas Cakupan</h4>
@@ -2567,9 +2567,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Analisis sensitivitas mengukur perubahan optimum saat parameter bergeser, melalui turunan dx*/dk.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama tulis titik optimum sebagai fungsi parameter, lalu turunkan terhadap parameter, kemudian hitung nilainya pada parameter yang berlaku, misalnya meminimumkan A = 2s² + 4V/s memberi s<em> = V^{1/3} sehingga ds</em>/dV = (1/3)V^{−2/3}.</p>
+<p>Pertama tulis titik optimum sebagai fungsi parameter, lalu turunkan terhadap parameter, kemudian hitung nilainya pada parameter yang berlaku, misalnya meminimumkan A = 2s² + 4V/s memberi s* = V^{1/3} sehingga ds*/dV = (1/3)V^{−2/3}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada kemasan bervolume V, titik optimum s<em> = V^{1/3}; bila V = 1.000 cm³ maka s</em> = 10 cm dan kenaikan volume sebesar 1 cm³ hanya menaikkan s<em> sekitar 0,033 cm. Latihan: hitung kepekaan s</em> terhadap V pada V = 512 cm³.</p>
+<p>Contoh: pada kemasan bervolume V, titik optimum s* = V^{1/3}; bila V = 1.000 cm³ maka s* = 10 cm dan kenaikan volume sebesar 1 cm³ hanya menaikkan s<em> sekitar 0,033 cm. Latihan: hitung kepekaan s</em> terhadap V pada V = 512 cm³.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada satu parameter dan fungsi sederhana; banyak parameter, matriks, dan ketidakpastian dibahas di Statistika dan Buku 18 Bab 8.</p>
 <h4>Keterkaitan</h4>
@@ -2594,7 +2594,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cari jawaban tanpa batas sebagai fungsi parameter; tentukan parameter saat jawaban menyentuh batas; bandingkan nilai batas untuk parameter di atasnya. Contoh kemasan 1.000 cm³: tinggi 10 cm, ambang H = 10 cm.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada kemasan bervolume 1.000 cm³, batas tinggi H mulai aktif pada H = 10 cm; untuk H ≥ 10 cm jawabannya interior dengan s ≈ 10 cm, sedangkan untuk H &lt; 10 cm jawabannya di batas dengan s = √(250/H). Latihan: tentukan ambang batas tinggi untuk volume 512 cm³.</p>
+<p>Contoh: pada kemasan bervolume 1.000 cm³, batas tinggi H mulai aktif pada H = 10 cm; untuk H ≥ 10 cm jawabannya interior dengan s ≈ 10 cm, sedangkan untuk H &lt; 10 cm jawabannya di batas dengan s = √(1000/H). Latihan: tentukan ambang batas tinggi untuk volume 512 cm³.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada satu batas sederhana; beberapa batas aktif bersamaan memerlukan syarat komplementer di Buku 18 Bab 8.</p>
 <h4>Keterkaitan</h4>
@@ -2619,7 +2619,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cek titik pemenuh semua kendala; cek batas nilai fungsi di daerah layak; nyatakan sebab jawaban tiada. Contoh tabung volume 10.000 cm³, bahan paling banyak 500 cm²: mustahil dibuat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: tabung bervolume 10.000 cm³ memerlukan bahan paling sedikit sekitar 2.400 cm² pada keadaan optimum, sehingga batas bahan 500 cm² membuat daerah layaknya kosong. Latihan: periksa apakah kotak bervolume 1.000 cm³ dengan bahan paling banyak 400 cm² dapat dibuat.</p>
+<p>Contoh: tabung bervolume 10.000 cm³ memerlukan bahan paling sedikit 6π(10.000/(2π))^(2/3) ≈ 2.570 cm² pada keadaan optimum, sehingga batas bahan 500 cm² membuat daerah layaknya kosong. Latihan: periksa apakah kotak bervolume 1.000 cm³ dengan bahan paling banyak 400 cm² dapat dibuat.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya menandai tiga sebab; daerah layak sebagai sistem pertidaksamaan dibahas di Buku 01 Bab 2 dan Buku 18.</p>
 <h4>Keterkaitan</h4>
@@ -2644,7 +2644,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama ubah satu angka masukan sebesar satu persen, lalu hitung ulang jawaban, kemudian bandingkan kedua hasilnya, misalnya laba maksimum pada model permintaan linear berubah kurang dari satu persen ketika biaya per unit naik satu persen.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada π(q) = −0,5q² + 17q − 10, kenaikan biaya per unit dari 3 menjadi 3,03 menggeser q optimum dari 17 menjadi 16,985 dan menurunkan laba maksimum hanya sekitar 0,255. Latihan: periksa ketahanan q optimum bila biaya per unit turun satu persen.</p>
+<p>Contoh: pada π(q) = −0,5q² + (20 − c)q − 10, kenaikan biaya c dari 3 menjadi 3,03 menggeser q* = 20 − c dari 17 menjadi 16,97 dan menurunkan laba maksimum dari 134,5 menjadi 133,99 (turun sekitar 0,51). Latihan: periksa ketahanan q optimum bila biaya per unit turun satu persen.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya pemeriksaan berangka; pembuktian analisis galat dan galat pembulatan desimal dibahas di Buku 08 Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -2669,7 +2669,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tetapkan parameter uji dan rentangnya; catat jawaban tiap nilai; simpulkan tindakan aman. Contoh biaya per unit boleh naik sampai 4 sebelum laba puncak turun di bawah batas rencana.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada π(q) = −0,5q² + (20 − c)q − 10 dengan c biaya per unit, q optimum = 10 − c/2 sehingga kenaikan c sebesar 1 menurunkan q optimum 0,5 unit dan laba maksimum sekitar 0,25. Latihan: susun laporan sensitivitas untuk kemasan bervolume tetap terhadap perubahan volume sebesar lima persen.</p>
+<p>Contoh: pada π(q) = −0,5q² + (20 − c)q − 10 dengan c biaya per unit, q* = 20 − c sehingga kenaikan c sebesar 1 (dari 3 ke 4) menurunkan q* sebesar 1 unit (dari 17 ke 16) dan menurunkan laba maksimum dari 134,5 menjadi 118 (turun 16,5). Latihan: susun laporan sensitivitas untuk kemasan bervolume tetap terhadap perubahan volume sebesar lima persen.</p>
 <h4>Batas Cakupan</h4>
 <p>Laporan kualitatif dan berangka sederhana; statistik dan selang kepercayaan atas ketidakpastian dibahas di cabang Statistika.</p>
 <h4>Keterkaitan</h4>
@@ -2698,7 +2698,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Masukkan titik jawaban ke semua kendala; uji jenisnya dengan turunan sesuai; cek satuan dan tanda; ulangi dengan parameter digeser sedikit. Contoh jawaban q = 17 pada model Bab 9 lulus keempat pemeriksaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: jawaban q = 17 pada π(q) = −0,5q² + 17q − 10 lulus pemeriksaan daerah layak bila kapasitas mencukupi, lulus pemeriksaan jenis karena π″ = −1 &lt; 0, lulus pemeriksaan satuan karena q bersatuan unit, dan lulus pemeriksaan ketahanan karena pergeseran biaya satu persen hanya menggeser q sekitar 0,015 unit. Latihan: jalankan keempat pemeriksaan pada jawaban x = 2 untuk f(x) = x + 4/x.</p>
+<p>Contoh: jawaban q = 17 pada π(q) = −0,5q² + 17q − 10 lulus pemeriksaan daerah layak bila kapasitas mencukupi, lulus pemeriksaan jenis karena π″ = −1 &lt; 0, lulus pemeriksaan satuan karena q bersatuan unit, dan lulus pemeriksaan ketahanan karena pergeseran biaya satu persen (c dari 3 ke 3,03) hanya menggeser q* sekitar 0,03 unit. Latihan: jalankan keempat pemeriksaan pada jawaban x = 2 untuk f(x) = x + 4/x.</p>
 <h4>Batas Cakupan</h4>
 <p>Memeriksa jawaban yang sudah diperoleh, bukan memperbaiki model; ketidakpastian statistik tidak termasuk dan dibahas di cabang Statistika.</p>
 <h4>Keterkaitan</h4>
@@ -2773,7 +2773,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung titik kritis analitis; cek nilai fungsi di titik sekitar via tabel; bandingkan grafik dan curigai selisih besar. Contoh f(x) = x + 0,1 sin 20x memiliki titik kritis sekitar 7,1 dan 7,4.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada f(x) = x² − 4x + 3, tabel nilai di x = 1,9; 2; 2,1 memberi 2,01; 2; 2,01 sehingga x = 2 memang minimum. Latihan: periksa titik kritis f(x) = x³ − 3x dengan tabel nilai di sekitar x = 1.</p>
+<p>Contoh: pada f(x) = x² − 4x + 3, tabel nilai di x = 1,9; 2; 2,1 memberi −0,99; −1; −0,99 sehingga x = 2 memang minimum. Latihan: periksa titik kritis f(x) = x³ − 3x dengan tabel nilai di sekitar x = 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya pemeriksaan sederhana; ketelitian alat dan galat lanjut di Buku 08 Bab 14, grafik terperinci di Buku 06 Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -2798,7 +2798,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Minimalkan luas bahan kemasan; ubah jadi biaya dan susun keuntungan terhadap harga; cari harga optimum; uji ketahanan. Contoh volume 1.000 cm³: silinder perlu sekitar 554 cm²; harga optimum ikut model permintaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: kemasan silinder bervolume 1.000 cm³ memerlukan bahan sekitar 554 cm² pada r ≈ 5,42 cm; bila biaya bahan Rp2 per cm², biaya kemasannya sekitar Rp1.108, dan dengan biaya lain Rp4.000 per unit serta permintaan q = 200 − 4p diperoleh harga optimum sekitar Rp27,6 per unit. Latihan: ulangi tahap ketiga dengan biaya bahan naik sepuluh persen dan sebutkan pergeseran harga optimumnya.</p>
+<p>Contoh: kemasan silinder bervolume 1.000 cm³ memerlukan bahan sekitar 554 cm² pada r ≈ 5,42 cm; bila biaya bahan Rp2 per cm², biaya kemasannya sekitar Rp1.108, dan dengan biaya lain Rp4.000 per unit (biaya total Rp5.108 = 5,108 ribu rupiah) serta permintaan q = 200 − 4p (p dalam ribuan rupiah) diperoleh p* = 27,554 atau harga jual optimum Rp27.554 (sekitar Rp27.600 per unit). Latihan: ulangi tahap ketiga dengan biaya bahan naik sepuluh persen dan sebutkan pergeseran harga optimumnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Model biaya dan permintaan linear sederhana; pajak, diskon kuantitas, dan kapasitas gudang dibahas di Bab 19 serta cabang ekonomi.</p>
 <h4>Keterkaitan</h4>
