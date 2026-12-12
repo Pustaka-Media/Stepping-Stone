@@ -98,7 +98,7 @@
 <h4>Tujuan</h4>
 <p>Memahami batas cakupan antara perancangan sistem terdistribusi dengan algoritma kompetitif maupun arsitektur kode.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Buku 06–11 &amp</li><li>Buku 26 memfokuskan analisis pada arsitektur terdistribusi, penyimpanan skala besar, caching, dan konsistensi</li><li>Buku 01–06 rumpun Rekayasa Perangkat Lunak membahas UML, Clean Architecture, dan pola desain OOP</li><li>Kapan harus menyebut algoritma inti tanpa menulis kode sintaks penuh</li></ul>
+<ul><li>Buku 26 memfokuskan analisis pada arsitektur terdistribusi, penyimpanan, caching, dan konsistensi, sedangkan Buku 22–25 membahas algoritma kompetitif</li><li>Buku 26 memfokuskan analisis pada arsitektur terdistribusi, penyimpanan skala besar, caching, dan konsistensi</li><li>Buku 01–06 rumpun Rekayasa Perangkat Lunak membahas UML, Clean Architecture, dan pola desain OOP</li><li>Kapan harus menyebut algoritma inti tanpa menulis kode sintaks penuh</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Wawancara Perancangan Sistem menilai komposisi komponen makro (jaringan, penyimpanan, replikasi, antrean) beserta trade-off kuantitatifnya, bukan implementasi fungsi baris demi baris.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -160,7 +160,7 @@
 </details>
 <details>
 <summary><h3>C. Estimasi Penyimpanan Harian, Tahunan, &amp; Retensi Multi-Tahun</h3></summary>
-<p><strong>Catatan:</strong> Menghitung volume penyimpanan mentah, metadata, indeks,.</p>
+<p><strong>Catatan:</strong> Menghitung volume penyimpanan mentah, metadata, indeks, dan faktor replikasi multi-tahun.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung total ruang cakram selama 5 tahun dengan memperhitungkan metadata, indeks, dan faktor replikasi.</p>
@@ -442,7 +442,7 @@
 </details>
 <details>
 <summary><h2>Bab 5: Replikasi Basis Data &amp; Skalabilitas Baca-Tulis</h2></summary>
-<p><strong>Catatan:</strong> Menyalin data ke banyak mesin aman untuk meningkatkan throughput baca, ketahanan bencana,.</p>
+<p><strong>Catatan:</strong> Menyalin data ke banyak mesin secara aman untuk meningkatkan throughput baca dan ketahanan bencana.</p>
 <details>
 <summary><h3>A. Replikasi Pemimpin Tunggal (Single-Leader): Sinkron vs. Asinkron &amp; Replication Lag</h3></summary>
 <p><strong>Catatan:</strong> Memisahkan jalur tulis ke satu simpul utama dan menyebarkan trafik baca ke banyak pengikut (followers).</p>
@@ -450,7 +450,7 @@
 <h4>Tujuan</h4>
 <p>Membandingkan replikasi sinkron, semi-sinkron, dan asinkron.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Arsitektur Single-Leader (Primary-Replica): semua operasi tulis wajib melalui Leader</li><li>Replikasi Sinkron: Leader menunggu konfirmasi tulis dari Follower sebelum membalas klien</li><li>Replikasi Asinkron: Leader membalas klien segera setelah menulis lokal</li></ul>
+<ul><li>Arsitektur Single-Leader (Primary-Replica): semua operasi tulis wajib melalui Leader</li><li>Replikasi Sinkron: Leader menunggu konfirmasi tulis dari Follower sebelum membalas klien</li><li>Replikasi Asinkron &amp; Semi-Sinkron: asinkron membalas klien seketika (risiko hilang data), sedangkan semi-sinkron menunggu minimal 1 Follower</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Replication Lag ialah selisih waktu antara selesainya suatu transaksi tulis pada simpul Leader hingga perubahan tersebut diterapkan penuh pada simpul Follower.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -513,7 +513,7 @@
 <h4>Tujuan</h4>
 <p>Menghitung konfigurasi kuorum (N, W, R) untuk menjamin pembacaan data terbaru.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Arsitektur Leaderless: klien atau koordinator mengirim tulis dan baca ke beberapa replika paralel</li><li>Syarat Kuorum Ketat (Strict Quorum): W + R &gt</li><li>Penyetelan kinerja: Write-Heavy (W=1, R=N) vs. Read-Heavy (W=N, R=1) vs. Seimbang (N=3, W=2, R=2)</li></ul>
+<ul><li>Arsitektur Leaderless: klien atau koordinator mengirim tulis dan baca ke beberapa replika paralel</li><li>Syarat Kuorum Ketat (Strict Quorum): W + R &gt; N menjamin irisan replika tulis dan baca, sementara Sloppy Quorum menjaga ketersediaan saat partisi</li><li>Penyetelan kinerja: Write-Heavy (W=1, R=N) vs. Read-Heavy (W=N, R=1) vs. Seimbang (N=3, W=2, R=2)</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Kuorum Baca/Tulis ialah syarat matematis W + R &gt; N, dengan N total replika data, W jumlah replika yang harus mengonfirmasi tulis, dan R jumlah replika yang harus ditanya saat baca.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -687,7 +687,7 @@
 <p><strong>Catatan:</strong> Mengatasi kelemahan baca pada LSM-Tree dan menjaga integritas transaksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan peran WAL, penghematan I/O cakram oleh Bloom Filter,.</p>
+<p>Menjelaskan peran WAL, penghematan I/O cakram oleh Bloom Filter, serta proses Compaction pada SSTable.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Write-Ahead Log (WAL): setiap mutasi dicatat berurutan ke log cakram sebelum mengubah struktur memori/halaman</li><li>Bloom Filter di depan setiap SSTable: langsung menjawab 'pasti tidak ada'</li><li>Compaction di latar belakang: menggabungkan SSTable, membuang kunci usang (tombstone), dan menekan space amplification</li></ul>
 <h4>Definisi &amp; notasi</h4>
@@ -819,7 +819,7 @@
 <h4>Tujuan</h4>
 <p>Membedakan Linearizability dan Serializability tepat serta memahami Strict Serializability.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Linearizability (Atomic Consistency): jaminan pada SATU objek/register</li><li>Serializability: jaminan isolasi pada TRANSAKSI multi-objek</li><li>Strict Serializability (External Consistency): gabungan Linearizability + Serializability</li><li>Mengapa kuorum Dynamo (W + R &gt</li></ul>
+<ul><li>Linearizability (Atomic Consistency): jaminan pada SATU objek/register</li><li>Serializability: jaminan isolasi pada TRANSAKSI multi-objek</li><li>Strict Serializability (External Consistency): gabungan Linearizability + Serializability</li><li>Mengapa kuorum Dynamo (W + R &gt; N) tidak otomatis menjamin Linearizability saat tulis konkuren atau kegagalan parsial</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Linearizability ialah model konsistensi objek tunggal yang menjamin setiap operasi baca setelah selesainya operasi tulis selalu mengembalikan nilai terbaru (atau nilai dari tulis yang lebih baru lagi), sedangkan Serializability ialah properti isolasi transaksi multi-objek.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -859,7 +859,7 @@
 <p><strong>Catatan:</strong> Memungkinkan banyak pengguna menyunting data bersamaan secara luring atau lintas benua lalu bergabung otomatis.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan prinsip matematis CRDT dan menerapkannya pada penghitung terdistribusi, himpunan,.</p>
+<p>Menjelaskan prinsip matematis CRDT dan menerapkannya pada penghitung terdistribusi, himpunan, dan penyunting teks kolaboratif.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Syarat struktur semilattice pada State-Based CRDT: operasi merge bersifat komutatif, asosiatif, dan idempoten</li><li>G-Counter (Grow-Only Counter) dan PN-Counter (Increment/Decrement) terdistribusi</li><li>OR-Set (Observed-Remove Set) untuk keranjang belanja atau daftar anggota tanpa anomali penghapusan ulang</li></ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1001,7 +1001,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika laju masuk puncak R_in &gt; kapasitas proses konsumen R_out selama durasi Δt, ukuran buffer antrean minimal ialah B_min = (R_in - R_out) × Δt pesan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Saat kampanye flash sale, laju masuk pesanan mencapai R_in = 15.000 pesan/detik selama Δt = 120 detik, sementara layanan pemrosesan pembayaran hanya sanggup memproses R_out = 5.000 pesan/detik. Tanpa antrean, 10.000 permintaan/detik langsung gagal. Dengan antrean pesan, lonjakan diserap dalam buffer sebesar (15.000 - 5.000) × 120 = 1.200.000 pesan (~1,2 GB untuk 1 KB/pesan) dan habis terkuras dalam 1.200.000 / 5.000 = 240 detik berikutnya. Latihan: Hitung waktu yang perlu untuk menguras antrean jika R_in = 20.000/detik selama 60 detik dan R_out = 8.000/detik.</p>
+<p>Saat kampanye flash sale, laju masuk pesanan mencapai R_in = 15.000 pesan/detik selama Δt = 120 detik, sementara layanan pemrosesan pembayaran hanya sanggup memproses R_out = 5.000 pesan/detik. Tanpa antrean, 10.000 permintaan/detik langsung gagal. Dengan antrean pesan, lonjakan diserap dalam buffer sebesar (15.000 - 5.000) × 120 = 1.200.000 pesan (~1,2 GB untuk 1 KB/pesan) dan habis terkuras dalam 1.200.000 / 5.000 = 240 detik berikutnya. Latihan: Hitung waktu yang diperlukan untuk menguras antrean jika R_in = 20.000/detik selama 60 detik dan R_out = 8.000/detik.</p>
 <h4>Batas Cakupan</h4>
 <p>Cakupan: konsep dasar antrean dan Pub/Sub; konfigurasi spesifik RabbitMQ exchange atau AWS SQS tidak dirinci.</p>
 <h4>Keterkaitan</h4>
@@ -1188,7 +1188,7 @@
 <h4>Tujuan</h4>
 <p>Merancang mitigasi Clock Skew (NTP rollback) dan pengelolaan nomor mesin otomatis pada lingkungan kontainer dinamis.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Bahaya Clock Skew: jika NTP memundurkan jam sistem 50 ms, generator bisa menghasilkan ID duplikat atau tidak monoton</li><li>Mitigasi selisih kecil (&lt</li><li>Alokasi Worker/Machine ID otomatis via ZooKeeper/etcd saat autoscaling kontainer agar tidak ada dua pod memakai ID mesin sama</li></ul>
+<ul><li>Bahaya Clock Skew: jika NTP memundurkan jam sistem 50 ms, generator bisa menghasilkan ID duplikat atau tidak monoton</li><li>Mitigasi selisih kecil (&lt; 5 ms) dengan menunda penerbitan ID, dan penghentian node jika rollback besar</li><li>Alokasi Worker/Machine ID otomatis via ZooKeeper/etcd saat autoscaling kontainer agar tidak ada dua pod memakai ID mesin sama</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Clock Skew (NTP Drift/Rollback) ialah penyimpangan atau lompatan mundur jam fisik sistem operasi akibat sinkronisasi Network Time Protocol (NTP) yang mengancam keunikan dan keurutan generator ID berbasis waktu.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1213,7 +1213,7 @@
 <h4>Tujuan</h4>
 <p>Menghitung panjang karakter Base62 yang diperlukan dan merancang alur penanganan tabrakan (collision) fungsi hash.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Kebutuhan skala: misal 100 juta URL baru/hari selama 10 tahun = 365 miliar URL unik</li><li>Pendekatan 1 — Hash (MD5/SHA-256) lalu ambil 7 karakter Base62 pertama: tak perlu generator ID terpusat, tetapi wajib cek DB &amp</li><li>Pendekatan 2 — Konversi Base62 dari ID Unik 64-bit: dijamin 100% bebas tabrakan tanpa cek DB saat tulis</li></ul>
+<ul><li>Kebutuhan skala: misal 100 juta URL baru/hari selama 10 tahun = 365 miliar URL unik</li><li>Pendekatan 1 — Hash (MD5/SHA-256) 7 karakter Base62: bebas generator ID, tetapi wajib cek DB &amp; tangani tabrakan memakai salt</li><li>Pendekatan 2 — Konversi Base62 dari ID Unik 64-bit: dijamin 100% bebas tabrakan tanpa cek DB saat tulis</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Base62 Encoding ialah representasi bilangan bulat menggunakan 62 karakter alfanumerik aman-URL ([0-9], [a-z], [A-Z]) sehingga nilai besar dapat dikodekan menjadi string pendek.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1255,7 +1255,7 @@
 <h4>Tujuan</h4>
 <p>Menggabungkan Consistent Hashing, replikasi kuorum N/W/R, dan mesin penyimpanan LSM-Tree dalam satu arsitektur utuh.</p>
 <h4>Poin bahasan</h4>
-<ul><li>API sederhana: put(key, value) dan get(key) dengan latensi P99 &lt</li><li>Partisi data memakai Consistent Hashing dengan Virtual Nodes di cincin [0, 2^32 - 1]</li><li>Replikasi otomatis ke N simpul searah jarum jam berikutnya</li><li>Konfigurasi konsistensi dapat disetel (Tunable Consistency): N = 3, W = 2, R = 2</li></ul>
+<ul><li>API sederhana: put(key, value) dan get(key) dengan latensi P99 &lt; 10 ms dan skalabilitas linear</li><li>Partisi data memakai Consistent Hashing dengan Virtual Nodes di cincin [0, 2^32 - 1]</li><li>Replikasi otomatis ke N simpul searah jarum jam berikutnya</li><li>Konfigurasi konsistensi dapat disetel (Tunable Consistency): N = 3, W = 2, R = 2</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Distributed Key-Value Store ialah sistem basis data terdesentralisasi (peer-to-peer tanpa simpul Master tunggal) yang memetakan kunci ke himpunan simpul replika lewat Consistent Hashing dan menyinkronkan versi lewat kuorum.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1297,7 +1297,7 @@
 <h4>Tujuan</h4>
 <p>Merancang arsitektur URL Frontier (antrean prioritas + kesantunan/politeness) dan optimasi DNS lokal pada Web Crawler.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Skala sistem: misal 1 miliar halaman/bulan (~400 halaman/detik rata-rata, puncak ~800 halaman/detik</li><li>URL Frontier dengan dua antrean: Front Queues dan Back Queues (1 antrean per host)</li><li>Politeness (Kesantunan): Mapping Router memastikan hanya 1 thread pekerja mengakses 1 domain pada satu waktu dengan jeda antar-unduhan + kepatuhan robots.txt</li></ul>
+<ul><li>Skala sistem: 1 miliar halaman/bulan (~400 halaman/detik rata-rata, puncak ~800 halaman/detik, 500 TB/bulan)</li><li>URL Frontier dengan dua antrean: Front Queues dan Back Queues (1 antrean per host)</li><li>Politeness (Kesantunan): Mapping Router memastikan hanya 1 thread pekerja mengakses 1 domain pada satu waktu dengan jeda antar-unduhan + kepatuhan robots.txt</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>URL Frontier ialah subsistem penjadwalan pada Web Crawler yang menyimpan antrean URL belum diunduh sambil menyeimbangkan dua tujuan yang bertentangan: prioritas kepentingan halaman dan kesantunan (politeness) agar tidak membanjiri satu host.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1427,7 +1427,7 @@
 <h4>Tujuan</h4>
 <p>Merancang pipeline pembaruan Trie di latar belakang (Data Gathering → Aggregation → Workers → Trie DB) dan mengoptimalkan sharding awalan.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Pemisahan jalur baca (Trie Server di RAM, baca-saja) dari jalur tulis</li><li>Alur pembaruan: kumpulkan log pencarian → agregasi frekuensi tiap jam/hari → bangun potret Trie baru di pekerja → tukar versi (atomic swap / blue-green)</li><li>Sharding cerdas: pantau distribusi histori prefiks</li><li>Optimasi sisi klien &amp</li></ul>
+<ul><li>Pemisahan jalur baca (Trie Server di RAM, baca-saja) dari jalur tulis</li><li>Alur pembaruan: kumpulkan log pencarian → agregasi frekuensi tiap jam/hari → bangun potret Trie baru di pekerja → tukar versi (atomic swap / blue-green)</li><li>Sharding cerdas: pantau distribusi histori prefiks</li><li>Optimasi sisi klien &amp; peramban: debouncing 150–200 ms dan caching prefiks pendek via Cache-Control</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pembaruan Trie Berbasis Snapshot (Atomic Swap) ialah teknik membangun struktur Trie baru secara luring di pekerja terpisah lalu menggantikan penunjuk atau replika peladen atomik tanpa mengunci kueri baca produksi.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1473,7 +1473,7 @@
 <h4>Tujuan</h4>
 <p>Merancang alur pengiriman pesan 1-on-1 dan grup serta mendesain Presence Service yang tahan terhadap putus-nyambung jaringan.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Lapisan Stateful vs. Lapisan Stateless</li><li>Alur Pesan 1-on-1: Pengirim → Chat Server A → Antrean Pesan / Router → Chat Server B (jika online) atau Push Notification (jika offline)</li><li>Grup Kecil (≤ 500 anggota): salin ke kotak masuk tiap anggota (fan-out)</li></ul>
+<ul><li>Lapisan Stateful vs. Lapisan Stateless</li><li>Alur Pesan 1-on-1: Pengirim → Chat Server A → Antrean Pesan / Router → Chat Server B (jika online) atau Push Notification (jika offline)</li><li>Grup Kecil (≤ 500 anggota) memakai fan-out ke kotak masuk tiap anggota, sedangkan Grup Besar (&gt; 500 anggota) memakai model tarik (pull) dari riwayat kanal</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Presence Service ialah subsistem yang melacak status ketersediaan waktu nyata pengguna (online/offline/last_seen) berdasarkan sinyal detak jantung dari koneksi aktif dan menyiarkannya ke daftar kontak terkait.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1609,7 +1609,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika 1 video berdurasi 60 menit (3.600 detik) dipotong menjadi segmen GOP 5 detik (720 segmen) dan diproses oleh 60 pekerja paralel, waktu transcoding turun mendekati 60× lebih cepat (plus overhead sinkronisasi DAG).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah video mentah 4K berukuran 4 GB diunggah ke platform. Sistem memecahnya menjadi 360 segmen @10 detik dan menyebarkannya ke klaster pekerja DAG untuk menghasilkan 4 profil bitrate: 360p (0,5 Mbps), 720p (2,5 Mbps), 1080p (5 Mbps), dan 4K (15 Mbps). Saat penonton masuk ke area sinyal lemah (1,5 Mbps), pemutar HLS langsung meminta segmen berikutnya pada kualitas 360p (0,5 Mbps) dalam &lt; 1 detik tanpa menghentikan pemutaran. Latihan: Hitung total ruang penyimpanan yang perlu untuk 1 juta jam video baru per hari jika rata-rata gabungan semua profil bitrate memakan 1,5 GB per jam video.</p>
+<p>Sebuah video mentah 4K berukuran 4 GB diunggah ke platform. Sistem memecahnya menjadi 360 segmen @10 detik dan menyebarkannya ke klaster pekerja DAG untuk menghasilkan 4 profil bitrate: 360p (0,5 Mbps), 720p (2,5 Mbps), 1080p (5 Mbps), dan 4K (15 Mbps). Saat penonton masuk ke area sinyal lemah (1,5 Mbps), pemutar HLS langsung meminta segmen berikutnya pada kualitas 360p (0,5 Mbps) dalam &lt; 1 detik tanpa menghentikan pemutaran. Latihan: Hitung total ruang penyimpanan yang diperlukan untuk 1 juta jam video baru per hari jika rata-rata gabungan semua profil bitrate memakan 1,5 GB per jam video.</p>
 <h4>Batas Cakupan</h4>
 <p>Cakupan: arsitektur backend distribusi dan transcoding video; algoritma kompresi codec H.264/AV1 di luar cakupan.</p>
 <h4>Keterkaitan</h4>
@@ -1670,7 +1670,7 @@
 <h4>Tujuan</h4>
 <p>Membandingkan Pessimistic Locking, Optimistic Locking (kolom versi), dan batasan SQL CHECK terhadap risiko overbooking.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Skala &amp</li><li>Pessimistic Locking: mengunci baris inventaris selama transaksi berjalan</li><li>Optimistic Locking (kolom version): UPDATE room_inventory SET total_reserved = total_reserved + 1, version = version + 1 WHERE hotel_id = ? AND date = ? AND version = ? AND total_reserved + 1 &lt;= total_inventory</li></ul>
+<ul><li>Skala &amp; kebutuhan konsistensi ACID ketat pada reservasi inventaris kamar hotel</li><li>Pessimistic Locking: mengunci baris inventaris selama transaksi berjalan</li><li>Optimistic Locking (kolom version): UPDATE room_inventory SET total_reserved = total_reserved + 1, version = version + 1 WHERE hotel_id = ? AND date = ? AND version = ? AND total_reserved + 1 &lt;= total_inventory</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Optimistic Locking ialah teknik pengendalian konkurensi yang memeriksa apakah nomor versi rekaman tidak berubah sejak dibaca sebelum melakukan pembaruan, alih-alih menahan kunci baris selama durasi transaksi.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1689,7 +1689,7 @@
 <p><strong>Catatan:</strong> Memastikan pembayaran kartu kredit atau transfer bank tidak pernah terdebet dua kali akibat tombol klik ganda atau timeout jaringan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Merancang alur Pay-in dan Pay-out, penerapan Idempotency Key,.</p>
+<p>Merancang alur Pay-in dan Pay-out, penerapan Idempotency Key, webhook asinkron, serta rekonsiliasi pembayaran.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Dua alur utama: Pay-in (pembeli → sistem) dan Pay-out (sistem → penjual), berkomunikasi ke PSP eksternal (Stripe/Midtrans)</li><li>Idempotency Key (UUID per checkout): header HTTP yang memastikan percobaan ulang API mengembalikan respons transaksi awal</li><li>Asynchronous Payment Callback (Webhook) untuk mengatasi keterlambatan penyelesaian pembayaran dari bank</li></ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1733,7 +1733,7 @@
 <h4>Tujuan</h4>
 <p>Menjelaskan gabungan Event Sourcing, CQRS, dan State Machine Replication (Raft) pada perancangan Digital Wallet.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Keterbatasan basis data SQL terdistribusi (2PC) saat transaksi dompet mencapai 1.000.000 TPS</li><li>Event Sourcing: jangan simpan hanya state saldo akhir, simpan urutan event perintah (Command → Event) yang deterministik di append-only log</li><li>CQRS: jalur tulis memvalidasi &amp</li><li>Reproducibility &amp</li></ul>
+<ul><li>Keterbatasan basis data SQL terdistribusi (2PC) saat transaksi dompet mencapai 1.000.000 TPS</li><li>Event Sourcing: jangan simpan hanya state saldo akhir, simpan urutan event perintah (Command → Event) yang deterministik di append-only log</li><li>CQRS: jalur tulis memvalidasi &amp; mencatat event ke log, sedangkan jalur baca melayani kueri dari proyeksi saldo</li><li>Reproducibility &amp; audit penuh: rekonstruksi saldo kapan pun melalui replay log dan snapshot periodik</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Event Sourcing ialah pola arsitektur penyimpanan di mana seluruh perubahan keadaan aplikasi direkam sebagai urutan kejadian (event) tak dapat diubah, dan keadaan terkini diperoleh dengan memutar ulang (replay) log kejadian tersebut.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1779,7 +1779,7 @@
 <h4>Tujuan</h4>
 <p>Membedakan peran Metrics, Logs, dan Distributed Tracing.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Metrics (angka teragregasi per waktu: QPS, Error Rate, Latensi P99</li><li>Structured Logging</li><li>Distributed Tracing: menyematkan Trace-ID unik pada gerbang masuk dan Span-ID pada tiap lompatan antar-layanan</li></ul>
+<ul><li>Metrics (angka teragregasi per waktu: QPS, Error Rate, Latensi P99) untuk deteksi anomali cepat</li><li>Structured Logging</li><li>Distributed Tracing: menyematkan Trace-ID unik pada gerbang masuk dan Span-ID pada tiap lompatan antar-layanan</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Distributed Tracing ialah teknik melacak alur satu permintaan pengguna menyeluruh saat melintasi berbagai layanan mikro terdistribusi dengan meneruskan Trace-ID tunggal di setiap header panggilan RPC/HTTP.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1800,7 +1800,7 @@
 <h4>Tujuan</h4>
 <p>Merancang arsitektur pengumpulan metrik (Pull vs. Push), penyimpanan Time-Series Database, dan mekanisme downsampling retensi.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Skala besar: 100 juta metrik/hari × 100 server = puluhan juta titik data per menit</li><li>Model Pull vs. Model Push</li><li>Optimasi Time-Series DB (TSDB): penyimpanan berorientasi kolom, kompresi Gorilla (Delta-of-Delta untuk timestamp dan XOR untuk float)</li><li>Strategi retensi &amp</li></ul>
+<ul><li>Skala besar: 100 juta metrik/hari × 100 server = puluhan juta titik data per menit</li><li>Model Pull vs. Model Push</li><li>Optimasi Time-Series DB (TSDB): penyimpanan berorientasi kolom, kompresi Gorilla (Delta-of-Delta untuk timestamp dan XOR untuk float)</li><li>Strategi retensi &amp; Downsampling: 10 detik (7 hari), 1 menit (30 hari), 1 jam (1 tahun)</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Time-Series Database (TSDB) ialah basis data yang dioptimalkan khusus untuk menyimpan, mengompresi, dan mengkueri data berindeks waktu berurutan (append-only) beserta label dimensi (tags).</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1821,7 +1821,7 @@
 <h4>Tujuan</h4>
 <p>Membedakan Tumbling Window vs. Sliding Window dan merancang penanganan data terlambat menggunakan Watermark.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Skala &amp</li><li>Event Time vs. Processing Time</li><li>Tumbling Window (jendela tetap tak tumpang tindih, misal tiap 1 menit) vs. Sliding Window (jendela bergeser)</li><li>Watermark &amp</li></ul>
+<ul><li>Skala &amp; arsitektur agregasi klik iklan waktu nyata (1 miliar klik/hari via Kafka dan Flink)</li><li>Event Time vs. Processing Time</li><li>Tumbling Window (jendela tetap tak tumpang tindih, misal tiap 1 menit) vs. Sliding Window (jendela bergeser)</li><li>Watermark &amp; allowed lateness untuk menangani kejadian yang datang terlambat (late events)</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Watermark dalam pemrosesan stream ialah penanda waktu logis W(t) yang menyatakan bahwa sistem meyakini tidak ada lagi kejadian dengan Event Time lebih kecil dari t yang akan tiba, sehingga agregasi jendela hingga t dapat dipancarkan.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1863,7 +1863,7 @@
 <h4>Tujuan</h4>
 <p>Membandingkan topologi Disaster Recovery (Active-Passive vs. Active-Active) berdasarkan anggaran biaya.</p>
 <h4>Poin bahasan</h4>
-<ul><li>RPO: batas maksimal data yang boleh hilang diukur dalam waktu (misal RPO = 0 untuk transaksi finansial, RPO = 5 menit untuk analitik)</li><li>RTO: batas maksimal waktu henti layanan hingga pulih kembali (misal RTO &lt; 1 menit vs. 4 jam)</li><li>Empat tingkat strategi DR: Backup &amp</li></ul>
+<ul><li>RPO: batas maksimal data yang boleh hilang diukur dalam waktu (misal RPO = 0 untuk transaksi finansial, RPO = 5 menit untuk analitik)</li><li>RTO: batas maksimal waktu henti layanan hingga pulih kembali (misal RTO &lt; 1 menit vs. 4 jam)</li><li>Empat tingkat strategi DR: Backup &amp; Restore, Pilot Light, Warm Standby, hingga Multi-Region Active-Active</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>RPO (Recovery Point Objective) ialah toleransi maksimal kehilangan data akibat bencana yang diukur ke belakang dalam satuan waktu, sedangkan RTO (Recovery Time Objective) ialah target waktu maksimal pemulihan layanan setelah insiden.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1930,7 +1930,7 @@
 <h4>Tujuan</h4>
 <p>Menggunakan matriks keputusan lintas komponen untuk menentukan arsitektur optimal berdasar karakteristik beban kerja.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Matriks Penyimpanan: SQL ACID vs. Key-Value (sesi, cache) vs. Wide-Column (pesan, log waktu) vs. Object Storage (media biner)</li><li>Matriks Konsistensi: Linearizable/Raft vs. Kuorum AP/Eventual vs. CRDT (kolaborasi luring)</li><li>Matriks Distribusi Data: Push/Fanout-on-Write (latensi baca cepat, pengikut &lt</li></ul>
+<ul><li>Matriks Penyimpanan: SQL ACID vs. Key-Value (sesi, cache) vs. Wide-Column (pesan, log waktu) vs. Object Storage (media biner)</li><li>Matriks Konsistensi: Linearizable/Raft vs. Kuorum AP/Eventual vs. CRDT (kolaborasi luring)</li><li>Matriks Distribusi Data: Push/Fanout-on-Write (latensi baca cepat, pengikut &lt; 10.000) vs. Pull/Hibrida (selebritas)</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Matriks Trade-Off Komponen ialah tabel pemetaan terstruktur yang menghubungkan karakteristik kebutuhan non-fungsional (konsistensi, latensi, rasio baca-tulis) dengan kelas teknologi paling tepat beserta konsekuensinya.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1972,7 +1972,7 @@
 <h4>Tujuan</h4>
 <p>Menjalankan seluruh Kerangka 4 Langkah pada soal E-Commerce Flash Sale bertrafik ratusan ribu QPS dengan stok sangat terbatas.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Menit 0–5: 10.000 unit barang promo diperebutkan 2 juta pengguna serentak (~200.000 Peak QPS baca halaman, ~50.000 QPS klik beli)</li><li>Menit 5–18: Halaman statis di CDN, API Gateway + Rate Limiter + Waiting Room Queue, Layanan Reservasi Stok, dan Payment Saga</li><li>Menit 18–38 (Pendalaman Kritis): pra-muat stok ke Redis dengan skrip Lua atomik DECR (nol overselling, &lt</li></ul>
+<ul><li>Menit 0–5: 10.000 unit barang promo diperebutkan 2 juta pengguna serentak (~200.000 Peak QPS baca halaman, ~50.000 QPS klik beli)</li><li>Menit 5–18: Halaman statis di CDN, API Gateway + Rate Limiter + Waiting Room Queue, Layanan Reservasi Stok, dan Payment Saga</li><li>Menit 18–38 (Pendalaman Kritis): pra-muat stok ke Redis dengan skrip Lua atomik DECR (nol overselling, &lt; 1 ms) dan antrean Kafka</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Sistem Flash Sale ialah arsitektur transaksional berkonkurensi ekstrem yang memisahkan serapan lonjakan trafik masif (via CDN, Rate Limiter, dan Antrean) dari titik penegakan konsistensi stok yang sempit dan atomik.</p>
 <h4>Rumus &amp; prosedur</h4>
