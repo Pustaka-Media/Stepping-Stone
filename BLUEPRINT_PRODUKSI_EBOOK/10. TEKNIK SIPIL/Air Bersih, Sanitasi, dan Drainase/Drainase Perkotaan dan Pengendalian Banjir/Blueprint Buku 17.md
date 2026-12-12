@@ -572,13 +572,13 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Dalam bentuk metrik yang lazim, persamaan Kirpich ialah tc = 0,0195 L⁰·⁷⁷ S⁻⁰·³⁸⁵ menit, dengan L dalam meter dan S dalam m/m. Bentuk Kerby yang dipakai di sini ialah to = 1,44 (L n ÷ √S)⁰·⁴⁶⁷ menit, dengan L dalam kaki, n sebagai koefisien retardansi tak berdimensi, dan S dalam m/m; gunakan bentuk satuan dan koefisien yang sama seperti rujukan perancangan.</p>
+<p>Dalam bentuk metrik yang lazim, persamaan Kirpich ialah tc = 0,0195 L⁰·⁷⁷ S⁻⁰·³⁸⁵ menit, dengan L dalam meter dan S dalam m/m. Bentuk Kerby yang dipakai di sini ialah to = 1,44 (L n ÷ √S)⁰·⁴⁶⁷ menit, dengan L dalam meter, n sebagai koefisien retardansi tak berdimensi, dan S dalam m/m; gunakan bentuk satuan dan koefisien yang sama seperti rujukan perancangan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk Kirpich, ukur panjang lintasan dan beda tinggi, hitung S = ΔH ÷ L, lalu substitusikan L dalam meter ke persamaan metrik. Untuk Kerby-Hathaway, identifikasi ruas limpasan lembaran, pilih n sesuai kondisi permukaan, gunakan L dalam kaki pada bentuk persamaan di atas, dan konversikan hasil menit sebelum menjumlahkannya dengan waktu saluran.</p>
+<p>Untuk Kirpich, ukur panjang lintasan dan beda tinggi, hitung S = ΔH ÷ L, lalu substitusikan L dalam meter ke persamaan metrik. Untuk Kerby-Hathaway, identifikasi ruas limpasan lembaran, pilih n sesuai kondisi permukaan, gunakan L dalam meter pada bentuk persamaan di atas, dan konversikan hasil menit sebelum menjumlahkannya dengan waktu saluran.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Lintasan Kirpich memiliki L = 600 m dan ΔH = 12 m, sehingga S = 12 ÷ 600 = 0,020; tc = 0,0195 × 600⁰·⁷⁷ × 0,020⁻⁰·³⁸⁵ = 12,12 menit. Latihan: hitung waktu Kirpich untuk L = 450 m dan ΔH = 9 m, lalu bandingkan hasilnya dengan nilai 12,12 menit.</p>
+<p>Lintasan Kirpich memiliki L = 600 m dan ΔH = 12 m, sehingga S = 12 ÷ 600 = 0,020; tc = 0,0195 × 600⁰·⁷⁷ × 0,020⁻⁰·³⁸⁵ = 12,11 menit. Latihan: hitung waktu Kirpich untuk L = 450 m dan ΔH = 9 m, lalu bandingkan hasilnya dengan nilai 12,11 menit.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Kirpich bukan pengganti analisis ruas saluran dan dapat memberi hasil yang tidak representatif pada permukaan perkotaan datar atau lintasan dengan banyak perubahan kekasaran. Kerby-Hathaway hanya digunakan dengan koefisien, definisi panjang, dan satuan yang cocok dengan sumber rumus; bab ini tidak membahas Buku 16 drainase umum ataupun Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -638,13 +638,13 @@
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Persamaan Bransby-Williams yang digunakan ialah tc = 0,243 L ÷ (A⁰·¹ S⁰·²) jam, dengan L panjang alur utama dalam kilometer, A luas DAS dalam kilometer persegi, dan S kemiringan alur dalam m/km. Pada saluran terbuka, waktu tempuh ruas td = L ÷ v, dengan L dalam meter dan v dalam m/s; kecepatan rata-rata tidak sama dengan kecepatan maksimum di permukaan.</p>
+<p>Persamaan Bransby-Williams yang digunakan ialah tc = 0,975 L ÷ (A⁰·¹ S⁰·²) jam, dengan L panjang alur utama dalam kilometer, A luas DAS dalam kilometer persegi, dan S kemiringan alur dalam m/km. Pada saluran terbuka, waktu tempuh ruas td = L ÷ v, dengan L dalam meter dan v dalam m/s; kecepatan rata-rata tidak sama dengan kecepatan maksimum di permukaan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan panjang alur, luas DAS, dan beda tinggi untuk memperoleh S = ΔH ÷ L dalam m/km, lalu masukkan nilai ke persamaan Bransby-Williams dengan unit yang dinyatakan. Untuk saluran, hitung v berdasarkan kondisi aliran dan geometri ruas, tentukan td = Σ(Li ÷ vi), kemudian bandingkan dengan taksiran empiris setelah semua hasil dinyatakan dalam jam atau menit yang sama.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan L = 2,0 km, A = 1,5 km², dan S = 10 m/km (menggunakan konstanta 0,975 untuk satuan S dalam m/km, setara 0,243 untuk S dalam m/m), tc = 0,975 × 2,0 ÷ (1,5⁰·¹ × 10⁰·²) = 1,181 jam = 70,9 menit. Latihan: hitung waktu tempuh ruas saluran sepanjang 420 m dengan kecepatan rata-rata 0,70 m/s dan bandingkan dengan tc empiris tersebut.</p>
+<p>Dengan L = 2,0 km, A = 1,5 km², dan S = 10 m/km, tc = 0,975 × 2,0 ÷ (1,5⁰·¹ × 10⁰·²) = 1,181 jam = 70,9 menit. Latihan: hitung waktu tempuh ruas saluran sepanjang 420 m dengan kecepatan rata-rata 0,70 m/s dan bandingkan dengan tc empiris tersebut.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Bransby-Williams merupakan rumus empiris DAS dan tidak menggambarkan perubahan hidraulika setiap ruas saluran; penerapannya harus mengikuti definisi satuan dan kriteria sumber yang dipakai. Pembahasan tidak meliputi Buku 16 drainase umum maupun Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -749,7 +749,7 @@
 <p>Gunakan Q = 0,00278 × C × I × A untuk A dalam hektare, setelah memastikan I mewakili durasi tc dan kala ulang yang dipersyaratkan. Petakan sub-DAS, hitung luas efektif, evaluasi kondisi asumsi, lalu dokumentasikan dasar pemilihan metode dan batas ketidakpastiannya; bila DAS terlalu kompleks, beralihlah ke analisis hidrograf sesuai standar proyek.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Sebuah kawasan 42 ha mempunyai tc = 18 menit, C = 0,70, dan intensitas hujan untuk durasi serta kala ulang rencana sebesar 110 mm/jam; debit awalnya Q = 0,00278 × 0,70 × 110 × 42 = 9,00132 m³/s. Jika pedoman proyek membatasi pemakaian Rasional pada DAS tidak lebih dari 50 ha, luas tersebut memenuhi batas luas, tetapi keseragaman hujan dan pengaruh tampungan tetap harus diperiksa; latihan: uraikan pemeriksaan kelayakan untuk DAS 65 ha dengan tc 35 menit.</p>
+<p>Sebuah kawasan 42 ha mempunyai tc = 18 menit, C = 0,70, dan intensitas hujan untuk durasi serta kala ulang rencana sebesar 110 mm/jam; debit awalnya Q = 0,00278 × 0,70 × 110 × 42 = 8,99052 m³/s. Jika pedoman proyek membatasi pemakaian Rasional pada DAS tidak lebih dari 50 ha, luas tersebut memenuhi batas luas, tetapi keseragaman hujan dan pengaruh tampungan tetap harus diperiksa; latihan: uraikan pemeriksaan kelayakan untuk DAS 65 ha dengan tc 35 menit.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Ambang luas penerapan harus mengacu pada standar, pedoman, dan ruang lingkup pekerjaan yang berlaku; tidak ada alasan teknis untuk menerapkan angka batas tanpa menyebut sumbernya. Pembahasan ini tidak menguraikan materi Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
@@ -1409,7 +1409,7 @@
 <p>Gunakan tp = Ct × (L × Lc)⁰·³, tr = tp ÷ 5,5, dan Qp = 2,78 × Cp × A ÷ tp; masukkan panjang dalam kilometer serta luas dalam kilometer persegi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk L = 12 km, Lc = 7 km, Ct = 0,75 jam/km⁰·⁶, Cp = 0,60, dan A = 25 km², tp = 2,84 jam, tr = 0,516 jam, serta Qp = 14,68 m³/s per cm. Latihan: hitung ulang Qp bila Cp menjadi 0,52.</p>
+<p>Untuk L = 12 km, Lc = 7 km, Ct = 0,75 jam/km⁰·⁶, Cp = 0,60, dan A = 25 km², tp = 2,83 jam, tr = 0,515 jam, serta Qp = 14,73 m³/s per cm. Latihan: hitung ulang Qp bila Cp menjadi 0,52.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Persamaan merupakan pendekatan empiris untuk hidrograf satuan dan mengasumsikan hujan efektif seragam; tidak membahas materi drainase umum Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1441,7 +1441,7 @@
 <p>Hitung tpR = tp + (tR − tr) ÷ 4, lalu gunakan QpR = 2,78 × Cp × A ÷ tpR; pastikan tR dan tr memakai satuan jam.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan tp = 2,84 jam, tr = 0,516 jam, tR = 2 jam, Cp = 0,60, dan A = 25 km², tpR = 3,211 jam dan QpR = 12,98 m³/s per cm. Latihan: tentukan tpR jika tR = 1,5 jam.</p>
+<p>Dengan tp = 2,83 jam, tr = 0,515 jam, tR = 2 jam, Cp = 0,60, dan A = 25 km², tpR = 3,201 jam dan QpR = 13,03 m³/s per cm. Latihan: tentukan tpR jika tR = 1,5 jam.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Koreksi ini mengandaikan respons linear dan hujan efektif berdurasi tunggal; tidak membahas drainase umum Buku 16 maupun pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1473,7 +1473,7 @@
 <p>Gunakan W50 = 2,14 ÷ q¹·⁰⁸ dan W75 = 1,22 ÷ q¹·⁰⁸; bentuk Alexeyev dapat ditulis y = 10^[−a(1 − x)² ÷ x], dengan a ditetapkan melalui parameter bentuk dan pemeriksaan volume.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Qp = 14,68 m³/s dan A = 25 km², q = 0,587 m³/s/km², sehingga W50 = 3,80 jam dan W75 = 2,17 jam; bila a = 1, x = 0,5 menghasilkan y = 0,316. Latihan: hitung W50 dan W75 untuk q = 0,80 m³/s/km².</p>
+<p>Untuk Qp = 14,73 m³/s dan A = 25 km², q = 0,589 m³/s/km², sehingga W50 = 3,78 jam dan W75 = 2,16 jam; bila a = 1, x = 0,5 menghasilkan y = 0,316. Latihan: hitung W50 dan W75 untuk q = 0,80 m³/s/km².</p>
 
 <h4>Batas Cakupan</h4>
 <p>Rumus lebar dan kurva Alexeyev adalah pendekatan empiris yang perlu diuji terhadap bentuk DAS dan volume; tidak membahas Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
@@ -1630,7 +1630,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan tb ≈ 2,67 × Tp dan Qp = 2 × V ÷ (tb × 3600), dengan V = Pe × A × 1000 m³. Hitung Pe untuk tiap skenario CN, kemudian bandingkan Qp dengan luas dan waktu yang sama.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk A = 1 km², Pe = 20 mm, dan Tp = 2 jam, V = 20 000 m³, tb = 5,34 jam, serta Qp = 2 × 20 000 ÷ (5,34 × 3600) = 2,078 m³/s; latihan: hitung Qp bila Pe naik menjadi 25 mm dengan Tp tetap.</p>
+<p>Untuk A = 1 km², Pe = 20 mm, dan Tp = 2 jam, V = 20 000 m³, tb = 5,34 jam, serta Qp = 2 × 20 000 ÷ (5,34 × 3600) = 2,081 m³/s; latihan: hitung Qp bila Pe naik menjadi 25 mm dengan Tp tetap.</p>
 <h4>Batas Cakupan</h4>
 <p>Segitiga menyederhanakan bentuk hidrograf dan tidak merepresentasikan seluruh variasi waktu aliran; pembahasan tidak mencakup Buku 16 drainase umum atau Buku 18 pemodelan dinamis SWMM/ICM.</p>
 <h4>Keterkaitan</h4>
@@ -2484,7 +2484,7 @@
 <p>Tidak ada satu nilai HW/D yang berlaku universal tanpa klasifikasi jalan dan ketentuan proyek; cakupan tidak meliputi drainase umum Buku 16 atau pemodelan dinamis SWMM/ICM Buku 18.</p>
 
 <h4>Keterkaitan</h4>
-<p>HW yang memenuhi tetap perlu diuji terhadap TW pada Subbab E; Sumber: Kementerian PUPR (2014), <strong>Permen PU No. 12/PRT/M/2014</strong>, Lampiran I dan II.</p>
+<p>HW yang memenuhi tetap perlu diuji terhadap TW pada Subbab E; Sumber: Departemen Pekerjaan Umum / Ditjen Bina Marga (2006), <strong>Pedoman Perencanaan Sistem Drainase Jalan (Pd T-02-2006-B)</strong>, serta Kementerian PUPR (2014), <strong>Permen PU No. 12/PRT/M/2014</strong>, Lampiran I dan II.</p>
 
 </details>
 
