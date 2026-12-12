@@ -405,7 +405,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tulis ulang integran sebagai jumlah suku, lalu integrasikan suku demi suku, kemudian sederhanakan, misalnya (x³ + 2x)/x menjadi x² + 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫(x³ + 2x)/x dx = x³/3 + 2x + C, dan ∫(√x + 1) dx = 2x^{3/2}/3 + x + C. Latihan: hitung ∫(x² − √x)/x dx.</p>
+  <p>Contoh: ∫(x³ + 2x)/x dx = x³/3 + 2x + C untuk x ≠ 0, dan ∫(√x + 1) dx = 2x^{3/2}/3 + x + C untuk x ≥ 0. Latihan: hitung ∫(x² − √x)/x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan hanya membolehkan pembagian suku per suku pada pembilang; pembagian pada penyebut jumlah tidak sah dan dibahas sebagai kekeliruan pada Subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -779,7 +779,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah pangkatnya linear, lalu periksa apakah ada faktor pendamping, kemudian pilih jalan lain bila keduanya gagal, misalnya e^{−x²} diserahkan ke deret.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: e^{−x²} dan e^{x}/x tidak memiliki antiturunan elementer, sedangkan x e^{x²} memilikinya. Latihan: tentukan mana yang tertutup di antara e^{2x} dan e^{x²}.</p>
+  <p>Contoh: e^{−x²} dan e^{x}/x tidak memiliki antiturunan elementer, sedangkan x e^{x²} memilikinya yaitu ½ e^{x²} + C. Latihan: tentukan mana yang tertutup di antara e^{2x} dan e^{x²}.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas deret pangkat; bentuk itu menjadi bahan Buku 32 Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -1908,7 +1908,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik nol fungsi dalamnya, lalu buka nilai mutlak pada setiap selang, kemudian integrasikan per cabang, misalnya x² − 4 berganti tanda di x = ±2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: |x² − 4| terbagi menjadi tiga selang dengan tanda bergantian, dan |sin x| berganti di setiap kelipatan π. Latihan: tentukan titik ganti |x² − 9|.</p>
+  <p>Contoh: ∫|x² − 4| dx dipecah menjadi x³/3 − 4x + C₁ pada x &lt; −2, −x³/3 + 4x + C₂ pada −2 ≤ x ≤ 2, dan x³/3 − 4x + C₃ pada x &gt; 2; dengan syarat sambung di x = −2 dan x = 2 (misal C₁ = 0 memberi C₂ = −32/3 dan C₃ = −64/3), sedangkan |sin x| berganti tanda di setiap kelipatan π. Latihan: tentukan titik ganti dan susun cabang antiturunan ∫|x² − 9| dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk semacam itu dibuka dari dalam ke luar.</p>
   <h4>Keterkaitan</h4>
@@ -2132,7 +2132,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa apakah pembilangnya jumlah, lalu bagi setiap suku, kemudian integrasikan, misalnya (x³ + x)/x menjadi x² + 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫(x³ + x)/x dx = x³/3 + x + C. Latihan: hitung ∫(x⁴ − 3x²)/x² dx.</p>
+  <p>Contoh: ∫(x³ + x)/x dx = x³/3 + x + C untuk x ≠ 0. Latihan: hitung ∫(x⁴ − 3x²)/x² dx dengan syarat domainnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyebut yang berupa jumlah; bentuk semacam itu memerlukan pecahan parsial pada Buku 11 Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -2282,7 +2282,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan domain bentuk asli, lalu tentukan domain hasil penyederhanaan, kemudian bandingkan keduanya, misalnya √(x²) hanya sama dengan x untuk x ≥ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: √(x²) tidak boleh diganti x pada x negatif, sehingga hasil antiturunannya harus ditulis per selang. Latihan: periksa penyederhanaan x²/x menjadi x.</p>
+  <p>Contoh: ∫√(x²) dx = ∫|x| dx tidak boleh ditulis x²/2 + C untuk seluruh x, melainkan harus ditulis −x²/2 + C untuk x &lt; 0 dan x²/2 + C untuk x ≥ 0 agar bersambung dan sah di kedua selang. Latihan: periksa syarat domain penyederhanaan ∫(x²/x) dx menjadi ∫x dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas domain bentuk trigonometri; hal itu sudah dibahas pada Bab 7 Subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -2409,7 +2409,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama perkirakan panjang kedua jalan, lalu pilih yang lebih pendek, kemudian periksa hasilnya, misalnya (x + 1)^{12} jelas lebih murah disubstitusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (x + 1)² cukup dikalikan keluar, sedangkan (x + 1)^{12} memakai substitusi. Latihan: pilih jalan untuk (2x − 1)⁶.</p>
+  <p>Contoh: (x + 1)² cukup dikalikan keluar menjadi x² + 2x + 1 dengan hasil x³/3 + x² + x + C, sedangkan (x + 1)^{12} memakai substitusi u = x + 1 dengan hasil (x + 1)¹³/13 + C. Latihan: pilih jalan untuk (2x − 1)⁶.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi patokan angka pasti; batas pilihan bergantung pada bentuk dan kebiasaan pengerjanya.</p>
   <h4>Keterkaitan</h4>
@@ -2469,7 +2469,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan syarat pembalikan, lalu bandingkan domain asli dengan domain hasil, kemudian catat batasnya, misalnya substitusi pada bentuk akar menuntut nilai tak negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: substitusi u = x² menuntut pemilihan tanda akar ketika dikembalikan ke x, sehingga hasilnya hanya sah pada salah satu selang. Latihan: tentukan syarat pada u = √x.</p>
+  <p>Contoh: pada ∫dx/√(2x − 6), substitusi linear u = 2x − 6 dengan du = 2 dx menghasilkan √(2x − 6) + C yang hanya sah pada selang x &gt; 3 karena radikan penyebut wajib positif. Latihan: tentukan batas domain hasil ∫√(4 − 2x) dx dengan u = 4 − 2x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembalikan substitusi trigonometri; hal itu menjadi bahan Buku 11 Bab 8.</p>
   <h4>Keterkaitan</h4>
@@ -3000,7 +3000,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung nilai kedua cabang di titik ganti, lalu samakan, kemudian tetapkan hubungan konstantanya, misalnya cabang kiri dan kanan |x| bertemu di nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antiturunan |x| yang ditulis −x²/2 + 1 dan x²/2 − 3 meloncat di nol dan harus diperbaiki. Latihan: sambungkan antiturunan |x − 2| di x = 2.</p>
+  <p>Contoh: antiturunan |x| yang ditulis −x²/2 + 1 pada x &lt; 0 dan x²/2 − 3 pada x ≥ 0 meloncat sebesar −4 di nol sehingga harus disamakan konstantanya menjadi −x²/2 + 1 dan x²/2 + 1. Latihan: sambungkan antiturunan |x − 2| di x = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas antiturunan yang sengaja tidak kontinu; pilihan itu harus dinyatakan eksplisit.</p>
   <h4>Keterkaitan</h4>
@@ -3284,7 +3284,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tulis ulang setiap suku ke bentuk pangkat, lalu integrasikan suku demi suku, kemudian periksa hasil dengan penurunan, misalnya √x menjadi x^{1/2}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫(3x⁴ − √x + 2/x) dx = 3x⁵/5 − (2/3)x^{3/2} + 2 ln|x| + C. Latihan: kerjakan kasus yang sama tanpa suku 2/x.</p>
+  <p>Contoh: ∫(3x⁴ − √x + 2/x) dx = 3x⁵/5 − (2/3)x^{3/2} + 2 ln|x| + C untuk x &gt; 0 (di mana 2 ln|x| = 2 ln x). Latihan: kerjakan kasus yang sama tanpa suku 2/x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah aturan baru; seluruh aturan yang dipakai sudah dibahas pada Bab 3 sampai Bab 9.</p>
   <h4>Keterkaitan</h4>
