@@ -154,9 +154,9 @@
 <h4>Poin bahasan</h4><p>Bayangan kurva pada sumbu masukan; ujung kiri dan kanan; keanggotaan ujung; pemeriksaan masukan di dalam selang.</p>
 <h4>Definisi &amp; notasi</h4><p>Domain adalah himpunan nilai x pada titik-titik kurva; kurung siku menandai ujung yang termasuk, kurung lengkung menandai ujung yang tidak termasuk, dan domain terpisah dinyatakan sebagai gabungan dengan kata atau.</p>
 <h4>Rumus &amp; prosedur</h4><p>Temukan titik paling kiri dan kanan, baca koordinat x, tentukan keanggotaan ujung, tuliskan selang dengan kurung yang sesuai, lalu periksa beberapa nilai di dalamnya pada gambar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Kurva berujung di (−2, 1) dan (4, 3), keduanya terisi, sehingga domain [−2; 4] dan panjangnya 4 − (−2) = 6; verifikasi: kurva memiliki titik pada x = −2 dan x = 4 serta melintasi nilai x di antaranya. Latihan: tentukan domain dengan ujung (−3, 1) dan (5, 2), keduanya termasuk.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kurva berujung di (−2, 1) dan (4, 3), keduanya terisi, sehingga domain [−2, 4] dan panjangnya 4 − (−2) = 6; verifikasi: kurva memiliki titik pada x = −2 dan x = 4 serta melintasi nilai x di antaranya. Latihan: tentukan domain dengan ujung (−3, 1) dan (5, 2), keduanya termasuk.</p>
 <h4>Batas Cakupan</h4><p>Grafik dianggap lengkap dan tidak terpotong; pembahasan berhenti pada notasi selang, sedangkan domain alami aturan aljabar, penyebut, dan akar dibahas di Buku 01 Bab 11.</p>
-<h4>Keterkaitan</h4><p>Keanggotaan ujung dibahas pada Subbab C dan domain dari aturan aljabar di Buku 01 Bab 11; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
+<h4>Keterkaitan</h4><p>Keanggotaan ujung dibahas pada Subbab C dan domain dari aturan aljabar di Buku 01 Bab 11. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
 </details>
 
 <details>
@@ -166,9 +166,9 @@
 <h4>Poin bahasan</h4><p>Bayangan kurva pada sumbu keluaran; titik tertinggi dan terendah; keanggotaan nilai ujung; perbedaan domain dan range.</p>
 <h4>Definisi &amp; notasi</h4><p>Range adalah himpunan nilai y yang dicapai kurva; jika ada nilai minimum dan maksimum, koordinat y titik terendah dan tertinggi menjadi batas range dengan jenis kurung sesuai ketercapaiannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Temukan titik terendah dan tertinggi, baca nilai y, periksa ketercapaiannya, tuliskan range dengan notasi selang, lalu pastikan semua nilai di dalamnya muncul pada kurva.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² − 1 pada [−2; 2], titik terendah (0, −1) dan titik tertinggi (−2, 3) serta (2, 3), sehingga range [−1; 3]; verifikasi: f(0) = −1, f(−2) = f(2) = 3, dan 0 ≤ x² ≤ 4 memberi −1 ≤ f(x) ≤ 3. Latihan: tentukan range f(x) = x² + 2 pada [−1; 3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² − 1 pada [−2, 2], titik terendah (0, −1) dan titik tertinggi (−2, 3) serta (2, 3), sehingga range [−1, 3]; verifikasi: f(0) = −1, f(−2) = f(2) = 3, dan 0 ≤ x² ≤ 4 memberi −1 ≤ f(x) ≤ 3. Latihan: tentukan range f(x) = x² + 2 pada [−1, 3].</p>
 <h4>Batas Cakupan</h4><p>Range dibaca dari grafik yang memperlihatkan nilai ekstrem, bukan diturunkan dari aturan aljabar; analisis ujung kurva yang tak tampak dibahas di Buku 01 Bab 20.</p>
-<h4>Keterkaitan</h4><p>Domain kurva yang sama dibaca pada Subbab A dan analisis aljabar nilai yang tak tampak pada grafik dibahas di Buku 01 Bab 20; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
+<h4>Keterkaitan</h4><p>Domain kurva yang sama dibaca pada Subbab A dan analisis aljabar nilai yang tak tampak pada grafik dibahas di Buku 01 Bab 20. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
 </details>
 
 <details>
@@ -176,11 +176,11 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pilih notasi berdasarkan apakah titik ujung termasuk kurva, karena satu titik dapat mengubah domain atau range.</p>
 <h4>Poin bahasan</h4><p>Titik ujung terisi atau terbuka; kurung siku dan lengkung; selang campuran; pemeriksaan keanggotaan tiap ujung.</p>
-<h4>Definisi &amp; notasi</h4><p>Ujung tertutup dicapai kurva dan ditulis [a; b], sedangkan ujung terbuka tidak dicapai dan ditulis dengan kurung lengkung; selang campuran ditulis (a; b] atau [a; b) sesuai ujung yang termasuk.</p>
+<h4>Definisi &amp; notasi</h4><p>Ujung tertutup dicapai kurva dan ditulis [a, b], sedangkan ujung terbuka tidak dicapai dan ditulis dengan kurung lengkung; selang campuran ditulis (a, b] atau [a, b) sesuai ujung yang termasuk.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan batas selang, periksa apakah titik pada tiap batas ada di kurva, gunakan siku untuk titik yang termasuk dan lengkung untuk yang tidak, lalu substitusikan nilai ujung jika aturan diketahui.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² − 1 pada [0; 4], minimum −1 tercapai di x = 0 dan maksimum 15 di x = 4, sehingga range [−1; 15]; pada (0; 4], −1 tidak tercapai tetapi 15 tercapai, sehingga range (−1; 15]. Verifikasi: f(x) + 1 = x² &gt; 0 untuk 0 &lt; x ≤ 4 dan f(4) = 15. Latihan: bandingkan range f(x) = x² pada [0; 3] dan [−3; 3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² − 1 pada [0, 4], minimum −1 tercapai di x = 0 dan maksimum 15 di x = 4, sehingga range [−1, 15]; pada (0, 4], −1 tidak tercapai tetapi 15 tercapai, sehingga range (−1, 15]. Verifikasi: f(x) + 1 = x² &gt; 0 untuk 0 &lt; x ≤ 4 dan f(4) = 15. Latihan: bandingkan range f(x) = x² pada [0, 3] dan [−3, 3].</p>
 <h4>Batas Cakupan</h4><p>Pembahasan mencakup pemilihan kurung, bukan notasi himpunan umum atau operasi aljabar interval; materi interval dibahas di Buku 01 Bab 2.</p>
-<h4>Keterkaitan</h4><p>Penerapan pada domain dan range terdapat pada Subbab A dan B, sedangkan notasi serta operasi interval aljabar dibahas di Buku 01 Bab 2; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
+<h4>Keterkaitan</h4><p>Penerapan pada domain dan range terdapat pada Subbab A dan B, sedangkan notasi serta operasi interval aljabar dibahas di Buku 01 Bab 2. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
 </details>
 
 <details>
@@ -190,9 +190,9 @@
 <h4>Poin bahasan</h4><p>Nilai keluaran yang hilang; celah atau loncatan pada kurva; dampaknya pada range; pencarian masukan yang sesuai.</p>
 <h4>Definisi &amp; notasi</h4><p>Nilai tidak tercapai jika tak ada masukan dalam domain yang menghasilkan keluaran itu, atau garis horizontal pada nilai tersebut tidak berpotongan dengan kurva; range mengecualikan nilai atau bagian selang yang tak dicapai.</p>
 <h4>Rumus &amp; prosedur</h4><p>Baca kisaran keluaran, telusuri ketercapaian setiap nilainya, tunjukkan celah, lalu cari x dalam domain yang memenuhi f(x) sama dengan nilai terkait.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = 1/x pada [1; 4], fungsi menurun dari f(1) = 1 hingga f(4) = 0,25, sehingga range [0,25; 1]; verifikasi nilai 2: 1/x = 2 memberi x = 0,5, tetapi 0,5 di luar domain [1; 4], maka 2 tidak tercapai. Latihan: tentukan range f(x) = 2/x pada [1; 4].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = 1/x pada [1, 4], fungsi menurun dari f(1) = 1 hingga f(4) = 0,25, sehingga range [0,25, 1]; verifikasi nilai 2: 1/x = 2 memberi x = 0,5, tetapi 0,5 di luar domain [1, 4], maka 2 tidak tercapai. Latihan: tentukan range f(x) = 2/x pada [1, 4].</p>
 <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada alasan geometris nilai tak tercapai, bukan klasifikasi keterputusan formal; grafik dianggap lengkap dan syarat penyebut pecahan dibahas di Buku 01 Bab 7.</p>
-<h4>Keterkaitan</h4><p>Range yang diperiksa diperkenalkan pada Subbab B dan syarat domain pecahan aljabar dibahas di Buku 01 Bab 7; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
+<h4>Keterkaitan</h4><p>Range yang diperiksa diperkenalkan pada Subbab B dan syarat domain pecahan aljabar dibahas di Buku 01 Bab 7. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
 </details>
 
 <details>
@@ -202,9 +202,9 @@
 <h4>Poin bahasan</h4><p>Cabang kurva terpisah; domain dua selang; celah masukan; range gabungan seluruh cabang.</p>
 <h4>Definisi &amp; notasi</h4><p>Dua selang terpisah memiliki celah; domain dinyatakan sebagai gabungan kedua selang dengan kata atau, tiap cabang diperiksa sendiri, dan range mencakup keluaran semua cabang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung bagian kurva, tentukan batas dan keanggotaan ujung tiap bagian, nyatakan domain sebagai gabungan, lalu himpun keluaran kedua cabang dan periksa keluaran sama atau batas range yang hanya dicapai satu cabang.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √(x² − 4), domain dua cabangnya ialah x ≤ −2 atau x ≥ 2; minimum 0 dicapai pada x = −2 dan x = 2, sedangkan f(3) = √5 ≈ 2,236 dan f(−3) = √5, sehingga range [0; ∞). Verifikasi: x² − 4 ≥ 0 pada kedua cabang, akar kuadrat tidak negatif, dan keluaran bertambah tanpa batas saat |x| bertambah. Latihan: tentukan domain dan range f(x) = √(x² − 9).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √(x² − 4), domain dua cabangnya ialah x ≤ −2 atau x ≥ 2; minimum 0 dicapai pada x = −2 dan x = 2, sedangkan f(3) = √5 ≈ 2,236 dan f(−3) = √5, sehingga range [0, ∞). Verifikasi: x² − 4 ≥ 0 pada kedua cabang, akar kuadrat tidak negatif, dan keluaran bertambah tanpa batas saat |x| bertambah. Latihan: tentukan domain dan range f(x) = √(x² − 9).</p>
 <h4>Batas Cakupan</h4><p>Pembahasan mencakup pembacaan dua cabang dan penggabungan range, bukan penurunan syarat aljabar bentuk akar; kurva dianggap lengkap dan syarat bentuk akar dibahas di Buku 01 Bab 4.</p>
-<h4>Keterkaitan</h4><p>Jenis kurung ujung selang dibahas pada Subbab C dan syarat aljabar bentuk akar di Buku 01 Bab 4; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
+<h4>Keterkaitan</h4><p>Jenis kurung ujung selang dibahas pada Subbab C dan syarat aljabar bentuk akar di Buku 01 Bab 4. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 domain dan range dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.2 domain dan range dari grafik.</p>
 </details>
 </details>
 
@@ -775,7 +775,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pertahankan koordinat pertama, balik tanda koordinat kedua, tulis y = −f(x), lalu periksa titik pada sumbu.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Cerminkan y = x² − 4: y = −(x² − 4) = −x² + 4; (0, −4) menjadi (0, 4) dan akar tetap x = ±2. Verifikasi pada x = 1: y = −(1 − 4) = 3, sesuai titik (1, 3). Latihan: tentukan pencerminan y = x² − 2 terhadap sumbu x.</p>
 <h4>Batas Cakupan</h4><p>Subbab ini membahas pencerminan terhadap sumbu mendatar; pencerminan terhadap dua sumbu dilakukan sebagai dua langkah.</p>
-<h4>Keterkaitan</h4><p>Skala tegak dengan faktor negatif dibahas di Bab 9 buku ini, dan perkalian keluaran di Buku 01 Bab 13; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
+<h4>Keterkaitan</h4><p>Skala tegak dengan faktor negatif dibahas di Bab 9 buku ini, dan perkalian keluaran di Buku 01 Bab 13. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
 </details>
 
 <details>
@@ -787,7 +787,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Balik tanda koordinat pertama, pertahankan koordinat kedua, tulis y = f(−x), lalu tentukan domain hasil.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Cerminkan y = √x menjadi y = √(−x); (4, 2) berpindah ke (−4, 2) dan domainnya x ≤ 0. Verifikasi x = −4 memberi y = √4 = 2, sama dengan ketinggian titik asal. Latihan: gambar y = |x − 1|, tentukan titik sudutnya, lalu cerminkan terhadap sumbu y.</p>
 <h4>Batas Cakupan</h4><p>Pencerminan mencakup kurva akar dan kurva bergeser beserta domainnya; sifat fungsi genap dibahas di Buku 01 Bab 14.</p>
-<h4>Keterkaitan</h4><p>Simetri terhadap sumbu tegak dibahas di Bab 6 buku ini, dan domain fungsi akar di Buku 01 Bab 11; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
+<h4>Keterkaitan</h4><p>Simetri terhadap sumbu tegak dibahas di Bab 6 buku ini, dan domain fungsi akar di Buku 01 Bab 11. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
 </details>
 
 <details>
@@ -799,7 +799,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan akar f(x) = 0, balik tanda pada ruas f(x) &lt; 0, pertahankan ruas f(x) ≥ 0, lalu uji titik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk y = |x² − 4|, akar x² − 4 = 0 ialah x = −2 dan x = 2; pada x = 0, |−4| = 4 sehingga grafik melalui (0, 4). Verifikasi: x = 3 memberi |9 − 4| = 5, sedangkan x = 2 memberi 0. Latihan: gambarkan y = |x − 3| dan tentukan titik sudut serta nilai fungsi pada x = 0 dan x = 6.</p>
 <h4>Batas Cakupan</h4><p>Pelipatan dibahas secara visual pada parabola dan garis; aturan sepotong dibahas di Buku 01 Bab 18.</p>
-<h4>Keterkaitan</h4><p>Sifat aljabar nilai mutlak dibahas di Buku 01 Bab 18, dan simetri hasil pelipatan parabola di Bab 6 buku ini; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
+<h4>Keterkaitan</h4><p>Sifat aljabar nilai mutlak dibahas di Buku 01 Bab 18, dan simetri hasil pelipatan parabola di Bab 6 buku ini. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
 </details>
 
 <details>
@@ -811,7 +811,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Salin bagian grafik untuk x ≥ 0 ke sisi kiri dengan (a, b) menjadi (−a, b), lalu cek kesamaan keluaran di x dan −x.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x² − 4, y = f(|x|) = |x|² − 4; pada x = −1, y = 1 − 4 = −3, sama dengan nilai pada x = 1. Verifikasi pada x = ±2 memberi y = 4 − 4 = 0, sesuai simetri grafik. Latihan: terapkan nilai mutlak pada masukan y = 2x − 2, lalu tentukan titik sudut serta nilai pada x = −2 dan x = 2.</p>
 <h4>Batas Cakupan</h4><p>Pelipatan dibahas untuk kurva yang terdefinisi pada x ≥ 0; kurva yang hanya terdefinisi pada masukan negatif tidak digunakan.</p>
-<h4>Keterkaitan</h4><p>Pelipatan keluaran dibahas di Subbab C, sedangkan nilai mutlak sebagai jarak dibahas di Buku 01 Bab 2; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
+<h4>Keterkaitan</h4><p>Pelipatan keluaran dibahas di Subbab C, sedangkan nilai mutlak sebagai jarak dibahas di Buku 01 Bab 2. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
 </details>
 
 <details>
@@ -823,7 +823,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Cari masukan yang membuat isi nilai mutlak nol, hitung keluaran di titik itu dan kedua sisinya, lalu bandingkan arah ruas.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk y = 2|x + 1| + 3, isi nilai mutlak nol saat x = −1, sehingga titik sudutnya (−1, 3). Verifikasi pada x = −2 dan x = 0 memberi y = 2(1) + 3 = 5 pada kedua sisi, sementara kedua ruas bertemu di ketinggian 3. Latihan: gambar y = −|x| + 2, lalu tentukan titik sudut dan arah bukaannya.</p>
 <h4>Batas Cakupan</h4><p>Titik sudut dikenali lewat bentuk dan kemiringan ruas; garis singgung serta turunan dibahas di Buku 04 Bab 1.</p>
-<h4>Keterkaitan</h4><p>Lubang dan loncatan dibahas di Bab 18 buku ini, sedangkan aturan sepotong nilai mutlak di Buku 01 Bab 18; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
+<h4>Keterkaitan</h4><p>Lubang dan loncatan dibahas di Bab 18 buku ini, sedangkan aturan sepotong nilai mutlak di Buku 01 Bab 18. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 pencerminan grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5–1.6 pencerminan dan fungsi nilai mutlak.</p>
 </details>
 </details>
 
@@ -897,7 +897,7 @@
 <h4>Poin bahasan</h4><p>Garis, parabola, nilai mutlak, akar, dan gelombang memiliki siluet serta arah cabang yang berbeda.</p>
 <h4>Definisi &amp; notasi</h4><p>Fungsi dasar adalah aturan baku seperti y = x², y = |x|, dan y = √x yang grafiknya dikenali dan menjadi model awal transformasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cocokkan siluet dan arah cabang dengan fungsi dasar; dua cabang lengkung simetris, misalnya, mengarah ke y = x².</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Siluet parabola bertitik terendah (2, −1) cocok dengan y = x² karena cabangnya simetris; titik itu belum menentukan skala, dan simetri kedua sisi memverifikasi pilihan bentuk. Latihan: pilih fungsi dasar untuk gambar berbentuk V dengan titik sudut (1, −2).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Siluet parabola bertitik terendah (2, −1) cocok dengan y = x² karena cabangnya simetris; pada x = 1 dan x = 3 keduanya bernilai sama (misalnya y(1) = y(3) = 1 untuk skala 2), memverifikasi simetri bentuk dasar. Latihan: pilih fungsi dasar untuk gambar berbentuk V dengan titik sudut (1, −2).</p>
 <h4>Batas Cakupan</h4><p>Pemilihan menganggap gambar sebagai transformasi satu fungsi dasar; siluet serupa memerlukan titik kunci, sedangkan perilaku ujung kurva dan multiplisitas dibahas di Buku 01 Bab 20.</p>
 <h4>Keterkaitan</h4><p>Fungsi dasar terkait rumus majemuk di Bab 19 buku ini dan parabola di Buku 01 Bab 9. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2–1.3 identifikasi model dan transformasi dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5 menyusun rumus dari grafik tertransformasi.</p>
 </details>
@@ -908,7 +908,7 @@
 <h4>Poin bahasan</h4><p>Titik kunci menentukan pergeseran, sedangkan titik biasa menentukan skala setelah pergeseran diketahui.</p>
 <h4>Definisi &amp; notasi</h4><p>Titik kunci memiliki padanan pada fungsi dasar; (2, −1) menunjukkan geser kanan 2 dan turun 1, sementara (0, 7) memberi skala 8 ÷ 4 = 2.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan pergeseran dari titik kunci, hitung skala dari titik biasa, lalu uji hasil pada titik lain bila tersedia.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Parabola bertitik terendah (2, −1) dan melalui (0, 7) bergeser kanan 2 dan turun 1; skalanya (7 − (−1)) ÷ (0 − 2)² = 8 ÷ 4 = 2. Verifikasi: y = 2(0 − 2)² − 1 = 7 pada (0, 7). Latihan: tentukan pergeseran dan skala dari titik (2, −1) dan (0, 7) pada parabola.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Parabola bertitik terendah (2, −1) dan melalui (0, 7) bergeser kanan 2 dan turun 1; skalanya (7 − (−1)) ÷ (0 − 2)² = 8 ÷ 4 = 2. Verifikasi: y = 2(0 − 2)² − 1 = 7 pada (0, 7). Latihan: tentukan pergeseran dan skala parabola berpuncak (−1, 3) yang melalui titik (1, −5).</p>
 <h4>Batas Cakupan</h4><p>Titik kunci dianggap terbaca jelas, sedangkan titik tanpa tanda hanya perkiraan; kalibrasi sumbu dibahas di Bab 2 buku ini.</p>
 <h4>Keterkaitan</h4><p>Titik kunci pada gelombang dibahas di Bab 14 buku ini dan titik balik parabola di Buku 01 Bab 9. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2–1.3 identifikasi model dan transformasi dari grafik; Abramson, <em>Precalculus 2e</em>, OpenStax (2021), §1.5 menyusun rumus dari grafik tertransformasi.</p>
 </details>
@@ -960,7 +960,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Baca f(x) dan g(x) pada masukan sama, jumlahkan dengan tandanya, catat titik hasil, lalu ulangi pada masukan kunci untuk menyusun sketsa.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Jika f(x) = x dan g(x) = x², pada x = 2 diperoleh f(2) + g(2) = 2 + 4 = 6, jadi titiknya (2, 6); verifikasi langsung memberi tinggi 6. Latihan: tentukan tinggi jumlah f(x) = 2x dan g(x) = x² pada x = 3.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya penjumlahan tinggi grafik pada bidang dan skala sama, termasuk nilai negatif, bukan penurunan atau penyederhanaan rumus operasi di Buku 01 Bab 13.</p>
-<h4>Keterkaitan</h4><p>Penjumlahan titik demi titik berbeda dari komposisi di Bab 12 buku ini dan menjadi dasar membaca operasi berikutnya; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
+<h4>Keterkaitan</h4><p>Penjumlahan titik demi titik berbeda dari komposisi di Bab 12 buku ini dan menjadi dasar membaca operasi berikutnya. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
 </details>
 
 <details>
@@ -972,7 +972,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kalikan tinggi bertanda pada masukan pilihan, tandai akar tiap penyusun sebagai nol hasil, lalu uji tanda di setiap selang antarakar.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = x − 1 dan g(x) = x + 1, pada x = 3 diperoleh fg = (3 − 1)(3 + 1) = 2 × 4 = 8; hasilnya nol pada x = −1 dan x = 1. Verifikasi di x = 0 memberi (−1)(1) = −1, sesuai tanda negatif di antara akar. Latihan: tentukan titik nol hasil kali (x − 2)(x + 3).</p>
 <h4>Batas Cakupan</h4><p>Fokusnya hasil kali dua garis dan sketsa kurva dari titik nol serta tanda, bukan ketinggian teliti atau pemfaktoran simbolik.</p>
-<h4>Keterkaitan</h4><p>Subbab A membahas penjumlahan tinggi, sedangkan pemfaktoran dan akar membantu membaca nol hasil kali; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
+<h4>Keterkaitan</h4><p>Subbab A membahas penjumlahan tinggi, sedangkan pemfaktoran dan akar membantu membaca nol hasil kali. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
 </details>
 
 <details>
@@ -984,7 +984,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Catat syarat domain tiap grafik, ambil masukan yang memenuhi keduanya, tulis irisan dalam notasi selang, dan pertahankan titik yang tidak terdefinisi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = √x dan g(x) = √(4 − x), syaratnya x ≥ 0 dan x ≤ 4, sehingga domain irisan 0 ≤ x ≤ 4. Pada x = 2, jumlahnya √2 + √2 = 2√2; x = 5 tidak terdefinisi untuk g, sesuai domain irisan. Latihan: nyatakan domain hasil kali jika domain grafiknya x &gt; −2 dan x ≤ 3.</p>
 <h4>Batas Cakupan</h4><p>Domain dibaca dari grafik, termasuk ujung terbuka dan lubang; penyelesaian pertidaksamaan rumus dan domain komposisi berada di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Domain komposisi di Bab 12 berbeda dari irisan domain operasi, sedangkan konsep domain diperlukan untuk membaca grafik; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
+<h4>Keterkaitan</h4><p>Domain komposisi di Bab 12 berbeda dari irisan domain operasi, sedangkan konsep domain diperlukan untuk membaca grafik. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
 </details>
 
 <details>
@@ -996,7 +996,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tentukan domain, pilih masukan kunci, hitung tinggi operasi, uji tanda antar titik, lalu gambar kurva tanpa melewati ujung domain atau mengabaikan lubang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk (x − 1)(x + 1), masukan −1, 0, 1, dan 3 memberi tinggi 0, −1, 0, dan 8, sehingga titiknya (−1, 0), (0, −1), (1, 0), (3, 8). Verifikasi di x = 0,5 memberi (−0,5)(1,5) = −0,75, sesuai sketsa di bawah sumbu antara akar. Latihan: sketsa jumlah f(x) = x dan g(x) = −x² dengan tiga masukan kunci pilihanmu.</p>
 <h4>Batas Cakupan</h4><p>Sketsa memakai empat sampai enam masukan kunci; ekstrem atau bentuk di antaranya mungkin perlu pengujian tambahan, bukan pembuktian rumus.</p>
-<h4>Keterkaitan</h4><p>Subbab C membatasi domain sketsa, sedangkan A dan B memberi cara menghitung tinggi operasi; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
+<h4>Keterkaitan</h4><p>Subbab C membatasi domain sketsa, sedangkan A dan B memberi cara menghitung tinggi operasi. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
 </details>
 
 <details>
@@ -1008,7 +1008,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Cari akar bersama, baca tanda setiap penyusun di kiri dan kanan, kalikan tanda, lalu tentukan apakah hasil kali berubah tanda melintasi akar.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk f(x) = g(x) = x − 1, akar bersama ialah x = 1. Di x = 1,1 hasilnya 0,1 × 0,1 = 0,01; di x = 0,9 hasilnya (−0,1) × (−0,1) = 0,01. Jadi hasil kali positif di kedua sisi dan nol di tengah, sesuai (x − 1)². Latihan: hitung (x − 1)(x − 1) di x = 1,1 dan x = 0,9, lalu tentukan apakah tandanya berubah melewati x = 1.</p>
 <h4>Batas Cakupan</h4><p>Pembahasan memakai dua garis dan nilai sekitar akar bersama, bukan limit atau klasifikasi multiplisitas; kasus lain ditentukan dari perubahan tanda penyusun.</p>
-<h4>Keterkaitan</h4><p>Kasus akar bersama memperhalus pembacaan tanda hasil kali di Subbab B, sementara pemfaktoran membantu mengenali akar; Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
+<h4>Keterkaitan</h4><p>Kasus akar bersama memperhalus pembacaan tanda hasil kali di Subbab B, sementara pemfaktoran membantu mengenali akar. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 kombinasi aljabar fungsi; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembentukan fungsi baru dari operasi aljabar.</p>
 </details>
 </details>
 
@@ -1024,7 +1024,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Selisih absis puncak berurutan memberi periode; amplitudo diukur dari garis tengah ke ekstrem. Untuk y = sin x, periodenya 5π/2 − π/2 = 2π dan amplitudonya 1.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada y = sin x, puncak (π/2, 1), lembah (3π/2, −1), dan puncak berikutnya (5π/2, 1) memberi periode 5π/2 − π/2 = 2π dan amplitudo (1 − (−1))/2 = 1. Verifikasi: lembah berjarak π dari puncak pertama dan tepat di tengah dua puncak. Latihan: tentukan puncak, lembah, dan periode y = sin x.</p>
 <h4>Batas Cakupan</h4><p>Pembacaan memerlukan skala terbaca, dua puncak, dan satu lembah; perubahan amplitudo dibahas di B, limit osilasi di Buku 03 Bab 6.</p>
-<h4>Keterkaitan</h4><p>Periode terkait skala mendatar Bab 14 dan ekstrem sinus Buku 01 Bab 15;. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
+<h4>Keterkaitan</h4><p>Periode terkait skala mendatar Bab 14 dan ekstrem sinus Buku 01 Bab 15. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
 </details>
 <details>
 <summary><h3>B. Osilasi dengan amplitudo tetap dan osilasi yang amplitudonya mengecil</h3></summary>
@@ -1035,7 +1035,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Garis tengah = (puncak + lembah)/2 dan amplitudo = (puncak − lembah)/2. Pasangan (3, −3), (2, −2), (1, −1) memberi amplitudo 3, 2, 1, turun satu tiap pengulangan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pasangan (3, −3), (2, −2), (1, −1) memberi amplitudo (3 − (−3))/2 = 3, (2 − (−2))/2 = 2, dan (1 − (−1))/2 = 1. Verifikasi: garis tengah tiap pasangan nol dan amplitudo menyusut satu. Latihan: tentukan perubahan amplitudo jika puncak 4, 3, 2 dan lembah −4, −3, −2.</p>
 <h4>Batas Cakupan</h4><p>Kesimpulan memakai tiga atau empat pengulangan dan tidak menurunkan aturan gelombang; teorema apit dibahas di Buku 03 Bab 6.</p>
-<h4>Keterkaitan</h4><p>Amplitudo sebagai skala tegak dibahas di Bab 14 dan teorema apit di Buku 03 Bab 6;. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
+<h4>Keterkaitan</h4><p>Amplitudo sebagai skala tegak dibahas di Bab 14 dan teorema apit di Buku 03 Bab 6. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
 </details>
 <details>
 <summary><h3>C. Membaca kekerapan pengulangan dari sebuah gambar</h3></summary>
@@ -1046,7 +1046,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk n pengulangan pada panjang L, gunakan f = n/L dan T = L/n; jika n = 6 dan L = 12, f = 6/12 = 0,5 per satuan dan T = 12/6 = 2 satuan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Delapan pengulangan dalam panjang 16 memberi f = 8/16 = 0,5 per satuan dan T = 16/8 = 2 satuan. Verifikasi: fT = 0,5 × 2 = 1. Latihan: hitung kekerapan dan periode untuk empat pengulangan dalam panjang 12.</p>
 <h4>Batas Cakupan</h4><p>Kekerapan tunggal berlaku untuk gelombang teratur dengan skala terbaca; jika jarak puncak berubah, nyatakan perubahan setempat. Transformasi mendatar dibahas di Bab 14.</p>
-<h4>Keterkaitan</h4><p>Periode terkait transformasi grafik di Bab 14 dan fungsi periodik di Buku 01 Bab 14;. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
+<h4>Keterkaitan</h4><p>Periode terkait transformasi grafik di Bab 14 dan fungsi periodik di Buku 01 Bab 14. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
 </details>
 <details>
 <summary><h3>D. Kesimpulan yang tidak boleh ditarik dari sebuah grafik berosilasi</h3></summary>
@@ -1055,9 +1055,9 @@
 <h4>Poin bahasan</h4><p>Grafik tidak membuktikan limit; titik sampel tak menentukan nilai di antaranya atau pola setelah tepi gambar.</p>
 <h4>Definisi &amp; notasi</h4><p>Kesimpulan tak terjamin melampaui informasi grafik; fungsi dapat cocok pada titik yang digambar tetapi berbeda di antaranya atau sesudahnya. Puncak 3, 2, 1 tidak membuktikan puncak berikutnya mendekati nol.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji dugaan terhadap bagian tak terlihat dan kemungkinan lain; jika gambar berhenti di x = 6, perilaku untuk x &gt; 6 tidak diketahui dan pola penurunan puncak tetap dugaan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Puncak 3, 2, 1 pada tiga pengulangan tidak memastikan puncak keempat: aturan berbeda dapat memberi 0 atau 1. Verifikasi: kedua pilihan cocok dengan tiga puncak teramati. Latihan: sebutkan satu hal yang tidak dapat dipastikan dari tiga pengulangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Puncak 3, 2, 1 pada x = 1, 2, 3 cocok dengan aturan linear f(x) = 4 − x yang memberi f(4) = 0, tetapi juga cocok dengan aturan sepotong g(x) = 4 − x (x ≤ 3) dan g(x) = 1 (x ≥ 4) yang memberi g(4) = 1. Verifikasi: f(1) = g(1) = 3, f(2) = g(2) = 2, dan f(3) = g(3) = 1. Latihan: sebutkan satu hal yang tidak dapat dipastikan dari tiga pengulangan.</p>
 <h4>Batas Cakupan</h4><p>Bab ini membahas kehati-hatian membaca grafik berhingga, bukan syarat formal limit; limit osilasi dibahas di Buku 03 Bab 6 dan 12.</p>
-<h4>Keterkaitan</h4><p>Keterbatasan grafik sejalan dengan tabel berhingga di Bab 4 dan limit di Buku 03 Bab 12;. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
+<h4>Keterkaitan</h4><p>Keterbatasan grafik sejalan dengan tabel berhingga di Bab 4 dan limit di Buku 03 Bab 12. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
 </details>
 <details>
 <summary><h3>E. Kasus batas: osilasi yang semakin rapat ketika mendekati sebuah titik</h3></summary>
@@ -1068,7 +1068,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan beberapa jarak puncak dan baca ekstrem terpisah. Jarak 0,4, 0,2, 0,1 berkurang separuh tiap tahap; ekstrem 1 dan −1 memberi amplitudo (1 − (−1))/2 = 1.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Menuju x = 0, jarak puncak 0,4, 0,2, 0,1 dan ekstrem tetap 1 serta −1 menunjukkan osilasi merapat beramplitudo 1. Verifikasi: jarak menyusut separuh, tetapi ekstrem dan garis tengah nol tetap. Latihan: jelaskan mengapa skala kasar menyulitkan penandaan puncak dekat titik tujuan.</p>
 <h4>Batas Cakupan</h4><p>Perapatan dibaca kualitatif dan tidak membuktikan limit atau menghitung semua pengulangan; osilasi tanpa redaman dibahas di Buku 03 Bab 12.</p>
-<h4>Keterkaitan</h4><p>Kekerapan setempat terkait Subbab C dan limit di Buku 03 Bab 12;. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
+<h4>Keterkaitan</h4><p>Kekerapan setempat terkait Subbab C dan limit di Buku 03 Bab 12. Sumber: Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.3 perilaku grafik fungsi trigonometri; Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 fungsi periodik dan osilasi.</p>
 </details>
 </details>
 
@@ -1140,9 +1140,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Kenali fungsi dasar terdalam sebelum membaca konstanta luar agar sketsa berangkat dari kurva yang tepat.</p>
 <h4>Poin bahasan</h4><p>Identifikasi bentuk terdalam, seperti nilai mutlak, kuadrat, akar, atau pecahan, sebelum membaca konstanta luarnya.</p>
-<h4>Definisi &amp; notasi</h4><p>Fungsi dasar ialah bentuk terdalam rumus: pada y = −2|x − 1| + 3 ialah |x|, pada y = 2(x − 1)² + 3 ialah x², dan pada y = √(x − 4) + 1 ialah √x.</p>
+<h4>Definisi &amp; notasi</h4><p>Fungsi dasar ialah bentuk terdalam rumus: pada y = −3|x + 2| + 5 ialah |x|, pada y = (x − 3)² + 2 ialah x², dan pada y = √(x − 4) + 1 ialah √x.</p>
 <h4>Rumus &amp; prosedur</h4><p>Lingkari bentuk terdalam, sebutkan kurva dasarnya, lalu periksa titik kunci baku sebelum menerapkan konstanta luar.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada y = −2|x − 1| + 3, bentuk terdalamnya |x − 1|, jadi fungsi dasarnya |x| dengan titik sudut (0, 0), yang kelak bergeser ke (1, 3); tanpa konstanta luar, bentuk V tetap berasal dari nilai mutlak. Latihan: kenali fungsi dasar y = 3|x + 2| − 1 dan tentukan titik sudut dasarnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada y = −3|x + 2| + 5, bentuk terdalamnya |x + 2| sehingga fungsi dasarnya |x| bertitik sudut (0, 0) yang bergeser ke (−2, 5). Verifikasi: y(−2) = −3|−2 + 2| + 5 = 5, tepat di titik sudut (−2, 5). Latihan: kenali fungsi dasar y = 3|x + 2| − 1 dan tentukan titik sudut dasarnya.</p>
 <h4>Batas Cakupan</h4><p>Kasus dibatasi pada satu fungsi dasar dan paling banyak dua lapis konstanta; fungsi dasar berbeda dipandang sebagai dua sketsa.</p>
 <h4>Keterkaitan</h4><p>Bab 15 buku ini mengenali fungsi dari gambar; Buku 01 Bab 18 membahas nilai mutlak dan titik sudutnya. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.3 sketsa grafik dari fungsi dasar; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.2 sketsa kelas fungsi dasar dan transformasinya.</p>
 </details>
@@ -1202,9 +1202,9 @@
 <h4>Poin bahasan</h4><p>Gunakan fungsi dasar dan transformasi untuk meramalkan bentuk, tanda nilai, serta titik potong sumbu.</p>
 <h4>Definisi &amp; notasi</h4><p>Bentuk harapan menjadi pembanding: y = 2(x − 1)² + 3 membuka ke atas, minimum (1, 3), tanpa potong sumbu masukan, dan y(0) = 5; y = −2|x − 1| + 3 berbentuk V terbalik.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kenali fungsi dasar, titik kunci, arah, dan tanda; karena (x − 1)² ≥ 0, maka y = 2(x − 1)² + 3 ≥ 3, sehingga hasil negatif mencurigakan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: y = 2(x − 1)² + 3 minimum di (1, 3); saat x = 0, y = 2(−1)² + 3 = 5, sesuai ramalan dan lebih besar dari 3. Untuk y = √(x − 4) + 1, domain x ≥ 4 dan titik awal (4, 1). Latihan: ramalkan bentuk dan titik kunci y = −(x + 1)² + 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: y = (x − 3)² + 2 minimum di (3, 2); saat x = 1, y = (1 − 3)² + 2 = 6, sesuai ramalan dan lebih besar dari 2. Untuk y = √(x − 4) + 1, domain x ≥ 4 dan titik awal (4, 1). Latihan: ramalkan bentuk dan titik kunci y = −(x + 1)² + 4.</p>
 <h4>Batas Cakupan</h4><p>Ramalan cocok untuk fungsi dasar yang dikenal; tanda dan besaran hasil dari sketsa dibahas pada Subbab B.</p>
-<h4>Keterkaitan</h4><p>Fungsi dasar dalam rumus majemuk dibahas di Bab 19, dan parabola serta titik balik di Buku 01 Bab 9; Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
+<h4>Keterkaitan</h4><p>Fungsi dasar dalam rumus majemuk dibahas di Bab 19, dan parabola serta titik balik di Buku 01 Bab 9. Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
 </details>
 <details>
 <summary><h3>B. Memperkirakan tanda dan besaran sebuah hasil dari sketsanya</h3></summary>
@@ -1215,7 +1215,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tandai masukan, baca posisi relatif terhadap sumbu dan titik kunci, lalu nyatakan tanda serta selang untuk dibandingkan dengan nilai tepat.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada y = 2(x − 1)² + 3 saat x = 3, sketsa memperkirakan nilai positif 9–13; hitungan 2(3 − 1)² + 3 = 11 berada dalam selang. Untuk y = −|x − 2| + 1 saat x = 5, perkiraan negatif terverifikasi: −|5 − 2| + 1 = −2. Latihan: perkirakan (x − 1)² + 2 saat x = 3, lalu verifikasi.</p>
 <h4>Batas Cakupan</h4><p>Gunakan tanda dan selang kasar; titik dekat sumbu menyulitkan penentuan tanda, dan sketsa perlu lolos uji titik.</p>
-<h4>Keterkaitan</h4><p>Uji titik pada sketsa dibahas di Bab 19, dan kurva polinomial di sekitar akar di Buku 01 Bab 20; Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
+<h4>Keterkaitan</h4><p>Uji titik pada sketsa dibahas di Bab 19, dan kurva polinomial di sekitar akar di Buku 01 Bab 20. Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
 </details>
 <details>
 <summary><h3>C. Galat penyederhanaan yang mengubah bentuk sebuah grafik</h3></summary>
@@ -1226,29 +1226,29 @@
 <h4>Rumus &amp; prosedur</h4><p>Catat domain sebelum menyederhanakan dan pertahankan syaratnya; x² − 9 = (x − 3)(x + 3), jadi hasil x + 3 berlaku untuk x ≠ 3. Saat x = 0 keduanya memberi 3, tetapi hanya aturan hasil terdefinisi di x = 3.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: (x² − 9)/(x − 3), x ≠ 3, menjadi x + 3; aturan asal tak bernilai di x = 3, sedangkan aturan baru memberi 3 + 3 = 6 dan mengisi lubang (3, 6). Saat x = 0, keduanya memberi 3. Latihan: jelaskan syarat yang hilang pada (x² − 16)/(x − 4) = x + 4 dan titik terdampak.</p>
 <h4>Batas Cakupan</h4><p>Fokusnya perubahan himpunan titik, bukan galat hitung; titik lubang dibahas di Buku 01 Bab 21 dan domain pecahan di Bab 7.</p>
-<h4>Keterkaitan</h4><p>Fungsi dasar yang tersamar faktor sekutu dibahas di Bab 19, dan pemisahan cabang akar di Buku 01 Bab 12; Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
+<h4>Keterkaitan</h4><p>Fungsi dasar yang tersamar faktor sekutu dibahas di Bab 19, dan pemisahan cabang akar di Buku 01 Bab 12. Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
 </details>
 <details>
-<summary><h3>D. Batas sebuah gambar sebagai alat periksa dan kapan hitungan wajib dipakai</h3></summary>
+<summary><h3>D. Batas sketsa tangan dalam memisahkan akar berdekatan dan tanda dekat asimtot</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Tentukan kapan sketsa terlalu kasar untuk membedakan hasil atau membaca daerah yang ditanyakan.</p>
-<h4>Poin bahasan</h4><p>Ketebalan garis menyulitkan nilai berdekatan; titik dekat sumbu mengaburkan tanda, dan grafik terpotong membatasi masukan.</p>
-<h4>Definisi &amp; notasi</h4><p>Batas keterbacaan bergantung pada skala dan garis: pada 2 satuan per petak, 11,0 dan 11,2 dapat tampak sama; grafik berakhir di x = 4 tidak memberi nilai saat x = 6.</p>
-<h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih calon dengan batas bacaan; jika batas 0,4, maka selisih 11,2 − 11,0 = 0,2 tak terbaca andal dan perlu hitungan teliti.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada skala 2 satuan per petak dan batas keterbacaan 0,4, nilai 11,0 dan 11,2 berselisih 0,2 sehingga tak dapat dibedakan andal. Jika grafik hanya sampai x = 4, hitung nilai x = 6 dari aturan. Latihan: jelaskan mengapa sketsa tak memastikan hasil 11,0 atau 11,2.</p>
-<h4>Batas Cakupan</h4><p>Batas keterbacaan ditentukan skala dan ketebalan garis; kalibrasi serta ketelitian sumbu dibahas di Bab 2.</p>
-<h4>Keterkaitan</h4><p>Kalibrasi grafik dibahas di Bab 2, dan domain pecahan aljabar di Buku 01 Bab 7; Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
+<h4>Tujuan</h4><p>Menentukan kapan sketsa tangan gagal memisahkan dua akar aljabar berdekatan atau tanda fungsi di dekat asimtot sehingga hitungan aljabar wajib dipakai.</p>
+<h4>Poin bahasan</h4><p>Kegagalan sketsa memisahkan dua akar rapat; kekaburan tanda di dekat asimtot atau di luar rentang gambar; peran hitungan aljabar sebagai penentu.</p>
+<h4>Definisi &amp; notasi</h4><p>Batas resolusi sketsa terjadi saat selisih dua akar lebih kecil daripada ketebalan garis atau saat kurva berimpit dengan sumbu mendatar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jarak antar-akar dari rumus aljabar dan periksa tanda faktor fungsi di sekitar titik kritis atau asimtot alih-alih mengandalkan gambar kasar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kurva y = (x − 2,0)(x − 2,1) memotong sumbu x di 2,0 dan 2,1 dengan selisih 0,1 dan nilai minimum −0,0025 di x = 2,05, sehingga pada sketsa berskala 1 satuan per petak kedua akar tampak menyatu sebagai satu titik singgung. Latihan: jelaskan mengapa sketsa tangan sulit memastikan tanda y = (x − 3)² − 0,01 pada x = 3,05.</p>
+<h4>Batas Cakupan</h4><p>Fokusnya keterbatasan sketsa dalam pemeriksaan hasil aljabar; kalibrasi skala dan galat baca kisi tunggal dibahas di Bab 2D buku ini.</p>
+<h4>Keterkaitan</h4><p>Kalibrasi kisi dibahas di Bab 2D, dan pembuat nol polinomial di Buku 01 Bab 20. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
 </details>
 <details>
-<summary><h3>E. Kasus batas: hasil hitungan yang benar namun gambarnya menyesatkan karena pemotongan sumbu</h3></summary>
+<summary><h3>E. Kasus batas: hasil hitungan benar yang tampak datar akibat ketimpangan skala mendatar dan tegak</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Sumbu ketinggian yang tak dimulai dari nol dapat membuat selisih kecil tampak besar, meski hitungan benar.</p>
-<h4>Poin bahasan</h4><p>Periksa titik awal sumbu: pemotongan mengubah kesan tinggi, bukan nilai; sumbu nol memperjelas perbandingan.</p>
-<h4>Definisi &amp; notasi</h4><p>Sumbu terpotong mulai bukan nol; nilai 11 dan 13 pada sumbu mulai 10 tergambar setinggi 1 dan 3, tampak berasio 3:1, padahal rasio nilai 13:11 dan selisihnya 2.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kurangi titik awal sumbu dari setiap nilai: untuk 11 dan 13 pada sumbu mulai 10, tinggi 1 dan 3 memberi rasio visual 3:1, bukan rasio nilai 13:11; bandingkan dengan sumbu nol.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Nilai 11 dan 13 pada sumbu mulai 10 tampak setinggi 1 dan 3, tetapi selisih hitungannya 13 − 11 = 2 dan rasio sebenarnya 13/11, bukan 3. Pada sumbu nol, 4 dan 5 berselisih 1 dengan rasio 5/4. Latihan: jelaskan mengapa sumbu mulai 10 melebih-lebihkan selisih 11 dan 13.</p>
-<h4>Batas Cakupan</h4><p>Kasus ini membahas pemotongan sumbu ketinggian; pemotongan sumbu masukan membatasi domain yang tampak, sementara kalibrasi dibahas di Bab 2.</p>
-<h4>Keterkaitan</h4><p>Satuan, label, dan kalibrasi sumbu dibahas di Bab 2, serta domain dan range grafik di Buku 01 Bab 11; Sumber: Stewart, Clegg & Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang & Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa hasil hitungan yang benar dapat tampak datar atau menanjak ekstrem ketika skala kedua sumbu dibuat sangat timpang.</p>
+<h4>Poin bahasan</h4><p>Pengaruh rasio skala mendatar terhadap tegak; kurva lengkung tampak seperti garis datar; verifikasi perubahan nilai lewat substitusi langsung.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketimpangan skala terjadi saat 1 petak tegak mewakili kelipatan jauh lebih besar daripada 1 petak mendatar sehingga kelengkungan kurva tertekan secara visual.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa satuan tiap petak pada kedua sumbu, hitung nilai y(x₁) dan y(x₂) dari rumus, lalu bandingkan rasio kenaikan sebenarnya terhadap tampilan petak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada y = x² untuk 0 ≤ x ≤ 10, jika 1 petak mendatar bernilai 1 satuan dan 1 petak tegak bernilai 100 satuan, titik (2, 4) hanya naik 0,04 petak sehingga kurva di [0, 3] tampak datar menyentuh sumbu x, padahal y(2) = 4 dan y(10) = 100 benar secara aljabar. Latihan: jelaskan mengapa y = 2ˣ tampak mendatar pada [0, 2] jika 1 petak tegak bernilai 50 satuan.</p>
+<h4>Batas Cakupan</h4><p>Kasus ini membahas ketimpangan rasio skala kedua sumbu pada pemeriksaan rumus; pemotongan sumbu data pengamatan dibahas di Bab 24C.</p>
+<h4>Keterkaitan</h4><p>Perbandingan skala antar-grafik dibahas di Bab 2F, dan domain grafik di Buku 01 Bab 11. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.1 pembacaan akar dan nilai fungsi pada grafik; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1 pembuat nol fungsi dan grafik.</p>
 </details>
 </details>
 
@@ -1489,15 +1489,15 @@
 </details>
 
 <details>
-<summary><h3>D. Grafik sebagai alat pemeriksa hasil hitung</h3></summary>
+<summary><h3>D. Memeriksa kewajaran prediksi model data pengukuran secara fisis</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Gunakan sketsa untuk menguji kewajaran titik potong, tanda, dan daerah hasil jawaban.</p>
-<h4>Poin bahasan</h4><p>Bandingkan akar, tanda fungsi, dan daerah hasil dengan sketsa untuk menemukan kesalahan hitung.</p>
-<h4>Definisi &amp; notasi</h4><p>Titik potong sumbu x memenuhi f(x) = 0; grafik pemeriksa menguji kewajaran hasil hitung.</p>
-<h4>Rumus &amp; prosedur</h4><p>Sketsakan fungsi, tandai jawaban, lalu cocokkan lokasi dan nilai; 2x + 3 = 0 memberi x = −1,5.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: persamaan 2x + 3 = 0 memberi x = −3/2 karena 2(−3/2) + 3 = −3 + 3 = 0; grafik garis y = 2x + 3 juga memotong sumbu x pada titik (−3/2, 0), sehingga hitungan dan sketsa terverifikasi, sedangkan x = 3 gagal karena 2(3) + 3 = 9, bukan 0. Latihan: gunakan daerah hasil y = x² untuk menjelaskan apakah x² = −4 mempunyai solusi real.</p>
-<h4>Batas Cakupan</h4><p>Sketsa tangan membantu pemeriksaan, tetapi tidak menggantikan verifikasi hitung langsung.</p>
-<h4>Keterkaitan</h4><p>Subbab ini menggabungkan pembacaan pola, pemilihan model, skala, dan sketsa fungsi dari Bab 19. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 katalog fungsi dan pemodelan empiris; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1–1.2 penafsiran grafik dan kelas fungsi.</p>
+<h4>Tujuan</h4><p>Menguji apakah prediksi model eksponen, logaritma, atau linear pada data pengukuran tetap masuk akal secara fisis di rentang pengamatan.</p>
+<h4>Poin bahasan</h4><p>Uji tanda dan batas bawah fisis (misalnya massa, suhu lingkungan, atau populasi); mendeteksi prediksi negatif atau tak wajar sebelum ekstrapolasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Kewajaran fisis menuntut nilai keluaran model pengukuran berada dalam batas besaran nyata yang dimungkinkan konteks pengamatan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan waktu atau masukan uji ke model empiris, periksa kedudukannya terhadap batas asimtot atau nol fisis, lalu tolak model bila melanggar batas nyata.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Data suhu minuman yang mendingin dari 80 °C menuju suhu ruang 25 °C dimodelkan secara keliru dengan garis T(t) = 80 − 5t; pada t = 15 menit model memprediksi 80 − 75 = 5 °C (di bawah suhu ruang 25 °C), padahal model peluruhan T(t) = 25 + 55·(1/2)ᵗ/⁵ memberi 25 + 55/8 = 31,875 °C yang tetap di atas asimtot 25 °C. Latihan: uji apakah model populasi P(t) = 100 − 20t tetap wajar pada t = 6 jam.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan menilai kewajaran nilai terhadap batas konteks pengukuran, bukan uji kesesuaian statistik formal.</p>
+<h4>Keterkaitan</h4><p>Asimtot model eksponensial dibahas di Bab 23, dan pemeriksaan hasil hitung aljabar di Bab 20. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 katalog fungsi dan pemodelan empiris; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1–1.2 penafsiran grafik dan kelas fungsi.</p>
 </details>
 
 <details>
@@ -1507,7 +1507,7 @@
 <h4>Poin bahasan</h4><p>Periksa perubahan arah atau laju dan bedakan titik perubahan dari pencilan melalui titik sekitarnya.</p>
 <h4>Definisi &amp; notasi</h4><p>Sebaran berubah bentuk memiliki pola berbeda pada rentang x berlainan; titik perubahan menandai peralihan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Urutkan titik, amati selisih dan arah, lalu uraikan tiap bagian tanpa mengklaim kecocokan formal.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada (1, 1), (2, 3), (3, 5), (4, 5.2), (5, 5.1), selisih y berturut-turut ialah 2, 2, 0,2, −0,1, sehingga pola naik hingga sekitar x = 3 lalu mendatar dekat y = 5; verifikasi: dua titik terakhir hanya berbeda 0,1 dan 0,2 dari 5, sementara tiga titik awal meningkat dengan selisih 2. Latihan: bagi (1, 2), (2, 4), (3, 6), (4, 12), (5, 24) menjadi bagian yang wajar, lalu jelaskan perubahan pola berdasarkan selisih atau rasio.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada (1, 1), (2, 3), (3, 5), (4, 26/5), (5, 51/10), selisih y berturut-turut ialah 2, 2, 0,2, −0,1, sehingga pola naik hingga sekitar x = 3 lalu mendatar dekat y = 5; verifikasi: dua titik terakhir hanya berbeda 0,1 dan 0,2 dari 5, sementara tiga titik awal meningkat dengan selisih 2. Latihan: bagi (1, 2), (2, 4), (3, 6), (4, 12), (5, 24) menjadi bagian yang wajar, lalu jelaskan perubahan pola berdasarkan selisih atau rasio.</p>
 <h4>Batas Cakupan</h4><p>Analisisnya kualitatif, bukan pemodelan sepenggal formal, optimasi batas, atau estimasi parameter.</p>
 <h4>Keterkaitan</h4><p>Kasus ini merangkum pembacaan sebaran, pencilan, model, dan skala untuk menilai kecukupan bentuk. Sumber: Stewart, Clegg &amp; Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §1.2 katalog fungsi dan pemodelan empiris; Strang &amp; Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.1–1.2 penafsiran grafik dan kelas fungsi.</p>
 </details>
