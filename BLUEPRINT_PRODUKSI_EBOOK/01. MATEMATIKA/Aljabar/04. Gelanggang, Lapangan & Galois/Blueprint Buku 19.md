@@ -19,7 +19,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ, 7x = 7y ⇒ 7(x − y) = 0 ⇒ x = y meski 7⁻¹ ∉ ℤ. Sebaliknya di ℤ/6ℤ, 2·1 ≡ 2·4 (mod 6) karena 2(1 − 4) = −6 ≡ 0 tanpa 1 ≡ 4. Latihan: Buktikan pembatalan untuk 5x = 5y di ℤ[i].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 1.A dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara gelanggang nonkomutatif atau pembagi nol topologis pada aljabar Banach diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Ruang lingkup subbab 1.A dibatasi pada kasus komutatif bersatuan, sementara gelanggang nonkomutatif atau pembagi nol topologis pada aljabar Banach diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Buku 17–18 (gelanggang, ideal, dan gelanggang kuosien); dipakai di Subbab 1.B–1.C. Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 16 §16.2; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -40,7 +40,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ/12ℤ, [4] ≠ [0] dan [3] ≠ [0], tetapi [4][3] = [12] = [0]. Akibatnya [4][2] = [8] = [4][5] padahal [2] ≠ [5]. Latihan: Cari semua pembagi nol di ℤ/15ℤ dan susun satu persamaan gagal batal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju dekomposisi primer untuk ideal pada gelanggang Noetherian umum dibahas dalam Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Analisis pada bagian ini terbatas pada pembagi nol dasar di gelanggang komutatif berunsur satuan (khususnya ℤ/nℤ); perluasan menuju dekomposisi primer untuk ideal pada gelanggang Noetherian umum dibahas dalam Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi kontras langsung bagi Subbab 1.A; dipakai saat menguji ideal prima di Subbab 1.E. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.1; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -191,7 +191,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk z = −3 − 4i ∈ ℤ[i], kalikan dengan −1 = i² menghasilkan 3 + 4i (Re = 3, Im = 4 ≥ 0); untuk z = −2 + 5i, kalikan dengan −i menghasilkan 5 + 2i (Re = 5, Im = 2 ≥ 0). Untuk f(x) = 4x² − 8 ∈ ℚ[x], normalisasi moniknya adalah ¼f(x) = x² − 2. Latihan: Normalisasikan −1 − 7i di ℤ[i] dan −3x³ + 6x di ℝ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 2.D dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara representasi reduksi kisi Minkowski untuk orde kuadratik umum diserahkan ke Buku lanjutan Teori Bilangan Aljabar.</p>
+  <p>Ruang lingkup subbab 2.D dibatasi pada kasus komutatif bersatuan, sementara representasi reduksi kisi Minkowski untuk orde kuadratik umum diserahkan ke Buku lanjutan Teori Bilangan Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi konvensi tetap untuk gcd/lcm di Bab 3 dan algoritme Euclid di Bab 6–8. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.5; Joachim von zur Gathen & Jürgen Gerhard, Modern Computer Algebra, Ed. ke-3 (2013), Bab 3 §3.1.</p>
   <h4>Kesalahan umum</h4>
@@ -212,7 +212,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], 2x + 4 tidak associate dengan x + 2 karena 2 ∉ ℤ^×, sedangkan di ℚ[x] keduanya associate. Kontras pada (ℤ/4ℤ)[x]: (1 + 2x)(1 − 2x) = 1 − 4x² = 1, sehingga 1 + 2x adalah unit berderajat 1! Latihan: Tunjukkan 1 + 3x + 3x² adalah unit di (ℤ/9ℤ)[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju gelanggang deret pangkat formal D[[x]] di mana unitnya dicirikan oleh suku konstan ∈ D^× dibahas dalam Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Pembahasan difokuskan pada polinomial satu variabel atas domain integral serta kontrasnya dengan gelanggang berunsur nilpoten sederhana; perluasan menuju gelanggang deret pangkat formal D[[x]] di mana unitnya dicirikan oleh suku konstan ∈ D^× dialihkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas Subbab 1.D dan 2.A; menjadi prasyarat definisi polinomial primitif dan content pada Bab 14. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.1; Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 17 §17.1.</p>
   <h4>Kesalahan umum</h4>
@@ -346,7 +346,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ, kombinasi linear 14x + 35y selalu habis dibagi 7 dan mencakup seluruh kelipatan 7: (14, 35) = 7ℤ. Di ℤ[x], (2, x) = {2f(x) + xg(x)} tepat berisi polinomial berkoefisien konstanta genap. Latihan: Buktikan bahwa (a, b) = (a, b + qa) untuk setiap q ∈ D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju ideal yang dibangkitkan takhingga banyak elemen dibahas dalam Buku 17–18 (teori gelanggang umum) atau Bab 6–12 pada buku ini.</p>
+  <p>Analisis pada bagian ini terbatas pada ideal yang dibangkitkan oleh dua elemen di gelanggang komutatif; perluasan menuju ideal yang dibangkitkan takhingga banyak elemen dibahas dalam Buku 17–18 (teori gelanggang umum) atau Bab 6–12 pada buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Subbab 3.D; dipakai di Subbab 4.B untuk memunculkan identitas Bézout. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.3 & Bab 8 §8.2; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 14.</p>
   <h4>Kesalahan umum</h4>
@@ -430,7 +430,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[√−5], N(2) = 4 dan N(1 + √−5) = 6, sedangkan N(6) = 36 dan N(2 + 2√−5) = 24. Jika d pembagi bersama yang terbagi oleh 2 dan 1 + √−5, maka lcm(4, 6) = 12 ∣ N(d) sekaligus N(d) ∣ gcd(36, 24) = 12 ⇒ N(d) = 12, padahal a² + 5b² = 12 tak punya solusi bulat (b = 0 ⇒ a² = 12; b = ±1 ⇒ a² = 7)! Latihan: Uji apakah gcd(x², x³) ada di subring ℚ[x², x³] ⊂ ℚ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 4.E dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara domain Prüfer atau domain Bézout tak-Noetherian secara mendalam diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Ruang lingkup subbab 4.E dibatasi pada kasus komutatif bersatuan, sementara domain Prüfer atau domain Bézout tak-Noetherian secara mendalam diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi preview pemisahan kelas domain yang akan diselesaikan di Bab 10 dan Bab 18. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2–§8.3; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -518,7 +518,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada ℚ[x], untuk f = x³ − 1 dan g = x² − 1: x³ − 1 = x(x² − 1) + (x − 1), sehingga pembagi bersama f dan g sama persis dengan pembagi bersama x² − 1 dan x − 1; langkah berikutnya x² − 1 = (x + 1)(x − 1) + 0 memberi gcd = x − 1. Latihan: Gunakan invarian ini untuk membuktikan gcd(F_{n+1}, F_n) = 1 pada barisan Fibonacci.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju analisis algoritma Euclid biner atau Lehmer dibahas dalam Buku 17–18 (teori gelanggang umum) atau Bab 6–12 pada buku ini.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju analisis algoritma Euclid biner atau Lehmer dibahas dalam Buku 17–18 (teori gelanggang umum) atau Bab 6–12 pada buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 3.E dan 5.C; menjadi jembatan ke algoritme Euclid diperluas di Bab 6. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.1; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.1.</p>
   <h4>Kesalahan umum</h4>
@@ -564,7 +564,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk a = 99 dan b = 78 di ℤ: baris 0 adalah (99, 1, 0) karena 99 = 99(1) + 78(0), dan baris 1 adalah (78, 0, 1) karena 78 = 99(0) + 78(1). Latihan: Susun dua baris awal untuk a = x³ + 1 dan b = x² − 1 di ℚ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 6.A dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara pengoptimalan memori atau versi paralel diserahkan ke bidang Ilmu Komputer dan Kriptografi Terapan.</p>
+  <p>Ruang lingkup subbab 6.A dibatasi pada kasus komutatif bersatuan, sementara pengoptimalan memori atau versi paralel diserahkan ke bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Membangun di atas Subbab 5.C–5.D; dipakai langsung di Subbab 6.B. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.1; Joachim von zur Gathen & Jürgen Gerhard, Modern Computer Algebra, Ed. ke-3 (2013), Bab 3 §3.2.</p>
   <h4>Kesalahan umum</h4>
@@ -585,7 +585,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Melanjutkan a = 99, b = 78: k=1: q₁=1, (21, 1, −1); k=2: q₂=3 (78=3·21+15), (15, −3, 4); k=3: q₃=1 (21=1·15+6), (6, 4, −5); k=4: q₄=2 (15=2·6+3), (3, −11, 14); k=5: q₅=2, r₆=0. Cek: 99(−11) + 78(14) = −1089 + 1092 = 3. Latihan: Jalankan tabel yang sama untuk a = 119, b = 54.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju algoritme subquadratic half-GCD dibahas dalam Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju algoritme subquadratic half-GCD dibahas dalam bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Subbab 6.A; alternatifnya dibandingkan dengan substitusi mundur di Subbab 6.C. Sumber: Joachim von zur Gathen & Jürgen Gerhard, Modern Computer Algebra, Ed. ke-3 (2013), Bab 3 §3.2; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. ke-4 (2022), Bab 31 §31.2.</p>
   <h4>Kesalahan umum</h4>
@@ -606,7 +606,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk a = 99, b = 78: dari 15 = 2·6 + 3 ⇒ 3 = 15 − 2·6. Ganti 6 = 21 − 1·15 ⇒ 3 = 15 − 2(21 − 15) = 3·15 − 2·21. Ganti 15 = 78 − 3·21 ⇒ 3 = 3(78 − 3·21) − 2·21 = 3·78 − 11·21. Ganti 21 = 99 − 78 ⇒ 3 = 3·78 − 11(99 − 78) = 14·78 − 11·99. Latihan: Terapkan substitusi mundur pada (x³ + 1, x² − 1) di ℚ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai implementasi rekursif program komputer secara mendalam ditempatkan di Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai implementasi rekursif program komputer secara mendalam ditempatkan di bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Memberi verifikasi independen terhadap Subbab 6.B. Sumber: Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 0; Kenneth H. Rosen, Elementary Number Theory and Its Applications, Ed. ke-6 (2011), Bab 3 §3.7.</p>
   <h4>Kesalahan umum</h4>
@@ -627,7 +627,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℚ[x], bila sisa terakhir taknol adalah r_n = 3x + 6, unit penormalnya adalah u = ⅓, sehingga r̄ = x + 2 dan koefisien Bézout baru menjadi (⅓ s_n, ⅓ t_n). Di ℤ[i], bila r_n = −1 + 2i, kalikan semua suku dengan u = −i untuk mendapat r̄ = 2 + i (kuadran I). Latihan: Normalisasikan persamaan (1 + 2i)s + (3 − i)t = −2 − 2i di ℤ[i].</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai pemilihan perwakilan kanonik pada domain yang tidak punya algoritma normalisasi efektif dialihkan ke Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai pemilihan perwakilan kanonik pada domain yang tidak punya algoritma normalisasi efektif dialihkan ke bidang Ilmu Komputer, Algoritma, dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Mengaplikasikan Subbab 2.D pada hasil Subbab 6.B–6.C. Sumber: Joachim von zur Gathen & Jürgen Gerhard, Modern Computer Algebra, Ed. ke-3 (2013), Bab 3 §3.2; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.5.</p>
   <h4>Kesalahan umum</h4>
@@ -648,7 +648,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk (a, b) = (99, 78), klaim (d, x, y) = (3, −11, 14) lulus sertifikat karena: (1) 99(−11) + 78(14) = 3, (2) 99 = 3·33, dan (3) 78 = 3·26. Bandingkan dengan (9, −33, 42): 99(−33) + 78(42) = 9 dan 9 ∣ 99, tetapi 9 ∤ 78 sehingga gagal! Latihan: Uji sertifikat (x − 1, ½x, −½x + 1) untuk a = x² − 1 dan b = x² − 2x + 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 6; materi tentang protokol pembuktian bukti tanpa pengetahuan (zero-knowledge) atau kompleksitas verifikasi bit-level menjadi bagian dari bidang Ilmu Komputer dan Kriptografi Terapan.</p>
+  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 6; materi tentang protokol pembuktian bukti tanpa pengetahuan (zero-knowledge) atau kompleksitas verifikasi bit-level menjadi bagian dari bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 4.B dan Subbab 6.B–6.D sebagai langkah verifikasi wajib sebelum menggunakan hasil di Subbab 6.F. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.1; Thomas H. Cormen dkk., Introduction to Algorithms, Ed. ke-4 (2022), Bab 31 §31.2.</p>
   <h4>Kesalahan umum</h4>
@@ -667,9 +667,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Jalankan Euclid diperluas pada (a, b) hingga diperoleh ax + by = d. 2) Jika d ∉ D^×, simpulkan [a] bukan unit (pembagi nol bila D PID). 3) Jika d ∈ D^×, bagi dengan d agar ax' + by' = 1, lalu reduksi x' modulo (b).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di medan kuosien ℚ[x]/(x³ + x + 1), untuk mencari invers [x² + 1]: pembagian memberi x³ + x + 1 = x(x² + 1) + 1, sehingga 1·(x³ + x + 1) + (−x)(x² + 1) = 1. Jadi [x² + 1]⁻¹ = [−x] = [x³ + 1] ≡ [−x] di ℚ[x]/(x³ + x + 1). Cek: (x² + 1)(−x) = −x³ − x = −(x³ + x + 1) + 1 ≡ 1. Latihan: Hitung invers [x + 1] di 𝔽₂[x]/(x³ + x + 1).</p>
+  <p>Di medan kuosien ℚ[x]/(x³ + x + 1), untuk mencari invers [x² + 1]: pembagian memberi x³ + x + 1 = x(x² + 1) + 1, sehingga 1·(x³ + x + 1) + (−x)(x² + 1) = 1. Jadi [x² + 1]⁻¹ = [−x] di ℚ[x]/(x³ + x + 1). Cek: (x² + 1)(−x) = −x³ − x = −(x³ + x + 1) + 1 ≡ 1. Latihan: Hitung invers [x + 1] di 𝔽₂[x]/(x³ + x + 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 6.F dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara implementasi aritmetika kurva eliptik atau AES secara kriptografis diserahkan ke bidang Ilmu Komputer dan Kriptografi Terapan.</p>
+  <p>Ruang lingkup subbab 6.F dibatasi pada penentuan invers modular di gelanggang kuosien D/(b) untuk domain D; kajian mengenai implementasi aritmetika kurva eliptik atau AES secara kriptografis diserahkan ke bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 6 dengan aplikasi langsung dari Subbab 4.C dan 6.B–6.E; dipakai kembali di Bab 8 dan Bab 10. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.3 & Bab 9 §9.2; Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 17 §17.3.</p>
   <h4>Kesalahan umum</h4>
@@ -694,7 +694,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Ambil z = 3 + 2i dan w = 1 − 4i: zw = 11 − 10i, sehingga N(zw) = 11² + (−10)² = 121 + 100 = 221. Sementara N(z) = 3² + 2² = 13 dan N(w) = 1² + (−4)² = 17, dan 13·17 = 221. Latihan: Tunjukkan bahwa N(z) = 0 jika dan hanya jika z = 0, dan N(z) = 1 jika dan hanya jika z ∈ {±1, ±i}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai norma pada gelanggang bilangan bulat aljabar berderajat lebih tinggi seperti ℤ[∛2] ditempatkan di Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai norma pada gelanggang bilangan bulat aljabar berderajat lebih tinggi seperti ℤ[∛2] ditempatkan di cabang Aljabar Komutatif atau Buku 20 (Perluasan Medan).</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 2.A dan 5.A; menjadi landasan pembuktian pembagian Euclid di Subbab 7.B–7.C. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.1; John B. Fraleigh, A First Course in Abstract Algebra, Ed. ke-7 (2003), §47.</p>
   <h4>Kesalahan umum</h4>
@@ -715,7 +715,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Bagi α = 11 + 3i dengan β = 1 + 2i: αβ̄ = (11 + 3i)(1 − 2i) = 17 − 19i, dan N(β) = 5, sehingga α/β = 3,4 − 3,8i. Pembulatan terdekat memberi m = 3, n = −4, yakni q = 3 − 4i. Sisa r = (11 + 3i) − (1 + 2i)(3 − 4i) = (11 + 3i) − (11 + 2i) = i. Latihan: Cari pasangan (q, r) untuk α = 7 + 5i dan β = 2 + i.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai ketidakunikan pilihan q saat x atau y tepat berujung ,5 (karena keduanya memberi sisa sah) dialihkan ke Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai ketidakunikan pilihan q saat x atau y tepat berujung ,5 (karena keduanya memberi sisa sah) dialihkan ke cabang Aljabar Komutatif atau Buku 20 (Perluasan Medan).</p>
   <h4>Keterkaitan</h4>
   <p>Menjabarkan langkah konstruksi untuk Subbab 7.C. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.5; John B. Fraleigh, A First Course in Abstract Algebra, Ed. ke-7 (2003), §47.</p>
   <h4>Kesalahan umum</h4>
@@ -778,7 +778,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Cari gcd(11 + 3i, 1 + 8i) di ℤ[i]: (11 + 3i)/(1 + 8i) = (11 + 3i)(1 − 8i)/65 = (35 − 85i)/65 ≈ 0,54 − 1,31i ⇒ q₁ = 1 − i, r₁ = (11 + 3i) − (1 + 8i)(1 − i) = 2 − 4i (N = 20 kurang dari 65). Langkah 2: (1 + 8i)/(2 − 4i) = (1 + 8i)(2 + 4i)/20 = (−30 + 20i)/20 = −1,5 + i ⇒ q₂ = −1 + i (atau −2 + i), r₂ = (1 + 8i) − (2 − 4i)(−1 + i) = −1 + 2i (N = 5 kurang dari 20). Langkah 3: (2 − 4i) = (−2)(−1 + 2i) + 0! Jadi sisa terakhir adalah −1 + 2i (kuadran II); untuk menormalkannya ke kuadran I, kalikan dengan unit −i sehingga diperoleh (−1 + 2i)(−i) = 2 + i. Latihan: Hitung gcd(5 + 3i, 2 + 2i) di ℤ[i].</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju kompleksitas bit algoritme Euclid Gaussian dibahas dalam bidang Ilmu Komputer dan Kriptografi Terapan.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju kompleksitas bit algoritme Euclid Gaussian dibahas dalam bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan Bab 6 dan Subbab 7.B–7.D ke dalam satu perhitungan utuh. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.5; Joachim von zur Gathen & Jürgen Gerhard, Modern Computer Algebra, Ed. ke-3 (2013), Bab 3 §3.1.</p>
   <h4>Kesalahan umum</h4>
@@ -803,7 +803,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di 𝔽₃[x], bagi f(x) = x³ + 2x + 1 oleh g(x) = 2x + 1. Karena 2⁻¹ ≡ 2 (mod 3), langkah 1: suku kuosien 1·2⁻¹ x² = 2x², sisa f₁ = (x³ + 2x + 1) − 2x²(2x + 1) = x² + 2x + 1. Di ℤ[x], pembagian x³ + 1 oleh 2x + 1 gagal karena 2⁻¹ ∉ ℤ. Latihan: Selesaikan pembagian f(x) oleh g(x) di 𝔽₃[x] sampai selesai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 8; materi tentang pembagian polinomial multivariabel atau algoritma F4/Gröbner menjadi bagian dari Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Ruang lingkup subbab 8.A dibatasi pada polinomial satu variabel atas medan F; perluasan menuju pembagian polinomial multivariabel atau algoritma F4/Gröbner diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan aksioma ED (Subbab 5.A) pada F[x] dan menjadi dasar bukti terminasi di Subbab 8.B. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.2; Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 17 §17.2.</p>
   <h4>Kesalahan umum</h4>
@@ -824,7 +824,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan f(x) = x⁴ + 1 dan g(x) = x² + x + 1 di 𝔽₂[x]: langkah 1 memberi f₁ = (x⁴ + 1) − x²(x² + x + 1) = x³ + x² + 1 (derajat 3 kurang dari 4). Langkah 2: f₂ = (x³ + x² + 1) − x(x² + x + 1) = x + 1 (derajat 1 kurang dari 2), sehingga q = x² + x dan r = x + 1. Cek: (x² + x)(x² + x + 1) + (x + 1) = x⁴ + x³ + x² + x³ + x² + x + x + 1 = x⁴ + 1 di 𝔽₂[x]. Latihan: Verifikasi terminasi maksimal untuk f berderajat n dibagi g berderajat m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 8.B dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara pembagian dengan sisa untuk deret pangkat formal diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Ruang lingkup subbab 8.B dibatasi pada polinomial satu variabel atas medan F; perluasan menuju pembagian dengan sisa untuk deret pangkat formal diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Mengokohkan F[x] sebagai Domain Euclid (Bab 5); dipakai untuk membuktikan F[x] PID di Bab 9. Sumber: Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 17 §17.2; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -845,7 +845,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ dengan sisa boleh negatif (−17 = 5(−4)+3 = 5(−3)−2), kuosien tidak tunggal; tetapi di ℚ[x], untuk x² + 1 dibagi x − 1, hanya ada tepat satu q = x + 1 dan satu r = 2 karena setiap selisih r₂ − r₁ harus berderajat kurang dari 1 (konstan) dan habis dibagi x − 1 ⇒ 0. Latihan: Tunjukkan keunikan (q, r) tetap berlaku di D[x] asalkan koefisien utama g adalah unit di D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju keunikan sisa pada polinomial multivariabel (yang bergantung pada urutan monomial) dibahas dalam Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Ruang lingkup subbab 8.C dibatasi pada polinomial satu variabel atas medan F; perluasan menuju keunikan sisa pada polinomial multivariabel (yang bergantung pada urutan monomial) diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Mengontraskan F[x] dengan Domain Euclid lain (Subbab 5.A dan 7.B). Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.2; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 11 §11.2 &amp; Bab 12 §12.2.</p>
   <h4>Kesalahan umum</h4>
@@ -866,7 +866,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℚ[x], cari gcd monik f = x³ − 2x² + x − 2 dan g = x² − 4: f = (x − 2)(x² − 4) + (5x − 10); lalu x² − 4 = (⅕x + ⅖)(5x − 10) + 0. Sisa terakhir taknol adalah 5x − 10; normalisasi dengan ⅕ memberi gcd monik x − 2, dengan identitas Bézout ⅕ f − ⅕(x − 2) g = x − 2. Latihan: Hitung gcd monik dan koefisien Bézout untuk x⁴ − 1 dan x³ − 1 di ℚ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai subresultant PRS untuk mencegah ledakan koefisien di ℚ[x] ditempatkan di Buku 20–21 (Perluasan Medan) atau Teori Bilangan Aljabar.</p>
+  <p>Ruang lingkup subbab 8.D dibatasi pada polinomial satu variabel atas medan F; perluasan menuju subresultant PRS untuk mencegah ledakan koefisien di ℚ[x] diserahkan ke bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Bab 6 (Euclid diperluas) dan Subbab 2.D (normalisasi monik). Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.2; Joachim von zur Gathen & Jürgen Gerhard, Modern Computer Algebra, Ed. ke-3 (2013), Bab 3 §3.1–§3.2.</p>
   <h4>Kesalahan umum</h4>
@@ -912,7 +912,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dalam D = ℤ[i], ideal nol {0} dibangkitkan oleh 0, sedangkan N(0) tidak terdefinisi (domain fungsi N hanyalah D\{0}). Memisahkan kasus I = {0} menghindari pembagian oleh 0 pada Subbab 9.C. Latihan: Tunjukkan bahwa ideal satuan D sendiri selalu utama karena D = (1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju gelanggang utama non-domain (Principal Ideal Ring seperti ℤ/6ℤ) dibahas dalam Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju gelanggang utama non-domain (Principal Ideal Ring seperti ℤ/6ℤ) dibahas dalam Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Memulai pembuktian Teorema ED ⇒ PID; dilanjutkan langsung oleh Subbab 9.B. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -954,7 +954,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Misalkan I ⊂ ℚ[x] adalah ideal yang memuat f = x² + 1 dan g = x − 1, dan kita menguji d = x − 1 (derajat 1). Pembagian memberi x² + 1 = (x − 1)(x + 1) + 2, sehingga sisa r = 2 ∈ I berderajat 0 kurang dari 1! Ini membuktikan d = x − 1 sebenarnya BUKAN elemen berderajat minimum di I; minimum sesungguhnya adalah 2 (atau 1), sehingga I = (1) = ℚ[x]. Latihan: Gunakan metode ini pada I = (6, 10, 15) ⊂ ℤ untuk menemukan pembangkitnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai teknik reduksi ideal pada domain Dedekind dialihkan ke Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai teknik reduksi ideal pada domain Dedekind dialihkan ke Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 5.A dan 9.B; dipakai di Subbab 9.D untuk menyelesaikan bukti I = (d). Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2; John B. Fraleigh, A First Course in Abstract Algebra, Ed. ke-7 (2003), §46.</p>
   <h4>Kesalahan umum</h4>
@@ -996,7 +996,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di PID R = ℤ[(1 + √−19)/2] (yang bukan ED), meskipun algoritme Euclid tidak tersedia, untuk setiap dua elemen α, β ∈ R tetap dijamin ada x, y ∈ R sehingga αx + βy = gcd(α, β). Sebaliknya di ℤ[x] (bukan PID), (2, x) bukan utama sehingga tidak ada x, y dengan 2f(x) + xg(x) = 1. Latihan: Tunjukkan bahwa dalam PID, dua elemen relatif prima a, b selalu komaksimal: (a, b) = D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 9.E dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara domain Bézout tak-Noetherian (seperti gelanggang fungsi holomorfik utuh) yang bukan PID diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Ruang lingkup subbab 9.E dibatasi pada kasus komutatif bersatuan, sementara domain Bézout tak-Noetherian (seperti gelanggang fungsi holomorfik utuh) yang bukan PID diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 4 (Bézout) dengan Bab 9 (PID); dipakai di Bab 10.C. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2 (Proposition 5); Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 18 §18.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1021,7 +1021,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], elemen x adalah prima karena ℤ[x]/(x) ≅ ℤ (domain integral), sehingga x pasti taktereduksi di ℤ[x]. Demikian pula 2 ∈ ℤ[x] prima karena ℤ[x]/(2) ≅ 𝔽₂[x] domain integral, maka 2 taktereduksi. Latihan: Tunjukkan bahwa argumen ini menggunakan hukum pembatalan oleh p ≠ 0, dan cari contoh gelanggang dengan pembagi nol di mana prima tidak berarti taktereduksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai elemen primal (Schreier domain) dialihkan ke Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai elemen primal (Schreier domain) dialihkan ke Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 1.A dan 1.E; dibandingkan dengan arah sebaliknya di Subbab 10.B–10.D. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1063,7 +1063,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[i], 3 adalah taktereduksi (N(3) = 9 dan tak ada elemen bernorma 3). Karena ℤ[i] adalah ED ⇒ PID, 3 otomatis prima di ℤ[i]: jika 3 ∣ (a + bi)(c + di), maka 3 ∣ (a + bi) atau 3 ∣ (c + di). Latihan: Verifikasi langsung dengan Bézout bahwa jika 2 + i ∣ (4 − 3i)(1 + 2i) di ℤ[i], maka 2 + i membagi salah satu faktornya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 10.C dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara karakterisasi umum domain GCD atau domain AP (Atom ⇒ Prima) diserahkan ke Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Ruang lingkup subbab 10.C dibatasi pada kasus komutatif bersatuan, sementara karakterisasi umum domain GCD atau domain AP (Atom ⇒ Prima) diserahkan ke Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 9.E, 10.A, dan 10.B; berperan sebagai landasan struktural bukti keunikan faktorisasi pada Bab 12. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1084,7 +1084,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Karena 6 = 2·3 = (1 + √−5)(1 − √−5) memiliki dua faktorisasi menjadi elemen taktereduksi yang tak saling associate (normanya berbeda: 4, 9 vs 6, 6), ℤ[√−5] gagal menjadi UFD dan karenanya bukan PID (ideal (2, 1 + √−5) tidak utama). Latihan: Tunjukkan bahwa elemen 3 juga taktereduksi namun tidak prima pada faktorisasi 9 = 3·3 = (2 + √−5)(2 − √−5) di ℤ[√−5].</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju faktorisasi unik ideal (domain Dedekind) pada ℤ[√−5] secara penuh dibahas dalam Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju faktorisasi unik ideal (domain Dedekind) pada ℤ[√−5] secara penuh dibahas dalam Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Mengontraskan Subbab 10.C dengan kegagalan di domain non-UFD; dipakai kembali di Bab 18.C. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 13 §13.1–§13.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1130,7 +1130,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ, rantai ideal utama (24) ⊆ (12) ⊆ (6) ⊆ (3) ⊆ (3) ⊆ ... memiliki gabungan (3), yang memang ideal. Sebaliknya, gabungan dua ideal tak bersarang (2) ∪ (3) di ℤ bukanlah ideal karena 2, 3 ∈ (2) ∪ (3) tetapi 2 + 3 = 5 ∉ (2) ∪ (3). Latihan: Buktikan mengapa syarat I_k tersarang (nested) wajib dipakai saat membuktikan x − y ∈ J.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 11.A dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara gelanggang Noetherian umum dan Teorema Basis Hilbert secara menyeluruh diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Ruang lingkup subbab 11.A dibatasi pada kasus komutatif bersatuan, sementara gelanggang Noetherian umum dan Teorema Basis Hilbert secara menyeluruh diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi langkah pertama pembuktian Ascending Chain Condition (ACC) di Subbab 11.B. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2; John B. Fraleigh, A First Course in Abstract Algebra, Ed. ke-7 (2003), §45.</p>
   <h4>Kesalahan umum</h4>
@@ -1149,9 +1149,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bentuk J = ⋃_{k≥1} I_k (ideal menurut Subbab 11.A). 2) Gunakan sifat PID agar J = (a) untuk suatu a ∈ D. 3) Karena a ∈ J, pilih indeks N sehingga a ∈ I_N. 4) Tarik kesimpulan (a) ⊆ I_N dan stabilitas I_n = I_N untuk semua n ≥ N.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada PID ℤ, setiap rantai (n₁) ⊂ (n₂) ⊂ ... berkorespondensi dengan pembagian ketat n_{k+1} ∣ n_k (dengan |n_{k+1}| kurang dari |n_k|), sehingga pasti berhenti paling lambat saat mencapai (1). Pada gelanggang bukan PID seperti ℤ[x], tidak semua ideal utama tetapi pada domain non-Noetherian seperti gelanggang fungsi holomorfik atau ℤ + xℚ[x], rantai (x) ⊂ (x/2) ⊂ (x/4) ⊂ (x/8) ⊂ ... naik takhenti! Latihan: Tunjukkan bahwa rantai (x) ⊂ (x/2) ⊂ (x/4) ⊂ ... pada subring ℤ + xℚ[x] tidak pernah stabil.</p>
+  <p>Pada PID ℤ, setiap rantai (n₁) ⊂ (n₂) ⊂ ... berkorespondensi dengan pembagian ketat n_{k+1} ∣ n_k (dengan |n_{k+1}| kurang dari |n_k|), sehingga pasti berhenti paling lambat saat mencapai (1). Pada gelanggang bukan PID seperti ℤ[x], tidak semua idealnya utama namun ia tetap Noetherian sehingga setiap rantai idealnya stabil. Sebaliknya, pada domain non-Noetherian seperti gelanggang fungsi holomorfik atau ℤ + xℚ[x], rantai (x) ⊂ (x/2) ⊂ (x/4) ⊂ (x/8) ⊂ ... terus naik tak berhenti. Latihan: Tunjukkan bahwa rantai (x) ⊂ (x/2) ⊂ (x/4) ⊂ ... pada subring ℤ + xℚ[x] tidak pernah stabil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju ACC khusus untuk ideal utama (ACCP) pada UFD non-PID (misal ℤ[x]) dibahas dalam Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju ACC khusus untuk ideal utama (ACCP) pada UFD non-PID (misal ℤ[x]) dibahas dalam Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Menggunakan Subbab 11.A; menjadi alat kontradiksi untuk membuktikan eksistensi faktorisasi di Subbab 11.C–11.D. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2; Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 18 §18.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1193,7 +1193,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Perhatikan domain non-ACCP seperti gelanggang bilangan bulat aljabar semua bilangan aljabar ℤ̄ (gelanggang semua bilangan bulat aljabar): elemen 2 = √2 · √2 = ⁴√2 · ⁴√2 · ⁴√2 · ⁴√2 terus terpecah tanpa batas (tidak punya faktor taktereduksi sama sekali!), menghasilkan rantai tak berhenti (2) ⊂ (√2) ⊂ (⁴√2) ⊂ ... . Dalam PID hal ini dicegah oleh stabilisasi rantai ideal. Latihan: Jelaskan mengapa bukti eksistensi ini bersifat non-konstruktif dan bandingkan dengan pembuktian di ED menggunakan induksi pada N(a).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai aksioma pilihan terhitung (Dependent Choice) dalam konstruksi barisan rekursif dialihkan ke Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai aksioma pilihan terhitung (Dependent Choice) dalam konstruksi barisan rekursif dialihkan ke bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 11.B dan 11.C; menyelesaikan separuh bagian dari Bab 12. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3 (Theorem 14); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1239,7 +1239,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℚ[x], p(x) = x − 2 adalah prima; jika (x − 2) ∣ (x² + 1)(x − 5)(x² − 4), maka (x − 2) harus membagi salah satu dari tiga faktor tersebut (yakni x² − 4). Sebaliknya untuk elemen non-prima seperti 6 ∈ ℤ, 6 ∣ 2·3·5 namun 6 ∤ 2, 6 ∤ 3, 6 ∤ 5. Latihan: Buktikan bahwa jika p ∣ q₁ q₂ ··· q_s dengan p dan semua q_j taktereduksi dalam PID, maka p ~ q_j untuk suatu j.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai lema pengangkatan Hensel ditempatkan di Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai lema pengangkatan Hensel ditempatkan di Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Mengandalkan Subbab 10.C (taktereduksi = prima di PID); menjadi langkah pertama keunikan faktorisasi di Subbab 12.B. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1302,7 +1302,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Bila kita memiliki 60 = 2·2·3·5 dan 60 = (−5)·(−2)·3·2 di ℤ, basis induksi dan tiga kali pembatalan memasangkan 2 ~ −2, 2 ~ 2, 3 ~ 3, dan 5 ~ −5, sekaligus memastikan r = s = 4. Latihan: Tunjukkan bagian mana dalam bukti ini yang akan runtuh bila dijalankan di ℤ[√−5] untuk 6 = 2·3 = (1 + √−5)(1 − √−5).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 12.D dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara keunikan faktorisasi pada domain Krull diserahkan ke Buku 17–18 (gelanggang umum) atau Aljabar Komutatif lanjutan.</p>
+  <p>Ruang lingkup subbab 12.D dibatasi pada kasus komutatif bersatuan, sementara keunikan faktorisasi pada domain Krull diserahkan ke Buku 17–18 (gelanggang umum) atau cabang Aljabar Komutatif lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup pembuktian Teorema PID ⇒ UFD (bersama Bab 11); digunakan di Bab 13 untuk sifat pembagi UFD. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2–§8.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1348,7 +1348,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x] (UFD bukan PID), f(x) = x² + 1 adalah taktereduksi. Karena ℤ[x] adalah UFD, x² + 1 otomatis prima—artinya (x² + 1) adalah ideal prima di ℤ[x], sehingga jika (x² + 1) ∣ g(x)h(x) di ℤ[x], maka (x² + 1) ∣ g(x) atau (x² + 1) ∣ h(x). Latihan: Buktikan kebalikan teorema: domain integral dengan ACCP di mana setiap elemen taktereduksi prima pasti UFD.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 13; materi tentang domain Krull atau grup kelas pembagi (divisor class group) menjadi bagian dari Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 13; materi tentang domain Krull atau grup kelas pembagi (divisor class group) menjadi bagian dari cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai definisi UFD (Subbab 12.E); menjadi dasar eksponen prima di Subbab 13.B–13.D. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3 (Proposition 10); Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 18 §18.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1369,7 +1369,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], faktorkan f = 12(x − 1)²(x + 2) = 2²·3¹·(x − 1)²·(x + 2)¹ dan g = 18(x − 1)(x + 2)³ = 2¹·3²·(x − 1)¹·(x + 2)³. Eksponen minimum memberi gcd(f, g) = 2¹·3¹·(x − 1)¹·(x + 2)¹ = 6(x − 1)(x + 2). Latihan: Hitung gcd(36(x² − 1), 24(x − 1)²) di ℤ[x] menggunakan faktorisasi prima.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 13.B dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara efisiensi komputasi (faktorisasi prima lambat dibanding Euclid bila tersedia) diserahkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Ruang lingkup subbab 13.B dibatasi pada kasus komutatif bersatuan, sementara efisiensi komputasi (faktorisasi prima lambat dibanding Euclid bila tersedia) diserahkan ke bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 3.A dan 13.A; menjadi pasangan langsung Subbab 13.C untuk lcm. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3 (Proposition 13); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1390,7 +1390,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Melanjutkan contoh f = 2²·3¹·(x − 1)²·(x + 2)¹ dan g = 2¹·3²·(x − 1)¹·(x + 2)³ di ℤ[x], eksponen maksimum memberi lcm(f, g) = 2²·3²·(x − 1)²·(x + 2)³ = 36(x − 1)²(x + 2)³. Latihan: Hitung lcm(1 + i, 2) di ℤ[i] menggunakan faktorisasi prima Gaussian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju kisi distributif ideal utama dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju kisi distributif ideal utama dibahas dalam cabang Aljabar Universal atau Teori Tatanan.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 3.C dan 13.B; dipakai di Subbab 13.D untuk hukum hasil kali gcd·lcm. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -1411,7 +1411,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dari contoh Subbab 13.B–13.C di ℤ[x]: gcd(f, g)·lcm(f, g) = 6(x − 1)(x + 2) · 36(x − 1)²(x + 2)³ = 216(x − 1)³(x + 2)⁴, yang sama persis dengan f·g = 12(x − 1)²(x + 2) · 18(x − 1)(x + 2)³ = 216(x − 1)³(x + 2)⁴. Latihan: Perluas atau uji apakah identitas serupa berlaku untuk 3 bilangan a, b, c (uji dengan 2, 3, 6 di ℤ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai identitas inklusi-eksklusi untuk lcm banyak bilangan ditempatkan di Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai identitas inklusi-eksklusi untuk lcm banyak bilangan ditempatkan di cabang Kombinatorika atau Teori Bilangan Elementer.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup rantai konstruktif Subbab 13.B–13.C; menunjukkan bahwa setiap UFD adalah domain GCD. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3; Kenneth H. Rosen, Elementary Number Theory and Its Applications, Ed. ke-6 (2011), Bab 3 §3.5.</p>
   <h4>Kesalahan umum</h4>
@@ -1432,7 +1432,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℚ[x, y], elemen x dan y keduanya taktereduksi dan tidak saling associate, sehingga dari Subbab 13.B diperoleh gcd(x, y) = 1 (koprima). Namun setiap elemen dalam ideal (x, y) = xℚ[x, y] + yℚ[x, y] memiliki suku konstan 0, sehingga 1 ∉ (x, y) dan (x, y) ≠ ℚ[x, y]. Akibatnya Teorema Sisa Cina versi (a) + (b) = D tidak berlaku untuk (x) dan (y) di ℚ[x, y]! Latihan: Tunjukkan pasangan polinomial 3 dan x² + 1 di ℤ[x] adalah koprima tetapi tidak komaksimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai Teorema Sisa Cina umum pada ideal-ideal komaksimal dialihkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai Teorema Sisa Cina umum pada ideal-ideal komaksimal dialihkan ke cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Memperdalam Subbab 4.C dan 4.E dengan alat UFD Bab 13. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 7 §7.6 & Bab 8 §8.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1457,7 +1457,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk f(x) = 12x³ − 18x² + 30x − 24 ∈ ℤ[x], gcd(12, −18, 30, −24) = 6, sehingga c(f) = 6 dan f*(x) = 2x³ − 3x² + 5x − 4 (primitif karena gcd(2, −3, 5, −4) = 1). Untuk g(x) = (2y² + 2y)x + (4y² − 4) ∈ (ℚ[y])[x], c(g) = y + 1 (atau 2(y + 1) bila di (ℤ[y])[x]). Latihan: Tentukan c(f) dan f* untuk f(x) = 6x² + 10x − 15 di ℤ[x] dan untuk g(x) = (3 + 3i)x² + 6x − (9 − 3i) di ℤ[i][x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju content polinomial di atas domain bukan UFD (di mana content didefinisikan sebagai ideal, bukan elemen tunggal) dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju content polinomial di atas domain bukan UFD (di mana content didefinisikan sebagai ideal, bukan elemen tunggal) dibahas dalam cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 13.B; menjadi prasyarat langsung Lemma Gauss di Subbab 14.B–14.D. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1478,7 +1478,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dalam ℤ[x]: x² + 6x + 12 monik dan otomatis primitif; 6x² + 10x + 15 tidak monik (lc = 6) tetapi tetap primitif karena gcd(6, 10, 15) = 1; sementara 4x² + 6x + 8 bukan keduanya. Di ℤ[x], polinomial konstan f(x) = 3 bukanlah primitif karena c(3) = 3 ∉ ℤ^×! Latihan: Berikan contoh polinomial di (ℚ[y])[x] yang primitif tetapi koefisien utamanya bukan konstanta di ℚ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai normalisasi tanda koefisien utama pada ℤ[x] ditempatkan di Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai normalisasi tanda koefisien utama pada ℤ[x] ditempatkan di manual konvensi komputasi pada gelanggang polinomial D[x].</p>
   <h4>Keterkaitan</h4>
   <p>Memperjelas definisi Subbab 14.A agar tidak terjadi kekeliruan saat mengklasifikasikan dua jenis elemen taktereduksi pada Bab 16.B. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -1520,7 +1520,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Ambil f(x) = 6x + 9 = 3(2x + 3) dan g(x) = 4x − 6 = 2(2x − 3) di ℤ[x]. Di sini c(f) = 3, c(g) = 2. Hasil kalinya fg = 24x² − 54 = 6(4x² − 9), sehingga c(fg) = 6 = 3·2 = c(f)c(g), dan bagian primitifnya 4x² − 9 = (2x + 3)(2x − 3) = f*g*. Latihan: Hitung c(fg) untuk f = (y² − 1)x + (y + 1) dan g = yx + y² di (ℚ[y])[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 14; materi tentang sifat aditif content (yang tidak berlaku: c(f + g) hanya terbagi oleh gcd(c(f), c(g))) menjadi bagian dari Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 14; materi tentang sifat aditif content (yang tidak berlaku: c(f + g) hanya terbagi oleh gcd(c(f), c(g))) menjadi bagian dari cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Konsekuensi langsung Subbab 14.C; dipakai untuk memisahkan faktor konstanta di Subbab 14.E dan 15.C. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1541,7 +1541,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], ambil f(x) = x² − 1, g(x) = x − 1 (primitif), dan a = 6: dari 6(x² − 1) = (x − 1)(6x + 6), diperoleh c(h) = c(6x + 6) = 6 yang habis dibagi a = 6, sehingga h₁ = x + 1 ∈ ℤ[x] dan (x − 1) ∣ (x² − 1). Bandingkan bila g tidak primitif: g(x) = 2x − 2 membagi 2(x² − 1) = (2x − 2)(x + 1), tetapi 2x − 2 tidak membagi x² − 1 di ℤ[x]. Latihan: Buktikan bahwa jika a ∈ D^× atau g primitif, faktorisasi f di D[x] terpecah bersih menjadi faktorisasi konstanta c(f) dan faktorisasi bagian primitif f*.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 14.E dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara lokalisasi gelanggang secara umum (S⁻¹D) diserahkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Ruang lingkup subbab 14.E dibatasi pada kasus komutatif bersatuan, sementara lokalisasi gelanggang secara umum (S⁻¹D) diserahkan ke cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 14 dan langsung dipakai untuk mengangkat faktor dari F[x] ke D[x] pada Bab 15. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3; David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1587,7 +1587,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Ambil f(x) = 6x² + x − 2 ∈ ℤ[x] yang terfaktor di ℚ[x] sebagai A(x)B(x) = (x − ½)(6x + 4). Dengan memisahkan penyebut dan content, tulis A = ½(2x − 1) dan B = 2(3x + 2), keduanya primitif di ℤ[x]. Mengalikan penyebut memberi 2·f = 2·(2x − 1)(3x + 2), dan pembatalan faktor 2 menghasilkan faktorisasi f = (2x − 1)(3x + 2) di ℤ[x]. Latihan: Bersihkan penyebut untuk faktorisasi f(x) = 2x² − 5x + 2 = (2x − 1)(x − 2) dari bentuk ℚ[x] yaitu (x − ½)(2x − 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 15; materi tentang ledakan ukuran koefisien antara selama pembersihan penyebut menjadi bagian dari Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Berlaku khusus pada kerangka domain integral bersatuan dalam Bab 15; materi tentang ledakan ukuran koefisien antara selama pembersihan penyebut menjadi bagian dari cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 15.A dan menyiapkan penerapan Lemma Gauss pada Subbab 15.C–15.D. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3 (Proposition 5); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1608,7 +1608,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], ambil f(x) = 2x + 3 dan g(x) = −2x − 3 (keduanya primitif dan berasosiasi lewat −1). Bandingkan dengan f = 2x + 3 (primitif) dan h = 4x + 6 (tidak primitif): di ℚ[x], h = 2f dengan skalar 2 ∉ ℤ^×, yang hanya mungkin terjadi karena h tidak primitif! Latihan: Buktikan bahwa jika f ∈ D[x] primitif, maka setiap kelipatannya di F[x] yang jatuh kembali ke D[x] harus berupa kelipatan di D[x]: (f)F[x] ∩ D[x] = (f)D[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 15.C dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara perpanjangan ideal dari D[x] ke F[x] secara umum diserahkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Ruang lingkup subbab 15.C dibatasi pada kasus komutatif bersatuan, sementara perpanjangan ideal dari D[x] ke F[x] secara umum diserahkan ke cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Mengaplikasikan Subbab 14.D; menjadi kunci pembuktian keunikan di Bab 16.D. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3; David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1629,7 +1629,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Ambil f(x) = 2x² − x − 1 ∈ ℤ[x] yang terfaktor di ℚ[x] sebagai (x − 1)(2x + 1) atau (2x − 2)(x + ½). Dengan memilih A₀ = x − 1 dan B₀ = 2x + 1 (keduanya primitif di ℤ[x]) serta c(f) = 1, Teorema Gauss langsung menjamin f = (x − 1)(2x + 1) berada utuh di ℤ[x]. Latihan: Angkat faktorisasi 3x² + 5x − 2 = 3(x − ⅓)(x + 2) dari ℚ[x] ke ℤ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju algoritma komputasi faktorisasi Berlekamp–Zassenhaus dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju algoritma komputasi faktorisasi Berlekamp–Zassenhaus dibahas dalam cabang Aljabar Komutatif dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 14.C dan 15.B–15.C; menjadi puncak Bab 15 dan fondasi Subbab 15.E serta Bab 16. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3 (Proposition 5); Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -1675,7 +1675,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Faktorkan f(x) = 12x³ − 12x ∈ ℤ[x]: pertama f = 12·(x³ − x) dengan c(f) = 12 = 2·2·3 (faktor prima di ℤ). Lalu bagian primitif f*(x) = x³ − x difaktorkan di ℚ[x] menjadi x(x − 1)(x + 1) yang seluruhnya sudah primitif di ℤ[x], sehingga faktorisasi taktereduksi lengkapnya di ℤ[x] adalah 2·2·3·x·(x − 1)·(x + 1). Latihan: Faktorkan 6x⁴ − 6 secara lengkap menjadi elemen taktereduksi di ℤ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 16.A dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara kompleksitas faktorisasi polinomial atas ℤ[x] diserahkan ke bidang Ilmu Komputer dan Kriptografi Terapan.</p>
+  <p>Ruang lingkup subbab 16.A dibatasi pada kasus komutatif bersatuan, sementara kompleksitas faktorisasi polinomial atas ℤ[x] diserahkan ke bidang Ilmu Komputer dan Komputasi Simbolik.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 14.A dan 15.D–15.E; menyelesaikan separuh pertama pembuktian D UFD ⇒ D[x] UFD. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3 (Theorem 7); Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1696,7 +1696,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x]: 7 adalah taktereduksi Tipe I (prima di ℤ, derajat 0); x² + 1 adalah taktereduksi Tipe II (primitif dan taktereduksi di ℚ[x]); sementara 2x² + 2 = 2·(x² + 1) bukan Tipe I maupun Tipe II sehingga tereduksi di ℤ[x]. Latihan: Klasifikasikan elemen berikut di ℤ[x]: 11, 15, 2x − 4, 3x² + 2, dan x² − 9.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju penggolongan elemen taktereduksi di atas gelanggang deret pangkat D[[x]] dibahas dalam Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju penggolongan elemen taktereduksi di atas gelanggang deret pangkat D[[x]] dibahas dalam Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 2.E dan 15.E; menjadi dasar pembuktian keprimaan dan keunikan di Subbab 16.C–16.D. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3; Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 18 §18.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1717,7 +1717,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], g(x) = 2x + 1 adalah Tipe II. Misalkan (2x + 1) ∣ (2x² + 5x + 2)(x + 3). Di ℚ[x], (2x + 1) ∣ (2x + 1)(x + 2), dan penyebut sudah bulat sehingga langsung (2x + 1) ∣ (2x² + 5x + 2) di ℤ[x]. Latihan: Verifikasi langsung dengan reduksi modulo 5 bahwa jika 5 ∣ f(x)g(x) di ℤ[x], maka 5 membagi semua koefisien f atau semua koefisien g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai pembuktian melalui lokalisasi prima ditempatkan di Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Subbab ini hanya meninjau properti inti pada domain integral; bahasan mengenai pembuktian melalui lokalisasi prima ditempatkan di cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Memakai Subbab 14.C, 14.E, dan 16.B; menjamin keunikan di Subbab 16.D. Sumber: Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.3; David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1738,7 +1738,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di ℤ[x], tinjau dua faktorisasi f(x) = (−2)·(3)·(2x − 1)·(x + 2) = 3·2·(−2x + 1)·(x + 2). Kelompok Tipe I memberi {−2, 3} vs {3, 2} (berasosiasi via −1); kelompok Tipe II memberi {2x − 1, x + 2} vs {−2x + 1, x + 2} (berasosiasi via −1 di ℤ, karena keduanya primitif). Latihan: Buktikan keunikan faktorisasi di D[x] secara alternatif langsung dari sifat keprimaan Subbab 16.C dengan induksi ala Bab 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai grup Picard dari gelanggang polinomial dialihkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai grup Picard dari gelanggang polinomial dialihkan ke cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan Subbab 15.C dan 16.A–16.C menjadi teorema utama D UFD ⇒ D[x] UFD. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.3 (Theorem 7); Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -1847,7 +1847,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk polinomial siklotomik Φ_p(x) = x^{p−1} + x^{p−2} + ... + x + 1 = (x^p − 1)/(x − 1) dengan p prima: geser x ↦ x + 1 menghasilkan Φ_p(x + 1) = ((x + 1)^p − 1)/x = x^{p−1} + C(p,1)x^{p−2} + ... + C(p, p−1). Semua koefisien tengah C(p, k) (1 ≤ k ≤ p−1) habis dibagi p, koefisien utama 1 tidak terbagi p, dan konstanta C(p, p−1) = p tidak terbagi p²! Jadi Φ_p(x + 1) memenuhi Eisenstein di prima p, sehingga Φ_p(x) taktereduksi di ℚ[x]. Latihan: Gunakan pergeseran x ↦ x + 1 untuk membuktikan f(x) = x³ − 3x − 1 taktereduksi di ℚ[x] (menghasilkan x³ + 3x² − 3 yang memenuhi kriteria Eisenstein pada p = 3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 17.D dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara ketaktereduksian Φ_n(x) untuk n komposit (yang memerlukan argumen akar satuan primitif tambahan) diserahkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Ruang lingkup subbab 17.D dibatasi pada kasus komutatif bersatuan, sementara ketaktereduksian Φ_n(x) untuk n komposit (yang memerlukan argumen akar satuan primitif tambahan) diserahkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas jangkauan Subbab 17.C. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.4; Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -1868,7 +1868,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Misalkan p = 3: (−2) ≡ 1 = 1² (mod 3), jadi c = 1 memberi x⁴ + 1 ≡ (x² − x − 1)(x² + x − 1) (mod 3). Misalkan p = 5: (−1) ≡ 4 = 2² (mod 5), jadi a = 2 memberi x⁴ + 1 ≡ (x² − 2)(x² + 2) (mod 5). Misalkan p = 7: 2 ≡ 9 = 3² (mod 7), jadi b = 3 memberi x⁴ + 1 ≡ (x² − 3x + 1)(x² + 3x + 1) (mod 7). Namun di ℚ[x], (x + 1)⁴ + 1 = x⁴ + 4x³ + 6x² + 4x + 2 taktereduksi oleh Eisenstein pada p = 2! Latihan: Verifikasi faktorisasi x⁴ + 1 modulo p = 11 dan p = 17.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju teorema kepadatan Chebotarev yang menjelaskan fenomena ini secara umum dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju teorema kepadatan Chebotarev yang menjelaskan fenomena ini secara umum dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 17 dengan peringatan metodologis penting terhadap penyalahgunaan Subbab 17.A dan 17.C. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 9 §9.4; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.4.</p>
   <h4>Kesalahan umum</h4>
@@ -1914,7 +1914,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Di F[x, y] (F medan), misalkan (x, y) = (d(x, y)). Dari d ∣ x dan membandingkan derajat total (atau derajat terhadap y), d harus bebas dari y dan berderajat ≤ 1 terhadap x. Dari d ∣ y, d harus bebas dari x, sehingga d ∈ F\{0} adalah unit! Maka (x, y) = F[x, y] memuat 1, kontradiksi karena setiap x·p(x, y) + y·q(x, y) bernilai 0 pada (0, 0) ≠ 1. Latihan: Buktikan bahwa ideal (3, x² + 1) di ℤ[x] bukan ideal utama (petunjuk: evaluasi di x = 1 atau gunakan kuosien ℤ[x]/(3, x² + 1)).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab 18.B dibatasi pada kasus komutatif bersatuan tanpa pembagi nol, sementara jumlah minimal pembangkit ideal pada ℤ[x] atau F[x, y] diserahkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Ruang lingkup subbab 18.B dibatasi pada kasus komutatif bersatuan, sementara jumlah minimal pembangkit ideal pada ℤ[x] atau F[x, y] diserahkan ke Buku 17–18 atau cabang Aljabar Komutatif dan Geometri Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Subbab 13.E dan Bab 16 untuk membuktikan pemisahan PID ⊊ UFD. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2–§8.3 & Bab 9 §9.3; Thomas W. Judson, Abstract Algebra: Theory and Applications (2024), Bab 18 §18.2.</p>
   <h4>Kesalahan umum</h4>
@@ -1935,7 +1935,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada R = ℚ[x², x³], derajat polinomial di R hanya bisa 0, 2, 3, 4, ... (tidak ada derajat 1). Oleh karena itu x² (derajat 2) tidak mungkin dipecah menjadi dua nonunit (karena 2 = 1 + 1 mustahil di R), dan x³ (derajat 3) tidak mungkin dipecah (3 = 1 + 2 mustahil). Maka x² dan x³ keduanya taktereduksi, tetapi x⁶ = x²·x²·x² = x³·x³ memiliki 3 faktor vs 2 faktor! Latihan: Buktikan bahwa di ℤ[√−3], elemen 2, 1 + √−3, dan 1 − √−3 semuanya taktereduksi dan berikan contoh elemen lain yang faktorisasinya tak tunggal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif tanpa pembagi nol; perluasan menuju pemulihan faktorisasi unik melalui penutupan integral (misal ℤ[(1+√−3)/2] adalah ED, sedangkan ℤ[√−3] bukan) dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Analisis pada bagian ini terbatas pada gelanggang komutatif berunsur satuan; perluasan menuju pemulihan faktorisasi unik melalui penutupan integral (misal ℤ[(1+√−3)/2] adalah ED, sedangkan ℤ[√−3] bukan) dibahas dalam Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas Subbab 10.D ke dalam klasifikasi saksi pemisah UFD ⊊ Domain Integral. Sumber: Joseph A. Gallian, Contemporary Abstract Algebra, Ed. ke-9 (2016), Bab 18; David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.3.</p>
   <h4>Kesalahan umum</h4>
@@ -1977,7 +1977,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Tinjau f(x) = 2x² − 2 = 2(x − 1)(x + 1) dan g(x) = 3x² − 6x + 3 = 3(x − 1)². Di ℚ[x], hubungan (3/2)f − g = 6(x − 1) memberi gcd_ℚ[x](f, g) = x − 1 dengan identitas Bézout ¼f − ⅙g = x − 1, sehingga (f, g)ℚ[x] = (x − 1)ℚ[x]. Di ℤ[x], karena c(f) = 2 dan c(g) = 3 relatif prima sedangkan bagian primitifnya berbagi faktor tunggal x − 1, diperoleh gcd_ℤ[x](f, g) = x − 1. Setiap elemen h ∈ (f, g)ℤ[x] berbentuk (x − 1)[2(x + 1)a(x) + 3(x − 1)b(x)]; pada evaluasi x = 2, f(2) = 6 dan g(2) = 3 keduanya kelipatan 3 sehingga 3 ∣ h(2). Karena (x − 1) bernilai 1 saat x = 2 (tidak habis dibagi 3), maka x − 1 ∉ (f, g)ℤ[x]. Dengan demikian (f, g)ℤ[x] ≠ (x − 1)ℤ[x], dan ideal (f, g)ℤ[x] bukan ideal utama. Latihan: Susun dossier lengkap serupa untuk f(x) = x² − 1 dan g(x) = 2x + 2 di ℚ[x] dan ℤ[x].</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai teori ideal inversibel dan kelas ideal Dedekind (domain satu-dimensi) dialihkan ke Buku 20–22 (Perluasan Medan dan Teori Galois).</p>
+  <p>Pembahasan difokuskan pada struktur domain integral komutatif bersatuan; kajian mengenai teori ideal inversibel dan kelas ideal Dedekind (domain satu-dimensi) dialihkan ke Buku lanjutan Teori Bilangan Aljabar.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Buku 19 secara menyeluruh dan menyiapkan pembaca memasuki perluasan medan aljabar dan teori Galois di Buku 20. Sumber: David S. Dummit & Richard M. Foote, Abstract Algebra, Ed. ke-3 (2004), Bab 8 §8.2–§8.3 & Bab 9 §9.2–§9.3; Michael Artin, Algebra, Ed. ke-2 (2011), Bab 12 §12.2–§12.4.</p>
   <h4>Kesalahan umum</h4>
