@@ -885,7 +885,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cut Stick: C = sorted([0] + cuts + [n]); dp[l][r] = (C[r] - C[l]) + min_{l &lt; k &lt; r} (dp[l][k] + dp[k][r]) untuk r - l ≥ 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>n = 7, cuts = [1, 3, 4, 5] → C = [0, 1, 3, 4, 5, 7]. Memotong di 3 (biaya 7) menghasilkan [0,1,3] (potong 1, biaya 3) dan [3,4,5,7] (potong 4 biaya 4, lalu 5 biaya 3? Lebih hemat potong 4 dulu: biaya 7 + [0,1,3,4] + [4,5,7] → total optimal 16). Latihan: Hitung biaya minimum memotong kayu panjang n = 9 dengan cuts = [5, 6, 1, 4, 2].</p>
+<p>n = 7, cuts = [1, 3, 4, 5] → C = [0, 1, 3, 4, 5, 7]. Potong di 3 dulu (biaya 7) menghasilkan [0,1,3] (potong 1, biaya 3) dan [3,4,5,7] (potong 5, biaya 4; lalu sisa [3,4,5] potong 4, biaya 2) sehingga total optimal 7 + 3 + 4 + 2 = 16 (lebih hemat daripada potong 4 dulu yang berbiaya 7 + 7 + 3 = 17). Latihan: Hitung biaya minimum memotong kayu panjang n = 9 dengan cuts = [5, 6, 1, 4, 2].</p>
 <h4>Batas Cakupan</h4>
 <p>Menggunakan kompleksitas O(M³) dengan M = len(cuts); optimasi Knuth's Optimization O(M²) berada di ranah Buku 25.</p>
 <h4>Keterkaitan</h4>
@@ -994,7 +994,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika K ≥ len(prices)//2: kembalikan sum(max(0, prices[i]-prices[i-1]) for i in range(1, len(prices))). Selain itu jalankan loop j = 1..K pada buy[j], sell[j] dan kembalikan sell[K].</p>
 <h4>Contoh &amp; latihan</h4>
-<p>K = 2, prices = [2, 4, 1]. buy=[inf,-2,-2], sell=[0,0,0] → harga 4: sell[1]=2, sell[2]=2; harga 1: buy[2]=1; hasil sell[2] = 2. Latihan: Mengapa kasus K = 10^5 dengan len(prices) = 1000 dapat langsung diselesaikan dalam O(N) tanpa tabel DP?</p>
+<p>K = 2, prices = [2, 4, 1]. Setelah memproses harga hari pertama 2: buy=[-inf,-2,-2], sell=[0,0,0]; harga 4: sell[1]=2, sell[2]=2; harga 1: buy[2]=1; hasil akhir sell[2] = 2. Latihan: Mengapa kasus K = 10^5 dengan len(prices) = 1000 dapat langsung diselesaikan dalam O(N) tanpa tabel DP?</p>
 <h4>Batas Cakupan</h4>
 <p>Khusus transaksi saham tunggal per waktu; optimasi Alien's Trick (WQS Binary Search) O(N log C) berada di Buku 25.</p>
 <h4>Keterkaitan</h4>
@@ -1212,7 +1212,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Anggaran cepat: hitung N · 2^N; jika hasilnya ≤ 2×10^7, Bitmask DP layak digunakan; jika N &gt; 22, cari struktur lain (interval, greedy, atau graf).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika pewawancara memberi N = 15 kota untuk TSP, 15² · 2^15 ≈ 7,3×10^6 operasi (Bitmask DP optimal). Jika N dinaikkan ke 1000 kota, Bitmask DP mustahil dan pertanyaan berubah menjadi aproksimasi MST atau Dijkstra. Latihan: Hitung perkiraan jumlah operasi O(N · 2^N) untuk N = 18 dan N = 25.</p>
+<p>Jika pewawancara memberi N = 15 kota untuk TSP, 15² · 2^15 ≈ 7,4×10^6 operasi (Bitmask DP optimal). Jika N dinaikkan ke 1000 kota, Bitmask DP mustahil dan pertanyaan berubah menjadi aproksimasi MST atau Dijkstra. Latihan: Hitung perkiraan jumlah operasi O(N · 2^N) untuk N = 18 dan N = 25.</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk wawancara standar; teknik lanjut Sum over Subsets (SOS DP) O(N · 2^N) untuk konvolusi bitmask dibahas di Buku 25.</p>
 <h4>Keterkaitan</h4>
