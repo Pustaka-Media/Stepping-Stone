@@ -35,7 +35,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan belum menetapkan definisi batas maupun notasi integral; keduanya dibahas pada Bab 2 dan Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai luas persegi panjang sekolah menengah dan menjadi dasar seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1 masalah luas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai luas persegi panjang sekolah menengah dan menjadi dasar seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1 masalah luas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap taksiran sama dengan luas sebenarnya, sehingga selisih akibat potongan tidak pernah diperiksa.</p>
 
@@ -65,7 +65,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang tidak monoton; fungsi semacam itu dipecah lebih dahulu pada Subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi gagasan pengapitan pada Bab 3. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.1 taksiran bawah dan atas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi gagasan pengapitan pada Bab 3. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.1 taksiran bawah dan atas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap kedua taksiran selalu sama, sehingga pengapitan tidak dipakai untuk memeriksa hasil.</p>
 
@@ -155,7 +155,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas antara dua kurva secara rinci; bentuk itu menjadi bahan Buku 13 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 1 dan menjadi alasan keberadaan seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1 daerah dengan batas lengkung. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini menutup Bab 1 dan menjadi alasan keberadaan seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1 daerah dengan batas lengkung. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyerah pada daerah lengkung karena tidak ada rumus sekolah, padahal pendekatan potongan tetap tersedia.</p>
 
@@ -192,7 +192,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan belum memakai batas n menuju tak hingga; batas itu baru dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 notasi jumlah Riemann. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 1 Subbab B dan menjadi dasar Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 notasi jumlah Riemann. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menukar lebar potongan dengan banyaknya potongan, sehingga jumlahnya menjadi n kali terlalu besar.</p>
 
@@ -222,7 +222,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang naik lalu turun pada satu selang; fungsi semacam itu dipecah pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi gagasan pengapitan yang dipakai pada Bab 5. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.1 jumlah kiri dan kanan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi gagasan pengapitan yang dipakai pada Bab 5. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.1 jumlah kiri dan kanan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap jumlah kiri selalu taksiran bawah, padahal pada fungsi turun kedudukannya terbalik.</p>
 
@@ -278,7 +278,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik baliknya, lalu pecah selang di titik itu, kemudian jumlahkan hasil kedua bagian, misalnya fungsi yang naik lalu turun pada [0, 2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada selang yang memuat puncak, jumlah kiri bagian pertama menjadi taksiran bawah dan bagian kedua menjadi taksiran atas. Latihan: pecah selang untuk fungsi dengan titik balik di x = 1.</p>
+  <p>Contoh: untuk f(x) = (x − 1)² pada [0, 2] dengan Δx = 1, jumlah kiri pada [0, 1] bernilai 1 (taksiran atas) dan pada [1, 2] bernilai 0 (taksiran bawah). Latihan: hitung jumlah kiri dan kanan dengan Δx = 0,5 untuk f(x) = |x − 1| pada [0, 2].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi dengan banyak titik balik; fungsi semacam itu dipecah dengan pola yang sama.</p>
   <h4>Keterkaitan</h4>
@@ -312,7 +312,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi batas galat yang dijamin; batas itu dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab C dan menjadi pratinjau bab integrasi numerik. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.1 pemilihan banyak potongan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab C dan menjadi pratinjau bab integrasi numerik. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.1 pemilihan banyak potongan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan banyak potongan tanpa menghitung selisih, sehingga ketelitiannya tidak pernah diperiksa.</p>
 
@@ -349,7 +349,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas syarat keterintegralan secara formal; syarat itu disebutkan pada Subbab D.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi definisi pokok seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 definisi integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 2 Subbab A dan menjadi definisi pokok seluruh buku. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 definisi integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan batas jumlah tanpa menyebut batas bawah dan batas atas, sehingga integralnya tidak tertentu.</p>
 
@@ -405,11 +405,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kekontinuan atau banyaknya loncatan, lalu periksa keterbatasan, kemudian simpulkan, misalnya fungsi tangga tetap terintegralkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: fungsi tangga bernilai 0 lalu 1 pada [0, 1] terintegralkan dengan nilai 1, sedangkan 1/x tidak terbatas di 0. Latihan: tentukan keterintegralan fungsi bernilai 2 kecuali di satu titik.</p>
+  <p>Contoh: fungsi tangga bernilai 0 pada [0; 0,5) dan 1 pada [0,5; 1] terintegralkan dengan nilai 0,5, sedangkan 1/x tidak terbatas di 0. Latihan: tentukan nilai integral fungsi bernilai 2 pada [0, 3] kecuali f(1) = 5.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integral fungsi tak terbatas; bentuk itu menjadi bahan Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi batas kejujuran definisi. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 keterintegralan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi batas kejujuran definisi. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 keterintegralan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap fungsi terintegralkan, sehingga fungsi tak terbatas dipaksa masuk ke definisi.</p>
 
@@ -469,7 +469,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembuktian formal kedua sifat itu; keduanya diturunkan dari definisi jumlah.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 3 dan menjadi sifat pertama pada Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 sifat batas terbalik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini menutup Bab 3 dan menjadi sifat pertama pada Bab 4. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 sifat batas terbalik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuang tanda negatif pada integral berbatas terbalik karena dianggap luas, sehingga hasilnya salah tanda.</p>
 
@@ -506,7 +506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas linearitas pada hasil kali; sifat itu tidak berlaku dan diuji pada Subbab E.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi alat hitung utama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 sifat linearitas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi alat hitung utama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 sifat linearitas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengeluarkan faktor yang memuat peubah dari integral, sehingga hasilnya bukan lagi integral yang setara.</p>
 
@@ -566,7 +566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penaksiran yang lebih tajam; batas galat numerik dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi bekal pemeriksaan hasil. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 sifat perbandingan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Bab 3 Subbab D dan menjadi bekal pemeriksaan hasil. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 sifat perbandingan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik arah pertidaksamaan, sehingga penaksiran yang diperoleh tidak sah.</p>
 
@@ -626,7 +626,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas cara menghitung integral hasil kali yang sulit; tekniknya ada pada Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menegaskan batas sifat linearitas. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 batas sifat linearitas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Subbab A dan menegaskan batas sifat linearitas. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 batas sifat linearitas. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat hasil kali karena bentuknya menyerupai linearitas, sehingga hasilnya salah tanpa terdeteksi.</p>
 
@@ -663,7 +663,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas apitan yang lebih tajam; batas galat numerik dibahas pada Bab 15 dan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi pemeriksaan pertama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 sifat penaksiran. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi pemeriksaan pertama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 sifat penaksiran. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai integran di salah satu ujung saja sebagai batas, padahal nilai terbesar mungkin di tengah.</p>
 
@@ -693,7 +693,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perbandingan yang berbalik di tengah selang; fungsi semacam itu dipecah lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 fungsi pembanding. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 4 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 fungsi pembanding. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membalik pertidaksamaan pada sebagian selang, sehingga kesimpulan perbandingannya tidak sah.</p>
 
@@ -719,7 +719,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung jumlah kiri dan kanan dari data, lalu hitung jumlah tengahnya bila memungkinkan, kemudian apit hasilnya, misalnya tabel dengan lima titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari data pada x = 0; 0,25; 0,5; 0,75; 1 jumlah kiri dan kanan mengapit nilai integralnya. Latihan: taksir integral dari tabel enam titik.</p>
+  <p>Contoh: dari data f(x) = 1; 1,5; 2; 2,5; 3 pada x = 0; 0,25; 0,5; 0,75; 1 (Δx = 0,25), jumlah kiri = 0,25·(1 + 1,5 + 2 + 2,5) = 1,75 dan jumlah kanan = 0,25·(1,5 + 2 + 2,5 + 3) = 2,25 mengapit nilai eksak 2. Latihan: taksir integral untuk data f(x) = 2, 4, 6, 4, 2 pada x = 0, 1, 2, 3, 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penaksiran melalui pencocokan kurva; metode itu menjadi bahan Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -749,7 +749,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa paritas integran, lalu periksa keseimbangan selangnya, kemudian pakai sifat simetrinya, misalnya sin x pada [−π, π].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₋π^π sin x dx = 0 dan ∫₋₁¹ x² dx = 2∫₀¹ x² dx = 2/3. Latihan: hitung ∫₋₂² x³ dx tanpa antiturunan.</p>
+  <p>Contoh: ∫₋₂² x/(x² + 1) dx = 0 (fungsi ganjil) dan ∫₋₂² (3x² + 1) dx = 2∫₀² (3x² + 1) dx = 2[x³ + x]₀² = 20 (fungsi genap). Latihan: hitung ∫₋₃³ x⁵ dx tanpa antiturunan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas simetri terhadap titik selain nol; bentuk itu memerlukan penggeseran lebih dahulu.</p>
   <h4>Keterkaitan</h4>
@@ -779,11 +779,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung apitan pada selang utuh, lalu pecah selang, kemudian jumlahkan apitan per bagian, misalnya fungsi yang naik cepat di dekat ujung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: apitan pada selang utuh memberi rentang lebar, sedangkan pemecahan menjadi empat bagian menyempitkan rentangnya. Latihan: pecah selang [0, 2] menjadi dua bagian untuk mempertajam apitan.</p>
+  <p>Contoh: untuk f(x) = x² pada [0, 2], apitan pada selang utuh memberi 0 ≤ ∫₀² x² dx ≤ 8, sedangkan pemecahan menjadi [0, 1] dan [1, 2] menyempitkan apitan menjadi 1 ≤ ∫₀² x² dx ≤ 5 (nilai eksak 8/3). Latihan: pecah selang [0, 2] menjadi empat bagian sama lebar untuk mempersempit apitan f(x) = x².</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan titik pemecah terbaik; pilihan itu bergantung pada bentuk fungsinya.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 5 dan menjadi alasan keberadaan integrasi numerik Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 apitan yang dipertajam. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini menutup Bab 5 dan menjadi alasan keberadaan integrasi numerik Bab 15. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 apitan yang dipertajam. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima apitan yang rentangnya lebih lebar daripada hasil hitungnya, sehingga tidak ada yang diperiksa.</p>
 
@@ -820,7 +820,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi akumulasi yang batas bawahnya berubah; bentuk itu dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 fungsi akumulasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi dasar seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 fungsi akumulasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai x sebagai peubah boneka di dalam integral, sehingga batas dan integran bercampur dan hasilnya tidak jelas.</p>
 
@@ -876,7 +876,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama baca tanda integran, lalu tentukan arah fungsi akumulasi, kemudian tandai titik nolnya, misalnya integran yang positif lalu negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila integran positif di awal dan negatif setelah x = 2, fungsi akumulasi naik sampai x = 2 lalu turun. Latihan: gambarkan bentuk fungsi akumulasi dari integran yang bernilai tetap negatif.</p>
+  <p>Contoh: untuk integran f(t) = 2 − t pada [0, 4] (positif pada [0, 2) dan negatif pada (2, 4]), fungsi akumulasi F(x) = ∫₀ˣ (2 − t) dt = 2x − x²/2 naik dari F(0) = 0 ke puncak F(2) = 2 lalu turun ke F(4) = 0. Latihan: hitung nilai fungsi akumulasi F(x) = ∫₀ˣ (−2) dt pada x = 0, 1, 2, 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kecekungan fungsi akumulasi; sifat itu muncul dari turunan kedua pada Buku 04.</p>
   <h4>Keterkaitan</h4>
@@ -906,7 +906,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa kekontinuan integran, lalu tandai titik loncatan, kemudian periksa turunan fungsi akumulasi di titik itu, misalnya integran fungsi tangga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: fungsi akumulasi dari integran tangga tetap kontinu tetapi memiliki sudut di titik loncatan. Latihan: tentukan titik tidak terturunkan fungsi akumulasi dari integran yang meloncat di x = 1.</p>
+  <p>Contoh: untuk integran tangga f(t) = 1 pada [0, 1) dan f(t) = 3 pada [1, 2], fungsi akumulasi F(x) = x pada [0, 1] dan F(x) = 3x − 2 pada [1, 2] tetap kontinu di x = 1 (F(1) = 1), tetapi memiliki sudut karena turunan kiri 1 ≠ turunan kanan 3. Latihan: tentukan F(x) = ∫₀ˣ f(t) dt dan titik sudutnya bila f(t) = 0 pada [0, 1) dan f(t) = 2 pada [1, 3].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggolongan titik tak terturunkan; hal itu ada pada Buku 04 Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -940,7 +940,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pendekatan numerik fungsi semacam itu; bentuk itu menjadi bahan Bab 15 dan Buku 32.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 6 dan menegaskan kekuatan teorema dasar. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 fungsi akumulasi tanpa bentuk tertutup. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini menutup Bab 6 dan menegaskan kekuatan teorema dasar. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 fungsi akumulasi tanpa bentuk tertutup. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan fungsi akumulasi tidak ada karena antiturunannya tidak tertutup, sehingga teorema tidak dipakai.</p>
 
@@ -977,7 +977,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan teorema; bukti lengkap menjadi bahan Buku 39 Bab 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab B dan Buku 09 Bab 4 dan menjadi alat hitung utama buku ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 teorema dasar bagian kedua. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 6 Subbab B dan Buku 09 Bab 4 dan menjadi alat hitung utama buku ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 teorema dasar bagian kedua. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menambahkan konstanta C pada hasil akhir integral tentu, sehingga nilainya tidak lagi berupa bilangan.</p>
 
@@ -1007,7 +1007,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penilaian dengan batas yang memuat parameter; bentuk itu dibahas pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi latihan ketelitian. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 penilaian batas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi latihan ketelitian. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 penilaian batas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangkan nilai batas atas dengan batas bawah secara tertukar, sehingga hasilnya negatif tanpa alasan.</p>
 
@@ -1067,7 +1067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran yang memerlukan teknik lanjut; bentuk itu menjadi bahan Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Buku 09 Bab 14 dan menjadi latihan terpadu. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 penilaian setelah penyederhanaan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Buku 09 Bab 14 dan menjadi latihan terpadu. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 penilaian setelah penyederhanaan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai batas sebelum integran disederhanakan, sehingga antiturunannya sulit ditemukan.</p>
 
@@ -1134,7 +1134,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti aturan ini; bukti menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab B dan aturan rantai Buku 04 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 turunan integral dengan batas bervariabel. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 6 Subbab B dan aturan rantai Buku 04 Bab 3. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 turunan integral dengan batas bervariabel. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan integran terhadap x alih-alih mengevaluasinya di batas, sehingga hasilnya tidak berkaitan.</p>
 
@@ -1224,7 +1224,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas kecekungan fungsi akumulasi; sifat itu mengikuti turunan kedua integran.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab B dan menjadi bekal pemetaan grafik. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 kemonotonan fungsi akumulasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Subbab B dan menjadi bekal pemetaan grafik. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 kemonotonan fungsi akumulasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap fungsi akumulasi selalu naik karena integral dianggap luas, sehingga tanda integran diabaikan.</p>
 
@@ -1250,7 +1250,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik tak kontinu integrannya, lalu periksa letaknya terhadap batas, kemudian nyatakan batas keberlakuan hasilnya, misalnya integran tangga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: turunan fungsi akumulasi integran tangga sama dengan nilai integran di semua titik kecuali titik loncatan. Latihan: tentukan titik tempat turunan itu tidak ada.</p>
+  <p>Contoh: untuk f(t) = 1 pada [0, 2) dan f(t) = 4 pada [2, 5], turunan F(x) = ∫₀ˣ f(t) dt bernilai 1 pada (0, 2) dan 4 pada (2, 5), tetapi F′(2) tidak ada karena turunan kiri 1 ≠ turunan kanan 4. Latihan: tentukan F′(x) dan titik tempat F′(x) tidak ada untuk f(t) = 2 pada [0, 3) dan f(t) = −1 pada [3, 4].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggolongan titik tak terturunkan; hal itu ada pada Buku 04 Bab 11 dan Bab 12.</p>
   <h4>Keterkaitan</h4>
@@ -1291,7 +1291,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas besaran yang lajunya berganti tanda; tafsiran itu muncul pada Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 teorema perubahan total. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi pola bagi seluruh bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 teorema perubahan total. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengintegrasikan besarannya alih-alih lajunya, sehingga hasilnya bukan perubahan total.</p>
 
@@ -1351,7 +1351,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penaksiran melalui pencocokan kurva; metode itu menjadi bahan Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 akumulasi dari data. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan Bab 5 Subbab C. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 akumulasi dari data. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan satu angka taksiran tanpa pengapit, sehingga ketelitiannya tidak diketahui pembaca.</p>
 
@@ -1379,7 +1379,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: integran 3 liter per menit pada selang 5 menit menghasilkan akumulasi 15 liter. Latihan: tentukan satuan hasil integral laju meter per detik pada selang detik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas konversi satuan yang rumit; konversi semacam itu menjadi bahan Buku 08 Bab 14.</p>
+  <p>Pembahasan tidak membahas konversi satuan berantai yang rumit; di sini satuan diperiksa melalui hasil kali satuan laju dan satuan peubah bebas.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A dan menjadi pemeriksaan wajib pada Bab 20. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4 satuan akumulasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
@@ -1407,11 +1407,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tandai selang yang memiliki data, lalu taksir bagian itu, kemudian nyatakan bagian lainnya tidak diketahui, misalnya data hilang antara t = 2 dan t = 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila data hanya tersedia pada dua selang dari empat, akumulasi hanya dapat ditaksir pada dua selang itu. Latihan: tentukan bagian yang tidak dapat ditaksir dari tabel yang memuat celah.</p>
+  <p>Contoh: bila laju aliran terukur 4 liter/menit pada [0, 2] dan 6 liter/menit pada [4, 6] (data hilang pada [2, 4]), akumulasi yang dapat dihitung hanyalah 4·2 + 6·2 = 20 liter pada bagian terukur, sedangkan selang [2, 4] tidak dapat ditentukan. Latihan: hitung akumulasi bagian terukur dari data laju 3 m/det pada [0, 2] dan 5 m/det pada [3, 5].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pengisian celah melalui interpolasi; metode itu menjadi bahan Buku 08 Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi studi kasus Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 data laju yang tidak lengkap. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini menutup Bab 9 dan menjadi peringatan bagi studi kasus Bab 20. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 data laju yang tidak lengkap. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengisi celah dengan tebakan lalu melaporkan hasilnya seolah terukur, sehingga ketelitiannya menyesatkan.</p>
 
@@ -1448,7 +1448,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas substitusi yang memerlukan penyesuaian faktor; bentuk itu menjadi bahan Buku 11 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Buku 09 Bab 15 dan menjadi inti bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 substitusi pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Buku 09 Bab 15 dan menjadi inti bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 substitusi pada integral tentu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur kedua rute, sehingga lambang integral tidak lagi konsisten dan hasilnya salah.</p>
 
@@ -1478,7 +1478,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas batas baru yang urutannya terbalik; keadaan itu sah dan tandanya menyesuaikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi rute yang paling sering dipakai. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 penggantian batas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi rute yang paling sering dipakai. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.1 penggantian batas. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan batas baru tanpa menghitungnya, sehingga batas lama tetap dipakai pada peubah baru.</p>
 
@@ -1534,11 +1534,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama perkirakan bentuk batas baru, lalu perkirakan bentuk antiturunannya, kemudian pilih rute yang lebih sedikit langkahnya, misalnya batas menjadi 1 dan 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batas 0 dan 1 yang berubah menjadi 1 dan 2 lebih mudah ditangani dengan rute ganti batas. Latihan: pilih rute untuk ∫₁² x√(x² − 1) dx.</p>
+  <p>Contoh: untuk ∫₀¹ 2x(x² + 1)³ dx, substitusi u = x² + 1 mengubah batas x = 0, 1 menjadi u = 1, 2 sehingga langsung diperoleh ∫₁² u³ du = [u⁴/4]₁² = 15/4 tanpa kembali ke peubah x. Latihan: pilih rute ganti batas untuk menghitung ∫₁² 2x√(x² − 1) dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak memberi patokan mutlak; pilihan bergantung pada kebiasaan pengerjanya juga.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan keputusan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pemilihan rute. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Subbab A sampai C dan menjadi latihan keputusan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 pemilihan rute. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih rute yang lebih panjang pada soal dengan batas sederhana, sehingga pekerjaan bertambah tanpa manfaat.</p>
 
@@ -1605,7 +1605,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang ganjil hanya pada sebagian selang; fungsi semacam itu tidak memenuhi syarat simetri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi pola bagi Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 integran ganjil. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Bab 4 Subbab C dan menjadi pola bagi Subbab B. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 integran ganjil. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat ganjil pada selang tidak simetris, sehingga hasil nolnya tidak sah.</p>
 
@@ -1635,7 +1635,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas fungsi yang bukan ganjil maupun genap; fungsi semacam itu dihitung langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pola penghematan kerja. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 integran genap. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pola penghematan kerja. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 integran genap. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggandakan integral pada selang sembarang, padahal sifat itu hanya berlaku pada selang simetris.</p>
 
@@ -1725,7 +1725,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penggeseran yang mengubah bentuk integran secara rumit; bentuk semacam itu dihitung langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 11 dan menjadi latihan penggeseran. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 simetri setelah penggeseran. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini menutup Bab 11 dan menjadi latihan penggeseran. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 simetri setelah penggeseran. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat simetri pada selang yang belum dipusatkan, sehingga kesimpulannya tidak sah.</p>
 
@@ -1762,7 +1762,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas integran sepotong yang memiliki lebih dari dua bagian; polanya sama dan diulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 integran sepotong. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi pola dasar bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 integran sepotong. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu rumus untuk seluruh selang, sehingga bagian yang memakai rumus lain dihitung salah.</p>
 
@@ -1792,7 +1792,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas nilai mutlak bertingkat; bentuk itu dibuka dari dalam ke luar.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 12. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 nilai mutlak pada integral tentu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Subbab A dan Buku 09 Bab 12. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 nilai mutlak pada integral tentu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuka nilai mutlak tanpa mencari titik nolnya, sehingga batas pemecahan salah.</p>
 
@@ -1848,7 +1848,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama bandingkan letak titik ganti dengan batas selang, lalu pilih rumus yang berlaku, kemudian hitung tanpa memecah, misalnya titik ganti di x = 5 pada [0, 2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada selang [0, 2] dengan titik ganti x = 5, integran memakai rumus cabang pertama sepanjang selang. Latihan: tentukan rumus yang berlaku pada [3, 4] bila titik ganti di x = 2.</p>
+  <p>Contoh: untuk f(x) = 2x pada x < 5 dan f(x) = 10 pada x ≥ 5, integral pada [0, 2] (di sebelah kiri titik ganti x = 5) cukup memakai cabang pertama: ∫₀² 2x dx = [x²]₀² = 4. Latihan: tentukan cabang yang berlaku dan hitung ∫₃⁴ f(x) dx bila f(x) = x untuk x < 2 dan f(x) = 3x − 4 untuk x ≥ 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas titik ganti yang tepat berimpit dengan batas; keadaan itu tetap memerlukan pemeriksaan rumus.</p>
   <h4>Keterkaitan</h4>
@@ -1882,7 +1882,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas apitan yang lebih tajam per bagian; pemecahan lebih halus dapat dipakai bila perlu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A sampai D dan menjadi penutup bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 pemeriksaan integral sepotong. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Subbab A sampai D dan menjadi penutup bab. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 pemeriksaan integral sepotong. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima hasil yang berada di luar apitan, sehingga kesalahan pada salah satu bagian tidak terdeteksi.</p>
 
@@ -1919,7 +1919,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas laju yang garisnya melengkung; bentuk itu memerlukan penaksiran pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi pola pembacaan grafik. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §6.1 luas bertanda pada grafik laju. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2–§1.4.</p>
+  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi pola pembacaan grafik. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 luas bertanda pada grafik laju. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan semua luas sebagai positif, sehingga bagian negatif tidak mengurangi hasil.</p>
 
@@ -1949,7 +1949,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemulihan bentuk fungsi asal dari grafik turunannya; hal itu memerlukan nilai awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab A dan tafsiran turunan Buku 04 Bab 8. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 grafik turunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Bab 9 Subbab A dan tafsiran turunan Buku 04 Bab 8. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 grafik turunan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membaca tinggi grafik turunan sebagai nilai fungsi asal, padahal yang diberikan adalah laju perubahannya.</p>
 
@@ -2005,7 +2005,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa daerah dominan grafik, lalu bandingkan tanda hasil, kemudian bandingkan besarnya, misalnya grafik yang sebagian besar di atas sumbu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil negatif untuk grafik yang seluruhnya di atas sumbu pasti salah. Latihan: periksa hasil 5 untuk grafik yang luasnya sekitar 2.</p>
+  <p>Contoh: untuk grafik laju positif f(t) = t + 1 pada [0, 2] yang seluruhnya di atas sumbu, luas trapesiumnya adalah ½(1 + 3)·2 = 4, sehingga jawaban −4 pasti salah tanda. Latihan: periksa klaim hasil 5 untuk grafik segitiga dengan alas [0, 2] dan tinggi 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemeriksaan kuantitatif yang ketat; apitan pada Bab 5 memberi cara yang lebih tajam.</p>
   <h4>Keterkaitan</h4>
@@ -2035,11 +2035,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa skala dan kerapatan osilasi, lalu nilai kelayakan pembacaan, kemudian pilih cara lain bila perlu, misalnya grafik dengan banyak puncak sempit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: grafik berosilasi sepuluh kali pada satu satuan tidak dapat ditaksir dengan lima potongan. Latihan: tentukan banyak potongan minimum untuk grafik berosilasi empat kali.</p>
+  <p>Contoh: fungsi f(x) = sin(20πx) pada [0, 1] memiliki sepuluh gelombang penuh sehingga penaksiran 5 potongan (Δx = 0,2) mengambil sampel di titik nol semua dan memberi hasil palsu 0, padahal integral pada setengah gelombang pertama [0; 0,05] bernilai 1/(10π) ≈ 0,0318. Latihan: tentukan lebar potongan maksimum agar setiap setengah gelombang f(x) = sin(8πx) pada [0, 1] memuat minimal satu titik sampel.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pembacaan grafik melalui perangkat lunak; hal itu menjadi bahan Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi studi kasus. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1 keterbatasan bacaan grafik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini menutup Bab 13 dan menjadi peringatan bagi studi kasus. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1 keterbatasan bacaan grafik. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksakan taksiran dari grafik kasar lalu melaporkannya seolah teliti, sehingga kesimpulannya menyesatkan.</p>
 
@@ -2076,7 +2076,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak dengan percepatan berubah; bentuk itu memerlukan fungsi kecepatan yang lebih rumit.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi pembeda utama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 perpindahan dan kecepatan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Bab 9 Subbab B dan menjadi pembeda utama bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 perpindahan dan kecepatan. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan kecepatan tanpa memperhatikan tandanya, sehingga perpindahan yang seharusnya nol menjadi besar.</p>
 
@@ -2106,7 +2106,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak pada dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi pasangan pembandingnya. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 jarak dan perpindahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi pasangan pembandingnya. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 jarak dan perpindahan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap jarak tempuh sama dengan perpindahan, sehingga gerak yang berbalik arah tidak terhitung.</p>
 
@@ -2132,7 +2132,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung perpindahan dan jarak tempuh, lalu bagi masing-masing dengan panjang waktu, kemudian bandingkan keduanya, misalnya gerak 3 lalu −3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada contoh Subbab B, kecepatan rata-rata 0 m/det sedangkan laju rata-rata 3 m/det. Latihan: hitung keduanya untuk gerak 2 lalu −1 pada empat detik.</p>
+  <p>Contoh: pada contoh Subbab B (perpindahan 6 m dan jarak tempuh 18 m dalam 6 detik), kecepatan rata-ratanya adalah 6/6 = 1 m/det sedangkan laju rata-ratanya adalah 18/6 = 3 m/det. Latihan: hitung keduanya untuk gerak dengan kecepatan 2 m/det selama 2 detik lalu −1 m/det selama 2 detik.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu muncul pada Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -2192,11 +2192,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tentukan titik loncatan, lalu hitung integral setiap bagian, kemudian nyatakan bahwa kecepatan sesaat tidak ada di titik itu, misalnya kecepatan yang berubah mendadak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kecepatan 2 m/det lalu tiba-tiba 5 m/det pada t = 3 tidak memiliki nilai sesaat di t = 3. Latihan: tentukan perpindahan untuk kecepatan 1 lalu 4 pada dua selang sama.</p>
+  <p>Contoh: untuk kecepatan sepotong v(t) = 2 m/det pada [0, 3) dan v(t) = 5 m/det pada [3, 5], perpindahannya adalah 2·3 + 5·2 = 16 m, meskipun v(3) melompat sehingga kecepatan sesaat di t = 3 tidak tunggal. Latihan: hitung perpindahan untuk v(t) = 1 m/det pada [0, 2) dan v(t) = 4 m/det pada [2, 4].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas model tumbukan; bentuk itu memerlukan impuls dan menjadi bahan fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi soal terapan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kecepatan tak kontinu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini menutup Bab 14 dan menjadi peringatan bagi soal terapan. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kecepatan tak kontinu. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan kecepatan sesaat pada titik loncatan, padahal nilainya tidak ada di titik itu.</p>
 
@@ -2233,7 +2233,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan belum memberi batas galat; batas itu dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi aturan numerik pertama. Sumber: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §4.2 aturan titik tengah. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.7.</p>
+  <p>Subbab ini memakai Bab 2 Subbab C dan menjadi aturan numerik pertama. Sumber: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §4.4 aturan titik tengah komposit. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.7.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil tinggi di ujung potongan, sehingga aturan itu menjadi aturan kiri atau kanan, bukan titik tengah.</p>
 
@@ -2293,7 +2293,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas rata-rata berbobot kedua aturan; bentuk itu muncul pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan B dan menjadi bekal aturan Simpson. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.5 perbandingan aturan numerik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan B dan menjadi bekal aturan Simpson. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.5 perbandingan aturan numerik. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan aturan yang memberi angka lebih besar pasti lebih buruk, padahal arah kelebihan bergantung pada kecekungan fungsi.</p>
 
@@ -2319,7 +2319,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung galat pada n dan 2n, lalu bandingkan rasionya, kemudian perkirakan galat pada n berikutnya, misalnya pada 1/x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: galat trapesium pada n = 2 sekitar 0,0152 dan pada n = 4 sekitar 0,0038, yaitu sekitar seperempatnya. Latihan: perkirakan galat pada n = 8.</p>
+  <p>Contoh: galat trapesium pada n = 2 sekitar 0,0152 dan pada n = 4 sekitar 0,0039, yaitu sekitar seperempatnya. Latihan: perkirakan galat pada n = 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas orde galat secara formal; notasi orde dibahas pada Buku 08 Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -2349,7 +2349,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung lebar setiap potongan, lalu kalikan dengan tinggi wakilnya, kemudian jumlahkan, misalnya data pada 0; 0,5; 2; 3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: data pada 0; 0,5; 2; 3 memerlukan lebar 0,5; 1,5; 1 sehingga rumus baku tidak dapat dipakai. Latihan: hitung jumlah trapesium untuk data serupa.</p>
+  <p>Contoh: untuk data f(x) = 1; 2; 4; 3 pada x = 0; 0,5; 2; 3 (lebar tak sama Δx = 0,5; 1,5; 1), jumlah trapesiumnya adalah 0,5·(1 + 2)/2 + 1,5·(2 + 4)/2 + 1·(4 + 3)/2 = 0,75 + 4,5 + 3,5 = 8,75. Latihan: hitung jumlah trapesium untuk data f(x) = 2, 6, 4 pada x = 0, 1, 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pemilihan titik pengukuran yang optimal; hal itu menjadi bahan Buku 08 Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -2420,7 +2420,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas bukti ketepatan itu; bukti menjadi bahan analisis numerik lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi alasan bentuk batas galat. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.5 ketepatan aturan Simpson. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi alasan bentuk batas galat. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §7.5 ketepatan aturan Simpson. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap aturan Simpson tepat untuk semua polinomial, padahal ketepatannya berhenti pada derajat tiga.</p>
 
@@ -2508,7 +2508,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: penjumlahan seribu suku dengan galat 10⁻¹⁶ per suku dapat menyumbang galat 10⁻¹³, yang masih jauh di bawah galat aturan. Latihan: perkirakan galat pembulatan untuk sepuluh ribu suku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas galat pembulatan pada perangkat keras tertentu; pembahasan itu menjadi bahan Buku 08 Bab 14.</p>
+  <p>Pembahasan tidak membahas arsitektur titik-ambang perangkat keras tertentu; di sini hanya dihitung orde batas galat pembulatan secara teoretis.</p>
   <h4>Keterkaitan</h4>
   <p>Subbab ini menutup Bab 16 dan menjadi peringatan bagi pemakaian aturan secara berlebihan. Sumber: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §1.2 galat pembulatan. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.7.</p>
   <h4>Kesalahan umum</h4>
@@ -2547,7 +2547,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas rata-rata berbobot; bentuk itu menjadi bahan Buku 14 Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi definisi pokok bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §6.5 nilai rata-rata fungsi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2–§1.4.</p>
+  <p>Subbab ini memakai Bab 7 Subbab A dan menjadi definisi pokok bab ini. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §6.5 nilai rata-rata fungsi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi integral dengan panjang selang yang salah, sehingga rata-ratanya menjadi terlalu besar atau kecil.</p>
 
@@ -2577,7 +2577,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan teorema; buktinya memerlukan teorema nilai ekstrem dan menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 teorema nilai rata-rata integral. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 teorema nilai rata-rata integral. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan titik c berada di luar selang tanpa memeriksa, padahal jaminan teorema menuntut c di dalam.</p>
 
@@ -2603,7 +2603,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama hitung perubahan totalnya, lalu bagi dengan panjang waktu, kemudian tafsirkan hasilnya, misalnya laju 4t pada [0, 3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laju 4t pada [0, 3] memberi perubahan total 18, sehingga rata-ratanya 6 satuan per waktu. Latihan: hitung rata-rata laju 6t pada [0, 2].</p>
+  <p>Contoh: untuk laju 3t² pada [0, 2], perubahan totalnya adalah ∫₀² 3t² dt = [t³]₀² = 8, sehingga laju rata-ratanya adalah 8/(2 − 0) = 4 satuan per waktu (dicapai saat t = 2/√3). Latihan: hitung rata-rata laju 6t pada [0, 2].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas rata-rata laju yang berganti tanda; bentuk itu memerlukan pemisahan selang.</p>
   <h4>Keterkaitan</h4>
@@ -2667,7 +2667,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas versi teorema yang lebih longgar; bentuk itu di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi pemakaian teorema. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §6.5 syarat teorema nilai rata-rata integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2–§1.4.</p>
+  <p>Subbab ini menutup Bab 17 dan menjadi peringatan bagi pemakaian teorema. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §6.5 syarat teorema nilai rata-rata integral. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan teorema pada fungsi tak kontinu, sehingga titik c yang diklaim ada sebenarnya tidak ada.</p>
 
@@ -2704,7 +2704,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas notasi integral lipat; bentuk itu menjadi bahan Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi kesalahan pertama galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 kesalahan notasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini memakai Bab 3 Subbab A dan menjadi kesalahan pertama galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2 kesalahan notasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti peubah integrasi tanpa mengganti diferensialnya, sehingga lambang integralnya tidak konsisten.</p>
 
@@ -2734,7 +2734,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang penjelasan konstanta pada antiturunan; hal itu ada pada Buku 09 Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab C dan menjadi kesalahan kedua galeri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 kesalahan konstanta. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Bab 7 Subbab C dan menjadi kesalahan kedua galeri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 kesalahan konstanta. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Membawa kebiasaan integral tak tentu ke integral tentu, sehingga hasilnya tidak lagi berupa bilangan.</p>
 
@@ -2760,7 +2760,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama cari titik tak kontinu, lalu periksa apakah titik itu di dalam selang, kemudian pecah atau tandai tak wajar, misalnya 1/x² di nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penilaian 1/x² pada [−1, 1] memberi −2, padahal integrannya positif sehingga hasil itu pasti salah. Latihan: perbaiki penilaian 1/x pada [−1, 1].</p>
+  <p>Contoh: penilaian ∫₀² 1/(x − 1)² dx secara langsung menghasilkan [−1/(x − 1)]₀² = −1 − 1 = −2, padahal integrannya selalu positif dan tak terbatas di x = 1 sehingga hasil negatif itu pasti salah. Latihan: periksa mengapa ∫₋₁¹ (1/x³) dx tidak boleh dinilai langsung dengan [−1/(2x²)]₋₁¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menghitung nilai integral tak wajar; bentuk itu menjadi bahan Buku 12 Bab 7.</p>
   <h4>Keterkaitan</h4>
@@ -2790,11 +2790,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa peubah integran, lalu periksa peubah batas, kemudian samakan keduanya, misalnya batas 0 dan 1 berubah menjadi 1 dan 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₀¹ 2x(x² + 1)³ dx harus dinilai dengan batas u = 1 dan u = 2, bukan 0 dan 1. Latihan: perbaiki penilaian serupa pada u = 3x + 1.</p>
+  <p>Contoh: ∫₀¹ 3x²(x³ + 1)² dx dengan u = x³ + 1 harus dinilai pada batas u = 1 dan u = 2 menjadi [u³/3]₁² = 7/3, bukan tetap memakai batas lama x = 0 dan x = 1 yang keliru memberi 1/3. Latihan: perbaiki penilaian ∫₀¹ 3(3x + 1)² dx dengan substitusi u = 3x + 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang kedua rute; keduanya sudah dibahas pada Bab 10 Subbab A.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 10 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 kesalahan batas substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Bab 10 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 kesalahan batas substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas lama setelah peubah diganti, sehingga hasilnya salah walaupun langkah lainnya benar.</p>
 
@@ -2854,7 +2854,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas luas antara dua kurva; bentuk itu menjadi bahan Buku 13 Bab 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi kesalahan keenam galeri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 luas bertanda dan luas geometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.1–§5.2.</p>
+  <p>Subbab ini memakai Bab 4 Subbab D dan menjadi kesalahan keenam galeri. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.2 luas bertanda dan luas geometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan luas geometri sama dengan nilai integral, sehingga luas yang sebenarnya hilang.</p>
 
@@ -2880,7 +2880,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama periksa syaratnya, lalu sesuaikan aturan atau data, kemudian hitung galatnya, misalnya data dengan lebar tidak sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: aturan Simpson pada banyak potongan ganjil tidak dapat diterapkan sampai ujung selang. Latihan: tentukan aturan yang sesuai untuk data berjarak tidak sama.</p>
+  <p>Contoh: untuk n = 3 potongan (ganjil) pada f(x) = x² di [0, 3], aturan Simpson baku tidak dapat diterapkan utuh sehingga harus memakai aturan trapesium T₃ = 1·(0/2 + 1 + 4 + 9/2) = 9,5 (nilai eksak 9) atau menggabung Simpson pada [0, 2] dengan trapesium pada [2, 3]. Latihan: tentukan aturan yang sesuai dan hitung taksiran untuk data f(x) = 1, 3, 5 pada x = 0, 1, 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas aturan adaptif; bentuk itu menjadi bahan analisis numerik lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -2921,7 +2921,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah gagasan baru; seluruh isinya sudah dibahas pada Bab 1 sampai Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum Bab 1 sampai Bab 9 dan menjadi peta bagi subbab berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 ringkasan teorema dasar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1–§1.3.</p>
+  <p>Subbab ini merangkum Bab 1 sampai Bab 9 dan menjadi peta bagi subbab berikutnya. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3 ringkasan teorema dasar. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghafal rumus penilaian tanpa mengetahui asalnya, sehingga tidak dapat memilih alat saat rumus tidak berlaku.</p>
 
@@ -2951,7 +2951,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membandingkan ketelitian ketiga alat secara kuantitatif; batas galat sudah dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7, Bab 9, dan Bab 15 dan menjadi inti keputusan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.5 pemilihan alat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Bab 7, Bab 9, dan Bab 15 dan menjadi inti keputusan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.5 pemilihan alat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih penilaian pada integran tanpa antiturunan tertutup, sehingga pekerjaan tidak pernah selesai.</p>
 
@@ -3078,7 +3078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menambah aturan baru; seluruh alat sudah dibahas pada Bab 7 sampai Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi kasus pembuka. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kasus akumulasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Bab 9 Subbab A dan menjadi kasus pembuka. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kasus akumulasi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan laju dengan waktu tanpa integrasi, sehingga laju yang berubah diperlakukan sebagai tetap.</p>
 
@@ -3104,11 +3104,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama susun data, lalu hitung jumlah kiri dan kanan, kemudian apit hasilnya, misalnya data setiap menit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: data 2, 3, 5, 4 pada t = 0, 1, 2, 3 memberi jumlah kiri 15 dan kanan 19, sehingga akumulasinya terapit di antaranya. Latihan: hitung pengapit untuk data empat titik lain.</p>
+  <p>Contoh: data 2, 3, 5, 4 pada t = 0, 1, 2, 3 (3 selang berlebar Δt = 1) memberi jumlah kiri 1·(2 + 3 + 5) = 10 dan jumlah kanan 1·(3 + 5 + 4) = 12, sehingga akumulasinya terapit di antaranya. Latihan: hitung pengapit untuk data 1, 4, 6, 3 pada t = 0, 1, 2, 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan tidak membahas pencocokan kurva; metode itu menjadi bahan Buku 08 Bab 2.</p>
+  <p>Pembahasan tidak membahas pencocokan kurva atau regresi; di sini akumulasi ditaksir langsung dari data diskret.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi kasus kedua. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 akumulasi dari data. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini memakai Bab 9 Subbab C dan menjadi kasus kedua. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 akumulasi dari data. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan satu angka tanpa pengapit, sehingga pembaca mengira hasilnya tepat.</p>
 
@@ -3138,7 +3138,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas gerak dua dimensi; bentuk itu menjadi bahan Buku 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 14 Subbab A dan B dan menjadi kasus ketiga. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kasus gerak. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4–§1.5.</p>
+  <p>Subbab ini memakai Bab 14 Subbab A dan B dan menjadi kasus ketiga. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4 kasus gerak. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap perpindahan sama dengan jarak tempuh, sehingga gerak yang berbalik arah tidak terhitung.</p>
 
@@ -3224,11 +3224,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan besarannya, lalu model dan perhitungannya, kemudian pemeriksaan dan tafsirannya, misalnya laporan untuk laju 3t².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan untuk laju 3t² pada [0, 2] memuat hasil 8 liter beserta pemeriksaan satuannya. Latihan: susun laporan lengkap untuk laju 4t pada [0, 3].</p>
+  <p>Contoh: laporan untuk laju 2t + 1 liter/menit pada [0, 4] memuat hasil [t² + t]₀⁴ = 20 liter beserta pemeriksaan satuannya. Latihan: susun laporan lengkap untuk laju 4t pada [0, 3].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan format baku; susunan yang dianjurkan bersifat praktis dan dapat disesuaikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini menutup Bab 20 dan menutup Buku 10 secara keseluruhan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 pedoman pelaporan akumulasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3–§5.4.</p>
+  <p>Subbab ini menutup Bab 20 dan menutup Buku 10 secara keseluruhan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 pedoman pelaporan akumulasi. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyerahkan laporan tanpa daftar periksa, sehingga satuan dan selang sering tertinggal.</p>
 
