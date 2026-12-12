@@ -703,22 +703,22 @@
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan bentuk semua subgrup (ℤ, +) dan menemukan generator tunggal dari subgrup yang dibangkitkan oleh dua bilangan bulat.</p>
+<p>Pembaca mampu membuktikan bahwa setiap subgrup dari (ℤ, +) berbentuk dℤ untuk tepat satu bilangan bulat non-negatif d ≥ 0 serta menentukan generator tunggal d dari suatu himpunan kelipatan.</p>
 
 <h4>Poin bahasan</h4>
-<p>Menerapkan teorema eksponen positif minimum pada (ℤ, +) menunjukkan bahwa setiap subgrup tak nol dari ℤ adalah himpunan semua kelipatan bilangan bulat positif terkecil d di dalamnya, yakni dℤ. Ketika subgrup dibangkitkan oleh dua bilangan bulat a dan b, bilangan positif terkecil yang dapat dibentuk sebagai kombinasi linearnya adalah gcd(a, b).</p>
+<p>Menerapkan teorema eksponen positif minimum pada (ℤ, +) menunjukkan bahwa setiap subgrup tak nol H ≤ ℤ adalah himpunan semua kelipatan bilangan bulat positif terkecil d di dalamnya, yakni dℤ. Jika H = {0}, maka d = 0 dan H = 0ℤ. Keunikan d ≥ 0 terjamin karena jika d₁ℤ = d₂ℤ dengan d₁, d₂ ≥ 0, maka d₁ | d₂ dan d₂ | d₁ sehingga d₁ = d₂.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Setiap subgrup dari (ℤ, +) berbentuk dℤ = {dk : k ∈ ℤ} untuk suatu d ≥ 0 yang unik. Khususnya, ⟨a, b⟩ = gcd(a, b)ℤ.</p>
+<p>Setiap subgrup H ≤ (ℤ, +) berbentuk dℤ = {dk : k ∈ ℤ} untuk tepat satu bilangan bulat non-negatif d ≥ 0, di mana d = min(H ∩ ℤ⁺) jika H ≠ {0} dan d = 0 jika H = {0}.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menentukan generator subgrup ⟨a, b⟩ di ℤ, hitung d = gcd(a, b) menggunakan algoritma Euklides, lalu tulis ⟨a, b⟩ = dℤ.</p>
+<p>Untuk mengidentifikasi bentuk dℤ dari suatu subgrup tak nol H ≤ (ℤ, +), temukan elemen positif terkecil d ∈ H ∩ ℤ⁺, lalu buktikan setiap x ∈ H habis dibagi d karena sisa pembagian x oleh d harus bernilai 0 ∈ H.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Tentukan subgrup H di (ℤ, +) yang memuat 6 dan 10, yaitu ⟨6, 10⟩. Langkah 1: Hitung gcd(6, 10) = 2; menurut identitas Bezout, 2 = 2·6 − 1·10 ∈ H. Langkah 2: Karena 6 = 3·2 dan 10 = 5·2, kedua unsur tersebut merupakan kelipatan 2, sedangkan 2 adalah bilangan positif terkecil di H. Hasil akhir: ⟨6, 10⟩ = 2ℤ = ⟨2⟩. Verifikasi: Tidak ada bilangan ganjil yang bisa dibentuk dari kombinasi 6x + 10y karena hasilnya selalu genap. Latihan: Tentukan bilangan bulat d &gt; 0 sehingga ⟨14, 21⟩ = dℤ.</p>
+<p>Contoh terhitung: Tentukan generator non-negatif tunggal d sehingga himpunan H = {x ∈ ℤ : 4 | x dan 6 | x} berbentuk dℤ, lalu buktikan keunikan d. Langkah 1: Karena 4 | x dan 6 | x ekuivalen dengan lcm(4, 6) | x, yakni 12 | x, elemen positif terkecil di H adalah d = 12, sehingga setiap unsur H merupakan kelipatan 12 (H = 12ℤ). Langkah 2: Andaikan 12ℤ = d'ℤ untuk suatu d' ≥ 0; maka 12 ∈ d'ℤ (sehingga d' | 12) dan d' ∈ 12ℤ (sehingga 12 | d'), yang memaksa d' = 12. Hasil akhir: H = 12ℤ dengan generator non-negatif tunggal d = 12. Verifikasi: Bilangan positif di H dimulai dari 12, 24, 36, … dan tidak ada bilangan bulat positif &lt; 12 yang habis dibagi 4 sekaligus 6. Latihan: Tentukan bilangan bulat d ≥ 0 sehingga subgrup K = {…, −15, −10, −5, 0, 5, 10, 15, …} berbentuk dℤ dan verifikasi bahwa K ≠ 10ℤ.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan menggunakan sifat dasar bilangan bulat dan algoritma Euklides tanpa memasuki teori ideal gelanggang utama dari Buku 17.</p>
+<p>Pembahasan berfokus pada bentuk tunggal dℤ dan keunikan d ≥ 0 tanpa membahas subgrup yang dibangkitkan oleh dua bilangan bulat ⟨m, n⟩ = gcd(m, n)ℤ (yang dibahas khusus pada Bab 6D) maupun teori ideal gelanggang utama dari Buku 17.</p>
 
 <h4>Keterkaitan</h4>
 <p>Hasil dℤ ini melengkapi Bab 2 subbab D dan dipakai pada Bab 6 subbab B–D untuk membandingkan inklusi dan irisan di ℤ. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
@@ -2128,7 +2128,7 @@
 <p>Untuk membuktikan identitas ε tidak mungkin produk ganjil transposisi, periksa inv(ε) = 0 (genap) sedangkan produk ganjil transposisi dari ε menghasilkan inv ganjil, kontradiksi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Buktikan bahwa ε ∈ S₄ tidak dapat ditulis sebagai hasil kali 3 transposisi, dan tentukan sgn(σ) untuk σ = (3, 1, 2). Langkah 1: Karena inv(ε) = 0 genap, setiap produk r transposisi yang menghasilkan ε wajib memenuhi 0 ≡ inv(ε) ≡ r (mod 2), sehingga r harus genap dan mustahil r = 3. Langkah 2: Untuk σ = (3, 1, 2) = (1 3 2) = (1 2)(1 3), dihitung inv(σ) = 2 dan jumlah transposisinya r = 2, sehingga sgn(σ) = (−1)² = +1. Hasil akhir: ε selalu genap, dan sgn(3, 1, 2) = +1 (permutasi genap). Verifikasi: Setiap ekspansi lain (1 3 2) seperti (1 2)(2 3)(1 2)(1 3) juga berjumlah genap (4 transposisi). Latihan: Tentukan tanda permutasi dengan senarai citra (4, 1, 3, 2) di S₄ melalui perhitungan inv(σ).</p>
+<p>Contoh terhitung: Buktikan bahwa ε ∈ S₄ tidak dapat ditulis sebagai hasil kali 3 transposisi, dan tentukan sgn(σ) untuk σ = (2, 4, 1, 3). Langkah 1: Karena inv(ε) = 0 genap, setiap produk r transposisi yang menghasilkan ε wajib memenuhi 0 ≡ inv(ε) ≡ r (mod 2), sehingga r harus genap dan mustahil r = 3. Langkah 2: Untuk senarai citra σ = (2, 4, 1, 3) = (1 2 4 3) = (1 3)(1 4)(1 2), pasangan terbalik adalah (2, 1), (4, 1), dan (4, 3) sehingga inv(σ) = 3 dan jumlah transposisinya r = 3; diperoleh sgn(σ) = (−1)³ = −1. Hasil akhir: ε selalu genap, dan sgn(2, 4, 1, 3) = −1 (permutasi ganjil). Verifikasi: Ekspansi lain seperti (1 3)(1 4)(1 2)(2 3)(2 3) juga berjumlah ganjil (5 transposisi). Latihan: Tentukan tanda permutasi dengan senarai citra (4, 1, 3, 2) di S₄ melalui perhitungan inv(σ).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pembuktian keterdefinisian baik sgn(σ) lengkap dengan metode inversi dan tidak mengulangi konstruksi polinomial simetris.</p>
@@ -2926,27 +2926,27 @@
 <details>
 <summary><h3>C. Pangkat sama melalui residu</h3></summary>
 
-<p><strong>Catatan:</strong> Pangkat besar permutasi σᵐ langsung disederhanakan dengan mereduksi eksponen m modulo ord(σ).</p>
+<p><strong>Catatan:</strong> Pangkat besar permutasi τᵐ langsung disederhanakan dengan mereduksi eksponen m modulo ord(τ).</p>
 
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung pangkat tinggi permutasi seperti σ²⁹ atau σ⁻²³ dengan mereduksi eksponen modulo m = ord(σ).</p>
+<p>Pembaca mampu menghitung pangkat tinggi permutasi seperti τ⁶³ atau τ⁻²³ dengan mereduksi eksponen modulo m = ord(τ).</p>
 
 <h4>Poin bahasan</h4>
-<p>Menghitung σ²⁹ dengan mengalikan σ berulang 29 kali tidak efisien dan rawan salah hitung. Karena ⟨σ⟩ berperiode m = ord(σ), pangkat σʳ dan σˢ sama tepat ketika r ≡ s (mod m) (Bab 2B), sehingga eksponen besar atau negatif cukup diganti dengan sisa pembagiannya oleh m.</p>
+<p>Menghitung τ⁶³ dengan mengalikan τ berulang 63 kali tidak efisien dan rawan salah hitung. Karena ⟨τ⟩ berperiode m = ord(τ), pangkat τʳ dan τˢ sama tepat ketika r ≡ s (mod m) (Bab 2B), sehingga eksponen besar atau negatif cukup diganti dengan sisa pembagiannya oleh m.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Jika ord(σ) = m, maka σʳ = σˢ jika dan hanya jika r ≡ s (mod m); khususnya σʳ = σ^(r mod m).</p>
+<p>Jika ord(τ) = m, maka τʳ = τˢ jika dan hanya jika r ≡ s (mod m); khususnya τʳ = τ^(r mod m).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung m = ord(σ) lewat lcm panjang siklus, cari r mod m ∈ {0, 1, …, m − 1}, lalu hitung σ^(r mod m) per siklus.</p>
+<p>Hitung m = ord(τ) lewat lcm panjang siklus, cari r mod m ∈ {0, 1, …, m − 1}, lalu hitung τ^(r mod m) per siklus.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Diketahui σ = (1 2 3)(4 5 6 7) ∈ S₇ (ord(σ) = 12); hitung σ²⁹ dan periksa apakah σ²⁹ = σ⁵. Langkah 1: Bagi 29 dengan 12: 29 = 2·12 + 5, sehingga 29 ≡ 5 (mod 12) dan σ²⁹ = (σ¹²)²·σ⁵ = σ⁵. Langkah 2: Hitung σ⁵ per siklus: (1 2 3)⁵ = (1 2 3)² = (1 3 2) dan (4 5 6 7)⁵ = (4 5 6 7)¹ = (4 5 6 7). Hasil akhir: σ²⁹ = σ⁵ = (1 3 2)(4 5 6 7). Verifikasi: Selisih eksponen 29 − 5 = 24 habis dibagi 12, dan pada masing-masing siklus 5 ≡ 2 (mod 3) serta 5 ≡ 1 (mod 4). Latihan: Untuk τ = (1 2 3 4 5)(6 7) ∈ S₇, hitung τ⁴⁷ dan τ⁻¹³.</p>
+<p>Contoh terhitung: Diketahui τ = (1 2 3 4)(5 6 7 8 9) ∈ S₉ dengan ord(τ) = lcm(4, 5) = 20; hitung τ⁶³ dan periksa apakah τ⁶³ = τ³. Langkah 1: Bagi 63 dengan 20: 63 = 3·20 + 3, sehingga 63 ≡ 3 (mod 20) dan τ⁶³ = (τ²⁰)³·τ³ = τ³. Langkah 2: Hitung τ³ per siklus: (1 2 3 4)³ = (1 4 3 2) dan (5 6 7 8 9)³ = (5 8 6 9 7). Hasil akhir: τ⁶³ = τ³ = (1 4 3 2)(5 8 6 9 7). Verifikasi: Selisih eksponen 63 − 3 = 60 habis dibagi 20, dan pada masing-masing siklus 63 ≡ 3 (mod 4) serta 63 ≡ 3 (mod 5). Latihan: Untuk π = (1 2 3 4 5)(6 7) ∈ S₇, hitung π⁴⁷ dan π⁻¹³.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Reduksi eksponen modulo m berlaku untuk eksponen bulat sebarang, tetapi tidak menggantikan syarat bahwa siklus σ harus saling lepas saat menghitung m.</p>
+<p>Reduksi eksponen modulo m berlaku untuk eksponen bulat sebarang, tetapi tidak menggantikan syarat bahwa siklus τ harus saling lepas saat menghitung m.</p>
 
 <h4>Keterkaitan</h4>
 <p>Teknik reduksi residu ini merupakan terapan langsung Bab 2B dan 2E pada objek permutasi dan digunakan dalam analisis subgrup pangkat pada subbab D. Rujukan: Thomas W. Judson, <em>Abstract Algebra: Theory and Applications</em>, edisi 2024, §4.1 dan §5.1; David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3.</p>
@@ -2956,27 +2956,27 @@
 <details>
 <summary><h3>D. Subgrup pangkat dan orde</h3></summary>
 
-<p><strong>Catatan:</strong> Semua subgrup dari ⟨σ⟩ beserta ordenya mengikuti Teorema Fundamental Grup Siklik (Bab 5).</p>
+<p><strong>Catatan:</strong> Semua subgrup dari ⟨ρ⟩ beserta ordenya mengikuti Teorema Fundamental Grup Siklik (Bab 5).</p>
 
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan orde dan struktur siklus dari subgrup ⟨σᵏ⟩ untuk sebarang σ ∈ Sₙ dan mengklasifikasikan semua subgrup dari ⟨σ⟩.</p>
+<p>Pembaca mampu menentukan orde dan struktur siklus dari subgrup ⟨ρᵏ⟩ untuk sebarang ρ ∈ Sₙ dan mengklasifikasikan semua subgrup dari ⟨ρ⟩.</p>
 
 <h4>Poin bahasan</h4>
-<p>Karena ⟨σ⟩ adalah grup siklik berorde m = ord(σ), ia memiliki tepat satu subgrup untuk tiap pembagi positif d dari m, yaitu ⟨σᵐ/ᵈ⟩. Lebih jauh, menggabungkan ini dengan Bab 12D memungkinkan kita membaca bentuk siklus aktual pembangkit subgrup tersebut dan memeriksa apakah ia berada dalam Aₙ.</p>
+<p>Karena ⟨ρ⟩ adalah grup siklik berorde m = ord(ρ), ia memiliki tepat satu subgrup untuk tiap pembagi positif d dari m, yaitu ⟨ρᵐ/ᵈ⟩. Lebih jauh, menggabungkan ini dengan Bab 12D memungkinkan kita membaca bentuk siklus aktual pembangkit subgrup tersebut dan memeriksa apakah ia berada dalam Aₙ.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk σ ∈ Sₙ berorde m, subgrup ⟨σᵏ⟩ berorde m / gcd(m, k). Untuk setiap d | m, satu-satunya subgrup ⟨σ⟩ berorde d adalah ⟨σᵐ/ᵈ⟩.</p>
+<p>Untuk ρ ∈ Sₙ berorde m, subgrup ⟨ρᵏ⟩ berorde m / gcd(m, k). Untuk setiap d | m, satu-satunya subgrup ⟨ρ⟩ berorde d adalah ⟨ρᵐ/ᵈ⟩.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>Tentukan m = ord(σ), hitung orde ⟨σᵏ⟩ sebagai m / gcd(m, k), dan hitung pangkat σᵏ secara eksplisit pada tiap siklus jika bentuk siklusnya ditanyakan.</p>
+<p>Tentukan m = ord(ρ), hitung orde ⟨ρᵏ⟩ sebagai m / gcd(m, k), dan hitung pangkat ρᵏ secara eksplisit pada tiap siklus jika bentuk siklusnya ditanyakan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh terhitung: Untuk σ = (1 2 3)(4 5 6 7) ∈ S₇ berorde 12, tentukan orde ⟨σ⁴⟩, bentuk siklus pembangkitnya, dan jumlah semua subgrup ⟨σ⟩. Langkah 1: Hitung ord(σ⁴) = 12 / gcd(12, 4) = 12 / 4 = 3, sehingga |⟨σ⁴⟩| = 3. Langkah 2: Hitung σ⁴ = (1 2 3)⁴(4 5 6 7)⁴ = (1 2 3)·ε = (1 2 3), sehingga ⟨σ⁴⟩ = {ε, (1 2 3), (1 3 2)} ⊆ A₇; adapun banyaknya subgrup ⟨σ⟩ sama dengan banyaknya pembagi positif 12 (1, 2, 3, 4, 6, 12), yaitu 6 subgrup. Hasil akhir: ⟨σ⁴⟩ = ⟨(1 2 3)⟩ berorde 3, dan ⟨σ⟩ memiliki 6 subgrup. Verifikasi: Seluruh anggota ⟨σ⁴⟩ berpanjang siklus 3 (bertanda +1) sehingga semuanya masuk A₇. Latihan: Untuk τ = (1 2 3 4 5 6)(7 8) ∈ S₈, tentukan orde dan pembangkit subgrup tunggal berorde 2 dan berorde 3 di dalam ⟨τ⟩.</p>
+<p>Contoh terhitung: Untuk ρ = (1 2)(3 4 5 6 7 8) ∈ S₈ berorde lcm(2, 6) = 6, tentukan orde ⟨ρ²⟩, bentuk siklus pembangkitnya, dan jumlah semua subgrup ⟨ρ⟩. Langkah 1: Hitung ord(ρ²) = 6 / gcd(6, 2) = 6 / 2 = 3, sehingga |⟨ρ²⟩| = 3. Langkah 2: Hitung ρ² = (1 2)²(3 4 5 6 7 8)² = ε·(3 5 7)(4 6 8) = (3 5 7)(4 6 8), sehingga ⟨ρ²⟩ = {ε, (3 5 7)(4 6 8), (3 7 5)(4 8 6)} ⊆ A₈; adapun banyaknya subgrup ⟨ρ⟩ sama dengan banyaknya pembagi positif 6 (1, 2, 3, 6), yaitu 4 subgrup. Hasil akhir: ⟨ρ²⟩ = ⟨(3 5 7)(4 6 8)⟩ berorde 3, dan ⟨ρ⟩ memiliki 4 subgrup. Verifikasi: Pembangkit (3 5 7)(4 6 8) merupakan produk dua 3-siklus sehingga bertanda (+1)(+1) = +1 dan seluruh anggota ⟨ρ²⟩ masuk A₈. Latihan: Untuk τ = (1 2 3 4 5 6)(7 8) ∈ S₈, tentukan orde dan pembangkit subgrup tunggal berorde 2 dan berorde 3 di dalam ⟨τ⟩.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Klasifikasi ini hanya mencakup subgrup yang berada di dalam ⟨σ⟩, bukan seluruh subgrup dari Sₙ.</p>
+<p>Klasifikasi ini hanya mencakup subgrup yang berada di dalam ⟨ρ⟩, bukan seluruh subgrup dari Sₙ.</p>
 
 <h4>Keterkaitan</h4>
 <p>Sintesis antara Bab 5D–E (subgrup siklik) dan Bab 12D (pangkat permutasi) ini menjadi persiapan terakhir sebelum latihan diagnosis pada subbab E. Rujukan: David S. Dummit dan Richard M. Foote, <em>Abstract Algebra</em>, edisi ke-3 (2004), §2.3 dan §1.3; Joseph A. Gallian, <em>Contemporary Abstract Algebra</em>, edisi ke-10 (2021), Bab 4 dan Bab 5.</p>
