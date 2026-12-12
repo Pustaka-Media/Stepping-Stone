@@ -608,10 +608,10 @@
   <p>Pembaca mampu menghitung generator dan ukuran kernel dari homomorfisme φ : ℤ_n → ℤ_m dengan rumus modular yang tepat.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk peta φ(x) = kx mod m dari ℤ_n ke ℤ_m, anggota kernel adalah x ∈ ℤ_n yang memenuhi kx ≡ 0 (mod m). Kondisi ini setara dengan (m / gcd(k, m)) membagi x, sehingga kernel langsung teridentifikasi sebagai subgrup siklik berorde gcd(n, k) atau sesuai ukuran citranya.</p>
+  <p>Untuk peta φ(x) = kx mod m dari ℤ_n ke ℤ_m, anggota kernel adalah x ∈ ℤ_n yang memenuhi kx ≡ 0 (mod m). Kondisi ini setara dengan (m / gcd(k, m)) membagi x, sehingga kernel langsung teridentifikasi sebagai subgrup siklik berorde n / (m / gcd(k, m)) = n · gcd(k, m) / m.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk homomorfisme φ : ℤ_n → ℤ_m dengan φ(x) = kx mod m (syarat nk ≡ 0 mod m), citra memiliki orde r = m / gcd(k, m) dan kernel adalah subgrup siklik ⟨r⟩ ⊆ ℤ_n berorde n/r = gcd(n, k).</p>
+  <p>Untuk homomorfisme φ : ℤ_n → ℤ_m dengan φ(x) = kx mod m (syarat nk ≡ 0 mod m), citra memiliki orde r = m / gcd(k, m) dan kernel adalah subgrup siklik ⟨r⟩ ⊆ ℤ_n berorde n/r = n · gcd(k, m) / m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung g = gcd(k, m), tentukan r = m/g sebagai pembangkit terkecil kernel di ℤ_n (dan sekaligus |Im(φ)|), lalu daftarkan kelipatan r modulo n untuk memperoleh ker(φ).</p>
@@ -1998,7 +1998,7 @@
   <p>Tulis h ∈ ker(φ) ⇔ h ∈ H dan φ(h) = N ⇔ h ∈ H dan hN = N ⇔ h ∈ H dan h ∈ N ⇔ h ∈ H ∩ N.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Lanjutkan contoh G = ℤ, H = 4ℤ, N = 6ℤ dengan φ : 4ℤ → 2ℤ/6ℤ, φ(4k) = 4k + 6ℤ. Langkah 1: Cari semua x ∈ 4ℤ yang memenuhi 4k + 6ℤ = 6ℤ, yakni 6 | 4k. Langkah 2: Karena gcd(4, 6) = 2, syarat 6 | 4k setara dengan 3 | 2k, yang memaksa 3 | k, sehingga x = 4(3m) = 12m ∈ 12ℤ. Hasil akhir: ker(φ) = 12ℤ = 4ℤ ∩ 6ℤ = H ∩ N. Verifikasi: Nilai φ(12) = 12 + 6ℤ = 0 + 6ℤ (identitas), sedangkan φ(4) = 4 + 6ℤ ≠ 0 + 6ℤ dan φ(8) = 2 + 6ℤ ≠ 0 + 6ℤ. Latihan: Tentukan ker(φ) untuk peta φ : ⟨s⟩ → D₄/⟨r²⟩ jika D₄ memiliki N = ⟨r²⟩ dan H = ⟨r², s⟩? Cek terlebih dahulu kasus H = ⟨s⟩ dan N = ⟨r⟩ ⊴ D₄.</p>
+  <p>Contoh terhitung: Lanjutkan contoh G = ℤ, H = 4ℤ, N = 6ℤ dengan φ : 4ℤ → 2ℤ/6ℤ, φ(4k) = 4k + 6ℤ. Langkah 1: Cari semua x ∈ 4ℤ yang memenuhi 4k + 6ℤ = 6ℤ, yakni 6 | 4k. Langkah 2: Karena gcd(4, 6) = 2, syarat 6 | 4k setara dengan 3 | 2k, yang memaksa 3 | k, sehingga x = 4(3m) = 12m ∈ 12ℤ. Hasil akhir: ker(φ) = 12ℤ = 4ℤ ∩ 6ℤ = H ∩ N. Verifikasi: Nilai φ(12) = 12 + 6ℤ = 0 + 6ℤ (identitas), sedangkan φ(4) = 4 + 6ℤ ≠ 0 + 6ℤ dan φ(8) = 2 + 6ℤ ≠ 0 + 6ℤ. Latihan: Tentukan ker(φ) dan verifikasi ker(φ) = H ∩ N untuk peta φ : H → HN/N dengan H = ⟨s⟩ dan N = ⟨r⟩ ⊴ D₄.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Khusus membuktikan ker(φ) = H ∩ N; penutup kesimpulan isomorfisme H/(H ∩ N) ≅ HN/N dibahas pada subbab D.</p>
@@ -2215,7 +2215,7 @@
   <p>Periksa dua syarat terpisah: (1) apakah N ⊴ G sehingga G/N terdefinisi; (2) apakah H ⊴ G sehingga G/H dan H/N ⊴ G/N terdefinisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Audit dua klaim gagal pada G = D₄ (berorde 8): Kasus 1: N = {e, s} dan H = {e, r², s, r²s}. Di sini N ⊴ H dan H ⊴ D₄, namun rsr⁻¹ = r²s ∉ N (Bab 5E), sehingga D₄/N tidak ada dan Teorema Ketiga tidak berlaku. Kasus 2: N = ⟨r²⟩ = {e, r²} ⊴ D₄ dan H = ⟨r², s⟩? Cek H' = {e, s} (jika ambil N' = {e} ⊴ D₄ dan H' = {e, s}): N' ⊴ D₄ sehingga D₄/N' ada, tetapi H' tidak normal di D₄ (rsr⁻¹ = r²s ∉ H'), sehingga D₄/H' tidak ada. Hasil akhir: Rantai {e} ⊴ {e, s} ≤ D₄ gagal karena H' tidak normal di D₄, dan {e, s} ⊴ {e, r², s, r²s} ⊴ D₄ gagal karena N tidak normal di D₄. Verifikasi: Pada kasus 1, indeks [D₄ : N] = 4, namun koset rN = {r, rs} dan Nr = {r, r³s} berbeda. Latihan: Audit klaim penulisan (S₃/{()}) / ({(), (1 2)}/{()}) ≅ S₃/{(), (1 2)} dan tunjukkan bagian mana yang tidak sah.</p>
+  <p>Contoh terhitung: Audit dua klaim gagal pada G = D₄ (berorde 8): Kasus 1: N = {e, s} dan H = {e, r², s, r²s}. Di sini N ⊴ H dan H ⊴ D₄, namun rsr⁻¹ = r²s ∉ N (Bab 5E), sehingga D₄/N tidak ada dan Teorema Ketiga tidak berlaku. Kasus 2 (dengan N' = {e} ⊴ D₄ dan H' = {e, s} ≤ D₄): N' ⊴ D₄ sehingga D₄/N' ada, tetapi H' tidak normal di D₄ (rsr⁻¹ = r²s ∉ H'), sehingga D₄/H' tidak ada. Hasil akhir: Rantai {e} ⊴ {e, s} ≤ D₄ gagal karena H' tidak normal di D₄, dan {e, s} ⊴ {e, r², s, r²s} ⊴ D₄ gagal karena N tidak normal di D₄. Verifikasi: Pada kasus 1, indeks [D₄ : N] = 4, namun koset rN = {r, rs} dan Nr = {r, r³s} berbeda. Latihan: Audit klaim penulisan (S₃/{()}) / ({(), (1 2)}/{()}) ≅ S₃/{(), (1 2)} dan tunjukkan bagian mana yang tidak sah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 14 dengan audit syarat Teorema Ketiga; pembahasan aplikasi konkret homomorfisme pada permutasi dan matriks dimulai pada Bab 15.</p>
@@ -2468,7 +2468,7 @@
   <p>Untuk sebarang g, x, y ∈ G, jabarkan g[x, y]g⁻¹ = g(x⁻¹y⁻¹xy)g⁻¹ = (gx⁻¹g⁻¹)(gy⁻¹g⁻¹)(gxg⁻¹)(gyg⁻¹) = [gxg⁻¹, gyg⁻¹] ∈ [G, G]; karena pembangkit tetap di [G, G], seluruh produknya pun tetap di [G, G].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Buktikan bahwa untuk grup S₄ (berorde 24), subgrup komutator [S₄, S₄] normal dan tepat sama dengan A₄. Langkah 1: Hitung komutator dua transposisi dan siklus-3: [(1 2), (2 3)] = (1 2)(2 3)(1 2)(2 3) = (1 2 3) ∈ [S₄, S₄]. Karena konjugasi di S₄ menghasilkan seluruh siklus-3 (yang membangkitkan A₄), dan [S₄, S₄] ⊴ S₄, maka A₄ ≤ [S₄, S₄]. Langkah 2: Karena setiap komutator σ⁻¹τ⁻¹στ adalah permutasi genap (sgn = 1), [S₄, S₄] ≤ A₄. Hasil akhir: [S₄, S₄] = A₄ ⊴ S₄. Verifikasi: Konjugasi (1 4)[(1 2), (2 3)](1 4) = [(1 4)(1 2)(1 4), (1 4)(2 3)(1 4)] = [(2 4), (2 3)] = (2 4 3) ∈ A₄. Latihan: Buktikan bahwa jika φ : G → G adalah sebarang automorfisme, maka φ([G, G]) = [G, G].</p>
+  <p>Contoh terhitung: Buktikan bahwa untuk grup S₄ (berorde 24), subgrup komutator [S₄, S₄] normal dan tepat sama dengan A₄. Langkah 1: Hitung komutator dua transposisi dan siklus-3: [(1 2), (2 3)] = (1 2)(2 3)(1 2)(2 3) = (1 3 2) ∈ [S₄, S₄]. Karena konjugasi di S₄ menghasilkan seluruh siklus-3 (yang membangkitkan A₄), dan [S₄, S₄] ⊴ S₄, maka A₄ ≤ [S₄, S₄]. Langkah 2: Karena setiap komutator σ⁻¹τ⁻¹στ adalah permutasi genap (sgn = 1), [S₄, S₄] ≤ A₄. Hasil akhir: [S₄, S₄] = A₄ ⊴ S₄. Verifikasi: Konjugasi (1 4)[(1 2), (2 3)](1 4) = [(1 4)(1 2)(1 4), (1 4)(2 3)(1 4)] = [(2 4), (2 3)] = (2 4 3) ∈ A₄. Latihan: Buktikan bahwa jika φ : G → G adalah sebarang automorfisme, maka φ([G, G]) = [G, G].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membuktikan normalitas [G, G]; syarat perlu dan cukup agar G/N abelian dibuktikan pada subbab D.</p>
@@ -2498,7 +2498,7 @@
   <p>Tulis (aN)(bN) = (bN)(aN) ⇔ (aN)⁻¹(bN)⁻¹(aN)(bN) = N ⇔ [a, b]N = N ⇔ [a, b] ∈ N untuk semua a, b ∈ G ⇔ [G, G] ⊆ N.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: Tentukan subgrup normal N pada grup quaternion Q₈ = {±1, ±i, ±j, ±k} agar Q₈/N bersifat abelian. Langkah 1: Hitung [i, j] = i⁻¹j⁻¹ij = (−i)(−j)ij = (−k)ij = (−j)j = 1? Cek ulang: (−i)(−j) = ij = k, lalu k·i = j, dan j·j = −1! Jadi [i, j] = −1. Karena Q₈/{±1} berorde 4 (isomorfik V₄) bersifat abelian, maka [Q₈, Q₈] = {1, −1}. Langkah 2: Subgrup normal Q₈ adalah {1}, {±1}, ⟨i⟩, ⟨j⟩, ⟨k⟩, dan Q₈. Hanya {1} yang tidak memuat −1, sedangkan kelima subgrup normal lainnya memuat [Q₈, Q₈] = {1, −1}. Hasil akhir: Q₈/N abelian jika dan hanya jika N ≠ {1} (yakni {±1} ⊆ N). Verifikasi: Q₈/{1} ≅ Q₈ jelas non-abelian, sedangkan |Q₈/⟨i⟩| = 2 sehingga abelian. Latihan: Tunjukkan bahwa untuk A₄ (berorde 12), satu-satunya hasil bagi abelian sejati non-trivial adalah A₄/V₄ ≅ ℤ₃ dengan menghitung [A₄, A₄].</p>
+  <p>Contoh terhitung: Tentukan subgrup normal N pada grup quaternion Q₈ = {±1, ±i, ±j, ±k} agar Q₈/N bersifat abelian. Langkah 1: Hitung [i, j] = i⁻¹j⁻¹ij = (−i)(−j)ij = k·ij = j·j = −1, jadi [i, j] = −1. Karena Q₈/{±1} berorde 4 (isomorfik V₄) bersifat abelian, maka [Q₈, Q₈] = {1, −1}. Langkah 2: Subgrup normal Q₈ adalah {1}, {±1}, ⟨i⟩, ⟨j⟩, ⟨k⟩, dan Q₈. Hanya {1} yang tidak memuat −1, sedangkan kelima subgrup normal lainnya memuat [Q₈, Q₈] = {1, −1}. Hasil akhir: Q₈/N abelian jika dan hanya jika N ≠ {1} (yakni {±1} ⊆ N). Verifikasi: Q₈/{1} ≅ Q₈ jelas non-abelian, sedangkan |Q₈/⟨i⟩| = 2 sehingga abelian. Latihan: Tunjukkan bahwa untuk A₄ (berorde 12), satu-satunya hasil bagi abelian sejati non-trivial adalah A₄/V₄ ≅ ℤ₃ dengan menghitung [A₄, A₄].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas kondisi N agar G/N abelian; sifat universal pemfaktoran peta dari G ke sebarang grup abelian melalui G/[G, G] dibahas pada subbab E.</p>
