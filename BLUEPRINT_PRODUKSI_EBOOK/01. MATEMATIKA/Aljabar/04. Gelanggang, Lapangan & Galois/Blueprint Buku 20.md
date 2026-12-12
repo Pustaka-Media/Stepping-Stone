@@ -12,9 +12,9 @@
 <h4>Poin bahasan</h4>
 <p>• Kernel homomorfisme medan unital adalah {0}; • ideal F hanya {0} dan F; • gunakan φ(1_F) = 1_R ≠ 0_R.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Medan F dan E adalah gelanggang komutatif bersatuan 1 ≠ 0, dengan balikan perkalian bagi setiap elemen tak-nol. Pembenaman φ: F → E ialah homomorfisme unital (φ(1_F) = 1_E) yang injektif. ker(φ) = {a ∈ F : φ(a) = 0_E}.</p>
+<p>Medan F ialah gelanggang komutatif bersatuan 1_F ≠ 0_F dengan balikan perkalian bagi setiap elemen tak-nol; R ialah gelanggang komutatif bersatuan 1_R ≠ 0_R (khususnya medan target E). Homomorfisme unital φ: F → R memenuhi φ(1_F) = 1_R, dan disebut pembenaman jika φ injektif; ker(φ) = {a ∈ F : φ(a) = 0_R}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>(1) Verifikasi ker(φ) ideal F. (2) Ideal F hanya {0} dan F: jika a ∈ ker(φ), a ≠ 0, maka 1_F = a⋅a⁻¹ ∈ ker(φ). (3) Karena φ unital dan 1_E ≠ 0_E, 1_F ∉ ker(φ). (4) Jadi ker(φ) ≠ F, sehingga ker(φ) = {0} dan φ injektif.</p>
+<p>(1) Verifikasi ker(φ) ideal F. (2) Ideal F hanya {0} dan F: jika a ∈ ker(φ), a ≠ 0, maka 1_F = a⋅a⁻¹ ∈ ker(φ). (3) Karena φ unital dan 1_R ≠ 0_R, φ(1_F) = 1_R ≠ 0_R sehingga 1_F ∉ ker(φ). (4) Jadi ker(φ) ≠ F, memaksa ker(φ) = {0} dan φ otomatis injektif (pembenaman ke R maupun ke medan E).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Inklusi ι: ℚ → ℝ, ι(p/q) = p/q, memenuhi ι(1) = 1 ≠ 0; maka ker(ι) = {0} dan ι injektif. Peta nol ζ: ℚ → ℝ bukan unital karena ζ(1) = 0 ≠ 1. Latihan: Buktikan tak ada homomorfisme unital 𝔽₃ → 𝔽₅.</p>
 <h4>Batas Cakupan</h4>
@@ -54,7 +54,7 @@
 <h4>Poin bahasan</h4>
 <p>• Analisis kernel χ: ℤ → F, χ(n) = n⋅1_F; • buktikan char(F) = 0 atau prima p; • medan prima ialah ℚ untuk char 0 dan 𝔽_p untuk char p.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Medan prima F ialah submedan terkecil F, yakni irisan seluruh submedannya. Peta kanonik χ: ℤ → F didefinisikan χ(n) = n⋅1_F. Prototipenya ℚ dan 𝔽_p = ℤ/pℤ untuk p prima.</p>
+<p>Medan prima dari F ialah submedan terkecil di dalam F, yakni irisan seluruh submedan F. Peta kanonik χ: ℤ → F didefinisikan χ(n) = n⋅1_F. Prototipenya ℚ dan 𝔽_p = ℤ/pℤ untuk p prima.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Karena F tanpa pembagi nol, im(χ) ≅ ℤ/ker(χ) adalah daerah integral. (2) ker(χ) = mℤ untuk m ≥ 0. (3) Jika m = 0, maka ℤ ↪ F dan medan pecahannya Frac(ℤ) ≅ ℚ; jadi char(F) = 0. (4) Jika m &gt; 0, daerah integral ℤ/mℤ memaksa m = p prima; im(χ) ≅ 𝔽_p dan char(F) = p.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -884,7 +884,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Tentukan f(x) monik berderajat n dengan f(γ) = 0. (2) Tunjukkan F(γ) memuat E dengan [E : F] ≥ n. (3) Karena n = deg(f) ≥ deg(m_{γ,F}) = [F(γ) : F] ≥ [E : F] ≥ n, semua pertidaksamaan menjadi kesamaan. (4) Maka deg(m_{γ,F}) = n dan f taktereduksi atas F.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Buktikan x⁴ − 14x² + 9 taktereduksi atas ℚ. Untuk γ = √2 + √5, (γ² − 7)² = 40, sehingga γ⁴ − 14γ² + 9 = 0. Karena ℚ(γ) = ℚ(√2, √5) dan 10 bukan kuadrat rasional, [ℚ(γ) : ℚ] = 4. Jadi polinomial tersebut taktereduksi. Latihan: Buktikan x⁴ − 2x² + 9 taktereduksi atas ℚ dengan γ = √2 + i.</p>
+<p>Contoh: Buktikan x⁴ − 18x² + 25 taktereduksi atas ℚ. Untuk γ = √2 + √7, γ² = 9 + 2√14 sehingga (γ² − 9)² = 56 dan γ⁴ − 18γ² + 25 = 0. Karena ℚ(γ) = ℚ(√2, √7) serta 2, 7, 14 bukan kuadrat rasional, [ℚ(γ) : ℚ] = 4. Jadi polinomial tersebut taktereduksi. Latihan: Buktikan x⁴ − 2x² + 9 taktereduksi atas ℚ dengan γ = √2 + i.</p>
 <h4>Batas Cakupan</h4>
 <p>Menunjukkan teknik pembuktian ketaktereduksian berbasis teori medan; aplikasi lanjut pada polinomial siklotomik dan konstruksi poligon reguler dibahas pada Buku 22.</p>
 <h4>Keterkaitan</h4>
@@ -1299,7 +1299,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Jika f taktereduksi, gcd(f, f') = f ⇔ f ∣ f' ⇔ f' = 0, sebab deg(f') &lt; deg(f). (2) Koefisien x^{i−1} pada f' ialah (i mod p)⋅a_i. (3) Jika a_i ≠ 0, p ∣ i, jadi i = kp. (4) Maka f(x) = ∑_{k=0}^m a_{kp}(xᵖ)^k = g(xᵖ), dengan g(y) = ∑ a_{kp}y^k ∈ F[y]. (5) Sebaliknya f(x) = g(xᵖ) dengan deg(g) ≥ 1 memberi f'(x) = p⋅x^{p−1}g'(xᵖ) = 0, sehingga akarnya berulang.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Di F = 𝔽₃(t), f(x) = x⁶ + tx³ + t² punya f'(x) = 6x⁵ + 3tx² = 0. Tulis f(x) = g(x³), dengan g(y) = y² + ty + t². Untuk menguji apakah f tak-terpisahkan dan taktereduksi, periksa apakah t^{1/3} di 𝔽₃(t); tidak, sebagaimana dibahas di Bab 13. Latihan: Buktikan bahwa jika f(x) = g(xᵖ) di 𝔽_p[x], maka f tereduksi karena Frobenius surjektif: tulis a_{kp} = c_kᵖ sehingga g(xᵖ) = (∑ c_k x^k)ᵖ.</p>
+<p>Contoh: Di F = 𝔽₃(t), f(x) = x⁶ + tx³ + 2t² punya f'(x) = 6x⁵ + 3tx² = 0. Tulis f(x) = g(x³) dengan g(y) = y² + ty + 2t²; diskriminan g adalah Δ = t² − 8t² ≡ 2t² (mod 3), dan karena 2 bukan kuadrat di 𝔽₃, g taktereduksi di 𝔽₃(t)[y]. Latihan: Buktikan bahwa jika f(x) = g(xᵖ) di 𝔽_p[x], maka f tereduksi karena Frobenius surjektif: tulis a_{kp} = c_kᵖ sehingga g(xᵖ) = (∑ c_k x^k)ᵖ.</p>
 <h4>Batas Cakupan</h4>
 <p>Mengungkapkan bentuk eksak polinomial tak-terpisahkan pada karakteristik p; konstruksi eksplisit perluasan tak-terpisahkan atas 𝔽_p(t) dibahas penuh di Bab 13.</p>
 <h4>Keterkaitan</h4>
