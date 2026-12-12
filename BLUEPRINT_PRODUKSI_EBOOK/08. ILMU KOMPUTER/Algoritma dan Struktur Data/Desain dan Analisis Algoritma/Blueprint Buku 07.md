@@ -239,14 +239,14 @@
 </details>
 <details>
 <summary><h3>C. Reverse Pairs dan Kondisi Ketaksamaan Terbobot</h3></summary>
-<p><strong>Catatan:</strong> Memisahkan langkah penghitungan kondisi ketaksamaan A[i] &gt.</p>
+<p><strong>Catatan:</strong> Memisahkan langkah penghitungan kondisi ketaksamaan A[i] &gt; 2·A[j] dari langkah penggabungan terurut agar tetap berjalan dalam Θ(n log n).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu memecah fase Combine menjadi dua sapuan linear terpisah ketika kondisi hitung berbeda dari kondisi pengurutan.</p>
 <h4>Poin bahasan</h4><ul><li>Mengapa kondisi A[i] &gt; 2·A[j] tidak bisa digabung langsung ke loop perbandingan Merge.</li><li>Sapuan Two-Pointer linear pada L dan R yang sudah terurut sebelum Merge.</li><li>Penanganan bilangan negatif dan pencegahan integer overflow saat mengalikan 2·A[j].</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Reverse Pair adalah pasangan indeks (i, j) dengan i &lt; j dan A[i] &gt; 2·A[j]. Karena A[i] ≤ 2·A[j] tidak menjamin A[i] ≤ A[j], penghitungan harus dipisahkan dari pengurutan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Rekursi ke kiri dan kanan hingga keduanya terurut. 2) Sapuan hitung: set j = 0; untuk setiap i di L, majukan j selama j &lt; n₂ dan L[i] &gt; 2·R[j], lalu tambahkan j ke total. 3) Jalankan Merge standar lewat L[i] ≤ R[j] agar sub-larik tetap terurut untuk tingkat atas.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada A = [2, 4, 3, 5, 1]: paruh kiri [2, 4, 3] → terurut [2, 3, 4] (0 reverse pair), paruh kanan [5, 1] → terurut [1, 5] (5 &gt; 2·1 → 1 reverse pair). Pada penggabungan [2, 3, 4] dan [1, 5]: untuk 2 (2 ≤ 2·1 → +0), untuk 3 (3 &gt; 2·1 → j=1, +1), untuk 4 (4 &gt; 2·1 → +1). Total reverse pairs = 1 + 0 + 2 = 3, yaitu (5,1), (3,1), dan (4,1). Latihan: Lacak kasus dengan bilangan negatif [-5, -5] untuk membuktikan mengapa pengecekan harus memakai 64-bit integer.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada ketaksamaan linear monotonik A[i] &gt.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada ketaksamaan linear monotonik A[i] &gt; c·A[j] + d dengan c &gt; 0.</p>
 <h4>Keterkaitan</h4><p>Menggeneralisasi syarat 4.B menjadi ketaksamaan berbobot, lalu diterapkan ke Skyline 2D di 4.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3 &amp; §4; Laaksonen, Competitive Programmer's Handbook (2018) Bab 3 &amp; Bab 9.</p>
 <h4>Kesalahan umum</h4><p>Mencoba menghitung A[i] &gt; 2·A[j] sambil melakukan Merge dalam satu loop yang sama, hingga elemen R[j] yang berada di antara A[i]/2 dan A[i] terlewat atau terhitung ganda.</p>
 </details>
@@ -409,7 +409,7 @@
 <h4>Poin bahasan</h4><ul><li>Penghitungan grup yang mediannya ≥ x*: paling sedikit setengah dari ⌈n/5⌉ grup.</li><li>Setiap grup itu menyumbang minimal 3 elemen ≥ x* (kecuali grup x* dan grup sisa).</li><li>Bukti bahwa 1/5 + 7/10 = 9/10 &lt; 1 hingga total ukuran submasalah menyusut.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada matriks 5 × ⌈n/5⌉ yang diurutkan per kolom dan diurutkan lewat baris tengahnya (x*), kuadran kanan-bawah berisi elemen-elemen yang dijamin ≥ x*, sementara kuadran kiri-atas dijamin ≤ x*.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Banyak elemen ≥ x* minimal 3·(⌈(1/2)⌈n/5⌉⌉ - 2) ≥ 3n/10 - 6. 2) Oleh karena itu, sisi terbesar setelah partisi berukuran maksimal n - (3n/10 - 6) = 7n/10 + 6. 3) Relasi rekurensi: T(n) ≤ T(⌈n/5⌉) + T(7n/10 + 6) + c·n. 4) Karena (1/5) + (7/10) = 9/10 &lt; 1, substitusi T(n) ≤ a·n memberi T(n) ≤ 20c·n = Θ(n).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada n = 100 elemen (20 grup beranggota 5): separuh dari 20 grup adalah 10 grup; kurangi 2 grup (grup x* dan antisipasi sisa pada n tak habis dibagi 5) tersisa 8 grup × 3 = 24 elemen (atau tepat 10×3 - 6 = 24 untuk n=100 dengan grup utuh menjadi 10×3 - 2 = 28). Sisi terburuk hanya menyisakan ≤ 70 + 6 = 76 elemen. Dengan grup ukuran 3, proporsinya menjadi 1/3 + 2/3 = 1 yang gagal menyusutkan total kerja menjadi linear (menjadi O(n log n))! Latihan: Hitung jumlah koefisien total pada ukuran grup 7 dan periksa apakah kurang dari 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada n = 100 elemen (20 grup beranggota 5): separuh dari 20 grup adalah 10 grup; kurangi 2 grup (grup x* dan antisipasi sisa pada n tak habis dibagi 5) tersisa 8 grup × 3 = 24 elemen (atau tepat 10×3 - 6 = 24 untuk n=100 dengan grup utuh menjadi 9×3 + 1 = 28). Sisi terburuk hanya menyisakan ≤ 70 + 6 = 76 elemen. Dengan grup ukuran 3, proporsinya menjadi 1/3 + 2/3 = 1 yang gagal menyusutkan total kerja menjadi linear (menjadi O(n log n))! Latihan: Hitung jumlah koefisien total pada ukuran grup 7 dan periksa apakah kurang dari 1.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada bukti ukuran grup 5; analisis konstanta tepat pada batas bawah perbandingan (sekitar 2,95n) tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Membuktikan waktu Θ(n) terburuk BFPRT 6.C, mendasari seleksi berbobot dan k-terdekat di 6.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9.3; Erickson, Algorithms (2019) §1.8.</p>
 <h4>Kesalahan umum</h4><p>Lupa mengecualikan grup yang berisi x* dan grup terakhir yang mungkin beranggota kurang dari 5 elemen saat menghitung batas bawah 3n/10.</p>
@@ -646,7 +646,7 @@
 <h4>Poin bahasan</h4><ul><li>Brute force memeriksa seluruh n(n - 1)/2 pasangan dalam Θ(n²).</li><li>Masalah 1D mudah diselesaikan dalam Θ(n log n) hanya dengan mengurutkan dan cek tetangga bersebelahan.</li><li>Mengapa pada 2D, dua titik yang berdekatan di sumbu-x bisa terpisah jauh di sumbu-y (dan sebaliknya).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Diberikan himpunan P = {p₁, ..., p_n} di ℝ², masalah Closest Pair meminta pasangan titik berbeda (p_i, p_j) yang meminimalkan jarak Euclidean d(p_i, p_j) = √((x_i - x_j)² + (y_i - y_j)²).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Pada kasus 1D: urutkan x₁ ≤ ... ≤ x_n, lalu ambil min_{i} (x_{i+1} - x_i). 2) Pada kasus 2D: bisa terjadi n titik tersusun vertikal pada garis x = 0 dengan y = 1..n hingga jarak x mereka 0 semua, atau tersebar di sumbu x dan y hingga tidak ada satu urutan proyeksi 1D yang mempertahankan ketetanggaan.</p>
-<h4>Contoh &amp; latihan</h4><p>Diberikan 4 titik: A=(0, 100), B=(0, 200), C=(0, 300), D=(0,1, 100). Jika hanya diurutkan menurut x, urutannya A, B, C, D dengan jarak x antara A dan D bernilai 0,1, namun C dan D terpisah 2 indeks di larik meskipun A dan D adalah pasangan terdekat (d = 0,1). Pada kasus n titik di x = 0 yang diselingi titik di x = ε, dua titik terdekat di y bisa terpisah sejauh Ω(n) posisi pada proyeksi x. Latihan: Berikan contoh 6 titik di mana pasangan terdekatnya bukan tetangga bersebelahan baik pada urutan x maupun urutan y.</p>
+<h4>Contoh &amp; latihan</h4><p>Diberikan 4 titik: A=(0, 100), B=(0, 200), C=(0, 300), D=(0,1, 100). Jika hanya diurutkan menurut x, urutannya A, B, C, D dengan jarak x antara A dan D bernilai 0,1, namun A dan D terpisah 3 indeks di larik (melewati B dan C) meskipun A dan D adalah pasangan terdekat (d = 0,1). Pada kasus n titik di x = 0 yang diselingi titik di x = ε, dua titik terdekat di y bisa terpisah sejauh Ω(n) posisi pada proyeksi x. Latihan: Berikan contoh 6 titik di mana pasangan terdekatnya bukan tetangga bersebelahan baik pada urutan x maupun urutan y.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada metrik jarak Euclidean L₂ di bidang 2D.</p>
 <h4>Keterkaitan</h4><p>Memindahkan D&C dari aljabar Bab 9 ke geometri 2D, menunjukkan gagalnya proyeksi 1D ke 10.B. Sumber: Kleinberg &amp; Tardos, Algorithm Design (2005) §5.4; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §33.4.</p>
 <h4>Kesalahan umum</h4><p>Mencoba menghitung jarak tiap titik hanya ke k tetangga terdekat di urutan x (misal k = 2), yang mudah digagalkan ketika banyak titik memiliki koordinat x sama atau sangat berdekatan.</p>
@@ -698,7 +698,7 @@
 <h4>Poin bahasan</h4><ul><li>Pemisahan ruang dengan hiperplane x_d = c dan slab ketebalan 2δ.</li><li>Proyeksi titik di slab ke dimensi (d - 1) dan batas pengemasan kubus (δ/√d).</li><li>Pertumbuhan konstanta pembanding eksponensial terhadap d (curse of dimensionality).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada ruang ℝ^d, masalah Closest Pair membagi titik lewat hiperplane (d-1)-dimensi lalu mencari pasangan di slab selebar 2δ memakai rekursi pada dimensi d - 1 atau pengemasan sub-kubus sisi δ/√d.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Di ℝ³: sub-kubus bersisi δ/2 memiliki diagonal (δ/2)√3 ≈ 0,866δ &lt; δ, hingga tiap sub-kubus berisi maksimal 1 titik dan jumlah tetangga pembanding meningkat dari 7 (di 2D) menjadi sekitar 31–63 titik (atau dianalisis via proyeksi 2D berulang: T₃(n) = 2T₃(n/2) + O(n log n) = O(n log² n)).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada ruang 3D (d = 3) dengan kubus sisi δ/2: slab 2δ × δ × δ terbagi menjadi 4 × 2 × 2 = 16 kubus di sisi kiri dan 16 kubus di kanan (di atas z_i), hingga terbisa paling banyak 31 kandidat di atas z_i (atau ~15 titik dalam bola jarak δ). Namun untuk d = 20, jumlah sub-kubus sisi δ/√20 tumbuh eksponensial ~ (2√20)^20, membuat brute force O(d·n²) jauh lebih cepat daripada D&amp;C untuk n ≤ 10⁶! Latihan: Hitung diagonal sub-kubus sisi δ/2 di ruang 4D (d = 4) dan periksa apakah masih &lt; δ.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ruang 3D (d = 3) dengan kubus sisi δ/2: slab 2δ × δ × δ terbagi menjadi 4 × 2 × 2 = 16 kubus di sisi kiri dan 16 kubus di kanan (di atas z_i), hingga terdapat paling banyak 31 kandidat di atas z_i (atau ~15 titik dalam bola jarak δ). Namun untuk d = 20, jumlah sub-kubus sisi δ/√20 tumbuh eksponensial ~ (2√20)^20, membuat brute force O(d·n²) jauh lebih cepat daripada D&amp;C untuk n ≤ 10⁶! Latihan: Hitung diagonal sub-kubus sisi δ/2 di ruang 4D (d = 4) dan periksa apakah masih &lt; δ.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada dimensi d kecil dan tetap (d = 2 atau 3).</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 10 dengan perluasan 10.D ke dimensi tinggi, melanjutkan geometri ke Convex Hull Bab 11. Sumber: Bentley &amp; Shamos, Proceedings of the 8th STOC (1976) (Divide-and-Conquer in Multidimensional Space); Preparata &amp; Shamos, Computational Geometry (1985) §5.4.</p>
 <h4>Kesalahan umum</h4><p>Memakai pembagian sub-kubus sisi δ/2 pada dimensi d = 4 tanpa memeriksa diagonalnya: (δ/2)√4 = δ, yang berarti dua titik berjarak tepat δ di sudut berlawanan bisa berada di satu kubus!</p>
@@ -929,7 +929,7 @@
 </details>
 <details>
 <summary><h3>B. Teorema Unik Interpolasi Lagrange dan Biaya O(n²)</h3></summary>
-<p><strong>Catatan:</strong> Membuktikan ketunggalan polinomial interpolasi berderajat &lt.</p>
+<p><strong>Catatan:</strong> Membuktikan ketunggalan polinomial interpolasi berderajat &lt; n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menyusun polinomial interpolasi Lagrange dari n titik dan menjelaskan mengapa interpolasi titik sembarang belum cukup cepat untuk perkalian polinomial.</p>
 <h4>Poin bahasan</h4><ul><li>Teorema Ketunggalan: matriks Vandermonde V(x₀, ..., x_{n-1}) selalu tak-singular jika x_i berbeda.</li><li>Rumus Lagrange: A(x) = Σ_{k=0}^{n-1} y_k · Π_{j≠k} (x - x_j) / (x_k - x_j).</li><li>Biaya evaluasi titik sembarang Θ(n²) dan interpolasi Lagrange Θ(n²).</li></ul>
@@ -938,7 +938,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dari hasil C → {(0, 3), (1, 21), (2, 55)} pada subbab 14.A: L₀(x) = (x-1)(x-2)/((0-1)(0-2)) = (x²-3x+2)/2; L₁(x) = x(x-2)/((1-0)(1-2)) = -(x²-2x); L₂(x) = x(x-1)/2 = (x²-x)/2. Maka C(x) = 3·L₀ + 21·L₁ + 55·L₂ = (3/2 - 21 + 55/2)x² + (-9/2 + 42 - 55/2)x + 3 = 8x² + 10x + 3. Latihan: Hitung determinan matriks Vandermonde 3×3 untuk titik {0, 1, 2} guna membuktikan keterbalikan sistem persamaan linearnya.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada metode interpolasi eksak pada titik umum.</p>
 <h4>Keterkaitan</h4><p>Membuktikan keunikan interpolasi 14.A berbiaya O(n²), yang perkaliannya menjadi konvolusi di 14.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.1; Burden &amp; Faires, Numerical Analysis Ed. 10 (2015) §3.1.</p>
-<h4>Kesalahan umum</h4><p>Memakai titik evaluasi sembarang (seperti x = 0, 1, 2, ..., n-1) dalam skema perkalian polinomial dengan harapan menbisa O(n log n), padahal konversi koefisien ↔ point-value pada titik umum tetap Θ(n²).</p>
+<h4>Kesalahan umum</h4><p>Memakai titik evaluasi sembarang (seperti x = 0, 1, 2, ..., n-1) dalam skema perkalian polinomial dengan harapan mendapat O(n log n), padahal konversi koefisien ↔ point-value pada titik umum tetap Θ(n²).</p>
 </details>
 <details>
 <summary><h3>C. Konvolusi Diskret untuk Perkalian Polinomial dan Sinyal</h3></summary>
@@ -1054,7 +1054,7 @@
 <p><strong>Catatan:</strong> Menurunkan algoritma FFT Cooley-Tukey rekursif dan iteratif in-place dengan permutasi bit-reversal serta menerapkannya pada perkalian bilangan bulat asimtotik cepat.</p>
 <details>
 <summary><h3>A. Dekomposisi Koefisien Genap-Ganjil (Decimation-in-Time) Cooley-Tukey</h3></summary>
-<p><strong>Catatan:</strong> Memecah polinomial A(x) berderajat &lt.</p>
+<p><strong>Catatan:</strong> Memecah polinomial A(x) berderajat &lt; n (n = 2^k) menjadi polinomial berindeks genap A^[0] dan berindeks ganjil A^[1] guna memotong evaluasi menjadi separuh.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mampu menuliskan dekomposisi rekursif Cooley-Tukey FFT dan membuktikan kompleksitas Θ(n log n).</p>
 <h4>Poin bahasan</h4><ul><li>Pemisahan A(x) = A^[0](x²) + x · A^[1](x²).</li><li>Evaluasi serentak untuk y_k dan y_{k + n/2} dari nilai A^[0](ω_{n/2}^k) dan A^[1](ω_{n/2}^k).</li><li>Rekurensi T(n) = 2T(n/2) + Θ(n) = Θ(n log n).</li></ul>
@@ -1072,7 +1072,7 @@
 <h4>Tujuan</h4><p>Mampu menghitung jumlah tepat operasi butterfly pada tiap tahap FFT dan menjelaskan ketergantungan datanya.</p>
 <h4>Poin bahasan</h4><ul><li>Diagram butterfly: masukan (u, t = ω·v) menghasilkan keluaran (u + t, u - t).</li><li>Jumlah tahap = log₂ n; setiap tahap mengeksekusi n/2 operasi butterfly.</li><li>Total perkalian kompleks = (n/2)·log₂ n (misal untuk n = 1.024 hanya 5.120 kali vs 1.048.576 pada DFT matriks).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Operasi Butterfly adalah unit komputasi dasar FFT yang mengambil dua bilangan kompleks A[k] dan A[k + m/2], mengalikan yang kedua dengan faktor twiddle ω, lalu menimpa pasangan itu in-place dengan A[k] + ω·A[k+m/2] dan A[k] - ω·A[k+m/2].</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Misalkan u = A[k + j] dan t = ω · A[k + j + m/2]. 2) A[k + j] = u + t. 3) A[k + j + m/2] = u - t. 4) Pada ukuran n = 2^s, terbisa s tahap dengan tiap n/2 butterfly, hingga total tepat (n/2)·log₂ n perkalian kompleks dan n·log₂ n penjumlahan kompleks.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Misalkan u = A[k + j] dan t = ω · A[k + j + m/2]. 2) A[k + j] = u + t. 3) A[k + j + m/2] = u - t. 4) Pada ukuran n = 2^s, terdapat s tahap dengan tiap n/2 butterfly, hingga total tepat (n/2)·log₂ n perkalian kompleks dan n·log₂ n penjumlahan kompleks.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada n = 8 (3 tahap): setiap tahap menjalankan 8/2 = 4 butterfly (total 12 butterfly = 12 perkalian kompleks dan 24 penjumlahan kompleks). Pada DFT matriks naif untuk n = 8, dibutuhkan 8² = 64 perkalian dan 56 penjumlahan. Untuk n = 2²⁰ = 1.048.576, DFT matriks butuh ~1,1·10¹² operasi sementara FFT hanya butuh ~10,5·10⁶ perkalian kompleks (percepatan lebih dari 100.000×!). Latihan: Gambar diagram aliran sinyal butterfly 3 tahap untuk n = 8 dan lacak jalur data dari a₅ ke y₃.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada butterfly Radix-2 Decimation-in-Time.</p>
 <h4>Keterkaitan</h4><p>Mengurangi rekursi 16.A ke Θ(n log n) via butterfly, yang pengaksesannya diratakan bit-reversal 16.C. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §30.3; Oppenheim &amp; Schafer, Discrete-Time Signal Processing Ed. 3 (2009) §9.3.</p>
@@ -1171,7 +1171,7 @@
 <h4>Contoh &amp; latihan</h4><p>Sinyal audio disampel pada f_s = 8.000 Hz selama 1 detik (N = 8.192 setelah zero-padding). Resolusi tiap bin frekuensi ialah 8.000 / 8.192 ≈ 0,977 Hz. Untuk membuang dengungan listrik 60 Hz dan derau di atas 1.000 Hz, seluruh bin dengan k &gt; 1.024 (dan simetri N - k) dinolkan sebelum IFFT. Untuk sinyal panjang 1 juta sampel dan kernel filter 10.000 ketukan, metode overlap-add FFT ribuan kali lebih cepat dari konvolusi langsung 10¹⁰ operasi! Latihan: Hitung bin frekuensi yang memuat komponen 440 Hz pada f_s = 44.100 Hz dan N = 4.096.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada prinsip algoritmik FFT untuk DSP.</p>
 <h4>Keterkaitan</h4><p>Mengontraskan konvolusi eksak 17.C dengan aplikasi DSP sinyal kontinu, sebelum Ring-LWE di 17.E. Sumber: Oppenheim &amp; Schafer, Discrete-Time Signal Proc. Ed. 3 (2009) §8.7 &amp; §9.1; Press dkk., Numerical Recipes Ed. 3 (2007) §13.1.</p>
-<h4>Kesalahan umum</h4><p>Mengnolkan hanya bin k &gt; k_cutoff pada separuh awal [0..N/2] tanpa mengnolkan bin frekuensi negatif yang bersesuaian [N - k_cutoff..N-1], yang merusak sifat riil sinyal keluaran IFFT.</p>
+<h4>Kesalahan umum</h4><p>Menolkan hanya bin k &gt; k_cutoff pada separuh awal [0..N/2] tanpa menolkan bin frekuensi negatif yang bersesuaian [N - k_cutoff..N-1], yang merusak sifat riil sinyal keluaran IFFT.</p>
 </details>
 <details>
 <summary><h3>E. Kriptografi Berbasis Kisi (Ring-LWE) dan Peran NTT</h3></summary>
@@ -1201,7 +1201,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada Merge Sort paralel dengan fungsi Merge sekuensial: T₁(n) = 2T₁(n/2) + Θ(n) = Θ(n log n). Namun karena Merge sekuensial memiliki Span Θ(n), maka T_∞(n) = T_∞(n/2) + Θ(n) = Θ(n)! Paralelismenya hanya T₁ / T_∞ = Θ(log n): meskipun diberi 1.000 CPU, Merge Sort ini maksimal hanya bisa dipercepat ~log₂ n kali karena bottleneck tahap Merge terakhir! Latihan: Hitung Work dan Span untuk penjumlahan elemen larik berukuran n memakai pohon biner paralel.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada model DAG Fork-Join abstrak (Cilk/OpenMP/TBB).</p>
 <h4>Keterkaitan</h4><p>Memformalkan model paralel Fork-Join (Work/Span) sebagai kerangka analisis P-MergeSort di 18.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §26.1 (Multithreaded Algorithms); Blelloch, ACM Computing Surveys (1996).</p>
-<h4>Kesalahan umum</h4><p>Memparalelkan panggilan rekursif Merge Sort namun tetap menjalankan prosedur `Merge` sekuensial, lalu mengira program akan menbisa speedup P× di P core CPU.</p>
+<h4>Kesalahan umum</h4><p>Memparalelkan panggilan rekursif Merge Sort namun tetap menjalankan prosedur `Merge` sekuensial, lalu mengira program akan mendapat speedup P× di P core CPU.</p>
 </details>
 <details>
 <summary><h3>B. Parallel Merge Sort dan Parallel Merge (P-Merge) dengan Span O(log² n)</h3></summary>
