@@ -49,7 +49,7 @@
 <li>Pembagian membran ganda kloroplas (membran luar permeabel porin, membran dalam selektif dengan transporter khusus, serta sistem membran tilakoid internal).</li>
 <li>Diferensiasi grana tilakoid (kaya PSII dan LHCII) vs lamela stroma (kaya PSI dan ATP sintase) untuk mencegah tumpahan eksiton berlebih.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 1, Tabel 1.1 & Bab 2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Kloroplas menempati sekitar 16% volume sel mesofil daun; gradien proton melintasi membran tilakoid Delta pH = pH_stroma - pH_lumen.</p>
@@ -67,7 +67,7 @@
 </details>
 <details>
 <summary><h3>C. Kopling energi antara reaksi terang dan siklus Calvin</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan kopling energi antara reaksi terang dan siklus calvin.</p>
+<p><strong>Catatan:</strong> Pemeriksaan kopling energi antara reaksi terang dan siklus Calvin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung laju pasokan ATP dan NADPH dari reaksi terang agar seimbang dengan laju konsumsi fiksasi karbon di stroma.</p>
@@ -102,7 +102,7 @@
 <ul>
 <li>Pembatasan spektrum: hanya radiasi aktif fotosintetik (PAR, 400–700 nm, sekitar 45%–49% energi matahari total) yang dapat diserap pigmen daun.</li>
 <li>Kehilangan tambahan akibat refleksi/transmisi daun (~10%), relaksasi eksiton foton biru ke tingkat 680 nm, serta kehilangan konversi reaksi terang ke gula.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9 & Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9 & Bab 11.</li>
 <li>Pelengkap: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -160,7 +160,7 @@
 <ul>
 <li>Rentang PAR 400–700 nm; mengapa cahaya inframerah di atas 700 nm (di bawah 1,77 eV) tidak cukup kuat menggerakkan fotokimia pemecahan air.</li>
 <li>Konversi satuan iradiansi foton (mikromol foton/(m^2.s)) terhadap energi radiasi (W/m^2).</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 2, §2.1–2.2.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -206,7 +206,7 @@
 </details>
 <details>
 <summary><h3>C. Transfer energi eksiton resonansi Förster (FRET) dalam kompleks antena</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan transfer energi eksiton resonansi förster (fret) dalam kompleks antena.</p>
+<p><strong>Catatan:</strong> Pemeriksaan transfer energi eksiton resonansi Förster (FRET) dalam kompleks antena.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme pemindahan energi eksitasi tanpa transfer elektron dari pigmen antena menuju pusat reaksi.</p>
@@ -225,7 +225,7 @@
 </ol>
 <h4>Contoh &amp; latihan</h4>
 <p><strong>Contoh:</strong> Dua molekul klorofil dalam kompleks LHCII berjarak r = 1,2 nm dengan R_0 = 5,5 nm. Rasio (1,2 / 5,5)^6 = (0,2182)^6 = 0,000108, sehingga E_FRET = 1 / (1 + 0,000108) = 0,9999 (efisiensi 99,99%) (jawab: 99,99%).</p>
-<p><strong>Latihan:</strong> Jika terjadi pembengkakan membran yang menjauhkan pasangan donor-akseptor menjadi r = 4,0 nm dengan R_0 = 5,5 nm, hitung efisiensi transfer energi E_FRET yang baru (jawab: 86,4%).</p>
+<p><strong>Latihan:</strong> Jika terjadi pembengkakan membran yang menjauhkan pasangan donor-akseptor menjadi r = 4,0 nm dengan R_0 = 5,5 nm, hitung efisiensi transfer energi E_FRET yang baru (jawab: 87,1%).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas koherensi kuantum eksiton pada suhu kriogenik.</p>
 <h4>Keterkaitan</h4>
@@ -241,7 +241,7 @@
 <ul>
 <li>Empat jalur peluruhan keadaan singlet pertama (S1): fotokimia (k_P), fluoresensi (k_F), disipasi panas/NPQ (k_D), dan lintasan antarsistem ke keadaan triplet (k_T).</li>
 <li>Prinsip dasar mengapa fluoresensi klorofil meningkat saat pusat reaksi tertutup atau dihambat oleh herbisida.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 2, §2.2.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -260,7 +260,7 @@
 </details>
 <details>
 <summary><h3>E. Transisi keadaan (state transitions) LHCII antara PSII dan PSI</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan transisi keadaan (state transitions) lhcii antara psii dan psi.</p>
+<p><strong>Catatan:</strong> Pemeriksaan transisi keadaan (state transitions) LHCII antara PSII dan PSI.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme fosforilasi reversibel LHCII untuk menyeimbangkan distribusi energi cahaya antara PSII dan PSI.</p>
@@ -291,7 +291,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas struktur pusat reaksi P680, transfer elektron ke plastokuinon, siklus Kok keadaan S pada gugus Mn4CaO5, stoikiometri pelepasan oksigen dan proton, serta siklus perbaikan D1.</p>
 <details>
 <summary><h3>A. Arsitektur pusat reaksi P680/D1-D2 dan potensial redoks ekstrem P680+</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan arsitektur pusat reaksi p680/d1-d2 dan potensial redoks ekstrem p680+.</p>
+<p><strong>Catatan:</strong> Pemeriksaan arsitektur pusat reaksi p680/D1-d2 dan potensial redoks ekstrem p680+.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan susunan kofaktor redoks pada heterodimer D1-D2 PSII dan alasan P680+ mampu mengoksidasi air.</p>
@@ -318,7 +318,7 @@
 </details>
 <details>
 <summary><h3>B. Siklus dua elektron plastokuinon dan gerbang Q_B pada PSII</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan siklus dua elektron plastokuinon dan gerbang q_b pada psii.</p>
+<p><strong>Catatan:</strong> Pemeriksaan siklus dua elektron plastokuinon dan gerbang q_b pada PSII.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu melacak reduksi bertahap plastokuinon QB menjadi plastokuinol (PQH2) melalui dua kilatan foton berurutan.</p>
@@ -327,7 +327,7 @@
 <li>Mekanisme gerbang dua elektron: elektron pertama membentuk semikuinon stabil QB.-; elektron kedua + pengambilan 2 proton dari stroma membentuk PQH2 yang berdifusi keluar.</li>
 <li>Persaingan pengikatan herbisida urea/triazin (seperti DCMU dan atrazin) pada kantong pengikatan QB.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 3, §3.3.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pembentukan 1 molekul PQH2 mengonsumsi 2 elektron dari P680 dan 2 H+ dari stroma, yang menurunkan konsentrasi proton stroma (berkontribusi pada alkalinitas stroma).</p>
@@ -345,7 +345,7 @@
 </details>
 <details>
 <summary><h3>C. Siklus Kok keadaan S pada gugus mangan-kalsium-oksida (OEC)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan siklus kok keadaan s pada gugus mangan-kalsium-oksida (oec).</p>
+<p><strong>Catatan:</strong> Pemeriksaan siklus Kok keadaan s pada gugus mangan-kalsium-oksida (OEC).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan penyimpanan empat muatan oksidatif bertahap pada kompleks pemecah air (OEC) melalui siklus lima keadaan S.</p>
@@ -381,7 +381,7 @@
 <li>Reaksi bersih pemecahan air: 2 H2O menghasilkan O2 + 4 H+_lumen + 4 e- (rasio 1 H+_lumen per 1 elektron, atau 4 H+ per 1 O2).</li>
 <li>Pola pelepasan proton bertahap pada transisi S (umumnya pola 1 : 0 : 1 : 2 pada transisi S0→S1→S2→S3→S4→S0) untuk menjaga netralitas muatan gugus Mn4CaO5.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 3, §3.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Oksidasi 2 mol H2O melepaskan 1 mol O2, 4 mol elektron menuju P680+, dan 4 mol H+ ke dalam lumen (menurunkan pH lumen).</p>
@@ -399,7 +399,7 @@
 </details>
 <details>
 <summary><h3>E. Fotoinhibisi PSII dan siklus perbaikan subunit D1</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan fotoinhibisi psii dan siklus perbaikan subunit d1.</p>
+<p><strong>Catatan:</strong> Pemeriksaan fotoinhibisi PSII dan siklus perbaikan subunit D1.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu mengevaluasi keseimbangan antara laju kerusakan subunit D1 oleh cahaya berlebih dan laju perbaikan enzimatik di membran tilakoid.</p>
@@ -408,7 +408,7 @@
 <li>Kerentanan unik protein D1 terhadap radikal oksigen singlet dan kation P680+ yang menyebabkan inaktivasi berkala setiap 30–60 menit pada cahaya terik.</li>
 <li>Tahapan siklus perbaikan PSII: fosforilasi dan migrasi ke lamela stroma, proteolisis D1 rusak oleh protease FtsH/Deg, serta sintesis dan penyisipan de novo D1 oleh ribosom kloroplas.</li>
 <li>Primer: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9 & Bab 11.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9 & Bab 11.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Fraksi PSII aktif pada keadaan tunak memenuhi F_aktif = k_perbaikan / (k_rusak + k_perbaikan); fotoinhibisi bersih terjadi bila k_rusak melampaui k_perbaikan (misal saat suhu dingin atau hambatan sintesis protein).</p>
@@ -493,7 +493,7 @@
 <li>Siklus dua putaran di situs Qo dan Qi: oksidasi 2 PQH2 di Qo melepaskan 4 H+ ke lumen, mereduksi 2 plastosianin, dan meregenerasi 1 PQH2 di Qi dengan mengambil 2 H+ dari stroma.</li>
 <li>Hasil bersih Siklus Q: 1 PQH2 + 2 PC(Cu2+) + 2 H+_stroma menjadi 1 PQ + 2 PC(Cu+) + 4 H+_lumen (rasio 2 H+_lumen per 1 elektron, atau 4 H+ per 2e-).</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Total translokasi proton melintasi membran tilakoid per 4 elektron aliran linear (1 O2) = 4 H+ (dari OEC di PSII) + 8 H+ (dari Siklus Q di sitokrom b6f) = 12 H+_lumen (3 H+ per elektron).</p>
@@ -546,7 +546,7 @@
 <ul>
 <li>Oksidasi PQH2 di situs Qo melepaskan 2 H+ ke lumen, sehingga akumulasi H+ lumen yang tinggi secara termodinamika dan kinetika memperlambat pelepasan proton tersebut.</li>
 <li>Fungsi protektif kontrol fotosintesis: mencegah reduksi berlebih (over-reduction) di sisi akseptor PSI agar tidak terbentuk radikal superoksida saat ATP sintase melambat.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 <li>Pelengkap: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -596,7 +596,7 @@
 </details>
 <details>
 <summary><h3>B. Rantai akseptor elektron internal PSI: A0, A1 (filokuinon), dan gugus F_X, F_A, F_B</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan rantai akseptor elektron internal psi: a0, a1 (filokuinon), dan gugus f_x, f_a, f_b.</p>
+<p><strong>Catatan:</strong> Pemeriksaan rantai akseptor elektron internal PSI: a0, a1 (filokuinon), dan gugus f_x, f_a, f_b.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu melacak urutan pembawa elektron dari A0 menembus membran tilakoid menuju gugus besi-sulfur sisi stroma.</p>
@@ -623,7 +623,7 @@
 </details>
 <details>
 <summary><h3>C. Reduksi ferredoksin (Fd) sebagai pembawa elektron larut stroma</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan reduksi ferredoksin (fd) sebagai pembawa elektron larut stroma.</p>
+<p><strong>Catatan:</strong> Pemeriksaan reduksi ferredoksin (Fd) sebagai pembawa elektron larut stroma.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan sifat ferredoksin [2Fe-2S] dan mekanisme dok elektrostatik dengan subunit PsaD/PsaE pada PSI.</p>
@@ -632,7 +632,7 @@
 <li>Ferredoksin (Fd) sebagai protein kecil 11 kDa pembawa 1 elektron dengan pusat [2Fe-2S] berpotensial standar -0,43 V.</li>
 <li>Pengikatan sementara Fd pada kantong bermuatan positif PsaD/PsaE PSI sebelum berdifusi membawa elektron ke enzim penerima di stroma.</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Setiap molekul ferredoksin hanya membawa 1 elektron (Fd_ox + e- menjadi Fd_red); untuk membentuk 1 molekul NADPH diperlukan 2 molekul Fd_red.</p>
@@ -650,7 +650,7 @@
 </details>
 <details>
 <summary><h3>D. Mekanisme enzim ferredoksin-NADP+ reduktase (FNR) menghasilkan NADPH</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan mekanisme enzim ferredoksin-nadp+ reduktase (fnr) menghasilkan nadph.</p>
+<p><strong>Catatan:</strong> Pemeriksaan mekanisme enzim ferredoksin-nadp+ reduktase (FNR) menghasilkan NADPH.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan bagaimana flavoprotein FNR mengubah dua transfer satu-elektron dari Fd menjadi transfer hidrida dua-elektron ke NADP+.</p>
@@ -717,7 +717,7 @@
 <li>Diagram Skema Z Hill-Bendall: dua lonjakan energi ke atas (P680 → P680* dan P700 → P700*) yang dihubungkan rantai penurunan potensial termodinamika.</li>
 <li>Selisih potensial antara pasangan O2/H2O (+0,82 V) dan NADP+/NADPH (-0,32 V) sebesar -1,14 V yang harus ditembus oleh kerja tandem PSII dan PSI.</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk memindahkan 2 elektron dari H2O ke NADP+ (Delta E0' = -1,14 V), perubahan energi bebas kimia yang dibutuhkan ialah Delta G0' = -2 * 96,485 * (-1,14) = +220,0 kJ/mol NADPH.</p>
@@ -743,7 +743,7 @@
 <ul>
 <li>Alasan teoretis 8 foton per O2: 4 elektron harus dieksitasi dua kali (4 di PSII + 4 di PSI = 8 foton).</li>
 <li>Penyebab kenaikan kebutuhan kuantum aktual menjadi 9–12 foton/CO2: kebutuhan 14 H+ untuk 3 ATP, aliran elektron siklik, fotorespirasi, serta serapan pigmen non-fotosintetik.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 3 & Bab 4.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -762,7 +762,7 @@
 </details>
 <details>
 <summary><h3>C. Aliran elektron siklik PSI: jalur PGR5/PGRL1 dan kompleks NDH</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan aliran elektron siklik psi: jalur pgr5/pgrl1 dan kompleks ndh.</p>
+<p><strong>Catatan:</strong> Pemeriksaan aliran elektron siklik PSI: jalur PGR5/PGRL1 dan kompleks NDH.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung fraksi aliran elektron siklik yang diperlukan untuk menyesuaikan rasio produksi ATP/NADPH sesuai kebutuhan stroma.</p>
@@ -780,7 +780,7 @@
 <li>Tentukan jumlah proton linear per NADPH (6 H+ untuk 2e-) dan kebutuhan proton untuk 3 ATP pada rasio 14/3 H+/ATP (= 14 H+).</li><li>Hitung defisit proton per 2 mol NADPH (= 28 - 24 = 4 H+ jika butuh 6 ATP, atau 14 - 12 = 2 H+ per 1 NADPH).</li><li>Hitung jumlah elektron siklik jalur PGR5 (2 H+/e-) yang diperlukan untuk menutup defisit proton tersebut.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Untuk 1 mol NADPH (3 ATP dibutuhkan = 3 * 14/3 = 14 mol H+), aliran linear (2e-) memasok 2 * 3 = 6 mol H+... koreksi untuk 2 mol NADPH (3 ATP + 2 NADPH per 1 CO2): kebutuhan proton = 3 * 4,67 = 14,0 mol H+. Aliran linear menghasilkan 2 mol NADPH (4 mol e-) yang hanya memompa 4 * 3 = 12,0 mol H+, sehingga defisit = 2,0 mol H+. Lewat jalur siklik PGR5 (2 H+/e-), dibutuhkan 2,0 / 2 = 1,0 mol e- siklik per 4 mol e- linear (20% dari total elektron PSI) (jawab: defisit 2,0 mol H+; 1,0 mol e- siklik atau 20% aliran PSI).</p>
+<p><strong>Contoh:</strong> Untuk memfiksasi 1 mol CO<sub>2</sub> di siklus Calvin (butuh 3 ATP dan 2 NADPH), kebutuhan proton adalah 3 × 14/3 = 14,0 mol H<sup>+</sup>. Aliran linear menghasilkan 2 mol NADPH (4 mol e<sup>−</sup>) yang memompa 4 × 3 = 12,0 mol H<sup>+</sup>, sehingga defisit = 2,0 mol H<sup>+</sup>. Lewat jalur siklik PGR5 (2 H<sup>+</sup>/e<sup>−</sup>), dibutuhkan 2,0 / 2 = 1,0 mol e<sup>−</sup> siklik per 4 mol e<sup>−</sup> linear (20% dari total elektron PSI).</p>
 <p><strong>Latihan:</strong> Jika tumbuhan C4 membutuhkan 5 ATP dan 2 NADPH per CO2 (butuh 5 * 4,67 = 23,33 mol H+, linear 4e- hanya memasok 12 mol H+), hitung defisit proton dan jumlah mol elektron siklik jalur PGR5 (2 H+/e-) per CO2 (jawab: defisit 11,33 mol H+; 5,67 mol e- siklik).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme perakitan supramolekuler PSI-NDH secara kriomikroskopi elektron.</p>
@@ -789,7 +789,7 @@
 </details>
 <details>
 <summary><h3>D. Aliran elektron pseudosiklik (reaksi Mehler dan siklus air-air)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan aliran elektron pseudosiklik (reaksi mehler dan siklus air-air).</p>
+<p><strong>Catatan:</strong> Pemeriksaan aliran elektron pseudosiklik (reaksi Mehler dan siklus air-air).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan peran siklus air-air dalam membuang kelebihan elektron pada PSI sambil tetap membentuk gradien proton tilakoid.</p>
@@ -798,7 +798,7 @@
 <li>Reduksi O2 oleh PSI/Fd menjadi superoksida (O2.-), dismutasi oleh SOD menjadi H2O2, dan reduksi oleh askorbat peroksidase (APX) kembali menjadi H2O.</li>
 <li>Hasil bersih reaksi Mehler-peroksidase (siklus air-air): 0 O2 bersih, 0 NADPH bersih, tetapi tetap menggerakkan OEC + sitokrom b6f memompa 3 H+ per elektron untuk sintesis ATP dan pemicuan NPQ.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 3 & Bab 4.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada siklus air-air, setiap 4 elektron yang berasal dari 2 H2O di PSII mereduksi 1 O2 di PSI kembali menjadi 2 H2O, sembari mentranslokasikan 12 H+ ke lumen.</p>
@@ -825,7 +825,7 @@
 <li>Pemicuan oleh pH lumen rendah (di bawah 5,8): protonasi residu glutamat pada protein sensor PsbS dan aktivasi enzim violaxanthin de-epoxidase (VDE) membentuk anteraxanthin lalu zeaxanthin.</li>
 <li>Pembalikan pada cahaya rendah oleh zeaxanthin epoxidase (ZE) di sisi stroma menggunakan NADPH dan O2.</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Indeks keadaan epoksidasi kolam xantofil EPS = (V + 0,5*A) / (V + A + Z), dengan V violaxanthin, A anteraxanthin, dan Z zeaxanthin; penurunan EPS berkorelasi langsung dengan peningkatan disipasi panas qE.</p>
@@ -847,7 +847,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas gaya gerak proton tilakoid yang didominasi Delta pH, struktur CFoCF1 dan cincin c14, stoikiometri 4,67 H+/ATP, aktivasi redoks tioredoksin, serta efek uncoupler.</p>
 <details>
 <summary><h3>A. Gaya gerak proton (Delta p) tilakoid dan dominasi Delta pH dibanding Delta psi</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan gaya gerak proton (delta p) tilakoid dan dominasi delta ph dibanding delta psi.</p>
+<p><strong>Catatan:</strong> Pemeriksaan gaya gerak proton (delta p) tilakoid dan dominasi delta ph dibanding delta PSI.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung gaya gerak proton (pmf) membran tilakoid serta menjelaskan mengapa komponen listrik (Delta psi) hampir dinetralkan oleh pergerakan ion lawan.</p>
@@ -883,7 +883,7 @@
 <li>Arsitektur CFo (subunit a, b, b', dan cincin 14 subunit c di membran tilakoid) serta kepala katalitik CF1 (alpha3, beta3, gamma, delta, epsilon) menghadap stroma.</li>
 <li>Satu putaran penuh 360 derajat cincin c14 mentranslokasikan 14 proton dari lumen ke stroma dan memutar tangkai gamma untuk menghasilkan tepat 3 molekul ATP pada tiga situs beta.</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.3.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Berbeda dari mitokondria mamalia (cincin c8 → 2,67 H+/ATP) atau ragi (c10 → 3,33 H+/ATP), kloroplas memiliki cincin c14 sehingga rasio mekanik wajibnya ialah 14 / 3 = 4,67 H+ per ATP.</p>
@@ -901,7 +901,7 @@
 </details>
 <details>
 <summary><h3>C. Stoikiometri H+/ATP terhadap rasio kebutuhan siklus Calvin (3 ATP : 2 NADPH)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan stoikiometri h+/atp terhadap rasio kebutuhan siklus calvin (3 atp : 2 nadph).</p>
+<p><strong>Catatan:</strong> Pemeriksaan stoikiometri h+/ATP terhadap rasio kebutuhan siklus Calvin (3 ATP : 2 NADPH).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung secara tepat berapa ATP yang dihasilkan aliran elektron linear murni dan mengapa terdapat kesenjangan ATP untuk siklus Calvin.</p>
@@ -928,7 +928,7 @@
 </details>
 <details>
 <summary><h3>D. Aktivasi redoks tioredoksin pada subunit gamma CF1 ATP sintase</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan aktivasi redoks tioredoksin pada subunit gamma cf1 atp sintase.</p>
+<p><strong>Catatan:</strong> Pemeriksaan aktivasi redoks tioredoksin pada subunit gamma cf1 ATP sintase.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme penghentian hidrolisis ATP sia-sia di malam hari melalui oksidasi jembatan disulfida pada CF1.</p>
@@ -964,7 +964,7 @@
 <li>Mekanisme pemutus rangkai (uncoupler): ionofor proton atau basa lemah (NH3) membocorkan gradien proton Delta p sehingga sintesis ATP berhenti total, tetapi transpor elektron justru meningkat karena hilangnya kontrol fotosintesis.</li>
 <li>Mekanisme penghambat saluran CFo (venturisidin/DCCD) atau CF1 (tentoksin): menghambat sintesis ATP sekaligus menghambat transpor elektron akibat penumpukan H+ di lumen.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 4, §4.1.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 9.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Rasio kontrol fotosintesis R_kontrol = Laju_elektron_uncoupled / Laju_elektron_basal; pada membran tilakoid utuh tanpa ADP, penambahan NH4Cl menaikkan laju pelepasan O2 sebesar 2–4 kali lipat.</p>
@@ -986,7 +986,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas struktur heksadekamer RuBisCO, aktivasi karbamilasi oleh CO2 pengaktif dan RuBisCO aktivase, mekanisme karboksilasi RuBP, reaksi oksigenase kompetitif, serta spesifisitas S_c/o.</p>
 <details>
 <summary><h3>A. Struktur heksadekamer L8S8 RuBisCO dan kelimpahannya di daun</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan struktur heksadekamer l8s8 rubisco dan kelimpahannya di daun.</p>
+<p><strong>Catatan:</strong> Pemeriksaan struktur heksadekamer l8s8 RuBisCO dan kelimpahannya di daun.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan arsitektur delapan subunit besar dan delapan subunit kecil RuBisCO serta alasan konsentrasi enzim ini sangat tinggi di stroma.</p>
@@ -1013,7 +1013,7 @@
 </details>
 <details>
 <summary><h3>B. Aktivasi karbamilasi Lys201 dan peran RuBisCO aktivase</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan aktivasi karbamilasi lys201 dan peran rubisco aktivase.</p>
+<p><strong>Catatan:</strong> Pemeriksaan aktivasi karbamilasi lys201 dan peran RuBisCO aktivase.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme pengaktifan situs aktif RuBisCO melalui karbamilasi lisin dan pelepasan gula fosfat penghambat oleh RuBisCO aktivase.</p>
@@ -1040,7 +1040,7 @@
 </details>
 <details>
 <summary><h3>C. Mekanisme katalitik karboksilasi RuBP menghasilkan dua molekul 3-PGA</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan mekanisme katalitik karboksilasi rubp menghasilkan dua molekul 3-pga.</p>
+<p><strong>Catatan:</strong> Pemeriksaan mekanisme katalitik karboksilasi RuBP menghasilkan dua molekul 3-pga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu melacak lima tahap reaksi kimia di situs aktif RuBisCO saat memfiksasi 1 molekul CO2 ke ribulosa-1,5-bisfosfat (RuBP).</p>
@@ -1067,7 +1067,7 @@
 </details>
 <details>
 <summary><h3>D. Reaksi oksigenase kompetitif RuBP menghasilkan 3-PGA dan 2-fosfoglikolat</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan reaksi oksigenase kompetitif rubp menghasilkan 3-pga dan 2-fosfoglikolat.</p>
+<p><strong>Catatan:</strong> Pemeriksaan reaksi oksigenase kompetitif RuBP menghasilkan 3-pga dan 2-fosfoglikolat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mengapa O2 bersaing langsung dengan CO2 pada zat antara enediol RuBP dan memicu fotorespirasi.</p>
@@ -1076,7 +1076,7 @@
 <li>Serangan O2 pada 2,3-enediolat RuBP membentuk zat antara peroksi yang terbelah menjadi 1 molekul 3-PGA (3 karbon) dan 1 molekul 2-fosfoglikolat (2 karbon).</li>
 <li>Alasan kimiawi mengapa seleksi evolusi tidak dapat meniadakan aktivitas oksigenase sepenuhnya karena baik CO2 maupun O2 adalah molekul kecil simetris tanpa dipol permanen.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 7, §7.1.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Stoikiometri oksigenase: 1 RuBP (C5) + 1 O2 menjadi 1 3-PGA (C3) + 1 2-fosfoglikolat (C2); berbeda dari karboksilasi, reaksi ini tidak memfiksasi karbon baru dan membuang 2 karbon ke jalur daur ulang C2.</p>
@@ -1102,7 +1102,7 @@
 <ul>
 <li>Definisi faktor spesifisitas relatif S_c/o = (V_c,max / K_c) / (V_o,max / K_o); untuk tumbuhan darat C3 pada 25 derajat C, nilai S_c/o umumnya berkisar 80–100.</li>
 <li>Ketergantungan rasio laju v_c / v_o terhadap rasio konsentrasi [CO2]/[O2] terlarut di stroma.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 <li>Pelengkap: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1152,7 +1152,7 @@
 </details>
 <details>
 <summary><h3>B. Tahap 2 reduksi 3-PGA menjadi gliseraldehida 3-fosfat (G3P)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan tahap 2 reduksi 3-pga menjadi gliseraldehida 3-fosfat (g3p).</p>
+<p><strong>Catatan:</strong> Pemeriksaan tahap 2 reduksi 3-pga menjadi gliseraldehida 3-fosfat (G3P).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan dua reaksi berurutan enzim fosfogliserat kinase (PGK) dan gliseraldehida 3-fosfat dehidrogenase (GAPDH) kloroplas.</p>
@@ -1179,7 +1179,7 @@
 </details>
 <details>
 <summary><h3>C. Tahap 3 regenerasi RuBP melalui jaringan gula fosfat C4, C5, C6, dan C7</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan tahap 3 regenerasi rubp melalui jaringan gula fosfat c4, c5, c6, dan c7.</p>
+<p><strong>Catatan:</strong> Pemeriksaan tahap 3 regenerasi RuBP melalui jaringan gula fosfat C4, c5, c6, dan c7.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu melacak penataan ulang 5 molekul triosa fosfat (15 karbon) menjadi 3 molekul ribulosa-5-fosfat (15 karbon) dan fosforilasi akhirnya menjadi RuBP.</p>
@@ -1206,7 +1206,7 @@
 </details>
 <details>
 <summary><h3>D. Neraca massa dan energi bersih siklus Calvin (9 ATP dan 6 NADPH per G3P)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan neraca massa dan energi bersih siklus calvin (9 atp dan 6 nadph per g3p).</p>
+<p><strong>Catatan:</strong> Pemeriksaan neraca massa dan energi bersih siklus Calvin (9 ATP dan 6 NADPH per G3P).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyusun persamaan neraca lengkap siklus Calvin termasuk pertukaran fosfat anorganik (Pi) dan air.</p>
@@ -1215,7 +1215,7 @@
 <li>Persamaan bersih per 1 G3P ekspor: 3 CO2 + 9 ATP + 6 NADPH + 5 H2O menjadi 1 G3P + 9 ADP + 8 Pi + 6 NADP+ + 3 H+.</li>
 <li>Penjelasan mengapa hanya 8 Pi (bukan 9 Pi) yang dilepaskan bebas: 1 gugus fosfat tetap terbawa keluar bersama molekul G3P sehingga harus diimpor kembali lewat penukar triosa fosfat/Pi.</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.4.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Per molekul CO2 terfiksasi: membutuhkan 3 ATP dan 2 NADPH; pada ekspor 1 G3P ke sitosol, 1 Pi dikembalikan ke stroma oleh antiporter TPT agar total fosfat kloroplas konstan.</p>
@@ -1233,7 +1233,7 @@
 </details>
 <details>
 <summary><h3>E. Efisiensi konversi energi termodinamika siklus Calvin</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan efisiensi konversi energi termodinamika siklus calvin.</p>
+<p><strong>Catatan:</strong> Pemeriksaan efisiensi konversi energi termodinamika siklus Calvin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung efisiensi energi dari pasangan ATP + NADPH menjadi energi ikatan kimia triosa fosfat/glukosa.</p>
@@ -1264,7 +1264,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas sistem ferredoksin-tioredoksin, perubahan pH stroma dan Mg2+, inhibitor CA1P, penukar triosa fosfat/Pi (TPT), serta keseimbangan ekspor sukrosa vs sintesis pati.</p>
 <details>
 <summary><h3>A. Pengaktifan empat enzim kunci siklus Calvin oleh sistem ferredoksin-tioredoksin</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan pengaktifan empat enzim kunci siklus calvin oleh sistem ferredoksin-tioredoksin.</p>
+<p><strong>Catatan:</strong> Pemeriksaan pengaktifan empat enzim kunci siklus Calvin oleh sistem ferredoksin-tioredoksin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme kaskade reduksi disulfida yang menyinkronkan empat enzim siklus Calvin dengan cahaya.</p>
@@ -1318,7 +1318,7 @@
 </details>
 <details>
 <summary><h3>C. Inhibitor nokturnal CA1P dan penguncian RuBisCO di malam hari</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan inhibitor nokturnal ca1p dan penguncian rubisco di malam hari.</p>
+<p><strong>Catatan:</strong> Pemeriksaan inhibitor nokturnal ca1p dan penguncian RuBisCO di malam hari.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan peran 2-karboksi-D-arabinitol-1-fosfat (CA1P) dalam melindungi situs aktif RuBisCO pada malam hari.</p>
@@ -1345,7 +1345,7 @@
 </details>
 <details>
 <summary><h3>D. Penukar triosa fosfat/ortofosfat (TPT) pada membran dalam kloroplas</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan penukar triosa fosfat/ortofosfat (tpt) pada membran dalam kloroplas.</p>
+<p><strong>Catatan:</strong> Pemeriksaan penukar triosa fosfat/ortofosfat (TPT) pada membran dalam kloroplas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme antiport ketat 1:1 antara triosa fosfat/3-PGA dan fosfat anorganik (Pi) melintasi selubung dalam kloroplas.</p>
@@ -1403,7 +1403,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas toksisitas 2-fosfoglikolat, lintasan lintas tiga organel (kloroplas, peroksisom, mitokondria), pembebasan CO2 dan NH3, biaya energi siklus C2, serta fungsi fotoprotektifnya.</p>
 <details>
 <summary><h3>A. Pembentukan 2-fosfoglikolat dan toksisitasnya terhadap enzim siklus Calvin</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan pembentukan 2-fosfoglikolat dan toksisitasnya terhadap enzim siklus calvin.</p>
+<p><strong>Catatan:</strong> Pemeriksaan pembentukan 2-fosfoglikolat dan toksisitasnya terhadap enzim siklus Calvin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mengapa 2-fosfoglikolat (2-PG) harus segera dihidrolisis oleh fosfoglikolat fosfatase (PGLP) di stroma.</p>
@@ -1412,7 +1412,7 @@
 <li>Inhibisi kompetitif kuat oleh 2-PG terhadap enzim triosa fosfat isomerase (TPI) dan fosfofruktokinase/SBPase yang dapat menghentikan siklus Calvin dalam hitungan menit.</li>
 <li>Reaksi pertama siklus C2: 2-PG + H2O menjadi glikolat + Pi oleh PGLP, lalu ekspor glikolat keluar kloroplas via transporter PLGG1/BASS6.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 7, §7.1–7.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk menyelamatkan 75% karbon dari 2 molekul 2-PG (4 atom C), dua molekul glikolat (4 C) diproses menjadi satu molekul 3-PGA (3 C) dan melepaskan 1 molekul CO2 (1 C).</p>
@@ -1430,7 +1430,7 @@
 </details>
 <details>
 <summary><h3>B. Lintas organel jalur C2: kloroplas, peroksisom, dan mitokondria</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan lintas organel jalur c2: kloroplas, peroksisom, dan mitokondria.</p>
+<p><strong>Catatan:</strong> Pemeriksaan lintas organel jalur C2: kloroplas, peroksisom, dan mitokondria.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu melacak seluruh tahapan enzimatik siklus fotorespirasi C2 di tiga organel berbeda.</p>
@@ -1484,7 +1484,7 @@
 </details>
 <details>
 <summary><h3>D. Biaya energi tambahan ATP dan NADPH per CO2 terfiksasi dengan fotorespirasi</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan biaya energi tambahan atp dan nadph per co2 terfiksasi dengan fotorespirasi.</p>
+<p><strong>Catatan:</strong> Pemeriksaan biaya energi tambahan ATP dan NADPH per CO2 terfiksasi dengan fotorespirasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung biaya energi total (ATP dan NADPH) per molekul CO2 bersih yang terasimilasi pada berbagai rasio fotorespirasi v_o / v_c.</p>
@@ -1492,7 +1492,7 @@
 <ul>
 <li>Rumus energi total per satuan laju karboksilasi v_c dan oksigenase v_o: laju asimilasi bersih (mengabaikan R_d) A_g = v_c - 0,5*v_o.</li>
 <li>Konsumsi ATP total = 3*v_c + 3,5*v_o; konsumsi NADPH total (ekuivalen 2e-) = 2*v_c + 2*v_o.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 7, §7.4.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1519,7 +1519,7 @@
 <ul>
 <li>Fotorespirasi sebagai katup pengaman (energy sink): saat kekeringan menutup stomata dan [CO2] daun turun, siklus C2 tetap menghabiskan ATP dan NADPH sehingga mencegah over-reduksi PSI dan PSII.</li>
 <li>Bukti genetik mutan fotorespirasi (defek GDC atau PGLP) yang langsung mengalami klorosis dan mati pada udara ambien normal meski sehat di udara kaya CO2 (1% CO2).</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 7, §7.5.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1542,7 +1542,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas anatomi Kranz, enzim PEPC yang bebas oksigenase, tiga subtipe biokimia C4, biaya energi ekstra 5 ATP + 2 NADPH per CO2, serta efisiensi air dan nitrogen C4.</p>
 <details>
 <summary><h3>A. Pemisahan spasial sel mesofil dan sel seludang berkas pada anatomi Kranz</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan pemisahan spasial sel mesofil dan sel seludang berkas pada anatomi kranz.</p>
+<p><strong>Catatan:</strong> Pemeriksaan pemisahan spasial sel mesofil dan sel seludang berkas pada anatomi Kranz.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan fungsi anatomi Kranz dalam memekatkan CO2 hingga 10–20 kali lipat di sekitar RuBisCO sel seludang berkas.</p>
@@ -1569,7 +1569,7 @@
 </details>
 <details>
 <summary><h3>B. Fiksasi awal fosfoenolpiruvat karboksilase (PEPC) yang bebas oksigenase</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan fiksasi awal fosfoenolpiruvat karboksilase (pepc) yang bebas oksigenase.</p>
+<p><strong>Catatan:</strong> Pemeriksaan fiksasi awal fosfoenolpiruvat karboksilase (PEPC) yang bebas oksigenase.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan sifat kinetik dan substrat PEPC terhadap RuBisCO serta menjelaskan alasan PEPC kebal terhadap hambatan O2.</p>
@@ -1578,7 +1578,7 @@
 <li>Substrat PEPC adalah ion bikarbonat (HCO3-, dihasilkan cepat dari CO2 + H2O oleh karbonat anhidrase), bukan CO2 bebas, dan tidak bereaksi sama sekali dengan O2.</li>
 <li>Pembentukan oksaloasetat (C4) yang cepat direduksi menjadi malat atau ditransaminasi menjadi aspartat untuk ditranspor melalui plasmodesmata ke sel seludang berkas.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 8, §8.2.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada pH sitosol 7,5 dengan pKa1 CO2/HCO3- = 6,35, rasio [HCO3-]/[CO2] = 10^(7,5 - 6,35) = 14,1; afinitas tinggi PEPC terhadap HCO3- menjaga fiksasi cepat meski stomata menyempit.</p>
@@ -1596,7 +1596,7 @@
 </details>
 <details>
 <summary><h3>C. Tiga subtipe biokimia C4: NADP-ME, NAD-ME, dan PEP-CK</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan tiga subtipe biokimia c4: nadp-me, nad-me, dan pep-ck.</p>
+<p><strong>Catatan:</strong> Pemeriksaan tiga subtipe biokimia C4: nadp-me, nad-me, dan PEP-ck.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan lokasi dekarboksilasi, asam C4 pengangkut, dan jenis enzim dekarboksilase pada tiga subtipe utama C4.</p>
@@ -1623,7 +1623,7 @@
 </details>
 <details>
 <summary><h3>D. Biaya energi ekstra C4 (5 ATP dan 2 NADPH per CO2) dibanding C3</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan biaya energi ekstra c4 (5 atp dan 2 nadph per co2) dibanding c3.</p>
+<p><strong>Catatan:</strong> Pemeriksaan biaya energi ekstra C4 (5 ATP dan 2 NADPH per CO2) dibanding C3.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung secara tepat biaya regenerasi fosfoenolpiruvat (PEP) dan membandingkan total energi C4 terhadap C3 pada suhu dingin vs tropis.</p>
@@ -1632,7 +1632,7 @@
 <li>Enzim piruvat, ortofosfat dikinase (PPDK) di kloroplas mesofil mengubah piruvat + ATP + Pi menjadi PEP + AMP + PPi; hidrolisis PPi dan fosforilasi AMP kembali ke ADP memakai total setara 2 ikatan fosfat berenergi tinggi (2 ATP per CO2).</li>
 <li>Total biaya C4 (subtipe NADP-ME/NAD-ME): 3 ATP (Calvin) + 2 ATP (PPDK) = 5 ATP dan 2 NADPH per CO2, ditambah tambahan kecil bila terjadi kebocoran CO2 (leakiness).</li>
 <li>Primer: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.5.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Jika terdapat fraksi kebocoran CO2 phi_leak (misal 0,15 dari CO2 yang dipompa bocor kembali), laju pompa C4 harus meningkat sebesar 1 / (1 - phi_leak), sehingga biaya ATP total = 3 + 2 / (1 - phi_leak).</p>
@@ -1650,7 +1650,7 @@
 </details>
 <details>
 <summary><h3>E. Efisiensi penggunaan air (WUE) dan efisiensi penggunaan nitrogen (NUE) tumbuhan C4</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan efisiensi penggunaan air (wue) dan efisiensi penggunaan nitrogen (nue) tumbuhan c4.</p>
+<p><strong>Catatan:</strong> Pemeriksaan efisiensi penggunaan air (wue) dan efisiensi penggunaan nitrogen (nue) tumbuhan C4.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuktikan secara kuantitatif mengapa tumbuhan C4 lebih hemat air dan nitrogen daun daripada tumbuhan C3 di lingkungan panas dan terang.</p>
@@ -1658,7 +1658,7 @@
 <ul>
 <li>Peningkatan WUE (rasio A_n / transpirasi E): karena PEPC bekerja jenuh pada [CO2] antar-sel (C_i) rendah (~100–120 ppm vs ~280 ppm pada C3), tumbuhan C4 dapat menutup sebagian stomata dan tetap berfotosintesis cepat.</li>
 <li>Peningkatan NUE (rasio A_n / kadar N daun): karena [CO2] tinggi di seludang berkas memacu RuBisCO bekerja mendekati V_c,max, tumbuhan C4 hanya butuh sepertiga hingga seperempat massa RuBisCO dibanding C3.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 8, §8.4.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1681,7 +1681,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas empat fase harian siklus CAM, penyimpanan asam malat di vakuola, dekarboksilasi siang hari, perbandingan efisiensi air C3-C4-CAM, serta plastisitas CAM fakultatif.</p>
 <details>
 <summary><h3>A. Empat fase harian siklus CAM: pembukaan stomata nokturnal dan penutupan siang hari</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan empat fase harian siklus cam: pembukaan stomata nokturnal dan penutupan siang hari.</p>
+<p><strong>Catatan:</strong> Pemeriksaan empat fase harian siklus CAM: pembukaan stomata nokturnal dan penutupan siang hari.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memetakan pergerakan gas CO2, pembukaan stomata, dan aliran karbon selama 24 jam pada tumbuhan CAM.</p>
@@ -1689,7 +1689,7 @@
 <ul>
 <li>Fase I (malam): stomata terbuka, PEPC memfiksasi CO2 menjadi malat yang disimpan di vakuola; Fase II (awal fajar): transisi PEPC ke RuBisCO saat stomata mulai menutup.</li>
 <li>Fase III (siang): stomata tertutup rapat, malat didekarboksilasi di belakang stomata tertutup untuk siklus Calvin; Fase IV (akhir sore): jika malat habis, stomata terbuka sebentar memfiksasi CO2 langsung via RuBisCO.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 8, §8.5.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1744,7 +1744,7 @@
 <li>Efluks pasif asam malat dari vakuola diikuti dekarboksilasi oleh NADP-ME/NAD-ME (atau jalur PEP-CK) di sitosol/mitokondria/kloroplas sehingga [CO2] internal melonjak ke 2.000–10.000 ppm.</li>
 <li>Pengubahan piruvat kembali menjadi pati via PPDK (butuh 2 ATP) dan glukoneogenesis (butuh 1 ATP tambahan per glukosa atau 0,5 ATP per piruvat) di kloroplas siang hari.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 8, §8.5.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Biaya energi total siklus CAM sekitar 5,5–6,5 ATP dan 2 NADPH per CO2 (sedikit lebih mahal daripada C4 karena adanya biaya pompa tonoplas malam dan glukoneogenesis pati).</p>
@@ -1762,7 +1762,7 @@
 </details>
 <details>
 <summary><h3>D. Perbandingan biaya energi dan rasio transpirasi C3, C4, dan CAM</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan perbandingan biaya energi dan rasio transpirasi c3, c4, dan cam.</p>
+<p><strong>Catatan:</strong> Pemeriksaan perbandingan biaya energi dan rasio transpirasi C3, C4, dan CAM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membandingkan rasio transpirasi (g H2O hilang per g CO2 terfiksasi) antara tanaman C3, C4, dan CAM berdasarkan perbedaan gradien tekanan uap air (VPD) siang vs malam.</p>
@@ -1770,7 +1770,7 @@
 <ul>
 <li>Rasio transpirasi khas: C3 sekitar 400–500 g H2O / g CO2; C4 sekitar 250–300 g H2O / g CO2; CAM hanya 50–100 g H2O / g CO2.</li>
 <li>Penyebab utama penghematan air CAM: membuka stomata pada malam yang sejuk-lembap (VPD rendah, ~0,5–0,8 kPa) bukan pada siang yang terik-kering (VPD tinggi, ~2,5–3,5 kPa).</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
 <li>Pelengkap: Nelson & Cox (2021), Lehninger Principles of Biochemistry Ed. 8, Bab 20, §20.5.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1789,7 +1789,7 @@
 </details>
 <details>
 <summary><h3>E. Plastisitas CAM fakultatif pada cekaman kekeringan dan salinitas</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan plastisitas cam fakultatif pada cekaman kekeringan dan salinitas.</p>
+<p><strong>Catatan:</strong> Pemeriksaan plastisitas CAM fakultatif pada cekaman kekeringan dan salinitas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan mekanisme peralihan metabolik tumbuhan CAM fakultatif (seperti Mesembryanthemum crystallinum) dari mode C3 ke mode CAM.</p>
@@ -1797,7 +1797,7 @@
 <ul>
 <li>Induksi jalur CAM oleh sinyal asam absisat (ABA), defisit air, dan salinitas tinggi yang memicu transkripsi PEPC, PEPC kinase, dan transporter vakuola.</li>
 <li>Konsep CAM-idling (daur ulang CO2 respirasi secara tertutup tanpa membuka stomata siang maupun malam) sebagai mode bertahan hidup kekeringan ekstrem.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10.</li>
 <li>Pelengkap: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1828,7 +1828,7 @@
 <ul>
 <li>Parameter kurva cahaya: laju respirasi gelap (R_d), hasil kuantum tampak awal (kemiringan bagian linear pada cahaya rendah), titik kompensasi cahaya (LCP, saat A_n = 0), dan laju jenuh cahaya (A_max).</li>
 <li>Perbedaan kurva daun matahari (LCP dan A_max tinggi) vs daun ternaungi (LCP rendah untuk bertahan hidup di bawah kanopi).</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 11.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 2 & Bab 6.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1847,7 +1847,7 @@
 </details>
 <details>
 <summary><h3>B. Kurva respons CO2 (A-Ci) dan model biokimia Farquhar-von Caemmerer-Berry</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan kurva respons co2 (a-ci) dan model biokimia farquhar-von caemmerer-berry.</p>
+<p><strong>Catatan:</strong> Pemeriksaan kurva respons CO2 (a-ci) dan model biokimia farquhar-von caemmerer-berry.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menafsirkan tiga fase pembatas kurva A-C_i serta menaksir parameter V_c,max dan J_max.</p>
@@ -1855,7 +1855,7 @@
 <ul>
 <li>Tiga wilayah kurva A-C_i: (1) pembatasan karboksilasi RuBisCO (W_c) pada C_i rendah, (2) pembatasan regenerasi RuBP / aliran elektron (W_j) pada C_i menengah-tinggi, dan (3) pembatasan pemanfaatan triosa fosfat (TPU) pada C_i sangat tinggi.</li>
 <li>Rumus laju asimilasi terbatas RuBisCO: A_c = V_c,max * (C_i - Gamma*) / (C_i + K_c*(1 + O / K_o)) - R_d.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
 <li>Pelengkap: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1874,7 +1874,7 @@
 </details>
 <details>
 <summary><h3>C. Titik kompensasi CO2 (Gamma) pada tumbuhan C3 vs C4</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan titik kompensasi co2 (gamma) pada tumbuhan c3 vs c4.</p>
+<p><strong>Catatan:</strong> Pemeriksaan titik kompensasi CO2 (gamma) pada tumbuhan C3 vs C4.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membedakan titik kompensasi CO2 tanaman C3 (~40–60 ppm) dan C4 (~0–5 ppm) serta menggunakannya sebagai uji cepat jalur fotosintesis.</p>
@@ -1883,7 +1883,7 @@
 <li>Definisi Gamma: konsentrasi CO2 di mana fiksasi kotor sama persis dengan pelepasan CO2 dari fotorespirasi plus respirasi gelap (A_n = 0).</li>
 <li>Alasan perbedaan: C3 melepas CO2 fotorespirasi yang besar sehingga Gamma ~45 ppm; C4 menekan fotorespirasi mendekati nol oleh PEPC sehingga Gamma mendekati 0–5 ppm.</li>
 <li>Primer: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 8, §8.4.</li>
-<li>Pelengkap: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
+<li>Pelengkap: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 10 & Bab 11.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Titik kompensasi fotorespirasi murni tanpa respirasi gelap disebut Gamma* = 0,5 * [O2] / S_c/o; pada ruang tertutup berisi daun C3 dan C4 bersama, daun C4 menyedot CO2 hingga di bawah Gamma C3 sehingga daun C3 mati kehabisan karbon.</p>
@@ -1901,7 +1901,7 @@
 </details>
 <details>
 <summary><h3>D. Respons suhu terhadap kelarutan gas CO2/O2 dan spesifisitas RuBisCO</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan respons suhu terhadap kelarutan gas co2/o2 dan spesifisitas rubisco.</p>
+<p><strong>Catatan:</strong> Pemeriksaan respons suhu terhadap kelarutan gas CO2/O2 dan spesifisitas RuBisCO.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menjelaskan dua alasan fisikokimia mengapa fotorespirasi meningkat tajam dan fotosintesis C3 menurun di atas 30 derajat C.</p>
@@ -1909,7 +1909,7 @@
 <ul>
 <li>Hukum Henry dan suhu: kelarutan CO2 dalam air turun lebih cepat dibanding kelarutan O2 saat suhu naik, sehingga rasio [CO2]/[O2] terlarut di stroma menurun.</li>
 <li>Penurunan nilai spesifisitas intrinsik RuBisCO S_c/o seiring kenaikan suhu, memperbesar laju v_o relatif terhadap v_c.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 11.</li>
 <li>Pelengkap: Heldt & Piechulla (2011), Plant Biochemistry Ed. 4, Bab 7 & Bab 8.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1936,7 +1936,7 @@
 <ul>
 <li>Model analogi hukum Fick / Ohm dua tahap seri: C_a → C_i (dibatasi konduktansi stomata g_s) → C_c (dibatasi konduktansi mesofil g_m melintasi dinding sel, membran plasma, sitosol, dan selubung kloroplas).</li>
 <li>Implikasi: mengasumsikan C_c = C_i menyebabkan bias perkiraan V_c,max terlalu rendah pada tanaman berdaun tebal.</li>
-<li>Primer: Taiz et al. (2022), Plant Physiology and Development Ed. 7, Bab 11.</li>
+<li>Primer: Taiz dkk. (2022), Plant Physiology and Development Ed. 7, Bab 11.</li>
 <li>Pelengkap: Buchanan et al. (2015), Biochemistry & Molecular Biology of Plants Ed. 2, Bab 12.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1959,7 +1959,7 @@
 <p><strong>Catatan:</strong> Pemeriksaan teknik pengukuran eksperimental laju fotosintesis di laboratorium dan lapangan.</p>
 <details>
 <summary><h3>A. Fluoresensi Klorofil Termodulasi Amplitudo Pulsa (PAM)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan fluoresensi klorofil termodulasi amplitudo pulsa (pam).</p>
+<p><strong>Catatan:</strong> Pemeriksaan fluoresensi klorofil termodulasi amplitudo pulsa (PAM).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung efisiensi kuantum maksimum dan operasional PSII dengan fluoresensi klorofil PAM (pulse-amplitude modulated).</p>
@@ -1982,7 +1982,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada efisiensi kuantum PSII; NPQ dan ETR dibahas di Subbab 15B dan respirasi di Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan transfer eksiton Bab 5 dan mendasari perhitungan ETR di Subbab 15B.</p>
+<p>Melanjutkan transfer eksiton Bab 2 (Subbab 2C) dan mendasari perhitungan ETR di Subbab 15B.</p>
 </details>
 <details>
 <summary><h3>B. Pemadaman Fotokimia, Pemadaman Non-Fotokimia, dan Laju Transpor Elektron</h3></summary>
@@ -2013,7 +2013,7 @@
 </details>
 <details>
 <summary><h3>C. Pengukuran Pertukaran Gas dengan Penganalisis Gas Inframerah (IRGA)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan pengukuran pertukaran gas dengan penganalisis gas inframerah (irga).</p>
+<p><strong>Catatan:</strong> Pemeriksaan pengukuran pertukaran gas dengan penganalisis gas inframerah (IRGA).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung asimilasi CO<sub>2</sub> bersih (A<sub>n</sub>), transpirasi (E), dan CO<sub>2</sub> antarsel (C<sub>i</sub>).</p>
@@ -2040,7 +2040,7 @@
 </details>
 <details>
 <summary><h3>D. Diskriminasi Isotop Karbon Stabil (δ<sup>13</sup>C) pada Jalur C3, C4, dan CAM</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan diskriminasi isotop karbon stabil (δ<sup>13</sup>c) pada jalur c3, c4, dan cam.</p>
+<p><strong>Catatan:</strong> Pemeriksaan diskriminasi isotop karbon stabil (δ<sup>13</sup>c) pada jalur C3, C4, dan CAM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan jalur C3, C4, dan CAM berdasarkan rasio isotop stabil <sup>13</sup>C/<sup>12</sup>C.</p>
@@ -2067,7 +2067,7 @@
 </details>
 <details>
 <summary><h3>E. Spektrofotometri Klorofil dan Karotenoid (Persamaan Porra dan Arnon)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan spektrofotometri klorofil dan karotenoid (persamaan porra dan arnon).</p>
+<p><strong>Catatan:</strong> Pemeriksaan spektrofotometri klorofil dan karotenoid (persamaan Porra dan Arnon).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menentukan konsentrasi klorofil a dan b ekstrak daun secara spektrofotometri.</p>
@@ -2090,42 +2090,44 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada kuantifikasi spektrofotometrik pigmen; respirasi di Buku 03 dan metabolisme karbohidrat di Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Mengkuantifikasi pigmen antena yang struktur serapannya dibahas pada Bab 4.</p>
+<p>Mengkuantifikasi pigmen antena yang struktur serapannya dibahas pada Bab 2 (Subbab 2B).</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 16: Cekaman Lingkungan terhadap Aparatus Fotosintesis dan Fotoproteksi</h2></summary>
 <p><strong>Catatan:</strong> Pemeriksaan dampak cekaman abiotik dan herbisida serta mekanisme fotoproteksi aparatus fotosintesis.</p>
 <details>
-<summary><h3>A. Fotoinhibisi Dinamis versus Kronis pada Fotosistem II dan Siklus Perbaikan D1</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan fotoinhibisi dinamis versus kronis pada fotosistem ii dan siklus perbaikan d1.</p>
+<summary><h3>A. Fotoinhibisi Dinamis versus Kronis: Kinetika Pemulihan Fluoresensi Gelap</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan fotoinhibisi dinamis versus kronis melalui kinetika pemulihan fluoresensi gelap.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan fotoinhibisi dinamis (fotoprotektif) dan kronis (kerusakan protein D1) pada PSII.</p>
+<p>Memisahkan kontribusi fotoinhibisi dinamis (qE) dan fotoinhibisi kronis (qI) secara kuantitatif dari kurva relaksasi gelap F<sub>v</sub>/F<sub>m</sub> dan NPQ.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Peran NPQ (PsbS dan siklus xantofil violaxantin–zeaxantin) dalam mencegah kerusakan PSII.</li>
-<li>Degradasi proteolitik (FtsH/Deg) dan sintesis ulang subunit D1 (psbA) pada siklus perbaikan PSII.</li>
+<li>Pemisahan komponen NPQ berdasarkan waktu paruh relaksasi gelap: qE (cepat, ~1–5 menit, bergantung ΔpH dan PsbS) serta qI (lambat, jam, terkait inaktivasi PSII).</li>
+<li>Dekomposisi dua fase pemulihan F<sub>v</sub>/F<sub>m</sub> setelah cekaman cahaya tinggi untuk menentukan fraksi fotoproteksi reversibel vs kerusakan kronis (mekanisme D1 dirinci di Bab 3E).</li>
 <li>Primer: Taiz dkk. (2022/2023), Bab 9, hlm. 270–274.</li>
 <li>Pelengkap: Buchanan dkk. (2015), Bab 12, §12.7, hlm. 540–544.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fotoinhibisi dinamis menurunkan Φ<sub>PSII</sub> reversibel via NPQ, sedangkan fotoinhibisi kronis terjadi bila laju inaktivasi (k<sub>pi</sub>) melampaui laju perbaikan D1 (k<sub>rec</sub>).</p>
+<p>NPQ<sub>total</sub> = qE + qZ + qI; fraksi pemulihan cepat f<sub>dinamis</sub> = (F<sub>v</sub>/F<sub>m,30m</sub> − F<sub>v</sub>/F<sub>m,0m</sub>) / (F<sub>v</sub>/F<sub>m,awal</sub> − F<sub>v</sub>/F<sub>m,0m</sub>), sedangkan defisit sisa setelah 30–60 menit gelap mencerminkan qI.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Bandingkan F<sub>v</sub>/F<sub>m</sub> setelah pemulihan gelap singkat (30 menit) vs jangka panjang.</li><li>Pisahkan komponen relaksasi cepat qE (menit) dari relaksasi lambat qI (jam).</li><li>Hitung fraksi PSII aktif tunak F<sub>PSII,aktif</sub> = k<sub>rec</sub>/(k<sub>pi</sub> + k<sub>rec</sub>).</li>
+<li>Catat F<sub>v</sub>/F<sub>m,awal</sub> sebelum paparan cahaya tinggi, lalu F<sub>v</sub>/F<sub>m,0m</sub> tepat setelah paparan berakhir.</li>
+<li>Ukur ulang F<sub>v</sub>/F<sub>m,30m</sub> setelah 30 menit adaptasi gelap untuk menangkap relaksasi penuh komponen qE.</li>
+<li>Hitung f<sub>dinamis</sub> serta fraksi fotoinhibisi kronis f<sub>kronis</sub> = (F<sub>v</sub>/F<sub>m,awal</sub> − F<sub>v</sub>/F<sub>m,30m</sub>) / F<sub>v</sub>/F<sub>m,awal</sub>.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Jika k<sub>pi</sub> = 0,04 menit<sup>−1</sup> dan k<sub>rec</sub> = 0,06 menit<sup>−1</sup>, fraksi PSII aktif tunak = 0,06/(0,04 + 0,06) = 0,60 (60%).</p>
-<p><strong>Latihan:</strong> Jika cekaman dingin menurunkan k<sub>rec</sub> menjadi 0,01 menit<sup>−1</sup> dengan k<sub>pi</sub> = 0,04 menit<sup>−1</sup>, berapa fraksi PSII aktifnya? (jawab: 0,20 atau 20%)</p>
+<p><strong>Contoh:</strong> Daun memiliki F<sub>v</sub>/F<sub>m,awal</sub> = 0,80. Setelah cahaya tinggi, F<sub>v</sub>/F<sub>m,0m</sub> = 0,40, lalu pulih menjadi F<sub>v</sub>/F<sub>m,30m</sub> = 0,70 dalam 30 menit gelap. Maka f<sub>dinamis</sub> = (0,70 − 0,40)/(0,80 − 0,40) = 75,0%, dan defisit kronis sisa = (0,80 − 0,70)/0,80 = 12,5%.</p>
+<p><strong>Latihan:</strong> Jika F<sub>v</sub>/F<sub>m,awal</sub> = 0,82, F<sub>v</sub>/F<sub>m,0m</sub> = 0,42, dan F<sub>v</sub>/F<sub>m,30m</sub> = 0,62 setelah 30 menit gelap, hitung fraksi pemulihan dinamis f<sub>dinamis</sub>! (jawab: 50,0%)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada kerusakan-perbaikan PSII; ROS dibahas di Subbab 16B dan respirasi di Buku 03.</p>
+<p>Fokus pada dekomposisi kinetika relaksasi gelap qE vs qI; neraca molekuler degradasi-sintesis D1 (k<sub>rusak</sub>/k<sub>perbaikan</sub>) dibahas di Bab 3E dan respirasi di Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Menerapkan NPQ dan F<sub>v</sub>/F<sub>m</sub> Bab 15A–B untuk diagnosis cekaman cahaya.</p>
+<p>Menerapkan parameter PAM Bab 15A–B dan melengkapi mekanisme perbaikan D1 Bab 3E.</p>
 </details>
 <details>
 <summary><h3>B. Pembentukan Spesies Oksigen Reaktif (ROS) dan Siklus Askorbat-Glutation (Halliwell-Asada)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan pembentukan spesies oksigen reaktif (ros) dan siklus askorbat-glutation (halliwell-asada).</p>
+<p><strong>Catatan:</strong> Pemeriksaan pembentukan spesies oksigen reaktif (ROS) dan siklus askorbat-glutation (Halliwell-Asada).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menganalisis jalur pembentukan ROS kloroplas dan detoksifikasinya melalui siklus Halliwell-Asada.</p>
@@ -2152,7 +2154,7 @@
 </details>
 <details>
 <summary><h3>C. Cekaman Suhu terhadap Fluiditas Membran Tilakoid dan Aktivitas RuBisCO Aktivase</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan cekaman suhu terhadap fluiditas membran tilakoid dan aktivitas rubisco aktivase.</p>
+<p><strong>Catatan:</strong> Pemeriksaan cekaman suhu terhadap fluiditas membran tilakoid dan aktivitas RuBisCO aktivase.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan respons membran tilakoid dan RuBisCO aktivase (RCA) terhadap suhu ekstrem.</p>
@@ -2206,7 +2208,7 @@
 </details>
 <details>
 <summary><h3>E. Mekanisme Aksi Herbisida Fotosintetik: Penghambat PSII (DCMU) dan PSI (Paraquat)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan mekanisme aksi herbisida fotosintetik: penghambat psii (dcmu) dan psi (paraquat).</p>
+<p><strong>Catatan:</strong> Pemeriksaan mekanisme aksi herbisida fotosintetik: penghambat PSII (DCMU) dan PSI (paraquat).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan inhibisi transpor elektron oleh penghambat situs Q<sub>B</sub> (DCMU) dan akseptor PSI (paraquat).</p>
@@ -2229,7 +2231,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada herbisida tilakoid; inhibitor respirasi mitokondria dibahas di Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan pusat reaksi Bab 6–7 dengan jalur ROS Subbab 16B.</p>
+<p>Menghubungkan pusat reaksi Bab 3 (Subbab 3A–B untuk PSII/Q<sub>B</sub>) dan Bab 5 (Subbab 5A–C untuk PSI/Fd) dengan jalur ROS Subbab 16B.</p>
 </details>
 </details>
 <details>
@@ -2260,11 +2262,11 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada evolusi kloroplas; evolusi mitokondria dan respirasi dibahas di Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Memberi konteks evolusioner bagi struktur tilakoid Bab 3 dan antena Bab 4.</p>
+<p>Memberi konteks evolusioner bagi struktur tilakoid Bab 1 (Subbab 1B), PSII Bab 3, dan antena Bab 2.</p>
 </details>
 <details>
 <summary><h3>B. Mekanisme Pemekatan Karbon (CCM) pada Sianobakteria (Karboksisom) dan Alga (Pirenoid)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan mekanisme pemekatan karbon (ccm) pada sianobakteria (karboksisom) dan alga (pirenoid).</p>
+<p><strong>Catatan:</strong> Pemeriksaan mekanisme pemekatan karbon (CCM) pada sianobakteria (karboksisom) dan alga (pirenoid).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membandingkan CCM biofisik melalui karboksisom sianobakteria dan pirenoid alga hijau.</p>
@@ -2318,7 +2320,7 @@
 </details>
 <details>
 <summary><h3>D. Rekayasa RuBisCO dan Proyek Pemindahan Jalur C4 ke Tanaman C3 (C4 Rice)</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan rekayasa rubisco dan proyek pemindahan jalur c4 ke tanaman c3 (c4 rice).</p>
+<p><strong>Catatan:</strong> Pemeriksaan rekayasa RuBisCO dan proyek pemindahan jalur C4 ke tanaman C3 (C4 rice).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menganalisis tantangan rekayasa kinetik RuBisCO dan proyek pemindahan sifat C4 ke padi (C3).</p>
@@ -2341,34 +2343,36 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada rekayasa RuBisCO dan C4; metabolisme sukrosa/pati dibahas di Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Memadukan kinetika RuBisCO Bab 10 dan anatomi Kranz Bab 12.</p>
+<p>Memadukan kinetika RuBisCO Bab 8 dan anatomi Kranz Bab 12.</p>
 </details>
 <details>
 <summary><h3>E. Efisiensi Konversi Energi Surya Teoretis versus Aktual pada Kanopi Tanaman</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan efisiensi konversi energi surya teoretis versus aktual pada kanopi tanaman.</p>
+<p><strong>Catatan:</strong> Pemeriksaan efisiensi konversi surya teoretis versus aktual pada skala kanopi dan lapangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung batas efisiensi konversi surya teoretis C3 vs C4 serta kehilangan energi di lapangan.</p>
+<p>Menganalisis kesenjangan efisiensi konversi energi surya teoretis (~4,6% C3; ~6,0% C4) terhadap efisiensi aktual kanopi lapangan (1–2%) akibat faktor arsitektur kanopi dan lingkungan.</p>
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penurunan berjenjang: spektrum surya → PAR (45–48,7%) → absorpsi → fotokimia → karbohidrat &amp; fotorespirasi.</li>
-<li>Batas teoretis (~4,6% C3 dan ~6,0% C4 dari total radiasi surya) vs aktual kanopi (1–2%).</li>
+<li>Faktor pembatas skala kanopi: penjenuhan cahaya pada daun teratas (disipasi NPQ), arsitektur sudut daun (planofil vs erektrofil), serta distribusi cahaya tidak merata antar-lapisan kanopi.</li>
+<li>Perbandingan batas teoretis dan capaian aktual lapangan (1–2% energi surya total) berbasis neraca radiasi harian (MJ m<sup>−2</sup> hari<sup>−1</sup>) dan target rekayasa kanopi.</li>
 <li>Primer: Taiz dkk. (2022/2023), Bab 11, hlm. 326–331.</li>
 <li>Pelengkap: Buchanan dkk. (2015), Bab 12, §12.7, hlm. 545–548.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>ε<sub>c</sub> = Energi biomassa / Energi radiasi surya total; kehilangan meliputi non-PAR (~51–55%), pantulan (~10%), batas 700 nm (~21%), konversi gelap, dan fotorespirasi.</p>
+<p>ε<sub>kanopi</sub> = (ΔW × H<sub>biomassa</sub>) / I<sub>surya,total</sub>; faktor pemanfaatan kanopi f<sub>kanopi</sub> = ε<sub>aktual</sub> / ε<sub>teoretis</sub> (rincian spektrum PAR tingkat daun tunggal dibahas di Bab 1D).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Kalikan fraksi tersisa pada tiap tahap dari radiasi surya total hingga asimilat bruto.</li><li>Kurangkan kerugian fotorespirasi C3 (~30%) atau biaya pompa ATP C4.</li><li>Kurangkan biaya respirasi pemeliharaan (rinci di Buku 03) untuk memperoleh batas neto.</li>
+<li>Hitung masukan radiasi surya harian total I<sub>surya,total</sub> (MJ m<sup>−2</sup> hari<sup>−1</sup>) dan batas energi biomassa teoretis (4,6% C3 atau 6,0% C4).</li>
+<li>Tentukan energi tersimpan aktual dari laju pertumbuhan kering ΔW (kg m<sup>−2</sup> hari<sup>−1</sup>) dikalikan nilai kalor biomassa (~17,5 MJ kg<sup>−1</sup>).</li>
+<li>Evaluasi kesenjangan (ε<sub>teoretis</sub> − ε<sub>aktual</sub>) akibat penjenuhan cahaya daun atas dan cekaman lingkungan.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Dari 100 J surya total: 48,7 J PAR; 90% terserap (43,8 J); setelah kehilangan panjang gelombang &amp; konversi kimia tersisa ~12,6 J; dikurangi fotorespirasi &amp; respirasi tersisa ~4,6–6,2 J (~4,6% C3 realistis).</p>
-<p><strong>Latihan:</strong> Kanopi C4 menerima 20 MJ m<sup>−2</sup> hari<sup>−1</sup> surya total dengan ε<sub>c</sub> = 2,5% (nilai kalor 17,5 MJ kg<sup>−1</sup>). Hitung biomassa kering (g m<sup>−2</sup> hari<sup>−1</sup>)! (jawab: 28,6 g m<sup>−2</sup> hari<sup>−1</sup>)</p>
+<p><strong>Contoh:</strong> Kanopi C3 menerima I<sub>surya,total</sub> = 22 MJ m<sup>−2</sup> hari<sup>−1</sup>. Batas teoretis (4,6%) setara 1,012 MJ m<sup>−2</sup> hari<sup>−1</sup> (57,8 g m<sup>−2</sup> hari<sup>−1</sup>). Bila lapangan hanya menghasilkan ΔW = 20 g m<sup>−2</sup> hari<sup>−1</sup> (0,350 MJ m<sup>−2</sup> hari<sup>−1</sup>), maka ε<sub>aktual</sub> = 0,350/22 = 1,59% (hanya 34,6% dari batas teoretis).</p>
+<p><strong>Latihan:</strong> Kanopi C4 menerima 20 MJ m<sup>−2</sup> hari<sup>−1</sup> surya total dengan ε<sub>aktual</sub> = 2,5% (nilai kalor 17,5 MJ kg<sup>−1</sup>). Hitung biomassa kering harian! (jawab: 28,6 g m<sup>−2</sup> hari<sup>−1</sup>)</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus pada efisiensi surya hingga asimilat; respirasi rinci di Buku 03 dan alokasi panen di Buku 19.</p>
+<p>Fokus pada efisiensi konversi kanopi lapangan; definisi PAR tingkat daun tunggal di Bab 1D, respirasi di Buku 03, dan alokasi panen di Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar analisis neraca energi Bab 18A–B.</p>
+<p>Memperluas konsep PAR tingkat daun Bab 1 (Subbab 1D) ke skala kanopi dan mendasari model RUE di Bab 18B.</p>
 </details>
 </details>
 <details>
@@ -2376,26 +2380,26 @@
 <p><strong>Catatan:</strong> Pemeriksaan integrasi kuantitatif reaksi terang, siklus Calvin, fotorespirasi, serta proyek analisis sistem fotosintesis.</p>
 <details>
 <summary><h3>A. Neraca Energi Lengkap dari Foton PAR hingga Sintesis G3P untuk C3, C3+PR, C4, dan CAM</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan neraca energi lengkap dari foton par hingga sintesis g3p untuk c3, c3+pr, c4, dan cam.</p>
+<p><strong>Catatan:</strong> Pemeriksaan neraca energi lengkap dari foton PAR hingga sintesis G3P untuk C3, C3+pr, C4, dan CAM.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyusun neraca energi lengkap (foton, ATP, NADPH) hingga sintesis G3P dan ekuivalen heksosa.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Kebutuhan foton minimum per mol CO<sub>2</sub> antara C3 murni, C3+PR (v<sub>o</sub>/v<sub>c</sub> = 0,25), C4, dan CAM.</li>
-<li>Efisiensi termodinamika dari foton PAR (~217,5 kJ mol<sup>−1</sup> pada 550 nm) ke energi kimia karbohidrat (479 kJ mol<sup>−1</sup> CH<sub>2</sub>O).</li>
+<li>Efisiensi termodinamika dari foton PAR (~217,5 kJ mol<sup>−1</sup> pada 550 nm) ke energi kimia karbohidrat (478,3 kJ mol<sup>−1</sup> CH<sub>2</sub>O).</li>
 <li>Primer: Heldt & Piechulla (2011), Bab 6–8, hlm. 170–175, 198–202.</li>
 <li>Pelengkap: Nelson & Cox (2021), Bab 20, §20.3–20.4, hlm. 765–772.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kebutuhan per CO<sub>2</sub> neto: C3 murni 3 ATP + 2 NADPH (~9–10 foton); C3+PR (v<sub>o</sub>/v<sub>c</sub> = 0,25) ~4,33 ATP + 2,67 NADPH; C4 5 ATP + 2 NADPH (~12 foton); CAM ~5,5–6,5 ATP + 2 NADPH.</p>
+<p>Kebutuhan per CO<sub>2</sub> neto: C3 murni 3 ATP + 2 NADPH (~9–10 foton); C3+PR (v<sub>o</sub>/v<sub>c</sub> = 0,25) 4,43 ATP + 2,86 NADPH; C4 5 ATP + 2 NADPH (~12 foton); CAM ~5,5–6,5 ATP + 2 NADPH.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ol>
-<li>Tentukan rasio ATP dan NADPH per CO<sub>2</sub> neto sesuai jalur karbon.</li><li>Hitung foton minimum dari Z-skema ditambah aliran elektron siklik (CEF) penutup defisit ATP.</li><li>Hitung efisiensi η = 479 kJ mol<sup>−1</sup> / (N<sub>foton</sub> × 217,5 kJ mol<sup>−1</sup>).</li>
+<li>Tentukan rasio ATP dan NADPH per CO<sub>2</sub> neto sesuai jalur karbon.</li><li>Hitung foton minimum dari Z-skema ditambah aliran elektron siklik (CEF) penutup defisit ATP.</li><li>Hitung efisiensi η = 478,3 kJ mol<sup>−1</sup> / (N<sub>foton</sub> × 217,5 kJ mol<sup>−1</sup>).</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Untuk C3 murni dengan 10 foton (550 nm, 217,5 kJ mol<sup>−1</sup>), masukan energi = 2175 kJ mol<sup>−1</sup>. Efisiensi ke unit CH<sub>2</sub>O (479 kJ mol<sup>−1</sup>) = 479/2175 = 22,0% terhadap PAR terserap.</p>
-<p><strong>Latihan:</strong> Jika C4 membutuhkan 12 foton (217,5 kJ mol<sup>−1</sup>) per mol CO<sub>2</sub> untuk menyimpan 479 kJ mol<sup>−1</sup>, berapa efisiensi PAR-nya? (jawab: 18,4%)</p>
+<p><strong>Contoh:</strong> Untuk C3 murni dengan 10 foton (550 nm, 217,5 kJ mol<sup>−1</sup>), masukan energi = 2175 kJ mol<sup>−1</sup>. Efisiensi ke unit CH<sub>2</sub>O (478,3 kJ mol<sup>−1</sup>) = 478,3/2175 = 22,0% terhadap PAR terserap.</p>
+<p><strong>Latihan:</strong> Jika C4 membutuhkan 12 foton (217,5 kJ mol<sup>−1</sup>) per mol CO<sub>2</sub> untuk menyimpan 478,3 kJ mol<sup>−1</sup>, berapa efisiensi PAR-nya? (jawab: 18,3%)</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada neraca hingga G3P; katabolisme heksosa di Buku 03 dan sintesis sukrosa/pati di Buku 19.</p>
 <h4>Keterkaitan</h4>
@@ -2403,7 +2407,7 @@
 </details>
 <details>
 <summary><h3>B. Produktivitas Biomassa dan Efisiensi Penggunaan Radiasi (RUE) Tanaman Pangan</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan produktivitas biomassa dan efisiensi penggunaan radiasi (rue) tanaman pangan.</p>
+<p><strong>Catatan:</strong> Pemeriksaan produktivitas biomassa dan efisiensi penggunaan radiasi (RUE) tanaman pangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghitung akumulasi biomassa kanopi menggunakan model intersep cahaya dan RUE.</p>
@@ -2430,7 +2434,7 @@
 </details>
 <details>
 <summary><h3>C. Integrasi Pengukuran Gabungan PAM dan IRGA untuk Diagnostik Lapangan</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan integrasi pengukuran gabungan pam dan irga untuk diagnostik lapangan.</p>
+<p><strong>Catatan:</strong> Pemeriksaan integrasi pengukuran gabungan PAM dan IRGA untuk diagnostik lapangan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menggabungkan ETR (PAM) dan A<sub>n</sub> (IRGA) untuk memisahkan laju karboksilasi (v<sub>c</sub>) dan oksigenasi (v<sub>o</sub>).</p>
@@ -2457,7 +2461,7 @@
 </details>
 <details>
 <summary><h3>D. Audit Kesalahan Umum Stoikiometri ATP/NADPH dan Keseimbangan Redoks</h3></summary>
-<p><strong>Catatan:</strong> Pemeriksaan audit kesalahan umum stoikiometri atp/nadph dan keseimbangan redoks.</p>
+<p><strong>Catatan:</strong> Pemeriksaan audit kesalahan umum stoikiometri ATP/NADPH dan keseimbangan redoks.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengidentifikasi dan mengoreksi kesalahan perhitungan stoikiometri ATP, NADPH, dan proton kloroplas.</p>
@@ -2480,7 +2484,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada audit kloroplas; c-ring mitokondria (c<sub>8</sub>/c<sub>10</sub>) dibahas di Buku 03.</p>
 <h4>Keterkaitan</h4>
-<p>Meninjau ulang secara kritis Bab 8A–C dan Subbab 18A.</p>
+<p>Meninjau ulang secara kritis Bab 7 (Subbab 7B–C), Bab 6 (Subbab 6C), dan Subbab 18A.</p>
 </details>
 <details>
 <summary><h3>E. Desain Eksperimen Karakterisasi Mutan Aparatus Fotosintesis</h3></summary>
@@ -2534,6 +2538,6 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pemodelan asimilasi fotosintetik kanopi; respirasi malam penuh di Buku 03 dan alokasi organ simpanan di Buku 19.</p>
 <h4>Keterkaitan</h4>
-<p>Sintesis akhir seluruh buku dari biofisika cahaya Bab 2–8, FvCB Bab 14B, hingga pengukuran Bab 15–18.</p>
+<p>Sintesis akhir seluruh buku dari biofisika cahaya Bab 2–7, kinetika RuBisCO Bab 8, FvCB Bab 14B, hingga pengukuran Bab 15–18.</p>
 </details>
 </details>
