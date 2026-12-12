@@ -18,7 +18,7 @@
 <p>Anggaran waktu ideal: T_total = 5' (klarifikasi) + 10' (desain) + 20' (kode) + 10' (uji) = 45 menit.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Misalkan soal berbunyi 'Cari pasangan elemen berjumlah K'. Alih-alih langsung mengetik loop bersarang, kandidat bertanya: (1) apakah array sudah terurut?, (2) bolehkah ada bilangan negatif atau duplikat?, (3) apa yang dikembalikan jika tak ada pasangan? Tiga pertanyaan dalam 2 menit ini menentukan apakah solusi optimalnya Two Pointers O(1) ruang atau Hash Map O(N) ruang. Latihan: Susun 3 pertanyaan klarifikasi untuk soal 'Hapus karakter duplikat dalam string'.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: struktur sesi dan aspek penilaian coding interview; wawancara perilaku (behavioral) dan desain sistem (Buku 26) di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Menjadi gerbang pembuka Buku 22 dan landasan disiplin menuju kerangka BUD di 1.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
@@ -39,7 +39,7 @@
 <p>Jika masalah meminta membaca seluruh array berukuran N tanpa pra-syarat terurut, maka BCR ≥ Ω(N).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Diberikan dua array A dan B berukuran N = 10^5, hitung jumlah elemen yang sama. Brute force membandingkan semua pasangan membutuhkan O(N^2) = 10^10 operasi. Bottleneck-nya adalah pencarian elemen A[i] di B dalam O(N). Dengan mengindeks B ke dalam Hash Set (biaya O(N)), pencarian turun jadi O(1) per elemen sehingga total waktu menjadi O(N) — menyamai BCR Ω(N)! Latihan: Mengapa BCR masalah mencetak seluruh pasangan berjumlah K tetap bisa Ω(N^2) pada kasus terburuk?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: teknik BUD dan BCR untuk masalah array/string; teknik Base Case & Build untuk rekursi dibahas di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menindaklanjuti alur sesi 1.A dan menjadi pola pikir utama sebelum memilih Hash Map di Bab 2. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Skiena, Algorithm Design Manual Ed. 3 (2020) §1.</p>
@@ -60,7 +60,7 @@
 <p>Biaya slice arr[0:k] pada Python/Java: O(k) waktu dan O(k) ruang tambahan; gunakan indeks batas (l, r) agar O(1).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada array N = 10^5, memanggil list.pop(0) di dalam loop while berukuran N memicu pergeseran N + (N-1) + ... + 1 ≈ 5×10^9 operasi (TLE!). Menggantinya dengan collections.deque.popleft() atau indeks pointer l += 1 menurunkan biaya total dari O(N^2) menjadi O(N). Latihan: Sebutkan perbedaan kompleksitas antara set di C++ (RB-Tree O(log N)) dan set di Python (Hash Table O(1) rata-rata)!</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: analisis biaya operasi pustaka standar dalam konteks wawancara; manajemen memori tingkat OS di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Menyiapkan kesadaran biaya bahasa sebelum membahas Dynamic Array di 1.D dan StringBuilder di 1.E. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §1 & §5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII.</p>
@@ -81,7 +81,7 @@
 <p>Deret geometrik penyalinan: ∑_{i=0}^{⌊log2 N⌋} 2^i &lt; 2N; biaya amortisasi = (N + 2N) / N = 3 = O(1).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Jika array dinamis berkapasitas awal 1 menerima 8 elemen berurutan, realokasi terjadi saat menyisipkan elemen ke-2 (salin 1), ke-3 (salin 2), dan ke-5 (salin 4). Total penyalinan = 1 + 2 + 4 = 7 elemen, ditambah 8 penulisan dasar = 15 operasi untuk 8 append (&lt; 2 operasi per append!). Sebaliknya, jika kapasitas hanya ditambah +10 secara tetap (bukan dikali 2), total biaya menjadi O(N^2). Latihan: Mengapa Python/C++ menumbuhkan kapasitas secara eksponensial (×1,5 atau ×2) alih-alih linier (+100)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: analisis agregat penggandaan dynamic array; metode potensial formal telah dibahas pada Buku 01–06.</p>
 <h4>Keterkaitan</h4>
 <p>Menyambungkan mekanika dynamic array ke biaya penyusunan string di 1.E. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §16.4.</p>
@@ -102,7 +102,7 @@
 <p>Konkatenasi naif N langkah: ∑_{k=1}^{N} k = N(N+1)/2 = Θ(N^2); dengan buffer + join: Θ(N) waktu dan ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Menggabungkan 50.000 kata berpanjang 5 karakter memakai `res += kata` pada Java atau Go menyalin ~250.000 × 50.000 / 2 ≈ 6,25×10^9 karakter (~beberapa detik). Memakai `StringBuilder` atau `''.join(daftar_kata)` hanya menyalin tepat 250.000 karakter sekali (&lt; 5 ms!). Latihan: Mengapa `s += c` pada C++ `std::string` tetap O(1) amortisasi sedangkan di Java `String` menjadi O(N^2)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: biaya konstruksi string di wawancara; algoritma pencocokan string dibahas di Bab 8.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 1 dengan fondasi biaya string sebelum masuk ke Hash Map di Bab 2. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §6.</p>
@@ -127,7 +127,7 @@
 <p>Load factor α = n / m; waktu pencarian rata-rata dengan chaining adalah Θ(1 + α).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah Hash Table berukuran M = 8 bucket dengan ambang α = 0,75 mampu menampung maksimal 8 × 0,75 = 6 kunci sebelum rehashing. Ketika kunci ke-7 masuk, kapasitas digandakan menjadi M = 16 dan ke-7 kunci dihitung ulang indeksnya dengan mod 16. Jika dua kunci sama-sama menghasilkan h(k) mod 8 = 3, keduanya disimpan di bucket ke-3 (chaining). Latihan: Mengapa Java 8 mengubah linked list pada bucket yang terlalu panjang (≥ 8 elemen) menjadi Red-Black Tree?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: mekanika konseptual Hash Table yang sering ditanyakan di wawancara; analisis fungsi hash kriptografis di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Menghubungkan fondasi Hash Table (Buku 02) ke pola pemecahan soal wawancara di 2.B–2.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §11.1–§11.4; McDowell, Cracking the Coding Interview Ed. 6 (2015) §1.</p>
@@ -148,7 +148,7 @@
 <p>Kompleksitas Two Sum satu-lintasan: O(N) waktu, O(N) ruang tambahan (mengalahkan sorting O(N log N) jika indeks asli wajib dipertahankan).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Array nums = [2, 7, 11, 15], target = 9. i=0 (x=2): need = 9-2 = 7 (belum ada di seen) → simpan seen[2]=0. i=1 (x=7): need = 9-7 = 2 → ada di seen[2]=0! Langsung kembalikan [0, 1]. Uji kasus angka sama: nums = [3, 3], target = 6 → i=0 simpan seen[3]=0; i=1 cek need=3 (ada di 0) → kembalikan [0, 1] dengan aman. Latihan: Bagaimana jika target = 6 dan nums = [3, 2, 4]?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pencarian pasangan tak terurut menggunakan Hash Map/Set; varian array terurut dibahas di Bab 3.A.</p>
 <h4>Keterkaitan</h4>
 <p>Penerapan langsung optimasi BUD (Bab 1.B) dan menjadi batu loncatan menuju Prefix Sum + Hash Map di Bab 5.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Skiena, Algorithm Design Manual Ed. 3 (2020) §3.</p>
@@ -169,7 +169,7 @@
 <p>Perbandingan dua string berpanjang N: Sorting O(N log N) vs Frequency Array[26] O(N) waktu dan O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Uji apakah 'anagram' dan 'nagaram' adalah anagram. Inisialisasi freq[26] = {0}. Pada indeks 0..6: 'a' (+1) dan 'n' (-1), dst. Setelah loop selesai, seluruh 26 sel bernilai 0 → benar anagram! Untuk N = 10^6, array[26] hanya memakai 104 byte memori (O(1)) dan berjalan 10× lebih cepat daripada sorting. Latihan: Kapan array[26] tidak cukup dan kita wajib memakai Hash Map?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: penghitungan frekuensi standar; teknik pengelompokan berbasis kunci kanonik dibahas di 2.D.</p>
 <h4>Keterkaitan</h4>
 <p>Mendasari Window Frequency Counter di Bab 4.A dan 4.D serta Valid Anagram di Bab 7.C. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -190,7 +190,7 @@
 <p>Group Anagrams pada N kata berpanjang rata-rata K: O(N · K log K) via sort kunci, atau O(N · K · 26) = O(NK) via tuple frekuensi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Input ['eat', 'tea', 'tan', 'ate', 'nat', 'bat']. Dengan kunci tuple frekuensi (atau string terurut): 'eat', 'tea', 'ate' ketiganya memetakan ke kunci 'aet' (atau tuple (1,0,0,0,1,...,1,...)), masuk ke satu bucket; 'tan' dan 'nat' ke 'ant'; 'bat' ke 'abt'. Hasil: 3 kelompok dalam satu kali sapuan! Latihan: Apa kunci kanonik yang tepat untuk mengelompokkan string hasil geser Caesar ('abc' dan 'bcd')?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: perancangan kunci kanonik untuk pengelompokan; Rolling Hash untuk pencarian substring dibahas di Bab 8.D.</p>
 <h4>Keterkaitan</h4>
 <p>Memperluas Frequency Map (2.C) menjadi kunci komposit Hash Map sebelum membahas jebakan Hash Map di 2.E. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Laaksonen, Competitive Programmer's Handbook (2018) §4.</p>
@@ -211,7 +211,7 @@
 <p>Jika N = 10^5 elemen masuk ke satu bucket akibat tabrakan, N penyisipan menjadi ∑_{i=1}^N i ≈ 5×10^9 operasi = Θ(N^2).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada kontes atau wawancara C++, `unordered_map&lt;int, int&gt;` dengan kapasitas bucket pangkat 2 atau prima tetap dapat ditembus oleh kelipatan 107897 (atau 126271) sehingga 10^5 penyisipan memakan waktu &gt; 3 detik. Penambahan custom hash acak (seperti SplitMix64 dengan random salt berbasis waktu) mengembalikan waktu ke ~15 ms! Latihan: Mengapa Python `dict` dan Go `map` tahan terhadap anti-hash statis?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: jebakan praktis Hash Map; desain struktur data gabungan berbasis Hash Map (LRU/LFU) dibahas di Bab 12.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 2 dengan kesadaran rekayasa sebelum beralih ke teknik pointer bebas-memori tambahan di Bab 3. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §4; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §11.3.</p>
@@ -236,7 +236,7 @@
 <p>Container With Most Water: luas(l, r) = (r - l) · min(h[l], h[r]); selalu geser ujung yang lebih pendek karena lebar pasti menyusut.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Array terurut [1, 2, 4, 6, 10], target = 8. Awal: l=0 (1), r=4 (10) → 1+10 = 11 &gt; 8 → geser r=3 (6). Cek l=0 (1), r=3 (6) → 1+6 = 7 &lt; 8 → geser l=1 (2). Cek l=1 (2), r=3 (6) → 2+6 = 8 == target! Selesai dalam 3 langkah dengan O(1) ruang tambahan (tanpa Hash Map). Latihan: Mengapa pada Container With Most Water menggeser dinding yang lebih tinggi tidak pernah menghasilkan luas lebih besar?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Two Pointers konvergen pada array terurut atau fungsi monotonik; varian jendela berjalan dibahas di Bab 4.</p>
 <h4>Keterkaitan</h4>
 <p>Menjadi alternatif hemat memori bagi Two Sum Hash Map (Bab 2.B) dan mendasari Trapping Rain Water O(1) di Bab 11.D. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8.1; McDowell, Cracking the Coding Interview Ed. 6 (2015) §16.</p>
@@ -257,7 +257,7 @@
 <p>Kompleksitas in-place: O(N) waktu (tepat 1 lintasan) dan O(1) ruang tambahan; stabilitas urutan relatif terjaga.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hapus duplikat maksimal 1 kali pada nums = [1, 1, 2, 2, 3]. Awal: slow=1. fast=1 (1 == nums[0]) → lewati; fast=2 (2 != nums[0]) → nums[1]=2, slow=2; fast=3 (2 == nums[1]) → lewati; fast=4 (3 != nums[1]) → nums[2]=3, slow=3. Hasil valid sepanjang 3: [1, 2, 3]. Latihan: Bagaimana mengubah syarat perbandingan jika setiap angka diperbolehkan muncul maksimal 2 kali?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pemadatan array in-place; algoritma deteksi siklus Fast–Slow Floyd pada linked list/graf fungsional dibahas di Buku 11 & 23.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan konsep pointer searah menuju partisi tiga arah di 3.C dan normalisasi spasi di Bab 7.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §1.</p>
@@ -278,7 +278,7 @@
 <p>Setiap iterasi memajukan mid atau menurunkan high sebesar 1 sehingga total iterasi ≤ N dan total swap ≤ N.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Urutkan [2, 0, 2, 1, 1, 0]. Awal: low=0, mid=0, high=5. mid=0 (val 2) → swap dengan high=5 (0) → [0,0,2,1,1,2], high=4 (mid tetap 0!). mid=0 (val 0) → swap dengan low=0 → low=1, mid=1. mid=1 (val 0) → low=2, mid=2. mid=2 (val 2) → swap dengan high=4 (1) → [0,0,1,1,2,2], high=3. mid=2 (val 1) → mid=3. mid=3 (val 1) → mid=4 &gt; high → selesai! Hasil: [0, 0, 1, 1, 2, 2]. Latihan: Mengapa mid tidak boleh dimajukan saat menukar dengan high?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: partisi 3-arah satu-lintasan; penerapan partisi ini pada Quickselect dibahas di Bab 14.B.</p>
 <h4>Keterkaitan</h4>
 <p>Menyempurnakan teknik pointer 3.B dan menjadi fondasi partisi Quickselect di Bab 14.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §7.</p>
@@ -299,7 +299,7 @@
 <p>Kompleksitas: O(m + n) waktu, O(1) ruang tambahan; loop berhenti segera setelah p2 &lt; 0 (sisa A sudah di tempat yang tepat).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>A = [1, 3, 5, 0, 0, 0] (m=3), B = [2, 4, 6] (n=3). p1=2 (5), p2=2 (6), k=5 → tulis 6 (k=4, p2=1). p1=2 (5), p2=1 (4) → tulis 5 (k=3, p1=1). p1=1 (3), p2=1 (4) → tulis 4 (k=2, p2=0). p1=1 (3), p2=0 (2) → tulis 3 (k=1, p1=0). p1=0 (1), p2=0 (2) → tulis 2 (k=0, p2=-1). p2 &lt; 0 → selesai! A = [1, 2, 3, 4, 5, 6]. Latihan: Mengapa sisa elemen A tidak perlu disalin jika B habis lebih dulu?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: penggabungan mundur ketika buffer akhir tersedia; penggabungan K array via Heap dibahas di Bab 14.E.</p>
 <h4>Keterkaitan</h4>
 <p>Pola pengisian mundur ini digunakan kembali secara langsung pada URLify / Replace-and-Remove di Bab 7.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1 & §10; Aziz dkk., Elements of Programming Interviews in Python (2016) §6.4.</p>
@@ -320,7 +320,7 @@
 <p>Panjang rentang inklusif [l, r] = r - l + 1; panjang rentang setengah-terbuka [l, r) = r - l.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada soal Squares of a Sorted Array (misal [-4, -1, 0, 3, 10]), kita membandingkan |nums[l]| dan |nums[r]| lalu mengisi hasil dari k = N - 1 ke 0. Jika memakai `while l &lt; r`, elemen terakhir saat l == r (nilai 0) akan terlewat dan slot hasil[0] tetap 0 secara kebetulan atau salah bila elemen tengahnya 2! Memakai `while l ≤ r` memastikan seluruh N elemen terisi. Latihan: Kapan `while l &lt; r` wajib dipakai alih-alih `while l ≤ r`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: disiplin invarian pointer pada array/string; invarian Binary Search dibahas khusus di Bab 10.A.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 3 dengan jaring pengaman formal sebelum beralih ke Sliding Window di Bab 4. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §5.</p>
@@ -345,7 +345,7 @@
 <p>Pembaruan jendela jumlah: sum_baru = sum_lama + nums[r] - nums[r - K]; kompleksitas O(N) waktu, O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari jumlah maksimum subarray berpanjang K = 3 pada [2, 1, 5, 1, 3, 2]. Awal (r=0..2): sum = 2+1+5 = 8 (maks=8). r=3: sum = 8 + 1 - 2 = 7. r=4: sum = 7 + 3 - 1 = 9 (maks=9!). r=5: sum = 9 + 2 - 5 = 6. Total 6 langkah → maksimum 9 pada [5, 1, 3]. Latihan: Bagaimana menjaga variabel `matches` pada Find All Anagrams agar tidak perlu memindai 26 huruf di setiap indeks?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: jendela ukuran tetap K; Sliding Window Maximum memakai Monotonic Deque dibahas di Bab 11.E.</p>
 <h4>Keterkaitan</h4>
 <p>Menggunakan Frequency Array (Bab 2.C) dan mengawali pembahasan jendela dinamis di 4.B. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8.2; McDowell, Cracking the Coding Interview Ed. 6 (2015) §1.</p>
@@ -366,7 +366,7 @@
 <p>Karena l dan r masing-masing bergerak maju maksimal N kali, total iterasi loop dalam + luar adalah ≤ 2N = O(N).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari panjang substring terpanjang tanpa karakter berulang pada s = 'abcabcbb'. r=0 ('a'): [0..0] len 1; r=1 ('b'): len 2; r=2 ('c'): len 3. r=3 ('a'): last['a']=0 ≥ l(0) → lompat l = 0+1 = 1, jendela 'bca' len 3. r=4 ('b'): last['b']=1 ≥ l(1) → l=2, 'cab' len 3. r=5 ('c'): l=3, 'abc' len 3. r=6 ('b'): last['b']=4 ≥ l(3) → l=5, 'cb' len 2. r=7 ('b'): l=7, 'b' len 1. Maksimum = 3! Latihan: Mengapa syarat lompat harus mengecek `last[ch] ≥ l`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: jendela dinamis panjang maksimum; jendela panjang minimum dibahas di 4.D.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan 4.A menuju teknik At-Most-K di 4.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Laaksonen, Competitive Programmer's Handbook (2018) §8.2.</p>
@@ -387,7 +387,7 @@
 <p>Exactly(K) = AtMost(K) - AtMost(K - 1); setiap langkah r pada AtMost(K) menambah (r - l + 1) ke total cacah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hitung subarray dengan tepat K = 2 angka berbeda pada [1, 2, 1, 2, 3]. AtMost(2): r=0(+1), r=1(+2), r=2(+3), r=3(+4), r=4(buang hingga [2,3] → +2) = 12. AtMost(1): r=0(+1), r=1(+1), r=2(+1), r=3(+1), r=4(+1) = 5. Maka Exactly(2) = 12 - 5 = 7 subarray! (Verifikasi: [1,2], [2,1], [1,2], [2,3], [1,2,1], [2,1,2], [1,2,1,2] → tepat 7!). Latihan: Apa yang terjadi pada rumus ini jika K = 0?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pencacahan subarray dengan syarat monotonik non-negatif; untuk jumlah persis K pada bilangan negatif gunakan Prefix Sum + Hash Map (Bab 5.B).</p>
 <h4>Keterkaitan</h4>
 <p>Menyambungkan 4.B dengan pola pencacahan dan membandingkannya dengan Prefix Sum + Hash Map di Bab 5.B. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8.2; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -408,7 +408,7 @@
 <p>Kompleksitas: O(|S| + |T|) waktu (pengecekan validitas O(1) via `have == need` alih-alih membandingkan seluruh isi Hash Map) dan O(|Σ|) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>S = 'ADOBECODEBANC', T = 'ABC' (need = 3). Ekspansi r mencapai indeks 5 ('ADOBEC'): have=3 == need → catat len 6 ('ADOBEC'). Susutkan l=1 ('DOBEC'): 'A' hilang → have=2. Lanjut r hingga indeks 10 ('DOBECODEBA'): have=3 → susutkan l hingga indeks 5 ('CODEBA', len 6). Lanjut r=12 ('C'): susutkan l hingga indeks 9 ('BANC', len 4!). Hasil terpendek = 'BANC'. Latihan: Mengapa kondisi penyusutan memakai `while have == need` alih-alih `while have &gt; need`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Minimum Window Substring dan varian sub-sequence window; string matching eksak KMP/Rabin-Karp dibahas di Bab 8.</p>
 <h4>Keterkaitan</h4>
 <p>Puncak pola Sliding Window dinamis sebelum mengevaluasi batas kegagalannya di 4.E. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.</p>
@@ -429,7 +429,7 @@
 <p>Kasus kontra: array [2, -1, 2], target ≥ 3. Jendela [2, -1] berjumlah 1 &lt; 3 (lanjut), [2, -1, 2] berjumlah 3 ≥ 3; jika ada [-2, 5], membuang 2 dari kiri bisa melanggar aturan penyusutan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Soal: cari jumlah subarray yang jumlahnya tepat K = 3 pada array [1, -1, 3, 0]. Jika memakai Sliding Window: saat di [1, -1, 3] (sum=3), menyusutkan kiri membuang 1 → [-1, 3] (sum=2 &lt; 3), lalu r=3 menambah 0 → [-1, 3, 0] (sum=2), melewatkan [3, 0]! Dengan Prefix Sum + Hash Map (Bab 5.B), semua subarray termasuk [1, -1, 3], [3], [1, -1, 3, 0], dan [3, 0] terhitung tepat 4 buah! Latihan: Mengapa Sliding Window tetap sah pada array yang seluruh elemennya ≥ 0?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: analisis kegagalan Sliding Window pada bilangan negatif; implementasi penggantinya dibahas di Bab 5 dan Bab 11.E.</p>
 <h4>Keterkaitan</h4>
 <p>Menjadi jembatan langsung dari Bab 4 menuju Prefix Sum + Hash Map di Bab 5. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8.2 & §9.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -454,7 +454,7 @@
 <p>sum(l, r) = pref[r + 1] - pref[l]. Pra-komputasi: O(N); tiap kueri: O(1).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Array nums = [3, -2, 5, 1]. Bangun pref = [0, 3, 1, 6, 7]. Kueri jumlah rentang [1 .. 3] (-2 + 5 + 1 = 4): pref[3 + 1] - pref[1] = pref[4] - pref[1] = 7 - 3 = 4! Kueri rentang [0 .. 2]: pref[3] - pref[0] = 6 - 0 = 6. Latihan: Mengapa Prefix Sum tidak efisien jika ada banyak pembaruan nilai elemen di tengah jalan?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: array statis tanpa update titik; untuk pembaruan titik dinamis gunakan Fenwick/Segment Tree (Buku 04).</p>
 <h4>Keterkaitan</h4>
 <p>Menjadi fondasi bagi Prefix Sum + Hash Map (5.B), Prefix Modulo (5.C), dan Prefix 2D (5.E). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §9.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.</p>
@@ -475,7 +475,7 @@
 <p>pref[j] - pref[i] = K ⇔ pref[i] = pref[j] - K; kompleksitas O(N) waktu dan O(N) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Array [1, -1, 3, 0], K = 3. Awal: count={0:1}, curr=0, ans=0. i=0 (1): curr=1, cek 1-3=-2 (0) → count={0:1, 1:1}. i=1 (-1): curr=0, cek 0-3=-3 (0) → count={0:2, 1:1}. i=2 (3): curr=3, cek 3-3=0 → ada 2! ans=2, count={0:2, 1:1, 3:1}. i=3 (0): curr=3, cek 3-3=0 → ada 2! ans=4, count={0:2, 1:1, 3:2}. Total 4 subarray valid! Latihan: Apa yang salah jika kita menginisialisasi `count = {}` tanpa `{0: 1}`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pencacahan atau panjang terpanjang subarray berjumlah K; jika ditanya subarray terpendek dengan sum ≥ K pada angka negatif, gunakan Monotonic Deque (Bab 11.E).</p>
 <h4>Keterkaitan</h4>
 <p>Menjawab batas kegagalan Sliding Window di Bab 4.E dan memadukan 2.B dengan 5.A. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Laaksonen, Competitive Programmer's Handbook (2018) §9.1.</p>
@@ -496,7 +496,7 @@
 <p>Sisa ter-normalisasi: rem = ((curr_sum % K) + K) % K; untuk panjang terpanjang, simpan indeks PERTAMA kemunculan tiap sisa di Hash Map.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Array biner [0, 1, 0, 1, 1] → ubah 0 menjadi -1: [-1, 1, -1, 1, 1]. Simpan first_idx = {0: -1}. i=0: sum=-1, first[-1]=0. i=1: sum=0 → sudah ada di -1 → panjang 1 - (-1) = 2! i=2: sum=-1 → sudah ada di 0 → panjang 2 - 0 = 2. i=3: sum=0 → panjang 3 - (-1) = 4! i=4: sum=1, first[1]=4. Panjang maksimum = 4 ([0, 1, 0, 1]). Latihan: Bagaimana mencari panjang subarray terpanjang yang jumlahnya habis dibagi 5 pada array [-3, 1, 2, -2, 5]?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: transformasi nilai biner dan kongruensi modulo satu-dimensi; teorema bilangan lanjut dibahas di Buku 12/25.</p>
 <h4>Keterkaitan</h4>
 <p>Varian khusus dari 5.B yang sering muncul di wawancara Google dan Meta. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Laaksonen, Competitive Programmer's Handbook (2018) §9.1.</p>
@@ -517,7 +517,7 @@
 <p>ans[i] = (∏_{j &lt; i} nums[j]) · (∏_{j &gt; i} nums[j]); kompleksitas O(N) waktu dan O(1) ruang tambahan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Input nums = [1, 2, 3, 4]. Sapuan kiri (pref=1): ans[0]=1 (pref=1), ans[1]=1 (pref=2), ans[2]=2 (pref=6), ans[3]=6 (pref=24) → ans = [1, 1, 2, 6]. Sapuan kanan (suff=1): i=3 ans[3]*=1 (6, suff=4); i=2 ans[2]*=4 (8, suff=12); i=1 ans[1]*=12 (12, suff=24); i=0 ans[0]*=24 (24). Hasil akhir: [24, 12, 8, 6]. Latihan: Bagaimana hasil pola ini jika array input adalah [-1, 1, 0, -3, 3]?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: penggabungan prefiks-sufiks pada array 1D; teknik serupa untuk Trapping Rain Water dibahas di Bab 11.D.</p>
 <h4>Keterkaitan</h4>
 <p>Memperluas ide prefiks (5.A) ke kombinasi prefiks–sufiks tanpa pembagian. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §5.</p>
@@ -538,7 +538,7 @@
 <p>Jumlah submatriks (r1, c1)..(r2, c2) (0-indexed, P 1-indexed): P[r2+1][c2+1] - P[r1][c2+1] - P[r2+1][c1] + P[r1][c1].</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Array 5 elemen awal [0, 0, 0, 0, 0]. Update 1: tambah +10 pada [1..3] → diff[1]+=10, diff[4]-=10. Update 2: tambah +5 pada [2..4] → diff[2]+=5, diff[5]-=5. Isi diff[0..4] = [0, 10, 5, 0, -10]. Jalankan prefix sum: [0, 10, 15, 15, 5] — tepat dalam O(1) per update! Latihan: Mengapa pada rumus Prefix Sum 2D suku terakhir +P[r1][c1] harus ditambahkan kembali?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pembaruan batch offline (Difference Array) dan kueri 2D statis; update-kueri interaktif online dibahas pada Segment Tree (Buku 04).</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 5 dengan menghubungkan Prefix Sum ke aplikasi interval (Bab 6.D) dan Matriks 2D (Bab 9). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §9.1; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.</p>
@@ -563,7 +563,7 @@
 <p>(A^R B^R)^R = BA; kompleksitas tepat 2N pertukaran = O(N) waktu dan O(1) ruang tambahan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Rotasi kanan K = 3 pada [1, 2, 3, 4, 5, 6, 7] (N=7): (1) balik semua → [7, 6, 5, 4, 3, 2, 1]; (2) balik 3 elemen depan [0..2] → [5, 6, 7, 4, 3, 2, 1]; (3) balik sisanya [3..6] → [5, 6, 7, 1, 2, 3, 4]. Cocok! Latihan: Bagaimana urutan tiga pembalikan jika diminta rotasi ke KIRI sejauh K langkah?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: rotasi array 1D in-place; rotasi matriks 2D 90° dibahas di Bab 9.B.</p>
 <h4>Keterkaitan</h4>
 <p>Pola pembalikan berpasangan ini dipakai langsung pada Reverse Words in a String di Bab 7.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5; Bentley, Programming Pearls Ed. 2 (1999) §2.3.</p>
@@ -584,7 +584,7 @@
 <p>Setiap swap menempatkan minimal 1 angka ke posisi finalnya, sehingga total swap maksimal N dan total waktu O(N) dengan O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Input [3, 4, -1, 1] (N = 4). i=0 (val 3): tukar ke indeks 2 (-1) → [-1, 4, 3, 1]. i=0 (-1 ≤ 0, lewati). i=1 (val 4): tukar ke indeks 3 (1) → [-1, 1, 3, 4]. Sekarang di i=1 ada val 1! Tukar ke indeks 0 (-1) → [1, -1, 3, 4]. i=2 (val 3 == 2+1), i=3 (val 4 == 3+1). Pindai: indeks 1 tidak bernilai 2 → First Missing Positive = 2! Latihan: Mengapa syarat loop wajib memakai `nums[i] != nums[nums[i] - 1]` alih-alih `nums[i] != i + 1`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: modifikasi array in-place saat nilai berada di rentang 1..N; jika array read-only gunakan Floyd Cycle Detection (Find Duplicate Number).</p>
 <h4>Keterkaitan</h4>
 <p>Menunjukkan cara menghilangkan kebutuhan Hash Set (Bab 2) pada domain indeks terbatas 1..N. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.</p>
@@ -605,7 +605,7 @@
 <p>Maksimal jumlah elemen dengan frekuensi &gt; ⌊N / k⌋ adalah k - 1 (untuk k=2 → 1 kandidat; untuk k=3 → 2 kandidat).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Input [2, 2, 1, 1, 1, 2, 2] (N=7, mayoritas &gt; 3). i=0: cand=2, cnt=1; i=1: cnt=2; i=2: cnt=1; i=3: cnt=0; i=4: cand=1, cnt=1; i=5: cnt=0; i=6: cand=2, cnt=1. Hasil kandidat akhir = 2 (terbukti muncul 4 kali &gt; 3,5). Jika input tidak dijamin punya mayoritas (misal [1, 2, 3]), kandidat akhir adalah 3 sehingga sapuan verifikasi wajib dilakukan! Latihan: Mengapa pada versi N/3 kita harus mengecek `x == cand1` dan `x == cand2` sebelum mengecek `cnt1 == 0`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Boyer–Moore untuk N/2 dan N/3; generalisasi Heavy Hitters streaming (Misra–Gries) cukup disebut sebagai perluasan.</p>
 <h4>Keterkaitan</h4>
 <p>Menyelesaikan masalah frekuensi tanpa Frequency Map (Bab 2.C) dalam ruang konstan O(1). Sumber: Boyer & Moore (1991), Automated Reasoning; Aziz dkk., Elements of Programming Interviews in Python (2016) §18.</p>
@@ -626,7 +626,7 @@
 <p>Penggabungan dua interval tumpang tindih: [min(a, c), max(b, d)]; kompleksitas didominasi sorting O(N log N).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Meeting Rooms II untuk jadwal [[0, 30], [5, 10], [15, 20]]. starts = [0, 5, 15], ends = [10, 20, 30]. i=0 (0 &lt; 10) → ruang=1 (j=0); i=1 (5 &lt; 10) → ruang=2 (j=0); i=2 (15 ≥ 10) → satu rapat selesai (j=1, tetap ruang=2). Maksimum ruang serentak = 2! Latihan: Bagaimana hasilnya untuk interval bersentuhan tepat di ujung seperti [[1, 4], [4, 5]] pada Merge Intervals vs Meeting Rooms?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: interval 1D statis pada wawancara; interval tree dinamis untuk kueri titik online mengacu ke Buku 04.</p>
 <h4>Keterkaitan</h4>
 <p>Melengkapi Difference Array (Bab 5.E) untuk koordinat interval besar atau tak diskret. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §13; Laaksonen, Competitive Programmer's Handbook (2018) §6.</p>
@@ -647,7 +647,7 @@
 <p>Kompleksitas Next Permutation & Stock I/II: O(N) waktu dan O(1) ruang tambahan.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari Next Permutation dari [1, 3, 5, 4, 2]. (1) Dari kanan: 5&gt;4&gt;2 menurun, titik turun pertama adalah i=1 (nums[1]=3 &lt; 5). (2) Elemen paling kanan &gt; 3 di ekor [5, 4, 2] adalah j=3 (nums[3]=4). Tukar 3 dan 4 → [1, 4, 5, 3, 2]. (3) Balik ekor [5, 3, 2] menjadi [2, 3, 5] → hasil akhir [1, 4, 2, 3, 5]! Latihan: Mengapa ekor [i+1 .. N-1] selalu dijamin terurut menurun sebelum dibalik?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: permutasi leksikografis dan transaksi saham rakus (Stock I/II); varian saham berkendala cooldown atau maksimal K transaksi menggunakan DP dibahas di Buku 24.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 6 dengan menggabungkan pembalikan ekor (6.A) dan transisi ke pola String di Bab 7. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5.6 & §5.10; Narayana Pandita / Knuth TAOCP Vol. 4A §7.2.</p>
@@ -672,7 +672,7 @@
 <p>Kompleksitas Expand Around Center: O(N^2) waktu, O(1) ruang tambahan (atau O(N) via algoritma Manacher).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari Longest Palindromic Substring pada s = 'babad'. Pusat ganjil i=1 ('a'): cek (0='b', 2='b') → sama! Cek (-1, 3) → stop, panjang 3 ('bab'). Pusat ganjil i=2 ('b'): cek (1='a', 3='a') → sama! Panjang 3 ('aba'). Pusat genap tak ada yang cocok. Hasil: 'bab' (panjang 3) dalam O(1) ruang! Latihan: Mengapa jumlah pusat palindrom untuk string berpanjang N adalah 2N - 1?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Two Pointers palindrom dan Expand Around Center; DP Palindromic Subsequence dibahas di Buku 24 dan algoritma Manacher O(N) disebut ringkas.</p>
 <h4>Keterkaitan</h4>
 <p>Mengaplikasikan Two Pointers (Bab 3.A) pada string dan menghemat ruang dibanding DP Buku 24. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §6.5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §1.</p>
@@ -693,7 +693,7 @@
 <p>Panjang akhir URLify = panjang_asli + 2 × jumlah_spasi; kompleksitas O(N) waktu, O(1) ruang tambahan pada char array.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kalimat ['t','h','e',' ','s','k','y'] (7 char): (1) balik semua → ['y','k','s',' ','e','h','t']; (2) balik kata 1 ('yks' → 'sky') dan kata 2 ('eht' → 'the') → ['s','k','y',' ','t','h','e'] ('sky the')! Untuk URLify 'Mr John' (7 char, 1 spasi): panjang baru = 7 + 2(1) = 9, isi mundur dari indeks 8 menghasilkan 'Mr%20John'. Latihan: Apa yang terjadi jika URLify diisi dari depan ke belakang?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: manipulasi buffer karakter in-place; fungsi split/join tingkat tinggi dipakai bila ruang O(N) diizinkan.</p>
 <h4>Keterkaitan</h4>
 <p>Menggabungkan pola Fast–Slow (Bab 3.B), Backward Merge (Bab 3.D), dan Three-Reversal (Bab 6.A). Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §6.6.</p>
@@ -714,7 +714,7 @@
 <p>Validitas bijeksi: untuk tiap i, (s[i] ∈ s2t ⇒ s2t[s[i]] == t[i]) ∧ (t[i] ∈ t2s ⇒ t2s[t[i]] == s[i]); kompleksitas O(N).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Uji s = 'badc', t = 'baba'. i=0: 'b'↔'b'. i=1: 'a'↔'a'. i=2: 'd' belum ada di s2t, tetapi 'b' sudah ada di t2s dan t2s['b'] = 'b' ≠ 'd'! Langsung kembalikan False. Jika hanya memakai 1 map `s2t`, i=2 akan salah mengizinkan 'd'→'b'. Latihan: Bagaimana cara mengecek Isomorphic Strings menggunakan satu array indeks kemunculan terakhir tanpa Hash Map?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pemetaan karakter/kata bijektif; validasi anagram lanjutan dan pengelompokan merujuk Bab 2.C–2.D.</p>
 <h4>Keterkaitan</h4>
 <p>Memperluas Frequency Map (Bab 2.C) ke pemetaan struktural dua arah. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -735,7 +735,7 @@
 <p>Perkalian digit `num1[i] × num2[j]` menyumbang ke posisi `p1 = i + j` (puluhan/carry) dan `p2 = i + j + 1` (satuan).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kalikan '123' × '45' (M=3, N=2 → array `res` ukuran 5 = [0,0,0,0,0]). i=2 ('3'), j=1 ('5'): 3×5=15 → p1=3, p2=4 → res=[0,0,0,1,5]. Setelah seluruh 6 pasangan digit dijumlahkan ke posisi masing-masing dan carry dirapikan, diperoleh [0, 5, 5, 3, 5] → buang nol di depan → '5535' (cocok dengan 123 × 45 = 5.535!). Latihan: Apa yang harus dilakukan jika salah satu string input adalah '0'?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: RLE, Look-and-Say, dan perkalian sekolah dasar O(MN); perkalian FFT/Karatsuba O(N log N) dibahas di Buku 07.</p>
 <h4>Keterkaitan</h4>
 <p>Memanfaatkan StringBuilder (Bab 1.E) dan pola writer–reader (Bab 3.B). Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §5 & §6.</p>
@@ -756,7 +756,7 @@
 <p>Cek overflow sebelum `res = res * 10 + d`: `res &gt; INT_MAX // 10` atau (`res == INT_MAX // 10` dan `d &gt; 7`).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Uji rotasi: A = 'erbottlewat', B = 'waterbottle'. len(A)==len(B)==11. A + A = 'erbottlewaterbottlewat', dan 'waterbottle' muncul tepat di indeks 8..18 → True! Uji One-Edit-Away: 'pale' vs 'ple' → beda di indeks 1 ('a' vs 'l'), majukan hanya pointer string lebih panjang ('pale' → 'l'), sisa 'le' == 'le' → True! Latihan: Mengapa syarat `len(A) == len(B)` wajib dicek sebelum menguji `B in (A + A)`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: kasus khusus jarak edit ≤ 1 dan parsing integer; Edit Distance umum (Levenshtein) menggunakan DP 2D dibahas di Buku 24.</p>
 <h4>Keterkaitan</h4>
 <p>Menyambung trik rotasi (Bab 6.A) ke domain string dan menyiapkan validasi teks di 7.F. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §6.1.</p>
@@ -777,7 +777,7 @@
 <p>Aturan IPv4 per segmen s: `1 ≤ len(s) ≤ 3`, semua digit, `(len(s) == 1 or s[0] != '0')`, dan `0 ≤ int(s) ≤ 255`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Uji Valid Number pada '1e': i=0 ('1') → seen_digit=True; i=1 ('e') → seen_exp=True, reset seen_digit=False! Setelah loop berakhir, return seen_digit → False (karena tak ada angka setelah 'e'!). Uji IPv4 '192.168.01.1': segmen ke-3 adalah '01' (len 2, diawali '0') → ditolak! Latihan: Mengapa banyak pewawancara melarang penggunaan `try-catch int()` atau `regex` pada soal Valid Number?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: validasi format standar wawancara tanpa bergantung pada engine regex; desain parser kompilator penuh di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 7 dengan ketelitian parsing sebelum beralih ke pencocokan pola substring tingkat lanjut di Bab 8. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §6; Skiena, Algorithm Design Manual Ed. 3 (2020) §3.</p>
@@ -802,7 +802,7 @@
 <p>Batas terburuk naif: (N - M + 1) · M = Θ(NM); batas bawah optimal: Ω(N + M).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada teks T = 'aaaaaaaaab' (N = 10) dan pola P = 'aaab' (M = 4): pencocokan naif mencocokkan 'aaa' lalu gagal di 'b' pada setiap posisi i = 0..5, melakukan 6×4 + 4 = 28 perbandingan karakter. Jika N = 10^5 dan M = 5×10^4, jumlah perbandingan melonjak menjadi ~2,5×10^9 (TLE!). Latihan: Mengapa fungsi `str.find` di Python/C++ standar tetap berisiko kuadratik pada kasus tertentu jika tidak memakai Two-Way Algorithm?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: analisis batas naif dan kriteria pemilihan algoritma linear; detail KMP dan Z-Algorithm dibahas di 8.B–8.C.</p>
 <h4>Keterkaitan</h4>
 <p>Menjembatani soal manipulasi string dasar (Bab 7) menuju pencocokan pola O(N+M) di 8.B–8.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §32.1; Skiena, Algorithm Design Manual Ed. 3 (2020) §6.</p>
@@ -823,7 +823,7 @@
 <p>Kompleksitas KMP: O(M) membangun tabel LPS + O(N) pemindaian teks = O(N + M) waktu dan O(M) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hitung LPS untuk P = 'ABABCABAB': lps[0]=0 ('A'), lps[1]=0 ('AB'), lps[2]=1 ('ABA'→'A'), lps[3]=2 ('ABAB'→'AB'), lps[4]=0 ('ABABC'), lps[5]=1 ('A'), lps[6]=2 ('AB'), lps[7]=3 ('ABA'), lps[8]=4 ('ABAB'). Pada S = 'ababab' (N=6), lps[5] = 4, periode = 6 - 4 = 2 membagi habis 6 → terbukti pengulangan 'ab' sebanyak 3 kali! Latihan: Mengapa saat membangun LPS kita memakai `while j &gt; 0 and P[i] != P[j]: j = lps[j - 1]`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: KMP dan deteksi pengulangan string (Repeated Substring Pattern); multi-pattern Aho–Corasick dibahas ringkas di Buku 25.</p>
 <h4>Keterkaitan</h4>
 <p>Menyediakan pencocokan pola deterministik O(N+M) sebagai pembanding Z-Algorithm (8.C) dan Rabin-Karp (8.D). Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §32.4; Laaksonen, Competitive Programmer's Handbook (2018) §26.</p>
@@ -844,7 +844,7 @@
 <p>Kompleksitas: O(N + M) waktu dan ruang karena R hanya bergerak maju maksimal |S| kali.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hitung Z-array untuk S = 'aabxaab': Z[0]=0 (konvensi). i=1 ('a'): cocok 1 → Z[1]=1, box [1,1]. i=2 ('b'): Z[2]=0. i=3 ('x'): Z[3]=0. i=4 ('aab'): cocok 3 → Z[4]=3, box [4,6]. i=5: i ≤ 6 → Z[5] = min(6-5+1, Z[5-4]) = min(2, Z[1]) = 1! i=6: min(1, Z[2]) = 0. Hasil: [0, 1, 0, 0, 3, 1, 0]. Latihan: Bagaimana cara memakai Z-array untuk menentukan Shortest Palindrome dengan membalik S?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Z-array untuk pencocokan pola dan Shortest Palindrome; Suffix Array O(N log N) dibahas di Buku 25.</p>
 <h4>Keterkaitan</h4>
 <p>Alternatif KMP (8.B) yang lebih intuitif untuk kueri LCP prefiks. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §26.3; Gusfield, Algorithms on Strings, Trees, and Sequences (1997) §1.3.</p>
@@ -865,7 +865,7 @@
 <p>Prefix hash: h[i+1] = (h[i] · B + val(S[i])) mod M; hash rentang [l..r]: (h[r+1] - h[l] · B^{r-l+1}) mod M.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Misalkan B = 10, M = 10^9 + 7, angka digit langsung ('1'→1, '2'→2, ...), teks '31415', L = 2. Awal '31': H = 3×10 + 1 = 31. Geser 1 langkah ke '14': buang '3'×10^1 → (31 - 30) = 1; kali 10 tambah 4 → 1×10 + 4 = 14! Setiap geser hanya 3 operasi aritmetika O(1). Latihan: Mengapa pada pemetaan huruf 'a'..'z' kita disarankan memakai 'a'→1 (bukan 'a'→0)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Rabin-Karp dan Longest Duplicate Substring; teori kriptografi hash di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Menggabungkan Sliding Window (Bab 4.A) dengan aljabar modulo dan Binary Search (Bab 10.D). Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §32.2; Laaksonen, Competitive Programmer's Handbook (2018) §26.2.</p>
@@ -879,14 +879,14 @@
 <h4>Tujuan</h4>
 <p>Mampu menghitung probabilitas tabrakan hash (Birthday Paradox) dan mengimplementasikan Double Hashing.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Dengan 1 modulo M = 10^9 + 7 dan 10^5 substring, berdasarkan Birthday Paradox peluang tabrakan naik menjadi ≈ (10^5)^2 / (2·10^9) ≈ 5×10^9 / 10^9 (hampir pasti bertabrakan!).</li><li>Pada Rabin-Karp pencarian satu pola P, wajib lakukan verifikasi karakter eksak `T[i..i+M-1] == P` ketika hash cocok (peluang tabrakan per posisi hanya 1/M).</li><li>Pada Longest Duplicate Substring yang membandingkan 10^5 substring sekaligus, gunakan Double Hashing dengan dua pasang (B1, M1) dan (B2, M2) sehingga ruang hasil M1·M2 ≈ 10^18.</li></ul>
+<ul><li>Dengan 1 modulo M = 10^9 + 7 dan K = 10^5 substring, ekspektasi jumlah tabrakan λ ≈ K^2 / (2M) ≈ 10^10 / (2·10^9) = 5, sehingga peluang terjadinya minimal satu tabrakan mencapai 1 - e^{-5} ≈ 99,3% (hampir pasti bertabrakan!).</li><li>Pada Rabin-Karp pencarian satu pola P, wajib lakukan verifikasi karakter eksak `T[i..i+M-1] == P` ketika hash cocok (peluang tabrakan per posisi hanya 1/M).</li><li>Pada Longest Duplicate Substring yang membandingkan 10^5 substring sekaligus, gunakan Double Hashing dengan dua pasang (B1, M1) dan (B2, M2) sehingga ruang hasil M1·M2 ≈ 10^18.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Double Hashing menggunakan sepasang nilai hash independen (h1, h2) dengan dua basis dan dua modulo prima besar berbeda untuk menekan peluang tabrakan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Peluang tabrakan di antara K item pada ruang M (Birthday Paradox): P ≈ K^2 / (2M). Untuk K=10^5, M=10^18 ⇒ P ≈ 5×10^{-9}.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Jika soal meminta membandingkan 50.000 substring berpanjang 1.000 dan kita memakai satu hash 32-bit mod 10^9+7, K^2/(2M) = 2,5×10^9 / (2×10^9) &gt; 1 → sangat berisiko salah! Memakai pasangan (B1=131, M1=10^9+7) dan (B2=137, M2=10^9+9) sebagai tuple (h1, h2) menjaga keakuratan sekaligus tetap O(1) per geseran. Latihan: Mengapa pada C++/Java kita harus memakai tipe 64-bit saat mengalikan `h * B` sebelum `% M`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: mitigasi tabrakan pada Rolling Hash wawancara; teknik anti-hack basis acak di luar cakupan inti.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 8 dengan keandalan produksi sebelum masuk ke manipulasi Matriks 2D di Bab 9. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §26.2; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §32.2.</p>
@@ -911,7 +911,7 @@
 <p>Kompleksitas Spiral & Diagonal Traversal: tepat O(M · N) waktu dan O(1) ruang tambahan (di luar array output).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Matriks 1×3: [[1, 2, 3]] (top=0, bottom=0, left=0, right=2). Sapu kanan: ambil [1, 2, 3], lalu `top++` → top=1 &gt; bottom=0. Sapu bawah (range(1, 1) kosong), `right--` → right=1. Jika lupa mengecek `if top ≤ bottom` sebelum sapu kiri, loop akan mencetak [2, 1] lagi secara ganda! Latihan: Pada matriks 3×3, sel mana saja yang memiliki kunci anti-diagonal `r + c == 2`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: traversal terstruktur 2D tanpa algoritma graf; penelusuran pulau/komponen 2D via BFS/DFS dibahas di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Memperluas manipulasi indeks 1D (Bab 3 & 6) ke dimensi 2D sebelum rotasi matriks di 9.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5.18; McDowell, Cracking the Coding Interview Ed. 6 (2015) §1.</p>
@@ -932,7 +932,7 @@
 <p>Pemetaan posisi clockwise 90°: `(r, c) → (c, N - 1 - r)`; kompleksitas O(N^2) waktu dan O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Matriks 2×2: [[1, 2], [3, 4]]. Langkah 1 Transpose (tukar M[0][1] dan M[1][0]): [[1, 3], [2, 4]]. Langkah 2 Balik tiap baris: [[3, 1], [4, 2]] — tepat terputar 90° searah jarum jam! Uji rumus: sel (0, 0)=1 pindah ke (0, 2-1-0)=(0, 1). Latihan: Mengapa loop transpose wajib memakai `for j in range(i + 1, N)` dan bukan `range(0, N)`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: rotasi in-place matriks persegi N×N; rotasi matriks M×N menghasilkan matriks baru N×M dalam O(MN) ruang.</p>
 <h4>Keterkaitan</h4>
 <p>Mengadaptasi Three-Reversal Trick (Bab 6.A) ke matriks 2D. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §5.19.</p>
@@ -953,7 +953,7 @@
 <p>Kompleksitas: O(M · N) waktu, O(1) ruang tambahan (hanya 1–2 variabel boolean).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Matriks [[1, 1, 1], [1, 0, 1], [1, 1, 1]]. Sel (1, 1) == 0 → set penanda M[1][0] = 0 dan M[0][1] = 0, sedangkan `col0_zero = False` (karena M[i][0] awalnya 1 semua). Sapuan kedua mengisi bagian dalam: (1, 2) melihat M[1][0]==0 → jadi 0; (2, 1) melihat M[0][1]==0 → jadi 0; (2, 2) tetap 1. Baris-0 tidak nol (M[0][0]==1), kolom-0 tidak nol (`col0_zero==False`). Hasil: [[1,0,1],[0,0,0],[1,0,1]]. Latihan: Mengapa sapuan kedua tidak boleh menimpa baris-0 dan kolom-0 sebelum sel dalam selesai diisi?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: penandaan in-place pada matriks integer; jika nilai matriks terbatas (misal positif saja), nilai sentinel negatif juga bisa dipakai (namun rentan jika 0/negatif sah).</p>
 <h4>Keterkaitan</h4>
 <p>Penerapan ide Index-as-Hash-Map (Bab 6.B) pada struktur 2D. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §5.</p>
@@ -974,7 +974,7 @@
 <p>Indeks blok 3×3 Sudoku: `box_id = (r // 3) * 3 + (c // 3)`; Staircase Search: O(M + N) waktu, O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari target = 15 pada matriks [[1, 4, 7, 11], [2, 5, 8, 12], [3, 6, 9, 16], [10, 13, 14, 17]]. Mulai dari kanan-atas (0, 3)=11: 11 &lt; 15 → turun r=1 (12): 12 &lt; 15 → turun r=2 (16): 16 &gt; 15 → geser kiri c=2 (9): 9 &lt; 15 → turun r=3 (14): 14 &lt; 15 → turun r=4 (keluar batas) → False! Selesai dalam 5 perbandingan! Latihan: Mengapa Staircase Search gagal jika kita memulai dari pojok kiri-atas `(0, 0)`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: validasi Sudoku dan pencarian matriks terurut baris-kolom; Sudoku Solver berbasis Backtracking dibahas di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menghubungkan pemetaan Hash/Bitmask (Bab 2) dan pemangkasan Two Pointers (Bab 3.A) ke matriks 2D. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5.17 & §11; McDowell, Cracking the Coding Interview Ed. 6 (2015) §10.</p>
@@ -988,14 +988,14 @@
 <h4>Tujuan</h4>
 <p>Mampu memperbarui matriks keadaan secara serempak (simultaneous update) secara in-place O(1) ruang dengan state encoding.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Pembaruan papan serentak gagal jika nilai sel langsung ditimpa karena tetangga berikutnya membutuhkan nilai asli sebelum berubah.</li><li>Solusi 2-bit encoding: bit-0 (`cell & 1`) menyimpan status LAMA (0 atau 1), dan bit-1 (`cell &gt;&gt; 1`) menyimpan status BARU.</li><li>Selama sapuan 1, baca tetangga dengan `M[nr][nc] & 1` dan tulis status baru ke bit-1 (`M[r][c] |= 2`); pada sapuan 2, geser kanan `M[r][c] &gt;≥ 1`.</li></ul>
+<ul><li>Pembaruan papan serentak gagal jika nilai sel langsung ditimpa karena tetangga berikutnya membutuhkan nilai asli sebelum berubah.</li><li>Solusi 2-bit encoding: bit-0 (`cell & 1`) menyimpan status LAMA (0 atau 1), dan bit-1 (`cell &gt;&gt; 1`) menyimpan status BARU.</li><li>Selama sapuan 1, baca tetangga dengan `M[nr][nc] & 1` dan tulis status baru ke bit-1 (`M[r][c] |= 2`); pada sapuan 2, geser kanan `M[r][c] &gt;&gt;= 1`.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bitwise State Encoding memanfaatkan bit-bit tak terpakai pada tipe integer sel untuk menyimpan transisi `(lama, baru)` dalam O(1) ruang.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kode transisi 2-bit: 00 (0→0), 01 (1→0), 10 (0→1), 11 (1→1). Baca lama: `val & 1`; ekstrak baru: `val &gt;&gt; 1`.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sel (r, c) bernilai awal 1 (hidup) memiliki 2 tetangga hidup (tetap hidup → status baru 1): set bit-1 menjadi `1 | 2 = 3` (biner `11`). Sel tetangga lain membaca `(3 & 1) == 1` sehingga tetap melihat status lama sel (r, c)! Jika suatu sel awalnya 0 (mati) dan punya tepat 3 tetangga hidup, ia menjadi `0 | 2 = 2` (biner `10`, terbaca lama `(2 & 1) == 0`). Setelah sapuan 2 (`&gt;≥ 1`), 3→1 dan 2→1. Latihan: Bagaimana solusi jika papan Game of Life berukuran tak hingga (sparse board)?</p>
-<h4>Batas cakupan</h4>
+<p>Sel (r, c) bernilai awal 1 (hidup) memiliki 2 tetangga hidup (tetap hidup → status baru 1): set bit-1 menjadi `1 | 2 = 3` (biner `11`). Sel tetangga lain membaca `(3 & 1) == 1` sehingga tetap melihat status lama sel (r, c)! Jika suatu sel awalnya 0 (mati) dan punya tepat 3 tetangga hidup, ia menjadi `0 | 2 = 2` (biner `10`, terbaca lama `(2 & 1) == 0`). Setelah sapuan 2 (`&gt;&gt;= 1`), 3→1 dan 2→1. Latihan: Bagaimana solusi jika papan Game of Life berukuran tak hingga (sparse board)?</p>
+<h4>Batas Cakupan</h4>
 <p>Fokus: simultaneous update in-place pada matriks terbatas; papan tak hingga memakai Hash Set koordinat sel hidup (Bab 2).</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 9 dengan trik encoding in-place sebelum masuk ke Binary Search di Bab 10. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §5; McDowell, Cracking the Coding Interview Ed. 6 (2015) §5.</p>
@@ -1020,7 +1020,7 @@
 <p>Kompleksitas: O(log N) waktu (maksimal ⌈log2(N + 1)⌉ perbandingan) dan O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari rentang posisi angka 8 pada [5, 7, 7, 8, 8, 10]. Lower Bound(8): indeks 3; Upper Bound(8): indeks 5 (posisi nilai 10). Maka rentang indeks angka 8 adalah `[3, 5 - 1] = [3, 4]` dan jumlah kemunculannya = `5 - 3 = 2`! Jika target = 6 (tak ada), Lower Bound(6) == Upper Bound(6) == 1 → kemunculan = 0 → kembalikan [-1, -1]. Latihan: Mengapa memakai `l = mid` pada loop `while l &lt; r` berisiko infinite loop saat `r = l + 1` jika `mid` dibulatkan ke bawah?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Binary Search 1D pada array terurut; varian array terotasi dibahas di 10.B.</p>
 <h4>Keterkaitan</h4>
 <p>Menyediakan fondasi pencari batas O(log N) bagi Rolling Hash (Bab 8.D) dan Time-Based KV Store (Bab 12.E). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §3.3; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §2.3.</p>
@@ -1041,7 +1041,7 @@
 <p>Tanpa duplikat: O(log N) dijamin; dengan duplikat: O(log N) rata-rata, O(N) kasus terburuk (misal [1, 1, 1, 0, 1]).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari target = 0 pada [4, 5, 6, 7, 0, 1, 2]. Awal l=0 (4), r=6 (2), mid=3 (7). Karena `4 ≤ 7`, sisi kiri [4, 5, 6, 7] terurut. Apakah `4 ≤ 0 &lt; 7`? Tidak! Maka buang kiri: l = 4 (0), r = 6 (2), mid = 5 (1). Sekarang `0 ≤ 1` → sisi kiri [0, 1] terurut, `0 ≤ 0 &lt; 1` → Ya! r = 4, mid = 4 → ketemu di indeks 4! Latihan: Mengapa syarat sisi kiri terurut memakai `≤` (`nums[l] ≤ nums[mid]`) alih-alih `&lt;`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pencarian pada array dengan maksimal 1 rotasi; array bitonik/gunung dibahas di 10.C.</p>
 <h4>Keterkaitan</h4>
 <p>Memperluas Binary Search 10.A ke struktur terurut sebagian. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §10; Aziz dkk., Elements of Programming Interviews in Python (2016) §11.</p>
@@ -1062,7 +1062,7 @@
 <p>Syarat partisi valid: `maxLeftA ≤ minRightB` dan `maxLeftB ≤ minRightA`; kompleksitas O(log min(M, N)) waktu, O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari median dari A = [1, 3] (M=2) dan B = [2] (N=1), total kiri `half = (2+1+1)//2 = 2`. Coba potong A di `i = 1` ([1] | [3]), maka `j = 2 - 1 = 1` ([2] | []). Cek silang: `A[0]=1 ≤ B[1]=∞` (benar) dan `B[0]=2 ≤ A[1]=3` (benar!). Karena M + N = 3 ganjil, median = `max(A[0], B[0]) = max(1, 2) = 2`! Latihan: Mengapa kita selalu menjalankan Binary Search pada array yang lebih pendek?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: partisi O(log min(M, N)) dan pemetaan 1D matriks; Search 2D Matrix II (Staircase) sudah dibahas di Bab 9.D.</p>
 <h4>Keterkaitan</h4>
 <p>Menyambung teknik batas 10.A ke optimasi partisi tingkat Hard sebelum Binary Search on Answer di 10.D. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9; Aziz dkk., Elements of Programming Interviews in Python (2016) §11.</p>
@@ -1083,7 +1083,7 @@
 <p>Pembulatan ke atas jumlah jam per tumpukan pada Koko: `ceil(p / k) = (p + k - 1) // k`; total waktu O(N log(hi - lo)).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Koko menghadapi tumpukan `[3, 6, 7, 11]` dengan batas H = 8 jam. Rentang k: `lo = 1, hi = 11`. Coba `mid = 6`: jam = `⌈3/6⌉ + ⌈6/6⌉ + ⌈7/6⌉ + ⌈11/6⌉ = 1 + 1 + 2 + 2 = 6 ≤ 8` (layak → turunkan `hi = 6`). Coba `mid = 3`: `1 + 2 + 3 + 4 = 10 &gt; 8` (gagal → naikkan `lo = 4`). Akhirnya konvergen ke `k = 4` (`1 + 2 + 2 + 3 = 8 ≤ 8`). Total hanya 4 kali pemanggilan fungsi O(N)! Latihan: Mengapa pada Ship Packages batas bawah `lo` harus `max(weights)` bukan `1`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Binary Search on Answer bilangan bulat; varian kontinu pada bilangan riil dibahas ringkas pada Buku 07/25.</p>
 <h4>Keterkaitan</h4>
 <p>Digunakan bersama Rolling Hash di Bab 8.D (Longest Duplicate Substring) dan diperluas ke partisi sub-array di 10.E. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §3.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §11.</p>
@@ -1104,7 +1104,7 @@
 <p>Rentang pencarian: `[max(nums), sum(nums)]`; kompleksitas: O(N · log(∑ nums)) waktu, O(1) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Split `[7, 2, 5, 10, 8]` ke dalam K = 2 sub-array. Rentang: `lo = 10, hi = 32`. Uji `mid = 21`: [7+2+5=14] (+10 melebihi 21 → potong!) → [10+8=18] → butuh 2 potongan ≤ 2 (layak!). Uji `mid = 15`: [7+2+5=14] | [10] | [8] → butuh 3 potongan &gt; 2 (gagal!). Uji `mid = 18`: [7+2+5=14] | [10+8=18] → tepat 2 potongan! Hasil minimum = 18. Latihan: Mengapa solusi ini gagal jika array boleh memuat bilangan negatif?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: partisi array non-negatif dengan Binary Search on Answer; jika ada elemen negatif gunakan DP (Buku 24).</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 10 sebagai varian lanjutan dari 10.D sebelum masuk ke Stack dan Monotonic Stack di Bab 11. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §11; Laaksonen, Competitive Programmer's Handbook (2018) §3.3.</p>
@@ -1129,7 +1129,7 @@
 <p>Kompleksitas Valid Parentheses & Min Remove: O(N) waktu, O(N) ruang (atau O(1) ruang dengan 2 sapuan untuk 1 jenis kurung).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Uji Min Remove pada `s = 'a)b(c)d)'`: i=1 (')', stack kosong) → tandai hapus indeks 1; i=3 ('(') → push 3; i=5 (')', stack=[3]) → pop 3 (cocok!); i=7 (')', stack kosong) → tandai hapus indeks 7. Bangun string selain indeks {1, 7}: `'ab(c)d'`. Latihan: Bagaimana menghitung Valid Parentheses hanya dengan `balance` tanpa stack jika hanya ada `'('` dan `')'`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: validasi dan perbaikan kurung berbasis stack; pembangkitan seluruh kombinasi kurung valid (Backtracking) dibahas di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Mengaplikasikan konstruksi StringBuilder (Bab 1.E) bersama Stack sebelum evaluasi ekspresi di 11.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §3; Aziz dkk., Elements of Programming Interviews in Python (2016) §8.</p>
@@ -1150,7 +1150,7 @@
 <p>Kompleksitas Basic Calculator: O(N) waktu, O(N) ruang (atau O(1) ruang dengan variabel `tail` pengganti stack pada versi tanpa kurung).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Hitung `'3+2*2'`. Awal: num=0, op='+', stack=[]. '3': num=3. '+': proses op='+' → push 3, op='+', num=0. '2': num=2. '*': proses op='+' → push 2, op='*', num=0. '2' (akhir): proses op='*' → pop 2, hitung 2*2=4, push 4. Jumlahkan seluruh isi stack: 3 + 4 = 7! Latihan: Mengapa pembagian integer pada angka negatif di Python (`-3 // 2 == -2`) berbeda dengan aturan pembulatan menuju nol (`int(-3 / 2) == -1`)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: evaluasi ekspresi aritmetika iteratif; pembangunan pohon ekspresi AST penuh di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Memperluas Stack LIFO (11.A) ke parsing bersarang sebelum Monotonic Stack di 11.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §8; McDowell, Cracking the Coding Interview Ed. 6 (2015) §3 & §16.</p>
@@ -1171,7 +1171,7 @@
 <p>Kompleksitas amortisasi: setiap indeks masuk maksimal 1×, keluar maksimal 1× ⇒ Θ(N) waktu, O(N) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Daily Temperatures `[73, 74, 75, 71, 69, 72, 76, 73]`. i=0(73): push 0. i=1(74 &gt; 73): pop 0 → `ans[0] = 1-0 = 1`, push 1. i=2(75 &gt; 74): pop 1 → `ans[1] = 2-1 = 1`, push 2. i=3(71), i=4(69): keduanya ≤ 75 → stack=[2, 3, 4]. i=5(72): lebih besar dari 69 (pop 4 → ans[4]=1) dan 71 (pop 3 → ans[3]=2), stop di 75 → stack=[2, 5]. i=6(76): pop 5 (ans[5]=1) dan pop 2 (ans[2]=4), push 6. Sisa [6, 7] bernilai 0. Hasil: [1, 1, 4, 2, 1, 1, 0, 0]! Latihan: Jenis stack apa yang dipakai untuk mencari Next Smaller Element?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Monotonic Stack 1D standar dan varian sirkular (duplikasi 2N); penerapan 2D untuk histogram dan air hujan dibahas di 11.D.</p>
 <h4>Keterkaitan</h4>
 <p>Menyediakan pola kunci O(N) yang mendasari Largest Rectangle in Histogram (11.D) dan Monotonic Deque (11.E). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §8.</p>
@@ -1192,7 +1192,7 @@
 <p>Lebar batang `top`: `width = i - stack[-1] - 1` (jika stack tak kosong) atau `i` (jika stack kosong). Kedua masalah berjalan dalam O(N).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Histogram `[2, 1, 5, 6, 2, 3]` (tambahkan sentinel `0` di akhir agar seluruh stack kosong di akhir!). i=0(2): stack=[0]. i=1(1 &lt; 2): pop 0 (h=2, stack kosong → width=1 → luas=2); push 1. i=2(5), i=3(6): stack=[1, 2, 3]. i=4(2 &lt; 6): pop 3 (h=6, left=2 → width=4-2-1=1 → luas=6); lalu 2 &lt; 5: pop 2 (h=5, left=1 → width=4-1-1=2 → luas=10!). Maksimum = 10! Latihan: Mengapa menambahkan tinggi sentinel `0` di akhir array histogram menyederhanakan kode?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Histogram 1D dan Trapping Rain Water; Maximal Rectangle 2D hanya memanggil fungsi Histogram pada tiap baris akumulasi tinggi.</p>
 <h4>Keterkaitan</h4>
 <p>Puncak aplikasi Monotonic Stack (11.C) yang juga menghubungkan kembali Two Pointers (Bab 3.A). Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §18; McDowell, Cracking the Coding Interview Ed. 6 (2015) §17.</p>
@@ -1213,7 +1213,7 @@
 <p>Kompleksitas Sliding Window Maximum: O(N) waktu dan O(K) ruang (lebih cepat daripada Max-Heap O(N log N)).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari Sliding Window Maximum K = 3 pada `[1, 3, -1, -3, 5, 3]`. r=0(1): dq=[0]. r=1(3 &gt; 1): buang 0, dq=[1]. r=2(-1): dq=[1, 2] → maks `nums[1]=3`. r=3(-3): dq=[1, 2, 3] → maks `nums[1]=3`. r=4(5): buang 1 (keluar, dan &lt; 5), buang 3, 2 (&lt; 5) → dq=[4] → maks `nums[4]=5`. r=5(3): dq=[4, 5] → maks `nums[4]=5`. Hasil: [3, 3, 5, 5]. Latihan: Mengapa `nums[dq[-1]] ≤ nums[r]` aman membuang elemen lama di belakang?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Monotonic Deque O(N); perbandingan dengan Heap O(N log K) dan Sparse Table O(1) statis dibahas di Bab 18.</p>
 <h4>Keterkaitan</h4>
 <p>Menyelesaikan tantangan Sliding Window ukuran tetap (Bab 4.A) dan batas bilangan negatif (Bab 4.E). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8.3; Aziz dkk., Elements of Programming Interviews in Python (2016) §9.</p>
@@ -1238,7 +1238,7 @@
 <p>Kompleksitas: O(N) waktu (maksimal 2N pemeriksaan Hash Set) dan O(N) ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Input `[100, 4, 200, 1, 3, 2]`. Set = {1, 2, 3, 4, 100, 200}. Cek 100: 99 tak ada → panjang 1. Cek 4: 3 ada → lewati! Cek 200: 199 tak ada → panjang 1. Cek 1: 0 tak ada → hitung 1→2→3→4 → panjang 4! Cek 3 & 2: keduanya punya pendahulu → lewati! Maksimum = 4. Latihan: Apa yang terjadi pada kompleksitas jika kita lupa memeriksa `if (x - 1) not in num_set`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Longest Consecutive Sequence statis; varian penyatuan komponen dinamis mengacu pada DSU (Buku 11 Bab 10.A).</p>
 <h4>Keterkaitan</h4>
 <p>Memperlihatkan kekuatan Hash Set (Bab 2) dalam mengalahkan batas sorting O(N log N). Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Laaksonen, Competitive Programmer's Handbook (2018) §4.</p>
@@ -1259,7 +1259,7 @@
 <p>Kompleksitas: `get(key)` = O(1), `put(key, val)` = O(1); ruang = O(capacity).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kapasitas = 2. `put(1, 10)` → DLL: [1]. `put(2, 20)` → DLL: [2, 1] (2 paling baru). `get(1)` → kembalikan 10, pindahkan 1 ke depan → DLL: [1, 2]. `put(3, 30)` → kapasitas penuh! Eviksi `tail.prev` yaitu kunci 2 dari DLL dan Map → DLL: [3, 1]. `get(2)` → -1. Latihan: Mengapa Singly Linked List tidak cukup untuk menghapus node tengah dalam O(1)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: desain LRU Cache single-threaded (plus catatan `OrderedDict` Python); sinkronisasi lock terdistribusi dibahas di Buku 26.</p>
 <h4>Keterkaitan</h4>
 <p>Pola struktur data desain paling populer di wawancara, yang diperluas ke LFU di 12.C. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §16; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -1280,10 +1280,10 @@
 <p>Kompleksitas: `get` = O(1), `put` = O(1); pembaruan `min_freq` berjalan O(1) tanpa perlu Min-Heap.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kapasitas = 2. `put(1,1)`: freq[1]=[1], min_freq=1. `put(2,2)`: freq[1]=[2,1], min_freq=1. `get(1)`: node 1 pindah dari freq[1] ke freq[2], min_freq tetap 1 (karena node 2 masih di freq[1]). `put(3,3)`: kapasitas penuh → eviksi dari `freq[min_freq=1]` yaitu node 2! Node 3 masuk ke freq[1], min_freq=1. `get(1)` tetap ada (freq 3), `get(2)` → -1. Latihan: Mengapa kita tidak bisa menghapus eviksi sebelum menyisipkan node baru saat `put` pada kunci yang SUDAH ada?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: LFU Cache O(1) dengan `freq_map`; variasi LFU dengan aging/windowing di luar cakupan.</p>
 <h4>Keterkaitan</h4>
-<p>Peningkatan langsung dari LRU Cache (12.B) untuk menguji ketelitian manajemen pointer di level Senior. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Lee dkk. (2021) O(1) LFU.</p>
+<p>Peningkatan langsung dari LRU Cache (12.B) untuk menguji ketelitian manajemen pointer di level Senior. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Shah, Mitra, & Matani (2010), An O(1) algorithm for implementing the LFU cache eviction scheme.</p>
 <h4>Kesalahan umum</h4>
 <p>Menurunkan atau tidak mereset `min_freq = 1` saat menyisipkan kunci baru, atau lupa menaikkan `min_freq` ketika satu-satunya node di `min_freq` naik ke `min_freq + 1`.</p>
 </details>
@@ -1301,7 +1301,7 @@
 <p>`insert`, `remove`, `getRandom` semuanya O(1) rata-rata; ruang total O(N).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Awal `vals = [10, 20, 30]`, `idx_map = {10:0, 20:1, 30:2}`. Panggil `remove(10)`: `idx = 0`, `last = 30`. Timpa `vals[0] = 30`, perbarui `idx_map[30] = 0`, pop ujung belakang → `vals = [30, 20]`, hapus 10 dari map → `idx_map = {30:0, 20:1}`. Kini `getRandom()` memilih indeks 0 atau 1 secara seragam O(1)! Latihan: Bagaimana urutan pembaruan `idx_map` jika elemen yang dihapus kebetulan adalah elemen paling belakang itu sendiri?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: set nilai unik (`RandomizedSet`); varian mengizinkan duplikat memakai `idx_map[val] → HashSet of indices`.</p>
 <h4>Keterkaitan</h4>
 <p>Menunjukkan sinergi Dynamic Array (Bab 1.D) dan Hash Map (Bab 2) dalam desain struktur data. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; McDowell, Cracking the Coding Interview Ed. 6 (2015) §16.</p>
@@ -1322,7 +1322,7 @@
 <p>TimeMap: `set` = O(1), `get` = O(log V); Snapshot Array: `snap` = O(1), `set` = O(1), `get` = O(log S) dengan ruang hanya O(jumlah_set).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>TimeMap: `set('foo', 'bar', 1)`, `set('foo', 'bar2', 4)`. Daftar `store['foo'] = [(1, 'bar'), (4, 'bar2')]`. Kueri `get('foo', 3)`: Binary Search mencari `ts ≤ 3` → menemukan indeks 0 (`ts=1`) → mengembalikan `'bar'`. Kueri `get('foo', 0)`: tidak ada `ts ≤ 0` → kembalikan `''`. Latihan: Mengapa Snapshot Array dengan `snap()` menyalin array penuh gagal jika N = 50.000 dan `snap()` dipanggil 50.000 kali?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: riwayat append-only monotonik per kunci; struktur data persisten penuh (Persistent Segment Tree) di luar cakupan wawancara standar.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 12 dengan menggabungkan Hash Map (Bab 2) dan Binary Search Upper Bound (Bab 10.A) sebelum masuk ke Trie di Bab 13. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §10; Aziz dkk., Elements of Programming Interviews in Python (2016) §11–§12.</p>
@@ -1347,7 +1347,7 @@
 <p>Kompleksitas `insert`/`search`/`startsWith`: O(L) waktu; ruang terburuk O(N · L · |Σ|) (atau O(total karakter unik prefiks)).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Masukkan 'app' dan 'apple' ke Trie: jalur a→p→p menandai `is_end = True` di 'p' kedua, lalu lanjut l→e menandai `is_end = True` di 'e'. Memanggil `startsWith('ap')` mengembalikan True; memanggil `search('ap')` mengembalikan False (karena `is_end == False`); memanggil `search('app')` mengembalikan True. Latihan: Mengapa Trie lebih hemat ruang daripada Hash Set ketika menyimpan 1 juta URL berprefiks sama?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Trie standar dan trade-off representasi node; Compressed Trie / Radix Tree disebut sebagai optimasi lanjutan.</p>
 <h4>Keterkaitan</h4>
 <p>Melengkapi Hash Set (Bab 2) untuk kueri berbasis awalan sebelum ekstensi wildcard di 13.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4 & §17; Laaksonen, Competitive Programmer's Handbook (2018) §26.</p>
@@ -1368,7 +1368,7 @@
 <p>Search Suggestions (K=3): konstruksi O(N log N + ∑ L_i), tiap kueri karakter O(1) waktu.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kamus diurutkan: ['mobile', 'moneypot', 'monitor', 'mouse', 'mousepad']. Saat insert berurutan, node 'm'→'o' hanya menyimpan 3 kata pertama yang melewatinya: ['mobile', 'moneypot', 'monitor'] ('mouse' ditolak karena sudah penuh 3!). Ketika pengguna mengetik 'mo', sistem langsung mengembalikan 3 saran tersebut tanpa traversal subtree! Latihan: Apa kompleksitas kasus terburuk `search('....')` pada Trie?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pencocokan wildcard `.` dan saran autocomplete leksikografis/frekuensi; autocomplete berbasis ranking dinamis real-time dibahas di System Design (Buku 26).</p>
 <h4>Keterkaitan</h4>
 <p>Mengaplikasikan Trie (13.A) ke fitur pencarian nyata sebelum kompresi prefiks di 13.C. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §17; Aziz dkk., Elements of Programming Interviews in Python (2016) §13.</p>
@@ -1389,7 +1389,7 @@
 <p>Kompleksitas Replace Words: O(∑ |root| + ∑ |word_kalimat|) waktu (jauh lebih cepat daripada menguji semua prefiks dengan slice).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kamus akar: ['cat', 'bat', 'rat', 'cattle']. Kalimat: 'the cattle was rattled by the battery'. Untuk 'cattle': telusuri c→a→t (`is_end == True`!), langsung berhenti dan ganti menjadi 'cat' (tidak perlu lanjut ke 'cattle'!). Untuk 'rattled': r→a→t (`is_end == True`) → ganti 'rat'. Untuk 'the': 't' tak ada di akar Trie → tetap 'the'. Hasil: 'the cat was rat by the bat'! Latihan: Mengapa berhenti di `is_end` pertama otomatis menjamin akar terpendek?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: manipulasi kamus & kompresi prefiks 1D via Trie; pencarian kata pada papan grid 2D (Word Search II) dibahas pada topik Graph/Backtracking di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menyelesaikan masalah kamus string tanpa alokasi slice substring berulang. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; Laaksonen, Competitive Programmer's Handbook (2018) §26.</p>
@@ -1410,7 +1410,7 @@
 <p>Kompleksitas: O(32 · N) = O(N) waktu dan ruang; bit ke-k menyumbang 2^k jika cabang berlawanan ada.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari Max XOR pada `[3, 10, 5]` (4-bit: 3=`0011`, 10=`1010`, 5=`0101`). Setelah 3 dan 10 masuk Trie, kueri untuk `x = 5` (`0101`): bit-3 (`0`) cari `1` → ada jalur `1010`! Bit-2 (`1`) dari `10` adalah `0` (berlawanan!). Bit-1 (`0`) adalah `1` (berlawanan!). Bit-0 (`1`) adalah `0` (berlawanan!). Jadi `5 XOR 10 = 0101 XOR 1010 = 1111 = 15` (maksimum!). Latihan: Mengapa pencarian Bitwise Trie wajib dimulai dari MSB (bit tertinggi) bukan dari LSB?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Bitwise Trie untuk Max XOR array; kueri Max XOR dengan batas nilai offline (sorted queries) merupakan perluasan langsung pola ini.</p>
 <h4>Keterkaitan</h4>
 <p>Menjembatani struktur Trie (13.A) ke trik manipulasi bit pada array integer. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §26; Skiena, Algorithm Design Manual Ed. 3 (2020) §3.</p>
@@ -1431,7 +1431,7 @@
 <p>Menyimpan semua prefiks di Hash Set: ruang O(∑ L_i^2); Trie: ruang O(∑ L_i) di kasus terbaik dengan berbagi jalur.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada soal Word Break atau Replace Words dengan kamus 1.000 kata berpanjang ≤ 15, Hash Set prefiks (atau langsung `word[:k] in root_set`) bisa selesai diketik dalam 2 menit dan berjalan cepat. Namun pada Autocomplete 100.000 kata atau Maximum XOR 10^5 angka, Hash Set tidak efisien untuk kueri rentang/bit sehingga Trie wajib dibangun. Latihan: Mengapa Hash Set tidak cocok untuk mencari kata yang berawalan `'pro'` secara leksikografis?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: heuristik pemilihan struktur data di bawah tekanan waktu 45 menit.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 13 dengan perbandingan praktis terhadap Bab 2 sebelum masuk ke pengurutan khusus dan Heap di Bab 14. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4 & §7; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -1456,7 +1456,7 @@
 <p>Sorting penuh: O(N log N); Min-Heap ukuran K: O(N log K) waktu, O(N) ruang; Bucket Sort: O(N) waktu dan ruang.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Input `[1, 1, 1, 2, 2, 3]` (N = 6), K = 2. Frequency Map: `{1:3, 2:2, 3:1}`. Isi `buckets` indeks 0..6: `buckets[1]=[3]`, `buckets[2]=[2]`, `buckets[3]=[1]`. Pindai mundur dari 6 ke 1: ambil dari `buckets[3]` → `[1]`, ambil dari `buckets[2]` → `[1, 2]` (sudah K=2 → berhenti!). Selesai dalam O(N) murni! Latihan: Mengapa untuk Top-K pada aliran data tak terbatas (data stream) kita memilih Min-Heap daripada Bucket Sort?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Top-K pada array statis; Top-K pada data stream dibahas sekilas di Bab 16.E.</p>
 <h4>Keterkaitan</h4>
 <p>Memadukan Frequency Map (Bab 2.C) dengan teknik seleksi sebelum Quickselect di 14.B. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §10; Skiena, Algorithm Design Manual Ed. 3 (2020) §4.</p>
@@ -1477,7 +1477,7 @@
 <p>Kompleksitas Quickselect dengan pivot acak & 3-way partition: Θ(N) rata-rata, O(1) ruang (versi iteratif).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Cari elemen terbesar ke-2 (`K = 2`, target indeks `6 - 2 = 4`) pada `[3, 2, 1, 5, 6, 4]`. Pilih pivot acak = `4`: elemen &lt; 4 di kiri `[3, 2, 1]`, pivot `4` di indeks 3, elemen &gt; 4 di kanan `[5, 6]`. Karena `3 &lt; 4`, buang sisi kiri dan cari hanya di `[5, 6]` (indeks 4..5)! Pilih pivot `5` → di indeks 4 == target! Hasil = 5. Latihan: Mengapa Quickselect standar Lomuto menjadi O(N^2) pada array berisi 10^5 angka `1` yang identik?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Quickselect praktis dengan pivot acak; algoritma teoretis Median-of-Medians O(N) worst-case jarang dipakai di wawancara karena konstanta besar.</p>
 <h4>Keterkaitan</h4>
 <p>Menerapkan partisi 3-arah Dutch National Flag (Bab 3.C) untuk mengamankan kasus duplikat. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9.2; Aziz dkk., Elements of Programming Interviews in Python (2016) §11.</p>
@@ -1498,7 +1498,7 @@
 <p>Relasi Largest Number: `a ≺ b ⇔ (a + b) &gt; (b + a)` terbukti transitif atas konkatenasi string digit.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Uji `[3, 30, 34, 5, 9]`. Bandingkan `'3'` dan `'30'`: `'3' + '30' = '330' &gt; '303' = '30' + '3'` → `'3'` lebih dulu! Bandingkan `'3'` dan `'34'`: `'343' &gt; '334'` → `'34'` lebih dulu! Urutan akhir: `['9', '5', '34', '3', '30']` → `'9534330'`. Latihan: Mengapa Python 3 menghapus argumen `cmp=` dan menggantinya dengan `functools.cmp_to_key`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: perancangan comparator string/array di wawancara; implementasi algoritma sorting dasar dibahas di Buku 01–06.</p>
 <h4>Keterkaitan</h4>
 <p>Menyambung manipulasi string (Bab 7) dengan teknik sorting pustaka standar. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §3.1; Aziz dkk., Elements of Programming Interviews in Python (2016) §13.</p>
@@ -1519,7 +1519,7 @@
 <p>Ukuran ember Maximum Gap: `b = max(1, (max_val - min_val) // (N - 1))`; jumlah ember = `(max_val - min_val) // b + 1`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Maximum Gap pada `[3, 6, 9, 1]` (N=4, min=1, max=9): `b = max(1, (9-1)//3) = 2`. Ember: [1..2]→(1,1), [3..4]→(3,3), [5..6]→(6,6), [7..8]→kosong, [9..10]→(9,9). Cek selisih `curr_min - prev_max` antar ember tak kosong: 3-1=2, 6-3=3, 9-6=3. Hasil = 3 dalam O(N)! Latihan: Mengapa kita hanya perlu menyimpan nilai minimum dan maksimum di setiap ember pada Maximum Gap?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: Counting Sort & Pigeonhole Bucketing pada soal wawancara; Radix Sort bit-level penuh dibahas di Buku 02/06.</p>
 <h4>Keterkaitan</h4>
 <p>Menunjukkan cara menembus batas bawah comparison sort Ω(N log N) saat diminta O(N). Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §8.2–§8.4; Aziz dkk., Elements of Programming Interviews in Python (2016) §13.</p>
@@ -1540,7 +1540,7 @@
 <p>Min-Heap K-Way Merge: O(N log K) waktu, O(K) ruang tambahan (alternatif Divide & Conquer berpasangan butuh O(N log K) waktu, O(1) ruang ekstra pada linked list).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Gabungkan `[[1, 4, 5], [1, 3, 4], [2, 6]]` (K = 3, N = 8). Heap awal: `[(1,0,0), (1,1,0), (2,2,0)]`. Pop `(1,0,0)` → hasil `[1]`, dorong `(4,0,1)`. Pop `(1,1,0)` → hasil `[1,1]`, dorong `(3,1,1)`. Pop `(2,2,0)` → hasil `[1,1,2]`, dorong `(6,2,1)`. Lanjut hingga kosong → `[1, 1, 2, 3, 4, 4, 5, 6]`. Latihan: Mengapa menggabungkan secara berurutan `merge(merge(A1, A2), A3)...` menjadi O(N · K) alih-alih O(N log K)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: K-Way Merge pada array/stream; struktur Linked List Node dibahas di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 14 dengan aplikasi Min-Heap sebelum memasuki studi kasus industri Indonesia di Bab 15. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §10.1; Skiena, Algorithm Design Manual Ed. 3 (2020) §4.</p>
@@ -1565,7 +1565,7 @@
 <p>Two-Sum Closest ≤ T pada keranjang N item: O(N log N) sorting + O(N) Two Pointers.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pengguna memiliki daftar harga item `[12000, 25000, 35000, 48000]` dan butuh tepat 2 item dengan total maksimal mendekati gratis ongkir Rp60.000. Two Pointers: l=0 (12rb), r=3 (48rb) → 12rb+48rb = 60rb == target! Jika target Rp55.000: 12rb+48rb=60rb &gt; 55rb → r=2 (35rb) → 12rb+35rb=47rb (best=47rb) → l=1 (25rb) → 25rb+35rb=60rb &gt; 55rb → r=1 berhenti. Hasil optimal = Rp47.000! Latihan: Mengapa harga dalam Rupiah sebaiknya disimpan sebagai integer (bukan float)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: logika algoritma in-memory untuk wawancara backend/fullstack; skema basis data SQL/NoSQL di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Mengaplikasikan Bab 2.D dan Bab 3.A ke skenario wawancara startup e-commerce Indonesia. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §12.</p>
@@ -1586,7 +1586,7 @@
 <p>Jika koordinat waktu adalah menit dalam sehari [0..1440], Difference Array berjalan dalam O(N + 1440) = O(N) tanpa sorting!</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Tiga perjalanan kurir dalam menit: [10, 40], [25, 60], [50, 80]. Dengan Difference Array (atau Sweep Line titik (10,+1), (25,+1), (40,-1), (50,+1), (60,-1), (80,-1)): jumlah kurir aktif berturut-turut: t=10(1), t=25(2), t=40(1), t=50(2), t=60(1), t=80(0). Puncak beban bersamaan = 2 kurir! Latihan: Kapan Sweep Line O(N log N) lebih baik daripada Difference Array untuk log timestamp Unix milidetik?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pemodelan interval dan prefiks string zona; routing graf jalan raya penuh dibahas di Buku 11 Bab 15.</p>
 <h4>Keterkaitan</h4>
 <p>Menerapkan Difference Array (Bab 5.E), Interval (Bab 6.D), dan Trie Prefix (Bab 13.C). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §6 & §9; Aziz dkk., Elements of Programming Interviews in Python (2016) §13.</p>
@@ -1607,7 +1607,7 @@
 <p>Kompleksitas Rate Limiter per panggilan `allow(user, now)`: O(1) amortisasi waktu (tiap timestamp masuk dan keluar 1 kali) dan O(K) ruang per pengguna aktif.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Rate Limiter batas K = 3 permintaan per W = 10 detik untuk user 'U1'. Masuk `t=1`: dq=[1] (len 1 ≤ 3 → Allow). `t=4`: dq=[1, 4] (Allow). `t=8`: dq=[1, 4, 8] (Allow). `t=9`: buang &lt; -1 (tak ada), len==3 → Reject! `t=12`: buang timestamp ≤ 2 (`1` dibuang!) → dq=[4, 8], len=2 &lt; 3 → push 12 → dq=[4, 8, 12] (Allow!). Latihan: Apa batas selisih `now - W` jika jendela 10 detik didefinisikan inklusif `[now - 9, now]` vs setengah-terbuka `(now - 10, now]`?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: algoritma in-memory Rate Limiter & deteksi duplikat untuk wawancara coding; implementasi Redis terdistribusi dibahas di Buku 26.</p>
 <h4>Keterkaitan</h4>
 <p>Menghubungkan Hash Map + Deque (Bab 2 & Bab 11.E) serta pola TimeMap (Bab 12.E). Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §12; McDowell, Cracking the Coding Interview Ed. 6 (2015) §16.</p>
@@ -1628,10 +1628,10 @@
 <p>Pembalikan string UTF-8 yang benar harus membalik urutan code point (atau grapheme cluster), bukan membalik array byte mentah.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>String `'Café'` berpanjang 4 karakter, tetapi dalam UTF-8 huruf `'é'` (`U+00E9`) disandikan sebagai 2 byte (`0xC3 0xA9`), sehingga panjang byte-nya adalah 5! Jika kode C++/Go membalik 5 byte mentah secara langsung, dua byte `'é'` tertukar posisinya dan menjadi urutan UTF-8 tidak valid. Mengonversi ke array rune/code point `[C, a, f, é]` lalu membaliknya menghasilkan `'éfaC'` yang valid. Latihan: Bagaimana merancang kamus singkatan alamat (`{'jl': 'jalan', 'no': 'nomor', 'kel': 'kelurahan'}`) agar tetap O(N)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: kesadaran UTF-8 dan normalisasi teks praktis; algoritma pencocokan fuzzy NLP/embedding dibahas di Bidang Kecerdasan Buatan.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi pemrosesan karakter (Bab 7) untuk konteks aplikasi nyata di Indonesia. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §6; Unicode Standard / Go Blog Strings.</p>
+<p>Melengkapi pemrosesan karakter (Bab 7) untuk konteks aplikasi nyata di Indonesia. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §6; The Unicode Consortium, The Unicode Standard (2023); Pike, Strings, bytes, runes and characters in Go, The Go Blog (2013).</p>
 <h4>Kesalahan umum</h4>
 <p>Mengalokasikan array frekuensi tetap `freq[128]` atau `freq[256]` untuk masukan teks pengguna bebas tanpa memvalidasi apakah input hanya ASCII.</p>
 </details>
@@ -1649,7 +1649,7 @@
 <p>Aturan praktis: usahakan setiap fungsi wawancara maksimal ~25–35 baris dengan maksimal 2–3 tingkat indentasi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada soal Valid Palindrome atau Longest Palindromic Substring, menulis logika loop `while l ≥ 0 and r &lt; n and s[l] == s[r]` dua kali (sekali untuk pusat ganjil, sekali untuk genap) menggandakan peluang bug off-by-one. Mengekstrak `def expand(l, r) -&gt; tuple[int, int]` memangkas kode separuh dan memudahkan pengujian! Latihan: Refaktor pola `can_split` dari Bab 10.E menjadi fungsi helper terpisah dari loop Binary Search-nya.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: kebersihan kode di lingkungan wawancara coding; prinsip arsitektur perangkat lunak skala besar dibahas di rumpun RPL.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 15 dan menyiapkan transisi menuju teknik debugging dan pengujian di Bab 16. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Martin, Clean Code (2008) §2–§3.</p>
@@ -1674,7 +1674,7 @@
 <p>6 Kategori Uji Wajib: `{kosong, tunggal, semua sama, terurut/terbalik, negatif/nol, batas tipe/tak ada hasil}`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Misalkan kode mencari rata-rata maksimum subarray berpanjang K. Jika diuji dengan `nums = [5]`, `K = 1` → aman. Bagaimana jika `nums = [-1, -2, -3]`, `K = 2`? Jika variabel `max_sum` diinisialisasi dengan `0` (bukan `-infinity` atau jumlah jendela pertama!), kode salah mengembalikan `0` alih-alih `-1,5`! Latihan: Sebutkan 3 edge case wajib untuk soal `Merge Intervals`.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: audit edge case pada struktur linear & Hash Map; edge case pointer null pada Tree/Graph dibahas di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menyintesis catatan kesalahan umum dari Bab 1–14 ke dalam satu daftar periksa sebelum dry run di 16.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
@@ -1695,7 +1695,7 @@
 <p>Ukuran contoh ideal dry run: 3 ≤ N ≤ 5 (cukup memicu minimal 1 kali setiap cabang `if/else` dan `while`).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Saat melakukan dry run Binary Search pada `[2, 5, 8]`, target `5`: tulis kolom `l | r | mid | nums[mid]`. Baris 1: `0 | 2 | 1 | 5 == 5 → return 1`. Lalu uji kasus tak ketemu target `6`: Baris 1: `0 | 2 | 1 | 5 &lt; 6 → l=2`; Baris 2: `2 | 2 | 2 | 8 &gt; 6 → r=1`; Baris 3: `l(2) &gt; r(1)` loop berhenti → return `-1`. Dalam 30 detik, kedua jalur kode terverifikasi! Latihan: Lakukan dry run tabel untuk `Remove Duplicates` pada `[1, 1, 2]`.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: teknik verifikasi manual di wawancara; unit testing otomatis penuh dengan pytest/JUnit di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Melengkapi daftar periksa edge case (16.A) dan mendasari rubrik evaluasi di Bab 17.E. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
@@ -1716,7 +1716,7 @@
 <p>Urutan cek cepat saat buntu: `Hash Map (O(1) lookup) → Sort + Two Pointers/Binary Search (O(N log N)) → Monotonic Stack/Deque → Prefix Sum`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Kandidat buntu mencari panjang subarray berjumlah K pada angka negatif. Pewawancara bertanya: 'Bagaimana jika Anda sudah tahu jumlah dari indeks 0 sampai j?' Kandidat langsung menangkap petunjuk tersebut, menyadari `sum(i..j) = pref[j] - pref[i]`, lalu memadukannya dengan Hash Map untuk menyelesaikannya dalam O(N)! Latihan: Jika pewawancara bertanya 'Bisakah ini diselesaikan tanpa memori tambahan O(N)?', pola apa yang patut dicoba pertama kali?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: strategi pemecahan masalah kolaboratif selama wawancara live.</p>
 <h4>Keterkaitan</h4>
 <p>Menyambung kerangka BUD (Bab 1.B) ke strategi komunikasi di 16.D. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
@@ -1737,7 +1737,7 @@
 <p>Contoh presisi Group Anagrams: N kata, maks panjang K → O(N · K log K) waktu jika sort kunci, O(N · K) ruang untuk menyimpan hasil & map.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada soal mencari semua anagram di kamus N kata berpanjang L: menyebut kompleksitasnya 'O(N log N)' adalah KELIRU karena melupakan faktor panjang string L (mengurutkan tiap kata butuh O(L log L) dan memasukkan ke Hash Map butuh O(L))! Jawaban akuratnya adalah O(N · L log L) atau O(N · L) dengan kunci frekuensi 26. Latihan: Berapa kompleksitas waktu dan ruang tambahan sebenarnya dari algoritma Rotasi Array Three-Reversal?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: akurasi pelaporan Big-O pada masalah Array/String/Hash Map.</p>
 <h4>Keterkaitan</h4>
 <p>Menuntaskan aspek komunikasi teknis sebelum membahas skenario lanjutan (follow-up) skala besar di 16.E. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VI; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §3.</p>
@@ -1758,7 +1758,7 @@
 <p>Dengan membagi file 100 GB ke B = 100 partisi lewat `hash(url) % 100`, tiap partisi berukuran ~1 GB dan muat di RAM 4 GB!</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Follow-up klasik: 'Bagaimana mencari Top-100 kata paling sering dari log pencarian 500 GB?' Solusi: (1) Alirkan file dan partisi tiap kata ke 500 file sementara memakai `hash(word) % 500` (~1 GB/file); (2) Di tiap file, hitung frekuensi memakai Hash Map dan simpan Top-100 ke Min-Heap lokal; (3) Gabungkan ke-500 hasil lokal dengan 500-way merge atau Heap akhir untuk mendapat Top-100 global! Latihan: Mengapa Hash Sharding lebih unggul daripada memotong file secara berurutan per 1 GB untuk tugas deduplikasi?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pola konseptual follow-up coding interview; arsitektur terdistribusi penuh (Kafka/Cassandra) dibahas di Buku 26.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 16 dan menjadi jembatan langsung menuju Perancangan Sistem di Buku 26. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §9 & §16; Aziz dkk., Elements of Programming Interviews in Python (2016) §20–§21.</p>
@@ -1783,7 +1783,7 @@
 <p>Target waktu Sprint 1: 5 soal selesai tuntas termasuk dry run dalam ≤ 60 menit (rata-rata 12 menit/soal).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Simulasi cepat Soal 5 (3Sum) pada `[-1, 0, 1, 2, -1, -4]`: urutkan jadi `[-4, -1, -1, 0, 1, 2]`. i=0(-4): l=1(-1), r=5(2) → -4+(-1)+2=-3 &lt; 0. i=1(-1): l=2(-1), r=5(2) → 0! Catat `[-1, -1, 2]`. Geser l=3(0), r=4(1) → -1+0+1=0! Catat `[-1, 0, 1]`. i=2(-1): sama dengan `nums[1]` → lewati! Hasil: `[[-1, -1, 2], [-1, 0, 1]]`. Latihan: Uji kode 3Sum Anda pada masukan `[0, 0, 0, 0]`.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: latihan terkurasi pola Bab 2 dan Bab 3.</p>
 <h4>Keterkaitan</h4>
 <p>Menguji langsung materi Bab 2 dan Bab 3 sebelum Paket Sprint 2 di 17.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §1; Aziz dkk., Elements of Programming Interviews in Python (2016) §5 & §12.</p>
@@ -1804,7 +1804,7 @@
 <p>Target waktu Sprint 2: 2 soal Medium dalam 45 menit (standar sesi wawancara perusahaan teknologi).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Simulasi Soal 2 pada `s1 = 'ab'`, `s2 = 'eidbaooo'`: jendela tetap ukuran 2 pada `s2`. `'ei'` (tak cocok), `'id'` (tak cocok), `'db'` (tak cocok), `'ba'` (frekuensi `{a:1, b:1}` == `s1` → True!). Dengan menjaga variabel `matches` 26 huruf, setiap geseran hanya memperbarui 2 karakter dalam O(1). Latihan: Kerjakan Soal 3 dan Soal 4 berurutan dalam satu sesi 40 menit.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: latihan terkurasi pola Bab 4, 5, dan 6.</p>
 <h4>Keterkaitan</h4>
 <p>Menguji penguasaan Bab 4–6 sebelum tantangan Medium–Hard di 17.C. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §8–§9; Aziz dkk., Elements of Programming Interviews in Python (2016) §12–§13.</p>
@@ -1825,7 +1825,7 @@
 <p>Target waktu Sprint 3: 1 soal desain (LRU) atau 1 soal Hard dalam 45 menit penuh beserta analisis kompleksitas.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Simulasi cepat Soal 1 varian sirkular pada `[1, 2, 1]`: iterasi indeks `i` dari `0` sampai `2*N - 1` (`0..5`) memakai `idx = i % N`. i=0(1): stack=[0]. i=1(2 &gt; 1): pop 0 → `ans[0]=2`, push 1. i=2(1): stack=[1, 2]. i=3(1): stack=[1, 2]. i=4(2 &gt; 1): pop 2 → `ans[2]=2`! Sisa stack=[1] bernilai `-1`. Hasil: `[2, -1, 2]`. Latihan: Implementasikan LRU Cache dari nol dalam &lt; 20 menit tanpa melihat catatan.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: latihan terkurasi pola Bab 10, 11, dan 12.</p>
 <h4>Keterkaitan</h4>
 <p>Menguji penguasaan Bab 10–12 sebelum tantangan tingkat Hard di 17.D. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §10 & §16; Aziz dkk., Elements of Programming Interviews in Python (2016) §8 & §11–§12.</p>
@@ -1846,7 +1846,7 @@
 <p>Target waktu Sprint 4: 1 soal Hard tuntas dalam 45 menit (5' klarifikasi, 15' desain + bukti, 15' kode, 10' dry run & edge cases).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Simulasi Soal 4 (Shortest Palindrome: tambah huruf minimal di depan `s = 'aacecaaa'`): balik `rev = 'aaacecaa'`, gabungkan `t = s + '#' + rev = 'aacecaaa#aaacecaa'`. Hitung nilai LPS terakhir (Bab 8.B): `lps[-1] = 7` (yaitu `'aacecaa'`). Maka cukup ambil sisa belakang `rev[:len(s) - 7] = 'a'` lalu tempel di depan `s` → `'aaacecaaa'`! Latihan: Jalankan uji batas pada `Median of Two Sorted Arrays` saat salah satu array kosong `[]`.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: latihan terkurasi pola Hard dari Bab 4, 8, 10, dan 11.</p>
 <h4>Keterkaitan</h4>
 <p>Menyatukan seluruh teknik tingkat lanjut Buku 22 sebelum rubrik evaluasi mandiri di 17.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §9 & §32; Aziz dkk., Elements of Programming Interviews in Python (2016) §11–§12.</p>
@@ -1867,7 +1867,7 @@
 <p>Skor kesiapan minimal sebelum wawancara nyata: konsisten menyelesaikan 2 soal Medium dalam 45 menit dengan ≤ 1 bug minor yang ditemukan sendiri saat dry run.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Jika pada Sprint 2 kandidat berhasil menemukan solusi O(N) untuk Subarray Sum Equals K, tetapi lupa inisialisasi `count = {0: 1}` dan baru menyadarinya saat melakukan dry run `[3, 4], K=7` lalu langsung memperbaikinya sebelum menekan Run, penilaian tetap berada di level **Hire / Strong Hire** karena kemampuan verifikasi mandiri terbukti! Sebaliknya, kode yang baru ketahuan gagal setelah pewawancara menunjukkan kasus kosong turun ke Lean Hire. Latihan: Catat 3 pola kesalahan yang paling sering muncul di sprint Anda minggu ini.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: evaluasi diri pasca-latihan; strategi negosiasi tawaran kerja di luar cakupan.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Bab 17 dan mengantar ke peta sintesis akhir di Bab 18. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
@@ -1892,7 +1892,7 @@
 <p>Aturan cepat subarray: `semua ≥ 0 & panjang opt → Sliding Window`; `ada negatif & tepat K → Prefix Sum + Hash Map`; `rentang kueri statis → Prefix Sum`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Soal baru: 'Diberikan array biaya tugas dan jumlah hari D, cari kapasitas kerja harian minimum agar semua tugas selesai dalam D hari.' Kata kunci: 'kapasitas minimum' dan sifat monotonik (jika kapasitas C cukup, C+1 pasti cukup) → langsung pilih **Binary Search on Answer** (Bab 10.D) dalam O(N log S), tanpa ragu mencoba Sliding Window! Latihan: Pola apa yang dipilih jika diminta 'jumlah subarray dengan tepat 3 angka ganjil'?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pohon keputusan untuk pola linear Bab 1–14; pola Tree, Graph, dan Rekursi dipetakan di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menyintesis Bab 3, 4, 5, 8, dan 10 sebelum pohon keputusan struktur data di 18.B. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Laaksonen, Competitive Programmer's Handbook (2018) §3 & §8.</p>
@@ -1913,7 +1913,7 @@
 <p>Aturan O(1) Cache: `LRU = Hash Map + DLL`; `LFU = Hash Map + Freq DLL`; `RandomizedSet = Array + Index Map`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Soal baru: 'Untuk setiap harga saham harian, hitung berapa hari berturut-turut sebelumnya yang harganya ≤ harga hari ini (Stock Span).' Kebutuhan inti: mencari elemen lebih besar terdekat di sebelah kiri → langsung pilih **Monotonic Decreasing Stack** (Bab 11.C) yang berjalan dalam O(N) murni! Latihan: Struktur data apa yang dipilih jika diminta mendesain struktur `insert`, `remove`, dan `getRandom` dalam O(1)?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: pemilihan struktur data linear & asosiatif Buku 22.</p>
 <h4>Keterkaitan</h4>
 <p>Menyintesis Bab 2, 11, 12, 13, dan 14 menuju tabel ringkas kompleksitas di 18.C. Sumber: Aziz dkk., Elements of Programming Interviews in Python (2016) §8–§13; Skiena, Algorithm Design Manual Ed. 3 (2020) §3.</p>
@@ -1934,7 +1934,7 @@
 <p>Panduan batas N pada wawancara: `N ≤ 10^6 → wajib O(N) atau O(N log N)`; `N ≤ 10^3 → O(N^2) masih aman`; `N ≤ 20 → eksponensial/backtracking`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Jika pewawancara menyebut panjang array `N = 10^5` untuk soal Maximum Subarray / Subarray Sum Equals K, matriks langsung menolak solusi O(N^2) (10^10 operasi) dan mengarahkan ke Prefix Sum + Hash Map O(N) (10^5 operasi). Sebaliknya jika diminta ruang O(1) pada array terurut `N = 10^5`, matriks mengarahkan ke Two Pointers atau Binary Search. Latihan: Sebutkan 3 algoritma dalam matriks ini yang berjalan dalam O(N) waktu dan O(1) ruang tambahan!</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: referensi cepat kompleksitas pola Buku 22.</p>
 <h4>Keterkaitan</h4>
 <p>Menyediakan ringkasan komprehensif seluruh Bab 1–17. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VI; Cormen dkk., Intro. Algorithms Ed. 4 (2022) §3.</p>
@@ -1955,7 +1955,7 @@
 <p>4 Pilar Anti-Gagal: `Klarifikasi dulu → Sebutkan Brute Force & BCR → Dry Run tabel sebelum Run → Audit 6 Edge Cases`.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada wawancara live, kandidat sering menulis `mid = (l + r) // 2` dan `l = mid` saat mencari indeks terakhir, lalu kode hang saat diuji pada `[1, 2]`. Dengan membiasakan template Lower/Upper Bound (Bab 10.A) serta dry run 2-elemen (Bab 16.B), jebakan ini hilang sepenuhnya. Latihan: Tinjau ulang catatan kesalahan umum di Bab 4.E, 5.B, dan 10.A lalu buat checklist pribadi Anda.</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: rangkuman jebakan teknis lintas bab Buku 22.</p>
 <h4>Keterkaitan</h4>
 <p>Menyintesis seluruh bagian `Kesalahan umum` dari Bab 1–17. Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §VII; Aziz dkk., Elements of Programming Interviews in Python (2016) §1.</p>
@@ -1976,7 +1976,7 @@
 <p>Path Sum III (Tree) = DFS + Prefix Sum Hash Map `{0: 1}` (Bab 5.B) + Backtrack hapus `curr_sum` saat naik!</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada soal terkenal *Path Sum III* (cari jumlah jalur dari atas ke bawah di Binary Tree yang berjumlah K), intinya persis sama dengan *Subarray Sum Equals K* (Bab 5.B): simpan `count[curr_sum]` di Hash Map sepanjang jalur dari akar ke node saat ini, tambahkan `count[curr_sum - K]`, lalu kurangi `count[curr_sum] -= 1` saat DFS kembali naik ke induk! Latihan: Bagaimana memadukan `Trie` (Bab 13.A) dengan DFS grid untuk mencari seluruh kata kamus di papan huruf 4×4?</p>
-<h4>Batas cakupan</h4>
+<h4>Batas Cakupan</h4>
 <p>Fokus: jembatan konseptual menuju Buku 23; pembahasan penuh Tree, Graph, dan Backtracking berada di Buku 23.</p>
 <h4>Keterkaitan</h4>
 <p>Menutup Blueprint Buku 22 dan mengantar estafet langsung menuju Blueprint Buku 23 (Wawancara Teknis: Tree, Graph, dan Rekursi). Sumber: McDowell, Cracking the Coding Interview Ed. 6 (2015) §4 & §8; Aziz dkk., Elements of Programming Interviews in Python (2016) §9 & §15–§16.</p>
