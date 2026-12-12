@@ -102,7 +102,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa pertanyaan fisika yang ingin dijawab (siklus hidup umum vs teknik observasi atau fisika nuklir rinci). 2) Rujuk ke buku spesialis jika memerlukan penurunan reaksi nuklir atau fotometri instrumen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pembahasan rantai proton-proton di Buku 01 cukup pada tingkat anggaran energi total (~26,7 MeV per inti He-4), sedangkan tampang lintang reaksi dan faktor astrofisika S(E) diserahkan ke Buku 03. Latihan: Tentukan buku rujukan yang tepat untuk kurva cahaya bintang biner Algol.</p>
+  <p>Contoh: Buku 01 membatasi bahasan pada 6 subbab/bab rata-rata di 18 bab (misal, anggaran energi bersih 26,7 MeV/⁴He = 4,28 × 10⁻¹² J), sedangkan rincian tampang lintang fusi S(E) dialihkan ke Buku 03 dan kurva cahaya variabel ke Buku 06. Latihan: Hitung persentase buku di rumpun ini (1 dari 8 buku = 12,5%) yang berfungsi sebagai pintu masuk pengantar.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada pemetaan kurikulum cabang Astrofisika, Kosmologi, dan Relativitas.</p>
   <h4>Keterkaitan</h4>
@@ -276,7 +276,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan T (K), μ, dan ρ (kg/m³). 2) Gunakan rumus aproksimasi virial M_J ≈ (5 k_B T / (G μ m_H))^(3/2) (3 / (4 π ρ))^(1/2). 3) Hitung Panjang Jeans λ_J ≈ √(π c_s² / (G ρ)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk inti awan dengan T = 10 K, μ = 2,33, dan n(H₂) = 10⁵ cm⁻³ = 10¹¹ m⁻³ (ρ ≈ 3,90 × 10⁻¹⁶ kg/m³), faktor (5 k_B T / (G μ m_H)) = 5 × 1,381 × 10⁻²³ × 10 / (6,674 × 10⁻¹¹ × 3,898 × 10⁻²⁷) = 2,654 × 10¹⁵ m²/s² · kg⁻¹ (setelah dibagi R, nilai pangkat 3/2 × (3/(4πρ))^(1/2) menghasilkan M_J ≈ 3,39 × 10³⁰ kg ≈ 1,7 M☉). Latihan: Hitung bagaimana M_J berubah jika kerapatan meningkat 100 kali pada suhu konstan.</p>
+  <p>Contoh: Untuk inti awan dengan T = 10 K, μ = 2,33, dan n(H₂) = 10⁵ cm⁻³ = 10¹¹ m⁻³ (ρ ≈ 3,90 × 10⁻¹⁶ kg/m³), faktor (5 k_B T / (G μ m_H)) = 5 × 1,381 × 10⁻²³ × 10 / (6,674 × 10⁻¹¹ × 3,898 × 10⁻²⁷) = 2,654 × 10¹⁵ kg m⁻¹. Dipangkatkan 3/2 menjadi 1,367 × 10²³ kg^(3/2) m^(-3/2), lalu dikalikan (3 / (4π × 3,90 × 10⁻¹⁶))^(1/2) = 2,474 × 10⁷ m^(3/2) kg^(-1/2), menghasilkan M_J = 3,38 × 10³⁰ kg ≈ 1,70 M☉. Latihan: Hitung bagaimana M_J berubah jika kerapatan meningkat 100 kali pada suhu konstan.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk medium seragam tanpa rotasi atau turbulensi supersonik.</p>
   <h4>Keterkaitan</h4>
@@ -352,15 +352,15 @@
   <h4>Poin bahasan</h4>
   <p>Pembekuan fluks magnetik pada plasma terionisasi lemah, nilai rasio kritis (M/Φ_B)_crit, serta pergeseran lambat partikel netral menembus ion dan garis medan magnet (difusi ambipolar).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Φ_B = B π R² adalah fluks magnetik (Wb); (M/Φ_B)_crit ≈ 1 / (2 π √G) dalam satuan SI yang sesuai.</p>
+  <p>Φ_B = B π R² adalah fluks magnetik (Wb); (M/Φ_B)_crit = 1 / √(π μ₀ G) ≈ 6,16 × 10⁷ kg/Wb (setara 1 / (2 π √G) dalam satuan cgs).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung fluks magnetik Φ_B dari luas penampang awan dan kuat medan B. 2) Bandingkan rasio M/Φ_B dengan ambang kritis untuk menentukan apakah awan bersifat subkritis (tertahan magnet) atau superkritis (runtuh).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah inti awan bermassa M = 2 M☉ (3,978 × 10³⁰ kg) dengan radius R = 0,05 pc (1,543 × 10¹⁵ m) dan B = 10⁻⁹ T (10 μG) memiliki Φ_B = 10⁻⁹ × π × (1,543 × 10¹⁵)² = 7,48 × 10²¹ Wb. Rasio M/Φ_B = 5,32 × 10⁸ kg/Wb, yang harus dibandingkan dengan ambang stabilitas magnetik (~1/(2π√G) ≈ 1,95 × 10⁴ dalam sistem cgs atau nilai terkonversi SI) guna menentukan kestabilannya. Latihan: Jelaskan dampak berkurangnya fraksi ionisasi terhadap laju difusi ambipolar.</p>
+  <p>Contoh: Sebuah inti awan bermassa M = 2 M☉ (3,978 × 10³⁰ kg) dengan radius R = 0,05 pc (1,543 × 10¹⁵ m) dan B = 10⁻⁹ T (10 μG) memiliki Φ_B = 10⁻⁹ × π × (1,543 × 10¹⁵)² = 7,48 × 10²¹ Wb. Rasio M/Φ_B = 5,32 × 10⁸ kg/Wb, sekitar 8,6 kali lebih besar daripada ambang kritis (M/Φ_B)_crit = 1 / √(π × 4π × 10⁻⁷ × 6,674 × 10⁻¹¹) ≈ 6,16 × 10⁷ kg/Wb, sehingga inti awan bersifat superkritis magnetik dan akan runtuh. Latihan: Jelaskan dampak berkurangnya fraksi ionisasi terhadap laju difusi ambipolar.</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada konsep pengantar tanpa penurunan persamaan difusi dua-fluida penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup analisis pra-keruntuhan Bab 3 sebelum memasuki tahap protobintang di Bab 4. Rujukan: LeBlanc, F. (2010), An Introduction to Stellar Astrophysics (John Wiley & Sons, ISBN 978-0-470-69957-7) Bab 7 (§7.5.2) dan Carroll, B. W. & Ostlie, D. A. (2017), An Introduction to Modern Astrophysics (2nd ed., Cambridge University Press, ISBN 978-1-108-42216-1) Bab 12 (§12.2).</p>
+  <p>Menutup analisis pra-keruntuhan Bab 3 sebelum memasuki tahap protobintang di Bab 4. Rujukan: Kutner, M. L. (2003), Astronomy: A Physical Perspective (2nd ed., Cambridge University Press, ISBN 978-0-511-80219-5) Bab 15 (§15.2) dan Carroll, B. W. & Ostlie, D. A. (2017), An Introduction to Modern Astrophysics (2nd ed., Cambridge University Press, ISBN 978-1-108-42216-1) Bab 12 (§12.2).</p>
   </details>
 
 </details>
@@ -530,7 +530,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan L_nuc dengan L_surf. 2) Jika L_nuc &lt; L_surf, bintang mengerut dan inti memanas; jika L_nuc = L_surf, kontraksi berhenti dan bintang masuk deret utama stabil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada usia ~40 juta tahun, kontraksi inti Matahari menaikkan suhu pusatnya ke ~1,3 × 10⁷ K sehingga pembangkitan daya nuklir L_nuc tepat menyamai luminositas permukaannya (~0,7 L☉ pada ZAMS). Sejak saat itu jari-jari Matahari tidak lagi menyusut. Latihan: Apa yang terjadi pada suhu inti jika L_nuc sesaat melampaui L_surf?</p>
+  <p>Contoh: Saat kontraksi menaikkan suhu inti hingga L_nuc menyamai L_surf = 0,70 L☉ (2,68 × 10²⁶ W), laju perubahan energi termal total dE/dt = L_nuc − L_surf = 0. Jika L_nuc sesaat turun 10% di bawah L_surf (defisit 2,68 × 10²⁵ W), inti mengerut memulihkan suhu dalam skala τ_KH lokal. Latihan: Apa yang terjadi pada suhu inti jika L_nuc sesaat melampaui L_surf?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail rantai p-p dan siklus CNO diserahkan ke Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -550,7 +550,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Identifikasi massa dan komposisi kimia awal (X, Y, Z) bintang. 2) Plot luminositas dan suhu efektif saat fusi hidrogen baru dimulai untuk membentuk kurva ZAMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Matahari pada fase ZAMS sekitar 4,6 miliar tahun lalu memiliki luminositas ~0,70 L☉ dan T_eff ≈ 5.600 K, sedikit lebih redup dan lebih dingin dibanding Matahari saat ini (1,00 L☉, 5.778 K) karena rata-rata berat molekul di inti bertambah seiring terbentuknya helium. Latihan: Mengapa bintang ZAMS kaya logam (Z = 0,02) lebih dingin daripada bintang miskin logam (Z = 0,001) pada massa yang sama?</p>
+  <p>Contoh: Dari fase ZAMS (0,70 L☉, 5.600 K) ke saat ini (1,00 L☉, 5.778 K), luminositas Matahari naik sebesar (1,00 − 0,70)/0,70 = +42,9%, sementara jari-jarinya menurut Stefan-Boltzmann meningkat sebesar R_now/R_ZAMS = √(1,00/0,70) × (5.600/5.778)² = 1,195 × 0,939 = 1,122 (+12,2%). Latihan: Mengapa bintang ZAMS kaya logam (Z = 0,02) lebih dingin daripada bintang miskin logam (Z = 0,001) pada massa yang sama?</p>
   <h4>Batas Cakupan</h4>
   <p>Pembacaan diagram H-R lanjutan dan isokron dibahas di Buku 04.</p>
   <h4>Keterkaitan</h4>
@@ -570,7 +570,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Evaluasi apakah kerapatan inti memicu tekanan degenerasi elektron lebih dulu daripada suhu penyalaan hidrogen. 2) Jika ya, objek mendingin sebagai katai cokelat tanpa mencapai ZAMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang bermassa 0,08 M☉ dengan komposisi surya (Z ≈ 0,02), suhu pusat mencapai puncaknya sekitar 3,5 × 10⁶ K—cukup untuk mempertahankan fusi rantai p-p lambat selama triliunan tahun. Pada 0,07 M☉, suhu puncak tidak cukup tinggi untuk menyeimbangkan radiasi permukaan. Latihan: Jelaskan mengapa batas massa bawah ini sedikit lebih tinggi (~0,09 M☉) untuk gas tanpa logam (Z = 0).</p>
+  <p>Contoh: Massa 0,08 M☉ setara 0,08 × 1.048 = 83,8 M_Jup (suhu pusat puncak ~3,5 × 10⁶ K, menyalakan p-p lambat), sedangkan 0,07 M☉ = 73,4 M_Jup hanya mencapai T_c ~2,8 × 10⁶ K sebelum degenerasi elektron menghentikan kontraksi (selisih suhu puncak ~20%). Latihan: Jelaskan mengapa batas massa bawah ini sedikit lebih tinggi (~0,09 M☉) untuk gas tanpa logam (Z = 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Persamaan keadaan degenerasi kuantum dibahas lebih lanjut pada Bab 16.</p>
   <h4>Keterkaitan</h4>
@@ -784,7 +784,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa gradien suhu yang diperlukan untuk mengalirkan fluks radiasi melalui opasitas κ. 2) Selama ∇_rad &lt; ∇_ad, lapisan tetap tenang dan energi diangkut murni oleh foton.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang mirip Matahari di r = 0,5 R☉ (suhu T ≈ 3,9 × 10⁶ K), gas terionisasi penuh sehingga opasitas relatif rendah dan fluks energi dapat mengalir lewat foton tanpa memicu gejolak konveksi. Latihan: Mengapa komposisi kimia di zona radiasi tetap berlapis sesuai sejarah fusi?</p>
+  <p>Contoh: Pada Matahari, zona radiasi membentang dari 0,25 R☉ ke 0,70 R☉ sehingga fraksi volume total yang ditempatinya adalah (0,70³ − 0,25³) = 0,343 − 0,0156 = 0,327 (32,7% volume bintang), dengan suhu turun dari ~7 × 10⁶ K ke ~2,2 × 10⁶ K. Latihan: Mengapa komposisi kimia di zona radiasi tetap berlapis sesuai sejarah fusi?</p>
   <h4>Batas Cakupan</h4>
   <p>Penurunan persamaan difusi foton dan opasitas Rosseland dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4>
@@ -824,7 +824,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa suhu pusat dan opasitas seluruh radius pada M &lt; 0,35 M☉. 2) Simpulkan bahwa ketiadaan zona radiasi memungkinkan fraksi bahan bakar fusi mendekati f ≈ 1,0 (bukan 0,10).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang katai merah bermassa 0,20 M☉ dapat membakar hampir 100% hidrogennya secara perlahan melalui konveksi penuh, berbeda dengan Matahari (1 M☉) yang hanya membakar ~10% hidrogen di inti radiatifnya. Latihan: Mengapa katai merah tidak langsung menjadi raksasa merah besar seperti Matahari?</p>
+  <p>Contoh: Bintang 0,20 M☉ konvektif penuh membakar f ≈ 0,80 bagian massanya (cadangan E_nuc = 0,007 × 0,80 × 0,20 × 1,989 × 10³⁰ × (2,998 × 10⁸)² = 2,00 × 10⁴³ J), yakni 8 kali lebih efisien per satuan massa dibanding Matahari (f = 0,10). Latihan: Mengapa katai merah tidak langsung menjadi raksasa merah besar seperti Matahari?</p>
   <h4>Batas Cakupan</h4>
   <p>Implikasi umur triliunan tahun dihitung secara kuantitatif pada Bab 12.</p>
   <h4>Keterkaitan</h4>
@@ -844,7 +844,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa massa bintang (&gt; 1,3 M☉). 2) Hubungkan ketajaman gradien energi siklus CNO dengan tingginya ∇_rad di pusat. 3) Tetapkan struktur terbalik: inti konvektif + selubung radiatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang bermassa 5 M☉, inti konvektif mencakup sekitar 20% massa totalnya (1 M☉), mengaduk seluruh hidrogen inti sehingga seluruh inti habis serentak di akhir fase deret utama. Latihan: Bandingkan letak zona konveksi antara bintang 0,2 M☉, 1,0 M☉, dan 5,0 M☉.</p>
+  <p>Contoh: Bintang bermassa 5 M☉ memiliki inti konvektif sebesar 0,20 × 5 M☉ = 1,0 M☉ (setara 2 kali lipat massa inti pembakar Matahari yang hanya 0,5 M☉), mengaduk seluruh hidrogen inti sehingga habis serentak di TAMS. Latihan: Bandingkan letak zona konveksi antara bintang 0,2 M☉, 1,0 M☉, dan 5,0 M☉.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail reaksi siklus CNO diserahkan ke Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -864,7 +864,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan kecepatan rotasi ekuator dan kutub di zona konveksi. 2) Identifikasi zona geser tempat garis medan magnet terpuntir oleh efek Ω.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di permukaan Matahari, ekuator berotasi dengan periode ~25 hari sedangkan wilayah kutub ~34 hari; di bawah r ≈ 0,70 R☉ seluruh zona radiasi berotasi hampir seragam dengan periode ~27 hari, menciptakan geseran kuat di tachocline. Latihan: Mengapa bintang konvektif penuh (&lt; 0,35 M☉) tidak memiliki tachocline?</p>
+  <p>Contoh: Di permukaan Matahari, periode rotasi ekuator 25 hari (ω_eq = 2,91 × 10⁻⁶ rad/s) dan kutub 34 hari (ω_pole = 2,14 × 10⁻⁶ rad/s) menghasilkan selisih laju rotasi relatif Δω/ω_eq = (2,91 − 2,14)/2,91 = 26,5%, yang mereda di bawah tachocline (0,70 R☉, periode ~27 hari). Latihan: Mengapa bintang konvektif penuh (&lt; 0,35 M☉) tidak memiliki tachocline?</p>
   <h4>Batas Cakupan</h4>
   <p>Teori dinamo magnetohidrodinamika penuh dan siklus aktivitas bintik Matahari dibahas lebih lanjut di Buku 08.</p>
   <h4>Keterkaitan</h4>
@@ -931,7 +931,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan semua besaran lokal r, ρ, T, κ, dan L(r) dalam SI. 2) Substitusikan ke dT/dr = −3 κ ρ L(r) / (16 π a c r² T³). 3) Bandingkan nilainya dengan gradien adiabatik di Bab 9.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada r = 0,5 R☉ (3,48 × 10⁸ m) di Matahari dengan L(r) = 3,83 × 10²⁶ W, ρ = 1.400 kg/m³, T = 3,9 × 10⁶ K, dan κ = 0,15 m²/kg, diperoleh penyebut 16π × 7,566 × 10⁻¹⁶ × 2,998 × 10⁸ × (3,48 × 10⁸)² × (3,9 × 10⁶)³ = 8,17 × 10³⁷. Pembilang = 3 × 0,15 × 1.400 × 3,83 × 10²⁶ = 2,41 × 10²⁹, sehingga dT/dr ≈ −2,95 × 10⁻³ K/m (turun sekitar 3 K per km). Latihan: Bagaimana dT/dr berubah jika κ meningkat dua kali lipat?</p>
+  <p>Contoh: Pada r = 0,5 R☉ (3,479 × 10⁸ m) di Matahari dengan L(r) = 3,83 × 10²⁶ W, ρ = 1.400 kg/m³, T = 3,9 × 10⁶ K, dan κ = 0,15 m²/kg, diperoleh penyebut 16π × 7,566 × 10⁻¹⁶ × 2,998 × 10⁸ × (3,479 × 10⁸)² × (3,9 × 10⁶)³ = 8,17 × 10³¹ W m⁴ K⁻¹. Pembilang = 3 × 0,15 × 1.400 × 3,83 × 10²⁶ = 2,41 × 10²⁹ W m³ kg⁻¹, sehingga dT/dr = −2,41 × 10²⁹ / 8,17 × 10³¹ = −2,95 × 10⁻³ K/m (turun sekitar 3 K per km). Latihan: Bagaimana dT/dr berubah jika κ meningkat dua kali lipat?</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada kondisi difusi optik tebal (τ &gt;&gt; 1), bukan di lapisan fotosfer tipis.</p>
   <h4>Keterkaitan</h4>
@@ -1145,7 +1145,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan faktor penurunan ρ dari inti ke dasar zona konveksi (~750 kali) dan ke fotosfer (~10⁹ kali). 2) Amati perubahan komposisi X di inti (turun dari ~0,71 menjadi ~0,34 akibat fusi selama 4,6 miliar tahun).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di pusat Matahari, fraksi massa hidrogen X telah menyusut dari nilai awal ~0,71 menjadi ~0,34, sedangkan helium Y naik dari ~0,27 menjadi ~0,64 akibat pembakaran hidrogen selama 4,57 miliar tahun. Latihan: Hitung rasio tekanan antara pusat Matahari (2,34 × 10¹⁶ Pa) dan permukaan fotosfer (~10⁴ Pa).</p>
+  <p>Contoh: Di pusat Matahari, kerapatan turun 1,53 × 10⁵ / 200 = 765 kali lipat dari pusat ke dasar zona konveksi (0,71 R☉); sementara fraksi hidrogen pusat telah menyusut sebesar (0,71 − 0,34)/0,71 = 52,1% dari nilai awal. Latihan: Hitung rasio tekanan antara pusat Matahari (2,34 × 10¹⁶ Pa) dan permukaan fotosfer (~10⁴ Pa).</p>
   <h4>Batas Cakupan</h4>
   <p>Persamaan diferensial penuh kode evolusi surya tidak dijalankan.</p>
   <h4>Keterkaitan</h4>
@@ -1165,7 +1165,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kenali titik balik suhu minimum (~4.400 K) di atas fotosfer. 2) Bedakan pemanasan radiatif fotosfer dari pemanasan magnetik/gelombang di kromosfer dan korona.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kerapatan di fotosfer Matahari (~2 × 10⁻⁴ kg/m³) turun jutaan kali lipat di korona (~10⁻¹² kg/m³), sehingga meski bersuhu ~1,5 juta K, kecerahan cahaya tampak korona hanya ~10⁻⁶ kali fotosfer dan baru tampak jelas saat gerhana total. Latihan: Bandingkan suhu rata-rata fotosfer dengan suhu korona dalam bentuk rasio.</p>
+  <p>Contoh: Kerapatan turun dari fotosfer (~2 × 10⁻⁴ kg/m³) ke korona (~10⁻¹² kg/m³) sebesar faktor 2 × 10⁸ kali lipat, sementara suhu naik dari 5.778 K ke 1,5 × 10⁶ K (rasio 1,5 × 10⁶ / 5.778 = 260 kali lipat), membuat kecerahan optik korona hanya ~10⁻⁶ fotosfer. Latihan: Bandingkan suhu rata-rata fotosfer dengan suhu korona dalam bentuk rasio.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail suar surya, bintik Matahari, dan cuaca antariksa diserahkan ke Buku 08.</p>
   <h4>Keterkaitan</h4>
@@ -1352,7 +1352,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan nilai Z dua bintang bermassa sama. 2) Pada Z lebih kecil, turunkan κ → naikkan fluks radiasi → bintang sedikit mengecil dan T_eff meningkat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang 1 M☉ dengan metalisitas sepersepuluh Matahari (Z = 0,002) di ZAMS memiliki luminositas ~1,3 L☉ dan T_eff ≈ 6.200 K, sekitar 400–600 K lebih panas daripada Matahari pada Z = 0,02. Latihan: Mengapa perbedaan metalisitas memperlebar pita deret utama pada diagram H-R?</p>
+  <p>Contoh: Bintang 1 M☉ dengan Z = 0,002 di ZAMS memiliki L ≈ 1,30 L☉ (+30% dari 1,0 L☉) dan T_eff ≈ 6.200 K (+7,3% dari 5.778 K), sehingga jari-jarinya R/R☉ = √1,30 × (5.778/6.200)² = 1,140 × 0,868 = 0,99 R☉ (kompak namun lebih terang). Latihan: Mengapa perbedaan metalisitas memperlebar pita deret utama pada diagram H-R?</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis gugus terbuka vs gugus globular berdasarkan metalisitas dibahas lengkap di Buku 05.</p>
   <h4>Keterkaitan</h4>
@@ -1459,7 +1459,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Lacak X_c dari nilai awal ~0,70 hingga 0. 2) Identifikasi apakah bintang punya inti konvektif (&gt; 1,3 M☉) untuk melihat apakah muncul 'blue hook' sesaat sebelum menuju fase subraksasa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang 1 M☉ tidak menunjukkan 'hook' tajam karena hidrogen habis bertahap dari pusat ke luar dalam inti radiatifnya; luminositasnya naik perlahan dari 0,70 L☉ (ZAMS) ke 1,0 L☉ (sekarang) hingga ~2,2 L☉ saat TAMS pada usia ~10 miliar tahun. Latihan: Berapa persen kenaikan luminositas Matahari dari ZAMS ke usia sekarang?</p>
+  <p>Contoh: Pada bintang 1 M☉ tanpa inti konvektif, luminositas naik bertahap dari 0,70 L☉ (ZAMS) ke 1,0 L☉ (sekarang) hingga 2,20 L☉ saat TAMS—kenaikan total sebesar (2,20 − 0,70)/0,70 = +214% (3,14 kali lipat) sepanjang deret utama. Latihan: Berapa persen kenaikan luminositas Matahari dari ZAMS ke usia sekarang?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail jalur evolusi pasca-TAMS dibahas mulai Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -1486,7 +1486,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan T_eff bintang untuk menempatkannya secara horizontal (lebih panas = lebih kiri). 2) Tentukan L/L☉ untuk menempatkannya secara vertikal (lebih terang = lebih atas).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang Betelgeuse memiliki T_eff ≈ 3.600 K (sisi kanan, dingin) dan L ≈ 1,26 × 10⁵ L☉ (sangat tinggi di atas), sehingga ia berada di pojok kanan atas sebagai superraksasa merah. Latihan: Di kuadran mana letak bintang dengan T_eff = 25.000 K dan L = 0,01 L☉?</p>
+  <p>Contoh: Bintang Betelgeuse (T_eff = 3.600 K, L = 1,26 × 10⁵ L☉) memiliki koordinat logaritmik diagram H-R di log₁₀(T_eff) = 3,556 (sisi kanan) dan log₁₀(L/L☉) = 5,10 (pojok atas), menempatkannya di wilayah superraksasa merah. Latihan: Di kuadran mana letak bintang dengan T_eff = 25.000 K dan L = 0,01 L☉?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail sistem magnitudo mutlak, koreksi bolometrik, dan indeks warna B−V dibahas lengkap di Buku 02 dan Buku 04.</p>
   <h4>Keterkaitan</h4>
@@ -1546,7 +1546,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Plot Matahari pada (log T_eff = 3,76, log L = 0). 2) Bandingkan populasi volume-terbatas (didominasi katai merah di bawah Matahari) vs populasi magnitudo-terbatas (didominasi raksasa dan bintang O/B/A di atas Matahari).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari 50 sistem bintang terdekat Matahari dalam radius ~5 pc, lebih dari 70% adalah katai merah kelas M yang jauh lebih redup daripada Matahari (L &lt; 0,05 L☉), sementara hanya segelintir (seperti Sirius A dan Altair) yang lebih terang. Latihan: Mengapa sebagian besar bintang yang tampak mata telanjang justru lebih terang daripada Matahari?</p>
+  <p>Contoh: Karena jarak deteksi pada batas kecerlangan semu sama berskala d ∝ √L, Sirius A (L = 25,4 L☉) terlihat hingga √25,4 = 5,04 kali lebih jauh daripada Matahari, meliputi volume ruang pengamatan sebesar 5,04³ = 128 kali lebih luas (bias Malmquist) dibanding katai merah. Latihan: Mengapa sebagian besar bintang yang tampak mata telanjang justru lebih terang daripada Matahari?</p>
   <h4>Batas Cakupan</h4>
   <p>Klasifikasi spektral G2V secara spektroskopis milik Buku 02.</p>
   <h4>Keterkaitan</h4>
@@ -1566,7 +1566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tetapkan satu massa awal M. 2) Lacak perubahan R(t) dan T_eff(t) saat sumber energi inti berganti. 3) Arahkan tanda panah waktu sepanjang lintasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang 1 M☉ memulai ZAMS di (5.600 K, 0,7 L☉), bergeser perlahan ke (5.778 K, 1,0 L☉) saat ini, bergerak ke kanan menuju (4.900 K, 2,5 L☉) di subraksasa, lalu melesat naik ke (~3.200 K, ~2.000 L☉) di puncak raksasa merah sebelum akhirnya runtuh ke kiri menjadi katai putih panas (~100.000 K → mendingin). Latihan: Berapa kali lipat pertambahan jari-jari Matahari saat mencapai L = 2.000 L☉ dan T_eff = 3.200 K?</p>
+  <p>Contoh: Saat bintang 1 M☉ bergerak dari (5.778 K, 1,0 L☉) menuju puncak raksasa merah (3.200 K, 2.000 L☉), jari-jarinya membengkak sebesar R/R☉ = √2.000 × (5.778 / 3.200)² = 44,72 × 3,260 = 145,8 kali lipat sebelum kelak runtuh menjadi katai putih (~0,01 R☉). Latihan: Berapa kali lipat pertambahan jari-jari Matahari saat mencapai L = 2.000 L☉ dan T_eff = 3.200 K?</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis diagram H-R lanjutan, isokron, dan penentuan umur gugus adalah milik Buku 04 dan Buku 05.</p>
   <h4>Keterkaitan</h4>
@@ -1633,7 +1633,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Lacak kontraksi inti inert (r_core turun, T_core naik). 2) Amati penyalaan cangkang H di batas r_core. 3) Hubungkan kenaikan L_shell dengan mengembangnya jari-jari selubung R dan turunnya T_eff.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ketika Matahari memasuki fase subraksasa dan cangkang hidrogen menyala, jari-jarinya mengembang dari ~1,2 R☉ menjadi ~2,5 R☉ sambil mendingin dari ~5.800 K ke ~4.900 K pada luminositas hampir konstan (~2,5 L☉). Latihan: Verifikasi konsistensi L ≈ R² (T/5.778)⁴ pada titik R = 2,5 R☉ dan T = 4.900 K.</p>
+  <p>Contoh: Ketika Matahari memasuki fase subraksasa dan cangkang hidrogen menyala, jari-jarinya mengembang menjadi R = 2,20 R☉ sambil mendingin ke T_eff = 4.900 K; menurut Stefan-Boltzmann, luminositasnya L = 2,20² × (4.900 / 5.778)⁴ = 4,84 × 0,517 = 2,50 L☉ (hampir konstan dari ~2,2 L☉ saat TAMS). Latihan: Hitung L jika R terus mengembang menjadi 3,0 R☉ pada T_eff = 4.700 K.</p>
   <h4>Batas Cakupan</h4>
   <p>Penjelasan topologi matematika solusi persamaan struktur (U-V plane) tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1653,7 +1653,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa massa bintang (≤ 1,5 M☉ vs ≥ 2 M☉). 2) Bandingkan lama waktu penyeberangan SGB (skala nuklir cangkang lambat vs skala Kelvin-Helmholtz cepat).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang bermassa 5 M☉ melintasi celah Hertzsprung dari T_eff ≈ 15.000 K ke ~4.500 K hanya dalam ~500.000 tahun (kurang dari 0,5% dari total umurnya ~100 juta tahun), sehingga sangat jarang ditemukan di celah tersebut dalam gugus bintang. Latihan: Mengapa SGB pada gugus globular tua justru terlihat padat?</p>
+  <p>Contoh: Bintang bermassa 5 M☉ melintasi celah Hertzsprung dalam waktu 5 × 10⁵ tahun dari total umur deret utamanya ~10⁸ tahun—hanya 5 × 10⁵ / 10⁸ = 0,5% dari masa hidupnya, sehingga amat jarang teramati di celah tersebut. Latihan: Mengapa SGB pada gugus globular tua justru terlihat padat?</p>
   <h4>Batas Cakupan</h4>
   <p>Aplikasi penentuan umur gugus lewat SGB dibahas di Buku 05.</p>
   <h4>Keterkaitan</h4>
@@ -1673,7 +1673,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kenali berlakunya batas Hayashi pada selubung konvektif dingin. 2) Amati pertambahan massa inti helium dari abu cangkang H. 3) Gunakan skala L_RGB naik tajam seiring M_core menuju ~0,45–0,50 M☉.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Matahari pada puncak RGB akan memiliki massa inti helium M_core ≈ 0,48 M☉ (berjari-jari hanya ~0,02 R☉), sementara selubung luarnya membengkak hingga R ≈ 200 R☉ (~0,93 AU, nyaris mencapai orbit Bumi) dengan luminositas puncak ~2.300 L☉ dan T_eff ≈ 3.100 K. Latihan: Hitung kerapatan rata-rata selubung raksasa merah berjari-jari 100 R☉ dan bermassa 0,5 M☉.</p>
+  <p>Contoh: Matahari pada puncak RGB akan memiliki massa inti helium M_core ≈ 0,48 M☉ (r ≈ 0,02 R☉), sementara selubung luarnya membengkak hingga R ≈ 167 R☉ (~0,78 AU) pada T_eff = 3.100 K, menghasilkan luminositas puncak L = 167² × (3.100 / 5.778)⁴ = 27.889 × 0,0828 ≈ 2.309 L☉. Latihan: Hitung kerapatan rata-rata selubung raksasa merah berjari-jari 100 R☉ dan bermassa 0,5 M☉.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail kelangsungan nasib planet Bumi tidak dibahas mendalam di Buku 01.</p>
   <h4>Keterkaitan</h4>
@@ -1693,7 +1693,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Lacak kedalaman maksimum dasar zona konveksi dalam koordinat massa M(r). 2) Bandingkan rasio isotop permukaan ¹²C/¹³C sebelum (~89 seperti Matahari) dan sesudah pengadukan (~20–30).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebelum mendaki RGB, rasio kelimpahan ¹²C/¹³C di permukaan bintang mirip Matahari adalah ~89. Setelah First Dredge-Up mencampurkan lapisan dalam, rasio ¹²C/¹³C turun menjadi sekitar 20–25 dan rasio C/N ikut menurun—terkonfirmasi langsung lewat spektroskopi raksasa merah. Latihan: Mengapa kelimpahan litium permukaan ikut turun drastis selama proses ini?</p>
+  <p>Contoh: Sebelum mendaki RGB, rasio kelimpahan ¹²C/¹³C permukaan Matahari adalah 89; setelah First Dredge-Up, rasio tersebut turun menjadi ~22—penurunan sebesar (89 − 22)/89 = 75,3% yang terukur langsung pada spektrum raksasa merah. Latihan: Mengapa kelimpahan litium permukaan ikut turun drastis selama proses ini?</p>
   <h4>Batas Cakupan</h4>
   <p>Teknik spektroskopi pengukur rasio isotop dibahas di Buku 02.</p>
   <h4>Keterkaitan</h4>
@@ -1713,7 +1713,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan perilaku gas ideal (P ∝ ρ T → memuai saat panas → stabil) vs gas terdegenerasi (P independen T → tak memuai → runaway). 2) Amati bahwa seluruh energi kilatan terserap untuk mengangkat degenerasi dan memekarkan inti, tanpa memancarkan ledakan keluar fotosfer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selama puncak Helium Flash pada bintang 1 M☉, daya nuklir di inti sesaat melonjak hingga ~10¹¹ L☉ (setara satu galaksi kecil), namun seluruh energi tersebut habis untuk melakukan kerja ekspansi melonggarkan inti dari kerapatan ~10⁹ kg/m³ ke ~10⁷ kg/m³; dari luar, bintang justru tampak meredup ke Cabang Horizontal! Latihan: Mengapa bintang bermassa &gt; 2,2 M☉ menyalakan helium secara tenang tanpa Helium Flash?</p>
+  <p>Contoh: Selama Helium Flash pada bintang 1 M☉, daya inti melonjak sesaat ke ~10¹¹ L☉ dan melonggarkan kerapatan inti sebesar 10⁹ / 10⁷ = 100 kali lipat, yang berarti jari-jari inti memuai sebesar 100^(1/3) = 4,64 kali lipat sambil menyerap seluruh energi kilatan tanpa ledakan luar. Latihan: Mengapa bintang bermassa &gt; 2,2 M☉ menyalakan helium secara tenang tanpa Helium Flash?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail penampang lintang reaksi triple-alpha dan resonansi Hoyle milik Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -1740,7 +1740,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Identifikasi dua sumber energi aktif: inti He → C/O dan cangkang H → He. 2) Periksa metalisitas dan massa selubung untuk menentukan apakah bintang mendarat di sisi biru HB atau Red Clump merah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Matahari di fase pembakaran helium inti akan menetap sebagai bintang Red Clump dengan luminositas sekitar ~50 L☉ dan T_eff ≈ 4.700 K selama kurang lebih 100 juta tahun—hanya sekitar 1% dari umurnya di deret utama. Latihan: Mengapa umur pembakaran helium inti jauh lebih singkat daripada deret utama meskipun cadangan massanya hampir setengah M☉?</p>
+  <p>Contoh: Matahari di fase Red Clump (L = 50 L☉, T_eff = 4.700 K) memiliki jari-jari R/R☉ = √50 × (5.778 / 4.700)² = 7,071 × 1,511 = 10,7 R☉ dan bertahan selama ~10⁸ tahun (10⁸ / 10¹⁰ = 1,0% dari umur deret utamanya). Latihan: Mengapa umur pembakaran helium inti jauh lebih singkat daripada deret utama meskipun cadangan massanya hampir setengah M☉?</p>
   <h4>Batas Cakupan</h4>
   <p>Pita ketidakstabilan RR Lyrae yang memotong Cabang Horizontal dibahas lengkap di Buku 06.</p>
   <h4>Keterkaitan</h4>
@@ -1760,7 +1760,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Susun lapisan dari pusat ke permukaan: Inti C-O inert → Cangkang pembakar He → Lapisan antara kaya He → Cangkang pembakar H → Selubung konvektif H. 2) Amati kembalinya bintang ke sisi dingin dan luminositas ribuan L☉.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang awal 1–3 M☉ di fase AGB, inti karbon-oksigen hanya berjari-jari sekitar ~10⁷ m (seukuran Bumi), tetapi dikelilingi selubung hidrogen yang memuai hingga 1–2 AU (~200–400 R☉) dengan luminositas 3.000–10.000 L☉. Latihan: Bandingkan jumlah cangkang pembakaran aktif antara fase RGB dan fase AGB.</p>
+  <p>Contoh: Pada bintang AGB, inti karbon-oksigen berjari-jari ~10⁷ m dikelilingi selubung luar berjari-jari 300 R☉ = 2,09 × 10¹¹ m—rasio ukuran selubung terhadap inti mencapai 2,09 × 10¹¹ / 10⁷ = 20.900 kali lipat! Latihan: Bandingkan jumlah cangkang pembakaran aktif antara fase RGB dan fase AGB.</p>
   <h4>Batas Cakupan</h4>
   <p>Bintang masif (&gt; 8 M☉) yang mampu menyalakan karbon lebih lanjut diserahkan ke Bab 17 dan rumpun Objek Kompak.</p>
   <h4>Keterkaitan</h4>
@@ -1780,7 +1780,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ikuti siklus empat tahap: pembakaran tenang cangkang H → akumulasi He → kilatan cangkang He &amp; padamnya cangkang H → pemulihan cangkang H &amp; pengadukan karbon ke permukaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang AGB bermassa awal 2 M☉ mengalami puluhan denyut termal dengan selang ~50.000 tahun; tiap denyut meningkatkan rasio C/O di atmosfer hingga dapat melampaui 1 (C/O &gt; 1), mengubah bintang raksasa kaya oksigen menjadi bintang karbon berwarna merah pekat. Latihan: Mengapa cangkang yang sangat tipis secara geometris rentan terhadap ketidakstabilan termal?</p>
+  <p>Contoh: Jika fase TP-AGB bintang 2 M☉ berlangsung 1,5 × 10⁶ tahun dengan periode antar-denyut 50.000 tahun, bintang mengalami 1,5 × 10⁶ / 50.000 = 30 kali denyut termal, menaikkan rasio C/O atmosfer hingga melampaui 1 menjadi bintang karbon. Latihan: Mengapa cangkang yang sangat tipis secara geometris rentan terhadap ketidakstabilan termal?</p>
   <h4>Batas Cakupan</h4>
   <p>Nukleosintesis proses-s (slow neutron capture) secara rinci milik Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -1927,7 +1927,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan energi Fermi dengan m_e c². 2) Amati perubahan pangkat degenerasi dari ρ^(5/3) menjadi ρ^(4/3). 3) Bandingkan dengan skala gravitasi P_grav ∝ M^(2/3) ρ^(4/3) yang menghasilkan massa batas konstan M_Ch ∝ (ℏ c / G)^(3/2) / (μ_e m_H)².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk komposisi karbon-oksigen terionisasi penuh (6 proton + 6 neutron per 6 elektron → μ_e = 12/6 = 2), solusi tepat persamaan politrop n = 3 menghasilkan M_Ch ≈ 1,44 M☉. Jika sebuah katai putih dalam sistem biner mengakresi materi melampaui 1,44 M☉, ia tidak lagi mampu menopang dirinya sendiri dan memicu ledakan supernova Tipe Ia atau keruntuhan. Latihan: Mengapa M_Ch bergantung pada kuadrat terbalik dari μ_e?</p>
+  <p>Contoh: Untuk katai putih C/O (μ_e = 12/6 = 2,0), batas Chandrasekhar adalah M_Ch = 1,44 M☉. Jika inti tersusun dari besi (⁵⁶Fe, Z = 26 → μ_e = 56/26 = 2,154), batas massanya turun menurut M_Ch ∝ μ_e⁻² menjadi 1,44 × (2,0 / 2,154)² = 1,24 M☉. Latihan: Mengapa M_Ch bergantung pada kuadrat terbalik dari μ_e?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail ledakan Supernova Tipe Ia pada biner dan fisika bintang neutron dibahas di Buku 08 dan rumpun Lubang Hitam/Bintang Neutron.</p>
   <h4>Keterkaitan</h4>
@@ -1967,7 +1967,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa massa awal bintang induk dan riwayat pembakaran intinya (H saja, H+He, atau H+He+C). 2) Tetapkan komposisi inti katai putih yang tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Karena waktu hidup deret utama bintang tunggal 0,4 M☉ melampaui 100 miliar tahun, katai putih Helium yang sudah teramati di alam semesta saat ini hampir seluruhnya berasal dari sistem bintang biner dekat di mana pasangan mengupas selubungnya sebelum helium sempat menyala. Latihan: Katai putih jenis apa yang akan dihasilkan oleh Matahari sekitar 7–8 miliar tahun lagi?</p>
+  <p>Contoh: Bintang tunggal 0,4 M☉ memiliki waktu hidup deret utama ~2 × 10¹¹ tahun, yakni 2 × 10¹¹ / 1,38 × 10¹⁰ = 14,5 kali usia alam semesta, sehingga katai putih Helium yang teramati saat ini hampir seluruhnya berasal dari pengupasan selubung di sistem biner. Latihan: Katai putih jenis apa yang akan dihasilkan oleh Matahari sekitar 7–8 miliar tahun lagi?</p>
   <h4>Batas Cakupan</h4>
   <p>Evolusi transfer massa bintang biner dibahas di Buku 07.</p>
   <h4>Keterkaitan</h4>
@@ -1994,7 +1994,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Periksa apakah massa awal cukup untuk fusi H (≥ 0,08 M☉). 2) Periksa apakah massa inti pasca-deret utama mampu mencapai suhu penyalaan helium 10⁸ K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang katai merah bermassa 0,15 M☉ diperkirakan bertahan di deret utama selama ~2,5 × 10¹² tahun (2,5 triliun tahun) dan tidak pernah membengkak menjadi raksasa merah karena konveksi penuh mencegah penumpukan inti helium inert di tengah. Latihan: Apa sisa akhir bintang tunggal bermassa 0,25 M☉ setelah bahan bakar hidrogennya habis?</p>
+  <p>Contoh: Katai merah 0,15 M☉ memiliki τ_MS ≈ 2,5 × 10¹² tahun, yaitu 2,5 × 10¹² / 10¹⁰ = 250 kali lebih lama daripada Matahari (dan ~180 kali usia alam semesta), tanpa pernah menjadi raksasa merah. Latihan: Apa sisa akhir bintang tunggal bermassa 0,25 M☉ setelah bahan bakar hidrogennya habis?</p>
   <h4>Batas Cakupan</h4>
   <p>Model numerik fase 'blue dwarf' masa depan kosmik tidak dirinci.</p>
   <h4>Keterkaitan</h4>
@@ -2014,7 +2014,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cek apakah massa awal berada di 0,5–8 M☉. 2) Cek apakah ada kehilangan massa AGB yang menjaga massa inti di bawah batas Chandrasekhar 1,44 M☉.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sekitar 97% dari seluruh bintang sejati yang lahir di Bima Sakti memiliki massa awal antara 0,08 dan 8 M☉, sehingga mayoritas mutlak bintang di galaksi kita kelak akan berakhir sebagai katai putih (bukan supernova). Latihan: Mengapa bintang bermassa awal 5 M☉ tidak meledak menjadi supernova meskipun massanya jauh melampaui 1,44 M☉?</p>
+  <p>Contoh: Bintang bermassa awal 5 M☉ kehilangan selubungnya di RGB/AGB hingga menyisakan katai putih ~0,95 M☉—artinya sebesar (5,0 − 0,95)/5,0 = 81% massanya dikembalikan ke galaksi dan hanya 19% tersisa di bawah batas Chandrasekhar. Latihan: Mengapa bintang bermassa awal 5 M☉ tidak meledak menjadi supernova meskipun massanya jauh melampaui 1,44 M☉?</p>
   <h4>Batas Cakupan</h4>
   <p>Kasus khusus biner akresi yang memicu Supernova Tipe Ia dibahas di Buku 07 dan Buku 08.</p>
   <h4>Keterkaitan</h4>
@@ -2034,7 +2034,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Identifikasi massa awal &gt; 8 M☉. 2) Kenali bahwa hilangnya energi pembakaran di inti besi mengakhiri penopang tekanan termal maupun degenerasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang bermassa awal 20 M☉ menghabiskan ~8 juta tahun membakar hidrogen, ~800.000 tahun membakar helium, ~600 tahun membakar karbon, beberapa bulan membakar oksigen, dan hanya beberapa hari membakar silikon menjadi inti besi sebelum inti runtuh dalam sepersekian detik! Latihan: Mengapa pembakaran silikon berlangsung jauh lebih singkat daripada pembakaran hidrogen?</p>
+  <p>Contoh: Bintang 20 M☉ membakar H selama 8 × 10⁶ tahun dan He selama 8 × 10⁵ tahun, tetapi seluruh pembakaran lanjutannya (C ~600 tahun + Ne/O ~1 tahun + Si ~0,01 tahun ≈ 601 tahun) hanya mencakup 601 / 8 × 10⁶ = 7,5 × 10⁻⁵ (0,0075%) dari umur hidrogennya. Latihan: Mengapa pembakaran silikon berlangsung jauh lebih singkat daripada pembakaran hidrogen?</p>
   <h4>Batas Cakupan</h4>
   <p>TIDAK membahas fisika nuklir rinci reaksi lanjutan (milik Buku 03) serta TIDAK membahas mekanika rinci keruntuhan inti, gelombang kejut supernova, pulsar, dan lubang hitam (milik rumpun Lubang Hitam dan Bintang Neutron).</p>
   <h4>Keterkaitan</h4>
@@ -2094,7 +2094,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tempatkan M_init ke salah satu dari 6 interval massa. 2) Baca mekanisme penyalaan (H, He, lanjutan), jenis fase raksasa, dan jenazah kompak akhirnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Diberikan bintang tunggal bermassa awal M_init = 1,5 M☉. Karena 1,5 M☉ berada pada interval 0,35–2,0 M☉, ia berinti radiatif dengan sedikit konveksi inti di tepi, mengalami Helium Flash di puncak RGB, melewati fase AGB, melepaskan nebula planeter, dan berakhir sebagai katai putih C/O bermassa ~0,58 M☉. Latihan: Tentukan profil fase dan sisa akhir untuk bintang tunggal bermassa 4,0 M☉ dan 14 M☉.</p>
+  <p>Contoh: Bintang tunggal bermassa awal 1,5 M☉ masuk interval 0,35–2,0 M☉ (mengalami He flash dan AGB) dan menyisakan katai putih C/O ~0,58 M☉; massa yang terlepas menjadi nebula planeter dan angin bintang adalah 1,50 − 0,58 = 0,92 M☉ (61,3% massa awal). Latihan: Tentukan profil fase dan sisa akhir untuk bintang tunggal bermassa 4,0 M☉ dan 14 M☉.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk bintang tunggal dengan metalisitas mendekati Matahari tanpa transfer massa biner.</p>
   <h4>Keterkaitan</h4>
@@ -2161,7 +2161,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Identifikasi topik yang sengaja dibatasi di Buku 01 (spektrum, tampang lintang fusi, isokron). 2) Rujuk ke nomor buku spesialis yang sesuai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pembaca ingin menghitung laju reaksi terowongan kuantum Gamow pada siklus CNO di bintang 15 M☉, rujukan yang tepat adalah Buku 03; jika ingin mengkalibrasi magnitudo mutlak bintang G2V menggunakan indeks warna B−V, rujukan yang tepat adalah Buku 02. Latihan: Tentukan buku tujuan untuk mempelajari cara mengukur usia bintang dari pergeseran isokron.</p>
+  <p>Contoh: Untuk energi termal inti Matahari k_B T_c = 1,381 × 10⁻²³ × 1,57 × 10⁷ = 2,17 × 10⁻¹⁶ J = 1,35 keV, perhitungan probabilitas terowongan kuantum Gamow (puncak di ~6 keV) dipelajari tuntas di Buku 03, sedangkan kalibrasi B−V G2V di Buku 02. Latihan: Tentukan buku tujuan untuk mempelajari cara mengukur usia bintang dari pergeseran isokron.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup pemetaan kurikulum Buku 02–04.</p>
   <h4>Keterkaitan</h4>
@@ -2181,7 +2181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cocokkan topik lanjutan (populasi umur sama, pulsasi, sistem dua bintang, objek relativistik, atau sistem planet) dengan buku atau rumpun tujuannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di Subbab 11.B kita memakai hukum empiris L ∝ M^α tanpa menurunkan cara menimbang massa bintang dari orbit; teknik menimbang massa dan jari-jari bintang secara langsung melalui kurva cahaya biner gerhana dipelajari tuntas di Buku 07. Latihan: Ke rumpun mana pembaca harus beralih untuk mempelajari pembentukan planet raksasa di piringan bintang T Tauri?</p>
+  <p>Contoh: Untuk sistem biner gerhana berperiode P = 2,87 hari (2,48 × 10⁵ s) dan jarak pisah a = 0,062 AU (9,27 × 10⁹ m), massa total sistem dari hukum Kepler III adalah M_tot = 4π² a³ / (G P²) = 5,1 M☉—teknik penimbangan dan kurva cahaya lengkapnya dipelajari di Buku 07. Latihan: Ke rumpun mana pembaca harus beralih untuk mempelajari pembentukan planet raksasa di piringan bintang T Tauri?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas isi teknis cabang Fisika Nuklir atau Kosmologi di luar relevansi bintang.</p>
   <h4>Keterkaitan</h4>
@@ -2201,7 +2201,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Gunakan konstanta dan satuan yang konsisten (SI atau terstandar Matahari) pada setiap perhitungan. 2) Pertahankan istilah Bahasa Indonesia baku di seluruh naskah turunan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Nilai konversi cepat yang sering dipakai bersama: 1 tahun = 3,1557 × 10⁷ s; 1 pc = 3,0857 × 10¹⁶ m; G M☉ = 1,3271 × 10²⁰ m³ s⁻², sehingga τ_dyn,☉ = √(R☉³ / (G M☉)) = √((6,957 × 10⁸)³ / 1,3271 × 10²⁰) = 1.593 s. Latihan: Gunakan nilai G M☉ di atas untuk memverifikasi kelajuan lepas Matahari v_esc = √(2 G M☉ / R☉) = 617,7 km/s.</p>
+  <p>Contoh: Memverifikasi konstanta radiasi a = 4σ / c = 4 × 5,6704 × 10⁻⁸ / 2,9979 × 10⁸ = 7,5658 × 10⁻¹⁶ J m⁻³ K⁻⁴, serta kelajuan lepas Matahari v_esc,☉ = √(2 G M☉ / R☉) = √(2 × 1,3271 × 10²⁰ / 6,957 × 10⁸) = 6,177 × 10⁵ m/s = 617,7 km/s. Latihan: Hitung kelajuan lepas katai putih bermassa 0,6 M☉ dan berjari-jari 0,012 R☉.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup seluruh rangkaian materi Buku 01.</p>
   <h4>Keterkaitan</h4>
