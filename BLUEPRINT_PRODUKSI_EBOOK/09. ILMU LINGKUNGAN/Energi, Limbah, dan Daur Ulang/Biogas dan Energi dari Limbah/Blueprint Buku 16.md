@@ -61,7 +61,7 @@
 <p>Estimasi memakai klasifikasi A dan rasio serta musim C, lalu mendukung perencanaan D dan E.</p>
 <h4>Kesalahan umum</h4>
 <p>Potensi teoretis bukan pasokan pasti; efisiensi tanpa basis kadar air dan beban internal menyesatkan.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); Basu dan Kaushal, <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023).</p>
+<p><strong>Sumber:</strong> Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); Basu &amp; Kaushal, <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023).</p>
 </details>
 
 <details>
@@ -115,7 +115,7 @@
 <p>Karakter residu A dan energi B membantu memilih teknologi serta kebutuhan rantai nilai E.</p>
 <h4>Kesalahan umum</h4>
 <p>Gasifikasi bukan pembakaran langsung; gas produser perlu dibersihkan dan efisiensi termal berbeda dari efisiensi listrik bersih.</p>
-<p><strong>Sumber:</strong> Basu dan Kaushal, <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
+<p><strong>Sumber:</strong> Basu &amp; Kaushal, <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
 </details>
 
 <details>
@@ -169,7 +169,7 @@
 <p>Kebijakan memberi konteks bagi rantai pasok E dan evaluasi bahan, pasokan, serta konversi A sampai D.</p>
 <h4>Kesalahan umum</h4>
 <p>Biomassa tidak otomatis netral karbon; fraksi massa dan energi berbeda karena LHV bahan bakar tidak sama.</p>
-<p><strong>Sumber:</strong> Kementerian ESDM, <em>Permen ESDM No. 12 Tahun 2023</em>; Kementerian LHK, <em>Permen LHK No. P.15/2019</em>.</p>
+<p><strong>Sumber:</strong> Kementerian ESDM, <em>Permen ESDM No. 12 Tahun 2023</em>; Kementerian LHK, <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 </details>
 
@@ -229,7 +229,7 @@
 <p>Proksimat melengkapi kadar air subbab A dan analisis unsur subbab C.</p>
 <h4>Kesalahan umum</h4>
 <p>Karbon tetap bukan karbon elemental, dan fraksi beda basis tidak dapat dijumlahkan.</p>
-<p><strong>Sumber:</strong> <em>Jenkins et al., Fuel Processing Technology</em> (1998); <em>Basu dan Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023).</p>
+<p><strong>Sumber:</strong> <em>Jenkins et al., Fuel Processing Technology</em> (1998); <em>Basu &amp; Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023).</p>
 </details>
 
 <details>
@@ -256,7 +256,7 @@
 <p>Analisis ultimat melengkapi proksimat dan membantu menjelaskan perilaku termal bersama komposisi lignoselulosa.</p>
 <h4>Kesalahan umum</h4>
 <p>Rasio harus memakai molaritas atom, bukan persen massa langsung.</p>
-<p><strong>Sumber:</strong> <em>Basu dan Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Jenkins et al., Fuel Processing Technology</em> (1998).</p>
+<p><strong>Sumber:</strong> <em>Basu &amp; Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Jenkins et al., Fuel Processing Technology</em> (1998).</p>
 </details>
 
 <details>
@@ -310,7 +310,7 @@
 <p>Komposisi ini melengkapi analisis proksimat, ultimat, dan sifat fisik biomassa.</p>
 <h4>Kesalahan umum</h4>
 <p>Rentang dekomposisi bukan suhu tetap dan bergantung pada bahan serta kondisi uji.</p>
-<p><strong>Sumber:</strong> <em>Basu dan Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Hugot, Handbook of Cane Sugar Engineering</em> (1986).</p>
+<p><strong>Sumber:</strong> <em>Basu &amp; Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Hugot, Handbook of Cane Sugar Engineering</em> (1986).</p>
 </details>
 
 </details>
@@ -424,14 +424,14 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pengeringan: (Xt − Xe)/(X₀ − Xe) = exp(−kdt); konversi orde satu: α = 1 − exp(−kt); k = A exp(−Ea/RT). Pilih model dan basis yang sesuai; laju nyata dipengaruhi ukuran serta perpindahan panas dan massa.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Devolatilisasi dengan k = 0,20 s⁻¹ selama 5 s: α = 1 − exp(−1) = 0,632 atau 63,2%. Verifikasi: fraksi tersisa 0,368. Latihan: arang dengan k = 0,10 s⁻¹ selama 10 s (Jwb: 63,2%).</p>
+<p>Devolatilisasi dengan k = 0,20 s⁻¹ selama 5 s: α = 1 − exp(−1) = 0,632 atau 63,2%. Verifikasi: fraksi tersisa 0,368. Latihan: arang dengan k = 0,10 s⁻¹ selama 15 s (Jwb: 77,7%).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup biomassa padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
 <p>Kinetika menjelaskan pelepasan energi, suhu, gas buang, dan residu pembakaran.</p>
 <h4>Kesalahan umum</h4>
 <p>Konstanta laju laboratorium tidak universal; basis kadar air basah dan kering dapat tertukar.</p>
-<p><strong>Sumber:</strong> Basu dan Kaushal, <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
+<p><strong>Sumber:</strong> Basu &amp; Kaushal, <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
 </details>
 </details>
 
@@ -564,7 +564,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>R<sub>i</sub> = [1 − (m<sub>1</sub> × C<sub>1</sub>) ÷ (m<sub>0</sub> × C<sub>0</sub>)] × 100%. Analisis sampel sebelum dan sesudah pencucian; catat kondisi, pisahkan padat-cair, dan kelola limbah. Uji dosis aditif melalui analisis abu dan pembakaran.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Awal: 10 kg dengan K 1%, yaitu 0,10 kg. Akhir: 9 kg dengan K 0,40%, yaitu 0,036 kg; pengurangan = 64%. Verifikasi: (0,10 − 0,036) ÷ 0,10 = 64%. Latihan: 5 kg, 0,50%; akhir 4,5 kg, 0,20%. (Jwb: 64%).</p>
+<p>Awal: 10 kg dengan K 1%, yaitu 0,10 kg. Akhir: 9 kg dengan K 0,40%, yaitu 0,036 kg; pengurangan = 64%. Verifikasi: (0,10 − 0,036) ÷ 0,10 = 64%. Latihan: 5 kg, 0,60%; akhir 4,5 kg, 0,20%. (Jwb: 70%).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pencucian dan aditif biomassa padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -624,7 +624,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>e<sub>s</sub> = P ÷ ṁ. Catat daya rata-rata dan produksi pada periode sama, lalu bagi daya dengan laju; perbandingan mesin memerlukan bahan dan spesifikasi produk sebanding.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Mesin 45 kW menghasilkan 3 t·h<sup>−1</sup>: e<sub>s</sub> = 45 ÷ 3 = 15 kWh·t<sup>−1</sup>. Verifikasi: 15 × 3 = 45 kW. Latihan: 36 kW dan 2,4 t·h<sup>−1</sup>; hitung e<sub>s</sub>. (Jwb: 15 kWh·t<sup>−1</sup>.)</p>
+<p>Mesin 45 kW menghasilkan 3 t·h<sup>−1</sup>: e<sub>s</sub> = 45 ÷ 3 = 15 kWh·t<sup>−1</sup>. Verifikasi: 15 × 3 = 45 kW. Latihan: 42 kW dan 2,0 t·h<sup>−1</sup>; hitung e<sub>s</sub>. (Jwb: 21 kWh·t<sup>−1</sup>.)</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengecilan biomassa padat, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -658,7 +658,7 @@
 <p>Kadar air keluaran memengaruhi penyimpanan pada Subbab D dan aliran bahan pada Subbab E.</p>
 <h4>Kesalahan umum</h4>
 <p>Pencampuran basis basah dan kering mengacaukan neraca; panas laten saja meremehkan energi aktual.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Hugot (1986), <em>Handbook of Cane Sugar Engineering</em>.</p>
+<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
@@ -712,7 +712,7 @@
 <p>Desain mengintegrasikan ukuran, kadar air, dan risiko simpan dari Subbab B-D.</p>
 <h4>Kesalahan umum</h4>
 <p>Densitas partikel bukan densitas curah; dinding curam saja tidak menjamin aliran stabil.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Hugot (1986), <em>Handbook of Cane Sugar Engineering</em>.</p>
+<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 </details>
@@ -800,7 +800,7 @@
 <p>Densitas melengkapi pemeriksaan standar dan uji mekanis pada pelet maupun briket.</p>
 <h4>Kesalahan umum</h4>
 <p>Densitas satu briket berbeda dari densitas curah yang mencakup ruang antarbriket.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan, <em>The Handbook of Biomass Combustion and Co-firing</em> (2008); Hugot, <em>Handbook of Cane Sugar Engineering</em> (1986).</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (Ed. 4).</p>
 </details>
 
 <details>
@@ -847,7 +847,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>PDI = 100 × m₁ ÷ m₀; kadar halus = 100 × mf ÷ ms. Timbang, lakukan uji dan pengayakan sesuai metode; tentukan HGI terpisah dengan prosedur baku.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 485 g pelet utuh dari 500 g memberi PDI 97%. Verifikasi: sisa 15 g setara 3% bila tak ada kehilangan lain. Latihan: 388 g utuh dari 400 g; hitung PDI. (Jwb: 97%.)</p>
+<p>Contoh: 485 g pelet utuh dari 500 g memberi PDI 97%. Verifikasi: sisa 15 g setara 3% bila tak ada kehilangan lain. Latihan: 380 g utuh dari 400 g; hitung PDI. (Jwb: 95%.)</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada uji biomassa padat, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -888,7 +888,7 @@
 <p>Kimia proses ini menjadi dasar neraca massa, energi, dan penilaian mutu produk.</p>
 <h4>Kesalahan umum</h4>
 <p>Suhu reaktor tidak selalu mewakili suhu partikel, dan torefaksi bukan karbonisasi penuh.</p>
-<p><strong>Sumber:</strong> <em>Basu, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Van Loo dan Koppejan, The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
+<p><strong>Sumber:</strong> Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (Ed. 4); Funke &amp; Ziegler (2010), <em>Hydrothermal carbonization of biomass</em>, <em>Biofuels, Bioproducts and Biorefining</em>, 4(2), 160-177.</p>
 </details>
 
 <details>
@@ -915,7 +915,7 @@
 <p>Hasil neraca melengkapi kimia proses dan membantu membandingkan mutu serta kelayakan produk.</p>
 <h4>Kesalahan umum</h4>
 <p>Pencampuran basis basah dan kering membiaskan rendemen energi.</p>
-<p><strong>Sumber:</strong> <em>Basu, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Jenkins dkk., Combustion Properties of Biomass</em> (1998).</p>
+<p><strong>Sumber:</strong> <em>Basu &amp; Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Jenkins dkk., Combustion Properties of Biomass</em> (1998).</p>
 </details>
 
 <details>
@@ -942,7 +942,7 @@
 <p>Karakter produk melengkapi neraca energi dan mendukung perbandingan dengan HTC serta aplikasi PLTU.</p>
 <h4>Kesalahan umum</h4>
 <p>Hidrofobisitas bukan bukti kedap air, dan kemudahan giling perlu diuji.</p>
-<p><strong>Sumber:</strong> <em>BSN, SNI 8951:2020, Pelet Biomassa untuk Pembangkit Listrik</em>; <em>Basu, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023).</p>
+<p><strong>Sumber:</strong> <em>BSN, SNI 8951:2020, Pelet Biomassa untuk Pembangkit Listrik</em>; <em>Basu &amp; Kaushal, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023).</p>
 </details>
 
 <details>
@@ -969,7 +969,7 @@
 <p>HTC melengkapi torefaksi kering sebagai pilihan untuk biomassa agroindustri basah.</p>
 <h4>Kesalahan umum</h4>
 <p>Rendemen terhadap umpan basah keliru, dan HTC tetap memerlukan energi proses.</p>
-<p><strong>Sumber:</strong> <em>Basu, Biomass Gasification, Pyrolysis, and Torrefaction</em> (2023); <em>Van Loo dan Koppejan, The Handbook of Biomass Combustion and Co-firing</em> (2008).</p>
+<p><strong>Sumber:</strong> Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em> (Ed. 4); Funke &amp; Ziegler (2010), <em>Hydrothermal carbonization of biomass</em>, <em>Biofuels, Bioproducts and Biorefining</em>, 4(2), 160-177.</p>
 </details>
 
 <details>
@@ -1084,7 +1084,7 @@
 <p>Pembakaran pada B menjadi dasar neraca energi; kendali proses memengaruhi mutu abu pada D.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyamakan listrik bruto dan bersih atau mengabaikan jam operasi serta variasi rendemen menyebabkan estimasi keliru.</p>
-<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Ditjen EBTKE Kementerian ESDM &amp; PLN EPI (2024), <em>Implementasi Co-firing dan Pemanfaatan Biomassa di Indonesia</em>.</p>
+<p><strong>Sumber:</strong> Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Ditjen EBTKE Kementerian ESDM &amp; PLN EPI (2024), <em>Implementasi Co-firing Biomassa pada PLTU PLN</em>.</p>
 </details>
 
 <details>
@@ -1259,7 +1259,7 @@
 <p>Subbab A dan D menilai mutu bahan; B dan C menetapkan ruang uap serta pembangkitan.</p>
 <h4>Kesalahan umum</h4>
 <p>Daya bruto bukan daya ekspor, dan pengambilan residu dapat mengurangi bahan organik tanah.</p>
-<p><strong>Sumber:</strong> Kementerian ESDM RI, <em>Permen ESDM No. 12 Tahun 2023</em>; Kementerian LHK RI, <em>Permen LHK No. P.15/2019</em>.</p>
+<p><strong>Sumber:</strong> Kementerian ESDM RI, <em>Permen ESDM No. 12 Tahun 2023</em>; Kementerian LHK RI, <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 </details>
 
@@ -1534,14 +1534,14 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>LHV<sub>mix</sub> ≈ Σ(x<sub>i</sub> × LHV<sub>i</sub>); C<sub>mix</sub> = Σ(x<sub>i</sub> × C<sub>i</sub>) untuk basis seragam. Catat parameter, hasil, basis, batas, frekuensi, dan tindakan; uji lot serta sampel komposit terhadap spesifikasi fasilitas dan aturan emisi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 70% tongkol pada 14 dan 30% kopi pada 12 MJ·kg<sup>−1</sup> memberi 13,4 MJ·kg<sup>−1</sup>; abu 3% dan 6% memberi 3,9%. Verifikasi: kedua fraksi berjumlah 1. Latihan: campuran setara bahan 16 dan 12 MJ·kg<sup>−1</sup> (Jwb: 14 MJ·kg<sup>−1</sup>).</p>
+<p>Contoh: Campuran 60% sabut sawit (M<sub>ar</sub> = 35%, C<sub>Cl</sub> = 0,25%, C<sub>K</sub> = 0,80%) dan 40% cangkang sawit (M<sub>ar</sub> = 15%, C<sub>Cl</sub> = 0,05%, C<sub>K</sub> = 0,20%) menghasilkan M<sub>ar,mix</sub> = 27,0%, C<sub>Cl,mix</sub> = 0,17%, dan C<sub>K,mix</sub> = 0,56%; terhadap batas boiler C<sub>Cl</sub> ≤ 0,15%, lot ini ditolak. Verifikasi: 0,6(0,25) + 0,4(0,05) = 0,17% &gt; 0,15%. Latihan: Campuran 40% sekam padi (C<sub>Cl</sub> = 0,10%) dan 60% cangkang sawit (C<sub>Cl</sub> = 0,05%); hitung C<sub>Cl,mix</sub> dan statusnya terhadap batas 0,10%. (Jwb: C<sub>Cl,mix</sub> = 0,07%, lolos batas).</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup spesifikasi biomassa padat untuk boiler; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menerapkan karakter A sampai C dan pencampuran D pada kendali mutu.</p>
 <h4>Kesalahan umum</h4>
 <p>Spesifikasi bahan bakar tidak menggantikan pemenuhan baku mutu emisi.</p>
-<p><strong>Sumber:</strong> BSN (2020), <em>SNI 8951:2020</em>; Kementerian LHK (2019), <em>Permen LHK P.15/2019</em>.</p>
+<p><strong>Sumber:</strong> BSN (2020), <em>SNI 8951:2020</em>; Kementerian LHK (2019), <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>.</p>
 </details>
 </details>
 
@@ -1709,7 +1709,7 @@
 <p>Neraca turbin mendukung penilaian CHP pada B dan pengaturan beban pada D.</p>
 <h4>Kesalahan umum</h4>
 <p>Daya turbin bukan daya netto sebelum beban pompa dan alat bantu dikurangi.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Hugot (1986), <em>Handbook of Cane Sugar Engineering</em>.</p>
+<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
@@ -1732,7 +1732,7 @@
 <p>Neraca turbin A menjadi masukan; indikator ini mendukung kendali D dan evaluasi E.</p>
 <h4>Kesalahan umum</h4>
 <p>Panas kondensor bukan panas berguna, dan basis LHV tidak boleh dicampur dengan HHV.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Basu dan Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em>.</p>
+<p><strong>Sumber:</strong> Van Loo dan Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Basu &amp; Kaushal (2023), <em>Biomass Gasification, Pyrolysis, and Torrefaction</em>.</p>
 </details>
 
 <details>
@@ -1794,7 +1794,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>CF = E<sub>akt</sub> ÷ (P<sub>nom</sub> × t); A = t<sub>up</sub> ÷ t<sub>total</sub>. Verifikasi kecocokan tegangan, frekuensi, urutan dan sudut fasa sesuai batas operator sebelum pemutus ditutup.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: generator 5 MW menghasilkan 30.000 MWh dalam 8.000 jam; CF = 30.000 ÷ 40.000 = 75%. Verifikasi: energi aktual di bawah maksimum teoritis. Latihan: unit 4 MW menghasilkan 24.000 MWh selama 8.000 jam; hitung CF. (Jwb: 75%).</p>
+<p>Contoh: generator 5 MW menghasilkan 30.000 MWh dalam 8.000 jam; CF = 30.000 ÷ 40.000 = 75%. Verifikasi: energi aktual di bawah maksimum teoritis. Latihan: unit 4 MW menghasilkan 28.032 MWh selama 8.760 jam; hitung CF. (Jwb: 80%).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada CHP biomassa padat agroindustri paralel jaringan; biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa dikecualikan.</p>
 <h4>Keterkaitan</h4>
@@ -1827,7 +1827,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>x<sub>b,E</sub> = m<sub>b</sub> × LHV<sub>b</sub> ÷ (m<sub>b</sub> × LHV<sub>b</sub> + m<sub>c</sub> × LHV<sub>c</sub>) × 100%. Uji mutu bahan bakar, pilih jalur sesuai desain, lalu evaluasi peralatan, keselamatan, emisi, dan batas operasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 1 × 15 MJ/kg biomassa dan 9 × 25 MJ/kg batubara menghasilkan x<sub>b,E</sub> = 6,25%. Verifikasi: 15 ÷ 240 × 100% = 6,25%. Latihan: CFB membakar 3,5 kg/s pelet sawit (LHV 17 MJ/kg, kadar air 10%) dan 6,5 kg/s batubara (LHV 21 MJ/kg, kadar air 22%); hitung fraksi energi biomassa dan kadar air campuran. (Jwb: x<sub>b,E</sub> = 30,36%; X<sub>w,camp</sub> = 17,80%).</p>
+<p>Contoh: 1 × 15 MJ/kg biomassa dan 9 × 25 MJ/kg batubara menghasilkan x<sub>b,E</sub> = 6,25%. Verifikasi: 15 ÷ 240 × 100% = 6,25%. Latihan: Unit 200 MW dengan laju batubara 25 kg/s (LHV 24 MJ/kg, total 600 MWth) mengganti sebagian batubara lewat injeksi terpisah pelet (LHV 17 MJ/kg) untuk fraksi energi 10%; hitung laju massa pelet dan pengurangan batubara. (Jwb: pelet 3,53 kg/s; pengurangan batubara 2,50 kg/s).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada biomassa padat; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -1852,9 +1852,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>d<sub>50</sub> ialah ukuran yang dilalui 50% massa; X<sub>w</sub> ialah fraksi massa air. x<sub>b,E</sub> menyatakan fraksi energi biomassa.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>x<sub>b,E</sub> = m<sub>b</sub> × LHV<sub>b</sub> ÷ (m<sub>b</sub> × LHV<sub>b</sub> + m<sub>c</sub> × LHV<sub>c</sub>) × 100%. Ukur ukuran dan kelembapan, uji pengumpanan serta mill, lalu pantau nyala, emisi, dan batas desain.</p>
+<p>Rasio lolos ayakan R<sub>75</sub> = (m<sub>lolos,75μm</sub> ÷ m<sub>total</sub>) × 100%; penurunan kapasitas termal mill ΔQ<sub>mill</sub> = ṁ<sub>b</sub> × (X<sub>w,b</sub> − X<sub>w,c</sub>) × h<sub>fg</sub>. Ukur distribusi d<sub>50</sub> dan kadar air umpan agar waktu tinggal partikel dan suhu keluar mill tetap dalam batas desain.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: 0,5 × 14 MJ/kg biomassa dan 9,5 × 24 MJ/kg batubara memberi x<sub>b,E</sub> = 2,98%. Verifikasi: 7 ÷ 235 × 100% = 2,98%. Latihan: 1 × 12 dan 9 × 24; hitung fraksi energi. (Jwb: 5,26%).</p>
+<p>Contoh: Co-milling serbuk kayu menghasilkan d<sub>50</sub> = 420 μm (melebihi batas PC 200 μm) dan fraksi lolos ayakan 75 μm sebesar 45% (syarat PC &gt; 70%), sehingga partikel kasar berisiko jatuh ke bottom ash. Verifikasi: 420 μm lebih dari dua kali batas 200 μm. Latihan: Sampel 200 g serbuk biomassa dari classifier menghasilkan 156 g lolos ayakan 75 μm; hitung R<sub>75</sub> dan statusnya terhadap syarat minimal 70%. (Jwb: R<sub>75</sub> = 78%, memenuhi syarat).</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada biomassa padat boiler PC; mengecualikan biofuel cair, biogas ternak/tahu-tempe/POME, dan PLTSa.</p>
 <h4>Keterkaitan</h4>
@@ -2149,14 +2149,14 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>D<sub>ash</sub> = R<sub>K</sub> ÷ w<sub>K2O</sub>. Gunakan analisis hara tersedia, koreksi pasokan tanah dan pupuk lain, serta periksa pH, salinitas, unsur berisiko, kebutuhan tanaman, dan ketentuan lokasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kebutuhan 30 kg K<sub>2</sub>O/ha dari abu berkadar efektif 10% memerlukan 300 kg/ha. Verifikasi: 300 × 0,10 = 30 kg K<sub>2</sub>O/ha; cek pula mutu tanah dan abu. Latihan: 24 kg K<sub>2</sub>O/ha dari abu 8%. (Jwb: 300 kg/ha.)</p>
+<p>Kebutuhan 30 kg K<sub>2</sub>O/ha dari abu berkadar efektif 10% memerlukan 300 kg/ha. Verifikasi: 300 × 0,10 = 30 kg K<sub>2</sub>O/ha; cek pula mutu tanah dan abu. Latihan: 36 kg K<sub>2</sub>O/ha dari abu 8%. (Jwb: 450 kg/ha.)</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada abu padat sebagai pembenah atau sumber hara, bukan biofuel cair, biogas ternak/tahu-tempe/POME, atau PLTSa.</p>
 <h4>Keterkaitan</h4>
 <p>Karakterisasi dan status pengelolaan mendasari penilaian agronomis; Subbab D membahas konstruksi.</p>
 <h4>Kesalahan umum</h4>
 <p>Kadar total bukan hara tersedia, dan abu ber-pH tinggi belum tentu pengganti kapur.</p>
-<p><strong>Sumber:</strong> <em>Hugot (1986), Handbook of Cane Sugar Engineering, edisi 3.</em>; <em>Van Loo &amp; Koppejan, eds. (2008), The Handbook of Biomass Combustion and Co-firing.</em></p>
+<p><strong>Sumber:</strong> Kementerian Pertanian RI (2019), <em>Peraturan Menteri Pertanian No. 01 Tahun 2019 tentang Pendaftaran Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
@@ -2315,7 +2315,7 @@
 <p>Biaya pasok dan harga Subbab A-C membentuk OPEX; kontrak Subbab E memengaruhi arus kas.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah mencampur arus kas riil dan nominal atau memakai produksi bruto.</p>
-<p><strong>Sumber:</strong> Van Loo dan Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>; Hugot (1986), <em>Handbook of Cane Sugar Engineering</em>.</p>
+<p><strong>Sumber:</strong> IRENA (2024), <em>Renewable Power Generation Costs in 2023</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
@@ -2342,7 +2342,7 @@
 <p>Biaya dan harga Subbab A-C mendukung negosiasi; kepastian pasok memengaruhi kelayakan Subbab D.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyamakan stok penyangga dengan kebutuhan tahunan atau mengklaim karbon tanpa verifikasi.</p>
-<p><strong>Sumber:</strong> Kementerian LHK (2019), <em>Permen LHK No. P.15/2019</em>; BSN (2020), <em>SNI 8951:2020: Pelet Biomassa untuk Pembangkit Listrik</em>.</p>
+<p><strong>Sumber:</strong> Kementerian LHK (2019), <em>PermenLHK No. P.15/MENLHK/SETJEN/KUM.1/4/2019</em>; BSN (2020), <em>SNI 8951:2020: Pelet Biomassa untuk Pembangkit Listrik</em>.</p>
 </details>
 </details>
 
@@ -2401,7 +2401,7 @@
 <p>Inventaris ini menerapkan prinsip A dan mendukung perbandingan batubara pada C.</p>
 <h4>Kesalahan umum</h4>
 <p>Perbandingan memakai unit fungsional berbeda atau mencampur basis kalor dan keluaran bruto-netto.</p>
-<p><strong>Sumber:</strong> <em>BSN (2020), SNI 8951:2020, Pelet Biomassa untuk Pembangkit Listrik</em>; <em>Van Loo &amp; Koppejan (2008), The Handbook of Biomass Combustion and Co-firing</em>.</p>
+<p><strong>Sumber:</strong> ISO (2006), <em>ISO 14040:2006 / ISO 14044:2006 (SNI ISO 14040:2016): Environmental Management: Life Cycle Assessment</em>; Van Loo &amp; Koppejan (2008), <em>The Handbook of Biomass Combustion and Co-firing</em>.</p>
 </details>
 
 <details>
