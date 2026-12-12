@@ -850,7 +850,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan faktor konversi derajat ke radian; penurunannya ada pada buku trigonometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.3 satuan radian pada antiturunan trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.4 aturan antiturunan trigonometri dalam radian. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satuan sudut, sehingga hasil antiturunan dilaporkan tanpa faktor konversi yang diperlukan.</p>
 
@@ -1037,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tangen yang lebih tinggi; bentuk itu memerlukan pengurangan pangkat berulang pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.3 tangen kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 tangen kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas sin²x + cos²x = 1 pada tangen tanpa membagi dengan kosinus, sehingga hasilnya tidak sederhana.</p>
 
@@ -1194,7 +1194,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekan berpangkat dua atau lebih; bentuk itu dibahas pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.3 hasil kali sekan dan tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.4 hasil kali sekan dan tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan csc x cot x sebagai csc x tanpa tanda negatif.</p>
 
@@ -3217,7 +3217,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama sederhanakan integran, lalu cocokkan dengan tabel, kemudian sesuaikan dan kembalikan, misalnya bentuk rasional disederhanakan lebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫(x + 3)/(x + 3) dx disederhanakan menjadi ∫dx sehingga hasilnya x + C untuk x ≠ −3 tanpa tabel. Latihan: sederhanakan lebih dahulu ∫(x² + 2x)/x dx dengan syarat x ≠ 0.</p>
+  <p>Contoh: ∫(x² + 5)/(x² + 4) dx ditulis ulang sebagai ∫(1 + 1/(x² + 4)) dx lalu suku kedua dicocokkan ke baris tabel arctangen sehingga hasilnya x + ½ arctan(x/2) + C. Latihan: sederhanakan ∫(x³ + x)/(x(x² + 1)) dx dengan syarat x ≠ 0 lalu cocokkan dengan tabel.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyederhanaan yang mengubah domain; hal itu sudah dibahas pada Bab 14 Subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -3318,7 +3318,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tiga atau lebih; bentuk itu diserahkan ke Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7 Subbab A dan C dan menjadi kasus kedua. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.3 latihan terpadu trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Bab 7 Subbab A dan C dan menjadi kasus kedua. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 latihan terpadu trigonometri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas yang sama untuk kedua suku, sehingga salah satu suku tidak berubah menjadi bentuk dasar.</p>
 
