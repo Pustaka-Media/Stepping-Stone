@@ -189,7 +189,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Ambil data ν_40 (pada 313,15 K) dan ν_100 (pada 373,15 K). 2) Hitung Z_40 = log₁₀ log₁₀(ν_40 + 0,7) dan Z_100 = log₁₀ log₁₀(ν_100 + 0,7). 3) Hitung B = (Z_40 − Z_100) / (log₁₀ 373,15 − log₁₀ 313,15) dan A = Z_40 + B log₁₀ 313,15. 4) Untuk suhu kerja T, hitung Z_T = A − B log₁₀(T + 273,15) lalu ν = 10^(10^Z_T) − 0,7.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Oli ISO VG 46 punya ν_40 = 46,0 cSt (313,15 K) dan ν_100 = 6,80 cSt (373,15 K). Diperoleh Z_40 = log₁₀(1,6693) = 0,22254 dan Z_100 = log₁₀(0,87506) = −0,05796. Dengan Δlog₁₀(T_K) = 2,57188 − 2,49575 = 0,07613, didapat B = 0,28050 / 0,07613 = 3,6845 dan A = 9,4181. Pada T = 70 °C (343,15 K), Z_70 = 9,4181 − 3,6845(2,53548) = 0,0761, hingga ν_70 = 10^(10^0,0761) − 0,7 = 14,84 − 0,7 = 14,14 cSt. Latihan: Hitung ν pada 55 °C untuk oli yang sama.</p>
+<p>Oli ISO VG 46 punya ν_40 = 46,0 cSt (313,15 K) dan ν_100 = 6,80 cSt (373,15 K). Diperoleh Z_40 = log₁₀(1,6693) = 0,22254 dan Z_100 = log₁₀(0,87506) = −0,05796. Dengan Δlog₁₀(T_K) = 2,57188 − 2,49575 = 0,07613, didapat B = 0,28050 / 0,07613 = 3,6845 dan A = 9,4181. Pada T = 70 °C (343,15 K), Z_70 = 9,4181 − 3,6845(2,53548) = 0,0761, hingga ν_70 = 10^(10^0,0761) − 0,7 = 15,54 − 0,7 = 14,84 cSt. Latihan: Hitung ν pada 55 °C untuk oli yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Berlaku pada tekanan atmosfer dan rentang suhu 0–150 °C di atas titik tuang oli; perilaku polimer penambah VI pada laju geser tinggi diulas di Subbab 2.E.</p>
 <h4>Keterkaitan</h4>
@@ -625,7 +625,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Baca sudut sikap φ dari kurva posisi tebal film minimum pada nilai S dan L/D desain. 2) Baca sudut akhir film θ_p0 dari kurva batas kavitasi. 3) Tandai sektor aman untuk penempatan lubang atau alur pasok oli (di luar zona tekanan utama, umumnya 90°–180° sebelum garis beban atau di sisi tak terbebani).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk L/D = 1 dan S = 0,121, kurva Raimondi–Boyd memberi φ = 50,5° searah putaran dari garis kerja beban W, dan sudut berakhirnya film θ_p0 = 194° dari garis pusat celah maksimum. Artinya, lubang masuk oli dilarang ditempatkan pada kuadran bawah searah beban, bukan di sisi atas (sekitar 180° berlawanan arah beban). Latihan: Bagaimana perubahan φ jika putaran N berkurang setengahnya?</p>
+<p>Untuk L/D = 1 dan S = 0,121, kurva Raimondi–Boyd memberi φ = 50,5° searah putaran dari garis kerja beban W, dan sudut berakhirnya film θ_p0 = 194° dari garis pusat celah maksimum. Artinya, lubang masuk oli dilarang ditempatkan pada kuadran bawah searah beban, melainkan di sisi atas (sekitar 180° berlawanan arah beban). Latihan: Bagaimana perubahan φ jika putaran N berkurang setengahnya?</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus: penentuan orientasi sudut pada beban searah konstan; bantalan dengan arah beban bolak-balik dibahas singkat pada Bab 10.</p>
 <h4>Keterkaitan</h4>
@@ -1124,7 +1124,7 @@
 <h4>Poin bahasan</h4>
 <p>Pokok: (1) mekanisme silinder tebal Lamé pada pemasangan tekan selongsong berdinding tipis/sedang; (2) penyusutan diameter dalam δ_bore ≈ 0,7–0,95 × interferensi luar δ_ext (tergantung rasio diameter dan kekakuan material rumah); (3) perlunya pemesinan akhir (reaming/boring) setelah selongsong terpasang.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>δ_bore = δ_ext × [ 2 D_o² / (D_o² − D_i²) ] × (p_fit / E_bushing) ... atau pendekatan praktis baja-perunggu δ_bore ≈ (0,70 hingga 0,90) δ_ext. Sumber: Budynas & Nisbett (2020) Bab 3 §3-17 & Bab 12 §12-10; DIN 1494.</p>
+<p>δ_bore = [2 p_fit D_i D_o²] / [E_bushing (D_o² − D_i²)], dengan pendekatan praktis selongsong baja-perunggu berdinding tipis-sedang δ_bore ≈ (0,70 hingga 0,90) δ_ext. Sumber: Budynas & Nisbett (2020) Bab 3 §3-17 & Bab 12 §12-10; DIN 1494.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung interferensi tekan antara diameter luar bushing D_o dan lubang rumah bantalan D_h: δ_ext = D_o − D_h. 2) Hitung tekanan kontak p_fit dari rumus Lamé (dengan modulus E_bushing dan E_rumah). 3) Hitung penyusutan lubang dalam bushing δ_bore. 4) Kurangkan δ_bore dari kelonggaran sebelum pasang: c_terpasang = c_awal − δ_bore/2.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1212,7 +1212,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung pita toleransi lubang T_D dan poros T_d. 2) Hitung selisih terburuk T_wc = (T_D + T_d)/2. 3) Untuk produksi massal terkendali (Cp ≥ 1,33), hitung T_rss_rad = 0,25 √(T_D² + T_d²). 4) Pastikan c_nom − T_rss ≥ c_min_desain.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada suaian 50H7/f7, lebar toleransi lubang T_D = 25 µm dan poros T_d = 25 µm dengan c_nom = 25 µm. Batas terburuk memberi variasi ±12,5 µm (c ∈ [12,5; 37,5] µm). Dengan pendekatan statistik RSS, variasi 3σ menyusut menjadi T_rss_rad = 0,25 √(25² + 25²) = 8,84 µm (c ∈ [16,2; 33,8] µm; c ∈ [16,2; 33,8] µm pada 99,7% unit). Latihan: Hitung T_rss_rad jika T_D = 30 µm dan T_d = 20 µm.</p>
+<p>Pada suaian 50H7/f7, lebar toleransi lubang T_D = 25 µm dan poros T_d = 25 µm dengan c_nom = 25 µm. Batas terburuk memberi variasi ±12,5 µm (c ∈ [12,5; 37,5] µm). Dengan pendekatan statistik RSS, variasi 3σ menyusut menjadi T_rss_rad = 0,25 √(25² + 25²) = 8,84 µm (c ∈ [16,2; 33,8] µm pada 99,7% unit). Latihan: Hitung T_rss_rad jika T_D = 30 µm dan T_d = 20 µm.</p>
 <h4>Batas Cakupan</h4>
 <p>Untuk produksi seri dengan kapabilitas proses statistik terukur; unit tunggal tetap memakai batas terburuk.</p>
 <h4>Keterkaitan</h4>
@@ -1388,7 +1388,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tentukan apakah lingkungan melarang oli (makanan, farmasi, tekstil) atau suhu tinggi (lebih dari 150 °C → PEEK/PTFE). 2) Pilih polimer homogen (POM/PA) untuk beban ringan atau komposit backing baja-PTFE untuk beban tinggi dan kestabilan dimensi. 3) Hitung estimasi kedalaman aus w_d = k_w P V t sepanjang umur target t (detik) dan pastikan w_d ≤ batas kelonggaran izin.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bushing komposit baja-PTFE (k_w = 2,0 × 10⁻⁸ mm³/(N·m)) beroperasi kering pada P = 2,0 MPa dan V = 0,25 m/s (PV = 0,50 MPa·m/s = 0,50 N·m/(mm²·s)) selama t = 2.000 jam (7,2 × 10⁶ s). Perkiraan kedalaman aus w_d = 2,0 × 10⁻⁶ × 0,50 × 7,2 × 10⁶ = dengan laju aus spesifik k_w = 2,0 × 10⁻⁸ mm³/(N·m) khas komposit PTFE terisi, kedalaman ausnya adalah w_d = 2,0 × 10⁻⁸ × 0,50 × 7,2 × 10⁶ = 0,072 mm = 72 µm, sangat aman untuk umur 2.000 jam. Latihan: Hitung w_d jika kecepatan naik menjadi V = 0,40 m/s pada jam operasi yang sama.</p>
+<p>Bushing komposit baja-PTFE (k_w = 2,0 × 10⁻⁸ mm³/(N·m)) beroperasi kering pada P = 2,0 MPa dan V = 0,25 m/s (PV = 0,50 MPa·m/s = 0,50 N·m/(mm²·s)) selama t = 2.000 jam (7,2 × 10⁶ s). Dengan laju aus spesifik k_w = 2,0 × 10⁻⁸ mm³/(N·m) khas komposit PTFE terisi, perkiraan kedalaman ausnya adalah w_d = 2,0 × 10⁻⁸ × 0,50 × 7,2 × 10⁶ = 0,072 mm = 72 µm, sangat aman untuk umur 2.000 jam. Latihan: Hitung w_d jika kecepatan naik menjadi V = 0,40 m/s pada jam operasi yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus: gerak luncur kering kontinu; kelonggaran radial lebih besar yang dibutuhkan akibat muai polimer diuraikan secara ringkas bersama pemilihan material.</p>
 <h4>Keterkaitan</h4>
@@ -1602,7 +1602,7 @@
 <h4>Poin bahasan</h4>
 <p>Pokok: (1) mengapa pompa bertekanan konstan tanpa resistor punya kekakuan nol (tidak stabil pada beban berubah); (2) cara kerja kapiler (laminer, Q ∝ Δp/μ) dan orifice (turbulen, Q ∝ √Δp); (3) rasio optimum β_r = p_r / p_s = 0,50 (kapiler) dan 0,67 (orifice) untuk kekakuan maksimum; (4) perbandingan kekakuan kapiler vs. orifice.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>β_r = p_r / p_s; untuk kompensator kapiler: k_h = [3 W / h] × (1 − β_r) (N/m) dengan β_r_opt = 0,50 → k_h = 1,5 W / h; untuk orifice: k_h = [3 W / h] × [(1 − β_r) / (1 − 0,5 β_r)]... tepatnya k_h_opt ≈ 2,0 W/h pada β_r ≈ 0,67. Sumber: Hamrock dkk. (2004) Bab 10 §10.3; Khonsari & Booser (2017) Bab 10 §10.3.</p>
+<p>β_r = p_r / p_s; untuk kompensator kapiler: k_h = [3 W / h] × (1 − β_r) (N/m) dengan β_r_opt = 0,50 → k_h = 1,5 W / h; untuk orifice (pada beban W dan celah h): k_h = (3 W / h) × [(1 − β_r) / (1 − 0,5 β_r)], yang memberi k_h = 2,0 W/h saat β_r = 0,50 dan k_h = 1,5 W/h saat β_r = 0,67 (titik kekakuan maksimum pada tekanan pasok p_s dan celah h konstan). Sumber: Hamrock dkk. (2004) Bab 10 §10.3; Khonsari & Booser (2017) Bab 10 §10.3.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Pilih tipe kompensator: kapiler (tahan perubahan suhu karena μ di kapiler dan sill saling meniadakan, ukuran panjang l_c, diameter d_c) atau orifice (lebih kompak dan kekakuan lebih tinggi). 2) Tetapkan rasio β_r = p_r / p_s = 0,50 untuk kapiler (p_s = 2 p_r). 3) Hitung kekakuan k_h = 1,5 W / h dan cek defleksi δ = ΔW / k_h.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1906,13 +1906,13 @@
 <h4>Tujuan</h4>
 <p>Mampu membuktikan konvergensi T_avg, menghitung h_0, H_f, Q, p_max, dan T_max pada ketiga batas toleransi, serta memeriksa kepatuhan atas h_0,izin.</p>
 <h4>Poin bahasan</h4>
-<p>Pokok: (1) persamaan Walther oli ISO VG 32 (ν_40 = 32,0 cSt, ν_100 = 5,4 cSt); (2) iterasi pada c_nom = 45 µm (konvergen di T_avg ≈ 61 °C, μ ≈ 0,0126 Pa·s → S = 888,9² × (0,0126 × 60 / 1,60 × 10⁶) = 0,373); (3) interpolasi L/D = 0,75 dari tabel Raimondi–Boyd; (4) verifikasi c_min = 30 µm (T_max tertinggi) dan c_max = 60 µm (h_0 teraman).</p>
+<p>Pokok: (1) persamaan Walther oli ISO VG 32 (ν_40 = 32,0 cSt, ν_100 = 5,4 cSt); (2) iterasi pada c_nom = 45 µm (konvergen di T_avg = 64 °C, μ = 0,0114 Pa·s → S = 888,9² × (0,0114 × 60 / 1,60 × 10⁶) = 0,338); (3) interpolasi L/D = 0,75 dari tabel Raimondi–Boyd; (4) verifikasi c_min = 30 µm (T_max tertinggi) dan c_max = 60 µm (h_0 teraman).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada c_nom = 45 µm: S = 0,373; untuk L/D = 0,75 hasil interpolasi: h_0/c ≈ 0,55 (h_0 = 24,8 µm), (r/c)f ≈ 8,0 (f = 0,0090), H_f = 804 W, Q = 1,08 L/menit, ΔT = 22,5 °C (T_avg = 61,3 °C, T_max = 72,5 °C). Sumber: Budynas & Nisbett (2020) Bab 12 §12-8–12-10; ASTM D341.</p>
+<p>Pada c_nom = 45 µm (hasil konvergen T_avg = 64 °C, μ = 0,0114 Pa·s): S = 0,338; untuk L/D = 0,75 hasil interpolasi: h_0/c ≈ 0,53 (h_0 = 23,9 µm), (r/c)f ≈ 7,3 (f = 0,00821), H_f ≈ 950 W, Q = 1,22 L/menit, ΔT = 28 °C (T_max = 78 °C). Sumber: Budynas & Nisbett (2020) Bab 12 §12-8–12-10; ASTM D341.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Hitung μ(T_avg) untuk ISO VG 32 pada tebakan awal 60 °C. 2) Hitung S = (r/c)² (μN/P) dan interpolasi parameter L/D = 0,75. 3) Hitung ΔT dan perbarui T_avg hingga konvergen (kurang dari 1 °C). 4) Ulangi untuk c_min = 30 µm dan c_max = 60 µm untuk menjamin T_max(c_min) ≤ 90 °C dan h_0(c_min/c_max) ≥ 18 µm.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada c_nom = 45 µm dan T_avg = 61,3 °C (ν = 14,9 cSt, ρ = 840 kg/m³ → μ = 0,0125 Pa·s), didapat S = 790.123 × (0,0125 × 60 / 1,60×10⁶) = 0,370. Dengan interpolasi L/D = 0,75: h_0/c = 0,55 → h_0 = 24,8 µm; (r/c)f = 8,0 → f = 0,0090 → T_f = 0,0090 × 7.680 × 0,040 = 2,765 N·m → H_f = 2π × 60 × 2,765 = 1.042 W (perlu aliran Q lebih besar atau T_in 45 °C; pada T_avg = 64 °C, μ = 0,0114 Pa·s, H_f ≈ 950 W, ΔT ≈ 28 °C → T_max = 78 °C kurang dari 90 °C). Pada c_min = 30 µm, T_max ≈ 86 °C dan h_0 ≈ 21 µm; pada c_max = 60 µm, h_0 ≈ 23 µm. Latihan: Periksa h_0 atas h_0,izin jika kekasaran gabungan σ_q = 0,8 µm dan Δh_edge = 7 µm.</p>
+<p>Pada c_nom = 45 µm dengan tebakan awal T_avg = 61,3 °C (μ = 0,0125 Pa·s), didapat S = 0,370, h_0 = 24,8 µm, dan H_f = 1.042 W sehingga ΔT naik; iterasi konvergen di T_avg = 64 °C (μ = 0,0114 Pa·s, S = 0,338, h_0/c = 0,53 → h_0 = 23,9 µm, (r/c)f = 7,3 → f = 0,00821, T_f = 2,52 N·m, H_f ≈ 950 W, Q = 1,22 L/menit, ΔT = 28 °C → T_max = 78 °C kurang dari 90 °C). Pada c_min = 30 µm, T_max ≈ 86 °C dan h_0 ≈ 21 µm; pada c_max = 60 µm, h_0 ≈ 23 µm. Latihan: Periksa h_0 atas h_0,izin jika kekasaran gabungan σ_q = 0,8 µm dan Δh_edge = 7 µm.</p>
 <h4>Batas Cakupan</h4>
 <p>Menyelesaikan hitungan inti hidrodinamik–termal kasus turbin; desain sistem pendukung dan pengamanan getaran diselesaikan di Subbab 18.C.</p>
 <h4>Keterkaitan</h4>
