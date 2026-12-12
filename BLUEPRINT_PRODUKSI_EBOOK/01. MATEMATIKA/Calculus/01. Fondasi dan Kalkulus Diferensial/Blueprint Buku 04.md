@@ -1252,7 +1252,7 @@
 <ul>
 <li>Penulisan dy/dx pada relasi implisit</li>
 <li>Penulisan dy/dx = (dy/dt)/(dx/dt) pada kurva berparameter</li>
-<li>Contoh relasi x² + y² = 25 dan kurva x = t², y = t³</li>
+<li>Contoh relasi x² + y² = 25 dan kurva x = 2 cos t, y = 2 sin t</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Pada relasi implisit, turunan ditulis dengan notasi d karena y bukan fungsi eksplisit dari x. Pada kurva berparameter, turunan diperoleh dari perbandingan dua laju terhadap parameter.</p>
@@ -1359,7 +1359,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama ambil ln pada kedua ruas, lalu gunakan sifat logaritma untuk menurunkan pangkat, kemudian turunkan secara implisit dan kalikan dengan y, misalnya x^x memberi ln y = x ln x dan y′/y = ln x + 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: y = x^x mempunyai y′ = x^x(ln x + 1) sehingga y′(2) = 4(ln 2 + 1) ≈ 6,7726. Latihan: turunkan y = x^{2x} dengan cara yang sama.</p>
+<p>Contoh: y = x^x mempunyai y′ = x^x(ln x + 1) sehingga y′(2) = 4(ln 2 + 1) ≈ 6,7726. Latihan: turunkan y = x^{3x} (x &gt; 0) dengan cara yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan memakai aturan turunan implisit secara ringan; pembahasan tuntasnya menjadi isi Buku 07 dan tidak diulang di sini.</p>
 <h4>Keterkaitan</h4>
@@ -1532,7 +1532,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Garis singgung tegak dan titik balik tajam</h3></summary>
+  <summary><h3>C. Garis singgung tegak dan sudut tajam</h3></summary>
 
   
 <p><strong>Catatan:</strong> Pembahasan hanya membedakan dua jenis itu; penggolongan lengkap beserta contoh tambahan dibahas pada Bab 11.</p>
@@ -1540,7 +1540,7 @@
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu membedakan garis singgung tegak dari titik balik tajam melalui hasil limit sepihak, lalu menjelaskan akibatnya pada keterturunan.</p>
+<p>Pembaca mampu membedakan garis singgung tegak dari sudut tajam melalui hasil limit sepihak, lalu menjelaskan akibatnya pada keterturunan.</p>
 <h4>Poin bahasan</h4>
 <ul>
 <li>Garis singgung tegak: limit hasil bagi menuju tak hingga dari kedua sisi</li>
@@ -1548,11 +1548,11 @@
 <li>Contoh f(x) = x^{1/3} dan f(x) = |x|</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Garis singgung tegak terjadi ketika limit hasil bagi menuju tak hingga, sedangkan titik balik tajam terjadi ketika kedua limit berhingga tetapi berbeda. Keduanya membuat turunan tidak ada.</p>
+<p>Garis singgung tegak terjadi ketika limit hasil bagi menuju tak hingga, sedangkan sudut tajam terjadi ketika kedua limit berhingga tetapi berbeda. Keduanya membuat turunan tidak ada.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama hitung limit sepihak hasil baginya, lalu periksa apakah nilainya berhingga, kemudian tetapkan jenisnya, misalnya x^{1/3} memberi tak hingga dan |x| memberi dua nilai berhingga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: f(x) = x^{1/3} bergaris singgung tegak di 0, sedangkan f(x) = |x| bersudut tajam di 0. Latihan: tentukan jenis titik tak terturunkan f(x) = x^{2/5} di 0.</p>
+<p>Contoh: f(x) = x^{1/3} bergaris singgung tegak di 0, sedangkan f(x) = |x| bersudut tajam di 0. Latihan: periksa perilaku hasil bagi beda hingga f(x) = |x − 1| di x = 1 dari kiri dan kanan untuk menunjukkan sudut tajam.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan hanya membedakan dua jenis itu; penggolongan lengkap beserta contoh tambahan dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
@@ -3127,14 +3127,14 @@
 <ul>
 <li>Penurunan kedua ruas persamaan sebagai gagasan dasar</li>
 <li>Fungsi invers dan turunannya</li>
-<li>Contoh x² + y² = 25 dan y = arcsin x</li>
+<li>Contoh x² + y² = r² dan y = arcsin x</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Sebagian fungsi hanya dikenal melalui persamaan yang mengaitkan x dan y. Menurunkan kedua ruas persamaan memungkinkan kemiringan dicari tanpa menulis y secara eksplisit.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama turunkan kedua ruas terhadap x dengan memperlakukan y sebagai fungsi x, lalu selesaikan untuk y′, kemudian periksa hasilnya pada satu titik, misalnya x² + y² = 25 memberi 2x + 2yy′ = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada hubungan implisit seperti kurva tertutup x² + y² = r², kemiringan garis singgung lokal di setiap titik tetap terdefinisi lewat aturan rantai tanpa mengisolasi y(x) secara eksplisit (teknik aljabar lengkapnya dibahas di Buku 07). Latihan: jelaskan mengapa persamaan lingkaran tidak dapat ditulis sebagai satu fungsi y = f(x) tunggal.</p>
+<p>Contoh: pada hubungan implisit seperti kurva tertutup x² + y² = r², kemiringan garis singgung lokal di setiap titik tetap terdefinisi lewat aturan rantai tanpa mengisolasi y(x) secara eksplisit (teknik aljabar lengkapnya dibahas di Buku 07). Untuk fungsi invers y = arcsin x, hubungan sin y = x memberi pratinjau y′ = 1/√(1 − x²) untuk |x| &lt; 1 (di x = 0 nilainya y′(0) = 1; penurunan lengkap dibahas di Buku 07). Latihan: jelaskan mengapa persamaan lingkaran tidak dapat ditulis sebagai satu fungsi y = f(x) tunggal.</p>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan tidak membahas turunan implisit orde tinggi maupun titik singular; keduanya dibahas pada Buku 07.</p>
 <h4>Keterkaitan</h4>
