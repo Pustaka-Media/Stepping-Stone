@@ -1385,7 +1385,7 @@
   <h4>Tujuan</h4>
   <p>Menuliskan dua reaksi utama penghasil neutron di bintang AGB dan bintang pembakaran helium masif beserta nilai Q-nya.</p>
   <h4>Poin bahasan</h4>
-  <p>Reaksi ¹³C + ⁴He → ¹⁶O + n (Q = +2,216 MeV, aktif di T ~ 0,9 × 10⁸ K pada bintang AGB) dan reaksi ²²Ne + ⁴He → ²⁵Mg + n (Q = −0,478 MeV, aktif di T ~ 3 × 10⁸ K pada bintang masif).</p>
+  <p>Reaksi ¹³C + ⁴He → ¹⁶O + n (Q = +2,215 MeV, aktif di T ~ 0,9 × 10⁸ K pada bintang AGB) dan reaksi ²²Ne + ⁴He → ²⁵Mg + n (Q = −0,478 MeV, aktif di T ~ 3 × 10⁸ K pada bintang masif).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Reaksi (α,n) adalah reaksi fusi partikel alfa pada isotop kaya neutron (¹³C atau ²²Ne) yang membebaskan satu neutron bebas untuk memicu proses-s.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1488,7 +1488,7 @@
   <h4>Tujuan</h4>
   <p>Menghitung tekanan degenerasi non-relativistik P_e = K₁ (ρ / μ_e)^(5/3) dan menunjukkan hilangnya variabel suhu T dari persamaan tekanan.</p>
   <h4>Poin bahasan</h4>
-  <p>Integral tekanan P = (1/3) ∫ n(p) p v dp, hasil P_e = [(3π²)^(2/3) ħ² / (5 m_e)] n_e^(5/3), nilai konstanta K₁ = 9,91 × 10⁶ Pa·(kg/m³)^(-5/3), dan kemandirian dari T.</p>
+  <p>Integral tekanan P = (1/3) ∫ n(p) p v dp, hasil P_e = [(3π²)^(2/3) ħ² / (5 m_e)] n_e^(5/3), nilai konstanta K₁ = 9,91 × 10⁶ Pa·(kg/m³)^(-5/3) (memakai konvensi massa satuan m_H ≈ 1,673 × 10⁻²⁷ kg), dan kemandirian dari T.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gas degenerat non-relativistik adalah plasma padat dengan p_F ≪ m_e c sehingga v = p/m_e dan tekanannya sebanding dengan kerapatan pangkat 5/3.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1822,7 +1822,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung ν_CNO pada T₆ = 21,5: τ = 152,28 × 21,5^(-1/3) = 54,8 → ν = 17,6. 2) Hitung laju konsumsi hidrogen untuk L = 25 L☉ (sekitar 25 × 6,0 × 10¹¹ = 1,5 × 10¹³ kg/s). 3) Hitung τ_MS dari 0,15 × 0,70 × 2,0 M☉.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bintang seperti Sirius A (M = 2,06 M☉, L = 25,4 L☉), energi termal efektif CNO adalah Q_eff = 25,03 MeV (5,99 × 10¹⁴ J/kg H). Untuk menopang L = 25,4 × 3,828×10²⁶ = 9,72 × 10²⁷ W, bintang ini membakar 9,72×10²⁷ / 6,01×10¹⁴ = 1,62 × 10¹³ kg hidrogen setiap detik (~27 kali lebih rakus dari Matahari!). Dengan inti konvektif berisi ~0,22 M☉ hidrogen, umurnya hanya ~1,1 miliar tahun dan inti heliumnya (~0,33 M☉) tidak mengalami kilatan helium! Latihan: Mengapa inti konvektif bintang 2 M☉ menyediakan fraksi massa bahan bakar (~15%) sedikit lebih besar daripada Matahari (~10%)?</p>
+  <p>Contoh: Pada bintang seperti Sirius A (M = 2,06 M☉, L = 25,4 L☉), energi termal efektif CNO adalah Q_eff = 25,03 MeV (5,99 × 10¹⁴ J/kg H). Untuk menopang L = 25,4 × 3,828×10²⁶ = 9,72 × 10²⁷ W, bintang ini membakar 9,72×10²⁷ / 5,99×10¹⁴ = 1,62 × 10¹³ kg hidrogen setiap detik (~27 kali lebih rakus dari Matahari!). Dengan inti konvektif berisi ~0,22 M☉ hidrogen, umurnya hanya ~1,1 miliar tahun dan inti heliumnya (~0,33 M☉) tidak mengalami kilatan helium! Latihan: Mengapa inti konvektif bintang 2 M☉ menyediakan fraksi massa bahan bakar (~15%) sedikit lebih besar daripada Matahari (~10%)?</p>
   <h4>Batas Cakupan</h4>
   <p>Batas: memakai nilai parameter Sirius A standar tanpa membahas efek pendamping katai putih Sirius B atau rotasi cepat.</p>
   <h4>Keterkaitan</h4>
