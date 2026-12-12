@@ -741,19 +741,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Integran ganjil pada selang simetris bernilai nol</li>
-    <li>Integran genap memberi dua kali integral separuh selang</li>
-    <li>Contoh x/(x² + 1) dan 3x² + 1 pada [−2, 2]</li>
+    <li>Integran periodik berulang pada setiap selang sepanjang periode p</li>
+    <li>Contoh ∫₋₂² x/(x² + 1) dx dan ∫₀^{10π} |sin x| dx</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Simetri mengubah nilai integral tanpa perlu menghitung antiturunannya. Syaratnya adalah selang yang simetris terhadap nol dan paritas fungsi yang sesuai.</p>
+  <p>Simetri dan keperiodikan mengubah nilai integral tanpa perlu menghitung antiturunannya secara penuh. Untuk fungsi periodik dengan periode p, berlaku ∫_a^{a+p} f(x) dx = ∫₀^p f(x) dx.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama periksa paritas integran, lalu periksa keseimbangan selangnya, kemudian pakai sifat simetrinya, misalnya x/(x² + 1) dan 3x² + 1 pada [−2, 2].</p>
+  <p>Pertama periksa paritas integran pada selang simetris atau kenali periode p pada selang panjang, lalu sederhanakan menjadi nol atau kelipatan integral satu periode, misalnya x/(x² + 1) pada [−2, 2] dan |sin x| pada [0, 10π].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫₋₂² x/(x² + 1) dx = 0 (fungsi ganjil) dan ∫₋₂² (3x² + 1) dx = 2∫₀² (3x² + 1) dx = 2[x³ + x]₀² = 20 (fungsi genap). Latihan: hitung ∫₋₃³ x⁵ dx tanpa antiturunan.</p>
+  <p>Contoh: ∫₋₂² x/(x² + 1) dx = 0 (fungsi ganjil pada selang simetris), sedangkan karena |sin x| berperiode π dengan ∫₀^π |sin x| dx = 2, maka ∫₀^{10π} |sin x| dx = 10 · 2 = 20. Latihan: gunakan keperiodikan untuk menghitung ∫₀^{6π} |cos x| dx dari nilai ∫₀^π |cos x| dx = 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas simetri terhadap titik selain nol; bentuk itu memerlukan penggeseran lebih dahulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi bekal Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2 simetri pada integral tentu. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.2.</p>
+  <p>Subbab ini memakai Bab 4 Subbab B dan menjadi bekal Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2 sifat integral tentu dan simetri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai sifat ganjil pada selang yang tidak simetris, sehingga hasil nolnya tidak sah.</p>
 
@@ -1085,7 +1085,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Syarat antiturunan kontinu pada selang tertutup</li>
-    <li>Contoh 1/(x − 1)² pada [0, 2]</li>
+    <li>Contoh 1/x² pada [−1, 1]</li>
     <li>Tindakan: pecah selang atau tandai sebagai tak wajar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1697,7 +1697,7 @@
   <h4>Keterkaitan</h4>
   <p>Subbab ini memakai Subbab A sampai C dan menjadi pemeriksaan cepat. Sumber: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.2 pemeriksaan melalui simetri. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melewatkan pemeriksaan tanda, sehingga hasil yang mustahil tetap dilaporkan.</p>
+  <p>Mengabaikan paritas integran atau kesimetrisan selang saat memeriksa tanda hasil, sehingga hasil yang bertentangan dengan simetri tetap dilaporkan.</p>
 
   </details>
 
@@ -2577,7 +2577,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membuktikan teorema; buktinya memerlukan teorema nilai ekstrem dan menjadi bahan Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 teorema nilai rata-rata integral. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi inti bab ini. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.3 teorema nilai rata-rata integral. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §6.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan titik c berada di luar selang tanpa memeriksa, padahal jaminan teorema menuntut c di dalam.</p>
 
@@ -2753,14 +2753,14 @@
   <ul>
     <li>Gejala: hasil bertanda berlawanan dengan tanda integran</li>
     <li>Penyebab: antiturunan tidak kontinu pada selang</li>
-    <li>Contoh 1/x² pada [−1, 1]</li>
+    <li>Contoh sec² x pada [0, π]</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Penilaian langsung pada selang yang memuat titik tak kontinu memberi hasil menyesatkan. Pemecahan selang atau penanganan sebagai integral tak wajar adalah perbaikannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama cari titik tak kontinu, lalu periksa apakah titik itu di dalam selang, kemudian pecah atau tandai tak wajar, misalnya 1/(x − 1)² di x = 1.</p>
+  <p>Pertama cari titik tak kontinu, lalu periksa apakah titik itu di dalam selang, kemudian pecah atau tandai tak wajar, misalnya sec² x di x = π/2 pada selang [0, π].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penilaian ∫₀² 1/(x − 1)² dx secara langsung menghasilkan [−1/(x − 1)]₀² = −1 − 1 = −2, padahal integrannya selalu positif dan tak terbatas di x = 1 sehingga hasil negatif itu pasti salah. Latihan: periksa mengapa ∫₋₁¹ (1/x³) dx tidak boleh dinilai langsung dengan [−1/(2x²)]₋₁¹.</p>
+  <p>Contoh: penilaian ∫₀^π sec² x dx secara langsung menghasilkan [tan x]₀^π = 0 − 0 = 0, padahal sec² x ≥ 1 pada seluruh selang dan tak terdefinisi di x = π/2 sehingga hasil nol itu pasti salah. Latihan: periksa mengapa ∫₋₁¹ (1/x³) dx tidak boleh dinilai langsung dengan [−1/(2x²)]₋₁¹.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menghitung nilai integral tak wajar; bentuk itu menjadi bahan Buku 12 Bab 7.</p>
   <h4>Keterkaitan</h4>
@@ -2794,7 +2794,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mengulang kedua rute; keduanya sudah dibahas pada Bab 10 Subbab A.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 10 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 kesalahan batas substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.4.</p>
+  <p>Subbab ini memakai Bab 10 Subbab B dan menjadi kesalahan keempat galeri. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.5 kesalahan batas substitusi. Pembanding: Strang dan Herman, <em>Calculus Volume 2</em>, OpenStax (2016), §1.5.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai batas lama setelah peubah diganti, sehingga hasilnya salah walaupun langkah lainnya benar.</p>
 
@@ -2951,7 +2951,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membandingkan ketelitian ketiga alat secara kuantitatif; batas galat sudah dibahas pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 7, Bab 9, dan Bab 15 dan menjadi inti keputusan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.5 pemilihan alat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
+  <p>Subbab ini memakai Bab 7, Bab 9, dan Bab 15 dan menjadi inti keputusan. Sumber: Hughes-Hallett dkk., <em>Calculus: Single Variable</em> 7e, Wiley (2017), §5.4 pemilihan alat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.3.</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih penilaian pada integran tanpa antiturunan tertutup, sehingga pekerjaan tidak pernah selesai.</p>
 
