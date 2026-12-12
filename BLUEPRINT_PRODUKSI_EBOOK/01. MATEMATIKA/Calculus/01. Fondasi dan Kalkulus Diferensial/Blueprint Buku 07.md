@@ -427,14 +427,14 @@
 <ul>
 <li>Penggantian dy/dx pada hasil turunan kedua sebagai langkah wajib</li>
 <li>Penyederhanaan bentuk akhir agar hanya memuat x dan y</li>
-<li>Contoh penggantian pada x² + y² = 25 yang memberi y″ = −25/y³</li>
+<li>Contoh penggantian pada x² + 4y² = 20 yang memberi y″ = −5/(4y³)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Penggantian adalah langkah memasukkan hasil turunan pertama ke dalam hasil turunan kedua. Tanpa langkah ini, jawaban masih memuat dy/dx dan belum dinyatakan dalam peubah aslinya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama turunkan hasil pertama untuk memperoleh bentuk yang masih memuat y′, lalu ganti setiap y′ dengan hasil turunan pertama, kemudian sederhanakan, misalnya y″ = −(y − x(−x/y))/y² menjadi −25/y³.</p>
+<p>Pertama turunkan hasil pertama untuk memperoleh bentuk yang masih memuat y′, lalu ganti setiap y′ dengan hasil turunan pertama, kemudian sederhanakan, misalnya pada x² + 4y² = 20 (y′ = −x/(4y)), y″ = −(4y − 4x(−x/(4y)))/(16y²) menjadi −(x² + 4y²)/(16y³) = −5/(4y³).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + y² = 25 hasil akhirnya y″ = −25/y³, sehingga di titik (3, 4) nilainya −25/64 ≈ −0,391. Latihan: tentukan y″ dari x² + y² = 16 di titik (2, 2√3).</p>
+<p>Contoh: pada x² + 4y² = 20 hasil akhirnya y″ = −5/(4y³), sehingga di titik (2, 2) nilainya −5/32 ≈ −0,1563. Latihan: tentukan y″ dari x² + y² = 16 di titik (2, 2√3).</p>
 <h4>Batas Cakupan</h4>
 <p>Berfokus pada penggantian y′; ulangi hingga bersih bila masih muncul, tanpa menambahkan aturan baru.</p>
 <h4>Keterkaitan</h4>
@@ -563,7 +563,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tandai pembilang dan penyebut, lalu terapkan aturan hasil bagi dengan menyertakan dy/dx pada turunan pembilang, kemudian sederhanakan menjadi satu pecahan, misalnya y/x menjadi (x y′ − y)/x².</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: dari x² + y/x = 3 diperoleh 2x + (x y′ − y)/x² = 0 sehingga y′ = (y − 2x³)/x. Latihan: tentukan y′ dari x/y + y = 4.</p>
+<p>Contoh: dari x² + y/x = 3 diperoleh 2x + (x y′ − y)/x² = 0 sehingga y′ = (y − 2x³)/x; di titik (1, 2) nilainya y′ = (2 − 2)/1 = 0. Latihan: tentukan y′ dari x/y + y = 4.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang aturan hasil bagi Buku 04 Bab 5; bentuk pangkat negatif hanya dipakai sebagai pemeriksaan.</p>
 <h4>Keterkaitan</h4>
@@ -588,7 +588,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama turunkan fungsi luarnya, lalu turunkan isi yang memuat kedua peubah dengan aturan yang sesuai, kemudian kumpulkan suku ber-dy/dx, misalnya sin(xy) menjadi cos(xy)·(y + x y′).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: dari e^{xy} = x + y diperoleh e^{xy}(y + x y′) = 1 + y′ sehingga y′ = (1 − y e^{xy})/(x e^{xy} − 1). Latihan: tentukan y′ dari ln(xy) = x + 2.</p>
+<p>Contoh: dari e^{xy} = x + y diperoleh e^{xy}(y + x y′) = 1 + y′ sehingga y′ = (1 − y e^{xy})/(x e^{xy} − 1); di titik (0, 1) nilainya y′ = (1 − 1)/(0 − 1) = 0. Latihan: tentukan y′ dari ln(xy) = x + 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada fungsi transenden yang turunannya telah dikenal; pola yang sama digunakan untuk penggabungan tiga lapis.</p>
 <h4>Keterkaitan</h4>
@@ -613,7 +613,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tandai semua suku yang memuat dy/dx, lalu pindahkan ke satu ruas, kemudian keluarkan faktornya dan bagi, misalnya 2x + y + x y′ = 0 menjadi x y′ = −2x − y sehingga y′ = −(2x + y)/x.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: dari x²y + y³ = 8 diperoleh 2xy + x² y′ + 3y² y′ = 0 sehingga y′ = −2xy/(x² + 3y²). Latihan: tentukan y′ dari x y² + sin y = 5.</p>
+<p>Contoh: dari x²y + y³ = 8 diperoleh 2xy + x² y′ + 3y² y′ = 0 sehingga y′ = −2xy/(x² + 3y²); di titik (0, 2) nilainya y′ = 0, sedangkan untuk x²y + y³ = 10 di (1, 2) nilainya y′ = −4/13. Latihan: tentukan y′ dari x y² + sin y = 5.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak menambah aturan baru; fokus pada penyusunan ulang aljabar dari Buku 01 Bab 7.</p>
 <h4>Keterkaitan</h4>
@@ -1104,11 +1104,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama hitung f′, lalu tentukan titik pasangan g(x), kemudian hitung kebalikan f′ di titik itu, misalnya untuk f(x) = x³ rumusnya memberi g′(x) = 1/(3g(x)²) = (1/3)x^{−2/3}.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk f(x) = x² pada [0, ∞) diperoleh g′(x) = 1/(2√x), dan untuk f(x) = √(x + 2) diperoleh turunan inversnya 2x. Latihan: pakai rumus itu untuk f(x) = 2x + 1.</p>
+<p>Contoh: untuk f(x) = x² pada [0, ∞) diperoleh g′(x) = 1/(2√x), dan untuk f(x) = √(x + 2) diperoleh invers g(x) = x² − 2 dengan domain x ≥ 0 dan turunan g′(x) = 2x (x &gt; 0). Latihan: pakai rumus itu untuk f(x) = 2x + 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membuktikan ulang rumus melalui limit; pembuktian aturan rantai cukup, sedangkan sifat invers yang lebih umum dibahas di Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi dasar rumus pada Bab 10 serta Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memakai Subbab A dan menjadi dasar rumus pada Bab 10 serta Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Memasukkan x langsung ke f′, bukan ke g(x), sehingga turunan dievaluasi di titik yang keliru.</p>
 </details>
@@ -1133,7 +1133,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembacaan geometri ini hanya memberi hubungan kemiringan, bukan rumus turunan; rumus diperoleh di Subbab B.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memberi tafsiran geometri bagi Subbab B dan menjadi bahan pemeriksaan Bab 21. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memberi tafsiran geometri bagi Subbab B dan menjadi bahan pemeriksaan Bab 21. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kemiringan invers sama dengan negatif kemiringan asal, padahal hubungannya adalah kebalikan.</p>
 </details>
@@ -1212,7 +1212,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang pengenalan invers trigonometri di Buku 04 Bab 10; fokus pada penurunan rumus dari rumus invers umum dan bentuk bakunya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai rumus invers Bab 9 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
+<p>Subbab ini memakai rumus invers Bab 9 Subbab B dan menjadi dasar Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan syarat |x| &lt; 1 sehingga menganggap turunan terdefinisi pada x = ±1.</p>
 </details>
@@ -1237,7 +1237,7 @@
 <h4>Batas Cakupan</h4>
 <p>Bentuk baku menjadi hasil akhir; penyederhanaan lain melalui identitas trigonometri tidak dituntut.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai hasil Subbab A sebagai pembanding dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memakai hasil Subbab A sebagai pembanding dan menjadi bahan Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan turunan arctan sebagai 1/(1 + x)², sehingga letak kuadratnya keliru.</p>
 </details>
@@ -1262,7 +1262,7 @@
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada satu lapis komposisi; komposisi berlapis dengan invers di tengah dibahas pada Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menerapkan aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini menerapkan aturan rantai Buku 04 Bab 3 dan menjadi bahan Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Lupa membagi dengan akar pada turunan arcsin sehingga hasilnya keliru.</p>
 </details>
@@ -1287,7 +1287,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan memakai satu atau dua titik; jaminan pada seluruh selang berasal dari penurunan Subbab A–C.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup pemeriksaan Bab 10 dan membangun kebiasaan yang dipakai pada Bab 21. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
+<p>Subbab ini menutup pemeriksaan Bab 10 dan membangun kebiasaan yang dipakai pada Bab 21. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan rumus salah dari satu titik uji yang tidak cocok, padahal selisihnya mungkin hanya akibat pembulatan.</p>
 </details>
@@ -1312,7 +1312,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berhenti pada penetapan sifat di titik ujung; perilaku asimtot dan titik ujung fungsi invers dibahas pada Bab 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 10 dan menyiapkan Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini menutup Bab 10 dan menyiapkan Bab 11. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengira arcsin tidak terdefinisi di x = 1, padahal nilai fungsinya ada; turunannya saja yang tidak ada.</p>
 </details>
@@ -1341,7 +1341,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak menetapkan satu konvensi sebagai satu-satunya yang sah; konsistensi konvensi harus dijaga.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai rumus invers Bab 9 Subbab B dan melengkapi kelompok dasar Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
+<p>Subbab ini memakai rumus invers Bab 9 Subbab B dan melengkapi kelompok dasar Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyalin turunan arctan untuk arccot tanpa memeriksa tanda menurut konvensi cabang yang dipakai.</p>
 </details>
@@ -1366,7 +1366,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang sifat sekan di kedua kuadran; sifat dari Buku 02 Bab 14 digunakan untuk menjelaskan nilai mutlak.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai hasil Subbab A dan menyiapkan perbandingan pada Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memakai hasil Subbab A dan menyiapkan perbandingan pada Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghilangkan nilai mutlak pada penyebut sehingga tanda turunan di x negatif menjadi keliru.</p>
 </details>
@@ -1416,7 +1416,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada domain; perilaku grafik dekat batas dibahas pada Bab 19.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini melengkapi A dan B serta menyiapkan pemeriksaan pada E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
+<p>Subbab ini melengkapi A dan B serta menyiapkan pemeriksaan pada E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai turunan arcsec di x = 0,5 tanpa memeriksa bahwa fungsinya tidak terdefinisi di sana.</p>
 </details>
@@ -1441,7 +1441,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penyatuan rumus; turunan invers trigonometri yang lebih rumit dibahas seperlunya pada Bab 12.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 11 dan menegaskan pentingnya nilai mutlak. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini menutup Bab 11 dan menegaskan pentingnya nilai mutlak. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Memakai satu rumus tanpa nilai mutlak pada kedua cabang sehingga tanda turunan untuk x negatif keliru.</p>
 </details>
@@ -1470,7 +1470,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang aturan rantai Buku 04 Bab 3; fokus pada penguraian lapisan yang memuat invers.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai konsep komposisi Buku 01 Bab 17 dan menjadi dasar Subbab B–E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6.</p>
+<p>Subbab ini memakai konsep komposisi Buku 01 Bab 17 dan menjadi dasar Subbab B–E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.6.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap lapisan dalam sama dengan lapisan luar sehingga komposisi berlapis hanya diturunkan sekali.</p>
 </details>
@@ -1545,7 +1545,7 @@
 <h4>Batas Cakupan</h4>
 <p>Gunakan satu titik uji per penggal; tanda di seluruh penggal ditentukan oleh tanda faktor, seperti pada Buku 06 Bab 2.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai penetapan domain Buku 01 Bab 12 dan membentuk kebiasaan kerja Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
+<p>Subbab ini memakai penetapan domain Buku 01 Bab 12 dan membentuk kebiasaan kerja Bab 18. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan turunan tanpa domain sehingga rumus digunakan di luar selang yang sah.</p>
 </details>
@@ -1624,7 +1624,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menggunakan rumus turunan fungsi invers yang telah dibuktikan pada Bab 9 tanpa menurunkannya kembali.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai rumus invers Bab 9 Subbab B dan menjadi bahan tafsiran pada Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memakai rumus invers Bab 9 Subbab B dan menjadi bahan tafsiran pada Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan memakai kemiringan fungsi asal; kemiringan invers adalah kebalikannya jika turunan asal tidak nol.</p>
 </details>
@@ -1674,7 +1674,7 @@
 <h4>Batas Cakupan</h4>
 <p>Membahas penyempitan selang sederhana; Newton untuk ketelitian tinggi telah dibahas pada Buku 05 Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai pemeriksaan tanda Subbab A dan menjadi bahan verifikasi Bab 21. Sumber: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §2.1; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.9.</p>
+<p>Subbab ini memakai pemeriksaan tanda Subbab A dan menjadi bahan verifikasi Bab 21. Sumber: Burden, Faires, dan Burden, <em>Numerical Analysis</em> 10e, Cengage (2016), §2.1; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Taksiran dengan banyak angka tanpa selang pendukung tidak menunjukkan ketelitiannya.</p>
 </details>
@@ -1767,14 +1767,14 @@
 <ul>
 <li>Bentuk lintasan seperti x² + 4y² = 16 atau x² − y² = 4</li>
 <li>Penentuan kemiringan dan arah gerak di satu titik</li>
-<li>Contoh lintasan elips di titik (2, √3)</li>
+<li>Contoh lintasan hiperbola di titik (3, √5)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Lintasan implisit adalah kurva yang dilalui partikel dan dinyatakan sebagai persamaan yang mengikat kedua koordinat. Garis singgungnya menunjukkan arah gerak sesaat di satu titik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Pertama hitung dy/dx secara implisit, lalu tentukan nilainya di titik yang dibahas, kemudian tuliskan garis singgungnya, misalnya x² + 4y² = 16 memberi y′ = −x/(4y).</p>
+<p>Pertama hitung dy/dx secara implisit, lalu tentukan nilainya di titik yang dibahas, kemudian tuliskan garis singgungnya, misalnya x² − y² = 4 memberi y′ = x/y.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x² + 4y² = 16 di titik (2, √3) kemiringannya −1/(2√3) ≈ −0,2887, sehingga garis singgungnya y − √3 = −0,2887(x − 2). Latihan: tentukan garis singgung x² − y² = 4 di titik (3, √5).</p>
+<p>Contoh: pada x² − y² = 4 di titik (3, √5) kemiringannya 3/√5 ≈ 1,3416, sehingga garis singgungnya y − √5 = 1,3416(x − 3). Latihan: tentukan garis singgung x² + 4y² = 20 di titik (2, 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kecepatan dan percepatan terhadap waktu; persamaan hanya mengikat kedua koordinat.</p>
 <h4>Keterkaitan</h4>
@@ -1953,7 +1953,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk y² = x³, cabang y = ±x^{3/2} (x ≥ 0) memiliki y″ = ±3/(4√x) untuk x &gt; 0: cabang atas cekung ke atas dan cabang bawah cekung ke bawah. Di titik asal, turunan kedua tidak terdefinisi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada y² = x³, titik asal singular berbentuk cusp. Untuk x &gt; 0, cabang atas cekung ke atas dan cabang bawah cekung ke bawah; jadi keduanya tidak melengkung dengan kecekungan yang sama. Latihan: kurva y² = x²(1 − x) memiliki titik asal singular; tentukan kecekungan masing-masing cabang pada 0 &lt; x &lt; 1.</p>
+<p>Pada y² = x³, titik asal singular berbentuk puncak tajam. Untuk x &gt; 0, cabang atas cekung ke atas dan cabang bawah cekung ke bawah; misalnya di x = 4 (y = ±8) diperoleh y″ = ±3/(4√4) = ±3/8 sehingga arah lengkung keduanya berlawanan. Latihan: kurva y² = x²(1 − x) memiliki titik asal singular; tentukan kecekungan masing-masing cabang pada 0 &lt; x &lt; 1.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokus pada pemeriksaan bentuk; klasifikasi titik singular telah dibahas pada Bab 6.</p>
 <h4>Keterkaitan</h4>
@@ -2032,7 +2032,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama hitung dengan penurunan langsung, lalu hitung dengan rumus Fx dan Fy, kemudian bandingkan bentuknya, misalnya x²y + y³ = 8 memberi −2xy/(x² + 3y²) pada kedua cara.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada x²y + y³ = 8 penurunan langsung dan rumus turunan parsial sama-sama memberi −2xy/(x² + 3y²). Latihan: bandingkan kedua cara pada x² + xy = 6.</p>
+<p>Contoh: pada x²y + y³ = 8 penurunan langsung dan rumus turunan parsial sama-sama memberi −2xy/(x² + 3y²), dan di titik (0, 2) keduanya memberi nilai 0 (serta −4/13 di (1, 2) untuk x²y + y³ = 10). Latihan: bandingkan kedua cara pada x² + xy = 6.</p>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan dilakukan setelah penyederhanaan; bentuk yang belum disederhanakan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
@@ -2115,7 +2115,7 @@
 <h4>Batas Cakupan</h4>
 <p>Identitas yang ruasnya tidak terturunkan pada sebagian domain diperiksa per penggal seperti pada Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Memakai turunan Bab 10 dan menjadi pola bagi Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
+<p>Memakai turunan Bab 10 dan menjadi pola bagi Subbab B sampai E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan dua bentuk sama hanya karena turunannya sama, tanpa menentukan kemungkinan selisih konstanta.</p>
 </details>
@@ -2269,7 +2269,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terbatas pada cabang utama; cabang lain boleh digunakan jika dinyatakan.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai cabang utama Bab 8 dan menjadi butir kedua daftar periksa Subbab E. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.4; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memakai cabang utama Bab 8 dan menjadi butir kedua daftar periksa Subbab E. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §1.4; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih nilai invers dari kuadran yang salah sehingga hasilnya menyimpang.</p>
 </details>
@@ -2398,7 +2398,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fokus pada penetapan perilaku; penggambaran grafik mengikuti kaidah Buku 06.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan Bab 9 Subbab D, lalu menjadi bahan pemeriksaan Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6.</p>
+<p>Subbab ini memakai Subbab A dan Bab 9 Subbab D, lalu menjadi bahan pemeriksaan Subbab D. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan invers tidak terdefinisi di titik ujung hanya karena turunannya tak berhingga.</p>
 </details>
