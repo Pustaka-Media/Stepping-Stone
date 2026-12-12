@@ -700,7 +700,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Penambahan 1 sisi: O(V) dengan DFS jalur u–v (atau O(log V) dengan Link-Cut Tree). Penghapusan 1 sisi MST: O(E) pemindaian cut atau O(log^2 V) offline.</p>
 <h4>Contoh &amp; latihan</h4><p>MST saat ini memuat jalur 1–2(5)–3(7)–4(4). Sisi baru (1, 4) berbobot 6 masuk. Siklus {1–2–3–4–1} memiliki sisi terberat (2,3) berbobot 7 &gt; 6. Hapus (2,3) dan masukkan (1,4): total bobot turun 7 - 6 = 1! Latihan: Apa yang terjadi jika sisi baru (1,4) berbobot 8?</p>
 <h4>Batas Cakupan</h4><p>Fokus: konsep pembaruan inkremental 1-sisi; struktur data Link-Cut Tree dinamis penuh berada di luar cakupan buku.</p>
-<h4>Keterkaitan</h4><p>Menjembatani teori Cut/Cycle Property dari Buku 09 dengan praktik implementasi DSU dan offline dynamic connectivity di Bab 16.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §21.1; Kleinberg & Tardos, Algorithm Design (2005) §4.5.</p>
+<h4>Keterkaitan</h4><p>Menjembatani teori Cut/Cycle Property dari Buku 09 dengan praktik implementasi DSU dan offline dynamic connectivity di Bab 16.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §21.1; Kleinberg & Tardos, Algorithm Design (2006) §4.5.</p>
 <h4>Kesalahan umum</h4><p>Membangun ulang Kruskal O(E log E) di setiap kueri penambahan sisi ketika hanya satu sisi yang berubah.</p>
 </details>
 </details>
@@ -728,7 +728,7 @@
 <h4>Poin bahasan</h4><ul><li>Mulai dari simpul awal, telusuri sisi keluar yang belum dipakai hingga buntu (karena in = out atau genap, kebuntuan hanya terjadi di awal/akhir).</li><li>Saat simpul u tidak punya sisi tersisa, pop u dari stack dan masukkan ke daftar hasil (post-order).</li><li>Balik daftar hasil di akhir; untuk graf tak-berarah gunakan penanda id sisi used_edge[id] dan pointer indeks adj agar total waktu O(V + E).</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Algoritma Hierholzer adalah prosedur O(V + E) yang menggabungkan sub-sirkuit secara otomatis lewat penumpukan stack.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kompleksitas: O(V + E) dengan pointer maju ptr[u] pada daftar ketetanggaan (tanpa menghapus elemen di tengah list).</p>
-<h4>Contoh &amp; latihan</h4><p>Graf berarah: 1→2, 2→3, 3→1, 2→4, 4→2. Stack mulai [1]: maju 1→2→3→1 (buntu di 1) → pop 1 ke hasil [1]. Kembali ke 3 (buntu) → pop 3 → hasil [1, 3]. Kembali ke 2, masih ada 2→4→2! Maju ke 4→2 (buntu di 2) → pop 2, 4, 2, 1 → hasil [1, 3, 2, 4, 2, 1]. Terakhir balik hasil → [1, 2, 4, 2, 3, 1] (atau mulai pop dari stack: 1→2→4→2→3→1). Semua 5 sisi terpakai tepat sekali! Latihan: Mengapa kita tidak boleh mengambil jembatan sebelum jalan lain habis (ide algoritma Fleury)?</p>
+<h4>Contoh &amp; latihan</h4><p>Graf berarah: 1→2, 2→3, 3→1, 2→4, 4→2. Stack mulai [1]: maju 1→2→3→1 (buntu di 1) → pop 1 ke hasil [1]. Kembali ke 3 (buntu) → pop 3 → hasil [1, 3]. Kembali ke 2, masih ada 2→4→2! Maju ke 4→2 (buntu di 2) → pop 2, 4, 2, 1 → hasil [1, 3, 2, 4, 2, 1]. Terakhir balik hasil → [1, 2, 4, 2, 3, 1] (urutan lintasan maju sirkuit: 1→2→4→2→3→1). Semua 5 sisi terpakai tepat sekali! Latihan: Mengapa kita tidak boleh mengambil jembatan sebelum jalan lain habis (ide algoritma Fleury)?</p>
 <h4>Batas Cakupan</h4><p>Fokus: implementasi Hierholzer berbasis stack dan edge ID; algoritma Fleury O(E^2) hanya disebut sebagai kontras historis.</p>
 <h4>Keterkaitan</h4><p>Mewujudkan kriteria 11.A menjadi konstruksi nyata dan langsung dipakai pada Graf De Bruijn di 11.C. Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §19.1; Skiena, Algorithm Design Manual Ed. 3 (2020) §7.</p>
 <h4>Kesalahan umum</h4><p>Memakai DFS standar yang hanya menandai simpul visited[v] alih-alih sisi used_edge[e] sehingga simpul yang dilewati berkali-kali terblokir.</p>
@@ -786,7 +786,7 @@
 <h4>Rumus &amp; prosedur</h4><p>c_f(u, v) = c(u, v) - f(u, v) untuk sisi maju; c_f(v, u) = f(u, v) untuk sisi balik. Nilai aliran |f| = ∑_v f(s, v) - ∑_v f(v, s).</p>
 <h4>Contoh &amp; latihan</h4><p>Jika pipa u→v berkapasitas 10 telah dialiri 6 satuan, maka di graf residual G_f muncul sisi maju u→v berkapasitas sisa 10 - 6 = 4, dan sisi balik v→u berkapasitas 6. Jika jalur penambah berikutnya melewati v→u sebesar 2 satuan, aliran neto pada u→v berkurang menjadi 6 - 2 = 4 (tetap layak!). Latihan: Mengapa tanpa sisi balik kita tidak bisa menemukan aliran maksimum pada graf berlian 4 simpul?</p>
 <h4>Batas Cakupan</h4><p>Fokus: definisi flow network dan graf residual; algoritma pencari augmenting path dibahas di 12.B–12.E.</p>
-<h4>Keterkaitan</h4><p>Membuka tema aliran jaringan yang akan menjadi mesin utama di Bab 12 dan Bab 13. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.1; Kleinberg & Tardos, Algorithm Design (2005) §7.1.</p>
+<h4>Keterkaitan</h4><p>Membuka tema aliran jaringan yang akan menjadi mesin utama di Bab 12 dan Bab 13. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.1; Kleinberg & Tardos, Algorithm Design (2006) §7.1.</p>
 <h4>Kesalahan umum</h4><p>Lupa menambahkan sisi balik berkapasitas awal 0 saat membangun daftar ketetanggaan sehingga tidak ada cara membatalkan aliran yang salah arah.</p>
 </details>
 <details>
@@ -799,7 +799,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kompleksitas Ford-Fulkerson dengan kapasitas bulat: O(E · |f*|); pada kapasitas irasional, algoritma bisa tidak berhenti (konvergen ke batas sub-optimal).</p>
 <h4>Contoh &amp; latihan</h4><p>Graf berlian s→A (1000), s→B (1000), A→B (1), A→t (1000), B→t (1000). Jika DFS terus memilih zig-zag s→A→B→t (+1), lalu s→B→A→t (+1 lewat sisi balik B→A), dibutuhkan 2.000 iterasi untuk mencapai aliran 2.000! Jika kapasitas dinaikkan menjadi 10^9, Ford-Fulkerson DFS akan TLE. Latihan: Bagaimana teknik Capacity Scaling memperbaiki jumlah iterasi menjadi O(E log U)?</p>
 <h4>Batas Cakupan</h4><p>Fokus: mekanika augmenting path dan batas kasus buruk O(E|f*|); perbaikan via BFS dibahas di 12.C.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan motivasi lahirnya Edmonds-Karp (12.C) dan Dinic (12.E). Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.2; Kleinberg & Tardos, Algorithm Design (2005) §7.1 & §7.3.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan motivasi lahirnya Edmonds-Karp (12.C) dan Dinic (12.E). Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.2; Kleinberg & Tardos, Algorithm Design (2006) §7.1 & §7.3.</p>
 <h4>Kesalahan umum</h4><p>Memakai Ford-Fulkerson DFS polos pada graf berkapasitas besar (10^9) dan mengira waktunya polinomial terhadap V dan E.</p>
 </details>
 <details>
@@ -825,7 +825,7 @@
 <h4>Rumus &amp; prosedur</h4><p>|f*| = min_{(A, B)} c(A, B) = ∑_{u ∈ A*, v ∈ B*, (u, v) ∈ E} c(u, v).</p>
 <h4>Contoh &amp; latihan</h4><p>Graf 4 simpul dengan kapasitas s→A(3), s→B(2), A→B(1), A→t(2), B→t(4) mencapai aliran maksimum 5 (lewat s→A→t: 2, s→A→B→t: 1, s→B→t: 2). Pada G_f akhir, sisi s→A (sisa 0) dan s→B (sisa 0) sama-sama jenuh. Akibatnya BFS dari s hanya menjangkau A* = {s}, sedangkan B* = {A, B, t}; sisi min-cut adalah {s→A, s→B} dengan total kapasitas 3 + 2 = 5 (sama dengan max-flow!). Latihan: Apakah min-cut suatu jaringan selalu unik?</p>
 <h4>Batas Cakupan</h4><p>Fokus: Max-Flow Min-Cut dan ekstraksi sisi cut; penerapannya pada pemilihan proyek atau segmentasi citra disebut ringkas.</p>
-<h4>Keterkaitan</h4><p>Menyambung hasil konvergensi 12.C menuju aplikasi pemisahan himpunan dan pencocokan di Bab 13. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.2; Kleinberg & Tardos, Algorithm Design (2005) §7.2.</p>
+<h4>Keterkaitan</h4><p>Menyambung hasil konvergensi 12.C menuju aplikasi pemisahan himpunan dan pencocokan di Bab 13. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.2; Kleinberg & Tardos, Algorithm Design (2006) §7.2.</p>
 <h4>Kesalahan umum</h4><p>Memasukkan sisi yang mengarah dari B* kembali ke A* ke dalam penjumlahan kapasitas potongan, padahal definisi kapasitas cut hanya menghitung sisi dari A* ke B*.</p>
 </details>
 <details>
@@ -855,7 +855,7 @@
 <h4>Rumus &amp; prosedur</h4><p>|M*| = |f*| pada jaringan (s → L → R → t) berkapasitas satuan; diselesaikan Dinic dalam O(E √V).</p>
 <h4>Contoh &amp; latihan</h4><p>Misalkan pelamar L = {A, B} dan pekerjaan R = {1, 2} dengan sisi A–1, A–2, B–1. Pada jaringan aliran s→A(1), s→B(1), A→1(1), A→2(1), B→1(1), 1→t(1), 2→t(1): aliran 1 mengalir s→A→1→t, lalu augmenting path s→B→1→(balik 1→A)→A→2→t menghasilkan aliran total 2! Pasangan akhir: (B, 1) dan (A, 2). Latihan: Bagaimana memodifikasi model jika tiap pekerjaan boleh menerima hingga k pelamar?</p>
 <h4>Batas Cakupan</h4><p>Fokus: reduksi bipartit ke max-flow; pencocokan pada graf non-bipartit umum (Edmonds Blossom) di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Mengaplikasikan Dinic (Bab 12.E) dan menjadi dasar algoritma Kuhn/Hopcroft-Karp di 13.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.3; Kleinberg & Tardos, Algorithm Design (2005) §7.5.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan Dinic (Bab 12.E) dan menjadi dasar algoritma Kuhn/Hopcroft-Karp di 13.B. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §24.3; Kleinberg & Tardos, Algorithm Design (2006) §7.5.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan graf tak-berarah tanpa mengarahkan sisi dari L ke R atau lupa membuktikan sifat bipartit graf terlebih dahulu.</p>
 </details>
 <details>
@@ -881,7 +881,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pada graf bipartit: |MVC| = |M*| dan |Maximum Independent Set| = |V| - |M*|.</p>
 <h4>Contoh &amp; latihan</h4><p>Papan catur 3×3 memiliki benteng musuh di (1,1), (1,2), (2,2), (3,3). Baris {1,2,3} menjadi L dan kolom {1,2,3} menjadi R. Sisi ada di (1,1), (1,2), (2,2), (3,3) dengan matching maksimum berukuran 3: {(1,1), (2,2), (3,3)}. Menurut Teorema König, minimal dibutuhkan tepat 3 sapuan baris/kolom untuk membersihkan seluruh benteng! Untuk Teorema Hall, jika 3 pelamar hanya menyukai total 2 pekerjaan (|N(S)| = 2 &lt; 3), mustahil semua diterima. Latihan: Bagaimana menemukan Maximum Independent Set pada graf bipartit 100 simpul?</p>
 <h4>Batas Cakupan</h4><p>Fokus: König dan Hall pada graf bipartit; pada graf non-bipartit Minimum Vertex Cover adalah NP-Complete.</p>
-<h4>Keterkaitan</h4><p>Merupakan dualitas langsung dari Max-Flow Min-Cut (Bab 12.D) pada jaringan bipartit 13.A. Sumber: Kleinberg & Tardos, Algorithm Design (2005) §7.5; Laaksonen, Competitive Programmer's Handbook (2018) §20.2.</p>
+<h4>Keterkaitan</h4><p>Merupakan dualitas langsung dari Max-Flow Min-Cut (Bab 12.D) pada jaringan bipartit 13.A. Sumber: Kleinberg & Tardos, Algorithm Design (2006) §7.5; Laaksonen, Competitive Programmer's Handbook (2018) §20.2.</p>
 <h4>Kesalahan umum</h4><p>Mengambil satu simpul ujung sembarangan dari setiap sisi matching sebagai Vertex Cover—hal ini bisa gagal menutupi sisi non-matching yang menempel di ujung lainnya.</p>
 </details>
 <details>
@@ -894,7 +894,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Minimum Node-Disjoint Path Cover = |V| - |M*| (berkaitan dengan Teorema Dilworth: ukuran antichain maksimum = General Path Cover minimum).</p>
 <h4>Contoh &amp; latihan</h4><p>DAG 4 simpul dengan sisi 1→2, 1→3, 2→4, 3→4. Graf bipartit memiliki sisi 1_out→2_in, 1_out→3_in, 2_out→4_in, 3_out→4_in. Matching maksimum berukuran 2, misalnya {1_out→2_in, 2_out→4_in}. Maka Node-Disjoint Path Cover minimum butuh 4 - 2 = 2 lintasan: (1→2→4) dan (3). Pada General Path Cover, tetap butuh 2 lintasan karena 2 dan 3 tak saling menjangkau (antichain berukuran 2). Latihan: Mengapa reduksi ini tidak boleh diterapkan pada graf yang memiliki siklus berarah?</p>
 <h4>Batas Cakupan</h4><p>Fokus: reduksi Path Cover pada DAG; untuk graf berarah umum ber-siklus, masalah ini tergolong NP-Hard (mencakup Hamiltonian Path).</p>
-<h4>Keterkaitan</h4><p>Menghubungkan DAG (Bab 4 & 8.D), Transitive Closure (Bab 9.B), dan Bipartite Matching (13.A–13.B). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §20.3; Kleinberg & Tardos, Algorithm Design (2005) §7.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan DAG (Bab 4 & 8.D), Transitive Closure (Bab 9.B), dan Bipartite Matching (13.A–13.B). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §20.3; Kleinberg & Tardos, Algorithm Design (2006) §7.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan graf asli langsung pada General Path Cover tanpa Transitive Closure sehingga jalur yang harus melompati simpul terpakai gagal terhubung.</p>
 </details>
 <details>
@@ -907,7 +907,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kompleksitas Successive Shortest Path dengan Dijkstra + potensial: O(|f*| · (V + E) log V) atau O(F · E log V).</p>
 <h4>Contoh &amp; latihan</h4><p>Dua kurir (s→1, s→2 kapasitas 1 biaya 0) menuju dua gudang (A→t, B→t kapasitas 1 biaya 0) dengan biaya rute 1→A(5), 1→B(2), 2→A(1), 2→B(6). Iterasi 1 memilih lintasan termurah s→2→A→t berbiaya 1. Iterasi 2 memilih s→1→B→t berbiaya 2. Total max-flow = 2 dengan biaya minimum 1 + 2 = 3 (Assignment Problem!). Latihan: Apa yang terjadi jika graf residual awal mengandung siklus berbiaya negatif?</p>
 <h4>Batas Cakupan</h4><p>Fokus: Successive Shortest Path dengan potensial Johnson untuk MCMF; algoritma Cycle-Canceling dan Network Simplex di luar cakupan.</p>
-<h4>Keterkaitan</h4><p>Menyatukan Reweighting Johnson (Bab 9.D), Dijkstra (Bab 7.B), dan Graf Residual (Bab 12.A). Sumber: Kleinberg & Tardos, Algorithm Design (2005) §7.13; Laaksonen, Competitive Programmer's Handbook (2018) §20.</p>
+<h4>Keterkaitan</h4><p>Menyatukan Reweighting Johnson (Bab 9.D), Dijkstra (Bab 7.B), dan Graf Residual (Bab 12.A). Sumber: Kleinberg & Tardos, Algorithm Design (2006) §7.13; Laaksonen, Competitive Programmer's Handbook (2018) §20.</p>
 <h4>Kesalahan umum</h4><p>Memakai Dijkstra polos pada graf residual MCMF tanpa potensial Johnson sehingga sisi balik berbiaya negatif merusak kebenaran Dijkstra.</p>
 </details>
 </details>
@@ -1060,7 +1060,7 @@
 <h4>Poin bahasan</h4><ul><li>Setiap variabel x_i punya dua simpul: literal positif x_i dan negasi ¬x_i; setiap klausa (a ∨ b) diubah menjadi dua implikasi: (¬a → b) dan (¬b → a).</li><li>Formula 2-SAT terpenuhi jika dan hanya jika tidak ada variabel x_i yang berada dalam satu SCC yang sama dengan ¬x_i.</li><li>Jika terpenuhi, tetapkan x_i = True bila comp[x_i] muncul lebih akhir dalam urutan topologis SCC (Tarjan/Kosaraju) dibanding comp[¬x_i].</li></ul>
 <h4>Definisi &amp; notasi</h4><p>2-SAT (2-Satisfiability) adalah masalah menentukan penugasan nilai Boolean bagi konjungsi klausa-klausa disjungsi 2 literal.</p>
 <h4>Rumus &amp; prosedur</h4><p>(a ∨ b) ≡ (¬a ⇒ b) ∧ (¬b ⇒ a). Kompleksitas total via Tarjan/Kosaraju: O(V + M) untuk V variabel dan M klausa.</p>
-<h4>Contoh &amp; latihan</h4><p>Formula: (x1 ∨ x2) ∧ (¬x1 ∨ x2) ∧ (¬x2 ∨ ¬x1). Implikasi: ¬x1→x2, ¬x2→x1; x1→x2, ¬x2→¬x1; x2→¬x1, x1→¬x2. Dari implikasi kedua dan ketiga: x1→x2→¬x1 dan ¬x1→x2? Tidak ada jalur ¬x1→x1, tapi x1→¬x1! Cek ¬x2: ¬x2→x1→x2 (tidak kembali ke ¬x2). Jadi x1 dan ¬x1 berbeda SCC (comp[x1] sebelum comp[¬x1] → x1 = False!), dan x2 muncul setelah ¬x2 → x2 = True! Uji: (F∨T) ∧ (T∨T) ∧ (F∨T) = True. Latihan: Bagaimana menuliskan syarat 'tepat satu dari a dan b bernilai True' dalam 2-SAT?</p>
+<h4>Contoh &amp; latihan</h4><p>Formula: (x1 ∨ x2) ∧ (¬x1 ∨ x2) ∧ (¬x2 ∨ ¬x1). Implikasi: ¬x1→x2, ¬x2→x1; x1→x2, ¬x2→¬x1; x2→¬x1, x1→¬x2. Dari implikasi tersebut terbentuk dua SCC: {x1, ¬x2} (karena ¬x2→x1→¬x2) dan {x2, ¬x1} (karena ¬x1→x2→¬x1), dengan arah antar-SCC {x1, ¬x2} → {x2, ¬x1} (melalui x1→x2 dan ¬x2→¬x1, tanpa jalan balik). Karena x1 terpisah SCC dari ¬x1 serta x2 terpisah dari ¬x2 → formula SAT! Dengan urutan topologis comp[x1] &lt; comp[¬x1] dan comp[¬x2] &lt; comp[x2], diperoleh x1 = False dan x2 = True. Uji: (F∨T) ∧ (T∨T) ∧ (F∨T) = True. Latihan: Bagaimana menuliskan syarat 'tepat satu dari a dan b bernilai True' dalam 2-SAT?</p>
 <h4>Batas Cakupan</h4><p>Fokus: reduksi dan penetapan nilai 2-SAT; masalah 3-SAT termasuk NP-Complete dan tidak dapat diselesaikan dengan SCC.</p>
 <h4>Keterkaitan</h4><p>Menerapkan secara langsung algoritma SCC Kosaraju/Tarjan dari Bab 6 (6.B–6.C). Sumber: Laaksonen, Competitive Programmer's Handbook (2018) §17.2; Papadimitriou, Computational Complexity (1994) §9.</p>
 <h4>Kesalahan umum</h4><p>Terbalik aturan penetapan nilai (memilih True jika comp[x] lebih awal padahal urutan topologis mengarah dari False ke True agar implikasi False→True tidak dilanggar).</p>
@@ -1114,7 +1114,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Perubahan kecil kendala (misalnya k=2 ke k=3 pada k-Coloring/k-SAT, atau min ke max pada Cut/Path) memindahkan masalah dari P ke NP-Complete.</p>
 <h4>Contoh &amp; latihan</h4><p>Seorang insinyur diminta mencari jalur terpanjang tanpa mengulang simpul antar dua gudang. Jika graf berupa DAG (Bab 8.D), masalah selesai dalam O(V+E) via Topological Sort. Namun begitu ada satu siklus positif di graf jalan raya, masalah langsung berubah menjadi NP-Hard (reduksi dari Hamiltonian Path), sehingga untuk N = 500 ia harus memakai heuristik/aproksimasi atau membatasi diri ke DP Bitmask N ≤ 20 (Buku 10). Latihan: Mengapa Longest Path pada DAG polinomial sedangkan pada graf umum NP-Hard?</p>
 <h4>Batas Cakupan</h4><p>Fokus: pengenalan batas P vs NP-Complete pada graf; bukti reduksi formal NP-Completeness dibahas di Buku 10.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 16 dengan menjembatani seluruh algoritma polinomial Buku 11 kembali ke ranah eksponensial Buku 10. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §34; Kleinberg & Tardos, Algorithm Design (2005) §8.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 16 dengan menjembatani seluruh algoritma polinomial Buku 11 kembali ke ranah eksponensial Buku 10. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §34; Kleinberg & Tardos, Algorithm Design (2006) §8.</p>
 <h4>Kesalahan umum</h4><p>Mencoba membalik tanda bobot menjadi negatif lalu menjalankan Dijkstra/Bellman-Ford untuk mencari Longest Simple Path pada graf yang memiliki siklus.</p>
 </details>
 </details>
@@ -1213,7 +1213,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Sinyal reduksi Max-Flow/Min-Cut: pembagian dua himpunan (A, B) dengan biaya penalti antar elemen, atau kendala kapasitas/ketergantungan biner.</p>
 <h4>Contoh &amp; latihan</h4><p>Sebuah perusahaan ingin memilih proyek yang memberi laba, tetapi beberapa proyek mensyaratkan proyek prasyarat lain yang berbiaya. Alih-alih mencoba 2^N kombinasi (Buku 10), masalah Project Selection ini langsung direduksi menjadi Min-Cut (Bab 12.D) dan diselesaikan dalam milidetik oleh Dinic! Sementara jika diminta menjamin jaringan tetap terhubung bila 1 kabel putus, kita langsung memanggil Tarjan Bridge Finding (Bab 5.B). Latihan: Kapan sebuah persoalan pencocokan jadwal memilih Kuhn dibanding MCMF?</p>
 <h4>Batas Cakupan</h4><p>Fokus: pemetaan masalah ke algoritma polinomial Buku 11; masalah NP-Complete dikembalikan ke Buku 10.</p>
-<h4>Keterkaitan</h4><p>Menyintesis Bab 3, 5, 6, 10, 11, 12, dan 13 menuju tabel kompleksitas di 18.C. Sumber: Kleinberg & Tardos, Algorithm Design (2005) §7; Skiena, Algorithm Design Manual Ed. 3 (2020) §7–§8.</p>
+<h4>Keterkaitan</h4><p>Menyintesis Bab 3, 5, 6, 10, 11, 12, dan 13 menuju tabel kompleksitas di 18.C. Sumber: Kleinberg & Tardos, Algorithm Design (2006) §7; Skiena, Algorithm Design Manual Ed. 3 (2020) §7–§8.</p>
 <h4>Kesalahan umum</h4><p>Mencoba menyelesaikan masalah Min-Cut/Project Selection dengan algoritma rakus lokal padahal hanya Max-Flow Min-Cut yang menjamin keoptimalan global.</p>
 </details>
 <details>
@@ -1239,7 +1239,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Paradigma → Wujud Graf: D&C → Rollback DSU; DP → Bellman-Ford/FW/Tree DP; Greedy → Dijkstra/Kruskal/Prim; NP-Complete → Hamiltonian/3-SAT.</p>
 <h4>Contoh &amp; latihan</h4><p>Sebuah masalah optimasi jaringan kota sering menuntut gabungan lintas buku: kurangi ukuran peta dengan SCC (Buku 11 Bab 6) membentuk DAG, cari jarak antar gerbang dengan Floyd-Warshall (DP Buku 08 + Bab 9), lalu pilih subset gerbang optimal berukuran K ≤ 15 dengan DP Bitmask / Branch-and-Bound (Buku 10). Latihan: Sebutkan dua paradigma dari Buku 06–10 yang berpadu di dalam algoritma Johnson (Bab 9.D)!</p>
 <h4>Batas Cakupan</h4><p>Fokus: integrasi konseptual Buku 06–11 sebagai penutup rumpun Desain dan Analisis Algoritma.</p>
-<h4>Keterkaitan</h4><p>Menyatukan keseluruhan seri Buku 06–11 sekaligus menyiapkan transisi ke rumpun berikutnya di 18.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §1–§24; Kleinberg & Tardos, Algorithm Design (2005) §1–§8.</p>
+<h4>Keterkaitan</h4><p>Menyatukan keseluruhan seri Buku 06–11 sekaligus menyiapkan transisi ke rumpun berikutnya di 18.E. Sumber: Cormen dkk., Intro. Algorithms Ed. 4 (2022) §1–§24; Kleinberg & Tardos, Algorithm Design (2006) §1–§8.</p>
 <h4>Kesalahan umum</h4><p>Memandang algoritma graf sebagai hafalan resep terpisah alih-alih perwujudan paradigma DP, Greedy, dan D&C pada struktur relasi (V, E).</p>
 </details>
 <details>
