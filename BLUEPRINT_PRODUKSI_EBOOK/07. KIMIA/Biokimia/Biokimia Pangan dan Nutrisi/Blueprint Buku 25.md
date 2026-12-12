@@ -177,15 +177,15 @@
 </details>
 <details>
 <summary><h3>D. Perhitungan Bilangan Asam (AV) dan %FFA serta Dampaknya terhadap Titik Asap</h3></summary>
-<p><strong>Catatan:</strong> Menghubungkan parameter laboratorium AV dan %FFA dengan standar perdagangan minyak dan penurunan kualitas penggorengan.</p>
+<p><strong>Catatan:</strong> Menghubungkan satuan mutu industri (AV vs %FFA berbasis bobot molekul komoditas) terhadap penurunan titik asap minyak goreng.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung Bilangan Asam (mg KOH/g) dan mengonversinya menjadi %FFA berbasis asam oleat, palmitat, atau laurat.</p>
-<h4>Poin bahasan</h4><p>Bilangan Asam (Acid Value / AV) adalah jumlah mg KOH yang diperlukan untuk menetralkan asam lemak bebas dalam 1 g minyak; %FFA dinyatakan terhadap bobot molekul asam lemak dominan (oleat M = 282,46 untuk minyak kedelai/kanola/zaitun; palmitat M = 256,42 untuk sawit; laurat M = 200,32 untuk kelapa/inti sawit); kenaikan %FFA menurunkan titik asap (smoke point) secara tajam karena FFA jauh lebih volatil daripada TAG. Sumber: Nielsen (2017), Food Analysis, Ed. 5, Bab 23 (§23.3.3, hlm. 414–415); Belitz et al. (2009), Food Chemistry, Ed. 4, Springer, Bab 14 (§14.5.2, hlm. 667–669).</p>
-<h4>Definisi &amp; notasi</h4><p>AV (mg KOH/g) = (V_titrasi (mL) × N_KOH × 56,11) / m_sampel (g); %FFA_oleat = AV / 1,99; %FFA_palmitat = AV / 2,19; %FFA_laurat = AV / 2,80.</p>
-<h4>Rumus &amp; prosedur</h4><p>1) Timbang m_sampel minyak (5–10 g) ke dalam etanol panas netral dengan indikator fenolftalein. 2) Titrasi dengan KOH/NaOH standar 0,100 N hingga merah muda bertahan 30 detik. 3) Hitung AV lalu konversi ke %FFA sesuai komoditas.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Titrasi 10,00 g minyak kedelai membutuhkan 4,20 mL larutan KOH 0,100 N (dikoreksi blanko). Maka AV = (4,20 × 0,100 × 56,11) / 10,00 = 2,357 mg KOH/g, dan %FFA (sebagai asam oleat) = 2,357 / 1,99 = 1,18% (melebihi batas minyak RBD segar maksimal 0,05–0,10%). Latihan: Jika sampel tersebut adalah minyak kelapa sawit (basis palmitat, faktor konversi 2,19), berapakah nilai %FFA-nya?</p>
-<h4>Batas Cakupan</h4><p>Titik asap dan pembentukan akrolein pada minyak goreng bekas dibahas pada Bab 8D.</p>
-<h4>Keterkaitan</h4><p>Ditutup dengan strategi pencegahan dan netralisasi industri pada Subbab 3E.</p>
+<h4>Tujuan</h4><p>Mengonversi nilai Bilangan Asam (AV) ke %FFA menurut asam lemak dominan komoditas dan memprediksi penurunan titik asap minyak.</p>
+<h4>Poin bahasan</h4><p>Meskipun keduanya mengukur hasil hidrolisis, Bilangan Asam (AV, mg KOH/g minyak) bersifat universal, sedangkan %FFA bergantung pada berat molekul asam lemak rujukan komoditas: asam oleat (BM 282,46; faktor AV/%FFA = 1,99) untuk minyak nabati umum, asam palmitat (BM 256,42; faktor 2,19) untuk minyak sawit, dan asam laurat (BM 200,32; faktor 2,80) untuk minyak kelapa/inti sawit. Kenaikan %FFA menurunkan titik asap (smoke point) minyak secara tajam karena tekanan uap asam lemak bebas jauh lebih tinggi daripada TAG utuh (minyak olahan segar ≤0,05% FFA bertitik asap ~230 °C anjlok di bawah 175 °C saat FFA mencapai ~1,0%). Sumber: Nielsen (2017), Food Analysis, Ed. 5, Bab 23 (§23.3.2, hlm. 413–414); Damodaran &amp; Parkin (2017), Fennema's Food Chemistry, Ed. 5, Bab 4 (§4.4.3, hlm. 225).</p>
+<h4>Definisi &amp; notasi</h4><p>AV = mg KOH/g; konversi: AV = %FFA × (56,11 / (BM_asam / 10)), yaitu AV ≈ 1,99 × %FFA_oleat, 2,19 × %FFA_palmitat, atau 2,80 × %FFA_laurat.</p>
+<h4>Rumus &amp; prosedur</h4><p>1) Tentukan asam lemak rujukan komoditas (oleat, palmitat, atau laurat). 2) Konversi antar-satuan memakai rasio BM KOH (56,11) terhadap BM asam lemak. 3) Evaluasi risiko penurunan titik asap di bawah suhu goreng 180 °C.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sertifikat mutu melaporkan Bilangan Asam CPO sebesar AV = 8,76 mg KOH/g. Karena rujukan sawit adalah asam palmitat (faktor konversi 2,19), kadar %FFA_palmitat ialah 8,76 / 2,19 = 4,00%. Sebaliknya, jika minyak kelapa murni memiliki %FFA_laurat = 0,25%, nilai AV-nya adalah 0,25 × 2,80 = 0,70 mg KOH/g. Latihan: Jika suatu minyak goreng kanola segar (0,04% FFA, titik asap 235 °C) mengalami penurunan titik asap sekitar 55 °C per kenaikan 1,0% FFA, berapakah perkiraan titik asapnya saat kadar %FFA mencapai 0,90%?</p>
+<h4>Batas Cakupan</h4><p>Fokus pada konversi satuan AV–%FFA dan korelasi titik asap; prosedur laboratorium titrasi etanol panas AOCS Cd 3d-63 dibahas lengkap di Bab 13A.</p>
+<h4>Keterkaitan</h4><p>Menyediakan dasar interpretasi mutu lipolisis menuju pengendalian industri di Bab 3E.</p>
 </details>
 <details>
 <summary><h3>E. Pengendalian Ketengikan Hidrolitik: Blansing, UHT, dan Netralisasi Alkali Industri</h3></summary>
@@ -197,7 +197,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur %FFA minyak mentah (CPO/minyak kedelai). 2) Hitung massa FFA total dan konversi ke mol menggunakan M_FA komoditas. 3) Kalikan mol dengan 40,00 g/mol dan tambahkan 10% excess untuk mengompensasi variasi reaktor.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak 1.000 kg minyak sawit mentah (CPO) mengandung 4,00% FFA (sebagai palmitat, M = 256,42 g/mol), atau 40,0 kg FFA (= 40.000 / 256,42 = 156,0 mol). Kebutuhan NaOH murni stoikiometris = 156,0 × 40,00 = 6.240 g = 6,24 kg. Dengan kelebihan industri 10%, ditimbang 6,24 × 1,10 = 6,86 kg NaOH murni. Latihan: Mengapa netralisasi minyak dengan %FFA di atas 5% secara kimiawi sering digantikan oleh pemurnian fisik (physical refining) menggunakan distilasi uap?</p>
 <h4>Batas Cakupan</h4><p>Pembentukan kontaminan proses 3-MCPD dan ester glisidil saat deodorisasi dibahas di Bab 17A.</p>
-<h4>Keterkaitan</h4><p>Tutup modul ketengikan hidrolitik dan memasuki mekanisme autooksidasi radikal bebas di Bab 4.</p>
+<h4>Keterkaitan</h4><p>Tutup modul ketengikan hidrolitik.</p>
 </details>
 </details>
 
@@ -300,7 +300,7 @@
 <p><strong>Catatan:</strong> Membandingkan ketergantungan laju oksigen singlet terhadap jumlah ikatan rangkap dibanding autooksidasi radikal bebas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung perbandingan laju reaksi fotooksidasi terhadap autooksidasi pada asam oleat, linoleat, dan linolenat.</p>
-<h4>Poin bahasan</h4><p>Berbeda dari autooksidasi ³O₂ yang sangat bergantung pada energi C–H bis-alilik (laju relatif C18:1 : C18:2 : C18:3 sekitar 1 : 40 : 80), fotooksidasi ¹O₂ menyerang langsung ikatan rangkap kaya elektron dengan perbedaan jauh lebih landai (sekitar 1 : 1,7 : 2,3). Akibatnya, asam oleat bereaksi hingga 30.000 kali lebih cepat dengan ¹O₂ dibanding ³O₂, dan minyak tinggi oleat tetap rentan tengik di bawah cahaya bila terdapat fotosensitizer; karotenoid mampu memutus jalur ini dengan meredam energi eksitasi ¹O₂ sebelum menyerang C=C. Sumber: Frankel (2005), Lipid Oxidation, Ed. 2, Bab 3 (hlm. 55–62); Damodaran &amp; Parkin (2017), Fennema's Food Chemistry, Ed. 5, Bab 4 (§4.4.1.1, hlm. 200–203).</p>
+<h4>Poin bahasan</h4><p>Berbeda dari autooksidasi ³O₂ yang sangat bergantung pada energi C–H bis-alilik (laju relatif C18:1 : C18:2 : C18:3 sekitar 1 : 12 : 25 hingga 1 : 40 : 80 bergantung pada suhu dan metode pengukuran), fotooksidasi ¹O₂ menyerang langsung ikatan rangkap kaya elektron dengan perbedaan jauh lebih landai (sekitar 1 : 1,7 : 2,3). Akibatnya, asam oleat bereaksi hingga 30.000 kali lebih cepat dengan ¹O₂ dibanding ³O₂, dan minyak tinggi oleat tetap rentan tengik di bawah cahaya bila terdapat fotosensitizer; karotenoid mampu memutus jalur ini dengan meredam energi eksitasi ¹O₂ sebelum menyerang C=C. Sumber: Frankel (2005), Lipid Oxidation, Ed. 2, Bab 3 (hlm. 55–62); Damodaran &amp; Parkin (2017), Fennema's Food Chemistry, Ed. 5, Bab 4 (§4.4.1.1, hlm. 200–203).</p>
 <h4>Definisi &amp; notasi</h4><p>Konstanta laju reaksi kimiawi ¹O₂ (k_r): oleat ~0,7 × 10⁵ M⁻¹s⁻¹, linoleat ~1,3 × 10⁵ M⁻¹s⁻¹, linolenat ~1,9 × 10⁵ M⁻¹s⁻¹.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Hitung rasio laju relatif berdasarkan komposisi %MUFA dan %PUFA minyak. 2) Bandingkan waktu induksi minyak dalam gelap vs di bawah cahaya untuk menilai dominasi jalur ¹O₂. 3) Evaluasi kecukupan pigmen pelindung alami.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak zaitun kaya oleat (75% C18:1, 10% C18:2) dalam gelap sangat stabil, namun di bawah cahaya dengan klorofil, laju awal serapan ¹O₂ oleh fraksi oleat (0,75 × 0,7×10⁵ = 0,525×10⁵) lebih besar daripada kontribusi fraksi linoleat (0,10 × 1,3×10⁵ = 0,130×10⁵) — membuktikan fraksi oleat menjadi sasaran utama fotooksidasi. Latihan: Mengapa menukar minyak kedelai menjadi minyak tinggi oleat efektif di tempat gelap, namun tetap membutuhkan botol gelap di rak pajangan?</p>
@@ -395,7 +395,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur kadar besi total dan besi heme (ekstraksi aseton-HCl) sebelum dan sesudah perlakuan termal. 2) Hitung selisihnya sebagai peningkatan besi non-heme bebas. 3) Evaluasi kebutuhan kelator untuk mengikat fraksi non-heme bebas tersebut.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Model emulsi lipid mengandung 20 mg/kg total besi yang awalnya terdiri atas 18 mg/kg Fe_heme dan 2 mg/kg Fe_non-heme. Setelah pemanasan 75 °C, kadar Fe_heme turun menjadi 12 mg/kg sehingga Fe_non-heme melonjak ke 8 mg/kg; fraksi heme yang terlepas menjadi besi non-heme bebas ialah [(8 - 2) / 18] × 100% = 33,3%, memicu percepatan pemecahan LOOH di fase air. Latihan: Mengapa kelator seperti EDTA efektif menekan prooksidan besi non-heme tetapi tidak dapat mengikat inti besi pada mioglobin utuh?</p>
 <h4>Batas Cakupan</h4><p>Fokus pada kimia koordinasi porfirin dan rasio Fe heme/non-heme; mekanisme khusus Warmed-Over Flavor (WOF) pada daging masak dibahas di Bab 12D.</p>
-<h4>Keterkaitan</h4><p>Menutup modul faktor lingkungan Bab 6 dan mempersiapkan analisis dekomposisi hidroperoksida di Bab 7.</p>
+<h4>Keterkaitan</h4><p>Menutup modul faktor lingkungan Bab 6.</p>
 </details>
 </details>
 
@@ -413,7 +413,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi suhu dan keberadaan logam transisi pada matriks minyak. 2) Untuk dekomposisi orde satu pada suhu konstan: [LOOH]_t = [LOOH]_0 × exp(-k_d × t). 3) Hitung waktu paruh hidroperoksida t_1/2 = ln(2) / k_d = 0,693 / k_d.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada suhu 110 °C dalam minyak bunga matahari tanpa logam katalitik, k_d dekomposisi LOOH terukur 0,0462 jam⁻¹. Waktu paruh hidroperoksida ialah t_1/2 = 0,693 / 0,0462 = 15,0 jam. Bila [LOOH]_0 = 20 meq O₂/kg, setelah 30 jam tersisa 20 × exp(-0,0462 × 30) = 5,0 meq O₂/kg (sisanya telah pecah menjadi radikal LO• dan volatil). Latihan: Mengapa kurva Bilangan Peroksida (PV) berbentuk lonceng (naik lalu turun) selama penyimpanan jangka panjang?</p>
 <h4>Batas Cakupan</h4><p>Fokus pada homolisis O–O menjadi LO•; pemutusan rantai karbon lanjutan dibahas di subbab 7B.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan kinetika propagasi LOOH dari Bab 4–6 dan menjadi pintu masuk pembentukan volatil ketengikan.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan kinetika propagasi LOOH dari Bab 4–6.</p>
 </details>
 <details>
 <summary><h3>B. Pemutusan Beta (β-Scission) Radikal Alkoksil menjadi Aldehida, Keton, dan Hidrokarbon Volatil</h3></summary>
@@ -424,8 +424,8 @@
 <h4>Definisi &amp; notasi</h4><p>Pemutusan β kiri menghasilkan alkana/alkena atau aldehida C_n volatil; pemutusan β kanan menghasilkan senyawa okso-asam ester terikat TAG (core aldehyde).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Gambar posisi gugus -O• pada karbon hidroperoksida (misal C-9 atau C-13 pada C18:2, atau C-11 pada C18:1). 2) Putus ikatan C–C sebelah kiri (ke arah metil ω) atau sebelah kanan (ke arah ester Δ1). 3) Tentukan panjang rantai fragmen volatil dengan menghitung sisa karbon dari titik putus ke ujung metil.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Asam linoleat (18:2 Δ9,12) membentuk 13-LOOH. Pemutusan β antara C12 dan C13 melepaskan gugus radikal pentil (C5) di ujung ω yang setelah menangkap H• menjadi pentana, atau pemutusan β antara C13 dan C14 bersama penataan ulang menghasilkan heksanal (C6H12O, BM = 100,16 g/mol). Bila 1,0 mmol 13-LOOH terurai dengan rendemen heksanal 35%, dihasilkan 0,35 mmol × 100,16 mg/mmol = 35,06 mg heksanal. Latihan: Produk aldehida volatil utama apakah yang dihasilkan dari pemutusan β 9-hidroperoksilinoleat?</p>
-<h4>Batas Cakupan</h4><p>Membahas jalur β-scission primer menjadi aldehida dan hidrokarbon; metode analisis GC-MS dijelaskan di Bab 14.</p>
-<h4>Keterkaitan</h4><p>Menggunakan LO• dari 7A dan mendasari profil toksikologi MDA di 7C serta ambang sensorik di 7E.</p>
+<h4>Batas Cakupan</h4><p>Membahas jalur β-scission primer menjadi aldehida dan hidrokarbon.</p>
+<h4>Keterkaitan</h4><p>Menggunakan LO• dari 7A.</p>
 </details>
 <details>
 <summary><h3>C. Pembentukan Malondialdehida (MDA) dari PUFA dan Endoperoksida Siklik</h3></summary>
@@ -436,8 +436,8 @@
 <h4>Definisi &amp; notasi</h4><p>BM MDA = 72,06 g/mol (C₃H₄O₂); satuan pelaporan umum pada daging dan minyak ialah mg MDA/kg sampel.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Cek profil asam lemak sampel (minimal triena/PUFA n-3 atau arachidonat C20:4). 2) Hubungkan intensitas pembentukan MDA dengan jumlah gugus bis-alilik berurutan yang mampu membentuk endoperoksida 5-cincin. 3) Konversi mol MDA ke mg/kg: mg MDA/kg = (μmol MDA × 72,06 × 10⁻³) / massa_sampel(kg).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel fillet ikan makarel (10 g = 0,010 kg) mengandung 0,25 μmol MDA hasil dekomposisi endoperoksida DHA/EPA. Kadar MDA sampel ialah (0,25 × 72,06 × 10⁻³) / 0,010 = 1,80 mg MDA/kg. Karena melebihi ambang kesegaran umum ikan (1,0–1,5 mg MDA/kg), lot ikan menunjukkan oksidasi lanjut. Latihan: Mengapa minyak jagung tinggi linoleat (C18:2) memberikan respons MDA sangat rendah dibanding minyak rami (C18:3) pada tingkat PV yang sama?</p>
-<h4>Batas Cakupan</h4><p>Fokus pada jalur kimiawi pembentukan MDA; prosedur spektrofotometri pereaksi TBA dibahas di Bab 14C.</p>
-<h4>Keterkaitan</h4><p>Melengkapi jalur dekomposisi β-scission (7B) dan mempersiapkan pemahaman uji TBARS di Bab 14.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada jalur kimiawi pembentukan MDA.</p>
+<h4>Keterkaitan</h4><p>Melengkapi jalur dekomposisi β-scission (7B).</p>
 </details>
 <details>
 <summary><h3>D. Produk Oksidasi Kolesterol (COPs / Oxysterols) dan Fitosterol pada Pangan Hewani</h3></summary>
@@ -479,7 +479,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Catat suhu bak penggoreng, kadar air bahan (% b/b), dan luas permukaan kontak udara (rasio S/V). 2) Evaluasi laju penguapan air dan pembentukan busa permukaan. 3) Pantau kenaikan FFA dan TPM setiap siklus pemanasan 4–8 jam.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Penggoreng batch berkapasitas 100 kg minyak sawit mengolah 40 kg kentang segar berkadar air 78% per jam. Massa uap air yang dilepaskan ke dalam minyak panas mencapai 40 × 0,78 × 0,60 (asumsi 60% air menguap) = 18,72 kg uap air/jam, yang cukup untuk mengaduk intensif minyak dengan oksigen atmosfer dan mempercepat hidrolisis. Latihan: Mengapa suhu bak penggoreng yang dibiarkan menyala kosong (idling) tanpa bahan pangan justru sering merusak minyak lebih cepat daripada saat menggoreng?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas desain termodinamika mesin penggoreng industri.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan hidrolisis (Bab 3) dan oksidasi suhu tinggi (Bab 6D) ke dalam sistem penggorengan nyata.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan hidrolisis (Bab 3).</p>
 </details>
 <details>
 <summary><h3>B. Polimerisasi Termal dan Oksidatif: Pembentukan Dimer/Trimer Triasilgliserol (TGP)</h3></summary>
@@ -491,7 +491,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Larutkan sampel minyak dalam tetrahidrofuran (THF). 2) Pisahkan berdasarkan ukuran molekul menggunakan kolom HPSEC detektor indeks bias (RI). 3) Integrasikan puncak oligomer/dimer yang terelusi lebih awal dari puncak monomer TAG untuk memperoleh %TGP.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Kromatogram HPSEC minyak kanola setelah 36 jam penggorengan menunjukkan luas puncak polimer/oligomer = 42.000 unit, dimer = 98.000 unit, dan monomer TAG = 860.000 unit. Total luas puncak = 1.000.000 unit, sehingga %TGP = [(42.000 + 98.000) / 1.000.000] × 100% = 14,0%. Karena melebihi ambang mutu 12%, minyak wajib diganti. Latihan: Mengapa minyak tinggi linolenat (seperti minyak kedelai tak terhidrogenasi) membentuk polimer TGP lebih cepat dibanding olein sawit?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas analisis monomer siklik beracun secara klinis.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar fisikokimia kenaikan viskositas (8D) dan fraksi terbesar dalam Total Polar Materials (8C).</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar fisikokimia kenaikan viskositas (8D).</p>
 </details>
 <details>
 <summary><h3>C. Total Polar Materials (TPM) dan Senyawa Polar Terlarut sebagai Indikator Batas Buang</h3></summary>
@@ -502,8 +502,8 @@
 <h4>Definisi &amp; notasi</h4><p>%TPM = [(m_sampel - m_fraksi_nonpolar) / m_sampel] × 100%; minyak segar normal ~2–5% TPM; batas buang standar = 24–25% TPM.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Timbang tepat m_sampel (~2,5 g) minyak yang telah disaring dan dilarutkan dalam pelarut eluen non-polar. 2) Masukkan ke kolom silika gel (terkalibrasi kadar air 5%) dan elusi fraksi non-polar (TAG utuh) dengan 150 mL petroleum eter:dietil eter (87:13 v/v). 3) Uapkan pelarut eluat non-polar hingga bobot konstan (m_nonpolar), lalu hitung %TPM.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak 2,500 g minyak goreng restoran setelah 4 hari pemakaian diuji dengan kolom silika AOCS Cd 20-91 dan menghasilkan fraksi non-polar seberat 1,825 g. Kadar TPM ialah [(2,500 - 1,825) / 2,500] × 100% = (0,675 / 2,500) × 100% = 27,0%. Karena melebihi batas legal 25%, minyak dinyatakan kedaluwarsa dan harus dibuang. Latihan: Jika sensor dielektrik genggam membaca konstanta dielektrik setara 23,5% TPM pada minyak sawit, apakah minyak tersebut masih layak pakai menurut batas 25%?</p>
-<h4>Batas Cakupan</h4><p>Membahas kimia dan gravimetri TPM; kalibrasi elektronik sensor kapasitif portabel tidak dibahas rinci.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan FFA (Bab 3) dan TGP (Bab 8B) menjadi satu indeks kendali mutu terpadu untuk industri penggorengan.</p>
+<h4>Batas Cakupan</h4><p>Membahas kimia dan gravimetri TPM.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan FFA (Bab 3).</p>
 </details>
 <details>
 <summary><h3>D. Penurunan Titik Asap (Smoke Point), Pembentukan Akrolein dari Gliserol, dan Peningkatan Viskositas</h3></summary>
@@ -515,7 +515,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Panaskan minyak dalam cawan Cleveland Open Cup (AOCS Cc 9a-48) hingga kepulan asap tipis kontinu muncul sebagai Smoke Point (°C). 2) Ukur viskositas pada suhu standar (misal 40 °C atau 50 °C) dengan viskometer rotasional. 3) Korelasikan penurunan smoke point dengan kenaikan %FFA.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak kedelai olahan segar (0,05% FFA) memiliki titik asap 232 °C dan viskositas 28 mPa·s (50 °C). Setelah pemakaian berat hingga kadar FFA mencapai 1,20%, titik asap anjlok ke 168 °C (turun 64 °C, di bawah suhu goreng 180 °C sehingga berasap hebat) dan viskositas naik ke 76 mPa·s akibat 13% TGP, menyebabkan serapan minyak pada kentang goreng naik dari 9% menjadi 14%. Latihan: Hitung massa maksimum akrolein teoretis jika 9,21 g gliserol bebas (BM = 92,09 g/mol) terdehidrasi 10% menjadi akrolein.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme perpindahan panas dalam penggorengan.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan topik titik asap dari Bab 3D dalam konteks degradasi termal dan polimerisasi dari Bab 8B.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan topik titik asap dari Bab 3D dalam konteks degradasi termal.</p>
 </details>
 <details>
 <summary><h3>E. Manajemen Minyak Goreng Industri: Filtrasi Aktif, Penggantian Minyak (Turnover Rate), dan Aditif Antifoam (Polidimetilsiloksan)</h3></summary>
@@ -545,7 +545,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan IV awal minyak (misal kedelai IV = 130) dan IV target shortening (misal IV = 75). 2) Hitung ΔIV = IV_awal - IV_target. 3) Kendalikan tekanan H₂ dan suhu untuk mengatur rasio jenuh : isomer trans.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak kedelai (IV = 130) dihidrogenasi parsial hingga IV = 75 (ΔIV = 55). Untuk 10 ton minyak, kebutuhan hidrogen teoretis pada kondisi STP sekitar 10 × 55 × 0,89 ≈ 489,5 m³ H₂. Pada proses konvensional (190 °C, 1,5 atm H₂), lemak setengah padat (PHO) yang dihasilkan lazim mengandung 25–40% asam lemak trans. Latihan: Mengapa menaikkan tekanan gas H₂ dan menurunkan suhu reaksi mampu menekan pembentukan isomer trans selama hidrogenasi?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas desain reaktor autoclave bertekanan tinggi.</p>
-<h4>Keterkaitan</h4><p>Melanjutkan topik isomer geometri dari Bab 1C dan menjelaskan asal-usul Partially Hydrogenated Oils (PHO).</p>
+<h4>Keterkaitan</h4><p>Melanjutkan topik isomer geometri dari Bab 1C.</p>
 </details>
 <details>
 <summary><h3>B. Profil Isomer Trans Industri (Asam Elaidat 18:1 t9) vs Trans Ruminansia (Asam Vaksenat & CLA)</h3></summary>
@@ -569,7 +569,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur kadar TFA (% dari total asam lemak) dengan GC-FAME. 2) Jika produk memakai lemak susu, koreksi kontribusi rTFA berdasarkan rasio khas lemak susu. 3) Verifikasi apakah kadar iTFA dalam fraksi lemak produk tidak melebihi 2,0% dan bebas PHO.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Biskuit seberat 30 g per takaran saji mengandung 6,0 g lemak total (20% lemak). Jika lemak tersebut mengandung 6,0% iTFA, maka massa iTFA per sajian ialah 6,0 g × 0,06 = 0,36 g. Meski pada label FDA boleh ditulis '0 g trans fat' (karena kurang dari 0,5 g/saji), kadar iTFA dalam basis lemak adalah 6,0 g/100 g lemak — melanggar batas maksimal WHO/EU sebesar 2,0 g/100 g lemak sebanyak 3 kali lipat. Latihan: Berapa gram batas maksimum iTFA yang diizinkan WHO dalam 1 kg margarin dengan kadar lemak 80%?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas aspek hukum perdagangan internasional.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan urgensi teknis mengapa industri beralih ke teknologi pengganti PHO pada 9D dan 9E.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan urgensi teknis mengapa industri beralih ke teknologi pengganti PHO pada 9D.</p>
 </details>
 <details>
 <summary><h3>D. Teknologi Pengganti PHO I: Hidrogenasi Penuh (Full Hydrogenation) dan Interesterifikasi Kimiawi/Enzimatik</h3></summary>
@@ -581,19 +581,19 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Campurkan hardstock stearin terhidrogenasi penuh (fraksi massa f_S) dengan minyak cair (fraksi f_U = 1 - f_S). 2) Pada IE kimiawi acak, hitung proporsi teoretis TAG trisaturat SSS = (f_S)³ bila hardstock 100% jenuh. 3) Bandingkan SMP dan SFC sebelum vs sesudah IE.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Campuran 30% tristearin murni (S = 100%) dan 70% triolein (U = 100%) sebelum IE memiliki 30% SSS yang membuat titik leleh sangat tinggi (~65 °C, berpasir di mulut). Setelah interesterifikasi kimiawi acak, probabilitas terbentuknya TAG SSS turun menjadi (0,30)³ = 0,027 atau hanya 2,7%, sementara fraksi tengah SSU/SUS naik menjadi 3 × (0,30)² × 0,70 = 18,9% dan SUU/USU menjadi 3 × 0,30 × (0,70)² = 44,1%. Hasilnya adalah lemak plastis bebas trans dengan titik leleh turun ke ~35–38 °C. Latihan: Apa keunggulan nutrisi dan oksidatif IE enzimatik sn-1,3 dibanding IE kimiawi acak?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas rekayasa imobilisasi enzim industri.</p>
-<h4>Keterkaitan</h4><p>Mengaplikasikan konsep regiospesifik TAG (Bab 1D) dan SFC (Bab 2B) untuk solusi bebas trans.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan konsep regiospesifik TAG (Bab 1D).</p>
 </details>
 <details>
 <summary><h3>E. Teknologi Pengganti PHO II: Fraksinasi Minyak Sawit (Olein/Stearin), Pencampuran (Blending), dan Oleogel</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa perhitungan distribusi TAG binomial hasil interesterifikasi acak hardstock dan minyak cair.</p>
+<p><strong>Catatan:</strong> Menguji estimasi SFC campuran fraksi sawit–minyak cair (blending) dan konsep konsentrasi gelator kritis (CGC) oleogel bebas trans.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung estimasi nilai SFC campuran fraksi sawit–minyak cair (blending) dan menentukan konsentrasi kritis pembentuk gel (CGC) oleogel bebas trans.</p>
 <h4>Poin bahasan</h4><p>Minyak sawit secara alami memiliki keseimbangan ~50% asam lemak jenuh (terutama palmitat C16:0) dan ~50% tak jenuh, sehingga dapat dipisahkan melalui fraksinasi kering (kristalisasi terkontrol dan filtrasi membran) menjadi fraksi cair (palm olein, IV 56–60, TL ~19–24 °C) dan fraksi padat (palm stearin, IV 32–48, TL ~44–56 °C). Pencampuran (blending) palm stearin atau fraksi tengah sawit (PMF) dengan minyak cair menghasilkan shortening bebas trans, meski kristal β' palm stearin berisiko pasca-pengerasan (post-hardening) bila tidak diformulasi tepat. Sumber: Akoh (2017), Food Lipids, Ed. 4, Bab 9 &amp; 11 (Processing &amp; Interesterification); Damodaran &amp; Parkin (2017), Fennema's Food Chemistry, Ed. 5, Bab 4 (§4.3.2, hlm. 192–199).</p>
 <h4>Definisi &amp; notasi</h4><p>Rendemen fraksinasi kering = massa fraksi / massa CPO/RBDPO awal × 100%; konsentrasi gelator oleogel kritis (CGC) lazimnya 2–10% b/b.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan target SFC pada 20 °C dan 35 °C untuk aplikasi (margarin oles vs pastry). 2) Pilih fraksi sawit + minyak cair atau sistem oleogelator. 3) Evaluasi stabilitas oksidatif minyak cair terperangkap dalam oleogel.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menggantikan PHO shortening donat yang memerlukan SFC ~22% pada 20 °C dan kurang dari 3% pada 40 °C, formulator mencampur 35% palm stearin lunak (SFC_20°C = 58%) dengan 65% minyak bunga matahari tinggi oleat (SFC_20°C = 0%). Estimasi linier kasar SFC_20°C campuran adalah 0,35 × 58% + 0,65 × 0% = 20,3% (bebas trans, dengan penyesuaian kecil akibat efek pelarutan eutektik). Latihan: Mengapa oleogel berbasis lilin lebah (beeswax) 5% lebih rentan oksidasi saat penggorengan dibanding shortening berbasis palm stearin?</p>
-<h4>Batas Cakupan</h4><p>Membahas fraksinasi, blending, dan oleogel sebagai pengganti PHO; reologi kristalisasi lanjutan tetap merujuk Bab 2.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 9 dengan peta lengkap opsi pengganti PHO dan beralih ke strategi antioksidan di Bab 10.</p>
+<h4>Batas Cakupan</h4><p>Membahas fraksinasi, blending, dan oleogel sebagai pengganti PHO.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 9 dengan peta lengkap opsi pengganti PHO.</p>
 </details>
 </details>
 
@@ -610,8 +610,8 @@
 <h4>Definisi &amp; notasi</h4><p>Rasio efisiensi inhibisi = k_inh / k_p; BDE ikatan O–H fenolik efektif sekitar 75–82 kkal/mol (lebih rendah dari BDE C–H bis-alilik ~76–80 kkal/mol dengan faktor sterik).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan laju propagasi R_p = k_p[LOO•][LH] dengan laju inhibisi R_inh = k_inh[LOO•][AH]. 2) Untuk menghambat oksidasi efektif (R_inh minimal 10 × R_p), tentukan konsentrasi minimum [AH] minimal 10 × (k_p / k_inh) × [LH].</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Dalam minyak kedelai murni dengan konsentrasi gugus bis-alilik efektif [LH] ≈ 1,8 M, k_p = 62 M⁻¹s⁻¹, dan antioksidan fenolik memiliki k_inh = 3,1 × 10⁵ M⁻¹s⁻¹. Agar R_inh minimal 10 kali lebih cepat dari R_p, konsentrasi minimum [AH] yang diperlukan ialah 10 × (62 / 310.000) × 1,8 = 3,6 × 10⁻³ M (setara ~0,08% b/b untuk antioksidan dengan BM ~220 g/mol). Latihan: Mengapa penambahan antioksidan primer setelah minyak melewati periode induksi (PV sudah tinggi) jauh kurang efektif?</p>
-<h4>Batas Cakupan</h4><p>Fokus pada mekanisme kinetik pemutus rantai oleh fenol; enzim antioksidan seluler (SOD, katalase) tidak dibahas di sini.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan kinetika propagasi Bab 4 dengan klasifikasi senyawa sintetis (10B) dan alami (10C–10D).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada mekanisme kinetik pemutus rantai oleh fenol.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan kinetika propagasi Bab 4 dengan klasifikasi senyawa sintetis (10B).</p>
 </details>
 <details>
 <summary><h3>B. Antioksidan Sintetis Pangan: BHA, BHT, TBHQ, dan Propil Galat (PG) beserta Batas FDA 21 CFR</h3></summary>
@@ -623,7 +623,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan persentase kandungan lemak (%Lemak) pada produk akhir. 2) Hitung massa lemak dalam satu batch produksi: m_lemak = m_batch × (%Lemak / 100). 3) Hitung dosis maksimum legal: m_AO_maks = m_lemak × 0,0002 (200 ppm basis lemak).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah batch adonan biskuit seberat 500 kg mengandung 18% shortening (m_lemak = 500 × 0,18 = 90 kg lemak). Jika formulator menggunakan campuran TBHQ + BHA (rasio 1:1), total dosis legal maksimal berdasarkan 21 CFR 172.185 ialah 90 kg × 200 mg/kg = 18.000 mg = 18,0 g total antioksidan (yaitu 9,0 g TBHQ + 9,0 g BHA), yang setara hanya 36 ppm terhadap berat total biskuit. Latihan: Jika suatu minyak goreng curah sudah mengandung 150 ppm TBHQ dari pabrik, berapa ppm BHA maksimum yang masih boleh ditambahkan tanpa melanggar batas 200 ppm?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas toksikologi karsinogenesis hewan uji.</p>
-<h4>Keterkaitan</h4><p>Mengontraskan antioksidan sintetis dengan alternatif berlabel bersih (clean label) pada 10C dan 10D.</p>
+<h4>Keterkaitan</h4><p>Mengontraskan antioksidan sintetis dengan alternatif berlabel bersih (clean label) pada 10C.</p>
 </details>
 <details>
 <summary><h3>C. Tokoferol dan Tokotrienol (α-, β-, γ-, δ-): Aktivitas In Vitro vs In Vivo dan Efek Prooksidan Konsentrasi Tinggi</h3></summary>
@@ -635,7 +635,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur kadar tokoferol endogen (α, γ, δ) minyak baku dengan HPLC-FLD (AOCS Ce 8-89). 2) Hitung selisih menuju dosis optimal total 300–600 ppm. 3) Hindari penambahan α-tokoferol murni berlebih pada minyak kedelai/jagung yang sudah kaya γ/δ-tokoferol.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak kedelai RBD masih menyimpan tokoferol endogen 850 ppm (didominasi γ-tokoferol 550 ppm dan δ-tokoferol 220 ppm). Jika formulator menambahkan lagi 1.000 ppm α-tokoferol, total tokoferol menjadi 1.850 ppm dan periode induksi uji Rancimat 110 °C justru turun dari 9,2 jam menjadi 6,8 jam (efek prooksidan). Sebaliknya, pada lemak babi (lard) yang miskin tokoferol endogen (~20 ppm), penambahan 200 ppm campuran γ/δ-tokoferol meningkatkan stabilitas dari 2,1 jam menjadi 8,5 jam. Latihan: Mengapa δ-tokoferol dengan hanya satu gugus metil di cincin kromanol lebih kecil kecenderungannya menjadi prooksidan dibanding α-tokoferol (tiga gugus metil)?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas absorpsi usus dan metabolisme vitamin E.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan anomali dosis tokoferol dan menjadi alasan perlunya kombinasi regenerator seperti askorbil palmitat di Bab 11C.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan anomali dosis tokoferol.</p>
 </details>
 <details>
 <summary><h3>D. Polifenol Alami: Ekstrak Rosmarinus (Asam Karnosat/Karnosol) dan Katekin Teh Hijau</h3></summary>
@@ -646,8 +646,8 @@
 <h4>Definisi &amp; notasi</h4><p>Standarisasi ekstrak rosmarinus dinyatakan sebagai % total diterpen fenolik (asam karnosat + karnosol); batas EFSA/FDA bergantung pada matriks (umumnya 50–150 ppm basis diterpen aktif dalam lemak).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Periksa sertifikat analisis (COA) ekstrak rosmarinus untuk mengetahui kadar aktif asam karnosat + karnosol (% b/b). 2) Hitung massa ekstrak yang dibutuhkan agar setara dengan target ppm senyawa aktif dalam fase lemak. 3) Uji warna dan aroma bawaan (deodorized/decolorized extract untuk minyak netral).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Ekstrak rosmarinus komersial terstandarisasi mengandung 20% b/b total asam karnosat dan karnosol. Untuk memformulasikan dosis aktif 100 ppm ke dalam 250 kg minyak bunga matahari tinggi oleat, dibutuhkan massa senyawa aktif = 250 kg × 100 mg/kg = 25.000 mg = 25 g aktif, sehingga massa ekstrak komersial yang ditimbang adalah 25 g / 0,20 = 125 g ekstrak. Latihan: Mengapa ekstrak teh hijau kaya EGCG berkinerja sangat baik pada sosis emulsi daging namun mengendap dan kurang efektif pada minyak goreng curah murni?</p>
-<h4>Batas Cakupan</h4><p>Membahas kimiawi diterpen fenolik dan katekin sebagai antioksidan pangan; teknologi ekstraksi superkritis CO₂ tidak dibahas rinci.</p>
-<h4>Keterkaitan</h4><p>Memperluas portofolio antioksidan alami dari tokoferol (10C) dan mempersiapkan metrik kuantitatif efikasi pada 10E.</p>
+<h4>Batas Cakupan</h4><p>Membahas kimiawi diterpen fenolik dan katekin sebagai antioksidan pangan.</p>
+<h4>Keterkaitan</h4><p>Memperluas portofolio antioksidan alami dari tokoferol (10C).</p>
 </details>
 <details>
 <summary><h3>E. Parameter Efikasi Antioksidan: Faktor Proteksi (PF), Indeks Aktivitas Antioksidan (AAI), dan Volatilitas pada Suhu Penggorengan</h3></summary>
@@ -658,7 +658,7 @@
 <h4>Definisi &amp; notasi</h4><p>PF = IP_antioksidan / IP_kontrol; Persentase Inhibisi = [(IP_antioksidan - IP_kontrol) / IP_kontrol] × 100% = (PF - 1) × 100%.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur periode induksi (IP) minyak kontrol tanpa antioksidan dan minyak dengan antioksidan uji pada suhu yang sama (misal Rancimat 110 °C). 2) Hitung PF = IP_AO / IP_kontrol. 3) Evaluasi residu antioksidan pasca-pemanggangan/penggorengan dengan HPLC untuk menilai carry-through.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak kanola kontrol memiliki periode induksi Rancimat (110 °C) sebesar 5,4 jam. Penambahan 200 ppm TBHQ meningkatkan IP menjadi 16,2 jam, sedangkan penambahan 200 ppm BHT meningkatkan IP menjadi 7,0 jam. Maka PF_TBHQ = 16,2 / 5,4 = 3,00 (inhibisi +200%) dan PF_BHT = 7,0 / 5,4 = 1,30 (inhibisi +30%). Namun setelah 3 jam penggorengan 180 °C, residu TBHQ tersisa 45% sedangkan BHT tersisa kurang dari 10% akibat penguapan. Latihan: Jika suatu antioksidan menghasilkan IP_sampel = 4,6 jam pada kontrol IP = 5,4 jam, bagaimana kesimpulan Anda mengenai nilai PF-nya?</p>
-<h4>Batas Cakupan</h4><p>Membahas metrik kinetik PF/AAI dan volatilitas termal antioksidan; prosedur lengkap Rancimat dibahas di Bab 15A.</p>
+<h4>Batas Cakupan</h4><p>Membahas metrik kinetik PF/AAI dan volatilitas termal antioksidan.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 10 tentang antioksidan primer menuju perbandingan sinergisme dengan antioksidan sekunder di Bab 11.</p>
 </details>
 </details>
@@ -677,7 +677,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur konsentrasi total besi dan tembaga (mg/kg) dengan ICP-OES/AAS. 2) Hitung total mol logam = (mg Fe / 55,85) + (mg Cu / 63,55). 3) Tambahkan kelator minimal 2–5× ekuivalen molar total logam untuk menjamin seluruh ion terikat meski ada kompetisi Ca²⁺/Mg²⁺.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Suatu batch saus mayones (1.000 kg) mengandung kontaminasi jejak besi dari air dan bumbu sebesar 1,40 mg Fe/kg (0,025 mmol Fe/kg). Secara stoikiometri 1:1, dibutuhkan 0,025 mmol EDTA/kg × 372,24 mg/mmol = 9,33 mg Na₂EDTA/kg (9,33 ppm). Dalam praktik industri karena persaingan ion Ca²⁺ dari kuning telur, digunakan faktor keamanan ~5–7× (sekitar 60–75 ppm CaNa₂EDTA), masih di bawah batas legal 75 ppm untuk mayones. Latihan: Hitung dosis minimum Na₂EDTA·2H₂O (BM = 372,24 g/mol) untuk mengikat sempurna 0,80 mg/kg Cu²⁺ (BM = 63,55 g/mol) dalam saus emulsi dengan faktor keamanan molar 4×, dan jelaskan mengapa asam sitrat kalah efektif dibanding EDTA pada pH netral 7,0.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas kimia koordinasi anorganik umum.</p>
-<h4>Keterkaitan</h4><p>Menjawab masalah katalisis logam transisi dari Bab 6A dan mengawali peran antioksidan sekunder lain di 11B–11C.</p>
+<h4>Keterkaitan</h4><p>Menjawab masalah katalisis logam transisi dari Bab 6A.</p>
 </details>
 <details>
 <summary><h3>B. Peredam Oksigen Singlet (Karotenoid/Tokoferol) dan Pereduksi Hidroperoksida (Senyawa Sulfur/Fosfolipid)</h3></summary>
@@ -689,7 +689,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi apakah produk terpapar cahaya (butuhkan kombinasi β-karoten + tokoferol). 2) Untuk menurunkan akumulasi LOOH secara non-radikal, hitung dosis ekuivalen molar agen pereduksi sulfida (R₂S) terhadap target LOOH.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak mengandung hidroperoksida awal 4,0 meq O₂/kg (setara 2,0 mmol LOOH/kg). Untuk mereduksi 50% LOOH (1,0 mmol/kg) secara non-radikal menggunakan dilauril tiodipropionat (DLTDP, BM = 514,8 g/mol), dibutuhkan 1,0 mmol/kg × 514,8 mg/mmol = 514,8 mg/kg (~515 ppm, atau disesuaikan batas regulasi ~200 ppm pada aplikasi khusus). Latihan: Mengapa β-karoten tidak boleh ditambahkan sendirian tanpa tokoferol pada makanan panggang bersuhu tinggi?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas kinetika perbandingan laju fotooksidasi antar-asam lemak (dibahas di Bab 5C) maupun ekstraksi pigmen karotenoid.</p>
-<h4>Keterkaitan</h4><p>Melengkapi pencegahan fotooksidasi (Bab 5C) dan memperhalus kontrol dekomposisi LOOH menuju sinergisme primer–sekunder di Bab 11C.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pencegahan fotooksidasi (Bab 5C).</p>
 </details>
 <details>
 <summary><h3>C. Sinergisme Antioksidan Primer–Sekunder (Regenerasi Radikal Tokoferoksil oleh Asam Askorbat/Askorbil Palmitat)</h3></summary>
@@ -701,7 +701,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur periode induksi Rancimat kontrol (IP_0), antioksidan A tunggal (IP_A), B tunggal (IP_B), dan campuran A+B (IP_AB). 2) Hitung kenaikan masing-masing: ΔIP_A = IP_A - IP_0, ΔIP_B = IP_B - IP_0, ΔIP_AB = IP_AB - IP_0. 3) Hitung %Sinergisme.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada uji Rancimat 110 °C lemak babi kontrol (IP_0 = 2,0 jam), penambahan 200 ppm tokoferol memberi IP_A = 5,5 jam (ΔIP_A = 3,5 jam), sedangkan 200 ppm askorbil palmitat tunggal memberi IP_B = 3,0 jam (ΔIP_B = 1,0 jam). Ketika keduanya digabungkan (200 ppm tokoferol + 200 ppm AP), diperoleh IP_AB = 11,0 jam (ΔIP_AB = 9,0 jam). Maka %Sinergisme = [(9,0 - (3,5 + 1,0)) / (3,5 + 1,0)] × 100% = [(9,0 - 4,5) / 4,5] × 100% = +100% (efek sinergis kuat). Latihan: Mengapa askorbil palmitat lebih sering dipilih daripada asam askorbat murni untuk sistem minyak goreng curah?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas kinetika kompleks enzimatis.</p>
-<h4>Keterkaitan</h4><p>Menjawab cara mencegah efek prooksidan tokoferol dari 10C dan menjadi jembatan ke partisi fase pada 11D.</p>
+<h4>Keterkaitan</h4><p>Menjawab cara mencegah efek prooksidan tokoferol dari 10C.</p>
 </details>
 <details>
 <summary><h3>D. Paradoks Polar (Polar Paradox) dalam Minyak Curah vs Emulsi Minyak-dalam-Air (O/W)</h3></summary>
@@ -711,8 +711,8 @@
 <h4>Poin bahasan</h4><p>Fenomena Paradoks Polar (Porter, 1993; Frankel, 1994) menyatakan bahwa antioksidan polar/hidrofilik lebih efektif dalam minyak curah (bulk oil), sedangkan antioksidan non-polar/lipofilik lebih efektif dalam sistem emulsi minyak-dalam-air (O/W). Dalam minyak curah, selalu terdapat jejak air dan misel terbalik (association colloids) dari fosfolipid/MAG tempat terjadinya inisiasi oksidasi; antioksidan polar bermigrasi ke antarmuka minyak–udara dan misel mikro tersebut, tepat di lokasi radikal terbentuk. Sumber: Frankel (2005), Lipid Oxidation, Ed. 2, Bab 10 (hlm. 285–292); Damodaran &amp; Parkin (2017), Fennema's Food Chemistry, Ed. 5, Bab 4 (§4.4.4.2–4.4.4.3, hlm. 230–234).</p>
 <h4>Definisi &amp; notasi</h4><p>Koefisien partisi oktanol–air log P (atau log K_ow): senyawa polar memiliki log P rendah (kurang dari 1), senyawa lipofilik memiliki log P tinggi (lebih dari 3).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Identifikasi tipe matriks produk: minyak curah (fase kontinu lipid) vs emulsi O/W (fase kontinu air). 2) Cek nilai log P antioksidan kandidat. 3) Terapkan kaidah Paradoks Polar: pilih hidrofilik/amfifilik moderat untuk minyak curah dan lipofilik untuk emulsi O/W, lalu verifikasi batas konsentrasi kritis di 11E.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada minyak ikan curah (bulk), penambahan 100 ppm Trolox (analog polar vitamin E, log P ≈ 2,8) memperpanjang periode induksi lebih lama dibanding 100 ppm α-tokoferol (log P ≈ 10,7). Namun saat kedua senyawa diuji pada emulsi minyak ikan 10% dalam air (pH 7), 100 ppm α-tokoferol menekan pembentukan heksanal sebesar 68%, sedangkan Trolox hanya 18% karena 85% Trolox terpartisi keluar ke fase air. Latihan: Jika suatu produk adalah emulsi air-dalam-minyak (W/O) seperti margarin (80% lemak, 20% air terdispersi), ke fase manakah antioksidan polar akan terkonsentrasi?</p>
-<h4>Batas Cakupan</h4><p>Membahas prinsip klasik Paradoks Polar dan partisi fase; penyimpangan non-linier rantai alkil dijelaskan pada subbab 11E.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada minyak ikan curah (bulk), penambahan 100 ppm Trolox (analog polar vitamin E, log P ≈ 2,8) memperpanjang periode induksi lebih lama dibanding 100 ppm α-tokoferol (log P ≈ 10,7). Namun saat kedua senyawa diuji pada emulsi minyak ikan 10% dalam air (pH 7), 100 ppm α-tokoferol menekan pembentukan heksanal sebesar 68%, sedangkan Trolox hanya 18% karena 85% Trolox terpartisi ke fase air sehingga konsentrasi efektifnya di fase minyak hanya tersisa (100% - 85%) × 100 ppm = 15 ppm. Latihan: Jika suatu produk adalah emulsi air-dalam-minyak (W/O) seperti margarin (80% lemak, 20% air terdispersi), ke fase manakah antioksidan polar akan terkonsentrasi?</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip klasik Paradoks Polar dan partisi fase.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan sifat polaritas antioksidan (Bab 10) dengan fisika sistem multifase di Bab 12.</p>
 </details>
 <details>
@@ -743,7 +743,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur pH emulsi dan bandingkan dengan pI pengemulsi protein (misal whey pI ≈ 4,8) atau tipe surfaktan ionik. 2) Ukur potensial zeta tetesan dengan Dynamic Light Scattering (DLS). 3) Prediksi interaksi elektrostatik dengan Fe²⁺ fase air.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Dua emulsi minyak ikan 10% O/W distabilkan dengan 1% whey protein isolate (pI = 4,8). Pada pH 7,0, tetesan bermuatan negatif (ζ = -35 mV) dan mengikat 82% ion Fe²⁺ terlarut di antarmuka, menghasilkan heksanal 18 mg/kg dalam 5 hari. Saat pH diturunkan ke 3,0, muatan tetesan berbalik positif (ζ = +32 mV), menolak Fe²⁺ sehingga heksanal hanya 2,4 mg/kg pada hari ke-5 (penurunan oksidasi 87%). Latihan: Mengapa mayones (distabilkan lipoprotein kuning telur pada pH ~3,8–4,0) tetap memerlukan EDTA walaupun pH-nya asam?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas stabilitas fisik koalesensi dan creaming murni.</p>
-<h4>Keterkaitan</h4><p>Mengaplikasikan faktor logam transisi (Bab 6A) dan antarmuka (Bab 11D–11E) pada arsitektur emulsi nyata.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan faktor logam transisi (Bab 6A).</p>
 </details>
 <details>
 <summary><h3>B. Efek Ukuran Tetesan, Konsentrasi Misel Surfaktan, dan Partisi Antioksidan pada Antarmuka</h3></summary>
@@ -767,7 +767,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ekstraksi lemak bebas permukaan dengan pelarut non-polar (heksana/petroleum eter) selama kontak singkat (1–2 menit) tanpa merusak dinding kapsul. 2) Tentukan lemak total dengan ekstraksi hidrolisis asam/alkali (metode Rose-Gottlieb/Mojonnier). 3) Hitung EE% dan ukur T_g matriks dengan DSC.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Bubuk minyak ikan mikroenkapsulasi (total minyak 25,0 g per 100 g bubuk) dicuci singkat dengan petroleum eter dan menghasilkan 1,5 g lemak bebas permukaan. Efisiensi Enkapsulasi adalah [(25,0 - 1,5) / 25,0] × 100% = 94,0%. Jika kemasan bocor sehingga uap air masuk dan T_g laktosa-maltodekstrin anjlok dari 55 °C ke 22 °C (di bawah suhu ruang 25 °C), matriks berubah menjadi karet, laktosa mengkristal, dan EE jatuh ke 62%, memicu bau amis tajam dalam 2 minggu. Latihan: Mengapa ekstrudat sereal berpori ber-a_w 0,10 sering lebih cepat tengik daripada pada a_w 0,30?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas rekayasa termodinamika menara spray dryer.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan teori a_w/BET (Bab 6B) dan luas permukaan (Bab 6C) dengan fenomena transisi gelas pangan kering.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teori a_w/BET (Bab 6B).</p>
 </details>
 <details>
 <summary><h3>D. Mekanisme Warmed-Over Flavor (WOF) pada Daging Masak dan Peran Fosfolipid Membran</h3></summary>
@@ -778,8 +778,8 @@
 <h4>Definisi &amp; notasi</h4><p>Fraksi fosfolipid otot ~0,5–1,0% berat basah daging, namun menyumbang lebih dari 80% total oksidasi awal penyebab WOF; indikator kuantitatif utama ialah TBARS (mg MDA/kg).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Pisahkan lipid total daging matang menjadi fraksi netral (TAG) dan polar (fosfolipid) via kolom silika atau ukur perubahan kadar asam arakidonat (C20:4) sebelum dan sesudah penyimpanan dingin 48 jam. 2) Ukur TBARS dan heksanal. 3) Evaluasi efek penghambatan kelator besi (STPP) atau nitrit.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada dada ayam rebus yang disimpan pada suhu 4 °C selama 48 jam, analisis lipid menunjukkan kadar TAG hanya mengalami penurunan PUFA sebesar 1,2%, sedangkan fraksi fosfolipid membran kehilangan 38% asam arakidonat (C20:4) dan TBARS meningkat dari 0,30 menjadi 4,10 mg MDA/kg. Pemberian 0,3% natrium tripolifosfat (STPP) sebelum pemasakan menekan TBARS hari ke-2 menjadi hanya 0,55 mg MDA/kg (inhibisi 87%). Latihan: Mengapa daging olahan yang diawetkan dengan natrium nitrit (cured meat seperti ham) nyaris kebal terhadap WOF?</p>
-<h4>Batas Cakupan</h4><p>Membahas mekanisme WOF berbasis fosfolipid membran dan besi heme/non-heme; kimia warna nitrosomioglobin dibahas terpisah di kimia daging.</p>
-<h4>Keterkaitan</h4><p>Memperdalam peran prooksidan heme (Bab 6E) dan kelasi fosfat (Bab 11A) ke dalam sistem otot pangan.</p>
+<h4>Batas Cakupan</h4><p>Membahas mekanisme WOF berbasis fosfolipid membran dan besi heme/non-heme.</p>
+<h4>Keterkaitan</h4><p>Memperdalam peran prooksidan heme (Bab 6E).</p>
 </details>
 <details>
 <summary><h3>E. Pengendalian Oksidasi Sistem Multifase: Modifikasi Muatan Antarmuka dan Enkapsulasi Ganda</h3></summary>
@@ -791,7 +791,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Rancang antarmuka primer dengan pengemulsi ionik lalu tambahkan polielektrolit berlawanan muatan untuk membentuk lapisan sekunder (zeta potensial positif di pH produk). 2) Uji stabilitas fisik (tanpa flokulasi jembatan) dan laju pembentukan heksanal. 3) Kombinasikan dengan kelator fase air atau flushing N₂ untuk produk kering.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Emulsi minyak ikan 5% yang distabilkan lesitin bermuatan negatif (ζ = -42 mV) cepat teroksidasi dengan heksanal 24 mg/kg pada hari ke-7 (suhu 37 °C). Setelah dilapisi kitosan 0,2% pada pH 4,5 membentuk emulsi bilayer bermuatan positif (ζ = +38 mV), ion Fe²⁺ tertolak dari permukaan tetesan dan pembentukan heksanal turun menjadi 3,6 mg/kg pada hari ke-7 (efisiensi proteksi = [(24 - 3,6) / 24] × 100% = 85%). Latihan: Risiko ketidakstabilan fisik apakah yang harus diwaspadai jika konsentrasi polielektrolit pelapis kedua (kitosan) ditambahkan terlalu sedikit?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas optimasi mekanis mikroenkapsulator industri.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 12 tentang sistem multifase dan menjadi transisi menuju bab-bab analisis mutu lipid (Bab 13–15).</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 12 tentang sistem multifase.</p>
 </details>
 </details>
 
@@ -809,7 +809,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Timbang teliti m_sampel (5–20 g tergantung perkiraan %FFA). 2) Larutkan dalam 50–100 mL pelarut netral hangat + indikator fenolftalein. 3) Titrasi dengan NaOH/KOH terstandarisasi hingga merah muda persisten lalu hitung AV dan %FFA.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak 10,00 g olein sawit RBD dititrasi dengan KOH 0,100 N dan membutuhkan 1,25 mL (dikurangi blanko 0,05 mL = 1,20 mL neto). Bilangan Asam = (1,20 × 0,100 × 56,11) / 10,00 = 0,673 mg KOH/g. Kadar %FFA sebagai asam palmitat (BM 256,42) ialah (1,20 × 0,100 × 25,64) / 10,00 = 0,308% (melampaui spesifikasi RBDPO segar maksimal 0,10%). Latihan: Jika CPO memiliki %FFA_palmitat = 4,0%, berapa nilai AV-nya?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas analisis GC langsung asam lemak bebas.</p>
-<h4>Keterkaitan</h4><p>Menyediakan prosedur analisis praktis untuk konsep hidrolisis Bab 3 dan menjadi input indeks mutu Bab 18B.</p>
+<h4>Keterkaitan</h4><p>Menyediakan prosedur analisis praktis untuk konsep hidrolisis Bab 3.</p>
 </details>
 <details>
 <summary><h3>B. Bilangan Iodin (Iodine Value / IV, Metode Wijs AOCS Cd 1d-92) dan Bilangan Penyabunan (SV)</h3></summary>
@@ -820,7 +820,7 @@
 <h4>Definisi &amp; notasi</h4><p>IV = [(V_blanko - V_sampel) × N_Na₂S₂O₃ × 12,69] / m_sampel (g I₂/100 g); SV = [(V_blanko - V_sampel) × N_HCl × 56,11] / m_sampel (mg KOH/g).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Timbang minyak (0,15–0,50 g sesuai perkiraan IV) dalam labu iodin bertutup. 2) Tambahkan 20 mL sikloheksana/asam asetat dan tepat 25 mL larutan Wijs, simpan di tempat gelap 30–60 menit. 3) Tambahkan 20 mL KI 15% + 100 mL air, titrasi dengan Na₂S₂O₃ 0,1 N hingga kuning pucat, tambah pati, lanjutkan hingga biru hilang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Uji Wijs pada 0,250 g minyak kanola menggunakan Na₂S₂O₃ 0,100 N menghasilkan V_blanko = 48,20 mL dan V_sampel = 25,80 mL (selisih = 22,40 mL). Nilai IV = (22,40 × 0,100 × 12,69) / 0,250 = 113,7 g I₂/100 g (sesuai rentang standar kanola 105–126). Latihan: Mengapa minyak kelapa memiliki SV tinggi (~250–264) dan IV sangat rendah (~7–10) dibanding minyak kedelai (SV ~190, IV ~130)?</p>
-<h4>Batas Cakupan</h4><p>Membahas titrimetri klasik IV dan SV; perhitungan IV teoretis dari data GC-FAME (AOCS Cd 1c-85) dirujuk di Bab 14E.</p>
+<h4>Batas Cakupan</h4><p>Membahas titrimetri klasik IV dan SV.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan derajat ketidakjenuhan (Bab 1B) dengan kontrol proses hidrogenasi (Bab 9A).</p>
 </details>
 <details>
@@ -856,7 +856,7 @@
 <h4>Definisi &amp; notasi</h4><p>K_λ = A_λ / (c × d), di mana c = konsentrasi larutan (g/100 mL) dan d = panjang jalur optik kuvet (cm); nilai %Diena Terkonjugasi = 0,84 × [K_234 - K_0], dengan K_0 koreksi gugus ester (~0,03–0,07).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Timbang tepat ~0,01–0,10 g minyak, larutkan dalam 25 mL isooktana grade UV hingga absorbansi terbaca di rentang optimal 0,2–0,8. 2) Ukur absorbansi pada 232/234 nm dan 268/270 nm memakai kuvet kuarsa terhadap blanko isooktana. 3) Hitung K_232 dan K_270.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak 0,050 g minyak zaitun dilarutkan dalam 25 mL isooktana (c = 0,20 g/100 mL) dan diukur pada kuvet 1,0 cm. Terbaca A_232 = 0,380 dan A_270 = 0,034. Nilai K_232 = 0,380 / (0,20 × 1,0) = 1,90 dan K_270 = 0,034 / (0,20 × 1,0) = 0,17. Kedua angka memenuhi batas mutu Extra Virgin Olive Oil IOC/Codex (K_232 maksimal 2,50 dan K_270 maksimal 0,22). Latihan: Hitung K_232 dan %Diena Terkonjugasi bila 0,040 g minyak kedelai dalam 25 mL isooktana (kuvet 1,0 cm) memberi A_232 = 0,464 (K_0 = 0,05), lalu jelaskan mengapa K_232 tidak sahih sebagai indikator tunggal minyak goreng bekas.</p>
-<h4>Batas Cakupan</h4><p>Membahas spektrofotometri UV CD/CT; koreksi ΔK khusus pemurnian minyak zaitun dibahas singkat di Bab 16B.</p>
+<h4>Batas Cakupan</h4><p>Membahas spektrofotometri UV CD/CT.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 13 tentang metode primer dan berlanjut ke metode sekunder di Bab 14.</p>
 </details>
 </details>
@@ -874,7 +874,7 @@
 <h4>Definisi &amp; notasi</h4><p>p-AV = [25 × (1,2 × A_s - A_b)] / m_sampel, di mana A_b = absorbansi larutan minyak dalam isooktana (sebelum reagen), A_s = absorbansi setelah bereaksi 10 menit dengan p-anisidina, faktor 1,2 mengoreksi pengenceran 5 mL sampel + 1 mL reagen.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Larutkan m_sampel (~0,5–4,0 g) dalam 25 mL isooktana, ukur A_b pada 350 nm terhadap blanko isooktana. 2) Pipet tepat 5 mL larutan minyak ke tabung reaksi, tambah 1 mL reagen p-anisidina (0,25 g/100 mL asam asetat glasial), diamkan gelap tepat 10 menit. 3) Ukur A_s pada 350 nm terhadap blanko reagen, lalu hitung p-AV.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebanyak 1,00 g minyak kedelai diuji menurut AOCS Cd 18-90 dan memberikan A_b = 0,040 serta A_s = 0,250. Maka p-AV = [25 × (1,2 × 0,250 - 0,040)] / 1,00 = 25 × (0,300 - 0,040) = 25 × 0,260 = 6,50. Nilai 6,50 menunjukkan minyak telah mengalami akumulasi aldehida sekunder tingkat sedang. Latihan: Mengapa reagen p-anisidina yang mulai menghitam akibat teroksidasi udara harus dimurnikan ulang (rekristalisasi) sebelum dipakai?</p>
-<h4>Batas Cakupan</h4><p>Membahas spektrofotometri p-AV standar AOCS; metode alternatif bilangan karbonil total tidak dibahas terpisah.</p>
+<h4>Batas Cakupan</h4><p>Membahas spektrofotometri p-AV standar AOCS.</p>
 <h4>Keterkaitan</h4><p>Menjadi komponen kedua dalam perhitungan Indeks Oksidasi Total (TOTOX) pada 14B.</p>
 </details>
 <details>
@@ -886,7 +886,7 @@
 <h4>Definisi &amp; notasi</h4><p>TOTOX = 2 × PV + p-AV (dengan PV dalam meq O₂/kg dan p-AV tak berdimensi).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur PV (AOCS Cd 8b-90) dan p-AV (AOCS Cd 18-90) pada sampel yang sama secara bersamaan. 2) Hitung TOTOX = 2 × PV + p-AV. 3) Evaluasi kuadran diagnostik (PV vs p-AV) terhadap standar komoditas.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Lot A minyak bunga matahari memiliki PV = 1,2 meq/kg dan p-AV = 18,5, sedangkan Lot B memiliki PV = 6,0 meq/kg dan p-AV = 3,0. Keduanya memiliki nilai TOTOX hampir mirip: TOTOX_A = 2(1,2) + 18,5 = 20,9 dan TOTOX_B = 2(6,0) + 3,0 = 15,0. Namun secara diagnostik, Lot A mencurigakan karena p-AV sangat tinggi padahal PV rendah (indikasi minyak lama yang dideodorisasi ulang untuk menghapus bau dan PV tanpa membuang aldehida terikat), sedangkan Lot B mengalami oksidasi awal baru akibat penyimpanan hangat. Latihan: Hitung nilai TOTOX minyak ikan dengan PV = 4,5 meq/kg dan p-AV = 15,0; apakah memenuhi batas GOED (maksimal 26)?</p>
-<h4>Batas Cakupan</h4><p>Membahas formulasi dan diagnostik TOTOX; keterbatasan TOTOX pada minyak goreng bersuhu 180 °C (di mana TPM lebih unggul) telah dijelaskan di Bab 8C.</p>
+<h4>Batas Cakupan</h4><p>Membahas formulasi dan diagnostik TOTOX.</p>
 <h4>Keterkaitan</h4><p>Menyatukan Bab 13C dan 14A menjadi indikator QC terpadu untuk audit minyak pada Bab 18B.</p>
 </details>
 <details>
@@ -898,7 +898,7 @@
 <h4>Definisi &amp; notasi</h4><p>Kadar MDA (mg/kg) = (A_532 × V_total × BM_MDA × 1.000) / (ε × d × m_sampel(g) × 1.000); atau faktor konversi empiris Tarladgis (untuk distilat 50 mL dari 10 g daging) mg MDA/kg = 7,8 × A_532.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Homogenkan sampel daging/ikan dengan larutan TCA 7,5% (ekstraksi asam) atau lakukan distilasi uap. 2) Campurkan filtrat dengan reagen TBA 0,02 M, panaskan pada penangas air 95 °C selama 35–40 menit lalu dinginkan. 3) Ukur absorbansi pada 532 nm (koreksi kekeruhan di 600 nm) dan hitung mg MDA/kg memakai kurva standar TEP (1,1,3,3-tetraetoksipropana).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Ekstrak 10,0 g filet salmon menggunakan prosedur standar distilasi Tarladgis memberikan A_532 = 0,220 setelah dikurangi blanko. Dengan faktor empiris K = 7,8, nilai TBARS = 7,8 × 0,220 = 1,72 mg MDA/kg. Jika dihitung eksak lewat hukum Beer-Lambert pada volume reaksi setara 25 mL (ε = 1,56 × 10⁵ M⁻¹cm⁻¹, BM = 72,06 g/mol), konsentrasi MDA larutan adalah 0,220 / 156.000 = 1,41 × 10⁻⁶ M. Latihan: Mengapa uji TBARS pada biskuit manis sering memberikan nilai jauh lebih tinggi daripada kondisi oksidasi lipid sebenarnya?</p>
-<h4>Batas Cakupan</h4><p>Membahas spektrofotometri TBARS dan interferensi gula/protein; analisis HPLC-MDA tidak dibahas rinci.</p>
+<h4>Batas Cakupan</h4><p>Membahas spektrofotometri TBARS dan interferensi gula/protein.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan jalur kimiawi MDA (Bab 7C) dan WOF (Bab 12D) dengan pengukuran laboratorium.</p>
 </details>
 <details>
@@ -941,7 +941,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Timbang tepat 3,00 g minyak ke dalam tabung reaksi Rancimat. 2) Atur suhu blok pemanas (misal 110 °C) dan laju aliran udara (20 L/jam). 3) Catat konduktivitas air (μS/cm) hingga kurva berbelok tajam; tentukan IP otomatis dari puncak turunan kedua kurva konduktivitas.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pengujian Rancimat pada 110 °C (20 L/jam) terhadap tiga jenis minyak menghasilkan OSI: minyak rami = 1,4 jam, minyak kedelai tanpa antioksidan = 6,8 jam, dan olein sawit RBD = 28,5 jam. Data ini segera mengonfirmasi bahwa olein sawit ~4,2× lebih tahan terhadap stres oksidatif termal dibanding minyak kedelai murni. Latihan: Mengapa pengujian antioksidan volatil seperti BHT pada Rancimat suhu 130 °C sering meremehkan efikasi sebenarnya pada suhu ruang?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pemeliharaan tabung kaca dan kalibrasi aliran udara instrumen.</p>
-<h4>Keterkaitan</h4><p>Menyediakan instrumen utama bagi metrik PF/AAI (Bab 10E) dan menjadi pembanding uji oven pada 15B.</p>
+<h4>Keterkaitan</h4><p>Menyediakan instrumen utama bagi metrik PF/AAI (Bab 10E).</p>
 </details>
 <details>
 <summary><h3>B. Uji Oven Schaal (Schaal Oven Test pada 60–65 °C) dan Korelasinya dengan Penyimpanan Ruang</h3></summary>
@@ -953,7 +953,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Tempatkan sejumlah cawan identik berisi 50 g minyak atau produk berlemak ke oven 60 °C. 2) Ambil satu cawan secara periodik (hari ke-0, 2, 4, 6, 8, dst.) dan ukur PV serta bau. 3) Plot kurva PV vs waktu untuk menentukan hari keberapa ambang batas terlampaui.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Keripik kentang yang digoreng dengan olein sawit diuji pada Oven Schaal 60 °C dan mencapai batas penolakan PV = 15 meq/kg pada hari ke-14. Jika pengujian sebelumnya pada jenis keripik yang sama menunjukkan Q₁₀ = 2,0, maka dari 60 °C ke 20 °C (ΔT = 40 °C = 4 × 10 °C), faktor percepatan ialah 2⁴ = 16×, sehingga estimasi umur simpan suhu 20 °C adalah 14 hari × 16 = 224 hari (~7,5 bulan). Latihan: Mengapa Uji Oven Schaal tidak cocok untuk memprediksi umur simpan daging mentah basah atau susu cair?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas variasi metode ASTM oksidasi pelapis.</p>
-<h4>Keterkaitan</h4><p>Menjadi alternatif suhu moderat bagi Rancimat (15A) dan membutuhkan pemodelan Arrhenius (15D) untuk ekstrapolasi presisi.</p>
+<h4>Keterkaitan</h4><p>Menjadi alternatif suhu moderat bagi Rancimat (15A).</p>
 </details>
 <details>
 <summary><h3>C. Differential Scanning Calorimetry Bertekanan (PDSC) dan Oxipres (O₂ Bomb)</h3></summary>
@@ -964,8 +964,8 @@
 <h4>Definisi &amp; notasi</h4><p>OIT PDSC (menit) = perpotongan garis dasar dengan garis singgung puncak eksotermik; titik akhir Oxipres = waktu terjadinya penurunan tekanan O₂ sebesar ΔP tertentu (misal 10%).</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Untuk PDSC: timbang 2,0 mg minyak di pan terbuka, tekan sel dengan O₂ 3,5 MPa, panaskan isotermal ke 130 °C, dan catat OIT (menit). 2) Untuk Oxipres: tempatkan 10–30 g biskuit utuh di bejana, isi O₂ hingga 5,0 bar pada 90 °C, dan catat waktu hingga tekanan anjlok.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pengujian PDSC isotermal (130 °C, O₂ 3,5 MPa) pada dua formulasi minyak goreng menunjukkan OIT minyak kontrol = 24,5 menit dan OIT minyak + 150 ppm ekstrak rosmarinus = 68,6 menit (PF = 68,6 / 24,5 = 2,80), diselesaikan hanya dalam ~1,5 jam menggunakan total sampel kurang dari 5 mg. Latihan: Apa keunggulan utama Oxipres dibanding Rancimat saat mengevaluasi umur simpan kerupuk atau sereal utuh?</p>
-<h4>Batas Cakupan</h4><p>Membahas prinsip termal PDSC dan manometrik Oxipres; analisis kurva pelelehan DSC murni telah dibahas pada Bab 2.</p>
-<h4>Keterkaitan</h4><p>Melengkapi metode Rancimat (15A) dan Schaal (15B) untuk sampel mikro dan produk pangan padat utuh.</p>
+<h4>Batas Cakupan</h4><p>Membahas prinsip termal PDSC dan manometrik Oxipres.</p>
+<h4>Keterkaitan</h4><p>Melengkapi metode Rancimat (15A).</p>
 </details>
 <details>
 <summary><h3>D. Pemodelan Kinetik Arrhenius dan Q₁₀ untuk Ekstrapolasi Umur Simpan Lipid</h3></summary>
@@ -1007,7 +1007,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Ambil profil %C18:1, %C18:2, dan %C18:3 dari COA GC-FAME minyak. 2) Hitung Indeks Oksidabilitas relatif (OX). 3) Sesuaikan pilihan minyak dengan kebutuhan proses (goreng berulang vs saus salad dingin).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Olein sawit (42% C18:1, 11% C18:2, 0,3% C18:3) memiliki OX = [0,02(42) + 11 + 2(0,3)] / 100 = 0,124, sedangkan minyak kedelai (23% C18:1, 53% C18:2, 7% C18:3) memiliki OX = [0,02(23) + 53 + 14] / 100 = 0,675 (5,4× lebih rentan oksidasi). Latihan: Hitung nilai OX untuk minyak bunga matahari High-Oleic (82% C18:1, 9% C18:2, 0% C18:3) dan bandingkan ketahanannya dengan olein sawit.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas agronomi budidaya kelapa sawit atau kedelai.</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan profil asam lemak (Bab 1B) dan OSI (Bab 15A) ke dalam komoditas industri nyata.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan profil asam lemak (Bab 1B).</p>
 </details>
 <details>
 <summary><h3>B. Minyak Zaitun Extra Virgin (EVOO): Peran Polifenol Hidroksitirosol, Klorofil, dan Uji K₂₃₂/K₂₇₀</h3></summary>
@@ -1018,8 +1018,8 @@
 <h4>Definisi &amp; notasi</h4><p>ΔK = K_270 - [(K_266 + K_274) / 2]; nilai mutlak |ΔK| maksimal 0,01 untuk EVOO asli menurut IOC.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Ukur %FFA, PV, K_232, K_266, K_270, dan K_274 (isooktana). 2) Hitung ΔK = K_270 - 0,5 × (K_266 + K_274). 3) Bandingkan seluruh parameter dengan batas IOC untuk memverifikasi grade EVOO.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sampel minyak zaitun berlabel EVOO menunjukkan %FFA = 0,45%, PV = 12,0 meq/kg, K_232 = 2,10, K_266 = 0,185, K_270 = 0,205, dan K_274 = 0,175. Maka ΔK = 0,205 - [(0,185 + 0,175)/2] = 0,205 - 0,180 = +0,025. Karena ΔK lebih dari 0,01, terdeteksi indikasi pencampuran minyak zaitun rafinasi (triena terkonjugasi hasil bleaching). Latihan: Mengapa EVOO wajib dikemas dalam botol kaca hijau tua/amber atau kaleng tinplate?</p>
-<h4>Batas Cakupan</h4><p>Membahas parameter mutu oksidatif dan fotooksidasi EVOO; metode uji panel organoleptik median defect IOC tidak dibahas rinci.</p>
-<h4>Keterkaitan</h4><p>Mengaplikasikan fotooksidasi klorofil (Bab 5A) dan K_232/K_270 (Bab 13E) pada komoditas bernilai tinggi.</p>
+<h4>Batas Cakupan</h4><p>Membahas parameter mutu oksidatif dan fotooksidasi EVOO.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan fotooksidasi klorofil (Bab 5A).</p>
 </details>
 <details>
 <summary><h3>C. Minyak Ikan dan Konsentrat Omega-3 (EPA/DHA): Kerentanan Ekstrem dan Standar GOED (PV ≤5, p-AV ≤20, TOTOX ≤26)</h3></summary>
@@ -1031,7 +1031,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Uji PV dan p-AV minyak ikan segera setelah membuka drum bersegel N₂. 2) Hitung TOTOX dan periksa terhadap batas GOED. 3) Bila difortifikasi ke pangan, gunakan mikroenkapsulasi plus kelator.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Dua batch minyak ikan konsentrat 30% EPA/DHA diuji masuk gudang. Batch X: PV = 3,8 meq/kg dan p-AV = 14,2 → TOTOX = 2(3,8) + 14,2 = 21,8 (LULUS GOED). Batch Y: PV = 4,5 meq/kg dan p-AV = 19,0 → TOTOX = 2(4,5) + 19,0 = 28,0 (DITOLAK karena TOTOX melebihi 26 meski PV dan p-AV tunggal masih di bawah batas!). Latihan: Mengapa antioksidan tunggal α-tokoferol sering gagal menahan oksidasi minyak ikan tanpa askorbil palmitat?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas teknologi konsentrasi distilasi molekuler/superkritis.</p>
-<h4>Keterkaitan</h4><p>Mengaplikasikan konsep gugus bis-alilik (Bab 4A), sinergisme (Bab 11C), dan TOTOX (Bab 14B).</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan konsep gugus bis-alilik (Bab 4A), sinergisme (Bab 11C),.</p>
 </details>
 <details>
 <summary><h3>D. Lemak Susu, Mentega, dan Susu Bubuk: Membran Globula Lemak Susu (MFGM) dan Off-Flavor Cahaya</h3></summary>
@@ -1043,7 +1043,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Lindungi susu cair dari spektrum cahaya di bawah 500 nm memakai karton berlapis aluminium/HDPE buram berpigmen TiO₂. 2) Cegah kontaminasi Cu selama pasteurisasi (hindari pipa kuningan/tembaga). 3) Kendalikan a_w dan T_g pada susu bubuk penuh.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Susu UHT dalam botol PET transparan yang dipajang di rak pendingin ber-LED 1.500 lux mengalami degradasi riboflavin 40% dalam 48 jam, memicu lonjakan TBARS 3× lipat dan pembentukan metional serta heksanal. Penggantian ke botol HDPE putih buram berpenghalang TiO₂ 2% memblokir transmisi cahaya kurang dari 500 nm sebesar 99%, mempertahankan mutu sensorik hingga akhir masa edar. Latihan: Mengapa mentega asin (salted butter) sedikit lebih rentan terhadap oksidasi permukaan dibanding mentega tawar pada suhu -18 °C bila dikemas kurang rapat?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas teknologi pembuatan keju dan fermentasi asam laktat.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan fotooksidasi Tipe I/II (Bab 5A) dan emulsi susu/bubuk (Bab 12C) pada produk susu.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan fotooksidasi Tipe I/II (Bab 5A).</p>
 </details>
 <details>
 <summary><h3>E. Kacang-kacangan (Kacang Tanah/Almond) dan Daging Olahan: Pengendalian Aflatoksin-Lipid & WOF</h3></summary>
@@ -1054,7 +1054,7 @@
 <h4>Definisi &amp; notasi</h4><p>Rasio Oleat/Linoleat (O/L) = %C18:1 / %C18:2; kacang konvensional O/L ≈ 1,5–2,0, kacang High-Oleic O/L minimal 9,0–15,0.</p>
 <h4>Rumus &amp; prosedur</h4><p>1) Untuk kacang: pilih kultivar High-Oleic, dinginkan cepat pasca-panggang, dan kemas dalam laminasi foil/EVOH dengan flushing N₂ (O₂ sisa kurang dari 1%). 2) Untuk daging olahan: tambahkan 0,3% STPP + 500 ppm eritorbat/ekstrak rosmarinus saat penggilingan dingin.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Kacang tanah biasa (48% C18:1, 32% C18:2 → rasio O/L = 1,50) setelah dipanggang hanya bertahan 6 minggu di rak suhu 25 °C sebelum PV mencapai 10 meq/kg. Penggantian ke kultivar kacang High-Oleic (80% C18:1, 4% C18:2 → rasio O/L = 20,0) memperpanjang waktu mencapai PV 10 meq/kg menjadi 42 minggu (peningkatan 7× lipat). Latihan: Mengapa kacang yang digoreng dalam minyak sering kali lebih cepat tengik di permukaan daripada kacang panggang kering?</p>
-<h4>Batas Cakupan</h4><p>Fokus pada strategi formulasi bahan baku (rasio O/L kacang dan paket aditif daging olahan); mekanisme fosfolipid membran WOF dibahas di Bab 12D.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada strategi formulasi bahan baku (rasio O/L kacang dan paket aditif daging olahan).</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 16 dan beralih ke intervensi pemurnian industri serta pengemasan pada Bab 17.</p>
 </details>
 </details>
@@ -1073,7 +1073,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Pastikan tahap degumming dan bleaching menyingkirkan P kurang dari 5 ppm dan Fe kurang dari 0,1 ppm sebelum masuk deodorizer. 2) Kendalikan suhu deodorisasi (220–240 °C, bukan lebih dari 255 °C) dan vakum kuat agar tokoferol tidak banyak tersuling. 3) Tambahkan 50 ppm asam sitrat saat pendinginan (100 °C) di keluaran deodorizer.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Minyak kedelai mentah mengandung 1.250 ppm tokoferol total. Setelah melalui pemurnian standar dengan deodorisasi pada 240 °C selama 60 menit (vakum 2 mbar), kadar tokoferol turun 24% menjadi 950 ppm, %FFA turun dari 0,9% ke 0,03%, dan PV turun ke 0,1 meq/kg. Bila suhu deodorizer dinaikkan ke 265 °C, tokoferol anjlok ke 620 ppm (hilang 50%) dan terbentuk 2,1% isomer trans C18:3. Latihan: Mengapa residu sabun atau fosfolipid yang lolos ke tangki bleaching dapat merusak efisiensi penyerapan pigmen klorofil?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas desain menara vakum.</p>
-<h4>Keterkaitan</h4><p>Menjelaskan asal-usul minyak olahan stabil dan menjadi pengantar terbentuknya kontaminan proses di 17B.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan asal-usul minyak olahan stabil.</p>
 </details>
 <details>
 <summary><h3>B. Pembentukan Kontaminan Proses 3-MCPD Ester dan Glisidil Ester (GE) pada Deodorisasi Suhu Tinggi</h3></summary>
@@ -1085,7 +1085,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Pantau kadar DAG dan ion klorida dalam minyak mentah masuk pabrik. 2) Jaga suhu deodorizer tetap di bawah 230–235 °C atau gunakan proses pasca-stripping dengan tanah pemucat aktif khusus penyerap glisidil ester. 3) Verifikasi kadar 3-MCPDE dan GE dengan GC-MS (AOCS Cd 29c-13).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pengolahan CPO ber-FFA 4,5% (mengandung 7,2% DAG) melalui deodorisasi tunggal pada 260 °C menghasilkan GE sebesar 4,8 mg/kg (hampir 5× batas legal EU 1,0 mg/kg). Dengan mencuci CPO terlebih dahulu, menurunkan DAG, dan mengoperasikan deodorisasi pada 225 °C diikuti pasca-bleaching suhu 120 °C, kadar GE anjlok menjadi 0,35 mg/kg (lolos batas EU). Latihan: Mengapa minyak kelapa sawit (CPO) yang dipanen dari tandan buah yang memar atau lewat matang cenderung menghasilkan GE lebih tinggi saat dimurnikan?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas toksikokinetik ginjal/reproduksi.</p>
-<h4>Keterkaitan</h4><p>Melengkapi pemahaman proses RBD dari 17A dan menunjukkan pentingnya pemilihan bahan baku bermutu.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pemahaman proses RBD dari 17A.</p>
 </details>
 <details>
 <summary><h3>C. Kontrol Ruang Kepala: Flushing Gas Nitrogen (N₂), Kemasan Vakum, dan Penyerap Oksigen (O₂ Scavengers)</h3></summary>
@@ -1097,7 +1097,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Hitung volume ruang kepala kemasan (V_headspace, mL) dan persentase O₂ sisa pasca-flushing dengan penganalisis gas headspace. 2) Hitung volume gas O₂ absolut = V_headspace × (%O₂ / 100). 3) Pilih kapasitas sachet scavenger minimal 2× lipat total O₂ awal plus permeasi selama umur simpan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Kaleng kacang panggang memiliki volume ruang kepala V = 400 mL yang disegel tanpa vakum (20,9% O₂), sehingga mengandung 400 × 0,209 = 83,6 mL gas O₂ (cukup untuk mengoksidasi minyak kacang hingga tengik!). Jika hanya dilakukan N₂ flushing hingga sisa O₂ 1,5%, masih tersisa 400 × 0,015 = 6,0 mL O₂. Memasukkan satu sachet oxygen scavenger berkapasitas 50 mL O₂ menyerap habis 6,0 mL sisa O₂ maupun kebocoran mikro selama 12 bulan. Latihan: Mengapa N₂ flushing hanya pada ruang kepala botol minyak goreng tanpa sparging cairan sering gagal mencegah kenaikan PV awal?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas mekanika mesin pengemas MAP.</p>
-<h4>Keterkaitan</h4><p>Mengendalikan variabel P_O₂ dari Bab 6C dan bekerja sinergis dengan penghalang kemasan di 17D.</p>
+<h4>Keterkaitan</h4><p>Mengendalikan variabel P_O₂ dari Bab 6C.</p>
 </details>
 <details>
 <summary><h3>D. Kemasan Penghalang Cahaya & Oksigen (OTR, WVTR, Laminasi Foil/EVOH, dan Pengaruh Panjang Gelombang UV)</h3></summary>
@@ -1121,7 +1121,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Audit seluruh jalur kontak minyak (katup, termokopel, saringan, pompa) untuk memastikan nol komponen tembaga/kuningan. 2) Terapkan jadwal pembersihan kerak polimer/residu minyak (boil-out kaustik + bilas netralisasi asam sitrat + pengeringan vakum/udara panas). 3) Pantau kadar Fe/Cu secara berkala.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah pabrik keripik mendapati periode induksi minyak gorengnya turun dari 28 jam menjadi 11 jam meski memakai minyak sawit baru. Audit jalur pipa menemukan bahwa seorang teknisi mengganti katup bola rusak di dekat penggoreng dengan katup kuningan (60% Cu), menyebabkan kadar Cu minyak melonjak dari 0,005 ppm menjadi 0,35 ppm. Setelah katup diganti SS 316L dan tangki dibersihkan kaustik, stabilitas pulih ke 27,5 jam. Latihan: Mengapa air bilasan yang tersisa di dasar tangki minyak setelah pencucian harus dikeringkan tuntas sebelum pengisian minyak RBD?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas prosedur keselamatan kerja kimia CIP.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 17 tentang kontrol proses dan pengemasan, membuka bab sintesis keputusan di Bab 18.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 17 tentang kontrol proses.</p>
 </details>
 </details>
 
@@ -1139,7 +1139,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Tentukan suhu proses dan suhu penyimpanan akhir produk. 2) Tetapkan target SFC (pada 10, 20, 30, 35 °C) dan batas maksimum OX/IV. 3) Pilih kandidat lipid dari matriks aplikasi lalu verifikasi batas iTFA WHO dan kontaminan GE.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Formulator merancang isian krim biskuit (sandwich cream) yang harus padat di suhu 25 °C (SFC ~25%), lumer di mulut 35 °C (SFC kurang dari 4%), bebas PHO, dan tahan 12 bulan. Minyak kelapa murni terlalu tajam meleleh di 24 °C (lembek di negara tropis), sedangkan minyak kedelai cair tidak bisa membentuk krim. Solusi optimal adalah campuran fraksi inti sawit/stearin terinteresterifikasi enzimatik (bebas trans, kaya kristal β', SFC_25°C = 26% dan SFC_35°C = 2,5%) ditambah 150 ppm tokoferol campuran. Latihan: Mengapa minyak jagung tidak disarankan untuk penggorengan kontinu komersial meski titik asap segarnya tinggi (~230 °C)?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas analisis biaya rantai pasok komoditas.</p>
-<h4>Keterkaitan</h4><p>Menyatukan materi Bab 1–2 (struktur/SFC), Bab 8 (goreng), dan Bab 9 (bebas trans) ke dalam matriks keputusan.</p>
+<h4>Keterkaitan</h4><p>Menyatukan materi Bab 1–2 (struktur/SFC), Bab 8 (goreng),.</p>
 </details>
 <details>
 <summary><h3>B. Protokol Audit Sertifikat Analisis (COA) Minyak Masuk dan Deteksi Pemalsuan/Minyak Bekas</h3></summary>
@@ -1151,7 +1151,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Cocokkan spesifikasi COA dengan batas penerimaan internal komoditas. 2) Lakukan uji verifikasi cepat di laboratorium QC penerima (minimal FFA, PV, p-AV, dan warna/kelembapan). 3) Tolak atau karantina lot jika ditemukan anomali rasio PV terhadap p-AV atau profil FAME menyimpang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Tangki minyak goreng bunga matahari datang dengan COA bertuliskan: FFA = 0,04%, PV = 0,3 meq/kg, warna jernih. Namun saat tim QC menguji tambahan *p*-AV dan TPM di lab internal, ditemukan *p*-AV = 16,4 (TOTOX = 17,0) dan TPM = 11,5%. Angka kontradiktif ini membuktikan bahwa lot tersebut berasal dari minyak tua/teroksidasi yang dicuci-deodorisasi ulang sehingga wajib ditolak. Latihan: Jika suatu lot yang diklaim sebagai '100% Minyak Zaitun Extra Virgin' menunjukkan kadar asam linolenat C18:3 sebesar 3,2% (batas IOC maksimal 1,0%) dan ΔK = 0,04, kesimpulan audit apa yang dapat diambil?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas aspek hukum pidana pemalsuan pangan.</p>
-<h4>Keterkaitan</h4><p>Mengoperasionalkan metode analitik Bab 13 dan 14 menjadi sistem gerbang mutu (quality gate) industri.</p>
+<h4>Keterkaitan</h4><p>Mengoperasionalkan metode analitik Bab 13.</p>
 </details>
 <details>
 <summary><h3>C. Perancangan Paket Antioksidan Terintegrasi (Primer + Kelator + Regenerator) sesuai Regulasi</h3></summary>
@@ -1163,7 +1163,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Petakan pemicu utama oksidasi produk (logam, cahaya, suhu, atau PUFA tinggi). 2) Pilih satu komponen dari tiap kelas (kelator + primer + regenerator) sesuai fase kelarutan matriks. 3) Hitung dosis akurat terhadap berat fraksi lemak, lalu validasi dengan uji stabilitas matriks (Bab 15E).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menstabilkan 500 kg saus salad emulsi O/W berkadar minyak kedelai 40% (m_lemak = 200 kg) dengan klaim alami tanpa TBHQ: (1) Fase air diberi CaNa₂EDTA 75 ppm basis total produk (= 500 × 75 mg = 37,5 g) untuk mengikat Fe²⁺ dari bumbu; (2) Fase minyak diberi campuran tokoferol kaya γ/δ 300 ppm basis lemak (= 200 × 300 mg = 60,0 g) + askorbil palmitat 150 ppm basis lemak (= 30,0 g) sebagai regenerator; (3) Dikemas botol kaca amber berpenghalang UV. Hasilnya periode induksi di suhu 40 °C meningkat dari 10 hari menjadi 48 hari. Latihan: Mengapa penambahan BHT 200 ppm + TBHQ 200 ppm secara bersamaan dalam satu batch minyak melanggar aturan FDA 21 CFR?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pengajuan dossier izin aditif baru ke otoritas regulasi.</p>
-<h4>Keterkaitan</h4><p>Menyatukan teori antioksidan primer (Bab 10), sekunder/kelator (Bab 11), dan pemilihan uji (Bab 15).</p>
+<h4>Keterkaitan</h4><p>Menyatukan teori antioksidan primer (Bab 10), sekunder/kelator (Bab 11),.</p>
 </details>
 <details>
 <summary><h3>D. Studi Kasus Penelusuran Akar Masalah (RCA) Kegagalan Umur Simpan Produk Berminyak</h3></summary>
@@ -1175,7 +1175,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1) Kumpulkan sampel produk komplain dari pasar dan sampel pembanding (retain sample) pabrik. 2) Ukur %FFA, PV, p-AV, kadar O₂ headspace, dan kadar logam Fe/Cu pada kedua sampel. 3) Identifikasi jalur reaksi dominan dari profil penanda dan tetapkan tindakan korektif tepat sasaran.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Lot biskuit mentega berumur 3 bulan (klaim 12 bulan) dikeluhkan berbau seperti sabun dan tengik menyengat. Hasil lab sampel komplain: PV = 1,8 meq/kg (rendah!), p-AV = 2,1 (rendah!), tetapi %FFA = 3,4% (normal 0,2%) dengan dominasi asam butirat/kaproat dan kadar a_w naik dari 0,25 menjadi 0,58 karena segel plastik longgar. RCA menyimpulkan kegagalan bukan karena autooksidasi lemak, melainkan ketengikan hidrolitik (lipolisis) akibat migrasi uap air dan aktivasi sisa lipase atau kapang—sehingga solusinya adalah memperbaiki suhu segel kemasan (WVTR), bukan menambah TBHQ! Latihan: Jika retain sample di gudang gelap pabrik masih segar (PV = 1,1) sedangkan sampel dari etalase toko ber-LED tinggi menunjukkan PV = 18,5 dan heksanal tinggi, akar masalah apa yang paling mungkin terjadi?</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas manajemen penarikan produk (product recall).</p>
-<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh mekanisme (Bab 3–7) dan instrumen analisis (Bab 13–15) dalam pemecahan masalah nyata.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh mekanisme (Bab 3–7).</p>
 </details>
 <details>
 <summary><h3>E. Lemak Terstruktur Fermentasi Presisi (Single-Cell Oils: Mikroalga &amp; Ragi Oleaginous)</h3></summary>
@@ -1191,7 +1191,7 @@
 </details>
 <details>
 <summary><h3>F. Antioksidan Sirkular (Upcycled) dan Pemodelan Kinetika Multiskala Masa Depan</h3></summary>
-<p><strong>Catatan:</strong> Fokus pemeriksaan: Antioksidan Sirkular (Upcycled) dan Pemodelan Kinetika Multiskala Masa Depan.</p>
+<p><strong>Catatan:</strong> Menutup buku dengan evaluasi standarisasi fenolik antioksidan sirkular (upcycled) dan tantangan pemodelan kinetika oksidasi multiskala.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang kerangka evaluasi antioksidan sirkular dari limbah pangan serta memetakan integrasi model kinetika oksidasi multiskala.</p>
 <h4>Poin bahasan</h4><p>Pemanfaatan antioksidan sirkular (upcycled) seperti polifenol ampas zaitun, ekstrak kulit kacang, dan asam ferulat/γ-orizanol dedak padi menuntut standarisasi kadar aktif akibat variasi bahan baku serta uji fenolipid pada antarmuka emulsi. Di sisi pemodelan, tantangan terbuka meliputi integrasi data komposisi TAG, dinamika misel terbalik, dan sensor oksigen kemasan cerdas ke dalam model prediktif multiskala untuk menggantikan ekstrapolasi Arrhenius linier sederhana. Sumber: Akoh (2017), Food Lipids, Ed. 4, Bab 19 &amp; 27 (Antioxidants &amp; Lipid Biotechnology); Frankel (2005), Lipid Oxidation, Ed. 2, Bab 9–10 (hlm. 237–250, 285–292).</p>
