@@ -1111,9 +1111,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Koefisien masuk E = γ_AW + γ_OW − γ_AO; koefisien penyebaran S_spread = γ_AW − γ_OW − γ_AO (antifoam aktif bila E lebih dari 0 dan S_spread lebih dari 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ukur tegangan permukaan udara-air γ_AW (film protein ~42 mN/m), udara-minyak γ_AO (~32 mN/m), dan minyak-air γ_OW (~15 mN/m). 2) Hitung E = 42 + 15 − 32 = +25 mN/m (lebih dari 0) dan S_spread. 3) Tambahkan sukrosa bertahap hanya setelah busa mencapai volume 60–70%.</p>
+  <p>1) Ukur tegangan antarmuka udara-air γ_AW (film protein ~48 mN/m), udara-minyak γ_AO (~32 mN/m), dan minyak-air γ_OW (~12 mN/m). 2) Hitung E = 48 + 12 − 32 = +28 mN/m (lebih dari 0) dan S_spread = 48 − 12 − 32 = +4 mN/m (lebih dari 0). 3) Tambahkan sukrosa bertahap hanya setelah busa mencapai volume 60–70%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kontaminasi 0,5% kuning telur (~0,15% lipid) pada putih telur menurunkan overrun dari 680% menjadi di bawah 180% karena droplet lipid menyebar cepat (E = +25 mN/m) menggantikan film ovalbumin. Sebaliknya, penambahan sukrosa 100 g per 100 g putih telur setelah soft peak menaikkan t_50 dari 25 menit menjadi lebih dari 120 menit. Latihan: Hitung nilai E jika γ_AW = 40 mN/m, γ_OW = 12 mN/m, dan γ_AO = 33 mN/m.</p>
+  <p>Contoh: Kontaminasi 0,5% kuning telur (~0,15% lipid) pada putih telur menurunkan overrun dari 680% menjadi di bawah 180% karena droplet lipid menyebar cepat (E = +28 mN/m dan S_spread = +4 mN/m) menggantikan film ovalbumin. Sebaliknya, penambahan sukrosa 100 g per 100 g putih telur setelah soft peak menaikkan t_50 dari 25 menit menjadi lebih dari 120 menit. Latihan: Hitung nilai E dan S_spread jika γ_AW = 46 mN/m, γ_OW = 11 mN/m, dan γ_AO = 30 mN/m.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas antifoam silikon industri untuk fermentor.</p>
   <h4>Keterkaitan</h4>
@@ -1469,9 +1469,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>BU = Brabender Unit (konsistensi standar 500 BU); WA_14% = absorpsi air terkoreksi basis kadar air tepung 14,0%; MTI = BU_puncak − BU_(puncak+5 menit).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Titrasi air ke 300 g tepung hingga tengah kurva tepat menyentuh 500 BU. 2) Catat WA, DDT, dan Stability. 3) Koreksi WA bila kadar air aktual tepung M berbeda dari 14%: WA_koreksi = [(WA_terbaca + M − 14) × 86] / (100 − M) atau rumus standar AACC 54-21.</p>
+  <p>1) Titrasi air ke 300 g tepung hingga tengah kurva tepat menyentuh 500 BU. 2) Catat WA, DDT, dan Stability. 3) Koreksi WA bila kadar air aktual tepung M berbeda dari 14% sesuai neraca massa padatan kering AACC 54-21: WA_koreksi = [86 × (WA_terbaca + M) / (100 − M)] − 14.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kurva Farinograf tepung roti kuat menunjukkan WA = 62,5%, Arrival = 2,0 menit, puncak DDT = 6,5 menit (500 BU), Departure = 14,5 menit, dan konsistensi di menit 11,5 (5 menit pascapuncak) = 475 BU. Maka Stability = 14,5 − 2,0 = 12,5 menit dan MTI = 500 − 475 = 25 BU (tepung sangat toleran). Latihan: Jika suatu tepung lemah memiliki Arrival 1,0 menit, Departure 4,5 menit, dan konsistensi 5 menit pascapuncak 410 BU, hitung Stability dan MTI-nya.</p>
+  <p>Contoh: Kurva Farinograf tepung roti kuat menunjukkan WA = 62,5%, Arrival = 2,0 menit, puncak DDT = 6,5 menit (500 BU), Departure = 14,5 menit, dan konsistensi di menit 11,5 (5 menit pascapuncak) = 475 BU. Jika kadar air aktual tepung M = 12,0%, maka WA_koreksi(14%) = [86 × (62,5 + 12,0) / (100 − 12,0)] − 14 = 58,8%, sedangkan Stability = 14,5 − 2,0 = 12,5 menit dan MTI = 500 − 475 = 25 BU (tepung sangat toleran). Latihan: Jika suatu tepung lemah memiliki Arrival 1,0 menit, Departure 4,5 menit, dan konsistensi 5 menit pascapuncak 410 BU, hitung Stability dan MTI-nya.</p>
   <h4>Batas Cakupan</h4>
   <p>Farinograf hanya mengukur torsi pengadukan tanpa peregangan dua arah seperti saat fermentasi gas.</p>
   <h4>Keterkaitan</h4>
