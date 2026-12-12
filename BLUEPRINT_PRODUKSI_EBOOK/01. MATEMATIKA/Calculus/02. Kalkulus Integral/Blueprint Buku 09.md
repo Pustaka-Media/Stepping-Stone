@@ -850,7 +850,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menurunkan faktor konversi derajat ke radian; penurunannya ada pada buku trigonometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.4 aturan antiturunan trigonometri dalam radian. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Subbab A dan menjadi syarat berlakunya Bab 7 sampai Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.4 aturan antiturunan trigonometri dalam radian. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §4.9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satuan sudut, sehingga hasil antiturunan dilaporkan tanpa faktor konversi yang diperlukan.</p>
 
@@ -1037,7 +1037,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas pangkat tangen yang lebih tinggi; bentuk itu memerlukan pengurangan pangkat berulang pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 tangen kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 8. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §5.5 tangen kuadrat. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.2.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai identitas sin²x + cos²x = 1 pada tangen tanpa membagi dengan kosinus, sehingga hasilnya tidak sederhana.</p>
 
@@ -1194,7 +1194,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas sekan berpangkat dua atau lebih; bentuk itu dibahas pada Buku 11 Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.4 hasil kali sekan dan tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §7.5.</p>
+  <p>Subbab ini memakai Bab 6 Subbab C dan menjadi bekal Bab 19. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §4.4 hasil kali sekan dan tangen. Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §5.4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menuliskan antiturunan csc x cot x sebagai csc x tanpa tanda negatif.</p>
 
@@ -1788,7 +1788,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama buka nilai mutlaknya menjadi selang, lalu integrasikan setiap cabang, kemudian periksa sambungannya, misalnya |x| menjadi −x²/2 dan x²/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ∫|x| dx = x|x|/2 + C, yang sama dengan −x²/2 pada x &lt; 0 dan x²/2 pada x ≥ 0. Latihan: hitung ∫|x − 2| dx pada [0, 4].</p>
+  <p>Contoh: ∫|x| dx = x|x|/2 + C, yang sama dengan −x²/2 pada x &lt; 0 dan x²/2 pada x ≥ 0. Latihan: susun antiturunan ∫|x − 2| dx per selang pada [0, 4].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas perhitungan nilai tertentu pada selang; integral tentu dibahas pada Buku 10.</p>
   <h4>Keterkaitan</h4>
@@ -2589,14 +2589,14 @@
   <ul>
     <li>Satu konstanta per selang yang bersambung</li>
     <li>Kebebasan memilih konstanta berbeda pada selang berbeda</li>
-    <li>Contoh antiturunan 1/x pada dua selang</li>
+    <li>Contoh antiturunan 1/(2x − 6) pada dua selang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Antiturunan pada domain terputus boleh memakai konstanta berbeda pada setiap selang. Kebebasan itu berasal dari sifat turunan yang hanya ditentukan di dalam selang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pertama bagi domain menjadi selang bersambung, lalu beri konstanta pada setiap selang, kemudian periksa hasilnya, misalnya 1/x pada (−∞, 0) dan (0, ∞).</p>
+  <p>Pertama bagi domain menjadi selang bersambung, lalu beri konstanta pada setiap selang, kemudian periksa hasilnya, misalnya 1/(2x − 6) pada (−∞, 3) dan (3, ∞).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: antiturunan 1/x ditulis ln|x| + C₁ pada selang negatif dan ln|x| + C₂ pada selang positif. Latihan: tuliskan antiturunan 1/x² pada dua selang.</p>
+  <p>Contoh: antiturunan ∫dx/(2x − 6) ditulis ½ ln|2x − 6| + C₁ pada (−∞, 3) dan ½ ln|2x − 6| + C₂ pada (3, ∞). Latihan: tuliskan antiturunan ∫tan x dx pada (−π/2, π/2) dan (π/2, 3π/2).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak membahas penyatuan konstanta melalui syarat sambung; hal itu dibahas pada Bab 12 Subbab B.</p>
   <h4>Keterkaitan</h4>
@@ -3464,7 +3464,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertama tuliskan soal, lalu langkah dan hasil, kemudian pemeriksaan dan syarat, misalnya laporan untuk ∫(x + 1)³ dx mencantumkan pemeriksaan penurunan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: laporan untuk ∫(x + 1)³ dx memuat hasil (x + 1)⁴/4 + C dan pemeriksaan turunannya. Latihan: susun laporan lengkap untuk ∫3x²(2x³ + 1)⁴ dx.</p>
+  <p>Contoh: laporan untuk ∫(x + 1)³ dx memuat hasil (x + 1)⁴/4 + C dan pemeriksaan turunannya. Latihan: susun laporan lengkap untuk ∫(2x + 1)⁴ dx.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak menetapkan format baku penulisan; susunan yang dianjurkan bersifat praktis.</p>
   <h4>Keterkaitan</h4>
