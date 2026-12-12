@@ -247,7 +247,7 @@
 <li>Kesimpulan bahwa inversnya hanya dapat didefinisikan per cabang</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Fungsi tanpa invers wajar adalah fungsi yang tetap tidak satu-satunya walaupun domainnya dibatasi pada selang yang masuk akal. Pada fungsi semacam itu invers hanya didefinisikan per cabang, dengan menyebut cabangnya secara tegas.</p>
+<p>Fungsi tanpa invers wajar adalah fungsi yang tetap tidak satu-satu walaupun domainnya dibatasi pada selang yang masuk akal. Pada fungsi semacam itu invers hanya didefinisikan per cabang, dengan menyebut cabangnya secara tegas.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama periksa apakah ada selang tempat fungsi monoton, lalu bila tidak ada tetapkan bahwa inversnya hanya berlaku per cabang, kemudian sebut cabangnya pada setiap pemakaian, misalnya sin x hanya terbalikkan pada selang selebar setengah periode.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -501,7 +501,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Penyebut hasil turunan kedua yang nol di titik tertentu</li>
-<li>Contoh x² + y² = 25 di titik (0, ±5) yang turunan keduanya tidak terdefinisi</li>
+<li>Contoh x² + y² = 25 di titik (±5, 0) yang turunan keduanya tidak terdefinisi</li>
 <li>Pembedaan keadaan tak terdefinisi karena garis singgung tegak dan karena titik singular</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
@@ -631,18 +631,18 @@
 <ul>
 <li>Keadaan ketika koefisien dy/dx menjadi nol setelah pengumpulan</li>
 <li>Hubungan keadaan itu dengan garis singgung tegak</li>
-<li>Contoh x² + y² = 25 di titik (0, 5)</li>
+<li>Contoh x² + y² = 25 di titik (±5, 0)</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>dy/dx tidak dapat diselesaikan bila koefisiennya nol setelah pengumpulan. Secara geometri keadaan itu berarti garis singgung kurva tegak, sehingga kemiringannya memang tidak berhingga.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kumpulkan suku ber-dy/dx dan periksa koefisiennya; jika koefisien nol, periksa persamaan kurva dan pembilang untuk menentukan apakah ada garis singgung tegak atau kasus 0/0. Pada x² + y² = 25, koefisien 2y nol di y = 0.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada x² + y² = 25, di (0, 5) diperoleh dy/dx = −x/y = 0/10 = 0, bukan 0/0. Di (±5, 0), penyebut nol sedangkan pembilang tidak nol, sehingga garis singgung tegak. Pada x² − y² = 4, koefisien dy/dx nol di (±2, 0), tempat garis singgung juga tegak.</p>
+<p>Pada x² + y² = 25, di (0, 5) diperoleh dy/dx = −x/y = 0/5 = 0, bukan 0/0. Di (±5, 0), penyebut nol sedangkan pembilang tidak nol, sehingga garis singgung tegak. Pada x² − y² = 4, koefisien dy/dx nol di (±2, 0), tempat garis singgung juga tegak. Latihan: tentukan titik dengan koefisien dy/dx bernilai nol pada x² + 4y² = 16.</p>
 <h4>Batas Cakupan</h4>
 <p>Berhenti pada pengenalan kasus; penggolongan titik singular dibahas di Bab 6, penanganannya di Bab 3 Subbab E.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em>; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>.</p>
+<p>Subbab ini menutup Bab 5 dan menyiapkan Bab 6. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.7; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menyimpulkan dy/dx tidak ada di seluruh kurva hanya karena gagal diselesaikan pada satu titik.</p>
 </details>
@@ -671,7 +671,7 @@
 <h4>Batas Cakupan</h4>
 <p>Menetapkan keberadaan titik singular; penggolongannya dibahas pada Subbab B–D, sedangkan turunan parsial ditunda ke Bab 16.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Bab 3 Subbab E dan menjadi dasar Subbab B–E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>.</p>
+<p>Subbab ini memakai Bab 3 Subbab E dan menjadi dasar Subbab B–E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Penyebut nol saja tidak menandakan titik singular; lingkaran memiliki titik bergaris singgung tegak yang arah singgungnya tetap jelas.</p>
 </details>
@@ -696,7 +696,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penyelesaian akar dipakai sebagai alat pemeriksaan, bukan metode umum; kurva yang tak dapat diselesaikan diperiksa dengan uji titik pada Subbab D.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab A dan menjadi pembanding Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>; Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em>.</p>
+<p>Subbab ini memakai Subbab A dan menjadi pembanding Subbab C. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8; Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menyamakan puncak tajam dengan titik belok; keduanya memiliki perilaku cabang yang berbeda.</p>
 </details>
@@ -721,7 +721,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penghitungan kemiringan cabang melalui deret; metode yang digunakan hanya penyelesaian akar dan uji titik.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai Subbab B sebagai pembanding dan menyiapkan penggolongan pada Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em>; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>.</p>
+<p>Subbab ini memakai Subbab B sebagai pembanding dan menyiapkan penggolongan pada Subbab D. Sumber: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.7; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menganggap kurva bersimpul sebagai dua kurva terpisah; titik potongnya termasuk dalam satu kurva.</p>
 </details>
@@ -746,7 +746,7 @@
 <h4>Batas Cakupan</h4>
 <p>Hanya memakai uji titik sederhana; analisis suku berderajat terendah tidak dituntut dan turunan parsial dibahas di Bab 16.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini memakai uji titik Buku 02 Bab 3 dan menjadi alat Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>; Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em>.</p>
+<p>Subbab ini memakai uji titik Buku 02 Bab 3 dan menjadi alat Subbab E. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5; Pembanding: Boelkins, Austin, dan Schlicker, <em>Active Calculus</em> 2e (2025), §2.7.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menyimpulkan bentuk kurva dari satu arah uji saja; kurva mungkin hanya ada pada arah lain.</p>
 </details>
@@ -771,7 +771,7 @@
 <h4>Batas Cakupan</h4>
 <p>Berhenti pada pengenalan kurva merosot; penggolongan irisan kerucut dibahas di Buku 02 Bab 11 dan tidak diulang.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menutup Bab 6 dan menyiapkan audit cabang pada Bab 7. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em>.</p>
+<p>Subbab ini menutup Bab 6 dan menyiapkan audit cabang pada Bab 7. Sumber: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.8; Pembanding: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.5.</p>
 <h4>Kesalahan umum</h4>
 <p>Jangan menggambar kurva merosot sebagai elips atau hiperbola jika himpunan solusinya hanya titik atau garis.</p>
 </details>
@@ -846,7 +846,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cari titik ujung dari syarat akar dan titik singular dari gradien relasi yang nol. Pada lingkaran, (±5, 0) adalah ujung cabang sekaligus titik bergaris singgung tegak; (0, ±5) adalah titik reguler bergaris singgung horizontal, bukan titik singular.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada x² + y² = 25, titik (±5, 0) adalah ujung cabang dengan garis singgung tegak, sedangkan (0, ±5) adalah titik reguler dengan garis singgung horizontal. Pada y² = x³, (0, 0) adalah titik singular berupa cusp.</p>
+<p>Pada x² + y² = 25, titik (±5, 0) adalah ujung cabang dengan garis singgung tegak, sedangkan (0, ±5) adalah titik reguler dengan garis singgung horizontal. Pada y² = x³, (0, 0) adalah titik singular berupa puncak tajam. Latihan: tandai titik khusus pada kurva y² = x³ − x.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang definisi titik singular dari Bab 6; penekanannya pada penandaan dalam daftar kerja.</p>
 <h4>Keterkaitan</h4>
@@ -871,7 +871,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Diferensiasi x³ + y³ = 6xy memberi y′ = (2y − x²)/(y² − 2x), jika y² − 2x ≠ 0. Jika penyebut nol, periksa persamaan turunan sebelum menyimpulkan nilai y′.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada (3, 3), y′ = (6 − 9)/(9 − 6) = −1. Pada (0, 0), persamaan turunan menjadi 0 = 0 sehingga rumus memberi bentuk 0/0; titik ini memiliki dua garis singgung cabang, y = 0 dan x = 0, sehingga kemiringannya masing-masing 0 dan tak terdefinisi.</p>
+<p>Pada (3, 3), y′ = (6 − 9)/(9 − 6) = −1. Pada (0, 0), persamaan turunan menjadi 0 = 0 sehingga rumus memberi bentuk 0/0; titik ini memiliki dua garis singgung cabang, y = 0 dan x = 0, sehingga kemiringannya masing-masing 0 dan tak terdefinisi. Latihan: audit titik terpilih pada x³ + y³ = 9 untuk cabang reguler dan titik ujungnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada titik terpilih; pemeriksaan seluruh kurva memerlukan alat hitung dan dibahas di Bab 21.</p>
 <h4>Keterkaitan</h4>
@@ -971,7 +971,7 @@
 <li>Contoh arcsin(0,5) = π/6 dan arccos(0,5) = π/3</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Cabang utama adalah selang pilihan tempat fungsi trigonometri satu-satunya yang dipakai untuk mendefinisikan inversnya. Untuk arcsin selangnya [−π/2, π/2], dan untuk arccos selangnya [0, π].</p>
+<p>Cabang utama adalah selang pilihan tempat fungsi trigonometri satu-satu yang dipakai untuk mendefinisikan inversnya. Untuk arcsin selangnya [−π/2, π/2], dan untuk arccos selangnya [0, π].</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tentukan nilai sinus atau kosinus yang diberikan, lalu cari sudut di dalam selang cabang utama yang menghasilkan nilai itu, kemudian tuliskan hasilnya, misalnya arcsin(0,5) = π/6 karena π/6 berada di [−π/2, π/2].</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1339,7 +1339,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: dengan arccot x = π/2 − arctan x diperoleh turunan −1/(1 + x²), yang besarnya sama dengan turunan arctan tetapi tandanya berlawanan. Latihan: turunkan arccot(2x) dan periksa tandanya.</p>
 <h4>Batas Cakupan</h4>
-<p>Tidak menetapkan satu konvensi sebagai satu-satunya yang sah; konsistensi konvensi harus dijaga.</p>
+<p>Tidak menetapkan satu konvensi sebagai satu-satu yang sah; konsistensi konvensi harus dijaga.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini memakai rumus invers Bab 9 Subbab B dan melengkapi kelompok dasar Bab 10. Sumber: Stewart, Clegg, dan Watson, <em>Calculus: Early Transcendentals</em> 9e, Cengage (2021), §3.6; Pembanding: Strang dan Herman, <em>Calculus Volume 1</em>, OpenStax (2016), §3.7.</p>
 <h4>Kesalahan umum</h4>
@@ -1466,7 +1466,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama tandai fungsi terluar, lalu lapisan berikutnya, kemudian lapisan terdalam, misalnya ln(arctan x) berlapis ln di luar dan arctan di dalam.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: arcsin(x²/2) berlapis arcsin di luar dan x² + 1 di dalam, sedangkan e^{arcsin x} berlapis eksponensial di luar dan arcsin di dalam. Latihan: uraikan lapisan arctan(√(x + 1)).</p>
+<p>Contoh: arcsin(x²/2) berlapis arcsin di luar dan x²/2 di dalam, sedangkan e^{arcsin x} berlapis eksponensial di luar dan arcsin di dalam. Latihan: uraikan lapisan arctan(√(x + 1)).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang aturan rantai Buku 04 Bab 3; fokus pada penguraian lapisan yang memuat invers.</p>
 <h4>Keterkaitan</h4>
@@ -1670,7 +1670,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pilih dua nilai yang memberi tanda berbeda untuk fungsi selisih, lalu sempitkan selang bertahap dan laporkan selang tersebut. Untuk f(x)=cos x−x, akar berada di antara 0,73 dan 0,74.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk f(x)=cos x−x, f(0,73)≈0,01517 dan f(0,74)≈−0,00153. Jadi akar berada di (0,73; 0,74), dengan taksiran sekitar 0,7391; selang ini sendiri tidak membenarkan klaim ketelitian ±0,0001.</p>
+<p>Untuk f(x)=cos x−x, f(0,73)≈0,01517 dan f(0,74)≈−0,00153. Jadi akar berada di (0,73; 0,74), dengan taksiran sekitar 0,7391; selang ini sendiri tidak membenarkan klaim ketelitian ±0,0001. Latihan: taksir akar x = e^{−x} pada selang selebar 0,01.</p>
 <h4>Batas Cakupan</h4>
 <p>Membahas penyempitan selang sederhana; Newton untuk ketelitian tinggi telah dibahas pada Buku 05 Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -1688,7 +1688,7 @@
 <ul>
 <li>Contoh persamaan yang memotong dua kali karena fungsinya tidak monoton</li>
 <li>Penetapan jumlah jawaban melalui pemeriksaan tanda pada beberapa selang</li>
-<li>Contoh e^{−x} = x² yang mempunyai dua jawaban positif</li>
+<li>Contoh ln x = x/4 yang mempunyai dua jawaban positif</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Persamaan dengan lebih dari satu jawaban terjadi ketika fungsi selisihnya tidak monoton pada selang yang diperiksa. Pada keadaan itu setiap selang perubahan tanda harus diperiksa terpisah.</p>
@@ -1749,7 +1749,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dengan K sebagai peubah terikat dan L sebagai peubah bebas, KL = 100 memberi dK/dL = −K/L.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada KL = 100, dK/dL = −1 di (10, 10), sedangkan dK/dL = −1/4 di (5, 20). Latihan: tentukan dK/dL untuk K^{0,5}L^{0,5} = 10 di (4, 25); hasilnya −4/25.</p>
+<p>Pada KL = 100, dK/dL = −1 di (10, 10), sedangkan dK/dL = −1/4 di (K, L) = (5, 20). Latihan: tentukan dK/dL untuk K^{0,5}L^{0,5} = 10 di (K, L) = (4, 25); hasilnya −4/25.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas peminimuman biaya produksi dalam Buku 05 Bab 15; hanya bentuk isokuan yang diturunkan.</p>
 <h4>Keterkaitan</h4>
@@ -1799,7 +1799,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pertama sebut batasan yang dipegang tetap, lalu sebut peubah bebasnya, kemudian nyatakan hasilnya sebagai perbandingan, misalnya pada xy = 36 di titik (3, 12) setiap tambahan satu unit x menuntut pengurangan empat unit y.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: pada lintasan x² + 4y² = 16 di titik (2, √3) setiap tambahan kecil x menurunkan y sebesar 0,2887 kali tambahan itu. Latihan: tuliskan kalimat tafsiran untuk isokuan K L = 100 di titik (5, 20).</p>
+<p>Contoh: pada lintasan x² + 4y² = 16 di titik (2, √3) setiap tambahan kecil x menurunkan y sebesar 0,2887 kali tambahan itu. Latihan: tuliskan kalimat tafsiran untuk isokuan K L = 100 di titik (K, L) = (5, 20).</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tafsiran perubahan besar; turunan berlaku untuk perubahan kecil, sedangkan hampiran perubahan besar dibahas di Buku 08.</p>
 <h4>Keterkaitan</h4>
@@ -1878,7 +1878,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk x² − y² = 4, y′ = x/y dan y″ = −4/y³, yang tidak nol pada cabang reguler. Untuk y² = x³, cabang y = ±x^{3/2} memiliki y″ = ±3/(4√x), sehingga masing-masing cabang tidak berubah kecekungan. Pada x² + y² = 25, y″ = −25/y³; cabang atas cekung ke bawah dan cabang bawah cekung ke atas, tanpa titik belok pada cabang reguler.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Kurva x² − y² = 4 tidak mempunyai titik belok pada cabang regulernya karena y″ = −4/y³ tidak pernah nol. Kurva y² = x³ memiliki cabang atas cekung ke atas dan cabang bawah cekung ke bawah untuk x &gt; 0; titik asal singular, bukan titik belok reguler. Pada x² + y² = 25, cabang atas cekung ke bawah dan cabang bawah cekung ke atas.</p>
+<p>Kurva x² − y² = 4 tidak mempunyai titik belok pada cabang regulernya karena y″ = −4/y³ tidak pernah nol. Kurva y² = x³ memiliki cabang atas cekung ke atas dan cabang bawah cekung ke bawah untuk x &gt; 0; titik asal singular, bukan titik belok reguler. Pada x² + y² = 25, cabang atas cekung ke bawah dan cabang bawah cekung ke atas. Latihan: tentukan kecekungan tiap cabang kurva x² − 4y² = 16.</p>
 <h4>Batas Cakupan</h4>
 <p>Terbatas pada kurva yang dapat diselesaikan; kurva lain diperiksa di titik terpilih seperti pada Subbab D.</p>
 <h4>Keterkaitan</h4>
@@ -1903,7 +1903,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk x²/16 + y²/9 = 1, y″ = −81/(16y³): cabang atas cekung ke bawah dan cabang bawah cekung ke atas. Untuk x²/16 − y²/9 = 1, y″ = −81/(16y³): cabang atas cekung ke bawah dan cabang bawah cekung ke atas (sedangkan hiperbola tegak y²/9 − x²/16 = 1 memberi y″ = 81/(16y³)).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada x²/16 + y²/9 = 1, cabang atas cekung ke bawah dan cabang bawah cekung ke atas. Pada x²/16 − y²/9 = 1, cabang atas cekung ke bawah dan cabang bawah cekung ke atas. Pada y²/9 − x²/16 = 1, cabang atas cekung ke atas dan cabang bawah cekung ke bawah.</p>
+<p>Pada x²/16 + y²/9 = 1, cabang atas cekung ke bawah dan cabang bawah cekung ke atas. Pada x²/16 − y²/9 = 1, cabang atas cekung ke bawah dan cabang bawah cekung ke atas. Pada y²/9 − x²/16 = 1, cabang atas cekung ke atas dan cabang bawah cekung ke bawah. Latihan: tentukan nilai y″ pada cabang atas elips x²/25 + y²/9 = 1 di x = 0.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulang irisan kerucut pada Buku 02 Bab 11; fokus pada kecekungan.</p>
 <h4>Keterkaitan</h4>
@@ -1928,7 +1928,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pada x³ + y³ = 6xy di (3, 3), diperoleh y′ = −1 dan y″ = −16/3, sehingga kurva cekung ke bawah di sekitar titik itu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada x³ + y³ = 6xy di (3, 3), diperoleh y′ = −1 dan y″ = −16/3; kurva cekung ke bawah di sekitar titik itu. Titik (0, 0) singular, sehingga rumus turunan implisit yang membagi dengan F_y tidak berlaku di sana.</p>
+<p>Pada x³ + y³ = 6xy di (3, 3), diperoleh y′ = −1 dan y″ = −16/3; kurva cekung ke bawah di sekitar titik itu. Titik (0, 0) singular, sehingga rumus turunan implisit yang membagi dengan F_y tidak berlaku di sana. Latihan: hitung y″ pada kurva x³ + y³ = 9 di titik (1, 2).</p>
 <h4>Batas Cakupan</h4>
 <p>Beberapa titik tidak menentukan kecekungan seluruh kurva; kesimpulan hanya berlaku di sekitar titik yang diperiksa.</p>
 <h4>Keterkaitan</h4>
@@ -2548,7 +2548,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dengan k tetap, PV = k memberi P dV + V dP = 0 sehingga dP/dV = −P/V.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada PV = 200 dengan P = 20, diperoleh V = 10 dan dP/dV = −P/V = −20/10 = −2 satuan tekanan per satuan volume.</p>
+<p>Pada PV = 200 dengan P = 20, diperoleh V = 10 dan dP/dV = −P/V = −20/10 = −2 satuan tekanan per satuan volume. Latihan: hitung ds′/ds untuk rumus lensa 1/f = 1/s + 1/s′ dengan f = 10 di s = 15.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas satuan dan ketidakpastian pengukuran atau mengulang materi buku fisika.</p>
 <h4>Keterkaitan</h4>
