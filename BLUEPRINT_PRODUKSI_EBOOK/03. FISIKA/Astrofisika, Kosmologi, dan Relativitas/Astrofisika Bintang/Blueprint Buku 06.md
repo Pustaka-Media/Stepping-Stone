@@ -81,7 +81,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Sistem nomenklatur Argelander–GCVS adalah standar penamaan bintang variabel berdasarkan urutan penemuan di dalam satu rasi bintang, dimulai dari huruf R hingga Z sebelum berpindah ke pasangan dua huruf dan prefiks V diikuti angka ≥ 335.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung kapasitas huruf tunggal R–Z (9 nama). 2) Hitung pasangan dua huruf terurut (RR..RZ = 9, SS..SZ = 8, ..., ZZ = 1 → 45; AA..QZ = 17 × 25 − 17 × 9? Koreksi baku tanpa J: 25 huruf tersedia A–Z minus J; R–Z = 9 → 9×10/2 = 45; A–Q = 16 huruf → 16 × 25 − 16×15/2 = 280; total 9 + 45 + 280 = 334). 3) Nama ke-335 selalu berformat V335 + genitif rasi.</p>
+<p>1) Hitung kapasitas huruf tunggal R–Z (9 nama). 2) Gunakan 25 huruf baku (A–Z tanpa J) untuk pasangan dua huruf tak menurun: blok RR–ZZ menyumbang 9×10/2 = 45 nama, dan blok AA–QZ (16 huruf awal A–Q) menyumbang 16×25 − 16×15/2 = 280 nama, sehingga totalnya 9 + 45 + 280 = 334 nama. 3) Variabel ke-335 dan seterusnya memakai format V335 + genitif rasi.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: R Coronae Borealis adalah variabel pertama yang dinamai dengan sistem ini di rasi Corona Borealis (kode GCVS: RCB), RR Lyrae adalah variabel ke-10 di rasi Lyra (setelah R–Z, kode GCVS: RRAB), dan V1500 Cygni adalah variabel ke-1.500 di rasi Cygnus (kode GCVS: NA untuk nova cepat). Latihan: Mengapa α Orionis (Betelgeuse) dan δ Cephei tidak memakai huruf R atau V335 meskipun keduanya variabel?</p>
 <h4>Batas Cakupan</h4>
@@ -255,7 +255,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Tulis persamaan gerak osilator satu-zona: d²(δr)/dt² = −[(3Γ₁ − 4) G M / R³] δr. 2) Untuk Γ₁ = 5/3 (gas ideal monoatomik), diperoleh ω = √(G M / R³) dan periode P = 2π / ω. 3) Identifikasi kondisi ketidakstabilan lokal ketika energi termal terserap untuk mengionisasi gas sehingga Γ₁ turun di bawah 4/3.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Pada model bintang homogen ber-Γ₁ = 5/3 dengan M = 1 M☉ dan R = 1 R☉, frekuensi sudut dasarnya adalah ω = √(G M☉ / R☉³) ≈ 6,29 × 10⁻⁴ rad/s, memberikan periode osilasi ideal P ≈ 2π / (6,29 × 10⁻⁴) ≈ 9.989 s ≈ 2,77 jam (sedangkan model realistis dengan kerapatan terpusat di inti memberi periode mode dasar Matahari ~1 jam). Latihan: Apa yang terjadi secara matematis pada nilai ω² jika Γ₁ turun menjadi 1,25 di seluruh bintang?</p>
+<p>Contoh: Pada model bintang homogen ber-Γ₁ = 5/3 dengan M = 1 M☉ dan R = 1 R☉, frekuensi sudut dasarnya adalah ω = √(G M☉ / R☉³) ≈ 6,28 × 10⁻⁴ rad/s, memberikan periode osilasi ideal P ≈ 2π / (6,28 × 10⁻⁴) ≈ 10.008 s ≈ 2,78 jam (sedangkan model realistis dengan kerapatan terpusat di inti memberi periode mode dasar Matahari ~1 jam). Latihan: Apa yang terjadi secara matematis pada nilai ω² jika Γ₁ turun menjadi 1,25 di seluruh bintang?</p>
 <h4>Batas Cakupan</h4>
 <p>Perturbasi radial linear; fisika tekanan degenerasi ekstrem dan keruntuhan supernova milik Buku 07.</p>
 <h4>Keterkaitan</h4>
@@ -790,8 +790,7 @@
 <h4>Batas Cakupan</h4>
 <p>Fotometri molekuler dan pergeseran bolometrik Mira; kimia pembentukan debu dibahas di Subbab 8.D.</p>
 <h4>Keterkaitan</h4>
-<p>Menjelaskan alasan mengapa relasi Periode–Luminositas Mira di Subbab 8.C harus diukur pada pita inframerah K.</p>
-<p>Rujukan: Percy (2007) Bab 6 dan Catelan &amp; Smith (2015) Bab 8.</p>
+<p>Menjelaskan alasan mengapa relasi Periode–Luminositas Mira di Subbab 8.C harus diukur pada pita inframerah K. Rujukan: Percy (2007) Bab 6 dan Catelan &amp; Smith (2015) Bab 8.</p>
 </details>
 
 <details>
@@ -933,7 +932,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Identifikasi mode g dari periode beraturan (P ~ 100–1.200 s, jauh lebih lama daripada waktu dinamik katai putih ~2–10 s). 2) Hubungkan laju pemanjangan periode dengan skala waktu pendinginan katai putih: dP/dt ≈ −(1/2) (P / T_core) (dT_core/dt) ~ 10⁻¹⁵ s/s.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: Katai putih ZZ Ceti G117-B15A memiliki mode stabil P = 215,2 detik yang diamati selama lebih dari 40 tahun melalui diagram O − C, menghasilkan laju perubahan periode positif sekecil dP/dt ≈ (4,1 ± 0,7) × 10⁻¹⁵ s/s! Dalam satu miliar tahun, periode 215 s tersebut hanya bertambah ~0,13 detik — menjadi jam kosmik paling stabil untuk mengukur pendinginan inti C/O. Latihan: Mengapa katai putih berdenyut terutama pada mode g (periode menit) dan bukan mode p beramplitudo besar?</p>
+<p>Contoh: Katai putih ZZ Ceti G117-B15A memiliki mode stabil P = 215,2 detik yang diamati selama lebih dari 40 tahun melalui diagram O − C, menghasilkan laju perubahan periode positif sekecil dP/dt ≈ (4,1 ± 0,7) × 10⁻¹⁵ s/s! Dalam satu juta tahun, periode 215 s tersebut hanya bertambah ~0,13 detik (atau ~129 detik per miliar tahun) — menjadi jam kosmik paling stabil untuk mengukur pendinginan inti C/O. Latihan: Mengapa katai putih berdenyut terutama pada mode g (periode menit) dan bukan mode p beramplitudo besar?</p>
 <h4>Batas Cakupan</h4>
 <p>Variabilitas mode g katai putih DAV; fisika degenerasi elektron dan kurva pendinginan penuh dibahas di Buku 04 dan Buku 07.</p>
 <h4>Keterkaitan</h4>
@@ -1089,7 +1088,7 @@
 <h4>Batas Cakupan</h4>
 <p>Kombinasi fotometri gerhana dan spektroskopi SB2; teknik reduksi spektrum echelle dibahas di Buku 16.</p>
 <h4>Keterkaitan</h4>
-<p>Menjadi dasar perhitungan presisi di bawah 1% untuk mengkalibrasi relasi massa–radius–luminositas pada Subbab 11.B. Sumber: Carroll &amp; Ostlie (2017) Bab 7 (§7.2–7.3) dan Ryden &amp; Peterson (2021) Bab 13.</p>
+<p>Menjadi dasar perhitungan presisi di bawah 1% untuk mengkalibrasi relasi massa–radius–luminositas pada Subbab 11.B. Rujukan: Carroll &amp; Ostlie (2017) Bab 7 (§7.2–7.3) dan Ryden &amp; Peterson (2021) Bab 13.</p>
 </details>
 
 <details>
@@ -1209,7 +1208,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Rasio durasi ingress-ke-total (τ / D) adalah perbandingan waktu yang dibutuhkan objek penggerhana untuk melintasi tepi piringan (t₂ − t₁) terhadap total durasi gerhana (t₄ − t₁), yang secara langsung mencerminkan k = R₂/R₁ dan parameter tumbukan b.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Hitung rasio τ / D pada b = 0: τ / D = [(1 + k) − (1 − k)] / [2 (1 + k)] = k / (1 + k)? Tepatnya t₂−t₁ = D_ingress dan t₄−t₁ = D_total, di mana untuk lintasan sentral b=0 berlaku τ / D ≈ k / (1 + k) (atau (t₂ − t₁)/(t₄ − t₁) = k / (1 + k)). 2) Periksa fase φ = 0,5 untuk mengecek keberadaan gerhana sekunder optik.</p>
+<p>1) Pada lintasan sentral (b = 0), hitung rasio durasi ingress (τ = t₂ − t₁) terhadap durasi total (D = t₄ − t₁) memakai τ / D = [(1 + k) − (1 − k)] / [2(1 + k)] = k / (1 + k). 2) Periksa fase φ = 0,5 untuk mengecek keberadaan gerhana sekunder optik.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Pada planet transit dengan k = 0,10 dan b = 0, fraksi waktu ingress hanyalah τ / D = 0,10 / 1,10 ≈ 9,1% — lebih dari 80% durasi berupa dasar datar melengkung lembut oleh limb darkening! Sebaliknya, pada biner gerhana ber-k = 0,80, waktu ingress menyita 0,80 / 1,80 ≈ 44% di sisi kiri dan 44% di sisi kanan sehingga kurva langsung membentuk huruf-V tanpa dasar datar berarti. Latihan: Mengapa transit planet yang hanya menyerempet tepi bintang (grazing transit, b ≈ 0,95) bisa membentuk kurva huruf-V yang menipu pengamat?</p>
 <h4>Batas Cakupan</h4>
@@ -1243,7 +1242,7 @@
 <p><strong>Catatan:</strong> Biner gerhana latar yang tercampur cahaya bintang depan menjadi masalah survei Kepler dan TESS.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan mekanisme pengenceran (dilution) kedalaman gerhana oleh bintang ketiga atau bintang latar tak terpisahkan sehingga biner gerhana bermagnetik dalam tampak seperti transit planet beramplitudo ~1%.</p>
+<p>Menjelaskan mekanisme pengenceran (dilution) kedalaman gerhana oleh bintang ketiga atau bintang latar tak terpisahkan sehingga biner gerhana berkedalaman besar tampak seperti transit planet beramplitudo ~1%.</p>
 <h4>Poin bahasan</h4>
 <p>Rumus pengenceran fluks ΔF_obs / F_tot = ΔF_EB / (F_EB + F_bright), bagaimana biner gerhana beramplitudo 50% yang 50 kali lebih redup (Δm ≈ 4,2 mag) daripada bintang terang di satu piksel berubah menjadi peredupan dangkal 1% yang identik kedalaman transit Jupiter, serta uji deteksi positif palsu melalui pergeseran pusat cahaya (centroid shift) dan kedalaman ganjil-genap (odd-even check).</p>
 <h4>Definisi &amp; notasi</h4>
@@ -1446,7 +1445,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Contoh: Proxima Centauri memiliki luminositas tenang pada pita TESS sebesar L_TESS = 9,915 × 10²⁹ erg/s. Jika sebuah flare di Proxima Centauri menghasilkan Durasi Ekuivalen terintegrasi ED = 250 detik, maka energi radiasi flare di pita TESS tersebut adalah E_TESS = 250 × 9,915 × 10²⁹ ≈ 2,48 × 10³² erg (= 2,48 × 10²⁵ Joule)! Latihan: Mengapa jika dua bintang (satu katai M redup dan satu katai K muda yang 100× lebih terang) mengalami flare dengan ED persis sama 100 detik, energi flare sejatinya berbeda 100 kali lipat?</p>
 <h4>Batas Cakupan</h4>
-<p>Perhitungan ED dan energi radiasi flare; faktor koreksi bolometrik antar-pita dijelaskan di buku fotometri.</p>
+<p>Perhitungan ED dan energi radiasi flare; faktor koreksi bolometrik antar-pita dibahas di Buku 16.</p>
 <h4>Keterkaitan</h4>
 <p>Menjadi alat ukur langsung untuk membangun distribusi frekuensi energi (FFD) pada Subbab 14.D. Rujukan: Percy (2007) Bab 7 dan Catelan &amp; Smith (2015) Bab 3 (§3.4.1).</p>
 </details>
